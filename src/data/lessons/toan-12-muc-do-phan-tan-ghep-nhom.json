@@ -1,0 +1,119 @@
+{
+  "id": "toan-12-muc-do-phan-tan-ghep-nhom",
+  "title": "Các số đặc trưng đo mức độ phân tán của mẫu số liệu ghép nhóm",
+  "subject": "toan",
+  "grade": "12",
+  "scope": "BOTH",
+  "examScope": "BOTH",
+  "estimatedMinutes": 15,
+  "visualModelId": "math-stats-bayes",
+  "tags": [
+    "Toán 12",
+    "Thống kê",
+    "Mẫu ghép nhóm",
+    "Độ lệch chuẩn",
+    "HSA",
+    "TSA"
+  ],
+  "essence3Min": "Nếu hai lớp 12A và 12B có điểm trung bình Toán bằng nhau là $8{,}0$ nhưng lớp 12A điểm đồng đều quanh $7{,}5$–$8{,}5$ còn lớp 12B phân hóa cực mạnh giữa $6$ và $10$, các số đo trung tâm ở lớp 11 không thể phân biệt được sự khác nhau này.\n\nVì thế Toán 12 giới thiệu **4 thước đo mức độ phân tán** (độ dàn trải và rủi ro): **Khoảng biến thiên ($R$)** đo bề rộng từ mút đầu đến mút cuối các nhóm có dữ liệu; **Khoảng tứ phân vị ($\\Delta_Q = Q_3 - Q_1$)** đo bề rộng của $50\\%$ dữ liệu ở giữa — chống nhiễu ngoại lệ tốt và dùng để khoanh vùng **giá trị ngoại lệ**; còn **Phương sai ($s^2$)** và **Độ lệch chuẩn ($s = \\sqrt{s^2}$)** đo mức độ phân tán của toàn bộ dữ liệu quanh $\\bar{x}$ — giá trị càng nhỏ chứng tỏ dữ liệu càng ổn định và ít rủi ro.",
+  "coreFormulas": [
+    {
+      "label": "Khoảng biến thiên (R)",
+      "latex": "R = u_{k+1} - u_1 \\quad (\\text{với } m_1 > 0,\\; m_k > 0)",
+      "note": "Mút phải nhóm cuối **có dữ liệu** trừ mút trái nhóm đầu **có dữ liệu**. Lỗi sai kinh điển (bẫy tần số 0): Nhóm đầu hoặc cuối có tần số bằng $0$ nhưng vẫn lấy mút của nó để trừ."
+    },
+    {
+      "label": "Khoảng tứ phân vị và Giá trị ngoại lệ",
+      "latex": "\\Delta_Q = Q_3 - Q_1; \\quad x \\text{ là ngoại lệ} \\Leftrightarrow x > Q_3 + 1{,}5\\Delta_Q \\text{ hoặc } x < Q_1 - 1{,}5\\Delta_Q",
+      "note": "Bất đẳng thức nghiêm ngặt ($>$ hoặc $<$). Lỗi sai kinh điển: nhầm hệ số $1{,}5$ thành $1$ hoặc $2$, hoặc lấy dấu $\\ge$ khi $x$ chạm đúng ngưỡng."
+    },
+    {
+      "label": "Phương sai (s²) và Độ lệch chuẩn (s)",
+      "latex": "s^2 = \\frac{1}{n}\\sum_{i=1}^k m_i(x_i - \\bar{x})^2 = \\frac{1}{n}\\sum_{i=1}^k m_i x_i^2 - \\bar{x}^2; \\quad s = \\sqrt{s^2}",
+      "note": "SGK Toán 12 KNTT chia cho cỡ mẫu $n$ (không chia $n-1$). **Lỗi bấm máy nghiêm trọng**: Đọc nhầm $s_x$ (chia $n-1$) thay vì $\\sigma_x$ (chia $n$) trên Casio fx-580VN X và fx-880BTG!"
+    },
+    {
+      "label": "Biến đổi tuyến tính y = ax + b",
+      "latex": "R_y = |a|R_x; \\quad \\Delta_{Q_y} = |a|\\Delta_{Q_x}; \\quad s_y^2 = a^2 s_x^2; \\quad s_y = |a|s_x",
+      "note": "Phép tịnh tiến $+b$ không làm thay đổi độ phân tán của dữ liệu, chỉ phép nhân hệ số $a$ mới làm giãn/co các thước đo phân tán."
+    }
+  ],
+  "hsaStream": {
+    "focus": "Câu tính phương sai, độ lệch chuẩn của mẫu ghép nhóm (đã xuất hiện ở Đề tham khảo HSA 2025) bằng máy tính Casio.",
+    "tips": [
+      "Bật cột tần số `Frequency: On` trước khi nhập liệu (fx-880BTG: `HOME -> Statistics -> 1-Variable -> TOOLS -> Frequency -> On`; fx-580VN X: `SHIFT -> MENU -> xuống -> 3 -> 1`, rồi `MENU -> 6 -> 1`).",
+      "Nhập giá trị đại diện $x_i$ vào cột `x` và tần số $m_i$ vào cột `Freq`. Vào `1-Var Results`, kiểm tra tổng tần số $n$ khớp đề bài, rồi đọc đúng $\\sigma_x^2$ (phương sai) và $\\sigma_x$ (độ lệch chuẩn) — tuyệt đối không chọn $s_x$."
+    ],
+    "miniExample": "Mẫu thời gian dùng pin $[5;6):4$, $[6;7):10$, $[7;8):16$, $[8;9):10$ nhập $x_i = 5{,}5; 6{,}5; 7{,}5; 8{,}5$ vào Casio cho ngay $\\sigma_x^2 = 0{,}86$ và $\\sigma_x \\approx 0{,}93$."
+  },
+  "tsaStream": {
+    "focus": "So sánh mức độ rủi ro đầu tư hoặc độ ổn định dây chuyền sản xuất giữa hai mẫu có cùng số trung bình $\\bar{x}$ ở dạng Đúng/Sai, hoặc xác định ngưỡng ngoại lệ.",
+    "tips": [
+      "Mẫu có độ lệch chuẩn $s$ (hoặc $\\Delta_Q$) nhỏ hơn thì dữ liệu đồng đều hơn, ổn định hơn và ít rủi ro hơn.",
+      "Khi tính $Q_1, Q_3$ ghép nhóm, dùng công thức nội suy với tần số tích lũy, không dùng $Q_1, Q_3$ rời rạc của Casio."
+    ],
+    "miniExample": "Nếu $Q_1 = 36, Q_3 = 50 \\Rightarrow \\Delta_Q = 14$. Ngưỡng ngoại lệ trên là $50 + 1{,}5(14) = 71$. Giá trị $70 < 71$ nên không phải ngoại lệ."
+  },
+  "practice": [
+    {
+      "id": "t12-cd19-q1",
+      "question": "Một mẫu số liệu ghép nhóm có bảng tần số như sau: $[10; 20): 0$; $[20; 30): 4$; $[30; 40): 8$; $[40; 50): 6$; $[50; 60): 2$. Khoảng biến thiên $R$ của mẫu số liệu ghép nhóm này bằng:",
+      "options": [
+        "$50$",
+        "$40$",
+        "$30$",
+        "$60$"
+      ],
+      "correctIndex": 1,
+      "explanation": "Đáp án đúng là **B** ($40$). Nhóm $[10; 20)$ có tần số bằng $0$ nên không chứa dữ liệu. Nhóm đầu tiên có dữ liệu là $[20; 30)$ và nhóm cuối cùng có dữ liệu là $[50; 60)$, suy ra $R = 60 - 20 = 40$. Phương án A ($50$) là bẫy quên bỏ nhóm có tần số $0$; C trừ nhầm $50 - 20$; D chỉ lấy mút phải."
+    },
+    {
+      "id": "t12-cd19-q2",
+      "question": "Cho mẫu số liệu ghép nhóm: $[0; 4): 2$; $[4; 8): 4$; $[8; 12): 6$; $[12; 16): 4$; $[16; 20): 4$. Phương sai $s^2$ của mẫu số liệu ghép nhóm trên bằng:",
+      "options": [
+        "$\\frac{624}{25}$",
+        "$\\frac{499}{19}$",
+        "$\\frac{25}{6}$",
+        "$24{,}4$"
+      ],
+      "correctIndex": 0,
+      "explanation": "Đáp án đúng là **A** ($\\frac{624}{25} = 24{,}96$). Các giá trị đại diện là $2; 6; 10; 14; 18$ với cỡ mẫu $n = 20$. Số trung bình $\\bar{x} = \\frac{216}{20} = 10{,}8$. Phương sai (chia $n = 20$, bấm Casio đọc $\\sigma_x^2$): $s^2 = \\frac{2(2^2)+4(6^2)+6(10^2)+4(14^2)+4(18^2)}{20} - (10{,}8)^2 = 141{,}6 - 116{,}64 = 24{,}96 = \\frac{624}{25}$. Bẫy hay gặp là đọc nhầm $s_x^2 \\approx 26{,}27$ (chia cho $n-1 = 19$)."
+    },
+    {
+      "id": "t12-cd19-q3",
+      "question": "Cân nặng (kg) của $40$ bao nông sản được ghép nhóm: $[20; 30): 4$; $[30; 40): 10$; $[40; 50): 16$; $[50; 60): 8$; $[60; 70): 2$. Xét tính Đúng/Sai của 4 khẳng định sau:\n(a) Tứ phân vị thứ nhất của mẫu số liệu ghép nhóm là $Q_1 = 36$.\n(b) Tứ phân vị thứ ba của mẫu số liệu ghép nhóm là $Q_3 = 50$.\n(c) Khoảng tứ phân vị của mẫu số liệu ghép nhóm là $\\Delta_Q = 14$.\n(d) Nếu một bao nông sản cân nặng $70$ kg thì $70$ là giá trị ngoại lệ của mẫu số liệu trên.\nTổ hợp Đúng – Sai lần lượt của (a), (b), (c), (d) là:",
+      "options": [
+        "Đúng – Đúng – Đúng – Sai",
+        "Đúng – Đúng – Đúng – Đúng",
+        "Đúng – Sai – Sai – Sai",
+        "Sai – Đúng – Đúng – Sai"
+      ],
+      "correctIndex": 0,
+      "explanation": "Đáp án đúng là **A** (Đúng – Đúng – Đúng – Sai). Tần số tích lũy lần lượt là $4; 14; 30; 38; 40$. Ý (a) **Đúng** vì $\\frac{n}{4} = 10 \\Rightarrow Q_1 = 30 + \\frac{10-4}{10}\\cdot 10 = 36$. Ý (b) **Đúng** vì $\\frac{3n}{4} = 30 \\Rightarrow Q_3 = 40 + \\frac{30-14}{16}\\cdot 10 = 50$. Ý (c) **Đúng** vì $\\Delta_Q = 50 - 36 = 14$. Ý (d) **Sai** vì ngưỡng ngoại lệ trên là $Q_3 + 1{,}5\\Delta_Q = 50 + 21 = 71$, mà $70 < 71$ nên $70$ không phải giá trị ngoại lệ."
+    },
+    {
+      "id": "t12-cd19-q4",
+      "question": "Thời gian sử dụng liên tục (giờ) của $40$ viên pin cùng loại được thống kê như sau: $[5; 6): 4$; $[6; 7): 10$; $[7; 8): 16$; $[8; 9): 10$. Độ lệch chuẩn của mẫu số liệu ghép nhóm này (làm tròn đến hàng phần trăm) bằng:",
+      "options": [
+        "$0{,}86$ giờ",
+        "$0{,}93$ giờ",
+        "$0{,}94$ giờ",
+        "$0{,}73$ giờ"
+      ],
+      "correctIndex": 1,
+      "explanation": "Đáp án đúng là **B** ($0{,}93$ giờ). Nhập cột `x` là $5{,}5; 6{,}5; 7{,}5; 8{,}5$ và cột `Freq` là $4; 10; 16; 10$ vào Casio, máy cho $\\bar{x} = 7{,}3$, phương sai $\\sigma_x^2 = 0{,}86$, độ lệch chuẩn $\\sigma_x = \\sqrt{0{,}86} \\approx 0{,}9274 \\approx 0{,}93$ giờ. Phương án A ($0{,}86$) là phương sai quên khai căn; C ($0{,}94$) là bẫy đọc nhầm $s_x \\approx 0{,}939$ (chia $n-1=39$) trên Casio; D chia nhầm $\\bar{x}$ cho $10$."
+    },
+    {
+      "id": "t12-cd19-q5",
+      "question": "Một mẫu số liệu ghép nhóm có phương sai bằng $9$ và khoảng tứ phân vị bằng $6$. Nếu ta nhân mỗi đầu mút của tất cả các nhóm lên $2$ lần rồi cộng thêm $5$ (giữ nguyên các tần số tương ứng) để được một mẫu số liệu mới, thì tổng độ lệch chuẩn mới và khoảng tứ phân vị mới bằng:",
+      "options": [
+        "$18$",
+        "$23$",
+        "$24$",
+        "$15$"
+      ],
+      "correctIndex": 0,
+      "explanation": "Đáp án đúng là **A** ($18$). Mẫu cũ có độ lệch chuẩn $s = \\sqrt{9} = 3$ và $\\Delta_Q = 6$. Khi biến đổi $y = 2x + 5$, phép cộng $+5$ không làm thay đổi độ phân tán, còn phép nhân $2$ nhân cả độ lệch chuẩn lẫn khoảng tứ phân vị lên $2$ lần: $s' = 2\\cdot 3 = 6$ và $\\Delta_Q' = 2\\cdot 6 = 12$. Tổng bằng $6 + 12 = 18$. Bẫy hay gặp là cộng thêm $5$ vào $s'$ hoặc quên khai căn phương sai $9$."
+    }
+  ]
+}

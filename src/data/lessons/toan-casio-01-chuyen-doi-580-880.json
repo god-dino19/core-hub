@@ -1,0 +1,49 @@
+{
+  "id": "toan-casio-01-chuyen-doi-580-880",
+  "title": "Casio 01: Chuyển đổi thao tác cốt lõi fx-580VN X ↔ fx-880BTG",
+  "subject": "toan",
+  "grade": "12",
+  "scope": "BOTH",
+  "examScope": "BOTH",
+  "visualModelId": "casio-master-academy",
+  "estimatedMinutes": 12,
+  "tags": ["Casio", "fx-580VN X", "fx-880BTG", "Kỹ năng phòng máy"],
+  "essence3Min": "Khi bước vào phòng thi HSA & TSA, tốc độ bấm máy quyết định trực tiếp 3–5 câu ăn điểm nhanh. Sự khác biệt lớn nhất giữa hai dòng máy phổ biến nhất hiện nay:\n\n- **Mở ứng dụng:** `580` dùng `[MENU] + số (1..9)`, trong khi `880` dùng `[HOME]` rồi chọn icon App (`Calculate`, `Table`, `Equation`, `Vector`, `Statistics`, `Spreadsheet`).\n- **Đổi phân số ↔ thập phân:** `580` dùng phím `[S⇔D]`; `880` dùng `[FORMAT] → Decimal` hoặc bấm nhanh `[SHIFT] + [EXE]` để ra ngay số thập phân.\n- **Menu hàm nâng cao:** `580` gộp vào `[OPTN]`; `880` tách thành `[CATALOG]` (chèn công thức, hằng số, đổi đơn vị) và `[TOOLS]` (cấu hình trong App).\n- **Lưu biến nhớ:** `580` dùng `[STO] [A]`; `880` dùng `[VARIABLE]` chọn `A..F`.\n- **Đổi đơn vị góc Deg ↔ Rad:** `580` bấm `[SHIFT] [MENU] [2] [2]`; `880` bấm `[SETTINGS] → Calc Settings → Angle Unit → Radian`.",
+  "coreFormulas": [
+    {
+      "label": "Bản đồ chuyển đổi nhanh 580VN X → 880BTG",
+      "latex": "\\text{MENU} \\to \\text{HOME} \\quad | \\quad \\text{S}\\Leftrightarrow\\text{D} \\to \\text{FORMAT} \\quad | \\quad \\text{OPTN} \\to \\text{CATALOG/TOOLS} \\quad | \\quad \\text{STO} \\to \\text{VARIABLE}",
+      "note": "Luôn kiểm tra ký hiệu `D` hoặc `R` trên thanh trạng thái trước khi bấm Lượng giác, Đạo hàm, Tích phân."
+    }
+  ],
+  "hsaStream": {
+    "focus": "Trọng tâm HSA: Câu điền đáp án số yêu cầu làm tròn thập phân — trên 880BTG bấm SHIFT + EXE để xuất thập phân tức thì.",
+    "tips": [
+      "Luôn lưu các giá trị trung gian dài vào biến `A, B, C` để không mất độ chính xác 10 chữ số khi điền số HSA."
+    ],
+    "miniExample": "Chuyển Radian (`R`), tính $\\sin(\\pi/6) + \\cos(\\pi/3) = 1$, lưu vào `A`, tính $A^2 + 3A = 4$."
+  },
+  "tsaStream": {
+    "focus": "Trọng tâm TSA: Chuyển đổi mượt giữa các App Calculate, Table, Equation và Spreadsheet trên 880BTG.",
+    "tips": [
+      "Nếu câu hỏi vừa có Lượng giác (cần Rad) vừa có Vật lí góc pha (độ/rad), kiểm tra `Angle Unit` ngay trước khi bấm `EXE`."
+    ],
+    "miniExample": "Bấm nhầm `Deg` khi tính $\\int_0^{\\pi/2} \\sin x\\,dx$ là lỗi mất điểm phổ biến nhất phòng thi."
+  },
+  "practice": [
+    {
+      "id": "casio1-q1",
+      "question": "Trên máy tính Casio fx-880BTG, tổ hợp phím nào cho phép xuất ngay kết quả dạng số thập phân thay cho phân số/căn thức?",
+      "options": ["`[SHIFT]` + `[EXE]`", "`[ALPHA]` + `[EXE]`", "`[MENU]` + `[1]`", "`[STO]` + `[A]`"],
+      "correctIndex": 0,
+      "explanation": "Trên fx-880BTG, `[SHIFT] + [EXE]` tương đương thao tác xấp xỉ thập phân nhanh (thay cho `[S⇔D]` trên 580VN X)."
+    },
+    {
+      "id": "casio1-q2",
+      "question": "Khi bấm đạo hàm hoặc tích phân chứa hàm lượng giác $\\sin x, \\cos x$, màn hình máy tính BẮT BUỘC phải hiển thị ký hiệu đơn vị góc nào?",
+      "options": ["`D` (Degree)", "`R` (Radian)", "`G` (Gradian)", "Không ảnh hưởng"],
+      "correctIndex": 1,
+      "explanation": "Công thức $\\frac{d}{dx}(\\sin x) = \\cos x$ chỉ đúng khi $x$ đo bằng Radian (`R`)."
+    }
+  ]
+}

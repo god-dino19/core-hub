@@ -1,0 +1,123 @@
+{
+  "id": "lich-su-10-hien-thuc-lich-su-va-vai-tro-su-hoc",
+  "title": "Hiện thực lịch sử, nhận thức lịch sử và vai trò của Sử học",
+  "subject": "lich_su",
+  "grade": "10",
+  "scope": "HSA_ONLY",
+  "examScope": "HSA_ONLY",
+  "estimatedMinutes": 15,
+  "tags": [
+    "Lịch sử 10",
+    "HSA Q02",
+    "Sử học",
+    "Di sản văn hóa"
+  ],
+  "essence3Min": "### 1. Bản chất cốt lõi\n- **Hiện thực lịch sử:** Toàn bộ những gì đã diễn ra trong quá khứ, tồn tại **khách quan**, độc lập với ý muốn của con người, chỉ xảy ra **một lần duy nhất** và không thể thay đổi.\n- **Nhận thức lịch sử:** Toàn bộ hiểu biết của con người về hiện thực lịch sử, được tái hiện qua các nguồn sử liệu; mang tính **chủ quan**, **đa dạng**, có thể thay đổi và tiệm cận dần đến hiện thực khi có thêm tư liệu hoặc phương pháp mới.\n- **Sử học và 3 nguyên tắc nghiên cứu:** Nghiên cứu quá khứ loài người dựa trên nguyên tắc **khách quan, trung thực, tiến bộ**.\n- **Chức năng của Sử học:** *Chức năng khoa học* (khôi phục hiện thực khách quan, rút ra quy luật) và *Chức năng xã hội* (giáo dục tư tưởng, đạo đức, rút ra bài học kinh nghiệm).\n- **Mối quan hệ Sử học – Bảo tồn di sản – Du lịch bền vững:** Di sản là nguồn sử liệu quý giá cho Sử học; ngược lại, Sử học cung cấp cơ sở khoa học để phục dựng, bảo tồn di sản đúng nguyên trạng (theo hành lang pháp lí mới nhất là **Luật Di sản văn hóa sửa đổi năm 2024**, có hiệu lực từ **01/07/2025**). Tri thức lịch sử – văn hóa tạo sức hút cho du lịch bền vững, còn du lịch bền vững tạo nguồn lực tái đầu tư cho bảo tồn.\n\n### 2. Bảng so sánh chống bẫy nhiễu HSA\n- **Bản chất tồn tại:** Hiện thực lịch sử (**khách quan**, có trước, độc lập với người nghiên cứu) ↔ Nhận thức lịch sử (**chủ quan**, có sau, phụ thuộc trình độ, góc nhìn, lập trường).\n- **Tính biến đổi:** Hiện thực lịch sử (**bất biến, duy nhất**, xảy ra một lần, không thể sửa đổi) ↔ Nhận thức lịch sử (**đa dạng**, có thể thay đổi, bổ sung khi có sử liệu mới).\n- **Mối quan hệ:** Hiện thực lịch sử (là đối tượng phản ánh, gốc rễ quyết định nội dung nhận thức) ↔ Nhận thức lịch sử (là hình ảnh tái hiện, tiệm cận hiện thực).\n- **Bẫy nhiễu HSA:** Đề gài *\"Hiện thực lịch sử có thể thay đổi theo quan điểm từng thời đại\"* → **SAI** (chỉ *nhận thức lịch sử* mới thay đổi). Đề gài *\"Nhận thức lịch sử luôn đồng nhất và phản ánh 100% hiện thực\"* → **SAI** (luôn có độ vênh và tính đa dạng).",
+  "coreFormulas": [
+    {
+      "label": "Trục thời gian Sử học & Bảo tồn di sản",
+      "latex": "\\text{TK V–I TCN (Hê-rô-đốt, Tư Mã Thiên)} \\rightarrow \\text{TK XIX (Khoa học độc lập)} \\rightarrow \\text{1972 (Công ước UNESCO)} \\rightarrow \\text{1993 (Cố đô Huế)}",
+      "note": "Từ đặt nền móng ghi chép quá khứ đến chuẩn hóa phương pháp phê phán sử liệu và khung pháp lí bảo tồn di sản toàn cầu."
+    },
+    {
+      "label": "Hành lang pháp lí Di sản văn hóa Việt Nam",
+      "latex": "\\text{2001 (Luật Di sản văn hóa)} \\rightarrow \\text{2009 (Sửa đổi, bổ sung)} \\rightarrow \\text{2024 (Luật sửa đổi, hiệu lực 01/07/2025)}",
+      "note": "Hoàn thiện **hành lang pháp lí** gắn kết bảo tồn nguyên trạng di sản với phát triển kinh tế – du lịch bền vững trong bối cảnh mới."
+    }
+  ],
+  "hsaStream": {
+    "focus": "Trọng tâm HSA Q02: Phân biệt rạch ròi Hiện thực lịch sử (khách quan, duy nhất) với Nhận thức lịch sử (chủ quan, đa dạng); nắm vững mối quan hệ tương hỗ Sử học – Bảo tồn di sản – Du lịch bền vững.",
+    "tips": [
+      "Thấy cụm từ 'thay đổi theo thời đại / đa dạng / phụ thuộc góc nhìn' → gắn với Nhận thức lịch sử, KHÔNG phải Hiện thực lịch sử.",
+      "Trong các câu hỏi về bảo tồn di sản và du lịch: luôn chọn phương án cân bằng giữa giữ nguyên gốc (dựa trên luận cứ Sử học) và khai thác hợp lí có kiểm soát."
+    ],
+    "miniExample": "**Sử liệu gốc (Công ước Bảo vệ Di sản Văn hóa và Thiên nhiên Thế giới, UNESCO, 16/11/1972):** «Việc suy thoái hoặc biến mất của bất kì di sản nào đều là sự nghèo đi đối với di sản chung của toàn nhân loại; trách nhiệm bảo tồn trước hết thuộc về quốc gia sở hữu di sản, kết hợp với sự hỗ trợ khoa học, kĩ thuật và tài chính từ cộng đồng quốc tế.»"
+  },
+  "practice": [
+    {
+      "id": "ls10-cd01-q1",
+      "question": "[Câu hỏi chùm tư liệu] Dựa vào bối cảnh Công ước Bảo vệ Di sản Văn hóa và Thiên nhiên Thế giới (UNESCO, 1972), văn kiện khẳng định trách nhiệm bảo tồn trước hết thuộc về chủ thể nào?",
+      "options": [
+        "Tổ chức UNESCO và các quỹ tài trợ quốc tế.",
+        "Quốc gia nơi có di sản đó tọa lạc.",
+        "Các công ty lữ hành và doanh nghiệp du lịch.",
+        "Các viện nghiên cứu Sử học độc lập trên thế giới."
+      ],
+      "correctIndex": 1,
+      "explanation": "Tư liệu nêu rõ \"trách nhiệm bảo tồn trước hết thuộc về quốc gia sở hữu di sản\", kết hợp với hỗ trợ từ cộng đồng quốc tế."
+    },
+    {
+      "id": "ls10-cd01-q2",
+      "question": "[Câu hỏi chùm tư liệu] Ý nghĩa quan trọng nhất của việc Công ước UNESCO (1972) coi sự suy thoái của một di sản là \"sự nghèo đi đối với di sản chung của toàn nhân loại\" là gì?",
+      "options": [
+        "Chuyển toàn bộ quyền sở hữu di sản từ các quốc gia về cho Liên Hợp Quốc.",
+        "Khẳng định giá trị phổ quát toàn cầu của di sản, tạo cơ sở cho hợp tác quốc tế bảo vệ di sản.",
+        "Cấm tuyệt đối mọi hoạt động khai thác du lịch tại các khu di sản thế giới.",
+        "Buộc các nước phát triển phải chi trả toàn bộ ngân sách trùng tu di sản cho các nước nghèo."
+      ],
+      "correctIndex": 1,
+      "explanation": "Việc nâng tầm giá trị di sản thành \"di sản chung của toàn nhân loại\" giúp huy động cơ chế hợp tác quốc tế về khoa học, kĩ thuật và tài chính cùng bảo vệ di sản, không làm mất chủ quyền quốc gia."
+    },
+    {
+      "id": "ls10-cd01-q3",
+      "question": "[Câu hỏi chùm tư liệu] Từ tinh thần của Công ước UNESCO 1972, giải pháp nào thể hiện đúng nhất mối quan hệ hài hòa giữa Sử học, bảo tồn di sản và phát triển du lịch bền vững ở Việt Nam hiện nay?",
+      "options": [
+        "Xây dựng mới hoàn toàn các công trình mô phỏng hiện đại thay thế di tích cũ để thu hút khách du lịch.",
+        "Đóng cửa toàn bộ các khu di tích lịch sử, không đón khách tham quan để giữ nguyên trạng tuyệt đối.",
+        "Dựa trên nghiên cứu Sử học để trùng tu đúng nguyên gốc, kết hợp tổ chức du lịch văn hóa có kiểm soát sức chứa.",
+        "Ưu tiên tối đa việc mở rộng hạ tầng khách sạn, cáp treo vào vùng lõi di sản để tăng doanh thu ngắn hạn."
+      ],
+      "correctIndex": 2,
+      "explanation": "Du lịch bền vững đòi hỏi vừa bảo đảm tính nguyên vẹn, chân xác (nhờ cơ sở khoa học của Sử học), vừa khai thác hợp lí để phục vụ giáo dục và phát triển kinh tế – xã hội lâu dài."
+    },
+    {
+      "id": "ls10-cd01-q4",
+      "question": "Nguồn sử liệu nào sau đây được xếp vào nhóm sử liệu hiện vật?",
+      "options": [
+        "Bộ Đại Việt sử kí toàn thư của Ngô Sĩ Liên.",
+        "Trống đồng Đông Sơn và các đồ gốm thời Lý.",
+        "Những câu chuyện cổ tích, truyền thuyết dân gian.",
+        "Các đoạn phim tư liệu quay lại sự kiện lịch sử."
+      ],
+      "correctIndex": 1,
+      "explanation": "Hiện vật là những di tích, đồ vật, công cụ cụ thể còn lưu giữ được (trống đồng, đồ gốm). Chốt từ khóa: Hiện vật = đồ vật cụ thể."
+    },
+    {
+      "id": "ls10-cd01-q5",
+      "question": "Vì sao nhận thức về cùng một sự kiện lịch sử có thể khác nhau giữa các nhà sử học ở những thời đại khác nhau?",
+      "options": [
+        "Vì hiện thực lịch sử tự thân nó luôn biến đổi không ngừng theo thời gian.",
+        "Vì phương pháp tiếp cận, nguồn tư liệu mới và góc nhìn của người nghiên cứu có sự thay đổi.",
+        "Vì các nhà sử học thời sau luôn phủ nhận hoàn toàn kết quả của các nhà sử học thời trước.",
+        "Vì Sử học không có các nguyên tắc nghiên cứu chung mang tính khoa học."
+      ],
+      "correctIndex": 1,
+      "explanation": "Hiện thực lịch sử là bất biến; chỉ nhận thức lịch sử thay đổi do có thêm tư liệu mới, phương pháp tiếp cận và góc nhìn chủ quan. Chốt từ khóa: Tư liệu mới + phương pháp + góc nhìn."
+    },
+    {
+      "id": "ls10-cd01-q6",
+      "question": "Trong việc bảo tồn và phát huy giá trị di sản văn hóa, ngành Sử học đóng vai trò trực tiếp nào sau đây?",
+      "options": [
+        "Cung cấp toàn bộ nguồn vốn đầu tư cho công tác tôn tạo di tích.",
+        "Xác định giá trị lịch sử – văn hóa và cung cấp luận cứ khoa học để phục dựng đúng nguyên trạng.",
+        "Trực tiếp điều hành hoạt động kinh doanh lữ hành tại các điểm di tích.",
+        "Thay thế hoàn toàn vai trò quản lí nhà nước của chính quyền địa phương."
+      ],
+      "correctIndex": 1,
+      "explanation": "Sử học cung cấp luận cứ khoa học để xác định giá trị và phục dựng di sản đúng nguyên trạng. Chốt từ khóa: Sử học = luận cứ khoa học + xác định giá trị di sản."
+    },
+    {
+      "id": "ls10-cd01-q7",
+      "question": "Nhận định nào sau đây phản ánh đúng bản chất mối quan hệ giữa di sản văn hóa và phát triển du lịch bền vững?",
+      "options": [
+        "Du lịch phát triển càng nhanh thì tính nguyên bản của di sản càng được bảo vệ vững chắc.",
+        "Bảo tồn di sản là mục tiêu duy nhất, cần tách rời hoàn toàn khỏi các hoạt động phát triển kinh tế.",
+        "Di sản tạo sức hút cho du lịch, còn du lịch tạo nguồn lực tái đầu tư bảo tồn di sản nếu được khai thác hợp lí.",
+        "Mọi di sản văn hóa chỉ có giá trị lịch sử khi được chuyển hóa thành sản phẩm thương mại."
+      ],
+      "correctIndex": 2,
+      "explanation": "Di sản và du lịch có tác động hai chiều tương hỗ trên nguyên tắc khai thác hợp lí, bền vững. Chốt từ khóa: Tác động hai chiều tương hỗ (di sản ↔ du lịch)."
+    }
+  ],
+  "visualModelId": "hist-trap-comparator"
+}

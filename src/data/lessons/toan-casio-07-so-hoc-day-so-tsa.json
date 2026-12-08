@@ -1,0 +1,49 @@
+{
+  "id": "toan-casio-07-so-hoc-day-so-tsa",
+  "title": "Casio 07: Số học & Dãy số truy hồi cho TSA (Ans & Spreadsheet)",
+  "subject": "toan",
+  "grade": "12",
+  "scope": "BOTH",
+  "examScope": "BOTH",
+  "visualModelId": "casio-master-academy",
+  "estimatedMinutes": 15,
+  "tags": ["Casio", "Số học", "Dãy số", "Spreadsheet", "FACT", "GCD"],
+  "essence3Min": "Phần Tư duy Toán học TSA thường xuyên có các câu Số học (chia hết, đồng dư, ước chung) và Dãy số truy hồi. Đây là đất diễn của 2 kỹ thuật:\n\n- **Số học nhanh:**\n  - Chia có dư `÷R`: `580` bấm `[ALPHA] [÷R]`; `880` vào `[CATALOG] → Numeric Calc → Remainder`.\n  - Phân tích thừa số nguyên tố `FACT`: `580` bấm `số = [SHIFT] [FACT]`; `880` bấm `số [EXE] [FORMAT] → Prime Factor`.\n  - Tìm `GCD` / `LCM`: `580` bấm `[ALPHA] [×]` / `[ALPHA] [÷]`; `880` vào `[CATALOG] → Numeric Calc`.\n- **Dãy truy hồi $u_{n+1} = f(u_n)$:**\n  - `580VN X`: Gán $u_1$ bằng `u₁ =`, sau đó nhập `f(Ans)` và bấm `=` liên tiếp để đếm $u_2, u_3\\dots$\n  - `fx-880BTG` (**Độc quyền `Spreadsheet`**): Nhập `A1 = u₁`, `A2 = f(A1)`, dùng `[TOOLS] → Fill Formula` kéo xuống `A45` để xem trọn 45 số hạng trong 10 giây!",
+  "coreFormulas": [
+    {
+      "label": "Kéo công thức Spreadsheet trên fx-880BTG",
+      "latex": "\\text{A1} = u_1; \\quad \\text{A2} = f(\\text{A1}) \\xrightarrow{\\text{TOOLS} \\to \\text{Fill Formula}} \\text{A2:A45}",
+      "note": "Ngoài dãy $u_{n+1} = f(u_n)$, cột B có thể lập thêm tổng riêng $S_n$: `B1 = A1`, `B2 = B1 + A2`!"
+    }
+  ],
+  "hsaStream": {
+    "focus": "Trọng tâm HSA: Tính số hạng $u_k$ của dãy truy hồi hoặc tìm ước chung lớn nhất bằng `GCD`.",
+    "tips": [
+      "Khi bấm `=` liên tiếp bằng `Ans` trên 580, nên dùng thêm biến đếm `X = X + 1 : Ans = f(Ans)` để không bao giờ đếm nhầm số thứ tự $n$."
+    ],
+    "miniExample": "Dãy $u_1 = 2, u_{n+1} = 3u_n - 1$: bấm `2 =` rồi `3 Ans - 1 =` 4 lần ra ngay $u_5 = 122$."
+  },
+  "tsaStream": {
+    "focus": "Trọng tâm TSA: Tận dụng Spreadsheet trên fx-880BTG hoặc biến đếm trên 580 để kiểm tra quy luật chu kỳ đồng dư.",
+    "tips": [
+      "Với câu tìm chữ số tận cùng hoặc số dư của $a^n$ khi chia $m$, dùng `Spreadsheet` hoặc `Ans` nhân lặp kết hợp `Remainder(..., m)` để thấy ngay chu kỳ lặp."
+    ],
+    "miniExample": "Phân tích $2026 = 2 \\times 1013$ bằng phím `FACT` chỉ mất 1 giây."
+  },
+  "practice": [
+    {
+      "id": "casio7-q1",
+      "question": "Cho dãy số $u_1 = 2$ và $u_{n+1} = 3u_n - 1$ ($n \\ge 1$). Giá trị của số hạng $u_5$ là:",
+      "options": ["$41$", "$81$", "$122$", "$365$"],
+      "correctIndex": 2,
+      "explanation": "$u_1 = 2 \\to u_2 = 5 \\to u_3 = 14 \\to u_4 = 41 \\to u_5 = 122$."
+    },
+    {
+      "id": "casio7-q2",
+      "question": "Ứng dụng độc quyền trên Casio fx-880BTG giúp kéo công thức tính cùng lúc 45 số hạng của dãy số và tổng dãy số là:",
+      "options": ["`Table`", "`Spreadsheet`", "`Distribution`", "`Verify`"],
+      "correctIndex": 1,
+      "explanation": "`Spreadsheet` (Bảng tính) trên fx-880BTG cho phép nhập công thức `=3*A1-1` và dùng `Fill Formula` kéo 45 dòng."
+    }
+  ]
+}

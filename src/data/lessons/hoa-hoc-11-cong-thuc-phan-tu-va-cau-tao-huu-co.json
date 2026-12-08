@@ -1,0 +1,74 @@
+{
+  "id": "hoa-hoc-11-cong-thuc-phan-tu-va-cau-tao-huu-co",
+  "title": "Công thức phân tử và Cấu tạo hóa học hợp chất hữu cơ",
+  "subject": "hoa_hoc",
+  "grade": "11",
+  "scope": "BOTH",
+  "examScope": "BOTH",
+  "estimatedMinutes": 15,
+  "tags": [
+    "Hóa học 11",
+    "CTPT",
+    "Đồng đẳng",
+    "Đồng phân",
+    "HSA",
+    "TSA",
+    "IUPAC"
+  ],
+  "essence3Min": "Hóa học hữu cơ là câu chuyện về bộ khung carbon (hóa trị IV) ghép nối với nhau thành hàng triệu phân tử khác nhau, và điểm quyết định \"tính cách\" của mỗi phân tử chính là **nhóm chức** gắn trên bộ khung đó (như $-\\text{OH}$ là alcohol, $-\\text{CHO}$ là aldehyde, $-\\text{COOH}$ là carboxylic acid).\n\nCần phân biệt rạch ròi hai khái niệm hay bị đánh tráo: **đồng đẳng** gồm các chất hơn kém nhau một hay nhiều nhóm $-\\text{CH}_2-$ và **có tính chất hóa học tương tự nhau** (ví dụ $\\text{CH}_3\\text{OH}$ và $\\text{C}_2\\text{H}_5\\text{OH}$; cảnh giác $\\text{CH}_3\\text{OH}$ và $\\text{CH}_3\\text{OCH}_3$ hơn kém $-\\text{CH}_2-$ nhưng không phải đồng đẳng vì khác nhóm chức); còn **đồng phân cấu tạo** là các chất có cùng công thức phân tử nhưng khác trật tự liên kết (khác mạch carbon, vị trí nhóm chức/liên kết bội hoặc loại nhóm chức).",
+  "coreFormulas": [
+    {
+      "label": "Lập công thức đơn giản nhất từ % khối lượng",
+      "latex": "x : y : z = \\frac{\\%m_{\\text{C}}}{12} : \\frac{\\%m_{\\text{H}}}{1} : \\frac{\\%m_{\\text{O}}}{16} = p : q : r",
+      "note": "Từ công thức đơn giản nhất $\\text{C}_p\\text{H}_q\\text{O}_r$, suy ra CTPT là $(\\text{C}_p\\text{H}_q\\text{O}_r)_n$ dựa vào phân tử khối $M$."
+    },
+    {
+      "label": "Tính thẳng chỉ số nguyên tử khi đã có M từ phổ MS",
+      "latex": "x = \\frac{M \\cdot \\%m_{\\text{C}}}{12 \\times 100}, \\quad y = \\frac{M \\cdot \\%m_{\\text{H}}}{1 \\times 100}, \\quad z = \\frac{M \\cdot \\%m_{\\text{O}}}{16 \\times 100}",
+      "note": "Nhanh hơn bước lập công thức đơn giản nhất khi đề cho sẵn phân tử khối $M$ tại peak $[\\text{M}^+]$ trên phổ MS."
+    }
+  ],
+  "hsaStream": {
+    "focus": "Trọng tâm HSA Q02: Quy trình 3 bước \"Phổ MS $\\rightarrow$ Tìm CTPT $\\rightarrow$ Đếm đồng phân\".",
+    "tips": [
+      "Bước 1: Đọc $M$ tại peak $[\\text{M}^+]$ (giá trị $m/z$ lớn nhất).",
+      "Bước 2: Nhân $M$ với phần trăm khối lượng từng nguyên tố chia nguyên tử khối ra thẳng $x, y, z$.",
+      "Bước 3: Đọc 1–2 mũi IR để khóa đúng nhóm chức rồi đếm số đồng phân cấu tạo."
+    ],
+    "miniExample": "Hợp chất $Y$ có $M = 86$ và phổ IR có mũi $1725\\text{ cm}^{-1}$ ($\\text{C}=\\text{O}$) + cặp mũi $2720, 2820\\text{ cm}^{-1}$ ($\\text{C}-\\text{H}$ aldehyde) $\\Rightarrow \\text{C}_4\\text{H}_9\\text{CHO}$ có 4 đồng phân cấu tạo."
+  },
+  "tsaStream": {
+    "focus": "Trọng tâm TSA: Ghép phổ IR với công thức cấu tạo phù hợp dựa vào Bảng 10.2 SGK Kết nối tri thức.",
+    "tips": [
+      "Alcohol ($-\\text{OH}$): mũi tù, mạnh vùng $3500\\text{–}3200\\text{ cm}^{-1}$ và không có mũi $\\text{C}=\\text{O}$ vùng $1760\\text{–}1660\\text{ cm}^{-1}$.",
+      "Aldehyde ($-\\text{CHO}$): mũi $\\text{C}=\\text{O}$ ($1740\\text{–}1685\\text{ cm}^{-1}$) kèm cặp mũi $\\text{C}-\\text{H}$ ($2830\\text{–}2695\\text{ cm}^{-1}$)."
+    ],
+    "miniExample": "Gốc $-\\text{C}_4\\text{H}_9$ có 4 đồng phân cấu tạo tương ứng với 4 aldehyde $\\text{C}_5\\text{H}_{10}\\text{O}$ hoặc 4 alcohol $\\text{C}_4\\text{H}_9\\text{OH}$."
+  },
+  "practice": [
+    {
+      "id": "hh11-c9b-q1",
+      "question": "Hợp chất hữu cơ $X$ có thành phần phần trăm khối lượng: 60,00% C; 13,33% H; 26,67% O. Trên phổ MS của $X$, peak ion phân tử $[\\text{M}^+]$ có $m/z = 60$. Phổ IR của $X$ xuất hiện mũi hấp thụ mạnh, tù ở $3\\ 350\\text{ cm}^{-1}$ và hoàn toàn không có tín hiệu hấp thụ trong vùng $1\\ 760\\text{–}1\\ 660\\text{ cm}^{-1}$. Kết luận nào sau đây về $X$ là đúng?",
+      "options": [
+        "$X$ là carboxylic acid, có công thức phân tử $\\text{C}_2\\text{H}_4\\text{O}_2$.",
+        "$X$ là alcohol, có công thức phân tử $\\text{C}_3\\text{H}_8\\text{O}$.",
+        "$X$ là ether, có công thức phân tử $\\text{C}_3\\text{H}_8\\text{O}$.",
+        "$X$ là ketone, có công thức phân tử $\\text{C}_3\\text{H}_6\\text{O}$."
+      ],
+      "correctIndex": 1,
+      "explanation": "Tìm CTPT từ $M = 60$: $x = \\frac{60 \\times 60,00}{12 \\times 100} = 3$; $y = \\frac{60 \\times 13,33}{1 \\times 100} = 8$; $z = \\frac{60 \\times 26,67}{16 \\times 100} = 1 \\Rightarrow \\text{C}_3\\text{H}_8\\text{O}$.\nĐọc phổ IR: Tín hiệu tù ở $3\\ 350\\text{ cm}^{-1}$ thuộc vùng $3\\ 500\\text{–}3\\ 200\\text{ cm}^{-1}$ đặc trưng của nhóm $-\\text{OH}$ alcohol (loại ether vì ether không có liên kết $\\text{O}-\\text{H}$). Chọn B."
+    },
+    {
+      "id": "hh11-c9b-q2",
+      "question": "Hợp chất hữu cơ mạch hở $Y$ có phần trăm khối lượng các nguyên tố: 69,77% C; 11,63% H và 18,60% O. Trên phổ MS của $Y$, peak ion phân tử $[\\text{M}^+]$ ứng với $m/z = 86$. Trên phổ IR của $Y$, xuất hiện tín hiệu hấp thụ mạnh ở $1\\ 725\\text{ cm}^{-1}$, hai tín hiệu ở $2\\ 720\\text{ cm}^{-1}$ và $2\\ 820\\text{ cm}^{-1}$, đồng thời không có đỉnh hấp thụ tù ở vùng $3\\ 500\\text{–}3\\ 200\\text{ cm}^{-1}$. Số đồng phân cấu tạo phù hợp với toàn bộ các dữ kiện trên của $Y$ là:",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "correctIndex": 2,
+      "explanation": "Bước 1: Tìm CTPT từ $M = 86$: $x = \\frac{86 \\times 69,77}{12 \\times 100} \\approx 5$; $y = \\frac{86 \\times 11,63}{1 \\times 100} \\approx 10$; $z = \\frac{86 \\times 18,60}{16 \\times 100} \\approx 1 \\Rightarrow \\text{C}_5\\text{H}_{10}\\text{O}$.\nBước 2: Tín hiệu $1\\ 725\\text{ cm}^{-1}$ ($\\text{C}=\\text{O}$) kết hợp cặp mũi $2\\ 720$ và $2\\ 820\\text{ cm}^{-1}$ ($\\text{C}-\\text{H}$ aldehyde) $\\Rightarrow Y$ là aldehyde no, đơn chức, mạch hở dạng $\\text{C}_4\\text{H}_9-\\text{CHO}$.\nBước 3: Gốc $-\\text{C}_4\\text{H}_9$ có 4 đồng phân cấu tạo $\\Rightarrow$ có 4 aldehyde phù hợp (pentanal, 2-methylbutanal, 3-methylbutanal, 2,2-dimethylpropanal). Chọn C."
+    }
+  ]
+}

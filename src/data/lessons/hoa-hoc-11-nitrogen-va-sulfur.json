@@ -1,0 +1,118 @@
+{
+  "id": "hoa-hoc-11-nitrogen-va-sulfur",
+  "title": "Nitrogen và Sulfur",
+  "subject": "hoa_hoc",
+  "grade": "11",
+  "scope": "BOTH",
+  "examScope": "BOTH",
+  "estimatedMinutes": 18,
+  "tags": [
+    "Hóa học 11",
+    "Nitrogen",
+    "Sulfur",
+    "HSA",
+    "TSA",
+    "IUPAC"
+  ],
+  "essence3Min": "Để không bao giờ học thuộc vẹt hàng chục phương trình vô cơ chương này, hãy nhìn vào **độ bền liên kết** và **bậc thang số oxi hóa**:\n\nỞ họ **Nitrogen** ($\\overset{-3}{\\text{N}} \\rightarrow \\overset{0}{\\text{N}}_2 \\rightarrow \\overset{+2}{\\text{NO}} \\rightarrow \\overset{+4}{\\text{NO}}_2 \\rightarrow \\overset{+5}{\\text{HNO}}_3$): đơn chất $\\text{N}_2$ bị khóa chặt bởi liên kết ba siêu bền ($\\text{N}\\equiv\\text{N}$, năng lượng liên kết tới 945 kJ/mol) nên cực kỳ trơ ở nhiệt độ thường. Ammonia ($\\text{NH}_3$, số oxi hóa $-3$) có cặp electron tự do sẵn sàng đón $\\text{H}^+$ nên mang tính base yếu (**mùi khai, làm xanh quỳ ẩm**), đồng thời ở đáy số oxi hóa nên mang tính khử. Ngược lại, $\\text{HNO}_3$ ($+5$) ở đỉnh số oxi hóa nên mang tính oxi hóa cực mạnh.\n\nỞ họ **Sulfur** ($\\overset{-2}{\\text{H}}_2\\text{S} \\rightarrow \\overset{0}{\\text{S}} \\rightarrow \\overset{+4}{\\text{SO}}_2 \\rightarrow \\overset{+6}{\\text{H}}_2\\text{SO}_4$): $\\text{S}$ ($0$) và $\\text{SO}_2$ ($+4$) đều \"lưỡng tính oxi hóa – khử\" (làm mất màu nước $\\text{Br}_2$ khi thể hiện tính khử; tạo **kết tủa vàng $\\text{S}$** khi gặp $\\text{H}_2\\text{S}$). Còn $\\text{H}_2\\text{SO}_4$ đặc vừa oxi hóa mạnh (sinh **khí mùi hắc $\\text{SO}_2$** với $\\text{Cu}, \\text{C}, \\text{S}$), vừa **háo nước cực mạnh** (rút nước làm **đường saccharose hóa đen thành than rồi trào lên**).",
+  "coreFormulas": [
+    {
+      "label": "Tổng hợp ammonia (Haber–Bosch) và sản xuất HNO3 (Ostwald)",
+      "latex": "\\text{N}_2(g) + 3\\text{H}_2(g) \\xrightleftharpoons{400\\text{–}450\\ ^\\circ\\text{C},\\ 150\\text{–}200\\text{ bar},\\ \\text{Fe}} 2\\text{NH}_3(g), \\quad \\Delta_r H^\\circ_{298} = -91,8\\text{ kJ}",
+      "note": "Oxi hóa $\\text{NH}_3$ có xúc tác $\\text{Pt}$ ở $850\\text{–}900\\ ^\\circ\\text{C}$ tạo $\\text{NO} + \\text{H}_2\\text{O}$ (không có xúc tác tạo $\\text{N}_2 + \\text{H}_2\\text{O}$). Muối ammonium nhận biết bằng $\\text{OH}^-$ đun nóng giải phóng khí $\\text{NH}_3$ mùi khai làm xanh quỳ ẩm."
+    },
+    {
+      "label": "Sản xuất H2SO4 theo phương pháp tiếp xúc (3 giai đoạn)",
+      "latex": "4\\text{FeS}_2 + 11\\text{O}_2 \\xrightarrow{t^\\circ} 2\\text{Fe}_2\\text{O}_3 + 8\\text{SO}_2; \\quad 2\\text{SO}_2 + \\text{O}_2 \\xrightleftharpoons{450\\ ^\\circ\\text{C},\\ \\text{V}_2\\text{O}_5} 2\\text{SO}_3",
+      "note": "Giai đoạn 3 hấp thụ $\\text{SO}_3$ bằng $\\text{H}_2\\text{SO}_4$ 98% tạo oleum ($\\text{H}_2\\text{SO}_4 \\cdot n\\text{SO}_3$) rồi mới pha loãng vào nước. Nhận biết ion $\\text{SO}_4^{2-}$ bằng $\\text{BaCl}_2$ tạo kết tủa trắng $\\text{BaSO}_4$ không tan trong acid mạnh."
+    },
+    {
+      "label": "Tính háo nước và oxi hóa của H2SO4 đặc",
+      "latex": "\\text{C}_{12}\\text{H}_{22}\\text{O}_{11} \\xrightarrow{\\text{H}_2\\text{SO}_4\\text{ đặc}} 12\\text{C} + 11\\text{H}_2\\text{O}; \\quad \\text{C} + 2\\text{H}_2\\text{SO}_4\\text{ đặc} \\xrightarrow{t^\\circ} \\text{CO}_2\\uparrow + 2\\text{SO}_2\\uparrow + 2\\text{H}_2\\text{O}",
+      "note": "$\\text{Al}, \\text{Fe}, \\text{Cr}$ bị thụ động hóa trong $\\text{H}_2\\text{SO}_4$ đặc nguội và $\\text{HNO}_3$ đặc nguội. Pha loãng $\\text{H}_2\\text{SO}_4$ đặc: rót từ từ acid vào nước, vừa rót vừa khuấy."
+    },
+    {
+      "label": "Mưa acid (pH < 5,6) và tính hai mặt của SO2",
+      "latex": "\\text{SO}_2 + \\text{Br}_2 + 2\\text{H}_2\\text{O} \\rightarrow \\text{H}_2\\text{SO}_4 + 2\\text{HBr}; \\quad \\text{SO}_2 + 2\\text{H}_2\\text{S} \\rightarrow 3\\text{S}\\downarrow + 2\\text{H}_2\\text{O}",
+      "note": "Hiện tượng phú dưỡng xuất hiện khi nước dư dinh dưỡng (nitrogen đạt $300\\text{ }\\mu\\text{g/L}$ và phosphorus đạt $20\\text{ }\\mu\\text{g/L}$), làm rong tảo bùng phát gây thiếu oxygen."
+    }
+  ],
+  "hsaStream": {
+    "focus": "Trọng tâm HSA Q02: Bảo toàn nguyên tố 3 bước cho chuỗi sản xuất công nghiệp (quặng pyrite $\\rightarrow \\text{H}_2\\text{SO}_4$) và bài toán oleum.",
+    "tips": [
+      "Chuỗi sản xuất $\\text{H}_2\\text{SO}_4$: chỉ lấy hệ số nguyên tố $\\text{S}$ ($\\text{FeS}_2 \\rightarrow 2\\text{H}_2\\text{SO}_4$), nhân hiệu suất và chia nồng độ phần trăm (0,98) để ra khối lượng dung dịch acid.",
+      "Bài toán oleum ($\\text{H}_2\\text{SO}_4 \\cdot n\\text{SO}_3$): $n_{\\text{H}_2\\text{SO}_4\\text{ tổng}} = \\frac{1}{2}n_{\\text{NaOH}}$ và $\\frac{98 + 80n}{n + 1} = \\frac{m_{\\text{oleum}}}{n_{\\text{H}_2\\text{SO}_4\\text{ tổng}}}$."
+    ],
+    "miniExample": "3,38 g oleum tạo 0,04 mol $\\text{H}_2\\text{SO}_4 \\Rightarrow \\frac{98+80n}{n+1} = 84,5 \\Rightarrow n = 3 \\Rightarrow \\text{H}_2\\text{SO}_4 \\cdot 3\\text{SO}_3$."
+  },
+  "tsaStream": {
+    "focus": "Trọng tâm TSA: Đọc đồ thị hiệu suất tổng hợp $\\text{NH}_3$ theo nhiệt độ, áp suất và tư duy tối ưu hóa công nghiệp, an toàn pha loãng acid.",
+    "tips": [
+      "Áp suất càng cao (200–300 bar) hiệu suất càng lớn; khi nhiệt độ tăng thì hiệu suất giảm (phản ứng tỏa nhiệt).",
+      "Không hạ nhiệt độ quá thấp (như 100 °C) vì tốc độ phản ứng quá chậm, không hiệu quả kinh tế $\\Rightarrow$ chọn 400–450 °C kết hợp hóa lỏng tách $\\text{NH}_3$ và tuần hoàn khí dư."
+    ],
+    "miniExample": "Thí nghiệm nhỏ $\\text{H}_2\\text{SO}_4$ đặc vào đường saccharose giải phóng đồng thời cả $\\text{CO}_2$ và $\\text{SO}_2$ đẩy cột than xốp trào lên."
+  },
+  "practice": [
+    {
+      "id": "hh11-c8-q1",
+      "question": "Dãy các kim loại nào sau đây đều bị thụ động hóa trong cả dung dịch $\\text{H}_2\\text{SO}_4$ đặc, nguội và $\\text{HNO}_3$ đặc, nguội?",
+      "options": [
+        "$\\text{Mg}, \\text{Cu}, \\text{Ag}$.",
+        "$\\text{Al}, \\text{Fe}, \\text{Cr}$.",
+        "$\\text{Fe}, \\text{Cu}, \\text{Zn}$.",
+        "$\\text{Al}, \\text{Mg}, \\text{Fe}$."
+      ],
+      "correctIndex": 1,
+      "explanation": "Ba kim loại $\\text{Al}, \\text{Fe}, \\text{Cr}$ tạo lớp màng oxide bền bảo vệ bề mặt nên bị thụ động hóa trong $\\text{H}_2\\text{SO}_4$ đặc nguội và $\\text{HNO}_3$ đặc nguội. Chọn B."
+    },
+    {
+      "id": "hh11-c8-q2",
+      "question": "Để pha loãng dung dịch $\\text{H}_2\\text{SO}_4$ đặc trong phòng thí nghiệm một cách an toàn, thao tác đúng bắt buộc phải thực hiện là:",
+      "options": [
+        "Rót nhanh nước vào bình đựng $\\text{H}_2\\text{SO}_4$ đặc và không khuấy.",
+        "Rót từ từ nước vào $\\text{H}_2\\text{SO}_4$ đặc, vừa rót vừa khuấy đều.",
+        "Rót từ từ $\\text{H}_2\\text{SO}_4$ đặc vào nước, vừa rót vừa khuấy đều.",
+        "Đun sôi nước trước khi rót $\\text{H}_2\\text{SO}_4$ đặc vào."
+      ],
+      "correctIndex": 2,
+      "explanation": "$\\text{H}_2\\text{SO}_4$ đặc nặng hơn nước và khi hòa tan tỏa lượng nhiệt rất lớn; phải rót từ từ acid đặc vào nước kèm khuấy đều để phân tán nhiệt, tránh nước sôi đột ngột bắn acid ra ngoài. Chọn C."
+    },
+    {
+      "id": "hh11-c8-q3",
+      "question": "Trong một bình kín có xúc tác $\\text{Fe}$, nạp hỗn hợp ban đầu gồm 1 mol khí $\\text{N}_2$ và 3 mol khí $\\text{H}_2$ để tổng hợp ammonia: $\\text{N}_2(g) + 3\\text{H}_2(g) \\rightleftharpoons 2\\text{NH}_3(g)$. Khi hiệu suất phản ứng đạt 40%, phần trăm thể tích của khí $\\text{NH}_3$ trong hỗn hợp khí sau phản ứng là:",
+      "options": [
+        "20%",
+        "25%",
+        "40%",
+        "33,3%"
+      ],
+      "correctIndex": 1,
+      "explanation": "Tỉ lệ ban đầu $\\text{N}_2 : \\text{H}_2 = 1 : 3$ đúng hệ số phương trình: $n_{\\text{N}_2\\text{ pư}} = 1 \\times 0,40 = 0,4\\text{ mol} \\Rightarrow n_{\\text{H}_2\\text{ pư}} = 1,2\\text{ mol}$; $n_{\\text{NH}_3} = 0,8\\text{ mol}$.\nSố mol khí sau phản ứng gồm $0,6\\text{ mol }\\text{N}_2$ dư, $1,8\\text{ mol }\\text{H}_2$ dư và $0,8\\text{ mol }\\text{NH}_3 \\Rightarrow n_{\\text{tổng sau}} = 3,2\\text{ mol}$.\nSuy ra $\\%V(\\text{NH}_3) = \\frac{0,8}{3,2} \\times 100\\% = 25\\%$. Chọn B."
+    },
+    {
+      "id": "hh11-c8-q4",
+      "question": "Dựa vào các quy trình công nghiệp sản xuất $\\text{NH}_3$, $\\text{H}_2\\text{SO}_4$ và các vấn đề môi trường liên quan đến hợp chất Nitrogen – Sulfur, xét các phát biểu sau:\n(a) Trong quy trình Haber–Bosch, việc duy trì nhiệt độ khoảng 400–450 °C (không hạ quá thấp dù phản ứng tỏa nhiệt) nhằm đảm bảo tốc độ phản ứng đủ nhanh; sau đó hóa lỏng $\\text{NH}_3$ để tách sản phẩm và dẫn khí $\\text{N}_2, \\text{H}_2$ chưa phản ứng quay lại lò.\n(b) Trong công đoạn cuối sản xuất $\\text{H}_2\\text{SO}_4$, người ta dùng $\\text{H}_2\\text{SO}_4$ đặc (98%) hấp thụ khí $\\text{SO}_3$ tạo oleum trước khi pha loãng bằng nước.\n(c) Khi nhỏ $\\text{H}_2\\text{SO}_4$ đặc vào cốc đựng đường saccharose ($\\text{C}_{12}\\text{H}_{22}\\text{O}_{11}$), đường hóa đen rồi trào lên khỏi miệng cốc do giải phóng duy nhất khí $\\text{CO}_2$.\n(d) Hiện tượng phú dưỡng ở ao, hồ xảy ra khi hàm lượng các hợp chất chứa nitrogen (đạt khoảng 300 µg/L) và phosphorus (đạt khoảng 20 µg/L) dư thừa, làm rong tảo phát triển bùng phát gây thiếu oxygen hòa tan cho tôm cá.\nSố phát biểu ĐÚNG là:",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "correctIndex": 2,
+      "explanation": "Phân tích từng phát biểu:\n- (a) Đúng: dung hòa tốc độ và cân bằng, kết hợp tách sản phẩm và tuần hoàn nguyên liệu.\n- (b) Đúng: đây là giai đoạn 3 chuẩn của phương pháp tiếp xúc.\n- (c) Sai: ngoài $\\text{CO}_2$, khí thoát ra đẩy cột than xốp còn có khí $\\text{SO}_2$ mùi hắc theo phản ứng $\\text{C} + 2\\text{H}_2\\text{SO}_4\\text{ đặc} \\rightarrow \\text{CO}_2 + 2\\text{SO}_2 + 2\\text{H}_2\\text{O}$.\n- (d) Đúng: khớp chính xác ngưỡng số liệu và cơ chế phú dưỡng trong SGK Hóa 11 KNTT.\nVậy có 3 phát biểu đúng (a, b, d). Chọn C."
+    },
+    {
+      "id": "hh11-c8-q5",
+      "question": "Từ 1,5 tấn quặng pyrite sắt chứa 80% $\\text{FeS}_2$ (phần còn lại là tạp chất trơ không chứa sulfur), người ta sản xuất dung dịch $\\text{H}_2\\text{SO}_4$ 98% theo phương pháp tiếp xúc với hiệu suất toàn quá trình đạt 80%. Khối lượng dung dịch $\\text{H}_2\\text{SO}_4$ 98% thu được là:",
+      "options": [
+        "1,6 tấn",
+        "2,0 tấn",
+        "1,568 tấn",
+        "3,2 tấn"
+      ],
+      "correctIndex": 0,
+      "explanation": "Bước 1: $m_{\\text{FeS}_2} = 1,5 \\times 0,80 = 1,2\\text{ tấn} = 1200\\text{ kg} \\Rightarrow n_{\\text{FeS}_2} = \\frac{1200}{120} = 10\\text{ kmol}$.\nBước 2: Bảo toàn nguyên tố $\\text{S}$ kèm hiệu suất 80% theo sơ đồ $\\text{FeS}_2 \\rightarrow 2\\text{H}_2\\text{SO}_4$: $n_{\\text{H}_2\\text{SO}_4} = 2 \\times 10 \\times 0,80 = 16\\text{ kmol} \\Rightarrow m_{\\text{H}_2\\text{SO}_4\\text{ nguyên chất}} = 16 \\times 98 = 1568\\text{ kg} = 1,568\\text{ tấn}$.\nBước 3: Khối lượng dung dịch 98%: $m_{\\text{dd}} = \\frac{1,568}{0,98} = 1,6\\text{ tấn}$. Chọn A."
+    }
+  ]
+}

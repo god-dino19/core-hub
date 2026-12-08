@@ -1,0 +1,53 @@
+{
+  "id": "khtn-tsa-05-gia-thuyet-xung-dot",
+  "title": "Mô-đun 5: Giả thuyết & Quan điểm khoa học xung đột (Chủ đề 3 & 7 TSA)",
+  "subject": "khtn_tsa",
+  "grade": "12",
+  "scope": "TSA_ONLY",
+  "examScope": "TSA_ONLY",
+  "visualModelId": null,
+  "estimatedMinutes": 18,
+  "tags": ["KHTN TSA", "Giả thuyết xung đột", "Phản biện khoa học"],
+  "essence3Min": "Mô-đun 5 ánh xạ **Chủ đề 3 (Phân tích bài đọc)** và **Chủ đề 7 (Nguyên lý và luận điểm khoa học)** trong Cẩm nang TSA — chuyên trị dạng bài 2–3 nhà khoa học tranh luận về cùng một hiện tượng:\n\n- **Bước 1 — Cô lập \"Hạt nhân xung đột\" trong 1 dòng:** Bỏ qua các hiện tượng nền mà hai bên cùng thừa nhận; chỉ gạch chân cơ chế nguyên nhân mà Giả thuyết 1 khẳng định còn Giả thuyết 2 phủ định (hoặc đặt trọng tâm khác).\n- **Bước 2 — Chuyển hóa thành dự đoán thực nghiệm:** Đặt câu hỏi: *\"Nếu Giả thuyết 1 đúng thì khi can thiệp yếu tố X, kết quả bắt buộc diễn biến ra sao?\"*.\n- **Bước 3 — Phân loại bằng chứng mới theo 3 trạng thái:**\n  1. Khớp G1, mâu thuẫn G2 $\\to$ **Ủng hộ G1, bác bỏ G2**.\n  2. Khớp cả hai (hoặc thuộc điểm đồng thuận nền) $\\to$ **Không phân định được**.\n  3. Mâu thuẫn cả hai $\\to$ **Bác bỏ đồng thời cả hai**.",
+  "coreFormulas": [
+    {
+      "label": "Ma trận phân định 2 giả thuyết (G1 vs G2)",
+      "latex": "\\text{Điểm đồng thuận} \\xrightarrow{\\text{Loại trừ}} \\text{Hạt nhân xung đột} \\xrightarrow{\\text{Thí nghiệm can thiệp } X} \\text{Ủng hộ / Bác bỏ}",
+      "note": "Tuyệt đối không chọn bằng chứng thuộc điểm đồng thuận chung để phân thắng bại."
+    }
+  ],
+  "tsaStream": {
+    "focus": "2 Bài tập minh họa chuẩn TSA kèm lời giải từng bước (Ánh xạ Chủ đề 3 & 7):",
+    "tips": [
+      "**Bài tập minh họa 5.1 (Tẩy trắng san hô):**\n  - *Nhà khoa học 1 (Stress oxy hóa nội sinh):* Nhiệt độ và ánh sáng cao làm rối loạn quang hợp tảo cộng sinh, sinh ồ ạt $\\text{H}_2\\text{O}_2$ thấm sang mô san hô, buộc san hô đẩy tảo ra để tự vệ (không cần vi khuẩn).\n  - *Nhà khoa học 2 (Nhiễm khuẩn theo nhiệt độ):* Nước ấm làm yếu miễn dịch và kích hoạt vi khuẩn *Vibrio* tiết độc tố tiêu hủy tảo.\n  - *Đánh giá thí nghiệm:* (A) Diệt sạch *Vibrio* bằng kháng sinh rồi tăng nhiệt $26 \\to 32\\ ^\\circ\\text{C}$ $\\Rightarrow$ san hô vẫn tẩy trắng mạnh kèm $\\text{H}_2\\text{O}_2$ tăng vọt. (B) Giữ $31\\ ^\\circ\\text{C}$ và rửa trôi $\\text{H}_2\\text{O}_2$ $\\Rightarrow$ tẩy trắng giảm rõ rệt.\n  - *Kết luận:* Cả A và B đều **ủng hộ Nhà khoa học 1** (A bác bỏ điều kiện cần của NKH 2; B chứng minh trực tiếp vai trò $\\text{H}_2\\text{O}_2$). Lưu ý: \"nước ấm gắn với tẩy trắng\" là điểm đồng thuận chung, không phân định được.",
+      "**Bài tập minh họa 5.2 (Pin tandem 2T vs. 4T ở vùng nhiều mây):**\n  - *Kỹ sư A:* Chọn 2T vì ít lớp điện cực $\\to$ tổn hao quang học thấp.\n  - *Kỹ sư B:* Chọn 4T vì hai lớp độc lập $\\to$ tránh mất khớp dòng khi mây biến động phổ sáng.\n  - *Dữ liệu thực địa 12 tháng tại vùng nhiều mây:* Sản lượng năm của 4T cao hơn 2T tới $7\\%$, dù hiệu suất phòng lab (phổ chuẩn AM1.5G) ngang nhau $\\Rightarrow$ **Ủng hộ Kỹ sư B, làm suy yếu đề xuất của Kỹ sư A** trong bối cảnh khí hậu nhiều mây."
+    ],
+    "miniExample": "Khi thấy đáp án nhắc lại hiện tượng mà cả hai nhà khoa học đều đồng ý (ví dụ: \"Nhiệt độ nước biển tăng gây tẩy trắng san hô\"), hãy loại ngay nếu câu hỏi yêu cầu tìm bằng chứng phân biệt hai giả thuyết."
+  },
+  "practice": [
+    {
+      "id": "khtn5-q1",
+      "question": "Trong tranh luận về tẩy trắng san hô (NKH 1: $\\text{H}_2\\text{O}_2$ nội sinh; NKH 2: vi khuẩn *Vibrio*), kết quả nào sau đây **KHÔNG** giúp phân định giả thuyết nào đúng hơn?",
+      "options": [
+        "Diệt sạch *Vibrio* bằng kháng sinh trong bể vô trùng nhưng san hô vẫn tẩy trắng khi tăng nhiệt.",
+        "Tạo dòng chảy rửa trôi $\\text{H}_2\\text{O}_2$ ở $31\\ ^\\circ\\text{C}$ làm giảm rõ rệt mức độ tẩy trắng.",
+        "Quan sát ngoài tự nhiên thấy các đợt tẩy trắng thường xảy ra vào mùa hè khi nước biển ấm lên.",
+        "Tiêm bổ sung $\\text{H}_2\\text{O}_2$ ở nhiệt độ bình thường $26\\ ^\\circ\\text{C}$ vẫn gây tẩy trắng không cần *Vibrio*."
+      ],
+      "correctIndex": 2,
+      "explanation": "Cả hai nhà khoa học đều thừa nhận nước biển ấm lên gắn với hiện tượng tẩy trắng (điểm đồng thuận nền), nên dữ kiện C không phân định được."
+    },
+    {
+      "id": "khtn5-q2",
+      "question": "Trong tranh luận pin tandem 2T vs 4T, kết quả đo thực địa 12 tháng ở vùng nhiều mây cho sản lượng 4T cao hơn 2T tới $7\\%$ (dù hiệu suất lab ngang nhau) chứng tỏ:",
+      "options": [
+        "Ủng hộ Kỹ sư B: hoạt động điện học độc lập của 4T tránh sụt giảm sản lượng do mất khớp dòng dưới trời nhiều mây.",
+        "Ủng hộ Kỹ sư A: tổn hao quang học ký sinh của 4T hoàn toàn bằng 0.",
+        "Bác bỏ cả hai giả thuyết vì pin tandem không hoạt động được ngoài trời.",
+        "Chứng minh phổ chuẩn AM1.5G trong phòng thí nghiệm luôn sai lệch 7%."
+      ],
+      "correctIndex": 0,
+      "explanation": "Khớp dự đoán của Kỹ sư B: khi phổ ánh sáng biến thiên dưới trời nhiều mây, ràng buộc khớp dòng làm 2T hụt sản lượng so với 4T."
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "id": "hoa-hoc-10-cau-tao-nguyen-tu-va-bang-tuan-hoan",
+  "title": "Cấu tạo nguyên tử và Bảng tuần hoàn các nguyên tố hóa học",
+  "subject": "hoa_hoc",
+  "grade": "10",
+  "scope": "BOTH",
+  "examScope": "BOTH",
+  "estimatedMinutes": 15,
+  "tags": [
+    "Hóa học 10",
+    "HSA",
+    "TSA",
+    "IUPAC",
+    "Cấu tạo nguyên tử",
+    "Bảng tuần hoàn"
+  ],
+  "essence3Min": "Hãy hình dung nguyên tử giống như một \"củ hành tây\" siêu nhỏ: ở tâm là hạt nhân mang điện tích dương (gồm proton mang điện $+1$ và neutron không mang điện), bao quanh là các lớp vỏ chứa electron mang điện $-1$ chuyển động cực nhanh. Mọi phản ứng hóa học thực ra chỉ là chuyện \"giao dịch\" của các electron ở lớp vỏ ngoài cùng (hoặc phân lớp sát ngoài cùng — gọi là electron hóa trị), giống như việc mua bán chỉ diễn ra ở cổng nhà chứ không ai đục vào lõi bê tông bên trong.\n\nVì sao kim loại (như $\\text{Na}, \\text{Mg}, \\text{Al}$) dễ nhường electron, còn phi kim (như $\\text{O}, \\text{F}, \\text{Cl}$) lại hút mạnh electron? Bản chất nằm ở cuộc kéo co giữa **lực hút hạt nhân** ($Z$) và **số lớp vỏ electron**:\n- **Trong cùng chu kì (trái $\\rightarrow$ phải):** Số lớp vỏ giữ nguyên nhưng điện tích hạt nhân $Z$ tăng, kéo mây electron co lại $\\Rightarrow$ bán kính giảm, độ âm điện tăng, tính phi kim tăng.\n- **Trong cùng nhóm A (trên $\\rightarrow$ dưới):** Số lớp vỏ tăng nhanh khiến electron ngoài cùng ở xa hạt nhân, bị giữ lỏng lẻo $\\Rightarrow$ bán kính tăng, dễ bứt electron (tính kim loại tăng).\n\n**Dấu hiệu nhận biết thực tế:** Khi cho kim loại nhóm IA (như $\\text{Na}, \\text{K}$) vào nước, chúng phản ứng mãnh liệt, **chạy trên mặt nước, sủi bọt khí $\\text{H}_2$ không màu** và làm **dung dịch phenolphthalein chuyển màu hồng** (tạo base kiềm mạnh); mức độ mãnh liệt tăng dần từ $\\text{Li} < \\text{Na} < \\text{K}$ đúng theo quy luật bán kính tăng dần. Dọc chu kì 3, hydroxide chuyển dần từ **kiềm mạnh tan tốt ($\\text{NaOH}$)** sang **kết tủa trắng không tan ($\\text{Mg(OH)}_2$)**, **kết tủa keo trắng lưỡng tính ($\\text{Al(OH)}_3$ tan được trong cả acid và kiềm)** và các **acid mạnh dần đến $\\text{HClO}_4$**.",
+  "coreFormulas": [
+    {
+      "label": "Hệ phương trình tổng hạt cơ bản",
+      "latex": "2Z + N = S \\quad ; \\quad 2Z - N = D \\implies 4Z = S + D",
+      "note": "Trong nguyên tử trung hòa: $p = e = Z$. $S$ là tổng số hạt, $D$ là hiệu số hạt mang điện và không mang điện. Giải $4Z = S + D$ trong 5 giây để tìm nguyên tố."
+    },
+    {
+      "label": "Ngoại lệ cấu hình electron Cr và Cu",
+      "latex": "\\text{Cr}\\ (Z=24): [\\text{Ar}]3d^5 4s^1 \\quad ; \\quad \\text{Cu}\\ (Z=29): [\\text{Ar}]3d^{10} 4s^1",
+      "note": "1 electron từ phân lớp $4s$ nhảy sang $3d$ để đạt trạng thái bán bão hòa ($3d^5$, có **6 electron độc thân**) hoặc bão hòa ($3d^{10}$, có **1 electron độc thân**) bền vững. Tránh bẫy viết $3d^4 4s^2$ hay $3d^9 4s^2$."
+    },
+    {
+      "label": "Công thức oxide cao nhất & hợp chất khí với H",
+      "latex": "\\text{Oxide cao nhất: } R_2\\text{O}_n \\quad ; \\quad \\text{Hydride (nhóm IVA–VIIA): } R\\text{H}_{8-n}",
+      "note": "Với nguyên tố nhóm $n\\text{A}$, hóa trị cao nhất với oxygen là $n$ (trừ fluorine $\\text{F}$ và chu kì 1). Tổng hóa trị cao nhất với $\\text{O}$ và với $\\text{H}$ luôn bằng $8$."
+    },
+    {
+      "label": "Dãy so sánh tính acid – base của hydroxide Chu kì 3",
+      "latex": "\\text{NaOH} > \\text{Mg(OH)}_2 > \\text{Al(OH)}_3 \\quad ; \\quad \\text{H}_2\\text{SiO}_3 < \\text{H}_3\\text{PO}_4 < \\text{H}_2\\text{SO}_4 < \\text{HClO}_4",
+      "note": "Theo chiều $Z$ tăng trong chu kì 3: tính base giảm dần, tính acid tăng dần. Lưu ý $\\text{Al}_2\\text{O}_3$ và $\\text{Al(OH)}_3$ có tính **lưỡng tính**."
+    }
+  ],
+  "hsaStream": {
+    "focus": "Trọng tâm HSA Q02: Giải nhanh bài toán tổng hạt cơ bản trong 3 bước, đếm số electron độc thân (bẫy Cr, Cu, nguyên tố nhóm B), tính nguyên tử khối trung bình từ đồng vị và tìm nguyên tố R qua phần trăm khối lượng oxide cao nhất kết hợp phản ứng trung hòa.",
+    "tips": [
+      "Cộng vế với vế $2Z + N = S$ và $2Z - N = D$ để ra ngay $4Z = S + D$, không mất thời gian thế ẩn.",
+      "Phân biệt kỹ 'electron lớp ngoài cùng' (chỉ tính lớp $n$ lớn nhất) và 'electron hóa trị' (với nguyên tố nhóm B phải tính cả phân lớp $d$ chưa bão hòa).",
+      "Với bài oxide cao nhất $R_2\\text{O}_n$: lập thẳng tỉ lệ $\\%\\text{O} = \\frac{16n}{2R + 16n}$ (hoặc $\\frac{16(n/2)}{R + 16(n/2)}$ khi $n$ chẵn)."
+    ],
+    "miniExample": "Nguyên tử X có tổng số hạt là 52, hạt mang điện nhiều hơn không mang điện là 16. Ta có $4Z = 52 + 16 = 68 \\Rightarrow Z = 17$ (Chlorine, $[\\text{Ne}]3s^2 3p^5$): Chu kì 3, nhóm VIIA, chỉ có 1 electron độc thân ở $3p^5$."
+  },
+  "tsaStream": {
+    "focus": "Trọng tâm TSA: Phân tích bảng số liệu bán kính nguyên tử, năng lượng ion hóa thứ nhất ($I_1$), độ âm điện Pauling hoặc đọc phổ khối lượng (MS) của đồng vị để đánh giá chuỗi mệnh đề Đúng/Sai.",
+    "tips": [
+      "Luôn đối chiếu trực tiếp xu hướng trên bảng số liệu đề bài cung cấp trước khi kết luận.",
+      "Cảnh giác các từ tuyệt đối hóa như 'tất cả', 'luôn luôn' (ví dụ: Fluorine thuộc nhóm VIIA nhưng không có hóa trị VII với oxygen).",
+      "Khi đếm electron độc thân của phân lớp $p$ hay $d$, vẽ nháp nhanh 3 ô lượng tử ($p$) hoặc 5 ô ($d$) theo quy tắc Hund."
+    ],
+    "miniExample": "Cho dãy độ âm điện Chu kì 3: $\\text{Na}(0,93), \\text{Mg}(1,31), \\text{Al}(1,61), \\text{Si}(1,90), \\text{P}(2,19), \\text{S}(2,58), \\text{Cl}(3,16)$. Độ âm điện tăng đều từ trái sang phải $\\Rightarrow$ bán kính giảm, tính phi kim tăng, $\\text{HClO}_4$ là acid mạnh nhất dãy."
+  },
+  "practice": [
+    {
+      "id": "hh10-c1-q1",
+      "question": "Ở trạng thái cơ bản, cấu hình electron của nguyên tử chromium ($\\text{Cr}$, $Z = 24$) là:",
+      "options": [
+        "$[\\text{Ar}]3d^4 4s^2$",
+        "$[\\text{Ar}]3d^5 4s^1$",
+        "$[\\text{Ar}]3d^6$",
+        "$[\\text{Ar}]4s^2 3d^4$"
+      ],
+      "correctIndex": 1,
+      "explanation": "Bước 1: Theo thứ tự mức năng lượng dự kiến, cấu hình là $1s^2 2s^2 2p^6 3s^2 3p^6 4s^2 3d^4$.\nBước 2: Do phân lớp $3d^5$ bán bão hòa có năng lượng thấp và bền vững hơn, 1 electron từ $4s$ chuyển sang $3d$.\nBước 3: Sắp xếp lại theo thứ tự lớp thu được $[\\text{Ar}]3d^5 4s^1$ (có 6 electron độc thân). Chốt từ khóa: Cr ngoại lệ $3d^5 4s^1$."
+    },
+    {
+      "id": "hh10-c1-q2",
+      "question": "Dãy nào sau đây sắp xếp đúng theo chiều tăng dần tính acid của các hydroxide ứng với hóa trị cao nhất ở chu kì 3?",
+      "options": [
+        "$\\text{HClO}_4 < \\text{H}_2\\text{SO}_4 < \\text{H}_3\\text{PO}_4 < \\text{H}_2\\text{SiO}_3$",
+        "$\\text{H}_2\\text{SiO}_3 < \\text{H}_2\\text{SO}_4 < \\text{H}_3\\text{PO}_4 < \\text{HClO}_4$",
+        "$\\text{H}_2\\text{SiO}_3 < \\text{H}_3\\text{PO}_4 < \\text{H}_2\\text{SO}_4 < \\text{HClO}_4$",
+        "$\\text{H}_3\\text{PO}_4 < \\text{H}_2\\text{SiO}_3 < \\text{H}_2\\text{SO}_4 < \\text{HClO}_4$"
+      ],
+      "correctIndex": 2,
+      "explanation": "Bước 1: Xác định thứ tự điện tích hạt nhân trong chu kì 3: $Z_{\\text{Si}} = 14 < Z_{\\text{P}} = 15 < Z_{\\text{S}} = 16 < Z_{\\text{Cl}} = 17$.\nBước 2: Trong cùng chu kì, khi $Z$ tăng thì tính phi kim tăng dần, kéo theo tính acid của các hydroxide tương ứng tăng dần: $\\text{H}_2\\text{SiO}_3 < \\text{H}_3\\text{PO}_4 < \\text{H}_2\\text{SO}_4 < \\text{HClO}_4$. Chốt từ khóa: cùng chu kì, $Z$ tăng $\\rightarrow$ tính acid tăng."
+    },
+    {
+      "id": "hh10-c1-q3",
+      "question": "Nguyên tử của nguyên tố $X$ có tổng số hạt cơ bản (proton, neutron, electron) là 52, trong đó số hạt mang điện nhiều hơn số hạt không mang điện là 16. Vị trí của $X$ trong Bảng tuần hoàn là:",
+      "options": [
+        "Chu kì 3, nhóm VA",
+        "Chu kì 3, nhóm VIA",
+        "Chu kì 3, nhóm VIIA",
+        "Chu kì 4, nhóm IA"
+      ],
+      "correctIndex": 2,
+      "explanation": "Bước 1: Lập hệ phương trình hạt cơ bản: $2Z + N = 52$ và $2Z - N = 16$.\nBước 2: Cộng hai vế thu được $4Z = 68 \\Rightarrow Z = 17$ ($\\text{Cl}$), $N = 18$.\nBước 3: Viết cấu hình electron $1s^2 2s^2 2p^6 3s^2 3p^5$. Nguyên tử có 3 lớp electron (chu kì 3) và 7 electron hóa trị ở phân lớp $s, p$ (nhóm VIIA). Chốt từ khóa: $4Z = S + D$."
+    },
+    {
+      "id": "hh10-c1-q4",
+      "question": "Dựa vào bảng độ âm điện Pauling của các nguyên tố Chu kì 3 ($\\text{Na}: 0,93$; $\\text{Mg}: 1,31$; $\\text{Al}: 1,61$; $\\text{Si}: 1,90$; $\\text{P}: 2,19$; $\\text{S}: 2,58$; $\\text{Cl}: 3,16$) và cấu tạo nguyên tử, xét 4 phát biểu sau:\n(a) Bán kính nguyên tử giảm dần từ $\\text{Na}$ đến $\\text{Cl}$ vì số lớp electron giữ nguyên trong khi điện tích hạt nhân tăng dần.\n(b) Ở trạng thái cơ bản, nguyên tử $\\text{Cl}$ ($Z = 17$) có 5 electron độc thân.\n(c) Trong các hydroxide cao nhất của Chu kì 3, $\\text{HClO}_4$ có tính acid mạnh nhất và $\\text{NaOH}$ có tính base mạnh nhất.\n(d) Tính phi kim giảm dần theo thứ tự $\\text{Cl} > \\text{S} > \\text{P} > \\text{Si}$.\nTổ hợp đánh giá Đúng/Sai lần lượt cho (a), (b), (c), (d) là:",
+      "options": [
+        "Đúng – Sai – Đúng – Đúng",
+        "Đúng – Đúng – Đúng – Sai",
+        "Sai – Sai – Đúng – Đúng",
+        "Đúng – Sai – Sai – Đúng"
+      ],
+      "correctIndex": 0,
+      "explanation": "Bước 1: Ý (a) Đúng vì các nguyên tố Chu kì 3 đều có 3 lớp electron, lực hút hạt nhân tăng kéo vỏ electron co lại.\nBước 2: Ý (b) Sai vì phân lớp ngoài cùng $3p^5$ phân bố vào 3 orbital $p$ gồm 2 cặp ghép đôi và chỉ có 1 electron độc thân (không phải 5).\nBước 3: Ý (c) Đúng vì $\\text{Na}$ là kim loại mạnh nhất và $\\text{Cl}$ là phi kim mạnh nhất chu kì 3.\nBước 4: Ý (d) Đúng vì độ âm điện giảm từ $\\text{Cl}$ (3,16) về $\\text{Si}$ (1,90) tương ứng tính phi kim giảm dần. Chốt từ khóa: $3p^5$ có 1e độc thân."
+    },
+    {
+      "id": "hh10-c1-q5",
+      "question": "Nguyên tố $R$ thuộc nhóm VIA trong Bảng tuần hoàn. Trong oxide ứng với hóa trị cao nhất của $R$, nguyên tố oxygen chiếm 60% về khối lượng. Hòa tan hoàn toàn 8,0 gam oxide cao nhất này vào nước dư thu được dung dịch acid $Y$. Để trung hòa hoàn toàn dung dịch $Y$ cần dùng vừa đủ bao nhiêu mL dung dịch $\\text{NaOH}$ 1 M?",
+      "options": [
+        "100 mL",
+        "150 mL",
+        "200 mL",
+        "250 mL"
+      ],
+      "correctIndex": 2,
+      "explanation": "Bước 1: Vì $R$ thuộc nhóm VIA nên hóa trị cao nhất với oxygen là VI, công thức oxide cao nhất là $R\\text{O}_3$. Ta có $\\frac{3 \\times 16}{R + 48} = 0,60 \\Rightarrow R + 48 = 80 \\Rightarrow R = 32$ (Sulfur, $\\text{S}$).\nBước 2: Oxide là $\\text{SO}_3$ ($M = 80\\text{ g/mol}$), suy ra $n_{\\text{SO}_3} = \\frac{8,0}{80} = 0,1\\text{ mol}$. Phản ứng $\\text{SO}_3 + \\text{H}_2\\text{O} \\rightarrow \\text{H}_2\\text{SO}_4$ cho $n_{\\text{H}_2\\text{SO}_4} = 0,1\\text{ mol}$.\nBước 3: Trung hòa $\\text{H}_2\\text{SO}_4 + 2\\text{NaOH} \\rightarrow \\text{Na}_2\\text{SO}_4 + 2\\text{H}_2\\text{O} \\Rightarrow n_{\\text{NaOH}} = 2 \\times 0,1 = 0,2\\text{ mol} \\Rightarrow V_{\\text{NaOH}} = \\frac{0,2}{1} = 0,2\\text{ L} = 200\\text{ mL}$. Chốt từ khóa: $R\\text{O}_3 \\rightarrow \\text{H}_2\\text{SO}_4$ (2 nấc)."
+    }
+  ],
+  "visualModelId": "chem-periodic-trends"
+}

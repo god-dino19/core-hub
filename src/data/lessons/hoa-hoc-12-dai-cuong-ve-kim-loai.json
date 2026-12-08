@@ -1,0 +1,114 @@
+{
+  "id": "hoa-hoc-12-dai-cuong-ve-kim-loai",
+  "title": "Đại cương về kim loại, hợp kim và ăn mòn kim loại",
+  "subject": "hoa_hoc",
+  "grade": "12",
+  "scope": "BOTH",
+  "examScope": "BOTH",
+  "estimatedMinutes": 18,
+  "tags": [
+    "Hóa học 12",
+    "HSA",
+    "TSA",
+    "IUPAC",
+    "Kim loại",
+    "Ăn mòn điện hóa"
+  ],
+  "essence3Min": "Tinh thể kim loại gồm các ion dương $\\text{M}^{n+}$ nằm tại nút mạng bao quanh bởi \"biển\" electron hóa trị tự do. Chính biển electron tự do này giải thích trọn vẹn 4 tính chất vật lí chung: **tính dẻo** (các lớp ion trượt lên nhau không gãy vỡ), **tính dẫn điện**, **tính dẫn nhiệt** và **ánh kim** (phản xạ mạnh ánh sáng nhìn thấy). Về hóa học, do có $1-3$ electron lớp ngoài cùng và bán kính lớn nên tính chất đặc trưng duy nhất của mọi kim loại là **tính khử** ($\\text{M} \\rightarrow \\text{M}^{n+} + n\\text{e}$).\n\nNguyên tắc tách kim loại là khử ion kim loại thành nguyên tử ($\\text{M}^{n+} + n\\text{e} \\rightarrow \\text{M}$): kim loại mạnh ($\\text{K}, \\text{Na}, \\text{Ca}, \\text{Mg}, \\text{Al}$) dùng **điện phân nóng chảy**; kim loại trung bình và yếu dùng **nhiệt luyện** (khử bằng $\\text{C}, \\text{CO}, \\text{H}_2$) hoặc **thủy luyện**.\n\nTrọng tâm thực tiễn nhất là **ăn mòn điện hóa**: khi hai điện cực khác bản chất tiếp xúc nhau và cùng nhúng trong chất điện li (không khí ẩm, nước biển), hệ tạo thành một pin điện hóa vi mô; kim loại mạnh hơn đóng vai trò cực âm (anode) bị ăn mòn trước, tạo **lớp gỉ sắt màu nâu đỏ** trên thép carbon hoặc **lớp muối trắng bám quanh dây kẽm** khi gắn kẽm bảo vệ vỏ tàu thép (phương pháp \"vật hi sinh\").",
+  "coreFormulas": [
+    {
+      "label": "Ba phương pháp tách kim loại phổ biến",
+      "latex": "2\\text{Al}_2\\text{O}_3 \\xrightarrow{\\text{đpnc}} 4\\text{Al} + 3\\text{O}_2; \\quad \\text{Fe}_2\\text{O}_3 + 3\\text{CO} \\xrightarrow{t^\\circ} 2\\text{Fe} + 3\\text{CO}_2; \\quad \\text{Fe} + \\text{CuSO}_4 \\xrightarrow{} \\text{FeSO}_4 + \\text{Cu}",
+      "note": "Điện phân nóng chảy tách $\\text{K}, \\text{Na}, \\text{Ca}, \\text{Mg}, \\text{Al}$; nhiệt luyện tách $\\text{Zn}, \\text{Fe}, \\text{Pb}, \\text{Cu}$ (quặng sulfide như $\\text{ZnS}$ phải đốt chuyển sang oxide trước); thủy luyện tách $\\text{Cu}, \\text{Ag}, \\text{Au}$."
+    },
+    {
+      "label": "Ba điều kiện đồng thời xảy ra ăn mòn điện hóa",
+      "latex": "\\text{(1) 2 điện cực khác bản chất} \\land \\text{(2) Tiếp xúc nhau} \\land \\text{(3) Cùng nhúng chất điện li}",
+      "note": "Thiếu bất kỳ điều kiện nào thì chỉ là ăn mòn hóa học (như đốt $\\text{Fe}$ trong khí $\\text{Cl}_2$ hoặc $\\text{O}_2$ khô). Lưu ý: $\\text{Al}, \\text{Fe}, \\text{Cr}$ bị thụ động hóa trong $\\text{HNO}_3$ đặc nguội và $\\text{H}_2\\text{SO}_4$ đặc nguội."
+    },
+    {
+      "label": "Thành phần hợp kim & quặng trọng tâm",
+      "latex": "\\text{Gang: } 2-5\\%\\ \\text{C}; \\quad \\text{Thép: } 0,01-2\\%\\ \\text{C}; \\quad \\text{Duralumin: } >90\\%\\ \\text{Al} + 4\\%\\ \\text{Cu}",
+      "note": "Quặng phổ biến: bauxite ($\\text{Al}_2\\text{O}_3\\cdot 2\\text{H}_2\\text{O}$), hematite ($\\text{Fe}_2\\text{O}_3$), pyrite ($\\text{FeS}_2$), sphalerite ($\\text{ZnS}$), chalcopyrite ($\\text{CuFeS}_2$). Cực trị vật lí: dẻo nhất $\\text{Au}$; dẫn điện $\\text{Ag} > \\text{Cu} > \\text{Au} > \\text{Al} > \\text{Fe}$; cứng nhất $\\text{Cr}$; $t^\\circ_{\\text{nc}}$ cao nhất $\\text{W}$, thấp nhất $\\text{Hg}$."
+    }
+  ],
+  "hsaStream": {
+    "focus": "Trọng tâm HSA: Bẫy đếm số cặp xảy ra ăn mòn điện hóa trong đó sắt bị ăn mòn, bài toán tăng giảm khối lượng thanh kim loại, nhiệt luyện bảo toàn nguyên tố và câu hỏi thực tế bảo vệ vỏ tàu biển bằng vật hi sinh.",
+    "tips": [
+      "Cặp $\\text{Fe}-\\text{Zn}$ hay $\\text{Fe}-\\text{Mg}$ vẫn xảy ra ăn mòn điện hóa nhưng $\\text{Zn}/\\text{Mg}$ bị ăn mòn còn $\\text{Fe}$ được bảo vệ; chỉ khi ghép với điện cực yếu hơn ($\\text{Fe}-\\text{Cu}, \\text{Fe}-\\text{C}, \\text{Fe}-\\text{Sn}$) thì $\\text{Fe}$ mới bị ăn mòn.",
+      "Nước biển chứa nhiều ion điện li mạnh ($\\text{Na}^+, \\text{Cl}^-$) làm tăng độ dẫn điện nên thép gỉ nhanh hơn nhiều so với nước cất."
+    ],
+    "miniExample": "Nhúng thanh $\\text{Fe}$ dư vào dung dịch chứa $0,1\\text{ mol } \\text{CuSO}_4$ và $0,1\\text{ mol } \\text{AgNO}_3$: bảo toàn electron $2n_{\\text{Fe tan}} = 0,1 + 2 \\times 0,1 \\implies n_{\\text{Fe tan}} = 0,15\\text{ mol}$ ($8,4\\text{ g}$). Khối lượng kim loại bám vào là $0,1 \\times 108 + 0,1 \\times 64 = 17,2\\text{ g}$, thanh sắt tăng $17,2 - 8,4 = 8,8\\text{ g}$."
+  },
+  "tsaStream": {
+    "focus": "Trọng tâm TSA: Thí nghiệm ăn mòn đinh sắt (SGK Kết nối tri thức Bài 21–22) và kỹ năng đọc dữ liệu bảng hợp kim gang – thép.",
+    "tips": [
+      "Thí nghiệm 3 ống nghiệm chứa nước muối loãng: (1) đinh sắt trần, (2) đinh sắt quấn dây đồng, (3) đinh sắt quấn dây kẽm. Phải dùng giấy nhám đánh sạch bề mặt kim loại trước khi quấn để đảm bảo tiếp xúc điện trực tiếp.",
+      "Kết quả sau vài ngày: ống (2) tạo gỉ nâu đỏ nhiều nhất ($\\text{Fe}$ là anode bị ăn mòn), ống (1) gỉ ít hơn, ống (3) đinh sắt nguyên vẹn còn dây kẽm bị ăn mòn.",
+      "Chú ý trạng thái vật lý trong luyện thép ở nhiệt độ cao: sắt tồn tại ở trạng thái lỏng (nóng chảy), không phải thể rắn."
+    ],
+    "miniExample": "Nếu thay các khối kẽm bảo vệ vỏ tàu thép bằng khối thiếc ($E^\\circ_{\\text{Sn}^{2+}/\\text{Sn}} = -0,14\\text{ V} > E^\\circ_{\\text{Fe}^{2+}/\\text{Fe}} = -0,44\\text{ V}$), vỏ tàu thép sẽ đóng vai trò anode và bị ăn mòn điện hóa nhanh hơn."
+  },
+  "practice": [
+    {
+      "id": "hh12-c18-q1",
+      "question": "Hợp kim nào sau đây có thành phần chính là nhôm (trên $90\\%$) kết hợp với đồng và một số nguyên tố khác, nhẹ và bền, được dùng chế tạo khung vỏ máy bay?",
+      "options": [
+        "Thép inox",
+        "Đồng thau",
+        "Duralumin",
+        "Gang trắng"
+      ],
+      "correctIndex": 2,
+      "explanation": "Duralumin là hợp kim của nhôm (trên $90\\%$ $\\text{Al}$, khoảng $4\\%$ $\\text{Cu}$ cùng $\\text{Mg}, \\text{Mn}$), vừa nhẹ vừa bền nên dùng chế tạo thân vỏ máy bay. Chốt đáp án C."
+    },
+    {
+      "id": "hh12-c18-q2",
+      "question": "Để các cặp hợp kim sau ngoài không khí ẩm một thời gian: (1) $\\text{Fe}-\\text{Cu}$; (2) $\\text{Fe}-\\text{C}$; (3) $\\text{Fe}-\\text{Zn}$; (4) $\\text{Fe}-\\text{Mg}$. Số cặp trong đó sắt ($\\text{Fe}$) bị ăn mòn điện hóa là",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "correctIndex": 1,
+      "explanation": "Sắt chỉ bị ăn mòn điện hóa khi nó là cực âm (tính khử mạnh hơn điện cực còn lại). Trong 4 cặp, $\\text{Fe}$ mạnh hơn $\\text{Cu}$ và $\\text{C}$ nên bị ăn mòn ở cặp (1) và (2); ở cặp (3) và (4), $\\text{Zn}$ và $\\text{Mg}$ bị ăn mòn thay để bảo vệ $\\text{Fe}$. Có 2 cặp thỏa mãn. Chốt đáp án B."
+    },
+    {
+      "id": "hh12-c18-q3",
+      "question": "Xét các phát biểu về gang, thép và sự ăn mòn của chúng:\n(a) Hàm lượng nguyên tố carbon trong gang cao hơn trong thép.\n(b) Nhờ hàm lượng carbon thấp hơn gang nên thép có tính dẻo và khả năng chịu lực tốt hơn gang.\n(c) Đốt dây sắt trong bình khí $\\text{O}_2$ khô là quá trình ăn mòn điện hóa.\n(d) Để miếng thép carbon lâu ngày ngoài không khí ẩm xảy ra ăn mòn điện hóa do hình thành các pin điện hóa $\\text{Fe}-\\text{C}$.\nCác phát biểu đúng là:",
+      "options": [
+        "(a), (b), (d)",
+        "(a), (b), (c)",
+        "(b), (c), (d)",
+        "(a), (c), (d)"
+      ],
+      "correctIndex": 0,
+      "explanation": "(a) Đúng: Gang chứa $2-5\\%$ $\\text{C}$, thép chứa $0,01-2\\%$ $\\text{C}$.\n(b) Đúng.\n(c) Sai: Không có hai điện cực khác bản chất và không có dung dịch chất điện li $\\rightarrow$ đây là ăn mòn hóa học.\n(d) Đúng.\nVậy các phát biểu đúng là (a), (b), (d)."
+    },
+    {
+      "id": "hh12-c18-q4",
+      "question": "Khử hoàn toàn $40,0\\text{ g}$ quặng hematite chứa $80\\%$ $\\text{Fe}_2\\text{O}_3$ về khối lượng (tạp chất trơ không phản ứng) bằng khí $\\text{CO}$ dư ở nhiệt độ cao, hiệu suất phản ứng đạt $75\\%$. Khối lượng kim loại sắt thu được là bao nhiêu gam?",
+      "options": [
+        "$11,2\\text{ g}$",
+        "$16,8\\text{ g}$",
+        "$22,4\\text{ g}$",
+        "$24,0\\text{ g}$"
+      ],
+      "correctIndex": 1,
+      "explanation": "Bước 1: Tính số mol $\\text{Fe}_2\\text{O}_3$: $m_{\\text{Fe}_2\\text{O}_3} = 40,0 \\times 80\\% = 32,0\\text{ g} \\implies n_{\\text{Fe}_2\\text{O}_3} = \\frac{32,0}{160} = 0,2\\text{ mol}$.\nBước 2: Bảo toàn nguyên tố $\\text{Fe}$: $\\text{Fe}_2\\text{O}_3 \\rightarrow 2\\text{Fe} \\implies n_{\\text{Fe thực tế}} = 2 \\times 0,2 \\times 75\\% = 0,3\\text{ mol}$.\nBước 3: Khối lượng sắt thu được: $m_{\\text{Fe}} = 0,3 \\times 56 = 16,8\\text{ g}$. Chốt đáp án 16,8 g."
+    },
+    {
+      "id": "hh12-c18-q5",
+      "question": "Nhúng một thanh sắt nặng $20,0\\text{ g}$ vào $200\\text{ mL}$ dung dịch chứa đồng thời $\\text{CuSO}_4\\ 0,5\\text{ M}$ và $\\text{AgNO}_3\\ 0,5\\text{ M}$. Sau khi các phản ứng xảy ra hoàn toàn, toàn bộ kim loại sinh ra bám hết lên thanh sắt. Khối lượng thanh sắt sau thí nghiệm là bao nhiêu gam?",
+      "options": [
+        "$25,6\\text{ g}$",
+        "$28,8\\text{ g}$",
+        "$31,6\\text{ g}$",
+        "$37,2\\text{ g}$"
+      ],
+      "correctIndex": 1,
+      "explanation": "Bước 1: Tính số mol ion muối: $n_{\\text{Cu}^{2+}} = 0,2 \\times 0,5 = 0,1\\text{ mol}$; $n_{\\text{Ag}^+} = 0,2 \\times 0,5 = 0,1\\text{ mol}$.\nBước 2: Bảo toàn electron: $2n_{\\text{Fe tan}} = n_{\\text{Ag}^+} + 2n_{\\text{Cu}^{2+}} = 0,1 + 2 \\times 0,1 = 0,3\\text{ mol} \\implies n_{\\text{Fe tan}} = 0,15\\text{ mol}$ ($m_{\\text{Fe tan}} = 0,15 \\times 56 = 8,4\\text{ g} < 20,0\\text{ g}$, chứng tỏ sắt dư và hai muối phản ứng hết).\nBước 3: Khối lượng kim loại bám vào: $m_{\\text{bám vào}} = 0,1 \\times 108 + 0,1 \\times 64 = 17,2\\text{ g} \\implies m_{\\text{thanh sau}} = 20,0 - 8,4 + 17,2 = 28,8\\text{ g}$. Chốt đáp án 28,8 g."
+    }
+  ]
+}

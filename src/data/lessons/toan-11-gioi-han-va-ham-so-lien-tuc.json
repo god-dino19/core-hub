@@ -1,0 +1,117 @@
+{
+  "id": "toan-11-gioi-han-va-ham-so-lien-tuc",
+  "title": "Giới hạn dãy số, Giới hạn hàm số và Hàm số liên tục",
+  "subject": "toan",
+  "grade": "11",
+  "scope": "BOTH",
+  "examScope": "BOTH",
+  "estimatedMinutes": 18,
+  "tags": [
+    "Toán 11",
+    "Giới hạn",
+    "Hàm số liên tục",
+    "HSA",
+    "TSA"
+  ],
+  "essence3Min": "Hãy hình dung bạn pha một cốc nước muối loãng rồi cứ mỗi phút lại đổ thêm nước lọc vào: nồng độ muối giảm dần và tiến cực sát về $0$ nhưng thực tế chẳng bao giờ chạm đúng số $0$ tuyệt đối — **Giới hạn** trả lời câu hỏi: *\"Khi biến tiến cực sát về một đích (hoặc chạy ra vô cực), giá trị biểu thức sẽ hội tụ sát về con số nào?\"*\n\nVới dãy số ($n \\to +\\infty$), khi $n$ cực lớn, chỉ những số hạng **bậc cao nhất** (như $n^2$ so với $n$, hay $3^n$ so với $2^n$) mới quyết định kết quả. Với hàm số ($x \\to x_0$), ta thường gặp dạng vô định $\\frac{0}{0}$ — nghĩa là tử và mẫu có chung nhân tử gây lỗi $(x - x_0)$; chỉ cần phân tích nhân tử hoặc nhân liên hợp để triệt tiêu $(x - x_0)$ rồi thay thẳng $x_0$ vào là xong. Còn **hàm số liên tục** tại $x_0$ có trực giác rất rõ: đồ thị là một nét vẽ liền mạch qua $x_0$ không bị đứt quãng, tức nhánh trái, nhánh phải và giá trị ngay tại điểm đó phải khít vào nhau.",
+  "coreFormulas": [
+    {
+      "label": "Giới hạn dãy phân thức P(n)/Q(n)",
+      "latex": "\\lim \\frac{a_p n^p + \\dots}{b_q n^q + \\dots} = \\begin{cases} 0 & (p < q) \\\\ \\frac{a_p}{b_q} & (p = q) \\\\ \\pm\\infty & (p > q) \\end{cases}",
+      "note": "Chia cả tử và mẫu cho lũy thừa $n$ (hoặc cơ số $a^n$) lớn nhất. **Lỗi sai kinh điển:** Quên tách $3^{n+1} = 3\\cdot 3^n$ nên đọc sai hệ số đứng trước $3^n$."
+    },
+    {
+      "label": "Tổng cấp số nhân lùi vô hạn",
+      "latex": "S = u_1 + u_1 q + u_1 q^2 + \\dots = \\frac{u_1}{1 - q}\\quad (|q| < 1)",
+      "note": "Bắt buộc thỏa mãn điều kiện $|q| < 1$. **Lỗi sai kinh điển:** Quên dấu âm của $q$ khi tính $\\frac{u_1}{1 - q}$."
+    },
+    {
+      "label": "Giới hạn hàm dạng 0/0 và vô cực trừ vô cực",
+      "latex": "\\lim_{x \\to x_0} \\frac{f(x)}{g(x)} = \\lim_{x \\to x_0} \\frac{f'(x)}{g'(x)}\\text{ (khi ở dạng }\\frac{0}{0}\\text{)};\\quad \\sqrt{x^2} = |x|",
+      "note": "Đa thức: tách $(x - x_0)$; có căn: nhân liên hợp; nhẩm nhanh bằng quy tắc L'Hôpital. **Lỗi sai kinh điển:** Khi rút $x$ ra khỏi căn bậc hai với $x \\to -\\infty$, quên $\\sqrt{x^2} = |x| = -x$."
+    },
+    {
+      "label": "Hàm số liên tục tại x0",
+      "latex": "\\lim_{x \\to x_0^-} f(x) = \\lim_{x \\to x_0^+} f(x) = f(x_0)",
+      "note": "Hệ quả: Nếu $f$ liên tục trên $[a; b]$ và $f(a)f(b) < 0$ thì phương trình $f(x)=0$ có ít nhất $1$ nghiệm trên $(a; b)$. **Lỗi sai kinh điển:** Chỉ kiểm tra giới hạn một phía mà bỏ qua phía còn lại ở hàm phân nhánh."
+    }
+  ],
+  "hsaStream": {
+    "focus": "Tính giới hạn dãy số, giới hạn hàm số, tổng cấp số nhân lùi vô hạn và tìm tham số để hàm phân nhánh liên tục tại một điểm.",
+    "tips": [
+      "Mọi bài tính giới hạn tường minh (không chứa tham số) đều giải siêu tốc bằng phím `CALC` trên Casio: khi $x \\to x_0^+$ nhập `CALC x0 + 10^-7`; khi $x \\to x_0^-$ nhập `CALC x0 - 10^-7`; khi $x \\to +\\infty$ nhập `10^6` (riêng hàm mũ $3^n$ chỉ nhập $n = 20$ để tránh tràn bộ nhớ).",
+      "Với câu tìm $m$ để hàm số liên tục tại $x_0$, bấm `CALC` giới hạn tại $x_0 \\pm 10^{-7}$ rồi cho bằng $f(x_0)$ là giải ra $m$ trong 10 giây."
+    ],
+    "miniExample": "$\\lim \\frac{4\\cdot 3^n - 2^n}{3^{n+1} + 5}$: bấm `CALC` với $n = 20$ được $1,333333\\dots = \\frac{4}{3}$."
+  },
+  "tsaStream": {
+    "focus": "Tìm tham số $a, b$ để giới hạn dạng $\\frac{0}{0}$ hữu hạn, đổi số thập phân vô hạn tuần hoàn sang phân số và tìm ngưỡng bão hòa khi $t \\to +\\infty$.",
+    "tips": [
+      "Nếu $\\lim_{x \\to x_0} \\frac{P(x)}{x - x_0} = L$ hữu hạn thì tử số bắt buộc có nghiệm $x = x_0$, tức $P(x_0) = 0$. Từ đó biểu diễn $b$ theo $a$, phân tích nhân tử $(x-x_0)$ rồi thay $x = x_0$ tìm $a$.",
+      "Kiểm tra kỹ dấu của $x$ khi $x \\to -\\infty$: luôn viết $\\sqrt{x^2 + bx} = |x|\\sqrt{1+\\frac{b}{x}} = -x\\sqrt{1+\\frac{b}{x}}$."
+    ],
+    "miniExample": "Cho $\\lim_{x \\to 1} \\frac{x^2 + ax + b}{x - 1} = 5 \\Rightarrow 1 + a + b = 0$ và $a + 2 = 5 \\Rightarrow a = 3, b = -4$."
+  },
+  "practice": [
+    {
+      "id": "t11-cd13-q1",
+      "question": "Giới hạn $L = \\lim \\frac{4\\cdot 3^n - 2^n}{3^{n+1} + 5}$ bằng:",
+      "options": [
+        "$4$",
+        "$\\frac{4}{3}$",
+        "$\\frac{3}{4}$",
+        "$0$"
+      ],
+      "correctIndex": 1,
+      "explanation": "Viết $3^{n+1} = 3 \\cdot 3^n$ rồi chia cả tử và mẫu cho $3^n$: $L = \\lim \\frac{4 - (\\frac{2}{3})^n}{3 + 5(\\frac{1}{3})^n} = \\frac{4 - 0}{3 + 0} = \\frac{4}{3}$. Phương án A sai do quên tách $3^{n+1} = 3\\cdot 3^n$; C chia ngược mẫu cho tử; D sai vì nghĩ bậc mẫu lớn hơn tử."
+    },
+    {
+      "id": "t11-cd13-q2",
+      "question": "Tổng của cấp số nhân lùi vô hạn $S = 6 - 2 + \\frac{2}{3} - \\frac{2}{9} + \\dots$ bằng:",
+      "options": [
+        "$\\frac{9}{2}$",
+        "$9$",
+        "$\\frac{18}{5}$",
+        "$4$"
+      ],
+      "correctIndex": 0,
+      "explanation": "Đây là CSN lùi vô hạn có $u_1 = 6$ và $q = -\\frac{1}{3}$ (thỏa $|q| < 1$), nên $S = \\frac{u_1}{1 - q} = \\frac{6}{1 - (-\\frac{1}{3})} = \\frac{6}{\\frac{4}{3}} = \\frac{9}{2}$. Bẫy hay gặp là quên dấu âm của $q$ thành $\\frac{6}{1 - 1/3} = 9$."
+    },
+    {
+      "id": "t11-cd13-q3",
+      "question": "Xét tính Đúng/Sai của các khẳng định về giới hạn sau:\na) $\\lim_{x \\to 2} \\frac{x^2 - 5x + 6}{x - 2} = -1$.\nb) $\\lim_{x \\to -\\infty} \\left(\\sqrt{x^2 + 4x} + x\\right) = 2$.\nc) $\\lim_{x \\to 1^+} \\frac{2x + 1}{x - 1} = +\\infty$.\nd) Mọi hàm phân thức hữu tỉ đều liên tục trên từng khoảng xác định của nó.\nTổ hợp kết quả nào sau đây chính xác?",
+      "options": [
+        "a) Đúng, b) Sai, c) Đúng, d) Đúng",
+        "a) Đúng, b) Đúng, c) Đúng, d) Đúng",
+        "a) Sai, b) Sai, c) Đúng, d) Đúng",
+        "a) Đúng, b) Sai, c) Sai, d) Đúng"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ý (a) đúng vì $\\lim_{x \\to 2} \\frac{(x-2)(x-3)}{x-2} = 2 - 3 = -1$. Ý (b) sai vì khi nhân liên hợp được $\\frac{4x}{\\sqrt{x^2+4x} - x}$; do $x \\to -\\infty$ ($x < 0$) nên $\\sqrt{x^2+4x} = -x\\sqrt{1+\\frac{4}{x}}$, chia tử và mẫu cho $x$ ra $\\frac{4}{-1 - 1} = -2$ (không phải $2$). Ý (c) đúng vì tử tiến tới $3 > 0$, mẫu tiến tới $0^+$. Ý (d) đúng theo tính chất hàm sơ cấp trong SGK."
+    },
+    {
+      "id": "t11-cd13-q4",
+      "question": "Tìm giá trị của tham số thực $m$ để hàm số $f(x) = \\begin{cases} \\frac{\\sqrt{x+3} - 2}{x - 1} & \\text{khi } x \\ne 1 \\\\ 2m - \\frac{3}{4} & \\text{khi } x = 1 \\end{cases}$ liên tục tại điểm $x_0 = 1$:",
+      "options": [
+        "$m = \\frac{1}{2}$",
+        "$m = 1$",
+        "$m = \\frac{1}{4}$",
+        "$m = -\\frac{1}{2}$"
+      ],
+      "correctIndex": 0,
+      "explanation": "Tính giới hạn bằng nhân liên hợp: $\\lim_{x \\to 1} \\frac{\\sqrt{x+3} - 2}{x - 1} = \\lim_{x \\to 1} \\frac{x - 1}{(x-1)(\\sqrt{x+3}+2)} = \\frac{1}{4}$. Để hàm liên tục tại $x_0 = 1$ thì $2m - \\frac{3}{4} = \\frac{1}{4} \\Leftrightarrow 2m = 1 \\Leftrightarrow m = \\frac{1}{2}$. Phương án B quên chia $2$; C lấy luôn giá trị giới hạn $\\frac{1}{4}$; D sai dấu khi chuyển vế $-\\frac{3}{4}$."
+    },
+    {
+      "id": "t11-cd13-q5",
+      "question": "Biết rằng $a, b$ là các số thực thỏa mãn $\\lim_{x \\to 1} \\frac{x^2 + ax + b}{x - 1} = 5$. Giá trị của biểu thức $T = 2a - b$ bằng bao nhiêu?",
+      "options": [
+        "2",
+        "6",
+        "10",
+        "12"
+      ],
+      "correctIndex": 2,
+      "explanation": "Vì mẫu $x - 1 \\to 0$ khi $x \\to 1$ mà giới hạn hữu hạn (bằng $5$) nên tử số bắt buộc triệt tiêu tại $x = 1$: $1 + a + b = 0 \\Leftrightarrow b = -a - 1$. Thay lên tử, phân tích $x^2 + ax - a - 1 = (x - 1)(x + a + 1)$, suy ra $\\lim_{x \\to 1} (x + a + 1) = a + 2 = 5 \\Leftrightarrow a = 3$. Từ đó $b = -4$ và $T = 2(3) - (-4) = 10$. Bẫy hay gặp là sai dấu $-b$ ra $2$."
+    }
+  ]
+}

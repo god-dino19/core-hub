@@ -1,0 +1,90 @@
+{
+  "id": "lich-su-12-khang-chien-chong-phap-1945-1950",
+  "title": "Kháng chiến chống thực dân Pháp (1945–1950)",
+  "subject": "lich_su",
+  "grade": "12",
+  "scope": "HSA_ONLY",
+  "examScope": "HSA_ONLY",
+  "estimatedMinutes": 15,
+  "tags": [
+    "Lịch sử 12",
+    "HSA Q02",
+    "Kháng chiến chống Pháp",
+    "1945–1950",
+    "Việt Bắc 1947",
+    "Biên giới 1950"
+  ],
+  "essence3Min": "**Mạch vận động bản chất:** Ngay sau khi giành độc lập, nước Việt Nam Dân chủ Cộng hòa phải đối mặt với tình thế \"ngàn cân treo sợi tóc\" (nội phản, ngoại xâm, nạn đói, nạn dốt, tài chính kiệt quệ). Sau giai đoạn khéo léo **hòa hoãn để tránh cùng lúc đối đầu nhiều kẻ thù** (1945–1946: hòa Tưởng đánh Pháp, rồi hòa Pháp đuổi Tưởng), toàn dân bước vào cuộc kháng chiến toàn quốc (19/12/1946) theo đường lối **toàn dân, toàn diện, trường kỳ, tự lực cánh sinh**. Cục diện chiến trường xoay chuyển từ **bị động phòng ngự phản công (Việt Bắc 1947)** sang **chủ động tiến công giành quyền chủ động chiến lược trên chiến trường chính Bắc Bộ (Biên giới 1950)**.\n\n### So sánh chống bẫy nhiễu HSA: Chiến dịch Việt Bắc (Thu – Đông 1947) ↔ Chiến dịch Biên giới (Thu – Đông 1950)\n- **Thế của quân ta:** **Phòng ngự phản công** (do Pháp chủ động mở cuộc tiến công lên Việt Bắc) ↔ **Chủ động tiến công** chiến dịch quy mô lớn đầu tiên của bộ đội chủ lực.\n- **Kế hoạch bị phá sản:** Chiến lược **\"đánh nhanh, thắng nhanh\"** của Pháp ↔ Kế hoạch **Rơ-ve** (khóa chặt biên giới Việt – Trung, cô lập Việt Bắc).\n- **Bước ngoặt cục diện:** Bảo vệ an toàn cơ quan đầu não kháng chiến; buộc Pháp chuyển sang đánh lâu dài ↔ Mở rộng căn cứ địa, khai thông biên giới Việt – Trung; **giành quyền chủ động chiến trường chính Bắc Bộ**.\n- **Bẫy nhiễu từ khóa HSA:** Nhầm Việt Bắc 1947 là chiến dịch *ta chủ động tiến công* (thực tế: ta *phản công* đánh bại cuộc tiến công của địch) ↔ Nhầm Biên giới 1950 giải phóng toàn bộ miền Bắc (thực tế: chỉ mới **giành quyền chủ động ở chiến trường chính Bắc Bộ**).",
+  "coreFormulas": [
+    {
+      "label": "Bảo vệ chính quyền & Phát động Toàn quốc kháng chiến (1945–1946)",
+      "latex": "\\text{Nam Bộ (23/9/1945)} \\rightarrow \\text{Hiệp định Sơ bộ (6/3/1946)} \\rightarrow \\text{Tạm ước (14/9/1946)} \\rightarrow \\text{Toàn quốc kháng chiến (19/12/1946)}",
+      "note": "Sách lược hòa hoãn có nguyên tắc để tránh đối đầu nhiều kẻ thù cùng lúc, tranh thủ thời gian chuẩn bị lực lượng."
+    },
+    {
+      "label": "Chuyển thế chiến lược (1947–1950)",
+      "latex": "\\text{Việt Bắc (Thu--Đông 1947)} \\rightarrow \\text{Biên giới (Thu--Đông 1950)}",
+      "note": "Từ **phá sản 'đánh nhanh thắng nhanh'** (1947) đến **giành quyền chủ động chiến trường chính Bắc Bộ** (1950)."
+    }
+  ],
+  "hsaStream": {
+    "focus": "Nắm rõ sách lược ngoại giao 1945–1946 (hòa Tưởng -> hòa Pháp), nội dung Lời kêu gọi toàn quốc kháng chiến (19/12/1946) và sự chuyển biến thế chiến lược giữa Việt Bắc (1947) với Biên giới (1950).",
+    "tips": [
+      "Chủ trương hòa hoãn 1945–1946 (Sơ bộ 6/3, Tạm ước 14/9) nhằm **tránh cùng lúc đối đầu nhiều kẻ thù**, bảo vệ chính quyền non trẻ.",
+      "Phân biệt thế quân ta: **Việt Bắc 1947** = phản công; **Biên giới 1950** = chủ động tiến công quy mô lớn đầu tiên.",
+      "Biên giới 1950 chưa giải phóng toàn bộ miền Bắc mà chỉ **giành quyền chủ động trên chiến trường chính Bắc Bộ** và khai thông biên giới Việt – Trung."
+    ],
+    "miniExample": "**Sử liệu gốc (Lời kêu gọi toàn quốc kháng chiến, Chủ tịch Hồ Chí Minh, ngày 19/12/1946):** «Chúng ta muốn hòa bình, chúng ta phải nhân nhượng. Nhưng chúng ta càng nhân nhượng, thực dân Pháp càng lấn tới, vì chúng quyết tâm cướp nước ta lần nữa! Không! Chúng ta thà hy sinh tất cả, chứ nhất định không chịu mất nước, nhất định không chịu làm nô lệ. Hỡi đồng bào! Chúng ta phải đứng lên! Bất kỳ đàn ông, đàn bà, bất kỳ người già, người trẻ, không chia tôn giáo, đảng phái, dân tộc. Hễ là người Việt Nam thì phải đứng lên đánh thực dân Pháp để cứu Tổ quốc.»"
+  },
+  "practice": [
+    {
+      "id": "ls12-cd14p1-q1",
+      "question": "[Câu hỏi chùm tư liệu] Dựa vào Lời kêu gọi toàn quốc kháng chiến (19/12/1946): \"Chúng ta muốn hòa bình, chúng ta phải nhân nhượng. Nhưng chúng ta càng nhân nhượng, thực dân Pháp càng lấn tới, vì chúng quyết tâm cướp nước ta lần nữa!...\" — Theo đoạn trích, vì sao nhân dân Việt Nam buộc phải đứng lên tiến hành cuộc kháng chiến toàn quốc vào ngày 19/12/1946?",
+      "options": [
+        "Vì quân Trung Hoa Dân quốc không chịu rút quân khỏi miền Bắc Việt Nam.",
+        "Vì ta càng nhân nhượng, thực dân Pháp càng lấn tới với quyết tâm cướp nước ta lần nữa.",
+        "Vì các nước Đồng minh từ chối công nhận nền độc lập của Việt Nam.",
+        "Vì lực lượng quân sự của Việt Nam đã áp đảo hoàn toàn quân đội Pháp."
+      ],
+      "correctIndex": 1,
+      "explanation": "Thông tin trực tiếp trong đoạn trích: \"chúng ta càng nhân nhượng, thực dân Pháp càng lấn tới, vì chúng quyết tâm cướp nước ta lần nữa!\"."
+    },
+    {
+      "id": "ls12-cd14p1-q2",
+      "question": "[Câu hỏi chùm tư liệu] Dựa vào Lời kêu gọi toàn quốc kháng chiến (19/12/1946): Lời kêu gọi \"Bất kỳ đàn ông, đàn bà, bất kỳ người già, người trẻ, không chia tôn giáo, đảng phái, dân tộc...\" thể hiện nội dung cốt lõi nào trong đường lối kháng chiến chống Pháp của Đảng?",
+      "options": [
+        "Kháng chiến trường kỳ.",
+        "Kháng chiến toàn dân.",
+        "Kháng chiến tự lực cánh sinh.",
+        "Kháng chiến tranh thủ viện trợ quốc tế."
+      ],
+      "correctIndex": 1,
+      "explanation": "Huy động mọi tầng lớp, lứa tuổi, tôn giáo, đảng phái không phân biệt là biểu hiện trực tiếp của tính chất \"toàn dân\"."
+    },
+    {
+      "id": "ls12-cd14p1-q3",
+      "question": "[Câu hỏi chùm tư liệu] Đặt trong bối cảnh lịch sử từ 9/1945 đến 12/1946, việc khẳng định \"Chúng ta muốn hòa bình, chúng ta phải nhân nhượng\" trong Lời kêu gọi toàn quốc kháng chiến cho thấy bài học ngoại giao nào của Việt Nam?",
+      "options": [
+        "Luôn nhượng bộ vô điều kiện để đổi lấy hòa bình bằng mọi giá.",
+        "Chỉ sử dụng biện pháp quân sự để giải quyết mọi xung đột quốc tế.",
+        "Kiên trì thiện chí hòa bình, nhân nhượng có nguyên tắc nhưng kiên quyết cầm súng khi chủ quyền bị xâm phạm.",
+        "Dựa hoàn toàn vào sự trung gian hòa giải của các cường quốc phương Tây."
+      ],
+      "correctIndex": 2,
+      "explanation": "Việt Nam đã chủ động hòa hoãn (Hiệp định Sơ bộ, Tạm ước) để giữ hòa bình, chỉ khi Pháp gửi tối hậu thư đòi tước vũ khí thì ta mới phát động chiến tranh tự vệ."
+    },
+    {
+      "id": "ls12-cd14p1-q4",
+      "question": "Chủ trương sách lược \"hòa với Tưởng để đánh Pháp\" (9/1945 – 2/1946) và \"hòa với Pháp để đuổi Tưởng\" (3/1946 – 12/1946) của Đảng và Chính phủ Việt Nam Dân chủ Cộng hòa đều hướng tới mục tiêu chung nào?",
+      "options": [
+        "Tranh thủ viện trợ kinh tế từ cả Pháp và Trung Hoa Dân quốc.",
+        "Tránh tình thế phải đối đầu cùng một lúc với nhiều kẻ thù, bảo vệ chính quyền non trẻ.",
+        "Kéo dài thời gian để chờ quân đội Liên Xô sang giải phóng Đông Dương.",
+        "Thừa nhận sự quay trở lại thống trị của thực dân Pháp trên toàn cõi Đông Dương."
+      ],
+      "correctIndex": 1,
+      "explanation": "Chốt từ khóa: Thêm bạn bớt thù -> tránh đối đầu nhiều kẻ thù cùng lúc."
+    }
+  ],
+  "visualModelId": "hist-trap-comparator"
+}

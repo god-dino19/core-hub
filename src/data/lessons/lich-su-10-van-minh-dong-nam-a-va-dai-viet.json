@@ -1,0 +1,122 @@
+{
+  "id": "lich-su-10-van-minh-dong-nam-a-va-dai-viet",
+  "title": "Văn minh Đông Nam Á và văn minh Đại Việt",
+  "subject": "lich_su",
+  "grade": "10",
+  "scope": "HSA_ONLY",
+  "examScope": "HSA_ONLY",
+  "estimatedMinutes": 15,
+  "tags": [
+    "Lịch sử 10",
+    "HSA Q02",
+    "Đông Nam Á",
+    "Văn minh Đại Việt"
+  ],
+  "essence3Min": "### 1. Bản chất cốt lõi\n- **Văn minh Đông Nam Á (cổ – trung đại):** Hình thành trên nền tảng **văn hóa bản địa nông nghiệp trồng lúa nước** nhiệt đới gió mùa, kết hợp **giao lưu – tiếp biến có chọn lọc** tinh hoa văn minh Ấn Độ và Trung Hoa (sau đó là Hồi giáo và phương Tây).\n- **Văn minh Đại Việt (thế kỉ X – giữa thế kỉ XIX):** Lấy lưu vực sông Hồng làm trung tâm, hình thành trên 3 cơ sở: **kế thừa văn minh Văn Lang – Âu Lạc** (cốt lõi), **nền độc lập tự chủ** và **tiếp thu chọn lọc** tinh hoa bên ngoài (chủ yếu Trung Hoa và Ấn Độ).\n\n### 2. Bảng so sánh chống bẫy nhiễu HSA\n- **Ảnh hưởng bên ngoài:** Văn minh ĐNA (chịu ảnh hưởng đậm nét của **văn minh Ấn Độ**: Hin-đu giáo, Phật giáo Nam tông, chữ Phạn) ↔ Văn minh Đại Việt (chịu ảnh hưởng mạnh của **văn minh Trung Hoa**: chữ Hán, Nho giáo, thể chế hành chính kết hợp Phật giáo Bắc tông).\n- **Chữ viết & Kiến trúc:** Văn minh ĐNA (chữ Phạn/Pali bản địa hóa thành chữ Chăm, Khơ-me, Thái; **đền tháp** Ăng-co Vát, Bô-rô-bu-đua, Mỹ Sơn) ↔ Văn minh Đại Việt (sáng tạo **chữ Nôm**; kiến trúc **cung điện, chùa, tháp, thành quách** Hoàng thành Thăng Long, Thành nhà Hồ).\n- **Tư tưởng & Luật pháp:** Văn minh ĐNA (Phật giáo, Hin-đu giáo, Hồi giáo chi phối sâu sắc) ↔ Văn minh Đại Việt (**Tam giáo đồng nguyên** thời Lý – Trần → **Nho giáo độc tôn** thời Lê sơ; luật thành văn sớm: *Hình thư*, *Quốc triều hình luật*).\n- **Bẫy nhiễu HSA:** Đề gài *\"Văn minh ĐNA chỉ là bản sao của Ấn Độ và Trung Hoa\"* → **SAI** (tiếp biến trên nền tảng **bản địa**). Đề gài *\"Quốc triều hình luật là bộ luật thành văn đầu tiên của Đại Việt\"* → **SAI** (bộ luật đầu tiên là *Hình thư* năm 1042 thời Lý).",
+  "coreFormulas": [
+    {
+      "label": "Tiến trình Văn minh Đông Nam Á cổ – trung đại",
+      "latex": "\\text{Đầu CN–TK VII (Sơ kì)} \\rightarrow \\text{TK VII–XV (Phát triển rực rỡ)} \\rightarrow \\text{TK XVI–XIX (Suy thoái, thực dân xâm nhập)}",
+      "note": "Từ các quốc gia sơ kì (Phù Nam, Chăm-pa) đến các vương quốc thống nhất (Ăng-co, Pa-gan, Đại Việt, Ma-gia-pa-hit)."
+    },
+    {
+      "label": "Tiến trình Văn minh Đại Việt",
+      "latex": "\\text{TK X (Độc lập tự chủ)} \\rightarrow \\text{TK XI–XV (Phát triển, cực thịnh Lê sơ)} \\rightarrow \\text{TK XVI–XVIII (Đô thị, chữ Quốc ngữ)} \\rightarrow \\text{Nửa đầu TK XIX (Triều Nguyễn)}",
+      "note": "Các mốc son: **1042** (*Hình thư*), **1070** (Văn Miếu), **1076** (Quốc Tử Giám), **1484** (Bia Tiến sĩ)."
+    }
+  ],
+  "hsaStream": {
+    "focus": "Trọng tâm HSA Q02: Phân biệt nét chung – riêng giữa Văn minh Đông Nam Á và Văn minh Đại Việt; cơ sở hình thành và bài học tiếp biến văn hóa giữ vững bản sắc dân tộc.",
+    "tips": [
+      "Chú ý bộ luật thành văn đầu tiên của Đại Việt là Hình thư (1042, thời Lý), KHÔNG phải Quốc triều hình luật (thời Lê sơ).",
+      "Thời Lý – Trần theo Tam giáo đồng nguyên (Phật giáo rất thịnh); từ Lê sơ chuyển sang Nho giáo độc tôn."
+    ],
+    "miniExample": "**Sử liệu gốc (Bài kí đề danh tiến sĩ khoa Nhâm Tuất 1484, Thân Nhân Trung):** «Hiền tài là nguyên khí của quốc gia, nguyên khí thịnh thì thế nước mạnh, rồi lên cao, nguyên khí suy thì thế nước yếu, rồi xuống thấp. Vì vậy các đấng thánh đế minh vương chẳng ai không lấy việc bồi dưỡng nhân tài, kén chọn kẻ sĩ, vun trồng nguyên khí làm việc đầu tiên.»"
+  },
+  "practice": [
+    {
+      "id": "ls10-cd04-q1",
+      "question": "[Câu hỏi chùm tư liệu] Theo đoạn trích văn bia của Thân Nhân Trung (1484), yếu tố nào được coi là \"nguyên khí của quốc gia\"?",
+      "options": [
+        "Quân đội tinh nhuệ.",
+        "Hiền tài (kẻ sĩ có tài đức).",
+        "Ruộng đất phì nhiêu.",
+        "Thương cảng sầm uất."
+      ],
+      "correctIndex": 1,
+      "explanation": "Câu mở đầu văn bia khẳng định trực tiếp \"Hiền tài là nguyên khí của quốc gia\"."
+    },
+    {
+      "id": "ls10-cd04-q2",
+      "question": "[Câu hỏi chùm tư liệu] Việc triều đình nhà Lê sơ cho khắc tên các tiến sĩ lên bia đá đặt tại Văn Miếu – Quốc Tử Giám phản ánh chính sách nào đối với văn hóa – giáo dục?",
+      "options": [
+        "Độc tôn Phật giáo và hạn chế sự phát triển của Nho giáo.",
+        "Trọng dụng nhân tài, khuyến khích học tập và khoa cử để phục vụ bộ máy nhà nước.",
+        "Chỉ cho phép con em quý tộc hoàng thất được tham gia các kì thi tuyển chọn quan lại.",
+        "Chuyển toàn bộ việc học tập từ chữ Hán sang chữ Nôm trong các kì thi quốc gia."
+      ],
+      "correctIndex": 1,
+      "explanation": "Việc ban khoa danh, tước trật và khắc bia tiến sĩ thể hiện chính sách trọng dụng, tôn vinh người tài và đề cao Nho học – khoa cử thời Lê sơ."
+    },
+    {
+      "id": "ls10-cd04-q3",
+      "question": "[Câu hỏi chùm tư liệu] Tư tưởng \"Hiền tài là nguyên khí của quốc gia\" từ di sản văn minh Đại Việt có giá trị kế thừa như thế nào đối với chiến lược phát triển của Việt Nam trong kỉ nguyên hiện nay?",
+      "options": [
+        "Chỉ cần tập trung đào tạo các ngành khoa học xã hội, bỏ qua khoa học công nghệ.",
+        "Coi giáo dục – đào tạo và phát triển nguồn nhân lực chất lượng cao là quốc sách hàng đầu để nâng cao sức mạnh quốc gia.",
+        "Duy trì nguyên vẹn hình thức thi cử truyền thống của thời phong kiến để tuyển chọn cán bộ.",
+        "Hạn chế sự tham gia của trí thức trong quá trình hoạch định chính sách phát triển đất nước."
+      ],
+      "correctIndex": 1,
+      "explanation": "Giá trị cốt lõi vượt thời đại của tư tưởng này là đặt con người, trí thức và giáo dục chất lượng cao vào vị trí động lực trung tâm cho sự hưng thịnh của đất nước."
+    },
+    {
+      "id": "ls10-cd04-q4",
+      "question": "Trong các cơ sở hình thành văn minh Đại Việt, yếu tố nào đóng vai trò là nền tảng cốt lõi, tạo nên bản sắc riêng của dân tộc?",
+      "options": [
+        "Văn minh Văn Lang – Âu Lạc.",
+        "Tư tưởng Nho giáo từ Trung Hoa.",
+        "Kiến trúc đền tháp từ Ấn Độ.",
+        "Hoạt động giao thương với phương Tây."
+      ],
+      "correctIndex": 0,
+      "explanation": "Nền tảng cốt lõi tạo nên bản sắc gốc của văn minh Đại Việt là sự kế thừa văn minh Văn Lang – Âu Lạc. Chốt từ khóa: Bản sắc gốc = Văn Lang – Âu Lạc."
+    },
+    {
+      "id": "ls10-cd04-q5",
+      "question": "Đặc điểm nổi bật nhất trong chính sách tôn giáo – tín ngưỡng của văn minh Đại Việt thời kì Lý – Trần (thế kỉ XI – XIV) là gì?",
+      "options": [
+        "Nho giáo giữ vị trí độc tôn, bài trừ hoàn toàn Phật giáo.",
+        "Tam giáo (Phật – Đạo – Nho) cùng tồn tại, dung hợp với tín ngưỡng dân gian.",
+        "Thiên Chúa giáo trở thành quốc giáo của triều đình phong kiến.",
+        "Hồi giáo được truyền bá rộng rãi vào vùng đồng bằng sông Hồng."
+      ],
+      "correctIndex": 1,
+      "explanation": "Thời Lý – Trần thực hiện chính sách Tam giáo đồng nguyên (Phật – Đạo – Nho cùng tồn tại và dung hợp với tín ngưỡng dân gian). Chốt từ khóa: Lý – Trần = Tam giáo đồng nguyên."
+    },
+    {
+      "id": "ls10-cd04-q6",
+      "question": "Điểm chung về kinh tế của nền văn minh Đông Nam Á cổ – trung đại và văn minh Đại Việt là gì?",
+      "options": [
+        "Đều lấy sản xuất nông nghiệp trồng lúa nước làm nền tảng chủ đạo.",
+        "Đều phát triển chủ yếu dựa vào kinh tế du mục trên các thảo nguyên.",
+        "Đều hoàn toàn đóng cửa, không có hoạt động giao thương đường biển.",
+        "Đều sớm chuyển sang nền sản xuất đại công nghiệp cơ khí từ thế kỉ XV."
+      ],
+      "correctIndex": 0,
+      "explanation": "Cả văn minh Đông Nam Á và văn minh Đại Việt đều dựa trên nền tảng nông nghiệp trồng lúa nước vùng nhiệt đới gió mùa. Chốt từ khóa: Nền tảng nông nghiệp trồng lúa nước."
+    },
+    {
+      "id": "ls10-cd04-q7",
+      "question": "Quá trình tiếp thu văn minh Trung Hoa và Ấn Độ vào văn minh Đại Việt (cũng như văn minh Đông Nam Á) để lại bài học gì cho công cuộc hội nhập văn hóa quốc tế của Việt Nam hiện nay?",
+      "options": [
+        "Tiếp thu toàn bộ các yếu tố văn hóa ngoại lai để thay thế văn hóa truyền thống.",
+        "Khép kín văn hóa dân tộc nhằm ngăn chặn tuyệt đối mọi ảnh hưởng từ bên ngoài.",
+        "Tiếp thu có chọn lọc tinh hoa văn hóa nhân loại trên cơ sở giữ vững bản sắc dân tộc.",
+        "Chỉ tiếp thu văn hóa của các nước láng giềng có chung biên giới trên bộ."
+      ],
+      "correctIndex": 2,
+      "explanation": "Giao lưu – tiếp biến thành công luôn dựa trên nguyên tắc tiếp thu có chọn lọc gắn với giữ vững bản sắc bản địa. Chốt từ khóa: Tiếp thu có chọn lọc + giữ vững bản sắc."
+    }
+  ]
+}

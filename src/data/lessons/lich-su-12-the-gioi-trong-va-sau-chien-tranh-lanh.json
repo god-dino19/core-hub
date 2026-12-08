@@ -1,0 +1,126 @@
+{
+  "id": "lich-su-12-the-gioi-trong-va-sau-chien-tranh-lanh",
+  "title": "Thế giới trong và sau Chiến tranh lạnh",
+  "subject": "lich_su",
+  "grade": "12",
+  "scope": "HSA_ONLY",
+  "examScope": "HSA_ONLY",
+  "estimatedMinutes": 15,
+  "tags": [
+    "Lịch sử 12",
+    "HSA Q02",
+    "Trật tự hai cực I-an-ta",
+    "Chiến tranh lạnh",
+    "Liên Hợp Quốc",
+    "Đa cực"
+  ],
+  "essence3Min": "**Mạch vận động bản chất:** Kết thúc Chiến tranh thế giới thứ hai, thế giới không bước vào hòa bình thực sự mà tái cấu trúc theo **Trật tự hai cực I-an-ta** (Mỹ – Liên Xô chia phạm vi ảnh hưởng). Song song với cơ chế điều phối hòa bình toàn cầu là **Liên Hợp Quốc**, sự đối đầu ý thức hệ và lợi ích đã đẩy hai siêu cường vào cuộc **Chiến tranh lạnh** kéo dài hơn bốn thập kỷ (1947–1989). Khi Liên Xô tan rã (1991), Trật tự hai cực sụp đổ, thế giới chuyển dịch sang **xu thế đa cực, nhiều trung tâm**, lấy phát triển kinh tế làm trọng tâm và thúc đẩy toàn cầu hóa.\n\n### So sánh chống bẫy nhiễu HSA: Trật tự hai cực I-an-ta (1945–1991) ↔ Trật tự thế giới sau Chiến tranh lạnh (1991–nay)\n- **Cấu trúc quyền lực:** **Hai cực đối đầu** (Mỹ – Liên Xô), chi phối toàn bộ quan hệ quốc tế ↔ **Xu thế đa cực**, nhiều trung tâm quyền lực (Mỹ, Trung Quốc, EU, Nhật Bản, Nga, Ấn Độ).\n- **Trọng tâm cạnh tranh:** Chạy đua vũ trang, đối đầu quân sự – ý thức hệ, chiến tranh cục bộ ủy nhiệm ↔ Lấy **phát triển kinh tế** làm trọng tâm, cạnh tranh khoa học – công nghệ và ảnh hưởng địa chính trị.\n- **Phương thức quan hệ:** Đối đầu gay gắt (1947–1972), hòa hoãn nhưng vẫn đối trọng (1972–1989) ↔ **Đối thoại, thỏa hiệp, hợp tác** và cạnh tranh đan xen (không triệt tiêu nhau).\n- **Bẫy nhiễu từ khóa HSA:** Nhầm **1989** (chấm dứt Chiến tranh lạnh) với **1991** (sụp đổ hoàn toàn Trật tự hai cực I-an-ta) ↔ Nhầm Mỹ đã thiết lập thành công **trật tự đơn cực** (thực tế: Mỹ *tham vọng* đơn cực nhưng *không thể* thực hiện trước sự trỗi dậy của các cực khác).",
+  "coreFormulas": [
+    {
+      "label": "Hình thành Trật tự hai cực & Liên Hợp Quốc (1945)",
+      "latex": "\\text{I-an-ta (2/1945)} \\rightarrow \\text{Xan Phran-xi-xcô (4--6/1945)} \\rightarrow \\text{Hiến chương LHQ (24/10/1945)}",
+      "note": "Đặt nền móng Trật tự hai cực I-an-ta và xác lập khuôn khổ pháp lý của **Liên Hợp Quốc**."
+    },
+    {
+      "label": "Diễn biến & Chấm dứt Chiến tranh lạnh (1947–1991)",
+      "latex": "\\text{Học thuyết Tơ-ru-man (1947)} \\rightarrow \\text{NATO (1949) \\& Vác-sa-va (1955)} \\rightarrow \\text{Hòa hoãn (1972)} \\rightarrow \\text{Man-ta (1989)} \\rightarrow \\text{Liên Xô tan rã (1991)}",
+      "note": "Từ khởi phát Chiến tranh lạnh, xác lập hoàn chỉnh hai cực đến xói mòn, chấm dứt đối đầu Đông – Tây và sụp đổ hoàn toàn Trật tự hai cực, mở ra **xu thế đa cực**."
+    }
+  ],
+  "hsaStream": {
+    "focus": "Phân biệt chính xác mốc 1989 (chấm dứt Chiến tranh lạnh tại Man-ta) với mốc 1991 (Liên Xô tan rã, chấm dứt Trật tự hai cực I-an-ta); nắm rõ bản chất và nguyên tắc hoạt động của Liên Hợp Quốc.",
+    "tips": [
+      "Phân biệt rạch ròi: **1989** = tuyên bố chấm dứt Chiến tranh lạnh; **1991** = Trật tự hai cực I-an-ta chính thức sụp đổ.",
+      "Mỹ có *tham vọng* thiết lập trật tự đơn cực sau 1991 nhưng **không thể thực hiện** trước sự vươn lên của các trung tâm quyền lực khác (xu thế đa cực).",
+      "Phân biệt **Hội nghị I-an-ta (2/1945)** (khung trật tự vĩ mô + chủ trương lập LHQ) với **Hội nghị Pốt-xđam (7–8/1945)** (cụ thể hóa xử lý nước Đức và giao Anh/Trung Hoa Dân quốc giải giáp quân Nhật ở Đông Dương)."
+    ],
+    "miniExample": "**Sử liệu gốc (Lời mở đầu Hiến chương Liên Hợp Quốc, thông qua tại Hội nghị Xan Phran-xi-xcô, 1945):** «Chúng tôi, nhân dân các nước Liên hợp quốc, quyết tâm phòng ngừa cho những thế hệ tương lai khỏi thảm họa chiến tranh đã hai lần trong đời chúng ta gây cho nhân loại đau thương không xiết kể, và một lần nữa khẳng định niềm tin vào những quyền cơ bản của con người, vào nhân phẩm và giá trị của con người, vào quyền bình đẳng giữa nam và nữ, giữa các quốc gia lớn và nhỏ...»"
+  },
+  "practice": [
+    {
+      "id": "ls12-cd11-q1",
+      "question": "[Câu hỏi chùm tư liệu] Dựa vào Lời mở đầu Hiến chương Liên Hợp Quốc (1945): \"Chúng tôi, nhân dân các nước Liên hợp quốc, quyết tâm phòng ngừa cho những thế hệ tương lai khỏi thảm họa chiến tranh... khẳng định niềm tin vào những quyền cơ bản của con người... vào quyền bình đẳng giữa nam và nữ, giữa các quốc gia lớn và nhỏ...\" — Theo đoạn trích, mục tiêu hàng đầu được nhân dân các nước Liên Hợp Quốc khẳng định khi thông qua Hiến chương là gì?",
+      "options": [
+        "Thiết lập trật tự kinh tế tự do mới trên phạm vi toàn cầu.",
+        "Phòng ngừa cho các thế hệ tương lai khỏi thảm họa chiến tranh.",
+        "Xóa bỏ hoàn toàn hệ thống thuộc địa của chủ nghĩa thực dân cũ.",
+        "Phân chia lại phạm vi ảnh hưởng giữa các nước thắng trận."
+      ],
+      "correctIndex": 1,
+      "explanation": "Thông tin trực tiếp ở vế đầu đoạn trích: \"quyết tâm phòng ngừa cho những thế hệ tương lai khỏi thảm họa chiến tranh...\"."
+    },
+    {
+      "id": "ls12-cd11-q2",
+      "question": "[Câu hỏi chùm tư liệu] Dựa vào Lời mở đầu Hiến chương Liên Hợp Quốc (1945): Nguyên tắc \"quyền bình đẳng giữa các quốc gia lớn và nhỏ\" trong đoạn trích phản ánh nội dung cốt lõi nào trong nguyên tắc hoạt động của Liên Hợp Quốc?",
+      "options": [
+        "Không can thiệp vào công việc nội bộ của bất kỳ quốc gia nào.",
+        "Sự nhất trí giữa năm nước ủy viên thường trực Hội đồng Bảo an.",
+        "Bình đẳng chủ quyền giữa các quốc gia thành viên.",
+        "Giải quyết các tranh chấp quốc tế bằng biện pháp hòa bình."
+      ],
+      "correctIndex": 2,
+      "explanation": "Khẳng định quyền bình đẳng giữa quốc gia lớn và nhỏ chính là biểu hiện trực tiếp của nguyên tắc bình đẳng chủ quyền quốc gia trong Hiến chương."
+    },
+    {
+      "id": "ls12-cd11-q3",
+      "question": "[Câu hỏi chùm tư liệu] Từ tinh thần của Lời mở đầu Hiến chương Liên Hợp Quốc (1945) và thực tiễn hoạt động của Liên Hợp Quốc từ năm 1945 đến nay, nhận xét nào sau đây là đúng nhất về vai trò của tổ chức này?",
+      "options": [
+        "Đã ngăn chặn triệt để mọi cuộc xung đột vũ trang cục bộ trên thế giới.",
+        "Chỉ bảo vệ lợi ích của các cường quốc thuộc Hội đồng Bảo an.",
+        "Tạo ra khuôn khổ pháp lý và diễn đàn đa phương để duy trì hòa bình, thúc đẩy nhân quyền và phát triển.",
+        "Đóng vai trò là chính phủ siêu quốc gia có quyền áp đặt luật pháp lên mọi nước thành viên."
+      ],
+      "correctIndex": 2,
+      "explanation": "LHQ không thể triệt tiêu mọi xung đột cục bộ (loại A) và không phải chính phủ siêu quốc gia (loại D), nhưng là diễn đàn đa phương then chốt giữ gìn hòa bình, thúc đẩy phát triển và nhân quyền."
+    },
+    {
+      "id": "ls12-cd11-q4",
+      "question": "Sự kiện nào sau đây đánh dấu Trật tự thế giới hai cực I-an-ta chính thức sụp đổ?",
+      "options": [
+        "Chiến tranh lạnh được tuyên bố chấm dứt tại Man-ta (1989).",
+        "Chế độ xã hội chủ nghĩa ở các nước Đông Âu sụp đổ (1989).",
+        "Liên bang Cộng hòa xã hội chủ nghĩa Xô viết tan rã (1991).",
+        "Bức tường Béc-lin sụp đổ, nước Đức thống nhất (1989–1990)."
+      ],
+      "correctIndex": 2,
+      "explanation": "Chốt từ khóa: Trật tự hai cực I-an-ta sụp đổ = Liên Xô tan rã (12/1991)."
+    },
+    {
+      "id": "ls12-cd11-q5",
+      "question": "Điểm khác biệt căn bản về nội dung giữa Hội nghị I-an-ta (2/1945) và Hội nghị Pốt-xđam (7–8/1945) là gì?",
+      "options": [
+        "Hội nghị I-an-ta bàn về việc tiêu diệt phát xít Đức và Nhật, còn Hội nghị Pốt-xđam chỉ bàn về vấn đề Nhật Bản.",
+        "Hội nghị I-an-ta phân chia phạm vi ảnh hưởng vĩ mô và lập Liên Hợp Quốc, còn Hội nghị Pốt-xđam cụ thể hóa việc giải giáp quân Nhật ở Đông Dương và xử lý nước Đức sau chiến tranh.",
+        "Hội nghị I-an-ta có sự tham gia của Trung Quốc, còn Hội nghị Pốt-xđam chỉ có Liên Xô, Mỹ, Anh.",
+        "Hội nghị I-an-ta diễn ra khi chiến tranh đã kết thúc, còn Hội nghị Pốt-xđam diễn ra khi chiến tranh mới bùng nổ."
+      ],
+      "correctIndex": 1,
+      "explanation": "Chốt từ khóa: I-an-ta (khung trật tự vĩ mô + LHQ) vs Pốt-xđam (cụ thể hóa xử lý Đức + giao Anh/Trung Hoa Dân quốc giải giáp Nhật ở Đông Dương)."
+    },
+    {
+      "id": "ls12-cd11-q6",
+      "question": "Nhân tố nào đóng vai trò quyết định buộc các cường quốc chuyển từ đối đầu Chiến tranh lạnh sang xu thế đối thoại, hợp tác vào cuối thập niên 80 của thế kỷ XX?",
+      "options": [
+        "Sự vươn lên mạnh mẽ của phong trào giải phóng dân tộc ở châu Phi.",
+        "Cuộc chạy đua vũ trang kéo dài làm suy giảm thế mạnh kinh tế – tài chính của cả Mỹ và Liên Xô.",
+        "Sự ra đời của Hiệp hội các quốc gia Đông Nam Á (ASEAN).",
+        "Tổ chức Hiệp ước Bắc Đại Tây Dương (NATO) tuyên bố giải thể."
+      ],
+      "correctIndex": 1,
+      "explanation": "Chốt từ khóa: Chạy đua vũ trang làm suy yếu cả hai siêu cường -> cần hòa hoãn để phục hồi kinh tế."
+    },
+    {
+      "id": "ls12-cd11-q7",
+      "question": "Đặc điểm nổi bật của trật tự thế giới đang định hình sau Chiến tranh lạnh đặt ra thách thức trực tiếp nào đối với các quốc gia đang phát triển như Việt Nam?",
+      "options": [
+        "Nguy cơ bị lôi kéo vào hai khối quân sự đối đầu trực diện Đông – Tây.",
+        "Phải lựa chọn đứng hẳn về một cực quyền lực để bảo đảm an ninh quốc gia.",
+        "Cạnh tranh kinh tế – công nghệ gay gắt và sức ép giữ vững độc lập, tự chủ trong quan hệ đa phương.",
+        "Sự chấm dứt hoàn toàn của xu thế toàn cầu hóa và hội nhập khu vực."
+      ],
+      "correctIndex": 2,
+      "explanation": "Chốt từ khóa: Thế giới đa cực + toàn cầu hóa -> thách thức cạnh tranh và bài toán giữ vững độc lập, tự chủ."
+    }
+  ],
+  "visualModelId": "hist-timeline-builder"
+}

@@ -1,0 +1,75 @@
+{
+  "id": "khtn-tsa-02-bang-da-bien-do-thi",
+  "title": "Mô-đun 2: Bảng số liệu đa biến & Phân tích đồ thị (Chủ đề 2, 5, 10 TSA)",
+  "subject": "khtn_tsa",
+  "grade": "12",
+  "scope": "TSA_ONLY",
+  "examScope": "TSA_ONLY",
+  "visualModelId": "science-chart-blitz",
+  "estimatedMinutes": 20,
+  "tags": [
+    "KHTN TSA",
+    "Bảng đa biến",
+    "Đồ thị thực nghiệm",
+    "Bão hòa"
+  ],
+  "essence3Min": "Mô-đun 2 ánh xạ **Chủ đề 2 (Nhận biết bảng/đồ thị)**, **Chủ đề 5 (Phân tích bảng/đồ thị)** và **Chủ đề 10 (Biểu diễn kết quả thực nghiệm)** trong Cẩm nang TSA:\n\n- **Bước 1 — Đọc khung tọa độ và đơn vị trước khi đọc lời dẫn:** Xác định đại lượng trục hoành $X$ (biến độc lập), trục tung $Y$ (biến phụ thuộc), hệ số nhân (như $\\times 10^3$ hay thang lôgarit $\\log_{10}$) và chú giải từng đường.\n- **Bước 2 — Khóa biến kiểm soát khi đọc bảng đa biến:** Với bảng chứa từ 3 đại lượng trở lên (Nhiệt độ, pH, Hoạt độ enzyme), muốn kết luận ảnh hưởng của Nhiệt độ thì chỉ so sánh các ô **cùng mức pH**; muốn đánh giá pH thì chỉ đối chiếu các ô **cùng mức Nhiệt độ**.\n- **Bước 3 — Phân vùng hình dạng đường cong:** Nhận diện vùng tuyến tính (độ dốc $\\Delta Y/\\Delta X$ ổn định), vùng phi tuyến bão hòa (độ dốc tiến về $0$, tiệm cận ngang) và điểm cực trị.",
+  "coreFormulas": [
+    {
+      "label": "Phương trình Michaelis–Menten (Đồ thị bão hòa enzyme)",
+      "latex": "v = \\frac{V_{\\max}[S]}{K_m + [S]} \\quad \\text{(tại } [S] = K_m \\Rightarrow v = \\frac{V_{\\max}}{2}\\text{)}",
+      "note": "Khi $[S] \\gg K_m$, hầu hết trung tâm hoạt động enzyme bị chiếm đầy $\\Rightarrow$ tốc độ tăng chậm dần (bão hòa)."
+    },
+    {
+      "label": "Độ dốc trung bình trên đoạn [X1, X2]",
+      "latex": "\\bar{k} = \\frac{Y_2 - Y_1}{X_2 - X_1}",
+      "note": "Phân biệt rõ **độ dốc giảm** (tăng chậm lại) với **giá trị $Y$ giảm**."
+    }
+  ],
+  "tsaStream": {
+    "focus": "2 Bài tập minh họa chuẩn TSA kèm lời giải từng bước (Ánh xạ Chủ đề 2, 5, 10):",
+    "tips": [
+      "**Bài tập minh họa 2.1 (Đồ thị phi tuyến & điểm bão hòa):** Phản ứng enzyme có $V_{\\max} = 120{,}0\\ \\mu\\text{mol/(L}\\cdot\\text{phút)}$. Bảng đo: $[S] = 0; 3; 5; 10; 15; 30; 60; 120; 200\\text{ mM}$ ứng với $v = 0{,}0; 20{,}0; 30{,}0; 48{,}0; 60{,}0; 80{,}0; 96{,}0; 106{,}7; 111{,}6$.\n  - *(a) Tìm $K_m$:* Một nửa $V_{\\max}$ là $120{,}0/2 = 60{,}0$. Tra bảng tại $v = 60{,}0$ thu được **$K_m = 15\\text{ mM}$**.\n  - *(b) So sánh độ dốc:* Khoảng $0\\text{–}3\\text{ mM}$ có độ dốc $(20{,}0-0)/3 = 6{,}67\\ \\mu\\text{mol/(L}\\cdot\\text{phút}\\cdot\\text{mM)}$. Khoảng $120\\text{–}200\\text{ mM}$ giảm hơn 100 lần xuống $(111{,}63 - 106{,}67)/80 \\approx 0{,}062$. Chứng tỏ khi $[S] > 120\\text{ mM}$, enzyme tiệm cận trạng thái bão hòa.",
+      "**Bài tập minh họa 2.2 (Bảng đa biến & cực trị):** Hoạt độ tương đối (%) theo nhiệt độ $20, 30, 40, 50, 60, 70, 80\\ ^\\circ\\text{C}$:\n  - Amylase A (pH = 7): `28 | 62 | 95 | 74 | 31 | 6 | 0`\n  - Amylase A (pH = 5): `14 | 33 | 52 | 38 | 12 | 2 | 0`\n  - Amylase B (pH = 7): `12 | 25 | 48 | 76 | 98 | 88 | 54`\n  - *Kết luận đúng:* Ở $60\\ ^\\circ\\text{C}$, pH = 7, Amylase B đạt $98\\%$ cao gấp $>3$ lần Amylase A ($31\\%$, $98/31 \\approx 3{,}16$). Bẫy: pH = 5 không dịch chuyển nhiệt độ tối ưu của A (vẫn là $40\\ ^\\circ\\text{C}$); ở $80\\ ^\\circ\\text{C}$ Amylase B vẫn còn $54\\%$."
+    ],
+    "miniExample": "Thang $\\log_{10}(\\text{CFU/mL})$ tăng từ $6{,}00$ lên $9{,}00$ tương ứng mật độ vi khuẩn tăng $10^9 / 10^6 = 10^3 = 1.000$ lần (không phải $1{,}5$ hay $3$ lần!)."
+  },
+  "practice": [
+    {
+      "id": "khtn2-q1",
+      "question": "Trong động học enzyme Michaelis–Menten với $V_{\\max} = 120{,}0\\ \\mu\\text{mol/(L}\\cdot\\text{phút)}$, tại $[S] = 15\\text{ mM}$ đo được $v = 60{,}0\\ \\mu\\text{mol/(L}\\cdot\\text{phút)}$. Hằng số $K_m$ bằng:",
+      "options": [
+        "$7{,}5\\text{ mM}$",
+        "$15\\text{ mM}$",
+        "$30\\text{ mM}$",
+        "$60\\text{ mM}$"
+      ],
+      "correctIndex": 1,
+      "explanation": "$K_m$ là nồng độ cơ chất tại đó $v = V_{\\max}/2 = 60{,}0 \\Rightarrow K_m = 15\\text{ mM}$."
+    },
+    {
+      "id": "khtn2-q2",
+      "question": "Dựa vào bảng hoạt độ Amylase A và B, phát biểu nào sau đây **ĐÚNG**?",
+      "options": [
+        "Giảm pH từ 7 xuống 5 làm dịch chuyển nhiệt độ tối ưu của Amylase A từ $40\\ ^\\circ\\text{C}$ sang $30\\ ^\\circ\\text{C}$.",
+        "Trong toàn bộ khoảng $20\\text{–}80\\ ^\\circ\\text{C}$ ở pH = 7, Amylase B luôn cao hơn Amylase A.",
+        "Ở $60\\ ^\\circ\\text{C}$ và pH = 7, hoạt độ Amylase B cao gấp hơn 3 lần Amylase A.",
+        "Ở $80\\ ^\\circ\\text{C}$, cả hai enzyme đều mất sạch hoạt tính."
+      ],
+      "correctIndex": 2,
+      "explanation": "Tại $60\\ ^\\circ\\text{C}$, pH = 7: B đạt $98\\%$, A đạt $31\\%$ ($98/31 \\approx 3{,}16 > 3$)."
+    },
+    {
+      "id": "khtn2-q3",
+      "question": "Một đồ thị có trục tung là $\\log_{10}(N)$. Khi giá trị đọc trên trục tung tăng từ $5{,}0$ lên $8{,}0$, đại lượng $N$ thực tế đã tăng bao nhiêu lần?",
+      "options": [
+        "$1{,}6$ lần",
+        "$3$ lần",
+        "$100$ lần",
+        "$1.000$ lần"
+      ],
+      "correctIndex": 3,
+      "explanation": "$10^8 / 10^5 = 10^3 = 1.000$ lần."
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "id": "hoa-hoc-12-disaccharide-va-polysaccharide",
+  "title": "Carbohydrate: Disaccharide và Polysaccharide",
+  "subject": "hoa_hoc",
+  "grade": "12",
+  "scope": "BOTH",
+  "examScope": "BOTH",
+  "estimatedMinutes": 20,
+  "tags": [
+    "Hóa học 12",
+    "Chương 14",
+    "Saccharose",
+    "Maltose",
+    "Tinh bột",
+    "Cellulose",
+    "HSA",
+    "TSA",
+    "IUPAC"
+  ],
+  "essence3Min": "Quy luật then chốt quyết định tính khử của disaccharide nằm ở **nhóm $-\\text{OH}$ hemiacetal tự do**:\n- **Saccharose** ($\\text{C}_{12}\\text{H}_{22}\\text{O}_{11}$) dùng chính nhóm $-\\text{OH}$ hemiacetal của $\\alpha$-glucose và $-\\text{OH}$ hemiketal của $\\beta$-fructose để khóa nhau qua liên kết $\\alpha$-1,2-glycoside. Vì không còn nhóm $-\\text{OH}$ hemiacetal tự do, saccharose **chỉ tồn tại dạng mạch vòng**, không mở vòng được nên **không tráng bạc** và **không làm mất màu nước $\\text{Br}_2$**.\n- **Maltose** ($\\text{C}_{12}\\text{H}_{22}\\text{O}_{11}$) nối hai đơn vị $\\alpha$-glucose qua liên kết $\\alpha$-1,4-glycoside nên vẫn còn một nhóm $-\\text{OH}$ hemiacetal tự do, do đó mở vòng được, **tráng bạc và làm mất màu nước $\\text{Br}_2$**. Cả saccharose và maltose đều hòa tan $\\text{Cu(OH)}_2$ tạo **dung dịch xanh lam**.\n\nVới polysaccharide ($(\\text{C}_6\\text{H}_{10}\\text{O}_5)_n$):\n- **Tinh bột** gồm *amylose* (mạch xoắn lò xo $\\alpha$-1,4-glycoside, bắt giữ phân tử $\\text{I}_2$ tạo **màu xanh tím đặc trưng**) và *amylopectin* (mạch phân nhánh có thêm liên kết $\\alpha$-1,6-glycoside).\n- **Cellulose** cấu tạo từ các đơn vị $\\beta$-glucose nối qua liên kết $\\beta$-1,4-glycoside tạo **mạch thẳng không nhánh**; mỗi mắt xích còn 3 nhóm $-\\text{OH}$ tự do nên phản ứng với $\\text{HNO}_3$ đặc (tạo cellulose trinitrate làm thuốc súng không khói) và **tan trong nước Schweizer**.",
+  "coreFormulas": [
+    {
+      "label": "Thủy phân Disaccharide (Saccharose và Maltose)",
+      "latex": "\\text{C}_{12}\\text{H}_{22}\\text{O}_{11} + \\text{H}_2\\text{O} \\xrightarrow{\\text{H}^+\\text{ / enzyme}} \\text{C}_6\\text{H}_{12}\\text{O}_6 + \\text{C}_6\\text{H}_{12}\\text{O}_6",
+      "note": "Saccharose thủy phân tạo **1 glucose + 1 fructose**; Maltose thủy phân tạo **2 glucose**. Lưu ý: 1 mol saccharose thủy phân sinh tổng cộng **4 mol $\\text{Ag}$** khi tráng bạc."
+    },
+    {
+      "label": "Thủy phân Polysaccharide (Tinh bột và Cellulose)",
+      "latex": "(\\text{C}_6\\text{H}_{10}\\text{O}_5)_n + n\\text{H}_2\\text{O} \\xrightarrow{\\text{H}^+\\text{ / enzyme}} n\\text{C}_6\\text{H}_{12}\\text{O}_6",
+      "note": "Hệ số quy đổi khối lượng từ tinh bột/cellulose ($M = 162n$) sang glucose ($M = 180n$) là $\\frac{180}{162} = \\frac{10}{9}$."
+    },
+    {
+      "label": "Nitro hóa Cellulose (chế tạo thuốc súng không khói)",
+      "latex": "[\\text{C}_6\\text{H}_7\\text{O}_2(\\text{OH})_3]_n + 3n\\text{HNO}_3 \\xrightarrow{\\text{H}_2\\text{SO}_4\\text{ đặc},\\ t^\\circ} [\\text{C}_6\\text{H}_7\\text{O}_2(\\text{ONO}_2)_3]_n + 3n\\text{H}_2\\text{O}",
+      "note": "Mỗi mắt xích cellulose ($162$) chuyển thành mắt xích cellulose trinitrate ($M = 297$)."
+    }
+  ],
+  "hsaStream": {
+    "focus": "Trọng tâm HSA Q02: Chuỗi hiệu suất tinh bột $\\rightarrow$ glucose $\\rightarrow$ ethanol; cellulose $\\rightarrow$ cellulose trinitrate; và bài toán thủy phân không hoàn toàn saccharose kết hợp phản ứng tráng bạc.",
+    "tips": [
+      "Thủy phân không hoàn toàn saccharose: chỉ phần saccharose bị thủy phân mới tạo glucose + fructose và sinh $4\\text{ Ag}$/mol; phần saccharose dư không tráng bạc.",
+      "Ghi nhớ nhanh $M$ mắt xích: cellulose $= 162$, cellulose trinitrate $= 297$."
+    ],
+    "miniExample": "Thủy phân một phần $0,1\\text{ mol}$ saccharose rồi tráng bạc thu được $0,32\\text{ mol Ag}$ $\\implies n_{\\text{saccharose thủy phân}} = \\frac{0,32}{4} = 0,08\\text{ mol} \\implies H = 80\\%$."
+  },
+  "tsaStream": {
+    "focus": "Trọng tâm TSA: Bẫy thao tác trung hòa acid sau thủy phân tinh bột/saccharose và phân tích số liệu thực nghiệm thủy phân tinh bột bằng enzyme.",
+    "tips": [
+      "Sau khi đun tinh bột/saccharose với $\\text{H}_2\\text{SO}_4$ loãng, bắt buộc phải trung hòa hết acid dư bằng $\\text{NaHCO}_3$ hoặc $\\text{NaOH}$ trước khi thử Tollens hay $\\text{Cu(OH)}_2$.",
+      "Phân biệt tác nhân sinh học (enzyme amylase, ví dụ Stargen 002 ở $\\text{pH} = 4,2$ đạt hiệu suất $89,6\\%$ ở $55\\ ^\\circ\\text{C}$) với xúc tác hóa học ($\\text{H}^+$)."
+    ],
+    "miniExample": "Nhỏ vài giọt dung dịch $\\text{I}_2$ vào hồ tinh bột thấy xuất hiện màu xanh tím; đun nóng dung dịch mất màu xanh tím, để nguội màu xanh tím xuất hiện trở lại."
+  },
+  "practice": [
+    {
+      "id": "hh12-c14-2-q1",
+      "question": "Trong chế biến thực phẩm, siro \"đường nghịch chuyển\" được điều chế bằng cách đun sôi nhẹ dung dịch saccharose với nước cốt chanh tươi (chứa citric acid) đến khoảng $114\\ ^\\circ\\text{C}$. Vai trò của nước cốt chanh trong quá trình này là gì?",
+      "options": [
+        "Chất oxi hóa chuyển saccharose thành acid.",
+        "Cung cấp môi trường acid làm chất xúc tác cho phản ứng thủy phân saccharose.",
+        "Chất khử ngăn không cho đường bị kết tinh lại.",
+        "Dung môi hòa tan hoàn toàn hỗn hợp sản phẩm."
+      ],
+      "correctIndex": 1,
+      "explanation": "Nước cốt chanh chứa citric acid cung cấp ion $\\text{H}^+$ (môi trường acid) đóng vai trò **chất xúc tác** giúp phản ứng thủy phân saccharose thành glucose và fructose xảy ra nhanh hơn.\n**Chốt từ khóa**: Acid trong thủy phân saccharose = chất xúc tác."
+    },
+    {
+      "id": "hh12-c14-2-q2",
+      "question": "Phát biểu nào sau đây đúng về cấu tạo các polysaccharide?",
+      "options": [
+        "Amylose có mạch phân nhánh chứa liên kết $\\alpha$-1,6-glycoside.",
+        "Cellulose cấu tạo từ các đơn vị $\\beta$-glucose liên kết qua liên kết $\\beta$-1,4-glycoside.",
+        "Amylopectin chỉ chứa các liên kết $\\beta$-1,4-glycoside.",
+        "Tinh bột và cellulose là hai đồng phân của nhau."
+      ],
+      "correctIndex": 1,
+      "explanation": "Cellulose cấu tạo từ các đơn vị $\\beta$-glucose nối với nhau qua liên kết $\\beta$-1,4-glycoside tạo chuỗi không nhánh. Amylose mạch không nhánh ($\\alpha$-1,4); amylopectin mạch phân nhánh ($\\alpha$-1,4 và $\\alpha$-1,6). Tinh bột và cellulose có hệ số $n$ khác nhau nên không phải đồng phân.\n**Chốt từ khóa**: Cellulose = $\\beta$-1,4-glycoside; Tinh bột $\\neq$ đồng phân cellulose."
+    },
+    {
+      "id": "hh12-c14-2-q3",
+      "question": "Xét hai disaccharide đồng phân là saccharose và maltose ($\\text{C}_{12}\\text{H}_{22}\\text{O}_{11}$):\n(a) Saccharose cấu tạo từ một đơn vị $\\alpha$-glucose và một đơn vị $\\beta$-fructose qua liên kết $\\alpha$-1,2-glycoside.\n(b) Trong dung dịch, cả saccharose và maltose đều tồn tại đồng thời dạng mạch vòng và dạng mở vòng.\n(c) Maltose có khả năng phản ứng với thuốc thử Tollens và làm mất màu nước bromine.\n(d) Thủy phân hoàn toàn saccharose hay maltose đều chỉ thu được một loại monosaccharide duy nhất.\n\nTổ hợp nhận định Đúng/Sai theo thứ tự (a)–(b)–(c)–(d) là:",
+      "options": [
+        "Đúng – Sai – Đúng – Sai",
+        "Đúng – Đúng – Sai – Sai",
+        "Sai – Sai – Đúng – Đúng",
+        "Đúng – Sai – Sai – Đúng"
+      ],
+      "correctIndex": 0,
+      "explanation": "(a) **Đúng**.\n(b) **Sai**: Saccharose không còn nhóm $-\\text{OH}$ hemiacetal nên chỉ tồn tại ở dạng mạch vòng.\n(c) **Đúng**: Maltose còn nhóm $-\\text{OH}$ hemiacetal tự do nên mở vòng tạo nhóm $-\\text{CHO}$.\n(d) **Sai**: Saccharose thủy phân thu được hai loại monosaccharide là glucose và fructose.\n**Chốt từ khóa**: Saccharose = mạch vòng (không tráng bạc, thủy phân 2 loại đường); Maltose = mở vòng được (tráng bạc, thủy phân 2 glucose)."
+    },
+    {
+      "id": "hh12-c14-2-q4",
+      "question": "Đun nóng $16,2\\text{ kg}$ cellulose với lượng dư hỗn hợp $\\text{HNO}_3$ đặc và $\\text{H}_2\\text{SO}_4$ đặc để sản xuất cellulose trinitrate, hiệu suất phản ứng đạt $80\\%$. Khối lượng cellulose trinitrate thu được là bao nhiêu kg?",
+      "options": [
+        "29,70 kg",
+        "23,76 kg",
+        "37,12 kg",
+        "18,90 kg"
+      ],
+      "correctIndex": 1,
+      "explanation": "Bước 1: Phương trình: $[\\text{C}_6\\text{H}_7\\text{O}_2(\\text{OH})_3]_n + 3n\\text{HNO}_3 \\xrightarrow{\\text{H}_2\\text{SO}_4\\text{ đặc},\\ t^\\circ} [\\text{C}_6\\text{H}_7\\text{O}_2(\\text{ONO}_2)_3]_n + 3n\\text{H}_2\\text{O}$.\nBước 2: Số mol mắt xích cellulose: $n_{\\text{mắt xích}} = \\frac{16,2}{162} = 0,1\\text{ kmol}$. Phân tử khối một mắt xích cellulose trinitrate là $297$.\nBước 3: Khối lượng sản phẩm thực tế: $m = 0,1 \\times 297 \\times 80\\% = 23,76\\text{ kg}$.\n**Chốt từ khóa**: Mắt xích cellulose $= 162$; cellulose trinitrate $= 297$."
+    },
+    {
+      "id": "hh12-c14-2-q5",
+      "question": "Đun nóng dung dịch chứa $34,2\\text{ g}$ saccharose với dung dịch $\\text{H}_2\\text{SO}_4$ loãng một thời gian, trung hòa hoàn toàn acid dư rồi cho toàn bộ dung dịch thu được phản ứng với lượng dư thuốc thử Tollens đun nóng, thu được $34,56\\text{ g}$ kết tủa bạc. Hiệu suất phản ứng thủy phân saccharose là bao nhiêu phần trăm?",
+      "options": [
+        "60%",
+        "75%",
+        "80%",
+        "90%"
+      ],
+      "correctIndex": 2,
+      "explanation": "Bước 1: Tính số mol: $n_{\\text{saccharose ban đầu}} = \\frac{34,2}{342} = 0,1\\text{ mol}$; $n_{\\text{Ag}} = \\frac{34,56}{108} = 0,32\\text{ mol}$.\nBước 2: Mỗi mol saccharose thủy phân tạo 1 mol glucose và 1 mol fructose, sinh tổng cộng $4\\text{ mol Ag}$ (saccharose chưa thủy phân không tráng bạc).\nBước 3: $n_{\\text{saccharose bị thủy phân}} = \\frac{0,32}{4} = 0,08\\text{ mol} \\implies H = \\frac{0,08}{0,1} \\times 100\\% = 80\\%$.\n**Chốt từ khóa**: 1 saccharose thủy phân $\\rightarrow$ $4\\text{ Ag}$."
+    }
+  ]
+}

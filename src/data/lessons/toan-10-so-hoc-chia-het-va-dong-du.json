@@ -1,0 +1,85 @@
+{
+  "id": "toan-10-so-hoc-chia-het-va-dong-du",
+  "title": "Số học TSA: Đếm ước, Chia hết, Đồng dư & Nghiệm nguyên",
+  "subject": "toan",
+  "grade": "10",
+  "scope": "TSA_ONLY",
+  "examScope": "TSA_ONLY",
+  "estimatedMinutes": 15,
+  "tags": [
+    "Toán 10",
+    "TSA",
+    "Số học",
+    "Đồng dư"
+  ],
+  "essence3Min": "Nếu bây giờ là 10 giờ sáng, hỏi 25 tiếng nữa đồng hồ chỉ mấy giờ? Bạn không cần đếm từng tiếng mà chỉ lấy $25$ chia $12$ dư $1$, rồi cộng $10 + 1 = 11$ giờ! Đó chính là cách **đồng dư thức** hoạt động — thay vì nâng một số khổng lồ lên mũ $2026$, ta rút gọn phần gốc về số dư bé xíu ($-1, 0, 1$) rồi mới nâng lũy thừa.\n\nChuyên đề Số học là mạch kiến thức đặc thù của kỳ thi TSA ĐHBK Hà Nội với 3 công cụ cốt lõi:\n- **Đếm ước qua thừa số nguyên tố**: Dựa trên quy tắc nhân số mũ (với $N = 2^4 \\cdot 3^2 \\cdot 5^1$, số ước dương là $5\\cdot 3\\cdot 2 = 30$, còn số ước nguyên phải nhân đôi để tính cả ước âm).\n- **Đồng dư thức & Legendre**: Tìm 1 hay 2 chữ số tận cùng thông qua $\\bmod 10$ hoặc $\\bmod 100$, và đếm số chữ số $0$ tận cùng của $n!$ bằng công thức $v_5(n!)$.\n- **Phương trình nghiệm nguyên**: Tách phần nguyên để ép mẫu số thành ước của tử số, đồng thời luôn cảnh giác với **số $0 \\in \\mathbb{N}$**.",
+  "coreFormulas": [
+    {
+      "label": "Đếm số ước & Tổng các ước của N",
+      "latex": "N = p_1^{\\alpha_1}\\cdots p_k^{\\alpha_k} \\Rightarrow d(N) = (\\alpha_1+1)\\cdots(\\alpha_k+1); \\quad \\sigma(N) = \\prod_{i=1}^k \\frac{p_i^{\\alpha_i+1}-1}{p_i-1}",
+      "note": "$d(N)$ là số ước nguyên dương; số ước nguyên là $2\\cdot d(N)$. **Lỗi sai kinh điển:** Đề hỏi \"số ước nguyên\" mà quên nhân 2 cho các ước âm, hoặc quên cộng 1 vào mỗi số mũ."
+    },
+    {
+      "label": "Phép chia có dư & Đồng dư thức",
+      "latex": "a \\equiv b \\pmod m \\Rightarrow a \\pm c \\equiv b \\pm c, \\; ac \\equiv bc, \\; a^k \\equiv b^k \\pmod m",
+      "note": "1 chữ số tận cùng $\\leftrightarrow \\bmod 10$; 2 chữ số tận cùng $\\leftrightarrow \\bmod 100$. **Lỗi sai kinh điển:** Chia hai vế đồng dư thức cho $d$ khi $\\gcd(d, m) \\ne 1$, hoặc nhầm dấu hiệu chia hết cho 4 (2 số cuối $\\vdots 4$) với 8."
+    },
+    {
+      "label": "Số chữ số 0 tận cùng của n! (Legendre)",
+      "latex": "v_p(n!) = \\left\\lfloor\\frac{n}{p}\\right\\rfloor + \\left\\lfloor\\frac{n}{p^2}\\right\\rfloor + \\left\\lfloor\\frac{n}{p^3}\\right\\rfloor + \\dots",
+      "note": "Số chữ số $0$ tận cùng của $n!$ bằng $v_5(n!)$. **Lỗi sai kinh điển:** Chỉ lấy $\\lfloor n/5 \\rfloor$ mà quên cộng tiếp $\\lfloor n/25 \\rfloor, \\lfloor n/125 \\rfloor\\dots$ (ví dụ $100!$ có $20+4=24$ chữ số $0$ tận cùng)."
+    },
+    {
+      "label": "Tập N vs N* & Số nguyên tố",
+      "latex": "\\mathbb{N} = \\{0; 1; 2; \\dots\\}; \\quad \\mathbb{N}^* = \\{1; 2; 3; \\dots\\}",
+      "note": "Số $1$ không phải số nguyên tố, cũng không phải hợp số; số $2$ là số nguyên tố chẵn duy nhất. **Lỗi sai kinh điển:** Quên $0 \\in \\mathbb{N}$ dẫn đến sai giá trị nhỏ nhất hoặc tính nhầm tích các phần tử khác $0$."
+    }
+  ],
+  "tsaStream": {
+    "focus": "Kết hợp tư duy đồng dư, tách phần nguyên nghiệm nguyên với 4 thao tác Casio giải nhanh Số học.",
+    "tips": [
+      "Phân tích thừa số nguyên tố trên Casio: fx-580VN X bấm số $\\to$ = $\\to$ SHIFT + °'\" (FACT); fx-880BTG bấm số $\\to$ EXE $\\to$ TOOLS $\\to$ [Prime Factor].",
+      "Tìm ƯCLN (GCD), BCNN (LCM) và phép chia có dư (÷R / Remainder) trên Casio giúp kiểm tra nhanh thương (biến E) và số dư (biến F).",
+      "Luôn cảnh giác với 3 từ khóa bẫy kinh điển: \"số tự nhiên\" (có số 0), \"ước nguyên\" (có ước âm) và \"tích tất cả phần tử\" (bằng 0 nếu tập có số 0)."
+    ],
+    "miniExample": "Tìm 2 chữ số tận cùng của $2^{2026}$: do $2^{2026}\\vdots 4$ và $2^{10}\\equiv -1\\pmod{25}$, ta có $2^{2026} = (2^{10})^{202}\\cdot 2^6 \\equiv 64 \\pmod{25}$, kết hợp $\\gcd(4,25)=1$ suy ra tận cùng là $64$."
+  },
+  "practice": [
+    {
+      "id": "t10-cd23-1-q1",
+      "question": "Số tự nhiên $N = 720$ có bao nhiêu ước là số nguyên?",
+      "options": [
+        "60",
+        "30",
+        "15",
+        "24"
+      ],
+      "correctIndex": 0,
+      "explanation": "Phân tích $720 = 2^4 \\cdot 3^2 \\cdot 5^1$. Số ước nguyên dương là $(4+1)(2+1)(1+1) = 30$. Vì đề hỏi ước nguyên (gồm cả ước âm và dương), tổng số ước là $2 \\cdot 30 = 60$. Phương án B (30) quên nhân đôi ước âm; D (24) quên cộng 1 hoặc nhầm lũy thừa; C chia nhầm cho 2."
+    },
+    {
+      "id": "t10-cd23-1-q2",
+      "question": "Cho $M$ là tập hợp tất cả các số tự nhiên $n$ thỏa mãn $\\frac{2n - 10}{n + 1}$ là một số nguyên. Xét 4 khẳng định sau:\n(a) Phần tử nhỏ nhất của tập hợp $M$ là $1$.\n(b) Tập hợp $M$ có đúng $6$ phần tử.\n(c) Tích tất cả các phần tử của tập hợp $M$ bằng $330$.\n(d) Tổng tất cả các phần tử của tập hợp $M$ bằng $22$.\nTổ hợp Đúng/Sai theo thứ tự (a)-(b)-(c)-(d) nào sau đây là chính xác?",
+      "options": [
+        "Sai – Đúng – Sai – Đúng",
+        "Đúng – Đúng – Đúng – Đúng",
+        "Sai – Đúng – Đúng – Đúng",
+        "Đúng – Đúng – Sai – Đúng"
+      ],
+      "correctIndex": 0,
+      "explanation": "Tách phần nguyên: $\\frac{2n - 10}{n + 1} = 2 - \\frac{12}{n + 1}$. Do $n \\in \\mathbb{N} \\Rightarrow n + 1 \\ge 1$ và $n + 1$ là ước dương của $12$, nên $n + 1 \\in \\{1; 2; 3; 4; 6; 12\\} \\Rightarrow M = \\{0; 1; 2; 3; 5; 11\\}$. Ý (a) sai vì phần tử nhỏ nhất là $0$ ($0 \\in \\mathbb{N}$). Ý (b) đúng vì $M$ có đúng $6$ phần tử. Ý (c) sai vì $0 \\in M$ làm tích toàn bộ phần tử bằng $0$ ($330$ là tích khi bỏ sót số $0$). Ý (d) đúng vì $0 + 1 + 2 + 3 + 5 + 11 = 22$."
+    },
+    {
+      "id": "t10-cd23-1-q3",
+      "question": "Hai chữ số tận cùng của số $2^{2026}$ là:",
+      "options": [
+        "64",
+        "16",
+        "32",
+        "84"
+      ],
+      "correctIndex": 0,
+      "explanation": "Hiển nhiên $2^{2026} \\vdots 4$. Xét theo $\\bmod 25$, ta có $2^{10} = 1024 \\equiv -1 \\pmod{25}$, suy ra $2^{2026} = (2^{10})^{202} \\cdot 2^6 \\equiv (-1)^{202} \\cdot 64 = 64 \\pmod{25}$. Do cả $2^{2026}$ và $64$ cùng chia hết cho $4$ và cùng số dư khi chia cho $25$ (với $\\gcd(4, 25) = 1$), suy ra $2^{2026} \\equiv 64 \\pmod{100}$, tức hai chữ số tận cùng là $64$. Phương án B (16) là của $2^{2024}$; C (32) là của $2^{2025}$; D sai do nhân nhầm $2^6$."
+    }
+  ]
+}

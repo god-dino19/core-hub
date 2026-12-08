@@ -1,0 +1,114 @@
+{
+  "id": "lich-su-12-khang-chien-chong-my-1969-1975",
+  "title": "Kháng chiến chống Mỹ, cứu nước (1969–1975)",
+  "subject": "lich_su",
+  "grade": "12",
+  "scope": "HSA_ONLY",
+  "examScope": "HSA_ONLY",
+  "estimatedMinutes": 15,
+  "tags": [
+    "Lịch sử 12",
+    "HSA Q02",
+    "Kháng chiến chống Mỹ",
+    "1969–1975",
+    "Hiệp định Pa-ri",
+    "Xuân 1975"
+  ],
+  "essence3Min": "**Mạch vận động bản chất:** Thất bại trong \"Chiến tranh cục bộ\", Mỹ chuyển sang chiến lược **\"Việt Nam hóa chiến tranh\" (1969–1973)** và mở rộng ra toàn Đông Dương. Quân dân ta kết hợp đấu tranh quân sự – chính trị – ngoại giao, đập tan cuộc tập kích bằng B-52 trong trận **\"Điện Biên Phủ trên không\" (12/1972)**, buộc Mỹ phải ký **Hiệp định Pa-ri (27/1/1973)** rút hết quân Mỹ và đồng minh về nước (**\"đánh cho Mỹ cút\"**). Chớp thời cơ so sánh lực lượng có lợi hẳn cho ta, quân dân cả nước mở **Tổng tiến công và nổi dậy Xuân 1975** qua 3 chiến dịch lớn (Tây Nguyên, Huế – Đà Nẵng, Chiến dịch Hồ Chí Minh), giải phóng hoàn toàn miền Nam ngày **30/4/1975** (**\"đánh cho ngụy nhào\"**), thống nhất đất nước.\n\n### So sánh chống bẫy nhiễu HSA: Chiến tranh cục bộ (1965–1968) ↔ Việt Nam hóa chiến tranh (1969–1973)\n- **Lực lượng chủ yếu:** Quân viễn chinh Mỹ, quân đồng minh Mỹ và quân đội Sài Gòn ↔ **Quân đội Sài Gòn** là chủ yếu, có sự phối hợp hỏa lực và không quân – hải quân Mỹ.\n- **Quy mô chiến trường:** Mở rộng cả hai miền (phá hoại miền Bắc lần 1) ↔ Mở rộng ra toàn Đông Dương (\"Đông Dương hóa chiến tranh\") + phá hoại miền Bắc lần 2.\n- **Đòn đánh quyết định:** Vạn Tường (1965) và Tết Mậu Thân (1968) ↔ Tiến công chiến lược 1972 và **\"Điện Biên Phủ trên không\" (12/1972)**.\n- **Bẫy nhiễu từ khóa HSA:** Nhầm Hiệp định Pa-ri 1973 *chấm dứt hoàn toàn chiến tranh ở miền Nam* (thực tế: mới **đánh cho Mỹ cút**, vẫn phải tiếp tục đánh đổ chính quyền Sài Gòn bằng Tổng tiến công Xuân 1975).",
+  "coreFormulas": [
+    {
+      "label": "Đánh bại Việt Nam hóa chiến tranh & Ký Hiệp định Pa-ri (1969–1973)",
+      "latex": "\\text{Tiến công 1972} \\rightarrow \\text{Điện Biên Phủ trên không (12/1972)} \\rightarrow \\text{Hiệp định Pa-ri (27/1/1973)}",
+      "note": "Buộc Mỹ rút hết quân viễn chinh về nước (**\"đánh cho Mỹ cút\"**), tạo bước ngoặt so sánh lực lượng có lợi cho ta."
+    },
+    {
+      "label": "Tổng tiến công và nổi dậy Xuân 1975",
+      "latex": "\\text{Tây Nguyên (4--24/3)} \\rightarrow \\text{Huế -- Đà Nẵng (21--29/3)} \\rightarrow \\text{Chiến dịch Hồ Chí Minh (26--30/4/1975)}",
+      "note": "Giải phóng hoàn toàn miền Nam, kết thúc thắng lợi 21 năm kháng chiến chống Mỹ, hoàn thành thống nhất đất nước."
+    }
+  ],
+  "hsaStream": {
+    "focus": "Nắm rõ điểm tiến bộ của Hiệp định Pa-ri (1973) so với Giơ-ne-vơ (1954), ý nghĩa của 'Điện Biên Phủ trên không' (12/1972), trình tự 3 chiến dịch Xuân 1975 và bài học kinh nghiệm xuyên suốt.",
+    "tips": [
+      "So sánh **Pa-ri (1973)** với **Giơ-ne-vơ (1954)**: Năm 1954 quân ta phải tập kết ra Bắc; năm 1973 **quân Mỹ phải rút hết** trong khi lực lượng vũ trang cách mạng vẫn đứng vững tại miền Nam.",
+      "**Điện Biên Phủ trên không (12 ngày đêm, 12/1972)** = đánh bại B-52 của Mỹ -> buộc Mỹ phải ký Hiệp định Pa-ri (27/1/1973).",
+      "Trình tự 3 chiến dịch Xuân 1975: Mở màn **Tây Nguyên (4/3)** -> **Huế – Đà Nẵng** -> **Chiến dịch Hồ Chí Minh (30/4/1975)**."
+    ],
+    "miniExample": "**Sử liệu gốc (Hiệp định Pa-ri về chấm dứt chiến tranh, lập lại hòa bình ở Việt Nam, ngày 27/1/1973):** «Điều 1: Hoa Kỳ và các nước khác tôn trọng độc lập, chủ quyền, thống nhất, toàn vẹn lãnh thổ của nước Việt Nam như Hiệp định Giơ-ne-vơ năm 1954 về Việt Nam đã công nhận... Điều 4: Hoa Kỳ sẽ không tiếp tục dính líu quân sự hoặc can thiệp vào công việc nội bộ của miền Nam Việt Nam. Điều 5: Trong thời hạn sáu mươi ngày kể từ ngày ký Hiệp định này, sẽ hoàn thành việc rút hoàn toàn ra khỏi miền Nam Việt Nam mọi quân đội, cố vấn quân sự và nhân viên quân sự... của Hoa Kỳ và các nước ngoài khác...»"
+  },
+  "practice": [
+    {
+      "id": "ls12-cd15p2-q1",
+      "question": "[Câu hỏi chùm tư liệu] Dựa vào trích đoạn Hiệp định Pa-ri (27/1/1973): \"Điều 5: Trong thời hạn sáu mươi ngày kể từ ngày ký Hiệp định này, sẽ hoàn thành việc rút hoàn toàn ra khỏi miền Nam Việt Nam mọi quân đội, cố vấn quân sự và nhân viên quân sự... của Hoa Kỳ và các nước ngoài khác...\" — Theo Điều 5 của Hiệp định Pa-ri (1973), Hoa Kỳ và các nước ngoài khác phải thực hiện nghĩa vụ gì trong thời hạn 60 ngày?",
+      "options": [
+        "Rút hoàn toàn quân đội, cố vấn quân sự và nhân viên quân sự ra khỏi miền Nam Việt Nam.",
+        "Bàn giao toàn bộ vũ khí chiến lược cho Chính phủ Cách mạng lâm thời miền Nam Việt Nam.",
+        "Tổ chức ngay cuộc tổng tuyển cử tự do trên toàn lãnh thổ Việt Nam.",
+        "Chấm dứt mọi viện trợ kinh tế cho cả hai miền Nam – Bắc Việt Nam."
+      ],
+      "correctIndex": 0,
+      "explanation": "Thông tin nêu trực tiếp tại Điều 5 trong đoạn trích."
+    },
+    {
+      "id": "ls12-cd15p2-q2",
+      "question": "[Câu hỏi chùm tư liệu] Dựa vào trích đoạn Hiệp định Pa-ri (27/1/1973): Điểm tiến bộ lớn nhất của Hiệp định Pa-ri (1973) so với Hiệp định Giơ-ne-vơ (1954) đối với so sánh lực lượng trên chiến trường miền Nam là gì?",
+      "options": [
+        "Miền Bắc và miền Nam ngay lập tức được thống nhất về mặt nhà nước.",
+        "Quân đội nhân dân Việt Nam phải tập kết toàn bộ ra Bắc vĩ tuyến 17.",
+        "Quân đội Mỹ phải rút hết về nước trong khi lực lượng vũ trang cách mạng vẫn đứng vững tại miền Nam.",
+        "Chính quyền Sài Gòn tự động giải tán ngay sau khi ký kết hiệp định."
+      ],
+      "correctIndex": 2,
+      "explanation": "Năm 1954 lực lượng ta phải chuyển quân tập kết ra Bắc; năm 1973 Mỹ phải rút quân nhưng quân ta vẫn ở lại miền Nam (\"đánh cho Mỹ cút\")."
+    },
+    {
+      "id": "ls12-cd15p2-q3",
+      "question": "[Câu hỏi chùm tư liệu] Thắng lợi của Hiệp định Pa-ri (27/1/1973) tạo điều kiện chiến lược trực tiếp nào cho cuộc Tổng tiến công và nổi dậy Xuân 1975?",
+      "options": [
+        "Xóa bỏ hoàn toàn sự tồn tại của chính quyền và quân đội Sài Gòn từ đầu năm 1973.",
+        "Làm thay đổi căn bản so sánh lực lượng theo hướng có lợi cho cách mạng, mở đường tiến lên \"đánh cho ngụy nhào\".",
+        "Giúp Việt Nam gia nhập Liên Hợp Quốc ngay trong năm 1973.",
+        "Chấm dứt hoàn toàn sự can thiệp của các nước lớn vào khu vực Đông Nam Á."
+      ],
+      "correctIndex": 1,
+      "explanation": "Rút hết quân Mỹ làm chính quyền Sài Gòn mất chỗ dựa trực tiếp, tạo tiền đề để ta mở Tổng tiến công Xuân 1975."
+    },
+    {
+      "id": "ls12-cd15p2-q4",
+      "question": "Chiến dịch nào sau đây mở màn cho cuộc Tổng tiến công và nổi dậy Xuân 1975, tạo bước ngoặt chuyển sang tổng tiến công chiến lược trên toàn miền Nam?",
+      "options": [
+        "Chiến dịch Huế – Đà Nẵng.",
+        "Chiến dịch Tây Nguyên.",
+        "Chiến dịch Hồ Chí Minh.",
+        "Chiến dịch Đường 14 – Phước Long."
+      ],
+      "correctIndex": 1,
+      "explanation": "Chốt từ khóa: Xuân 1975: Mở màn = Tây Nguyên (4/3) -> Huế – Đà Nẵng -> Hồ Chí Minh (30/4)."
+    },
+    {
+      "id": "ls12-cd15p2-q5",
+      "question": "Ý nghĩa quan trọng nhất của chiến thắng \"Điện Biên Phủ trên không\" (12/1972) là gì?",
+      "options": [
+        "Đập tan cuộc tiến công của quân viễn chinh Mỹ vào căn cứ địa Tây Nguyên.",
+        "Đánh bại hoàn toàn âm mưu dùng không quân chiến lược B-52 gây sức ép trên bàn đàm phán, buộc Mỹ phải ký Hiệp định Pa-ri.",
+        "Giải phóng hoàn toàn các tỉnh ven biển miền Trung Việt Nam.",
+        "Chấm dứt ngay lập tức sự tồn tại của chính quyền Sài Gòn."
+      ],
+      "correctIndex": 1,
+      "explanation": "Chốt từ khóa: 12 ngày đêm (12/1972) = đánh bại B-52 -> buộc Mỹ ký Hiệp định Pa-ri (1/1973)."
+    },
+    {
+      "id": "ls12-cd15p2-q6",
+      "question": "Thắng lợi của cuộc kháng chiến chống Mỹ, cứu nước (1954–1975) mang lại bài học kinh nghiệm xuyên suốt nào vẫn còn nguyên giá trị trong sự nghiệp xây dựng và bảo vệ Tổ quốc hiện nay?",
+      "options": [
+        "Luôn ưu tiên giải pháp quân sự trước khi tiến hành các hoạt động ngoại giao.",
+        "Chỉ tập trung phát triển công nghiệp nặng để làm cơ sở cho sức mạnh quốc phòng.",
+        "Giữ vững sự lãnh đạo của Đảng, phát huy sức mạnh đại đoàn kết toàn dân tộc kết hợp với sức mạnh thời đại.",
+        "Đóng cửa bảo vệ chủ quyền, hạn chế tối đa quan hệ hợp tác quốc tế."
+      ],
+      "correctIndex": 2,
+      "explanation": "Chốt từ khóa: Đoàn kết dân tộc + sức mạnh thời đại + đường lối độc lập, tự chủ của Đảng."
+    }
+  ],
+  "visualModelId": "hist-trap-comparator"
+}

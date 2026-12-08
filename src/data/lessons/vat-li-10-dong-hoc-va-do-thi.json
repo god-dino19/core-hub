@@ -1,0 +1,91 @@
+{
+  "id": "vat-li-10-dong-hoc-va-do-thi",
+  "title": "Động học, Đồ thị chuyển động & Chuyển động ném",
+  "subject": "vat_li",
+  "grade": "10",
+  "scope": "BOTH",
+  "examScope": "BOTH",
+  "estimatedMinutes": 20,
+  "tags": ["Vật lí 10", "Động học", "Đồ thị v-t", "Ném ngang - Ném xiên"],
+  "essence3Min": "Giả sử bạn chạy bộ đúng một vòng sân vận động dài $400\\text{ m}$ rồi dừng ngay tại vạch xuất phát. Đồng hồ thể thao ghi nhận quãng đường $s = 400\\text{ m}$, nhưng vì điểm đầu và điểm cuối trùng nhau nên **độ dịch chuyển** lại bằng $0\\text{ m}$.\n\n- **Tốc độ** là đại lượng vô hướng luôn không âm cho biết đi nhanh hay chậm trên quãng đường; **vận tốc** là vectơ cho biết cả độ nhanh lẫn hướng dịch chuyển (mang dấu âm khi đi ngược chiều dương).\n- **Gia tốc $\\vec{a}$:** Đừng bao giờ đánh đồng $a < 0$ với chậm dần — vật chạy nhanh dần khi $a\\cdot v > 0$ (cùng dấu) và chậm dần khi $a\\cdot v < 0$ (trái dấu).\n- **Ném ngang & Ném xiên:** Tách quỹ đạo parabol thành hai chuyển động độc lập: theo phương ngang vật trôi thẳng đều không bị lực cản, còn theo phương đứng vật hoàn toàn chịu gia tốc trọng trường $g$ hướng xuống.",
+  "coreFormulas": [
+    {
+      "label": "Tốc độ, Vận tốc & Chuyển động thẳng biến đổi đều",
+      "latex": "v_{tb} = \\frac{s}{\\Delta t}, \\quad v = v_0 + at, \\quad d = v_0 t + \\frac{1}{2}at^2, \\quad v^2 - v_0^2 = 2ad",
+      "note": "Đồ thị $d-t$: độ dốc là $v$. Đồ thị $v-t$: độ dốc là $a$, **diện tích** dưới đường là độ dịch chuyển $d$."
+    },
+    {
+      "label": "Rơi tự do & Ném ngang từ độ cao H",
+      "latex": "t_{r\\text{ơi}} = \\sqrt{\\frac{2H}{g}}, \\quad L_{ngang} = v_0\\sqrt{\\frac{2H}{g}}, \\quad v = \\sqrt{v_0^2 + (gt)^2}",
+      "note": "Thời gian rơi chỉ phụ thuộc $H$, không phụ thuộc $v_0$ hay khối lượng $m$."
+    },
+    {
+      "label": "Ném xiên từ mặt đất (góc α)",
+      "latex": "H = \\frac{v_0^2\\sin^2\\alpha}{2g}, \\quad L = \\frac{v_0^2\\sin 2\\alpha}{g}, \\quad t_{bay} = \\frac{2v_0\\sin\\alpha}{g}",
+      "note": "$L_{\\max}$ khi $\\alpha = 45^\\circ$. Tại đỉnh cao nhất: $v_y = 0$ nhưng $v_{\\min} = v_0\\cos\\alpha \\ne 0$."
+    }
+  ],
+  "hsaStream": {
+    "focus": "Trọng tâm HSA Q02: Tính nhanh 2 bước bằng hệ thức độc lập thời gian $v^2 - v_0^2 = 2ad$ (quãng đường phanh xe), so sánh tầm xa ném ngang và bẫy đổi đơn vị $\\text{km/h} \\leftrightarrow \\text{m/s}$.",
+    "tips": [
+      "Bẫy đếm phát biểu hay gặp: *\"Tại đỉnh quỹ đạo ném xiên, vận tốc và gia tốc đều bằng 0\"* $\\Rightarrow$ **SAI** vì $v = v_0\\cos\\alpha \\ne 0$ và gia tốc luôn bằng $\\vec{g}$ hướng xuống.",
+      "Nhớ chia $3{,}6$ để đổi $\\text{km/h} \\to \\text{m/s}$."
+    ],
+    "miniExample": "Ô tô chạy $72\\text{ km/h} = 20\\text{ m/s}$ hãm phanh chậm dần đều với $|a| = 4\\text{ m/s}^2$ đi thêm được $s = \\frac{0 - 20^2}{2(-4)} = 50\\text{ m}$."
+  },
+  "tsaStream": {
+    "focus": "Trọng tâm TSA: Xử lí bảng số liệu thực nghiệm $(t, v)$, đọc diện tích hình phẳng dưới đồ thị $v-t$, và 2 bài thực hành KNTT (cổng quang điện, đồ thị tuyến tính $s - t^2$ đo $g$).",
+    "tips": [
+      "Khi đọc đồ thị $v-t$ trong TSA, dùng diện tích tam giác/hình thang để tính nhanh độ dịch chuyển $d$.",
+      "Nếu đường $v-t$ xuống dưới trục hoành ($v < 0$), diện tích mang dấu **âm** khi tính độ dịch chuyển $d$, nhưng lấy **dương** khi cộng quãng đường $s$."
+    ],
+    "miniExample": "Đồ thị $s - t^2$ của vật rơi tự do là đường thẳng đi qua gốc $O$ có hệ số góc $k = \\frac{1}{2}g$."
+  },
+  "practice": [
+    {
+      "id": "vl10-c2-q1",
+      "question": "[M1] Một người đi bộ $300\\text{ m}$ về phía Đông, sau đó rẽ vuông góc đi $400\\text{ m}$ về phía Bắc trong tổng thời gian $100\\text{ s}$. Tốc độ trung bình và độ lớn vận tốc trung bình lần lượt là:",
+      "options": [
+        "$7\\text{ m/s}$ và $5\\text{ m/s}$",
+        "$5\\text{ m/s}$ và $7\\text{ m/s}$",
+        "$7\\text{ m/s}$ và $7\\text{ m/s}$",
+        "$5\\text{ m/s}$ và $5\\text{ m/s}$"
+      ],
+      "correctIndex": 0,
+      "explanation": "Quãng đường $s = 300 + 400 = 700\\text{ m} \\Rightarrow v_{tb} = 7\\text{ m/s}$. Độ dịch chuyển $d = \\sqrt{300^2 + 400^2} = 500\\text{ m} \\Rightarrow |\\vec{v}_{tb}| = 5\\text{ m/s}$."
+    },
+    {
+      "id": "vl10-c2-q2",
+      "question": "[M1] Thả rơi tự do một viên sỏi từ độ cao $H = 45\\text{ m}$ ($g = 10\\text{ m/s}^2$). Thời gian rơi đến khi chạm đất là:",
+      "options": ["$2{,}5\\text{ s}$", "$3{,}0\\text{ s}$", "$4{,}5\\text{ s}$", "$9{,}0\\text{ s}$"],
+      "correctIndex": 1,
+      "explanation": "$t = \\sqrt{\\frac{2H}{g}} = \\sqrt{\\frac{2\\cdot 45}{10}} = 3\\text{ s}$."
+    },
+    {
+      "id": "vl10-c2-q3",
+      "question": "[M2] Một ô tô chạy với tốc độ $72\\text{ km/h}$ thì hãm phanh chuyển động thẳng chậm dần đều với độ lớn gia tốc $4\\text{ m/s}^2$. Quãng đường ô tô đi thêm được đến khi dừng hẳn là:",
+      "options": ["$25\\text{ m}$", "$50\\text{ m}$", "$100\\text{ m}$", "$648\\text{ m}$"],
+      "correctIndex": 1,
+      "explanation": "$v_0 = 20\\text{ m/s}$, $a = -4\\text{ m/s}^2 \\Rightarrow s = \\frac{0 - 20^2}{2(-4)} = 50\\text{ m}$."
+    },
+    {
+      "id": "vl10-c2-q4",
+      "question": "[M2 – Đọc số liệu cảm biến] Tại $t = 0; 2; 4; 6; 8\\text{ (s)}$, vận tốc xe trượt lần lượt là $v = 2; 5; 8; 11; 14\\text{ (m/s)}$. Phát biểu nào sau đây **SAI**?",
+      "options": [
+        "Xe chuyển động thẳng nhanh dần đều với gia tốc $a = 1{,}5\\text{ m/s}^2$.",
+        "Tại thời điểm ban đầu $t = 0$, xe bắt đầu chuyển động từ trạng thái đứng yên.",
+        "Độ dịch chuyển của xe trong $8\\text{ s}$ đầu tiên bằng $64\\text{ m}$.",
+        "Đồ thị độ dịch chuyển – thời gian ($d-t$) là một nhánh parabol."
+      ],
+      "correctIndex": 1,
+      "explanation": "Tại $t = 0$, $v_0 = 2\\text{ m/s} \\ne 0$ nên xe không xuất phát từ trạng thái đứng yên. $d = \\frac{(2+14)\\cdot 8}{2} = 64\\text{ m}$."
+    },
+    {
+      "id": "vl10-c2-q5",
+      "question": "[M3] Từ ban công cao $h_0 = 15\\text{ m}$, ném một quả bóng với $v_0 = 20\\text{ m/s}$ hướng lên hợp phương ngang góc $\\alpha = 30^\\circ$ ($g = 10\\text{ m/s}^2$). Thời gian từ lúc ném đến khi chạm sân là:",
+      "options": ["$2\\text{ s}$", "$3\\text{ s}$", "$4\\text{ s}$", "$5\\text{ s}$"],
+      "correctIndex": 1,
+      "explanation": "$v_{0y} = 20\\sin 30^\\circ = 10\\text{ m/s}$. Phương trình $y = 10t - 5t^2 = -15 \\Leftrightarrow t^2 - 2t - 3 = 0 \\Rightarrow t = 3\\text{ s}$."
+    }
+  ]
+}

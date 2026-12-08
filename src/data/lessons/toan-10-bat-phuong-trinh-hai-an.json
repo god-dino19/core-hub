@@ -1,0 +1,113 @@
+{
+  "id": "toan-10-bat-phuong-trinh-hai-an",
+  "title": "Bất phương trình và Hệ bất phương trình bậc nhất hai ẩn",
+  "subject": "toan",
+  "grade": "10",
+  "scope": "BOTH",
+  "examScope": "BOTH",
+  "estimatedMinutes": 15,
+  "visualModelId": "math-graph-explorer",
+  "tags": [
+    "Toán 10",
+    "HSA",
+    "TSA",
+    "Quy hoạch tuyến tính",
+    "Miền nghiệm"
+  ],
+  "essence3Min": "Hãy tưởng tượng bạn mở một tiệm trà sữa chỉ có 10 kg trà và 12 lít sữa (tài nguyên hữu hạn), bán hai món là trà sữa truyền thống ($x$ cốc) và trà sữa matcha ($y$ cốc). Những câu ràng buộc như \"lượng trà dùng không vượt quá 10 kg\" ($a_1 x + b_1 y \\le 10$) chính là một **bất phương trình bậc nhất hai ẩn**. Về mặt hình học, phương trình đường thẳng $ax + by = c$ đóng vai trò như một \"hàng rào thẳng tắp\" chia mặt phẳng $Oxy$ thành hai nửa: một nửa thỏa mãn bất phương trình (vùng được phép kinh doanh) và nửa còn lại vi phạm (gạch bỏ).\n\nKhi chồng nhiều hàng rào ràng buộc lên cùng một mặt phẳng, phần mặt phẳng không bị gạch gọi là **miền nghiệm** — thường tạo thành một **đa giác lồi** (tam giác, tứ giác, ngũ giác). Câu hỏi thực tế cốt lõi là: \"Trong vô số điểm $(x; y)$ nằm trong đa giác đó, điểm nào giúp lợi nhuận $F(x; y) = px + qy$ lớn nhất, hoặc chi phí nhỏ nhất?\"\n\nĐịnh lý cơ bản của **quy hoạch tuyến tính** mang lại một lối tắt kỳ diệu: bạn không cần thử vô số điểm bên trong đa giác; giá trị lớn nhất và nhỏ nhất của biểu thức tuyến tính $F(x; y)$ luôn đạt tại **các đỉnh góc** của miền đa giác. Ta chỉ cần tìm tọa độ các đỉnh, thay lần lượt vào $F$, giá trị lớn nhất là Max và nhỏ nhất là Min.",
+  "coreFormulas": [
+    {
+      "label": "Biểu diễn miền nghiệm ax + by <= c",
+      "latex": "d: ax + by = c \\quad ; \\quad \\text{Thử điểm } M_0(x_0; y_0) \\notin d",
+      "note": "Bước 1: Vẽ bờ $d$ (lấy 2 giao điểm với $Ox, Oy$). Bước 2: Lấy điểm thử $M_0 \\notin d$ (ưu tiên $O(0;0)$ nếu $c \\ne 0$). Bước 3: Nếu $ax_0 + by_0 \\le c$ đúng thì giữ nửa chứa $M_0$, gạch nửa kia. **Lỗi sai kinh điển:** Đường thẳng đi qua gốc $O(0;0)$ ($c=0$) mà vẫn thay $O(0;0)$ vào thử; không phân biệt dấu $<$ (nét đứt, bỏ bờ $d$) với $\\le$ (nét liền, lấy cả bờ $d$)."
+    },
+    {
+      "label": "Nguyên lý Quy hoạch tuyến tính",
+      "latex": "F(x; y) = \\alpha x + \\beta y \\text{ đạt GTLN, GTNN tại các đỉnh } A_1, A_2, \\dots, A_k",
+      "note": "Trên miền đa giác lồi khép kín $A_1 A_2 \\dots A_k$, giá trị cực trị của hàm bậc nhất luôn nằm ở đỉnh. **Lỗi sai kinh điển:** Quên điều kiện ẩn thực tế $x \\ge 0, y \\ge 0$ làm miền nghiệm bị hở; lấy nhầm giao điểm của hai đường thẳng không nằm trong miền nghiệm (đỉnh vi phạm ràng buộc thứ 3)."
+    },
+    {
+      "label": "Miền nghiệm không bị chặn",
+      "latex": "C(x; y) = \\alpha x + \\beta y \\quad (\\alpha, \\beta > 0) \\text{ trên miền mở dạng } \\ge",
+      "note": "Khi các ràng buộc có dạng $\\ge$ (tìm chi phí tối thiểu), miền mở ra vô cực nên chỉ có GTNN tại một trong các đỉnh góc, không có GTLN. **Lỗi sai kinh điển:** Kết luận vội cực trị tại giao điểm trục tọa độ mà quên kiểm tra xem điểm đó có thỏa mãn toàn bộ các bất phương trình còn lại trong hệ hay không."
+    }
+  ],
+  "hsaStream": {
+    "focus": "Thường ra bài toán tối ưu sản xuất hoặc lợi nhuận dạng điền số và trắc nghiệm 1/4.",
+    "tips": [
+      "Sau khi lập hệ bất phương trình, phác thảo nhanh để biết cặp đường thẳng nào tạo thành đỉnh miền nghiệm, rồi bấm ngay hệ phương trình bậc nhất 2 ẩn trên Casio fx-580VN X (MENU -> 9 -> 1 -> 2) hoặc fx-880BTG (HOME -> Equation -> Simul Equation -> 2 Unknowns) để lấy tọa độ đỉnh trong vài giây.",
+      "Luôn kiểm tra lại tọa độ đỉnh vừa bấm với các ràng buộc còn lại trước khi thế vào $F(x; y)$."
+    ],
+    "miniExample": "Tìm GTNN của $C = 20x + 24y$ với $3x+2y \\ge 18, x+2y \\ge 12, x,y \\ge 0$: bấm giao điểm của 2 đường được $(3; 4,5)$, kiểm tra hai đầu trục là $(0; 9)$ và $(12; 0)$ (loại $(0;6)$ và $(6;0)$ vì vi phạm bất phương trình còn lại), rồi thay vào $C$ tìm được Min $= 168$."
+  },
+  "tsaStream": {
+    "focus": "Rất ưa chuộng bài toán mô hình hóa dinh dưỡng hoặc sản xuất 3 phân xưởng gắn với bảng Đúng/Sai 3–4 mệnh đề.",
+    "tips": [
+      "Luôn cảnh giác với bẫy đổi đơn vị (đề cho định lượng theo gram nhưng giá bán theo kilôgam).",
+      "Cảnh giác bẫy từ ngữ hình học như \"miền trong của một tam giác\" (sai nếu miền nghiệm lấy cả biên hoặc thực chất là một tứ giác)."
+    ],
+    "miniExample": "Xưởng cơ khí có ràng buộc $2x+y \\le 10, x+2y \\le 11, x \\ge 0, y \\ge 0$: miền nghiệm là tứ giác có 4 đỉnh $O(0;0), A(5;0), B(3;4), C(0; 5,5)$ chứ không phải tam giác!"
+  },
+  "practice": [
+    {
+      "id": "t10-cd02-q1",
+      "question": "Điểm nào sau đây không thuộc miền nghiệm của bất phương trình $2x - 3y + 1 > 0$?",
+      "options": [
+        "$A(2; 1)$",
+        "$B(0; 0)$",
+        "$C(1; 1)$",
+        "$D(3; 2)$"
+      ],
+      "correctIndex": 2,
+      "explanation": "Đáp án đúng là $C(1; 1)$. Thay lần lượt tọa độ các điểm vào vế trái $2x - 3y + 1$: với $A(2;1)$ được $2 > 0$ (thuộc); với $B(0;0)$ được $1 > 0$ (thuộc); với $C(1;1)$ được $2(1) - 3(1) + 1 = 0 \\ngtr 0$ (không thuộc vì dấu bất đẳng thức nghiêm ngặt $>$); với $D(3;2)$ được $1 > 0$ (thuộc). Ba phương án A, B, D đều làm vế trái dương; thí sinh hay chọn nhầm nếu lẫn dấu $>$ với $\\ge$."
+    },
+    {
+      "id": "t10-cd02-q2",
+      "question": "Biết miền nghiệm của một hệ bất phương trình bậc nhất hai ẩn là miền tứ giác $OABC$ (kể cả biên) với $O(0;0), A(4;0), B(3;3), C(0;4)$. Giá trị lớn nhất của biểu thức $F(x; y) = 3x + 2y$ trên miền nghiệm đó bằng bao nhiêu?",
+      "options": [
+        "8",
+        "12",
+        "15",
+        "18"
+      ],
+      "correctIndex": 2,
+      "explanation": "Đáp án đúng là 15. Tính giá trị của $F(x; y) = 3x + 2y$ tại 4 đỉnh: $F(0;0) = 0$; $F(4;0) = 12$; $F(3;3) = 3(3) + 2(3) = 15$; $F(0;4) = 8$. Vậy $F_{\\max} = 15$ đạt tại $B(3;3)$. Bẫy hay gặp là nhìn $A(4;0)$ có hoành độ lớn nhất nên đoán vội $F_{\\max} = 12$ mà không thử đỉnh $B(3;3)$."
+    },
+    {
+      "id": "t10-cd02-q3",
+      "question": "Một xưởng cơ khí sản xuất hai loại sản phẩm A và B. Để làm 1 sản phẩm A cần 2 giờ ở máy I và 1 giờ ở máy II; để làm 1 sản phẩm B cần 1 giờ ở máy I và 2 giờ ở máy II. Trong một ngày, máy I hoạt động tối đa 10 giờ, máy II hoạt động tối đa 11 giờ. Lợi nhuận mỗi sản phẩm A là 40 triệu đồng, mỗi sản phẩm B là 50 triệu đồng. Gọi $x, y$ lần lượt là số sản phẩm A và B sản xuất trong ngày ($x, y \\ge 0$). Xét các phát biểu sau:\na) Hệ bất phương trình biểu thị ràng buộc thời gian máy là $2x + y \\le 10$ và $x + 2y \\le 11$ (với $x \\ge 0, y \\ge 0$).\nb) Miền nghiệm của hệ bất phương trình trên là một miền tam giác.\nc) Biểu thức lợi nhuận là $F(x; y) = 40x + 50y$ (triệu đồng).\nd) Lợi nhuận lớn nhất trong một ngày mà xưởng có thể đạt được là 320 triệu đồng.\nTổ hợp kết quả nào sau đây chính xác?",
+      "options": [
+        "a) Đúng; b) Sai; c) Đúng; d) Đúng",
+        "a) Đúng; b) Đúng; c) Đúng; d) Đúng",
+        "a) Đúng; b) Sai; c) Đúng; d) Sai",
+        "a) Sai; b) Sai; c) Đúng; d) Đúng"
+      ],
+      "correctIndex": 0,
+      "explanation": "Đáp án đúng là: a) Đúng; b) Sai; c) Đúng; d) Đúng. Hai ý (a) và (c) đúng trực tiếp theo dữ kiện đề bài. Ý (b) sai vì miền nghiệm là một miền tứ giác có 4 đỉnh: $O(0;0)$, $A(5;0)$, $C(0; 5,5)$ và giao điểm $B(3; 4)$ của hai đường thẳng $2x + y = 10$ và $x + 2y = 11$. Ý (d) đúng vì tính $F$ tại 4 đỉnh ta được $F(0;0) = 0$, $F(5;0) = 200$, $F(3;4) = 40(3) + 50(4) = 320$, $F(0; 5,5) = 275$; giá trị lớn nhất đạt 320 triệu đồng tại cặp số nguyên dương đẹp $(3; 4)$."
+    },
+    {
+      "id": "t10-cd02-q4",
+      "question": "Một trang trại cần phối trộn hai loại thức ăn X và Y để mỗi ngày cung cấp ít nhất 18 đơn vị đạm và 12 đơn vị khoáng cho đàn gia súc. Biết 1 kg loại X chứa 3 đơn vị đạm, 1 đơn vị khoáng, giá 20 nghìn đồng; 1 kg loại Y chứa 2 đơn vị đạm, 2 đơn vị khoáng, giá 24 nghìn đồng. Chi phí mua thức ăn ít nhất trong một ngày là bao nhiêu nghìn đồng?",
+      "options": [
+        "168",
+        "144",
+        "216",
+        "240"
+      ],
+      "correctIndex": 0,
+      "explanation": "Đáp án đúng là 168. Gọi $x, y \\ge 0$ (kg) là khối lượng thức ăn X và Y. Hệ ràng buộc là $3x + 2y \\ge 18$ và $x + 2y \\ge 12$, với hàm chi phí $C(x;y) = 20x + 24y$. Miền nghiệm là phần không bị chặn ở góc phần tư thứ nhất có 3 đỉnh góc hợp lệ: $A(0; 9)$ (giao của $3x+2y=18$ với $Oy$, thỏa $0+18 \\ge 12$), $B(3; 4,5)$ (giao hai đường thẳng), $C(12; 0)$ (giao của $x+2y=12$ với $Ox$, thỏa $36 \\ge 18$). Thay vào $C$: $C(0;9) = 216$; $C(3; 4,5) = 20(3) + 24(4,5) = 168$; $C(12;0) = 240$. Vậy $C_{\\min} = 168$ nghìn đồng. Phương án 144 là bẫy tinh vi khi lấy nhầm giao điểm $(0; 6)$ của $x+2y=12$ với $Oy$ nhưng điểm này vi phạm điều kiện đạm ($3(0)+2(6) = 12 < 18$); 216 và 240 là chi phí khi chỉ mua duy nhất một loại thức ăn."
+    },
+    {
+      "id": "t10-cd02-q5",
+      "question": "Xét miền nghiệm $D$ của hệ bất phương trình $\\begin{cases} x \\ge 0, y \\ge 0 \\\\ x + y \\le 6 \\\\ x + 2y \\le 8 \\end{cases}$. Biết tập hợp tất cả các giá trị thực của tham số $m$ để biểu thức $F(x; y) = x + my$ đạt giá trị lớn nhất duy nhất tại điểm $(4; 2)$ là khoảng $(a; b)$. Giá trị của $a^2 + b^2$ bằng bao nhiêu?",
+      "options": [
+        "2",
+        "4",
+        "5",
+        "10"
+      ],
+      "correctIndex": 2,
+      "explanation": "Đáp án đúng là 5. Miền $D$ là tứ giác có 4 đỉnh $O(0;0)$, $A(6;0)$, $B(4;2)$ (giao của $x+y=6$ và $x+2y=8$), $C(0;4)$. Tính giá trị $F$ tại 4 đỉnh: $F(O) = 0$; $F(A) = 6$; $F(B) = 4 + 2m$; $F(C) = 4m$. Để $F$ đạt giá trị lớn nhất duy nhất tại $B(4;2)$, giá trị $F(B)$ phải lớn hơn hẳn giá trị tại cả ba đỉnh còn lại: $4 + 2m > 0$, $4 + 2m > 6$ và $4 + 2m > 4m \\Leftrightarrow m > -2, m > 1, m < 2 \\Leftrightarrow 1 < m < 2$. Suy ra $(a; b) = (1; 2) \\Rightarrow a^2 + b^2 = 1^2 + 2^2 = 5$. Bẫy hay gặp là quên chữ \"duy nhất\" nên lấy luôn dấu bằng $m = 1$ (cả cạnh $AB$ cùng đạt Max) hoặc $m = 2$ (cả cạnh $BC$ cùng đạt Max)."
+    }
+  ]
+}

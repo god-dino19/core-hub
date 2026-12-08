@@ -1,0 +1,124 @@
+{
+  "id": "lich-su-11-gianh-doc-lap-dong-nam-a",
+  "title": "Quá trình giành độc lập dân tộc ở Đông Nam Á",
+  "subject": "lich_su",
+  "grade": "11",
+  "scope": "HSA_ONLY",
+  "examScope": "HSA_ONLY",
+  "estimatedMinutes": 15,
+  "tags": [
+    "Lịch sử 11",
+    "HSA Q02",
+    "Đông Nam Á",
+    "Xiêm",
+    "ASEAN"
+  ],
+  "essence3Min": "**Bản chất lịch sử:** Từ đầu thế kỉ XVI đến đầu thế kỉ XX, chủ nghĩa thực dân phương Tây xâm lược và áp đặt ách cai trị hà khắc lên hầu hết Đông Nam Á (**trừ Xiêm giữ được độc lập nhờ cải cách**). Sau Chiến tranh thế giới thứ hai, nhân dân Đông Nam Á vùng lên đấu tranh theo hai con đường (**khởi nghĩa vũ trang** và **đấu tranh chính trị/đàm phán**), giành độc lập và bước vào thời kì tái thiết, công nghiệp hóa.\n\n### So sánh chống bẫy nhiễu HSA: Đông Nam Á hải đảo ↔ Đông Nam Á lục địa\n- **Thời gian bị xâm lược:** Đông Nam Á hải đảo bị xâm lược sớm hơn (từ đầu TK XVI, mở đầu là Bồ Đào Nha đánh chiếm Ma-lắc-ca năm 1511) ↔ Đông Nam Á lục địa bị xâm lược muộn hơn (chủ yếu từ nửa sau TK XIX đến đầu TK XX).\n- **Chủ thể thực dân:** Hải đảo gồm Bồ Đào Nha, Tây Ban Nha, Hà Lan, Anh, Mỹ (Mỹ thay Tây Ban Nha ở Phi-líp-pin năm 1898) ↔ Lục địa gồm Anh (Mi-an-ma), Pháp (Việt Nam, Lào, Cam-pu-chia); riêng **Xiêm giữ được độc lập**.\n- **Chính sách cai trị:** Hải đảo thực dân hóa sớm, vơ vét hương liệu, đồn điền, áp đặt văn hóa/tôn giáo (Công giáo ở Phi-líp-pin) ↔ Lục địa áp dụng **chia để trị** (chia ba kỳ ở Việt Nam, Liên bang Đông Dương), bóc lột thuế khóa, độc quyền kinh tế.\n- **Hình thức giành độc lập:** Hải đảo sớm nổ ra đấu tranh vũ trang (In-đô-nê-xi-a 1945–1949) hoặc đàm phán trao trả độc lập (Phi-líp-pin, Ma-lai-xi-a) ↔ Lục địa kết hợp đấu tranh vũ trang trường kỳ (Việt Nam, Lào) và đấu tranh ngoại giao, chính trị (Cam-pu-chia, Mi-an-ma).",
+  "coreFormulas": [
+    {
+      "label": "Quá trình xâm lược & Cải cách ở Xiêm (TK XVI – đầu TK XX)",
+      "latex": "\\text{Đầu TK XVI (Hải đảo: Ma-lắc-ca 1511)} \\rightarrow \\text{Nửa sau TK XIX (Lục địa: Anh, Pháp)} \\rightarrow \\text{Ra-ma IV, V (Xiêm cải cách giữ độc lập)}",
+      "note": "Hải đảo bị xâm lược sớm hơn lục địa; **Xiêm** là nước duy nhất ở Đông Nam Á giữ được độc lập nhờ cải cách toàn diện và ngoại giao mềm dẻo."
+    },
+    {
+      "label": "Giành độc lập & Tái thiết (1945 – thập niên 70 TK XX)",
+      "latex": "\\text{8–10/1945 (In-đô, VN, Lào)} \\rightarrow \\text{1946–1957 (Phi, Mi-an-ma, Cam, Mã)} \\rightarrow \\text{1965–2002 (Xin, Bru-nây, Đông Ti-mo)} \\rightarrow \\text{CNH hướng xuất khẩu}",
+      "note": "Từ thập niên 60–70 TK XX, nhóm 5 nước sáng lập ASEAN chuyển từ **CNH thay thế nhập khẩu** sang **CNH hướng về xuất khẩu**."
+    }
+  ],
+  "hsaStream": {
+    "focus": "Phân biệt Đông Nam Á hải đảo và lục địa (thời gian, chủ thể xâm lược); lý giải vì sao **Xiêm** giữ được độc lập (so sánh với triều Nguyễn ở Việt Nam); nắm thứ tự 2 giai đoạn công nghiệp hóa của nhóm 5 nước sáng lập ASEAN.",
+    "tips": [
+      "3 nước tuyên bố độc lập sớm nhất năm 1945: **In-đô-nê-xi-a (17/8/1945)**, **Việt Nam (2/9/1945)**, **Lào (12/10/1945)** — đừng nhầm Cam-pu-chia (1953) vào nhóm 1945!",
+      "Chiến lược kinh tế ASEAN-5: Giai đoạn 1 là **công nghiệp hóa thay thế nhập khẩu** -> Giai đoạn 2 (từ thập niên 60–70) chuyển sang **công nghiệp hóa hướng về xuất khẩu**.",
+      "Xiêm giữ được độc lập nhờ **cải cách toàn diện** (Ra-ma IV, Ra-ma V) kết hợp **ngoại giao mềm dẻo** (chấp nhận nhượng bộ có tính toán để giữ cân bằng giữa Anh – Pháp)."
+    ],
+    "miniExample": "**Tư liệu bối cảnh lịch sử (Tổng hợp SGK Lịch sử 11 – Kết nối tri thức, Bài 5):** «Vào nửa sau thế kỉ XIX, đứng trước nguy cơ xâm lược của thực dân Anh từ phía Tây và thực dân Pháp từ phía Đông, Vương quốc Xiêm dưới triều vua Ra-ma IV (1851–1868) và đặc biệt là vua Ra-ma V (1868–1910) đã thực hiện một cuộc cải cách toàn diện về hành chính, kinh tế, xã hội, giáo dục và quân sự theo mô hình phương Tây. Đồng thời, triều đình Xiêm thi hành chính sách ngoại giao mềm dẻo, chấp nhận nhượng bộ một số vùng đất biên giới và quyền lợi kinh tế để giữ cân bằng giữa hai đế quốc Anh – Pháp.»"
+  },
+  "practice": [
+    {
+      "id": "ls11-cd07-q1",
+      "question": "[Câu hỏi chùm tư liệu] Dựa vào tư liệu về cải cách ở Vương quốc Xiêm ở phần Trọng tâm HSA, hai vị vua nào đã trực tiếp khởi xướng và đẩy mạnh công cuộc cải cách toàn diện vào nửa sau thế kỉ XIX?",
+      "options": [
+        "Ra-ma I và Ra-ma II.",
+        "Ra-ma IV và Ra-ma V.",
+        "Ra-ma VI và Ra-ma VII.",
+        "A-nô-ra-tha và Bay-in-naung."
+      ],
+      "correctIndex": 1,
+      "explanation": "Tư liệu nêu rõ cuộc cải cách diễn ra dưới triều vua **Ra-ma IV (1851–1868)** và đặc biệt là vua **Ra-ma V (1868–1910)**."
+    },
+    {
+      "id": "ls11-cd07-q2",
+      "question": "[Câu hỏi chùm tư liệu] Chính sách ngoại giao \"mềm dẻo\" của Xiêm trong nửa sau thế kỉ XIX (được nêu trong tư liệu) được hiểu đúng nhất là gì?",
+      "options": [
+        "Liên minh quân sự với Nhật Bản để tuyên chiến trực tiếp với cả Anh và Pháp.",
+        "Lợi dụng mâu thuẫn giữa Anh và Pháp, chấp nhận nhượng bộ có tính toán để giữ chủ quyền cốt lõi.",
+        "Đóng cửa hoàn toàn biên giới, cấm mọi thương nhân phương Tây vào buôn bán.",
+        "Dựa vào sự bảo hộ của nhà Thanh để chống lại sự bành trướng của thực dân châu Âu."
+      ],
+      "correctIndex": 1,
+      "explanation": "Xiêm đóng vai trò \"nước đệm\", chấp nhận nhượng bộ một số vùng đất và quyền lợi kinh tế để cân bằng ảnh hưởng giữa Anh và Pháp, giữ vững nền độc lập."
+    },
+    {
+      "id": "ls11-cd07-q3",
+      "question": "[Câu hỏi chùm tư liệu] Nguyên nhân nào tạo nên sự khác biệt về kết cục lịch sử của Xiêm so với Việt Nam (triều Nguyễn) vào cuối thế kỉ XIX?",
+      "options": [
+        "Xiêm có nền kinh tế công nghiệp phát triển vượt trội hơn hẳn các nước châu Âu.",
+        "Xiêm thực hiện cải cách kịp thời, mở cửa hội nhập và ngoại giao linh hoạt thay vì bảo thủ, bế quan tỏa cảng.",
+        "Thực dân Anh và Pháp không có bất kì lợi ích kinh tế nào tại lãnh thổ Vương quốc Xiêm.",
+        "Lực lượng quân đội thường trực của Xiêm đủ sức đánh bại hoàn toàn hải quân Anh và Pháp."
+      ],
+      "correctIndex": 1,
+      "explanation": "Khác với sự bảo thủ, cự tuyệt cải cách của triều Nguyễn ở Việt Nam, triều đình Xiêm chủ động cải cách theo mô hình phương Tây và ngoại giao khéo léo."
+    },
+    {
+      "id": "ls11-cd07-q4",
+      "question": "Ba quốc gia nào ở Đông Nam Á đã tuyên bố độc lập sớm nhất ngay sau khi phát xít Nhật đầu hàng Đồng minh năm 1945?",
+      "options": [
+        "Việt Nam, Lào, Cam-pu-chia.",
+        "In-đô-nê-xi-a, Việt Nam, Lào.",
+        "Phi-líp-pin, Mi-an-ma, Ma-lai-xi-a.",
+        "Xin-ga-po, Bru-nây, Đông Ti-mo."
+      ],
+      "correctIndex": 1,
+      "explanation": "Tháng 8–10/1945, 3 quốc gia tuyên bố độc lập sớm nhất là **In-đô-nê-xi-a (17/8/1945)**, **Việt Nam (2/9/1945)** và **Lào (12/10/1945)**."
+    },
+    {
+      "id": "ls11-cd07-q5",
+      "question": "Điểm giống nhau cơ bản trong chính sách cai trị của chủ nghĩa thực dân phương Tây ở Đông Nam Á từ thế kỉ XVI đến đầu thế kỉ XX là gì?",
+      "options": [
+        "Đầu tư phát triển đồng bộ công nghiệp nặng để hiện đại hóa thuộc địa.",
+        "Thi hành chính sách \"chia để trị\", vơ vét tài nguyên và bóc lột sức lao động bản địa.",
+        "Thực hiện quyền tự do dân chủ và phổ thông đầu phiếu cho toàn thể người dân thuộc địa.",
+        "Xóa bỏ hoàn toàn các tàn tích phong kiến để xây dựng xã hội tư bản tiến bộ."
+      ],
+      "correctIndex": 1,
+      "explanation": "Bản chất cai trị của thực dân phương Tây là **chia để trị**, vơ vét tài nguyên, bóc lột thuế khóa và sức lao động bản địa."
+    },
+    {
+      "id": "ls11-cd07-q6",
+      "question": "Trong giai đoạn tái thiết sau độc lập (thập niên 60–70 thế kỉ XX), nhóm 5 nước sáng lập ASEAN (In-đô-nê-xi-a, Ma-lai-xi-a, Phi-líp-pin, Xin-ga-po, Thái Lan) đã thực hiện bước chuyển chiến lược kinh tế nào?",
+      "options": [
+        "Từ công nghiệp hóa hướng về xuất khẩu sang công nghiệp hóa thay thế nhập khẩu.",
+        "Từ nền kinh tế nông nghiệp thuần túy sang kế hoạch hóa tập trung bao cấp.",
+        "Từ công nghiệp hóa thay thế nhập khẩu sang công nghiệp hóa hướng về xuất khẩu.",
+        "Từ kinh tế thị trường tự do sang nền kinh tế đóng cửa, tự cung tự cấp."
+      ],
+      "correctIndex": 2,
+      "explanation": "Từ thập niên 60–70 thế kỉ XX, nhóm 5 nước sáng lập ASEAN chuyển từ **công nghiệp hóa thay thế nhập khẩu** (giai đoạn 1) sang **công nghiệp hóa hướng về xuất khẩu** (giai đoạn 2)."
+    },
+    {
+      "id": "ls11-cd07-q7",
+      "question": "Vì sao quá trình giành độc lập của các quốc gia Đông Nam Á sau năm 1945 diễn ra không đồng đều về thời gian và hình thức?",
+      "options": [
+        "Do sự khác biệt về tương quan lực lượng dân tộc và thái độ, chính sách của từng nước thực dân cai trị.",
+        "Do một số quốc gia Đông Nam Á hoàn toàn không có phong trào đấu tranh giải phóng dân tộc.",
+        "Do Liên Hợp Quốc chỉ công nhận nền độc lập của các nước thuộc địa cũ của thực dân Anh.",
+        "Do các nước Đông Nam Á lục địa không chịu tác động của Chiến tranh thế giới thứ hai."
+      ],
+      "correctIndex": 0,
+      "explanation": "Thời gian và hình thức giành độc lập khác nhau do **nội lực từng nước** và **thái độ, chính sách của nước thực dân** (Pháp, Hà Lan ngoan cố hơn Anh, Mỹ)."
+    }
+  ]
+}

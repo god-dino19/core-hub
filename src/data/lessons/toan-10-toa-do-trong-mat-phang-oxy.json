@@ -1,0 +1,128 @@
+{
+  "id": "toan-10-toa-do-trong-mat-phang-oxy",
+  "title": "Phương pháp tọa độ trong mặt phẳng Oxy",
+  "subject": "toan",
+  "grade": "10",
+  "scope": "BOTH",
+  "examScope": "BOTH",
+  "estimatedMinutes": 15,
+  "tags": [
+    "Toán 10",
+    "HSA",
+    "TSA",
+    "Đường thẳng",
+    "Đường tròn",
+    "Conic"
+  ],
+  "essence3Min": "Hãy tưởng tượng hệ thống GPS định vị vị trí của bạn trên bản đồ thành phố bằng cặp số $(x; y)$. **Hình học tọa độ $Oxy$** làm điều tương tự: biến mọi đường hình học thành phương trình đại số để tính toán chính xác tuyệt đối.\n\nMột **đường thẳng** chỉ cần 1 điểm đi qua và 1 hướng: biết **vectơ chỉ phương $\\vec{u}$** (nằm dọc theo đường thẳng) ta lập phương trình tham số; biết **vectơ pháp tuyến $\\vec{n}$** (cắm vuông góc với đường thẳng) ta lập phương trình tổng quát $ax+by+c=0$. Đổi qua lại giữa $\\vec{u}$ và $\\vec{n}$ chỉ bằng câu thần chú **\"Đảo vị trí, đổi một dấu\"**: $\\vec{u}=(u_1; u_2) \\leftrightarrow \\vec{n}=(-u_2; u_1)$.\n\n**Đường tròn** là tập hợp mọi điểm cách tâm $I$ đúng bán kính $R$. Còn **ba đường conic** (Elip, Hypebol, Parabol) xuất hiện khi cắt mặt nón bằng mặt phẳng nghiêng ở các góc khác nhau, nhưng dễ nhớ nhất qua định nghĩa khoảng cách:\n- **Elip**: giữ tổng khoảng cách tới hai tiêu điểm không đổi ($MF_1 + MF_2 = 2a$, như quỹ đạo hành tinh).\n- **Hypebol**: giữ trị tuyệt đối hiệu khoảng cách không đổi ($|MF_1 - MF_2| = 2a$, ứng dụng định vị nguồn sóng âm hay tàu biển thu tín hiệu lệch thời gian).\n- **Parabol**: giữ khoảng cách đều tới một tiêu điểm $F$ và một đường chuẩn $\\Delta$ (nguyên lý của chảo ăng-ten vệ tinh và đèn pha ô tô).",
+  "coreFormulas": [
+    {
+      "label": "Phương trình đường thẳng",
+      "latex": "\\text{Tổng quát: } ax + by + c = 0 \\text{ với } \\vec{n}=(a; b) \\quad ; \\quad \\text{Tham số: } \\begin{cases} x = x_0 + u_1 t \\\\ y = y_0 + u_2 t \\end{cases} \\text{ với } \\vec{u}=(u_1; u_2)",
+      "note": "Chuyển đổi: $\\vec{u}=(u_1; u_2) \\leftrightarrow \\vec{n}=(-u_2; u_1)$. **Lỗi sai kinh điển:** Nhầm lẫn $\\vec{n}$ với $\\vec{u}$ khi tính góc hoặc viết phương trình song song/vuông góc."
+    },
+    {
+      "label": "Khoảng cách từ điểm đến đường thẳng & Góc",
+      "latex": "d(M_0, \\Delta) = \\frac{|ax_0 + by_0 + c|}{\\sqrt{a^2 + b^2}} \\quad ; \\quad \\cos(\\Delta_1, \\Delta_2) = \\frac{|a_1 a_2 + b_1 b_2|}{\\sqrt{a_1^2 + b_1^2}\\sqrt{a_2^2 + b_2^2}}",
+      "note": "Góc giữa hai đường thẳng luôn thuộc $[0^\\circ; 90^\\circ]$ nên tử số có trị tuyệt đối. **Lỗi sai kinh điển:** Quên trị tuyệt đối ở tử số hoặc quên chia cho $\\sqrt{a^2+b^2}$."
+    },
+    {
+      "label": "Phương trình đường tròn (C)",
+      "latex": "(x - a)^2 + (y - b)^2 = R^2 \\quad ; \\quad x^2 + y^2 - 2ax - 2by + c = 0 \\quad (R = \\sqrt{a^2 + b^2 - c})",
+      "note": "Tâm $I(a; b)$, bán kính $R$. **Lỗi sai kinh điển:** Quên chia hệ số $x, y$ cho $-2$ để đọc tâm; quên điều kiện tồn tại đường tròn $a^2+b^2-c > 0$."
+    },
+    {
+      "label": "Đường Elip (E)",
+      "latex": "\\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1 \\ (a > b > 0) \\quad ; \\quad c = \\sqrt{a^2 - b^2} \\quad ; \\quad MF_1 + MF_2 = 2a",
+      "note": "Tiêu điểm $F_{1,2}(\\pm c; 0)$, tiêu cự $2c$, tâm sai $e = \\frac{c}{a} < 1$. **Lỗi sai kinh điển:** Nhìn mẫu số $25$ lại lấy $a = 25$ thay vì $a = 5$; nhầm công thức $c = \\sqrt{a^2 + b^2}$ của Hypebol."
+    },
+    {
+      "label": "Đường Hypebol (H)",
+      "latex": "\\frac{x^2}{a^2} - \\frac{y^2}{b^2} = 1 \\ (a, b > 0) \\quad ; \\quad c = \\sqrt{a^2 + b^2} \\quad ; \\quad |MF_1 - MF_2| = 2a",
+      "note": "Tiêu điểm $F_{1,2}(\\pm c; 0)$, tiêu cự $2c$. **Lỗi sai kinh điển:** Nhầm $c = \\sqrt{a^2 - b^2}$ của Elip."
+    },
+    {
+      "label": "Đường Parabol (P)",
+      "latex": "y^2 = 2px \\ (p > 0) \\quad ; \\quad F\\left(\\frac{p}{2}; 0\\right) \\quad ; \\quad \\Delta: x = -\\frac{p}{2} \\quad ; \\quad MF = x_M + \\frac{p}{2}",
+      "note": "Bán kính qua tiêu $MF$ bằng khoảng cách từ $M$ đến đường chuẩn $\\Delta$. **Lỗi sai kinh điển:** Đọc $y^2 = 8x$ nhầm thành $p = 8$ (thực tế $2p = 8 \\Rightarrow p = 4$ và tiêu điểm là $F(2; 0)$)."
+    }
+  ],
+  "hsaStream": {
+    "focus": "Tập trung vào khoảng cách điểm đến đường thẳng, tiếp tuyến đường tròn (điều kiện $d(I, \\Delta) = R$), dây cung cắt đường tròn ($AB = 2\\sqrt{R^2 - d^2}$), và đọc nhanh tiêu cự/tiêu điểm của 3 đường conic.",
+    "tips": [
+      "Trên máy tính Casio, dùng phím `Abs` và phân số để tính nhanh $d(M,\\Delta)$, đồng thời kiểm tra hai đường song song hay vuông góc ngay từ tỉ số hệ số.",
+      "Với bài toán độ dài dây cung nối hai tiếp điểm $AB$ kẻ từ $M$ đến đường tròn $(C)$, dùng ngay hệ thức lượng tam giác vuông $AB = 2\\cdot \\frac{R\\cdot MA}{IM}$ thay vì viết phương trình tiếp tuyến."
+    ],
+    "miniExample": "Từ $M(6;14)$ kẻ 2 tiếp tuyến đến $(C): (x-1)^2+(y-2)^2=25$: tính nhanh $IM = 13, R = 5 \\Rightarrow MA = 12 \\Rightarrow AB = 2\\cdot \\frac{5\\cdot 12}{13} = \\frac{120}{13}$."
+  },
+  "tsaStream": {
+    "focus": "Hay ra bài toán thực tiễn của đường conic: định vị nguồn âm thanh hay sóng vô tuyến dựa vào chênh lệch thời gian nhận tín hiệu $\\Delta t$, tính chiều cao vòm cửa hình nửa elip, và bài toán kéo thả phương trình chính tắc của $(E), (H), (P)$.",
+    "tips": [
+      "Bài toán định vị sóng âm/vô tuyến: chênh lệch thời gian $\\Delta t$ suy ra $|MF_1 - MF_2| = v \\cdot \\Delta t = 2a$, dẫn ngay tới phương trình Hypebol.",
+      "Phân biệt rõ nửa trục lớn $a$, trục lớn $2a$, tiêu cự $2c$ (rất hay bị gài bẫy hỏi tiêu cự lại trả lời $c$)."
+    ],
+    "miniExample": "Elip $\\frac{x^2}{25} + \\frac{y^2}{9} = 1$: $a=5, b=3 \\Rightarrow c = 4$, nên tiêu cự phải là $2c = 8$ (chứ không phải 4), tâm sai $e = \\frac{4}{5}$."
+  },
+  "practice": [
+    {
+      "id": "t10-cd06-q1",
+      "question": "Khoảng cách từ điểm $M(1; -2)$ đến đường thẳng $\\Delta: 3x - 4y + 4 = 0$ bằng:",
+      "options": [
+        "$\\frac{1}{5}$",
+        "$3$",
+        "$\\frac{7}{5}$",
+        "$15$"
+      ],
+      "correctIndex": 1,
+      "explanation": "Đáp án đúng là $3$. Áp dụng công thức khoảng cách: $d(M, \\Delta) = \\frac{|3(1) - 4(-2) + 4|}{\\sqrt{3^2 + (-4)^2}} = \\frac{|3 + 8 + 4|}{5} = \\frac{15}{5} = 3$. Phương án $\\frac{1}{5}$ sai do thay nhầm $y = 2$ thành $|3 - 8 + 4|/5$; $\\frac{7}{5}$ sai do đổi nhầm dấu $+4$ thành $-4$ ($|3 + 8 - 4|/5$); $15$ sai vì quên chia mẫu số $\\sqrt{3^2 + (-4)^2} = 5$."
+    },
+    {
+      "id": "t10-cd06-q2",
+      "question": "Trong mặt phẳng $Oxy$, bán kính của đường tròn $(C): x^2 + y^2 - 6x + 8y - 11 = 0$ bằng bao nhiêu?",
+      "options": [
+        "$\\sqrt{14}$",
+        "$6$",
+        "$\\sqrt{89}$",
+        "$36$"
+      ],
+      "correctIndex": 1,
+      "explanation": "Đáp án đúng là $6$. Chia hệ số của $x$ và $y$ cho $-2$ được tâm $I(3; -4)$, hệ số tự do $c = -11$. Bán kính $R = \\sqrt{3^2 + (-4)^2 - (-11)} = \\sqrt{9 + 16 + 11} = \\sqrt{36} = 6$. Bẫy hay gặp là quên đổi dấu $-c$ thành $\\sqrt{9+16-11} = \\sqrt{14}$, hoặc quên lấy căn bậc hai ra 36."
+    },
+    {
+      "id": "t10-cd06-q3",
+      "question": "Cho đường elip $(E)$ có phương trình chính tắc $\\frac{x^2}{25} + \\frac{y^2}{9} = 1$. Xét các khẳng định sau:\na) Độ dài trục lớn bằng 10, độ dài trục nhỏ bằng 6.\nb) Tiêu cự của elip $(E)$ bằng 4.\nc) Mọi điểm $M \\in (E)$ đều thỏa mãn $MF_1 + MF_2 = 10$.\nd) Tâm sai của elip $(E)$ bằng $\\frac{4}{5}$.\nTổ hợp kết quả nào sau đây chính xác?",
+      "options": [
+        "a) Đúng; b) Sai; c) Đúng; d) Đúng",
+        "a) Đúng; b) Đúng; c) Đúng; d) Đúng",
+        "a) Đúng; b) Sai; c) Sai; d) Đúng",
+        "a) Sai; b) Sai; c) Đúng; d) Sai"
+      ],
+      "correctIndex": 0,
+      "explanation": "Đáp án đúng là: a) Đúng; b) Sai; c) Đúng; d) Đúng. Ý (a) đúng vì $a^2 = 25 \\Rightarrow a = 5$ (trục lớn $2a = 10$) và $b^2 = 9 \\Rightarrow b = 3$ (trục nhỏ $2b = 6$). Ý (b) sai vì $c = \\sqrt{a^2 - b^2} = \\sqrt{25 - 9} = 4$, nên tiêu cự $F_1F_2 = 2c = 8$ (bẫy hay nhầm tiêu cự là $c$). Ý (c) đúng theo định nghĩa elip $MF_1 + MF_2 = 2a = 10$. Ý (d) đúng vì tâm sai $e = \\frac{c}{a} = \\frac{4}{5}$."
+    },
+    {
+      "id": "t10-cd06-q4",
+      "question": "Cho parabol $(P): y^2 = 8x$ có tiêu điểm $F$. Điểm $M(x_0; y_0)$ thuộc $(P)$ sao cho khoảng cách $MF = 7$. Hoành độ $x_0$ của điểm $M$ là:",
+      "options": [
+        "3",
+        "5",
+        "6",
+        "9"
+      ],
+      "correctIndex": 1,
+      "explanation": "Đáp án đúng là 5. Ta có $2p = 8 \\Rightarrow p = 4 \\Rightarrow \\frac{p}{2} = 2$. Theo công thức bán kính qua tiêu của parabol (bằng khoảng cách từ $M$ đến đường chuẩn $x = -\\frac{p}{2}$), $MF = x_0 + \\frac{p}{2} = x_0 + 2 = 7 \\Rightarrow x_0 = 5$. Phương án 3 sai vì lấy nhầm $p = 8 \\Rightarrow \\frac{p}{2} = 4$; 6 sai do nhầm $\\frac{p}{2} = 1$; 9 sai vì viết nhầm $x_0 - 2 = 7$."
+    },
+    {
+      "id": "t10-cd06-q5",
+      "question": "Trong mặt phẳng $Oxy$, cho đường tròn $(C): (x-1)^2 + (y-2)^2 = 25$ có tâm $I$ và điểm $M(6; 14)$. Từ $M$ kẻ hai tiếp tuyến $MA, MB$ đến đường tròn $(C)$ ($A, B$ là các tiếp điểm). Độ dài đoạn thẳng $AB$ bằng bao nhiêu?",
+      "options": [
+        "$\\frac{60}{13}$",
+        "$\\frac{120}{13}$",
+        "$\\frac{100}{13}$",
+        "$10$"
+      ],
+      "correctIndex": 1,
+      "explanation": "Đáp án đúng là $\\frac{120}{13}$. Đường tròn $(C)$ có tâm $I(1; 2)$, bán kính $R = 5$. Tính $IM = \\sqrt{(6-1)^2 + (14-2)^2} = \\sqrt{5^2 + 12^2} = 13$. Trong tam giác vuông $IAM$ vuông tại $A$, $MA = \\sqrt{IM^2 - R^2} = \\sqrt{169 - 25} = 12$. Gọi $H = AB \\cap IM$, khi đó $AH$ là đường cao tam giác vuông $IAM$ và $AB = 2AH$. Dùng hệ thức lượng $AH \\cdot IM = IA \\cdot MA$: $AB = 2 \\cdot \\frac{R \\cdot MA}{IM} = 2 \\cdot \\frac{5 \\cdot 12}{13} = \\frac{120}{13}$. Bẫy hay gặp là quên nhân đôi $AH$ nên chọn sai $\\frac{60}{13}$."
+    }
+  ]
+}

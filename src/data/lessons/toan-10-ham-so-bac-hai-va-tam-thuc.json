@@ -1,0 +1,113 @@
+{
+  "id": "toan-10-ham-so-bac-hai-va-tam-thuc",
+  "title": "Hàm số, đồ thị hàm số bậc hai và Dấu của tam thức bậc hai",
+  "subject": "toan",
+  "grade": "10",
+  "scope": "BOTH",
+  "examScope": "BOTH",
+  "estimatedMinutes": 15,
+  "visualModelId": "math-graph-explorer",
+  "tags": [
+    "Toán 10",
+    "HSA",
+    "TSA",
+    "Parabol",
+    "Tam thức bậc hai"
+  ],
+  "essence3Min": "Hãy hình dung quỹ đạo quả bóng rổ bay trên không, vòm cổng chào, hay đường cong doanh thu khi bạn tăng/giảm giá bán một món hàng — tất cả đều có hình dạng một **đường parabol**, tức đồ thị của **hàm số bậc hai** $y = ax^2 + bx + c$ ($a \\ne 0$).\n\nHệ số $a$ quyết định dáng vẻ parabol: $a > 0$ là **khuôn mặt cười** (bề lõm quay lên, có đáy thấp nhất là đỉnh $I$); $a < 0$ là **khuôn mặt mếu** (bề lõm quay xuống, có đỉnh cao nhất là đỉnh $I$). Mọi bài toán cực trị bậc hai (như tìm giá vé để doanh thu lớn nhất) chỉ đơn giản là tìm tọa độ **đỉnh $I$** này.\n\nTừ hình ảnh mặt cười/mặt mếu cắt trục hoành $Ox$, bạn hiểu ngay định lí **dấu tam thức bậc hai** mà không cần học vẹt: nếu mặt cười ($a > 0$) cắt $Ox$ tại hai điểm $x_1 < x_2$, đoạn võng nằm giữa $x_1, x_2$ chìm dưới mặt đất (âm — trái dấu $a$), còn hai nhánh ở ngoài vươn lên trên (dương — cùng dấu $a$), tạo thành câu thần chú **\"Trong trái – Ngoài cùng\"**. Nếu đồ thị lơ lửng hoàn toàn về một phía của trục hoành ($\\Delta < 0$), tam thức luôn giữ nguyên một dấu cùng dấu với $a$ với mọi $x \\in \\mathbb{R}$.",
+  "coreFormulas": [
+    {
+      "label": "Đỉnh & Trục đối xứng Parabol",
+      "latex": "I\\left(-\\frac{b}{2a}; -\\frac{\\Delta}{4a}\\right) \\quad ; \\quad \\text{Trục đối xứng: } x = -\\frac{b}{2a}",
+      "note": "Tính $y_I = f\\left(-\\frac{b}{2a}\\right)$ nhanh hơn nhớ $-\\frac{\\Delta}{4a}$. **Lỗi sai kinh điển:** Quên dấu trừ trong $x_I = -\\frac{b}{2a}$; khi $a < 0$ lại kết luận đồng biến trên $(x_I; +\\infty)$."
+    },
+    {
+      "label": "Dấu tam thức bậc hai f(x) = ax² + bx + c",
+      "latex": "\\Delta < 0: a \\cdot f(x) > 0, \\forall x \\in \\mathbb{R} \\quad ; \\quad \\Delta > 0: \\text{Trong trái, ngoài cùng với } a",
+      "note": "Khi $\\Delta = 0$, $f(x)$ cùng dấu với $a$ với mọi $x \\ne -\\frac{b}{2a}$. **Lỗi sai kinh điển:** Quên xét trường hợp $a = 0$ khi hệ số đứng trước $x^2$ chứa tham số $m$."
+    },
+    {
+      "label": "Điều kiện tam thức luôn dương / không âm trên R",
+      "latex": "ax^2 + bx + c > 0, \\forall x \\in \\mathbb{R} \\Leftrightarrow \\begin{cases} a > 0 \\\\ \\Delta < 0 \\end{cases} \\quad ; \\quad ax^2 + bx + c \\ge 0, \\forall x \\in \\mathbb{R} \\Leftrightarrow \\begin{cases} a > 0 \\\\ \\Delta \\le 0 \\end{cases}",
+      "note": "Với $a \\ne 0$; nếu $a$ chứa $m$ bắt buộc xét riêng $a(m) = 0$. **Lỗi sai kinh điển nặng nhất:** Bất phương trình đề cho dấu $\\le 0$ nhưng lại đặt nhầm $\\Delta \\ge 0$ (muốn giữ nguyên 1 dấu trên cả $\\mathbb{R}$, đồ thị không được xuyên qua $Ox$ nên $\\Delta$ luôn $< 0$ hoặc $\\le 0$, bất kể chiều bất phương trình!)."
+    }
+  ],
+  "hsaStream": {
+    "focus": "Rất hay xuất hiện câu tham số $m$ kiểu \"tìm số giá trị nguyên của $m$ để $mx^2 - 2(m-1)x + m - 2 \\le 0$ nghiệm đúng với mọi $x \\in \\mathbb{R}$\" (xuất hiện ngay Câu 02 Đề tham khảo HSA 2025).",
+    "tips": [
+      "Bấm giải nhanh BPT bậc hai bằng chế độ Inequality trên fx-580VN X (MENU -> A -> 2) hoặc fx-880BTG (HOME -> Inequality -> Polynomial -> bậc 2).",
+      "Khi giải phương trình bậc 2 trong chế độ Equation, cả hai máy Casio đều hiển thị luôn tọa độ đỉnh (Min/Max of x, y) ngay sau hai nghiệm, cực tiện để kiểm tra GTLN/GTNN."
+    ],
+    "miniExample": "Với $(m-1)x^2 - 2(m-1)x + 3 > 0, \\forall x \\in \\mathbb{R}$: kiểm tra ngay $m=1 \\Rightarrow 3>0$ (nhận!), sau đó mới giải $m-1>0$ và $\\Delta' < 0$ ra $1 < m < 4$, gộp lại được $m \\in \\{1; 2; 3\\}$."
+  },
+  "tsaStream": {
+    "focus": "Ưa chuộng bài toán gắn hệ trục vào vòm hầm parabol (kiểm tra xe tải có kích thước cho trước có qua lọt hầm không) và bài toán tối ưu doanh thu – lợi nhuận (giảm giá $x$ đồng thì tăng thêm $kx$ khách hàng).",
+    "tips": [
+      "Khi lập phương trình parabol cho cổng vòm, hãy luôn đặt gốc tọa độ $O$ tại tâm mặt đường để phương trình gọn nhất thành $y = ax^2 + h$ (triệt tiêu hoàn toàn hệ số $b$).",
+      "Với xe tải rộng $W$ đi chính giữa cổng, kiểm tra chiều cao vòm tại hai mép xe $x = \\pm \\frac{W}{2}$ chứ không phải tại tâm $x = 0$."
+    ],
+    "miniExample": "Cổng parabol rộng 8 m, cao 6 m: đặt $O$ giữa chân cổng $\\Rightarrow y = ax^2 + 6$, qua $(4;0)$ nên $a = -3/8$. Xe rộng 4 m đi chính giữa chạm mép $x = \\pm 2$ có chiều cao vòm $y(2) = -\\frac{3}{8}(4) + 6 = 4,5$ m."
+  },
+  "practice": [
+    {
+      "id": "t10-cd05-q1",
+      "question": "Cho hàm số bậc hai $y = -2x^2 + 8x - 5$. Khẳng định nào sau đây đúng?",
+      "options": [
+        "Đồ thị có đỉnh $I(2; 3)$ và hàm số đồng biến trên $(-\\infty; 2)$.",
+        "Đồ thị có đỉnh $I(2; 3)$ và hàm số nghịch biến trên $(-\\infty; 2)$.",
+        "Đồ thị có đỉnh $I(-2; 3)$ và hàm số đồng biến trên $(-2; +\\infty)$.",
+        "Đồ thị có đỉnh $I(2; -3)$ và hàm số nghịch biến trên $(2; +\\infty)$."
+      ],
+      "correctIndex": 0,
+      "explanation": "Đáp án đúng là A. Ta có $a = -2 < 0$, hoành độ đỉnh $x_I = -\\frac{8}{2(-2)} = 2$, tung độ đỉnh $y_I = -2(2)^2 + 8(2) - 5 = 3$. Vì $a < 0$ (mặt mếu), đồ thị đi lên (đồng biến) trên $(-\\infty; 2)$ và đi xuống (nghịch biến) trên $(2; +\\infty)$. Phương án B nhầm chiều biến thiên của trường hợp $a > 0$; C quên dấu trừ ở $x_I$; D tính nhầm $y_I$."
+    },
+    {
+      "id": "t10-cd05-q2",
+      "question": "Tập nghiệm của bất phương trình $-x^2 + 5x - 4 \\ge 0$ chứa bao nhiêu số nguyên?",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "correctIndex": 2,
+      "explanation": "Đáp án đúng là 4. Phương trình $-x^2 + 5x - 4 = 0$ có hai nghiệm $x = 1, x = 4$. Vì $a = -1 < 0$, theo quy tắc \"trong trái – ngoài cùng\", $-x^2 + 5x - 4 \\ge 0 \\Leftrightarrow 1 \\le x \\le 4$. Các số nguyên thuộc $[1; 4]$ là $\\{1; 2; 3; 4\\}$, gồm 4 số. Bẫy hay gặp là bỏ quên hai đầu mút 1 và 4 (ra 2) hoặc lấy nhầm miền ngoài."
+    },
+    {
+      "id": "t10-cd05-q3",
+      "question": "Một cổng chào có hình dạng một parabol, chiều rộng chân cổng là 8 m và chiều cao tính từ mặt đất đến đỉnh cổng là 6 m. Chọn hệ trục $Oxy$ sao cho trục $Ox$ trùng mặt đất, gốc $O$ là trung điểm chân cổng, trục $Oy$ đi qua đỉnh cổng hướng lên trên. Xét các phát biểu sau:\na) Phương trình parabol của cổng chào là $y = -\\frac{3}{8}x^2 + 6$.\nb) Tại vị trí cách tâm cổng 2 m theo phương ngang, chiều cao vòm cổng bằng 4,5 m.\nc) Một chiếc xe tải có bề rộng 4 m và chiều cao 4,6 m đi chính giữa cổng có thể qua lọt cổng chào.\nd) Nếu cần gắn một thanh ngang dài 4 m song song với mặt đất chạm vào hai nhánh cổng thì phải lắp ở độ cao 4,5 m.\nTổ hợp kết quả nào sau đây chính xác?",
+      "options": [
+        "a) Đúng; b) Đúng; c) Sai; d) Đúng",
+        "a) Đúng; b) Đúng; c) Đúng; d) Đúng",
+        "a) Đúng; b) Sai; c) Sai; d) Đúng",
+        "a) Sai; b) Đúng; c) Sai; d) Sai"
+      ],
+      "correctIndex": 0,
+      "explanation": "Đáp án đúng là: a) Đúng; b) Đúng; c) Sai; d) Đúng. Ý (a) đúng vì parabol đỉnh $(0; 6)$ có dạng $y = ax^2 + 6$; đi qua chân cổng $(4; 0)$ nên $16a + 6 = 0 \\Leftrightarrow a = -\\frac{3}{8}$. Ý (b) đúng vì thay $x = 2$ được $y = -\\frac{3}{8}(4) + 6 = 4,5$ m. Ý (c) sai vì xe rộng 4 m đi chính giữa chiếm bề ngang $x \\in [-2; 2]$; chiều cao tối đa của vòm cổng tại mép xe ($x = \\pm 2$) chỉ là 4,5 m, thấp hơn chiều cao xe 4,6 m nên xe không qua lọt. Ý (d) đúng vì thanh ngang dài 4 m đối xứng qua $Oy$ chạm hai nhánh cổng tại $x = \\pm 2$, đúng độ cao 4,5 m."
+    },
+    {
+      "id": "t10-cd05-q4",
+      "question": "Có bao nhiêu giá trị nguyên của tham số $m$ để bất phương trình $(m - 1)x^2 - 2(m - 1)x + 3 > 0$ nghiệm đúng với mọi $x \\in \\mathbb{R}$?",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "correctIndex": 1,
+      "explanation": "Đáp án đúng là 3. Xét hai trường hợp rõ ràng: khi $m - 1 = 0 \\Leftrightarrow m = 1$, BPT trở thành $3 > 0$, luôn đúng với mọi $x \\in \\mathbb{R}$ nên nhận $m = 1$. Khi $m \\ne 1$, BPT đúng với mọi $x \\in \\mathbb{R}$ khi và chỉ khi $m - 1 > 0$ và $\\Delta' = (m-1)^2 - 3(m-1) < 0 \\Leftrightarrow m > 1$ và $(m-1)(m-4) < 0 \\Leftrightarrow 1 < m < 4$. Kết hợp cả hai trường hợp ta có $1 \\le m < 4$, gồm 3 giá trị nguyên $m \\in \\{1; 2; 3\\}$. Phương án 2 là bẫy phổ biến khi quên xét riêng $m = 1$; 4 sai do đặt nhầm $\\Delta' \\le 0$ nên dính thêm $m = 4$; 5 sai do lấy nhầm $\\Delta' \\le 0$ và nhận thêm cả $m = 0$."
+    },
+    {
+      "id": "t10-cd05-q5",
+      "question": "Một rạp chiếu phim bán vé với giá 80 nghìn đồng/vé thì trung bình mỗi buổi có 300 khán giả. Quản lí nhận thấy cứ giảm giá vé đi 5 nghìn đồng thì số khán giả tăng thêm 30 người. Hỏi rạp nên bán giá vé bao nhiêu nghìn đồng để doanh thu mỗi buổi chiếu là lớn nhất?",
+      "options": [
+        "60",
+        "65",
+        "70",
+        "75"
+      ],
+      "correctIndex": 1,
+      "explanation": "Đáp án đúng là 65. Gọi $x$ là số lần giảm giá 5 nghìn đồng (giá mới $80 - 5x > 0$). Khi đó giá vé là $80 - 5x$ (nghìn đồng) và lượng khách là $300 + 30x$ (người). Hàm doanh thu (nghìn đồng): $R(x) = (80 - 5x)(300 + 30x) = -150x^2 + 900x + 24000$. Hàm bậc hai có $a = -150 < 0$ đạt giá trị lớn nhất tại đỉnh $x = -\\frac{900}{2(-150)} = 3$. Giá vé tối ưu là $80 - 5\\cdot 3 = 65$ nghìn đồng (đạt doanh thu tối đa 25.350 nghìn đồng). Bẫy hay gặp là điền số lần giảm 3 hoặc tính nhầm đỉnh ra 60 hay 70."
+    }
+  ]
+}

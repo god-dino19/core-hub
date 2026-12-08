@@ -1,0 +1,80 @@
+{
+  "id": "hoa-hoc-11-arene-benzene",
+  "title": "Arene (Hydrocarbon thơm)",
+  "subject": "hoa_hoc",
+  "grade": "11",
+  "scope": "BOTH",
+  "examScope": "BOTH",
+  "estimatedMinutes": 14,
+  "visualModelId": "chem-molecule-3d",
+  "tags": [
+    "Hóa học 11",
+    "Arene",
+    "Benzene",
+    "Toluene",
+    "Styrene",
+    "HSA",
+    "TSA",
+    "IUPAC"
+  ],
+  "essence3Min": "**Arene (vòng benzene)**: dù có 3 nối đôi xen kẽ nhưng hệ liên hợp lục giác phẳng cực bền giúp nó hoạt động như một \"pháo đài\" — **dễ thế (bảo toàn vòng thơm), khó cộng, bền với chất oxi hóa**.\n\nKhi trên vòng đã có sẵn nhóm đẩy electron (như nhóm $-\\text{CH}_3$ trong toluene), phản ứng thế vào vòng xảy ra dễ hơn benzene và ưu tiên vào 2 vị trí **ortho (1,2) và para (1,4)**; ngược lại, nhóm hút electron ($-\\text{NO}_2, -\\text{COOH}$) cản trở phản ứng và đẩy nhóm mới sang vị trí **meta (1,3)**. **Dấu hiệu nhận biết thực tế** kinh điển chỉ dùng 1 thuốc thử là dung dịch $\\text{KMnO}_4$: **styrene** làm mất màu tím ngay ở nhiệt độ thường, **toluene** mất màu khi đun nóng (tạo kết tủa nâu đen $\\text{MnO}_2$), còn **benzene** không làm mất màu ở cả hai điều kiện.",
+  "coreFormulas": [
+    {
+      "label": "Thế vòng vs. Thế nhánh của Toluene (Bẫy điều kiện)",
+      "latex": "\\text{C}_6\\text{H}_5\\text{CH}_3 + \\text{Br}_2 \\xrightarrow{\\text{FeBr}_3,\\ t^\\circ} o\\text{- và }p\\text{-}\\text{BrC}_6\\text{H}_4\\text{CH}_3 + \\text{HBr}; \\quad \\text{C}_6\\text{H}_5\\text{CH}_3 + \\text{Br}_2 \\xrightarrow{as\\text{ hoặc }t^\\circ} \\text{C}_6\\text{H}_5\\text{CH}_2\\text{Br} + \\text{HBr}",
+      "note": "Xúc tác $\\text{FeBr}_3$ thế vào vòng (vị trí ortho và para); điều kiện ánh sáng ($as$) hoặc đun nóng không xúc tác thế vào nhánh $-\\text{CH}_3$."
+    },
+    {
+      "label": "Nitro hóa Toluene tạo thuốc nổ TNT",
+      "latex": "\\text{C}_6\\text{H}_5\\text{CH}_3 + 3\\text{HNO}_3\\text{ (đặc)} \\xrightarrow{\\text{H}_2\\text{SO}_4\\text{ đặc},\\ t^\\circ} \\text{C}_6\\text{H}_2(\\text{CH}_3)(\\text{NO}_2)_3\\text{ (TNT)} + 3\\text{H}_2\\text{O}",
+      "note": "Sản phẩm là 2,4,6-trinitrotoluene ($M_{\\text{TNT}} = 227\\text{ g/mol}$; $M_{\\text{toluene}} = 92\\text{ g/mol}$)."
+    },
+    {
+      "label": "Phản ứng cộng vào vòng Benzene",
+      "latex": "\\text{C}_6\\text{H}_6 + 3\\text{Cl}_2 \\xrightarrow{\\text{UV}} \\text{C}_6\\text{H}_6\\text{Cl}_6; \\quad \\text{C}_6\\text{H}_6 + 3\\text{H}_2 \\xrightarrow{\\text{Ni},\\ t^\\circ,\\ p} \\text{C}_6\\text{H}_{12}",
+      "note": "$\\text{C}_6\\text{H}_6\\text{Cl}_6$ là 1,2,3,4,5,6-hexachlorocyclohexane; $\\text{C}_6\\text{H}_{12}$ là cyclohexane."
+    }
+  ],
+  "hsaStream": {
+    "focus": "Trọng tâm HSA Q02: Tính khối lượng TNT điều chế từ toluene (kèm hiệu suất) và nhận biết Benzene – Toluene – Styrene – Phenylacetylene.",
+    "tips": [
+      "Thuốc thử duy nhất phân biệt Benzene – Toluene – Styrene là dung dịch $\\text{KMnO}_4$.",
+      "Phân biệt Styrene và Phenylacetylene ($\\text{C}_6\\text{H}_5\\text{C}\\equiv\\text{CH}$) dùng $\\text{AgNO}_3/\\text{NH}_3$ (phenylacetylene tạo kết tủa vàng nhạt)."
+    ],
+    "miniExample": "Từ $460\\text{ kg}$ toluene ($5\\text{ kmol}$), hiệu suất 80% thu $4\\text{ kmol}$ TNT $\\Rightarrow m_{\\text{TNT}} = 4 \\times 227 = 908\\text{ kg}$."
+  },
+  "tsaStream": {
+    "focus": "Trọng tâm TSA: Phân tích quy luật định hướng thế trên vòng thơm và điều kiện phản ứng thế vòng/thế nhánh.",
+    "tips": [
+      "Kiểm tra kỹ điều kiện mũi tên: có $\\text{FeBr}_3$ hay $as$ để không chọn nhầm sản phẩm thế vòng và thế nhánh.",
+      "Toluene tác dụng $\\text{KMnO}_4$ đun nóng tạo muối $\\text{C}_6\\text{H}_5\\text{COOK}$ (không phải acid tự do vì môi trường có $\\text{KOH}$ sinh ra)."
+    ],
+    "miniExample": "Monobromine hóa propane ($127\\ ^\\circ\\text{C}, as$) thu 96% 2-bromopropane chứng tỏ H ở C bậc II dễ thế hơn C bậc I."
+  },
+  "practice": [
+    {
+      "id": "hh11-c10b-q1",
+      "question": "Xét các tính chất hóa học và thí nghiệm nhận biết đối với alkane, alkene và arene, có các phát biểu sau:\n(a) Có thể dùng duy nhất dung dịch $\\text{KMnO}_4$ để phân biệt 3 chất lỏng riêng biệt là benzene, toluene và styrene.\n(b) Hợp chất but-2-ene ($\\text{CH}_3-\\text{CH}=\\text{CH}-\\text{CH}_3$) tồn tại 2 đồng phân hình học là cis-but-2-ene và trans-but-2-ene.\n(c) Khi cho toluene tác dụng với bromine lỏng có xúc tác bột sắt ($\\text{FeBr}_3$, đun nóng), sản phẩm thế chính tạo thành là m-bromotoluene.\n(d) Thực hiện phản ứng monobromine hóa propane (ở 127 °C, chiếu sáng) thu được 96% 2-bromopropane và 4% 1-bromopropane, chứng tỏ nguyên tử $\\text{H}$ ở carbon bậc II dễ bị thế hơn carbon bậc I.\nSố phát biểu ĐÚNG là:",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "correctIndex": 2,
+      "explanation": "Phân tích từng phát biểu:\n- (a) Đúng: styrene mất màu ở nhiệt độ thường, toluene mất màu khi đun nóng, benzene không mất màu.\n- (b) Đúng: hai nguyên tử carbon nối đôi đều liên kết với hai nhóm khác nhau là $-\\text{H}$ và $-\\text{CH}_3$.\n- (c) Sai: nhóm $-\\text{CH}_3$ là nhóm đẩy electron, định hướng thế vào vị trí ortho và para nên sản phẩm chính là o- và p-bromotoluene.\n- (d) Đúng: số liệu thực nghiệm chuẩn SBT Hóa 11 KNTT khẳng định bậc carbon càng cao càng dễ bị thế halogen.\nVậy có 3 phát biểu đúng (a, b, d). Chọn C."
+    },
+    {
+      "id": "hh11-c10b-q2",
+      "question": "Thuốc nổ TNT (2,4,6-trinitrotoluene, $\\text{C}_7\\text{H}_5\\text{N}_3\\text{O}_6$) được sản xuất từ toluene ($\\text{C}_7\\text{H}_8$) và dung dịch $\\text{HNO}_3$ đặc dư (xúc tác $\\text{H}_2\\text{SO}_4$ đặc, đun nóng) theo phương trình: $\\text{C}_6\\text{H}_5\\text{CH}_3 + 3\\text{HNO}_3 \\xrightarrow{\\text{H}_2\\text{SO}_4\\text{ đặc},\\ t^\\circ} \\text{C}_6\\text{H}_2(\\text{CH}_3)(\\text{NO}_2)_3 + 3\\text{H}_2\\text{O}$. Từ 460 kg toluene với hiệu suất phản ứng đạt 80%, khối lượng thuốc nổ TNT thu được là:",
+      "options": [
+        "908 kg",
+        "1135 kg",
+        "726,4 kg",
+        "840 kg"
+      ],
+      "correctIndex": 0,
+      "explanation": "Bước 1: $M_{\\text{toluene}} = 92\\text{ g/mol}$; $M_{\\text{TNT}} = 227\\text{ g/mol}$.\nBước 2: $n_{\\text{toluene}} = \\frac{460}{92} = 5\\text{ kmol}$.\nBước 3: Áp dụng hiệu suất 80%: $n_{\\text{TNT}} = 5 \\times 0,80 = 4\\text{ kmol} \\Rightarrow m_{\\text{TNT}} = 4 \\times 227 = 908\\text{ kg}$. Chọn A."
+    }
+  ]
+}

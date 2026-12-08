@@ -1,0 +1,92 @@
+{
+  "id": "vat-li-11-song-co-va-giao-thoa-song-dung",
+  "title": "Sóng cơ, Giao thoa 2 nguồn & Sóng dừng",
+  "subject": "vat_li",
+  "grade": "11",
+  "scope": "BOTH",
+  "examScope": "BOTH",
+  "visualModelId": "phys-wave-lab",
+  "estimatedMinutes": 18,
+  "tags": ["Vật lí 11", "Sóng cơ", "Giao thoa", "Sóng dừng"],
+  "essence3Min": "Hãy hình dung **\"làn sóng người\"** trên khán đài sân vận động: mỗi khán giả chỉ đứng lên rồi ngồi xuống tại chỗ chứ không chạy đi đâu, nhưng cả ngọn sóng vẫn lan truyền quanh sân. Sóng cơ hoạt động hệt như vậy: các phần tử vật chất chỉ dao động tại chỗ, còn thứ lan đi là trạng thái dao động và năng lượng.\n\n- **Sóng ngang vs Sóng dọc:** Phần tử dao động vuông góc phương truyền (mặt nước, dây đàn) là sóng ngang; nén – giãn dọc theo phương truyền (sóng âm trong không khí) là sóng dọc.\n- **Giao thoa & Sóng dừng:** Khi hai nguồn kết hợp gặp nhau, điểm cùng pha tăng cường nhau tạo **cực đại**, điểm ngược pha triệt tiêu tạo **cực tiểu**. Trên dây đàn hồi, sóng tới và sóng phản xạ giao thoa tạo ra các **bụng sóng** rung cực đại xen kẽ các **nút sóng** đứng yên.",
+  "coreFormulas": [
+    {
+      "label": "Bước sóng & Cường độ sóng",
+      "latex": "\\lambda = vT = \\frac{v}{f}, \\quad I = \\frac{\\mathcal{P}}{S}",
+      "note": "Truyền qua hai môi trường khác nhau: tần số $f$ **không đổi**, $v$ và $\\lambda$ đổi cùng tỉ lệ."
+    },
+    {
+      "label": "Giao thoa 2 nguồn cùng pha",
+      "latex": "\\text{Cực đại: } d_2 - d_1 = k\\lambda; \\quad \\text{Cực tiểu: } d_2 - d_1 = (k + 0{,}5)\\lambda",
+      "note": "Trên đoạn nối 2 nguồn, 2 cực đại (hoặc 2 cực tiểu) liên tiếp cách nhau $\\frac{\\lambda}{2}$."
+    },
+    {
+      "label": "Sóng dừng trên dây",
+      "latex": "\\text{2 đầu cố định: } L = n\\frac{\\lambda}{2} \\; (\\text{bụng}=n, \\; \\text{nút}=n+1); \\quad \\text{1 cố định, 1 tự do: } L = (2n+1)\\frac{\\lambda}{4}",
+      "note": "Khoảng cách giữa 2 nút (hoặc 2 bụng) liên tiếp là $\\frac{\\lambda}{2}$; nút đến bụng kề là $\\frac{\\lambda}{4}$."
+    }
+  ],
+  "hsaStream": {
+    "focus": "Trọng tâm HSA Q02: Xác định bậc cực đại/cực tiểu giao thoa từ $d_2 - d_1$, và đếm số bụng – số nút sóng dừng.",
+    "tips": [
+      "Bẫy điền số: rất hay **quên cộng 1** khi đề hỏi số nút sóng trên dây 2 đầu cố định ($\\text{số nút} = n + 1$).",
+      "Nếu $\\frac{d_2 - d_1}{\\lambda} = 3{,}5$ (2 nguồn cùng pha), điểm đó là cực tiểu thứ 4 (đếm từ $0{,}5 \\to 1{,}5 \\to 2{,}5 \\to 3{,}5$)."
+    ],
+    "miniExample": "Dây dài $1{,}2\\text{ m}$ hai đầu cố định có $\\lambda = 0{,}48\\text{ m} \\Rightarrow n = \\frac{1{,}2}{0{,}24} = 5$ bụng sóng và $5 + 1 = 6$ nút sóng."
+  },
+  "tsaStream": {
+    "focus": "Trọng tâm TSA: Thí nghiệm ống cộng hưởng đo tốc độ truyền âm Bài 15 KNTT và đọc chu kì $T$ trên dao động kí điện tử.",
+    "tips": [
+      "Trong thí nghiệm ống cộng hưởng, hai vị trí liên tiếp nghe âm to nhất ($l_1, l_2$) cách nhau $\\frac{\\lambda}{2}$, nên $\\lambda = 2|l_2 - l_1|$ và $v = \\lambda f$.",
+      "Dùng Phòng Lab Giao thoa & Sóng dừng bên trên để thay đổi $\\lambda, S_1S_2$ và số bó sóng $k$ trực quan."
+    ],
+    "miniExample": "Âm thoa $f = 440\\text{ Hz}$, hai vị trí cộng hưởng liên tiếp $l_1 = 188\\text{ mm}, l_2 = 571\\text{ mm} \\Rightarrow \\lambda = 0{,}766\\text{ m} \\Rightarrow v \\approx 337\\text{ m/s}$."
+  },
+  "practice": [
+    {
+      "id": "vl11-c9a-q1",
+      "question": "[M1] Sóng cơ hình sin tần số $20\\text{ Hz}$ lan truyền với tốc độ $40\\text{ m/s}$. Bước sóng của sóng là:",
+      "options": ["$0{,}5\\text{ m}$", "$2\\text{ m}$", "$60\\text{ m}$", "$800\\text{ m}$"],
+      "correctIndex": 1,
+      "explanation": "$\\lambda = \\frac{v}{f} = \\frac{40}{20} = 2\\text{ m}$."
+    },
+    {
+      "id": "vl11-c9a-q2",
+      "question": "[M1] Hai nguồn kết hợp đồng pha $S_1, S_2$ phát sóng bước sóng $\\lambda = 2\\text{ cm}$. Điểm $M$ cách $S_1, S_2$ lần lượt $d_1 = 15\\text{ cm}$ và $d_2 = 22\\text{ cm}$ nằm trên:",
+      "options": ["Đường cực đại bậc 3", "Đường cực đại bậc 4", "Đường cực tiểu thứ 3", "Đường cực tiểu thứ 4"],
+      "correctIndex": 3,
+      "explanation": "$\\frac{d_2 - d_1}{\\lambda} = \\frac{22 - 15}{2} = 3{,}5 = 3 + 0{,}5 \\Rightarrow$ cực tiểu thứ 4."
+    },
+    {
+      "id": "vl11-c9a-q3",
+      "question": "[M2 – Thực nghiệm KNTT] Đo tốc độ truyền âm bằng ống cộng hưởng với âm thoa $f = 440\\text{ Hz}$. Hai vị trí liên tiếp âm to nhất ứng với $l_1 = 188\\text{ mm}$ và $l_2 = 571\\text{ mm}$. Phát biểu nào **SAI**?",
+      "options": [
+        "Sóng âm truyền trong không khí là sóng dọc.",
+        "Khoảng cách $|l_2 - l_1|$ bằng đúng một bước sóng $\\lambda$.",
+        "Bước sóng âm đo được là $0{,}766\\text{ m}$.",
+        "Tốc độ truyền âm tính được xấp xỉ $337\\text{ m/s}$."
+      ],
+      "correctIndex": 1,
+      "explanation": "Hai vị trí cộng hưởng liên tiếp cách nhau **nửa bước sóng**: $|l_2 - l_1| = \\frac{\\lambda}{2}$."
+    },
+    {
+      "id": "vl11-c9a-q4",
+      "question": "[M2] Sóng dừng trên dây dài $L = 1{,}2\\text{ m}$ hai đầu cố định, tốc độ truyền sóng $24\\text{ m/s}$, tần số $50\\text{ Hz}$. Tổng số nút sóng trên dây (kể cả 2 đầu) là:",
+      "options": ["4", "5", "6", "7"],
+      "correctIndex": 2,
+      "explanation": "$\\lambda = \\frac{24}{50} = 0{,}48\\text{ m} \\Rightarrow n = \\frac{1{,}2}{0{,}24} = 5$ bụng $\\Rightarrow n + 1 = 6$ nút."
+    },
+    {
+      "id": "vl11-c9a-q5",
+      "question": "[M3] Một sóng cơ truyền từ không khí vào nước ($v_{\\text{nước}} > v_{\\text{kk}}$). Khi đi vào nước, đại lượng nào không đổi và bước sóng thay đổi thế nào?",
+      "options": [
+        "$f$ không đổi, $\\lambda$ tăng",
+        "$f$ không đổi, $\\lambda$ giảm",
+        "$f$ tăng, $\\lambda$ không đổi",
+        "$f$ giảm, $\\lambda$ tăng"
+      ],
+      "correctIndex": 0,
+      "explanation": "Tần số $f$ do nguồn quyết định nên không đổi; tốc độ $v$ tăng nên $\\lambda = v/f$ tăng."
+    }
+  ]
+}

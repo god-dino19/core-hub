@@ -1,0 +1,117 @@
+{
+  "id": "toan-11-ham-so-luong-giac",
+  "title": "Hàm số lượng giác và Phương trình lượng giác",
+  "subject": "toan",
+  "grade": "11",
+  "scope": "BOTH",
+  "examScope": "BOTH",
+  "estimatedMinutes": 20,
+  "visualModelId": "math-graph-explorer",
+  "tags": [
+    "Toán 11",
+    "Lượng giác",
+    "HSA",
+    "TSA"
+  ],
+  "essence3Min": "Để hiểu đường tròn lượng giác không cần học vẹt, hãy hình dung bạn đang ngồi trên một chiếc **đu quay** bán kính $1\\text{ m}$ quay ngược chiều kim đồng hồ: $\\sin x$ là **độ cao** của bạn so với trục ngang (cao nhất $+1$, thấp nhất $-1$), còn $\\cos x$ là **vị trí ngang** so với trục đứng (phải nhất $+1$, trái nhất $-1$). Vì bạn chỉ chuyển động trên vòng tròn bán kính $1$ nên luôn bị chặn trong $-1 \\le \\sin x, \\cos x \\le 1$, và theo định lí Pythagoras luôn có $\\sin^2 x + \\cos^2 x = 1$.\n\nCác hàm lượng giác có **tính tuần hoàn** (lặp lại đúng chu kỳ, giống mực nước thủy triều lên xuống hay dao động con lắc). Do đó, khi giải phương trình như $\\sin x = \\frac{1}{2}$, đường ngang ở độ cao $\\frac{1}{2}$ cắt đu quay tại hai vị trí đối xứng (góc $\\alpha$ và $\\pi - \\alpha$), và cứ quay thêm nguyên vòng $2\\pi$ ta lại đi qua đúng hai vị trí đó — đây chính là bản chất của đuôi $+ k2\\pi$ ($k \\in \\mathbb{Z}$) trong **công thức nghiệm**.",
+  "coreFormulas": [
+    {
+      "label": "Công thức cộng & Nhân đôi",
+      "latex": "\\sin(a \\pm b) = \\sin a\\cos b \\pm \\cos a\\sin b;\\quad \\cos(a \\pm b) = \\cos a\\cos b \\mp \\sin a\\sin b;\\quad \\sin 2a = 2\\sin a\\cos a;\\quad \\cos 2a = \\cos^2 a - \\sin^2 a = 2\\cos^2 a - 1 = 1 - 2\\sin^2 a",
+      "note": "Mẹo nhớ: *\"Sin thì sin cos cos sin; Cos thì cos cos sin sin dấu trừ\"*. **Lỗi sai kinh điển:** Quên đổi dấu ở $\\cos(a+b)$; viết nhầm $\\sin 2a = 2\\sin a$."
+    },
+    {
+      "label": "Hạ bậc & Biến đổi tổng thành tích",
+      "latex": "\\cos^2 a = \\frac{1 + \\cos 2a}{2};\\quad \\sin^2 a = \\frac{1 - \\cos 2a}{2};\\quad \\sin a + \\sin b = 2\\sin\\frac{a+b}{2}\\cos\\frac{a-b}{2}",
+      "note": "Dùng liên tục ở cả Lượng giác 11 lẫn Tích phân 12. **Lỗi sai kinh điển:** Nhầm dấu $+$ và $-$ giữa hai công thức hạ bậc $\\cos^2 a$ và $\\sin^2 a$."
+    },
+    {
+      "label": "Đặc trưng 4 hàm số lượng giác",
+      "latex": "y = \\sin x\\text{ (lẻ, }T=2\\pi\\text{)};\\quad y = \\cos x\\text{ (chẵn, }T=2\\pi\\text{)};\\quad y = \\tan x\\text{ (lẻ, }T=\\pi, x \\ne \\frac{\\pi}{2}+k\\pi\\text{)};\\quad y = \\cot x\\text{ (lẻ, }T=\\pi, x \\ne k\\pi\\text{)}",
+      "note": "Chu kì của $\\sin(\\omega x + \\varphi)$ là $T = \\frac{2\\pi}{|\\omega|}$. **Lỗi sai kinh điển:** Nhầm chu kì của $\\tan x, \\cot x$ là $2\\pi$ hoặc quên trị tuyệt đối ở $\\omega$."
+    },
+    {
+      "label": "Phương trình lượng giác cơ bản",
+      "latex": "\\sin x = \\sin\\alpha \\Leftrightarrow x = \\alpha + k2\\pi \\lor x = \\pi - \\alpha + k2\\pi;\\quad \\cos x = \\cos\\alpha \\Leftrightarrow x = \\pm\\alpha + k2\\pi;\\quad \\tan x = \\tan\\alpha \\Leftrightarrow x = \\alpha + k\\pi\\ (k\\in\\mathbb{Z})",
+      "note": "Điều kiện có nghiệm của $\\sin x = m$ và $\\cos x = m$ là $m \\in [-1; 1]$. **Lỗi sai kinh điển:** Nhầm nghiệm bù $\\pi - \\alpha$ của $\\sin$ sang $\\cos$."
+    }
+  ],
+  "hsaStream": {
+    "focus": "Đếm số nghiệm phương trình lượng giác trên đoạn $[a; b]$, tính giá trị biểu thức theo góc phần tư và bài toán thực tế dao động / tầm bắn đạn pháo.",
+    "tips": [
+      "Mẹo Casio (bắt buộc chuyển đơn vị Radian): nhập $f(x) = \\text{VT} - \\text{VP}$ vào Table với $\\text{Start}=a, \\text{End}=b, \\text{Step}=\\frac{b-a}{29}$, đếm số lần cột $f(x)$ bằng $0$ hoặc đổi dấu để kiểm chứng ngay số nghiệm.",
+      "Chú ý dấu của $\\sin\\alpha, \\cos\\alpha$ theo 4 góc phần tư: Nhất cả dương, Nhì $\\sin$ dương, Tam $\\tan$ dương, Tứ $\\cos$ dương."
+    ],
+    "miniExample": "Tầm bắn $R(\\theta) = \\frac{v_0^2 \\sin 2\\theta}{g}$ đạt cực đại khi $\\sin 2\\theta = 1 \\Leftrightarrow \\theta = 45^\\circ$ (Câu 01 Đề tham khảo HSA 2025)."
+  },
+  "tsaStream": {
+    "focus": "Cực trị hàm lượng giác có tham số $m$ trên một đoạn cụ thể và bảng Đúng/Sai kiểm tra tính chẵn/lẻ, chu kỳ, điểm biểu diễn nghiệm.",
+    "tips": [
+      "Khi tìm GTLN/GTNN của $y = a + m\\sin(u)$ trên đoạn $[\\alpha; \\beta]$, luôn xét đủ 2 trường hợp $m \\ge 0$ và $m < 0$ (bẫy hay quên $m$ âm).",
+      "Vẽ cung của góc $u$ trên đường tròn lượng giác để đọc chính xác $\\min \\sin u, \\max \\sin u$ thay vì chỉ thay hai đầu mút."
+    ],
+    "miniExample": "Tìm số nguyên $m$ để $\\max_{[0;\\frac{\\pi}{2}]} \\left(3 + m\\sin(2x+\\frac{\\pi}{6})\\right) < 10$ (Câu 7 Cẩm nang TSA)."
+  },
+  "practice": [
+    {
+      "id": "t11-cd08-q1",
+      "question": "Cho $\\sin\\alpha = \\frac{3}{5}$ và $\\frac{\\pi}{2} < \\alpha < \\pi$. Giá trị của $\\sin 2\\alpha$ bằng:",
+      "options": [
+        "$\\frac{24}{25}$",
+        "$-\\frac{24}{25}$",
+        "$-\\frac{12}{25}$",
+        "$\\frac{7}{25}$"
+      ],
+      "correctIndex": 1,
+      "explanation": "Vì $\\frac{\\pi}{2} < \\alpha < \\pi$ (góc phần tư II) nên $\\cos\\alpha < 0$, suy ra $\\cos\\alpha = -\\sqrt{1 - \\frac{9}{25}} = -\\frac{4}{5}$. Khi đó $\\sin 2\\alpha = 2\\sin\\alpha\\cos\\alpha = 2\\cdot\\frac{3}{5}\\cdot\\left(-\\frac{4}{5}\\right) = -\\frac{24}{25}$. Phương án A sai vì quên $\\cos\\alpha < 0$; C sai vì quên hệ số $2$; D là giá trị của $\\cos 2\\alpha$."
+    },
+    {
+      "id": "t11-cd08-q2",
+      "question": "Phương trình $\\sin 2x = \\frac{\\sqrt{3}}{2}$ có bao nhiêu nghiệm thuộc đoạn $[0; 2\\pi]$?",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "6"
+      ],
+      "correctIndex": 2,
+      "explanation": "Đặt $u = 2x$. Khi $x \\in [0; 2\\pi]$ thì $u \\in [0; 4\\pi]$ (đúng $2$ vòng tròn lượng giác). Trên $1$ vòng $[0; 2\\pi]$, đường thẳng $y = \\frac{\\sqrt{3}}{2}$ cắt đường tròn tại $2$ điểm ($\\frac{\\pi}{3}$ và $\\frac{2\\pi}{3}$), nên trên $2$ vòng có $2 \\cdot 2 = 4$ nghiệm là $x \\in \\left\\{\\frac{\\pi}{6}; \\frac{\\pi}{3}; \\frac{7\\pi}{6}; \\frac{4\\pi}{3}\\right\\}$. Bẫy hay gặp là quên nhân đôi miền biến thiên $2x$ nên chỉ đếm ra $2$."
+    },
+    {
+      "id": "t11-cd08-q3",
+      "question": "Cho hàm số $y = 2\\cos\\left(2x - \\frac{\\pi}{3}\\right) + 1$. Xét tính Đúng/Sai của các phát biểu sau:\na) Tập giá trị của hàm số là $[-1; 3]$.\nb) Hàm số tuần hoàn với chu kì $T = \\pi$.\nc) Hàm số đã cho là hàm số chẵn.\nd) Trên đoạn $[0; \\pi]$, phương trình $y = 2$ có đúng $3$ nghiệm.\nTổ hợp kết quả nào sau đây chính xác?",
+      "options": [
+        "a) Đúng, b) Đúng, c) Sai, d) Đúng",
+        "a) Đúng, b) Sai, c) Sai, d) Đúng",
+        "a) Đúng, b) Đúng, c) Đúng, d) Sai",
+        "a) Sai, b) Đúng, c) Sai, d) Đúng"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ý (a) đúng vì $-1 \\le \\cos(\\dots) \\le 1 \\Rightarrow y \\in [-1; 3]$. Ý (b) đúng vì $T = \\frac{2\\pi}{2} = \\pi$. Ý (c) sai vì tại $x = \\frac{\\pi}{6}$ có $y = 3$, còn tại $x = -\\frac{\\pi}{6}$ có $y = 2\\cos\\left(-\\frac{2\\pi}{3}\\right) + 1 = 0 \\ne 3$ (do pha lệch $-\\frac{\\pi}{3}$). Ý (d) đúng vì $y = 2 \\Leftrightarrow \\cos\\left(2x - \\frac{\\pi}{3}\\right) = \\frac{1}{2}$; với $x \\in [0; \\pi]$ thì $u = 2x - \\frac{\\pi}{3} \\in \\left[-\\frac{\\pi}{3}; \\frac{5\\pi}{3}\\right]$, cho đúng $3$ giá trị $u \\in \\left\\{-\\frac{\\pi}{3}; \\frac{\\pi}{3}; \\frac{5\\pi}{3}\\right\\}$, tương ứng $3$ nghiệm $x \\in \\left\\{0; \\frac{\\pi}{3}; \\pi\\right\\}$."
+    },
+    {
+      "id": "t11-cd08-q4",
+      "question": "Độ sâu $h$ (m) của mực nước tại một cảng biển sau $t$ giờ kể từ lúc nửa đêm ($0 \\le t \\le 24$) được mô hình hóa bởi công thức $h(t) = 12 + 3\\sin\\left(\\frac{\\pi t}{6}\\right)$. Trong ngày, thời điểm đầu tiên mực nước đạt độ sâu lớn nhất là lúc mấy giờ?",
+      "options": [
+        "3 giờ",
+        "6 giờ",
+        "9 giờ",
+        "12 giờ"
+      ],
+      "correctIndex": 0,
+      "explanation": "Mực nước lớn nhất là $15\\text{ m}$ khi $\\sin\\left(\\frac{\\pi t}{6}\\right) = 1 \\Leftrightarrow \\frac{\\pi t}{6} = \\frac{\\pi}{2} + k2\\pi \\Leftrightarrow t = 3 + 12k$. Trên $[0; 24]$ có $t = 3$ và $t = 15$, nên thời điểm đầu tiên là $3$ giờ. Phương án B ($6$ giờ) là lúc $\\sin(\\pi) = 0$ (mực nước trung bình); C ($9$ giờ) là lúc mực nước thấp nhất; D ($12$ giờ) là chu kì dao động."
+    },
+    {
+      "id": "t11-cd08-q5",
+      "question": "Cho hàm số $y = 3 + m\\sin\\left(2x + \\frac{\\pi}{6}\\right)$ với $m$ là tham số thực. Có bao nhiêu giá trị nguyên của $m$ để giá trị lớn nhất của hàm số trên đoạn $\\left[0; \\frac{\\pi}{2}\\right]$ nhỏ hơn $10$?",
+      "options": [
+        "7",
+        "13",
+        "19",
+        "20"
+      ],
+      "correctIndex": 3,
+      "explanation": "Với $x \\in \\left[0; \\frac{\\pi}{2}\\right]$, góc $u = 2x + \\frac{\\pi}{6} \\in \\left[\\frac{\\pi}{6}; \\frac{7\\pi}{6}\\right]$. Trên cung này, $\\sin u \\in \\left[-\\frac{1}{2}; 1\\right]$. Xét hai trường hợp: nếu $m \\ge 0$ thì $\\max y = 3 + m\\cdot 1 < 10 \\Leftrightarrow m < 7$, được $7$ số nguyên $m \\in \\{0; 1; \\dots; 6\\}$; nếu $m < 0$ thì $\\max y = 3 + m\\cdot\\left(-\\frac{1}{2}\\right) < 10 \\Leftrightarrow m > -14$, được $13$ số nguyên $m \\in \\{-13; \\dots; -1\\}$. Tổng cộng có $7 + 13 = 20$ giá trị nguyên. Bẫy hay gặp là bỏ quên trường hợp $m < 0$."
+    }
+  ]
+}

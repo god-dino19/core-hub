@@ -1,0 +1,89 @@
+{
+  "id": "hoa-hoc-12-amine",
+  "title": "Hợp chất chứa Nitrogen: Amine",
+  "subject": "hoa_hoc",
+  "grade": "12",
+  "scope": "BOTH",
+  "examScope": "BOTH",
+  "estimatedMinutes": 15,
+  "tags": [
+    "Hóa học 12",
+    "Chương 15",
+    "Amine",
+    "Aniline",
+    "HSA",
+    "TSA",
+    "IUPAC"
+  ],
+  "essence3Min": "Bản chất hóa học của amine bắt nguồn từ **cặp electron hóa trị chưa liên kết trên nguyên tử nitrogen** ($\\text{R}-\\ddot{\\text{N}}\\text{H}_2$). Nhờ cặp electron tự do này, amine dễ dàng nhận proton $\\text{H}^+$ (thể hiện **tính base**) và tạo liên kết cho–nhận với ion $\\text{Cu}^{2+}$ (tạo **dung dịch phức màu xanh lam**).\n\nSo sánh lực base theo hiệu ứng gốc hydrocarbon:\n- **Gốc alkyl** đẩy electron làm tăng mật độ electron trên nguyên tử $\\text{N}$ nên alkylamine có tính base **mạnh hơn $\\text{NH}_3$** (**làm xanh giấy quỳ tím** ẩm, tạo kết tủa nâu đỏ $\\text{Fe(OH)}_3$ với $\\text{FeCl}_3$, khử mùi tanh cá của trimethylamine bằng giấm ăn).\n- **Vòng benzene** hút cặp electron tự do của $\\text{N}$ làm aniline ($\\text{C}_6\\text{H}_5\\text{NH}_2$) có tính base **rất yếu (yếu hơn $\\text{NH}_3$, không làm đổi màu quỳ tím)**; đồng thời làm vòng thơm giàu mật độ electron tại các vị trí 2, 4, 6 nên aniline phản ứng ngay với nước bromine tạo **kết tủa trắng 2,4,6-tribromoaniline**.",
+  "coreFormulas": [
+    {
+      "label": "Tính base và phản ứng tạo phức xanh lam của alkylamine",
+      "latex": "\\text{CH}_3\\text{NH}_2 + \\text{HCl} \\xrightarrow{} \\text{CH}_3\\text{NH}_3\\text{Cl} \\quad ; \\quad \\text{Cu(OH)}_2 + 4\\text{CH}_3\\text{NH}_2 \\xrightarrow{} [\\text{Cu(CH}_3\\text{NH}_2)_4](\\text{OH})_2",
+      "note": "Dung dịch methylamine hòa tan $\\text{Cu(OH)}_2$ tạo phức màu **xanh lam**; tác dụng $\\text{FeCl}_3$ tạo kết tủa $\\text{Fe(OH)}_3$ màu **nâu đỏ**."
+    },
+    {
+      "label": "Phản ứng với nitrous acid (HONO) phân biệt bậc I alkyl vs aryl",
+      "latex": "\\text{CH}_3\\text{NH}_2 + \\text{HONO} \\xrightarrow{} \\text{CH}_3\\text{OH} + \\text{N}_2\\uparrow + \\text{H}_2\\text{O}",
+      "note": "Alkylamine bậc I sủi bọt khí $\\text{N}_2$ ở nhiệt độ thường. Riêng arylamine bậc I như aniline ở $0\\text{–}5\\ ^\\circ\\text{C}$ tạo **muối diazonium**: $\\text{C}_6\\text{H}_5\\text{NH}_2 + \\text{HONO} + \\text{HCl} \\xrightarrow{0\\text{–}5\\ ^\\circ\\text{C}} [\\text{C}_6\\text{H}_5\\text{N}_2]^+\\text{Cl}^- + 2\\text{H}_2\\text{O}$."
+    },
+    {
+      "label": "Phản ứng thế ở vòng thơm của aniline",
+      "latex": "\\text{C}_6\\text{H}_5\\text{NH}_2 + 3\\text{Br}_2\\text{(aq)} \\xrightarrow{} \\text{C}_6\\text{H}_2\\text{Br}_3\\text{NH}_2\\downarrow + 3\\text{HBr}",
+      "note": "Xuất hiện ngay **kết tủa trắng** 2,4,6-tribromoaniline, tương tự phản ứng của phenol với nước bromine."
+    }
+  ],
+  "hsaStream": {
+    "focus": "Trọng tâm HSA Q02: Xác định bậc amine, so sánh lực base (alkylamine > NH3 > aniline), nhận biết 4 amine ở thể khí tại 25 °C và phân biệt phản ứng với $\\text{HNO}_2$.",
+    "tips": [
+      "4 amine ở thể khí tại $25\\ ^\\circ\\text{C}$: methylamine, ethylamine, dimethylamine, trimethylamine (mùi tanh cá).",
+      "Bậc amine = số gốc hydrocarbon liên kết trực tiếp với nguyên tử $\\text{N}$ (ví dụ $\\text{CH}_3\\text{NHCH}_3$ là bậc II, không phải bậc I)."
+    ],
+    "miniExample": "Aniline ($\\text{C}_6\\text{H}_5\\text{NH}_2$) không làm đổi màu quỳ tím, nhưng phản ứng với nước bromine tạo kết tủa trắng và tạo muối diazonium với $\\text{HNO}_2/\\text{HCl}$ ở $0\\text{–}5\\ ^\\circ\\text{C}$."
+  },
+  "tsaStream": {
+    "focus": "Trọng tâm TSA: An toàn hóa chất và kỹ thuật rửa dụng cụ dính aniline.",
+    "tips": [
+      "Aniline lỏng độc và rất ít tan trong nước; để rửa sạch ống nghiệm dính aniline, tráng trước bằng dung dịch $\\text{HCl}$ loãng (tạo muối $\\text{C}_6\\text{H}_5\\text{NH}_3\\text{Cl}$ tan tốt trong nước) rồi mới tráng lại nhiều lần bằng nước sạch."
+    ],
+    "miniExample": "Để khử mùi tanh của cá (chứa trimethylamine), có thể dùng giấm ăn (chứa $\\text{CH}_3\\text{COOH}$) để chuyển amine bay hơi thành muối không mùi."
+  },
+  "practice": [
+    {
+      "id": "hh12-c15-1-q1",
+      "question": "Amine nào sau đây phản ứng với nitrous acid ($\\text{HNO}_2$) ở nhiệt độ $0\\text{–}5\\ ^\\circ\\text{C}$ tạo thành muối diazonium?",
+      "options": [
+        "Methylamine.",
+        "Dimethylamine.",
+        "Trimethylamine.",
+        "Aniline."
+      ],
+      "correctIndex": 3,
+      "explanation": "Arylamine bậc I như aniline ($\\text{C}_6\\text{H}_5\\text{NH}_2$) phản ứng với $\\text{HNO}_2/\\text{HCl}$ ở $0\\text{–}5\\ ^\\circ\\text{C}$ tạo muối diazonium $[\\text{C}_6\\text{H}_5\\text{N}_2]^+\\text{Cl}^-$ (dùng tổng hợp phẩm nhuộm azo).\n**Chốt từ khóa**: Arylamine bậc I + $\\text{HNO}_2$ ($0\\text{–}5\\ ^\\circ\\text{C}$) $\\rightarrow$ muối diazonium."
+    },
+    {
+      "id": "hh12-c15-1-q2",
+      "question": "Để làm sạch ống nghiệm có dính aniline lỏng (rất ít tan trong nước và độc), cách rửa đúng quy trình thực hành là tráng trước bằng dung dịch nào sau đây rồi mới rửa lại bằng nước sạch?",
+      "options": [
+        "Dung dịch $\\text{NaCl}$ bão hòa.",
+        "Dung dịch $\\text{HCl}$ loãng.",
+        "Dung dịch $\\text{NaOH}$ loãng.",
+        "Nước cất nóng."
+      ],
+      "correctIndex": 1,
+      "explanation": "Aniline có tính base yếu nên tác dụng được với acid mạnh $\\text{HCl}$ tạo muối phenylammonium chloride ($\\text{C}_6\\text{H}_5\\text{NH}_3\\text{Cl}$) tan tốt trong nước, giúp rửa trôi hoàn toàn vết aniline.\n**Chốt từ khóa**: Rửa aniline bằng **$\\text{HCl}$ loãng** (tạo muối tan)."
+    },
+    {
+      "id": "hh12-c15-1-q3",
+      "question": "Cho các chất: $\\text{NH}_3$, $\\text{CH}_3\\text{NH}_2$, $\\text{C}_6\\text{H}_5\\text{NH}_2$ (aniline). Thứ tự tăng dần lực base của các chất trên là:",
+      "options": [
+        "$\\text{C}_6\\text{H}_5\\text{NH}_2 < \\text{NH}_3 < \\text{CH}_3\\text{NH}_2$",
+        "$\\text{CH}_3\\text{NH}_2 < \\text{NH}_3 < \\text{C}_6\\text{H}_5\\text{NH}_2$",
+        "$\\text{NH}_3 < \\text{C}_6\\text{H}_5\\text{NH}_2 < \\text{CH}_3\\text{NH}_2$",
+        "$\\text{C}_6\\text{H}_5\\text{NH}_2 < \\text{CH}_3\\text{NH}_2 < \\text{NH}_3$"
+      ],
+      "correctIndex": 0,
+      "explanation": "Gốc $-\\text{CH}_3$ đẩy electron làm tăng mật độ electron trên $\\text{N}$ nên $\\text{CH}_3\\text{NH}_2$ có tính base mạnh hơn $\\text{NH}_3$. Ngược lại, vòng benzene hút electron làm giảm mật độ electron trên $\\text{N}$ nên $\\text{C}_6\\text{H}_5\\text{NH}_2$ yếu hơn $\\text{NH}_3$.\n**Chốt từ khóa**: Aniline < $\\text{NH}_3$ < Alkylamine."
+    }
+  ]
+}

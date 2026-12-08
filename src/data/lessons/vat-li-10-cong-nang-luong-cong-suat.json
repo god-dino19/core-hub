@@ -1,0 +1,86 @@
+{
+  "id": "vat-li-10-cong-nang-luong-cong-suat",
+  "title": "Công, Năng lượng, Bảo toàn cơ năng & Công suất",
+  "subject": "vat_li",
+  "grade": "10",
+  "scope": "BOTH",
+  "examScope": "BOTH",
+  "estimatedMinutes": 18,
+  "tags": ["Vật lí 10", "Công cơ học", "Cơ năng", "Công suất", "Hiệu suất"],
+  "essence3Min": "Cầm một chồng sách nặng đứng yên 30 phút khiến tay rất mỏi, nhưng trong Vật lí bạn thực hiện **công cơ học bằng $0\\text{ J}$** vì chồng sách không dịch chuyển. Công cơ học $A$ chỉ xuất hiện khi có lực làm vật dịch chuyển theo phương không vuông góc với lực.\n\n- **Công phát động ($A > 0$)** làm tăng năng lượng; **công cản ($A < 0$)** như ma sát làm hao hụt cơ năng sang nhiệt.\n- **Bảo toàn cơ năng:** Khi bỏ qua ma sát và lực cản, tổng động năng và thế năng luôn không đổi — trượt xuống dốc thì thế năng chuyển trọn thành động năng giúp vật tăng tốc.\n- **Công suất** đo máy làm việc nhanh hay chậm; **hiệu suất** đo tỉ lệ phần trăm năng lượng bỏ ra thực sự sinh ích.",
+  "coreFormulas": [
+    {
+      "label": "Công cơ học & Công suất",
+      "latex": "A = F\\cdot d\\cdot\\cos\\alpha, \\quad \\mathcal{P} = \\frac{A}{t} = F\\cdot v \\quad (\\vec{F}\\uparrow\\uparrow\\vec{v})",
+      "note": "$1\\text{ kW}\\cdot\\text{h} = 3{,}6\\cdot 10^6\\text{ J}$. Cùng công suất $\\mathcal{P}$, muốn tăng lực kéo khi leo dốc phải giảm tốc độ $v$."
+    },
+    {
+      "label": "Động năng, Thế năng & Cơ năng",
+      "latex": "W_đ = \\frac{1}{2}mv^2, \\quad W_t = mgh, \\quad W = W_đ + W_t",
+      "note": "Không ma sát: $W = \\text{const}$. Có ma sát: $A_{ms} = W_{\\text{sau}} - W_{\\text{trước}} < 0$."
+    },
+    {
+      "label": "Hiệu suất",
+      "latex": "H = \\frac{A_{ci}}{A_{tp}}\\cdot 100\\% = \\frac{\\mathcal{P}_{ci}}{\\mathcal{P}_{tp}}\\cdot 100\\%",
+      "note": "Ném từ mặt đất, vị trí có $W_t = nW_đ$ ứng với độ cao $h = \\frac{n}{n+1}h_{\\max}$."
+    }
+  ],
+  "hsaStream": {
+    "focus": "Trọng tâm HSA Q02: Tính nhanh tỉ lệ động năng – thế năng và bài tính công lực ma sát bằng biến thiên cơ năng $A_{ms} = W_2 - W_1$.",
+    "tips": [
+      "Bẫy câu điền số: phân biệt \"công của lực ma sát\" (mang dấu **âm `-`**) và \"độ lớn công của lực ma sát\" (số dương).",
+      "Trọng lực vuông góc với độ dịch chuyển ngang ($\\alpha = 90^\\circ$) nên không sinh công."
+    ],
+    "miniExample": "Thả vật $m = 2\\text{ kg}$ từ đỉnh dốc cao $5\\text{ m}$ ($W_1 = 100\\text{ J}$) xuống chân dốc đạt $8\\text{ m/s}$ ($W_2 = 64\\text{ J}$). Công ma sát: $A_{ms} = 64 - 100 = -36\\text{ J}$."
+  },
+  "tsaStream": {
+    "focus": "Trọng tâm TSA: Đọc đồ thị lực biến đổi theo độ dịch chuyển $F(d)$ (diện tích dưới đường là công $A$) và bài toán thực tiễn chuỗi hiệu suất động cơ/tua-bin.",
+    "tips": [
+      "Với lực đàn hồi biến thiên tuyến tính $F = kx$, diện tích tam giác dưới đồ thị cho công $A = \\frac{1}{2}kx^2$.",
+      "Chuỗi hiệu suất nhiều khâu: $H_{\\text{tổng}} = H_1 \\cdot H_2$."
+    ],
+    "miniExample": "Xe máy chạy đều $10\\text{ m/s}$ chịu lực cản $120\\text{ N}$ có $\\mathcal{P}_{ci} = 1{,}2\\text{ kW}$; với $H = 25\\%$ thì công suất nhiên liệu toàn phần là $4{,}8\\text{ kW}$."
+  },
+  "practice": [
+    {
+      "id": "vl10-c4-q1",
+      "question": "[M1] Kéo chiếc vali trượt thẳng $10\\text{ m}$ trên sàn ngang bằng lực $F = 50\\text{ N}$ hợp góc $60^\\circ$ so với phương ngang. Công của lực kéo là:",
+      "options": ["$500\\text{ J}$", "$433\\text{ J}$", "$250\\text{ J}$", "$0\\text{ J}$"],
+      "correctIndex": 2,
+      "explanation": "$A = 50\\cdot 10\\cdot\\cos 60^\\circ = 250\\text{ J}$."
+    },
+    {
+      "id": "vl10-c4-q2",
+      "question": "[M1] Một cần cẩu nâng đều thùng hàng $500\\text{ kg}$ lên cao $12\\text{ m}$ trong $20\\text{ s}$ ($g = 10\\text{ m/s}^2$). Công suất tối thiểu của cần cẩu là:",
+      "options": ["$2\\text{ kW}$", "$3\\text{ kW}$", "$6\\text{ kW}$", "$30\\text{ kW}$"],
+      "correctIndex": 1,
+      "explanation": "$\\mathcal{P} = \\frac{mgh}{t} = \\frac{500\\cdot 10\\cdot 12}{20} = 3000\\text{ W} = 3\\text{ kW}$."
+    },
+    {
+      "id": "vl10-c4-q3",
+      "question": "[M2] Ném thẳng đứng một vật từ mặt đất lên với tốc độ $20\\text{ m/s}$ ($g = 10\\text{ m/s}^2$, mốc thế năng ở mặt đất). Độ cao mà tại đó thế năng bằng 3 lần động năng là:",
+      "options": ["$5\\text{ m}$", "$10\\text{ m}$", "$15\\text{ m}$", "$20\\text{ m}$"],
+      "correctIndex": 2,
+      "explanation": "$h_{\\max} = \\frac{20^2}{20} = 20\\text{ m}$. Khi $W_t = 3W_đ \\Rightarrow h = \\frac{3}{4}h_{\\max} = 15\\text{ m}$."
+    },
+    {
+      "id": "vl10-c4-q4",
+      "question": "[M2] Xe máy $m = 150\\text{ kg}$ chạy đều trên đường ngang tốc độ $10\\text{ m/s}$, chịu lực cản $120\\text{ N}$, hiệu suất động cơ $25\\%$. Phát biểu nào sau đây **SAI**?",
+      "options": [
+        "Công của trọng lực trong quá trình xe chạy ngang bằng $0\\text{ J}$.",
+        "Công suất có ích của động cơ bằng $1{,}2\\text{ kW}$.",
+        "Công suất toàn phần do nhiên liệu cung cấp là $4{,}8\\text{ kW}$.",
+        "Khi người lái tăng ga để xe chạy nhanh dần đều, cơ năng của xe vẫn bảo toàn."
+      ],
+      "correctIndex": 3,
+      "explanation": "Khi tăng ga, lực kéo sinh công dương làm động năng và cơ năng tăng nên không bảo toàn."
+    },
+    {
+      "id": "vl10-c4-q5",
+      "question": "[M3] Thả vật $m = 2\\text{ kg}$ trượt không vận tốc đầu từ đỉnh dốc cao $5\\text{ m}$ xuống chân dốc đạt tốc độ $8\\text{ m/s}$ ($g = 10\\text{ m/s}^2$). Công của lực ma sát trong quá trình trượt là:",
+      "options": ["$-36\\text{ J}$", "$36\\text{ J}$", "$-64\\text{ J}$", "$-100\\text{ J}$"],
+      "correctIndex": 0,
+      "explanation": "$A_{ms} = W_2 - W_1 = \\frac{1}{2}\\cdot 2\\cdot 8^2 - 2\\cdot 10\\cdot 5 = 64 - 100 = -36\\text{ J}$."
+    }
+  ]
+}

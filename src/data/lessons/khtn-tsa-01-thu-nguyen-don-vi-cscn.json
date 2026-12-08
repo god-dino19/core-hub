@@ -1,0 +1,63 @@
+{
+  "id": "khtn-tsa-01-thu-nguyen-don-vi-cscn",
+  "title": "Mô-đun 1: Thứ nguyên, đơn vị SI & chữ số có nghĩa (Chủ đề 1 & 4 TSA)",
+  "subject": "khtn_tsa",
+  "grade": "12",
+  "scope": "TSA_ONLY",
+  "examScope": "TSA_ONLY",
+  "visualModelId": "physics-unit-graph",
+  "estimatedMinutes": 20,
+  "tags": ["KHTN TSA", "Thứ nguyên", "Đơn vị SI", "Chữ số có nghĩa"],
+  "essence3Min": "Phần thi Tư duy Khoa học TSA (40 câu/60 phút) không kiểm tra học thuộc lòng SGK Sinh học mà đo năng lực xử lý dữ kiện thực nghiệm. Mô-đun 1 ánh xạ **Chủ đề 1 (Thứ nguyên, sai số, CSCN)** và **Chủ đề 4 (Tính toán đúng đơn vị)** trong Cẩm nang TSA:\n\n- **Bước 1 — Quy về thứ nguyên cơ bản SI:** Trong mọi biểu thức khoa học, hai vế phương trình và mọi số hạng trong phép cộng/trừ bắt buộc có cùng thứ nguyên. 4 thứ nguyên nền tảng nhất: khối lượng $[m] = M\\ (\\text{kg})$, độ dài $[l] = L\\ (\\text{m})$, thời gian $[t] = T\\ (\\text{s})$, cường độ dòng điện $[I] = I\\ (\\text{A})$.\n- **Bước 2 — Đổi đơn vị bằng phép nhân hệ số triệt tiêu chéo:** Biểu diễn đơn vị cần đổi dưới dạng phân số rồi nhân với các tỷ số đơn vị tương đương bằng 1. Hệ số hay bẫy: $1\\text{ cm}^2 = 10^{-4}\\text{ m}^2$, $1\\text{ mL} = 1\\text{ cm}^3 = 10^{-6}\\text{ m}^3$, $1\\text{ mg/L} = 1\\text{ g/m}^3$.\n- **Bước 3 — Chốt số chữ số có nghĩa (CSCN):** Mọi chữ số khác $0$ và số $0$ kẹp giữa đều có nghĩa; số $0$ đứng đầu bên trái không có nghĩa ($0{,}0025$ có 2 CSCN); số $0$ đứng cuối bên phải dấu phẩy thập phân có nghĩa ($43{,}00$ có 4 CSCN).",
+  "coreFormulas": [
+    {
+      "label": "Thứ nguyên cơ bản & Dẫn xuất thường gặp",
+      "latex": "[F] = M L T^{-2}\\ (\\text{N}); \\quad [p] = M L^{-1} T^{-2}\\ (\\text{Pa}); \\quad [E] = M L^2 T^{-2}\\ (\\text{J})",
+      "note": "Hằng số toán học ($6, \\pi, \\sin\\alpha$) không có thứ nguyên và coi như có vô hạn CSCN."
+    },
+    {
+      "label": "Quy tắc làm tròn Chữ số có nghĩa (CSCN)",
+      "latex": "\\text{Cộng/Trừ: giữ theo số chữ số thập phân ít nhất} \\quad | \\quad \\text{Nhân/Chia: giữ theo số CSCN ít nhất}",
+      "note": "Cẩn thận bẫy hụt CSCN qua phép trừ trung gian như $\\Delta T = T_2 - T_1$."
+    }
+  ],
+  "tsaStream": {
+    "focus": "2 Bài tập minh họa chuẩn TSA kèm lời giải từng bước (Ánh xạ Chủ đề 1 & 4):",
+    "tips": [
+      "**Bài tập minh họa 1.1 (Định luật Stokes):** Lực cản lên hạt cầu bán kính $r$, tốc độ $v$ trong chất lỏng có độ nhớt $\\eta$: $F = 6\\pi\\eta r v$.\n  - *(a) Thứ nguyên & đơn vị SI của $\\eta$:* $\\eta = \\frac{F}{6\\pi r v} \\Rightarrow [\\eta] = \\frac{MLT^{-2}}{L\\cdot LT^{-1}} = ML^{-1}T^{-1}$, đơn vị chuẩn $\\text{kg/(m}\\cdot\\text{s)} = \\text{Pa}\\cdot\\text{s}$.\n  - *(b) Tính lực cản:* Cho $\\eta = 1{,}85\\times 10^{-2}\\text{ g/(cm}\\cdot\\text{s)} = 1{,}85\\times 10^{-3}\\text{ Pa}\\cdot\\text{s}$ (3 CSCN), $r = 2{,}50\\text{ mm} = 2{,}50\\times 10^{-3}\\text{ m}$ (3 CSCN), $v = 0{,}40\\text{ m/s}$ (2 CSCN). Tính $F = 6\\pi \\times 1{,}85\\times 10^{-3} \\times 2{,}50\\times 10^{-3} \\times 0{,}40 \\approx 3{,}487\\times 10^{-5}\\text{ N}$. Vì $v$ có ít CSCN nhất (2 CSCN), kết quả chuẩn là **$3{,}5\\times 10^{-5}\\text{ N}$**.",
+      "**Bài tập minh họa 1.2 (Bẫy hụt CSCN ở phép trừ trung gian):** Đun nóng $m = 125{,}4\\text{ g}$ nước ($c = 4{,}184\\text{ J/(g}\\cdot\\text{K)}$) từ $T_1 = 22{,}3\\ ^\\circ\\text{C}$ lên $T_2 = 30{,}8\\ ^\\circ\\text{C}$, $Q = mc(T_2 - T_1)$.\n  - *Bước trừ:* $\\Delta T = 30{,}8 - 22{,}3 = 8{,}5\\text{ K}$ (giữ 1 chữ số thập phân $\\Rightarrow$ chỉ còn **2 CSCN** dù $T_1, T_2$ có 3 CSCN).\n  - *Bước nhân:* $Q = 125{,}4 \\times 4{,}184 \\times 8{,}5 = 4459{,}73\\text{ J} = 4{,}4597\\text{ kJ}$. Làm tròn theo 2 CSCN cho **$Q = 4{,}5\\text{ kJ}$**.",
+      "**Bẫy thường gặp:** Đổi nhầm $1\\text{ cm}^2$ sang $\\text{m}^2$ bằng cách chia $100$ thay vì chia $10.000$ (lệch $100$ lần)."
+    ],
+    "miniExample": "Quy đổi nhanh nồng độ: $1{,}92\\text{ mg/L} = 1{,}92\\text{ g/m}^3$. Chia cho $M(\\text{O}_2) = 32\\text{ g/mol}$ cho $0{,}060\\text{ mol/m}^3 = 60\\text{ mmol/m}^3$."
+  },
+  "practice": [
+    {
+      "id": "khtn1-q1",
+      "question": "Đại lượng nào sau đây có cùng thứ nguyên với hằng số độ nhớt $\\eta$ trong công thức $F = 6\\pi\\eta r v$?",
+      "options": ["$M L^{-1} T^{-1}$", "$M L T^{-2}$", "$M L^2 T^{-2}$", "$M L^{-1} T^{-2}$"],
+      "correctIndex": 0,
+      "explanation": "$[\\eta] = \\frac{[F]}{[r][v]} = \\frac{MLT^{-2}}{L\\cdot LT^{-1}} = ML^{-1}T^{-1}$."
+    },
+    {
+      "id": "khtn1-q2",
+      "question": "Một mẫu vật liệu có khối lượng đo được $m = 0{,}04050\\text{ kg}$. Số chữ số có nghĩa của phép đo này là:",
+      "options": ["2", "3", "4", "5"],
+      "correctIndex": 2,
+      "explanation": "Bỏ các số $0$ đứng đầu bên trái, các chữ số có nghĩa là $4, 0, 5, 0$ (4 CSCN)."
+    },
+    {
+      "id": "khtn1-q3",
+      "question": "Tính $\\Delta T = 30{,}8\\ ^\\circ\\text{C} - 22{,}3\\ ^\\circ\\text{C}$ rồi nhân với $m = 125{,}4\\text{ g}$ và $c = 4{,}184\\text{ J/(g}\\cdot\\text{K)}$. Theo quy tắc CSCN, kết quả $Q$ (đơn vị kJ) cần báo cáo là:",
+      "options": ["$4{,}460\\text{ kJ}$", "$4{,}46\\text{ kJ}$", "$4{,}5\\text{ kJ}$", "$4\\text{ kJ}$"],
+      "correctIndex": 2,
+      "explanation": "$\\Delta T = 8{,}5\\text{ K}$ có 2 CSCN nên tích cuối cùng giữ 2 CSCN: $4{,}5\\text{ kJ}$."
+    },
+    {
+      "id": "khtn1-q4",
+      "question": "Một tấm pin mặt trời có diện tích $A = 240{,}0\\text{ cm}^2$. Giá trị $A$ theo đơn vị $\\text{m}^2$ là:",
+      "options": ["$2{,}400\\text{ m}^2$", "$0{,}2400\\text{ m}^2$", "$0{,}02400\\text{ m}^2$", "$0{,}002400\\text{ m}^2$"],
+      "correctIndex": 2,
+      "explanation": "$1\\text{ cm}^2 = 10^{-4}\\text{ m}^2 \\Rightarrow 240{,}0\\text{ cm}^2 = 240{,}0 \\times 10^{-4} = 0{,}02400\\text{ m}^2$."
+    }
+  ]
+}

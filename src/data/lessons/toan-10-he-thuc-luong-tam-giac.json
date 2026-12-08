@@ -1,0 +1,118 @@
+{
+  "id": "toan-10-he-thuc-luong-tam-giac",
+  "title": "Hệ thức lượng trong tam giác",
+  "subject": "toan",
+  "grade": "10",
+  "scope": "BOTH",
+  "examScope": "BOTH",
+  "estimatedMinutes": 15,
+  "tags": [
+    "Toán 10",
+    "HSA",
+    "TSA",
+    "Định lí Cosin",
+    "Định lí Sin",
+    "Heron"
+  ],
+  "essence3Min": "Ở bậc THCS, bạn chỉ giải được tam giác vuông nhờ định lí Pythagoras ($a^2 = b^2 + c^2$) và tỉ số lượng giác góc nhọn. Lên lớp 10, thực tế đo đạc đầy rẫy những tam giác nhọn và tam giác tù — chẳng hạn kỹ sư muốn đo **chiều rộng một con sông** mà không thể bơi qua kéo thước dây, hay đo **chiều cao tòa tháp** từ hai vị trí đứng dưới mặt đất.\n\n**Định lí Cosin** chính là \"Pythagoras phiên bản tổng quát\": nếu góc $A$ vuông thì $\\cos 90^\\circ = 0$ quay về đúng $a^2 = b^2 + c^2$; nếu góc $A$ nhọn hay tù thì trừ đi số hạng hiệu chỉnh $2bc\\cos A$.\n\nTrong khi đó, **Định lí Sin** nói lên một tỉ lệ đồng đều tuyệt đẹp trong hình học: trong mọi tam giác, tỉ số giữa độ dài một cạnh và $\\sin$ góc đối diện luôn không đổi và bằng đúng đường kính **$2R$** của đường tròn ngoại tiếp. Kết hợp hai định lí này với **5 công thức diện tích** (đặc biệt là công thức **Heron** khi chỉ biết 3 cạnh), hễ biết đúng 3 yếu tố độc lập của tam giác (có ít nhất 1 cạnh), ta tính gọn toàn bộ cạnh, góc, đường cao và bán kính còn lại.",
+  "coreFormulas": [
+    {
+      "label": "Định lí Cosin",
+      "latex": "a^2 = b^2 + c^2 - 2bc\\cos A \\quad ; \\quad \\cos A = \\frac{b^2 + c^2 - a^2}{2bc}",
+      "note": "Dùng khi biết 2 cạnh & góc xen giữa, hoặc biết 3 cạnh để tìm góc. **Lỗi sai kinh điển:** Quên dấu trừ trước $2bc\\cos A$; khi góc $A$ tù quên $\\cos A < 0$ nên trừ nhầm thay vì cộng."
+    },
+    {
+      "label": "Định lí Sin",
+      "latex": "\\frac{a}{\\sin A} = \\frac{b}{\\sin B} = \\frac{c}{\\sin C} = 2R",
+      "note": "Dùng khi biết 1 cạnh + góc đối, hoặc cần tìm bán kính ngoại tiếp $R$. **Lỗi sai kinh điển:** Quên hệ số $2$ ở $2R$ (viết nhầm thành $= R$); bấm $\\arcsin$ chỉ ra góc nhọn mà bỏ sót nghiệm góc tù $180^\\circ - \\alpha$."
+    },
+    {
+      "label": "5 Công thức diện tích tam giác",
+      "latex": "S = \\frac{1}{2}a h_a = \\frac{1}{2}bc\\sin A = \\frac{abc}{4R} = pr = \\sqrt{p(p-a)(p-b)(p-c)}",
+      "note": "Với nửa chu vi $p = \\frac{a+b+c}{2}$, đây là cầu nối giữa cạnh, góc, $R$, $r$, đường cao $h_a$. **Lỗi sai kinh điển:** Nhầm nửa chu vi $p$ thành chu vi $2p$; quên nhân $\\frac{1}{2}$ trong $\\frac{1}{2}bc\\sin A$."
+    },
+    {
+      "label": "Độ dài đường trung tuyến",
+      "latex": "m_a^2 = \\frac{2(b^2 + c^2) - a^2}{4}",
+      "note": "Tính khoảng cách từ đỉnh tới trung điểm cạnh đối diện. **Lỗi sai kinh điển:** Đặt nhầm dấu trừ ở $b^2+c^2$ thay vì cạnh tương ứng $a^2$."
+    }
+  ],
+  "hsaStream": {
+    "focus": "Hay hỏi bài toán đo đạc thực tế (khoảng cách hai tàu rời cảng theo hai hướng lệch góc, đo chiều cao tháp từ hai vị trí quan sát) và tính nhanh $R, r, h_a$ khi biết 3 cạnh.",
+    "tips": [
+      "Mẹo bấm máy Heron: lưu nửa chu vi $p$ vào biến A, nhập một mạch `sqrt(A(A-a)(A-b)(A-c))` ra diện tích $S$, chia $p$ ra $r$, lấy $abc/(4S)$ ra $R$.",
+      "Trước khi bấm lượng giác luôn liếc thanh trạng thái máy tính xem đang để Degree (D) hay Radian (R)."
+    ],
+    "miniExample": "Tam giác có 3 cạnh $13, 14, 15$: lưu $A = (13+14+15)/2 = 21$, bấm Heron ra $S = 84$, từ đó $R = (13\\cdot 14\\cdot 15)/(4\\cdot 84) = 65/8$."
+  },
+  "tsaStream": {
+    "focus": "Thường cho bài toán hình phẳng gắn bối cảnh hàng hải, bản đồ địa chính hoặc bảng Đúng/Sai kiểm tra đồng thời 4 đại lượng ($BC, S, R, h_a$).",
+    "tips": [
+      "Chú ý góc phương vị (ví dụ \"hướng Bắc $30^\\circ$ Đông\" là tia lệch về phía Đông $30^\\circ$ so với trục Bắc) để xác định chính xác góc xen giữa hai hướng chuyển động.",
+      "Kiểm tra chéo bằng bất đẳng thức tam giác và quan hệ $h_a = \\frac{2S}{a}$ để loại nhanh đáp án vô lý."
+    ],
+    "miniExample": "Tam giác $ABC$ có $AB=5, AC=8, \\widehat{A}=120^\\circ$: nhớ $\\cos 120^\\circ = -\\frac{1}{2}$ nên $BC^2 = 25 + 64 + 40 = 129$, còn $S = \\frac{1}{2}\\cdot 5\\cdot 8\\cdot \\frac{\\sqrt{3}}{2} = 10\\sqrt{3}$."
+  },
+  "practice": [
+    {
+      "id": "t10-cd03-q1",
+      "question": "Cho tam giác $ABC$ có $b = 6, c = 8$ và $\\widehat{A} = 60^\\circ$. Độ dài cạnh $a$ bằng:",
+      "options": [
+        "$2\\sqrt{13}$",
+        "$2\\sqrt{37}$",
+        "$10$",
+        "$2\\sqrt{19}$"
+      ],
+      "correctIndex": 0,
+      "explanation": "Đáp án đúng là $2\\sqrt{13}$. Áp dụng định lí cosin: $a^2 = b^2 + c^2 - 2bc\\cos A = 6^2 + 8^2 - 2\\cdot 6\\cdot 8\\cdot \\frac{1}{2} = 36 + 64 - 48 = 52 \\Rightarrow a = 2\\sqrt{13}$. Phương án $2\\sqrt{37}$ sai do đổi nhầm dấu trừ thành cộng ($36 + 64 + 48 = 148$); $10$ sai vì áp dụng nhầm Pythagoras cho tam giác không vuông; $2\\sqrt{19}$ sai vì quên nhân hệ số 2 trong $2bc\\cos A$ ($\\sqrt{36 + 64 - 24} = 2\\sqrt{19}$)."
+    },
+    {
+      "id": "t10-cd03-q2",
+      "question": "Cho tam giác $ABC$ có độ dài ba cạnh $a = 13, b = 14, c = 15$. Bán kính đường tròn ngoại tiếp $R$ của tam giác $ABC$ bằng bao nhiêu?",
+      "options": [
+        "$\\frac{65}{8}$",
+        "$\\frac{65}{4}$",
+        "$4$",
+        "$\\frac{21}{2}$"
+      ],
+      "correctIndex": 0,
+      "explanation": "Đáp án đúng là $\\frac{65}{8}$. Nửa chu vi $p = \\frac{13+14+15}{2} = 21$. Diện tích theo Heron: $S = \\sqrt{21(21-13)(21-14)(21-15)} = \\sqrt{21\\cdot 8\\cdot 7\\cdot 6} = \\sqrt{7056} = 84$. Suy ra $R = \\frac{abc}{4S} = \\frac{13\\cdot 14\\cdot 15}{4\\cdot 84} = \\frac{2730}{336} = \\frac{65}{8}$. Bẫy hay gặp là tính sang bán kính nội tiếp $r = \\frac{S}{p} = 4$ hoặc quên nhân 4 ở mẫu số thành $\\frac{65}{2}$ hay nhầm hệ số."
+    },
+    {
+      "id": "t10-cd03-q3",
+      "question": "Cho tam giác $ABC$ có $AB = 5, AC = 8$ và $\\widehat{A} = 120^\\circ$. Xét các khẳng định sau:\na) Độ dài cạnh $BC = \\sqrt{129}$.\nb) Diện tích tam giác $ABC$ bằng $20\\sqrt{3}$.\nc) Bán kính đường tròn ngoại tiếp tam giác $ABC$ bằng $\\sqrt{43}$.\nd) Độ dài đường cao kẻ từ $A$ của tam giác $ABC$ là $h_a = \\frac{20\\sqrt{43}}{43}$.\nTổ hợp kết quả nào sau đây chính xác?",
+      "options": [
+        "a) Đúng; b) Sai; c) Đúng; d) Đúng",
+        "a) Đúng; b) Đúng; c) Đúng; d) Đúng",
+        "a) Sai; b) Sai; c) Đúng; d) Đúng",
+        "a) Đúng; b) Sai; c) Sai; d) Đúng"
+      ],
+      "correctIndex": 0,
+      "explanation": "Đáp án đúng là: a) Đúng; b) Sai; c) Đúng; d) Đúng. Ý (a) đúng vì $BC^2 = 5^2 + 8^2 - 2\\cdot 5\\cdot 8\\cdot \\cos 120^\\circ = 25 + 64 - 80\\cdot\\left(-\\frac{1}{2}\\right) = 129 \\Rightarrow BC = \\sqrt{129}$. Ý (b) sai vì $S = \\frac{1}{2}\\cdot 5\\cdot 8\\cdot \\sin 120^\\circ = 20\\cdot \\frac{\\sqrt{3}}{2} = 10\\sqrt{3}$ (số $20\\sqrt{3}$ do quên nhân $\\frac{1}{2}$). Ý (c) đúng vì $R = \\frac{BC}{2\\sin A} = \\frac{\\sqrt{129}}{2\\cdot \\frac{\\sqrt{3}}{2}} = \\sqrt{43}$. Ý (d) đúng vì $h_a = \\frac{2S}{BC} = \\frac{20\\sqrt{3}}{\\sqrt{129}} = \\frac{20}{\\sqrt{43}} = \\frac{20\\sqrt{43}}{43}$."
+    },
+    {
+      "id": "t10-cd03-q4",
+      "question": "Hai tàu thủy khởi hành cùng một lúc từ cảng $O$ theo hai hướng thẳng tạo với nhau một góc $60^\\circ$. Tàu thứ nhất chạy với vận tốc không đổi 15 hải lí/giờ, tàu thứ hai chạy với vận tốc không đổi 40 hải lí/giờ. Sau 2 giờ, khoảng cách giữa hai tàu là bao nhiêu hải lí?",
+      "options": [
+        "35",
+        "70",
+        "50",
+        "$10\\sqrt{73}$"
+      ],
+      "correctIndex": 1,
+      "explanation": "Đáp án đúng là 70. Sau 2 giờ, quãng đường hai tàu đi được là $OA = 15\\cdot 2 = 30$ hải lí và $OB = 40\\cdot 2 = 80$ hải lí. Áp dụng định lí cosin trong $\\triangle OAB$: $AB = \\sqrt{30^2 + 80^2 - 2\\cdot 30\\cdot 80\\cdot \\cos 60^\\circ} = \\sqrt{900 + 6400 - 2400} = \\sqrt{4900} = 70$ (hải lí). Phương án 35 sai vì quên nhân thời gian 2 giờ; 50 sai vì lấy thẳng $80 - 30$ như đi cùng chiều; $10\\sqrt{73}$ sai do dùng nhầm định lí Pythagoras cho góc $60^\\circ$."
+    },
+    {
+      "id": "t10-cd03-q5",
+      "question": "Để đo chiều cao $h$ của một ngọn tháp $CH$ (chân tháp $H$ không thể tiếp cận trực tiếp), người ta chọn hai điểm $A, B$ thẳng hàng với $H$ trên mặt đất nằm ngang sao cho $B$ nằm giữa $A$ và $H$, khoảng cách $AB = 50$ m. Đo góc nâng tới đỉnh $C$ tại $A$ được $30^\\circ$ và tại $B$ được $45^\\circ$. Biết chiều cao ngọn tháp viết được dưới dạng $h = a + b\\sqrt{3}$ (m) với $a, b \\in \\mathbb{Z}$. Tính $a + b$.",
+      "options": [
+        "25",
+        "50",
+        "75",
+        "100"
+      ],
+      "correctIndex": 1,
+      "explanation": "Đáp án đúng là 50. Trong hai tam giác vuông $\\triangle CBH$ và $\\triangle CAH$ vuông tại $H$, ta có $BH = h\\cot 45^\\circ = h$ và $AH = h\\cot 30^\\circ = h\\sqrt{3}$. Vì $B$ nằm giữa $A$ và $H$ nên $AB = AH - BH = h(\\sqrt{3} - 1) = 50$. Suy ra $h = \\frac{50}{\\sqrt{3} - 1} = \\frac{50(\\sqrt{3} + 1)}{3 - 1} = 25 + 25\\sqrt{3}$. Đối chiếu thu được $a = 25, b = 25 \\Rightarrow a + b = 50$. Bẫy hay gặp là tưởng $A, B$ nằm khác phía với $H$ nên lập phương trình $h(\\sqrt{3}+1) = 50$, hoặc trục căn thức quên chia mẫu số $3 - 1 = 2$ (ra 100)."
+    }
+  ]
+}

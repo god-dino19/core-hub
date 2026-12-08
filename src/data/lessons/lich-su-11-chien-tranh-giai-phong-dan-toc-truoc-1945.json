@@ -1,0 +1,88 @@
+{
+  "id": "lich-su-11-chien-tranh-giai-phong-dan-toc-truoc-1945",
+  "title": "Khởi nghĩa và chiến tranh giải phóng dân tộc (trước 1945)",
+  "subject": "lich_su",
+  "grade": "11",
+  "scope": "HSA_ONLY",
+  "examScope": "HSA_ONLY",
+  "estimatedMinutes": 12,
+  "tags": [
+    "Lịch sử 11",
+    "HSA Q02",
+    "Giải phóng dân tộc",
+    "Lam Sơn",
+    "Bình Ngô đại cáo"
+  ],
+  "essence3Min": "**Bản chất lịch sử:** Khởi nghĩa và chiến tranh giải phóng dân tộc diễn ra trong bối cảnh **đất nước bị ngoại bang đô hộ, mất chủ quyền** (thời Bắc thuộc và thời thuộc Minh), nhằm **lật đổ ách thống trị ngoại bang, giành lại nền độc lập** và xây dựng lại nhà nước tự chủ. Tiêu biểu nhất là các cuộc khởi nghĩa thời Bắc thuộc (**Hai Bà Trưng, Lý Bí, Phùng Hưng, Khúc Thừa Dụ**) và **Khởi nghĩa Lam Sơn (1418–1427)** phát triển thành chiến tranh giải phóng dân tộc toàn diện (cùng với phong trào Tây Sơn thế kỉ XVIII lật đổ các tập đoàn phong kiến cát cứ và bảo vệ độc lập).\n\n### So sánh chống bẫy nhiễu HSA: Khởi nghĩa thời Bắc thuộc ↔ Khởi nghĩa Lam Sơn (1418–1427)\n- **Bối cảnh xuất phát:** Thời Bắc thuộc kéo dài hơn 1000 năm (từ sau 179 TCN đến 938) với các chính quyền đô hộ phương Bắc ↔ Khởi nghĩa Lam Sơn nổ ra sau khi nhà Hồ thất bại (1407), Đại Việt rơi vào ách đô hộ tàn bạo của nhà Minh.\n- **Quy mô & Phát triển:** Các cuộc khởi nghĩa thời Bắc thuộc (Hai Bà Trưng 40–43, Lý Bí 542–602, Phùng Hưng cuối TK VIII, Khúc Thừa Dụ 905) tạo bước đệm tự chủ nhưng nhiều cuộc bị đàn áp do chênh lệch lực lượng ↔ Khởi nghĩa Lam Sơn (Lê Lợi, Nguyễn Trãi) phát triển từ khởi nghĩa địa phương thành **chiến tranh giải phóng dân tộc** trên quy mô cả nước, giành thắng lợi hoàn toàn (1427).\n- **Nghệ thuật kết thúc chiến tranh:** Khởi nghĩa Lam Sơn kết hợp đánh bại ý chí xâm lược trên chiến trường (Chi Lăng – Xương Giang) với **mở đường hiếu sinh** (Hội thề Đông Quan), tương đồng với cách kết thúc chiến tranh nhân đạo thời Trần (cấp lương thuyền cho tàn quân Nguyên rút về).",
+  "coreFormulas": [
+    {
+      "label": "Các cuộc khởi nghĩa tiêu biểu thời Bắc thuộc (TK I – X)",
+      "latex": "\\text{40–43 (Hai Bà Trưng)} \\rightarrow \\text{542–602 (Lý Bí: Vạn Xuân)} \\rightarrow \\text{Cuối TK VIII (Phùng Hưng)} \\rightarrow \\text{905 (Khúc Thừa Dụ: Tự chủ)}",
+      "note": "Khúc Thừa Dụ giành quyền tự chủ (905) là bước đệm trực tiếp tiến tới chiến thắng Bạch Đằng năm 938 của Ngô Quyền."
+    },
+    {
+      "label": "Chiến tranh giải phóng dân tộc tiêu biểu (TK XV & XVIII)",
+      "latex": "\\text{1418–1427 (Khởi nghĩa Lam Sơn)} \\rightarrow \\text{1428 (Bình Ngô đại cáo)} \\rightarrow \\text{Cuối TK XVIII (Phong trào Tây Sơn)}",
+      "note": "Khởi nghĩa Lam Sơn đặt nền móng cho triều Lê sơ và bản tuyên ngôn độc lập lần hai (**Bình Ngô đại cáo**)."
+    }
+  ],
+  "hsaStream": {
+    "focus": "Phân tích tư tưởng nhân nghĩa và các yếu tố cấu thành quốc gia độc lập trong *Bình Ngô đại cáo* (1428); nắm nghệ thuật kết thúc chiến tranh nhân đạo trong lịch sử dân tộc.",
+    "tips": [
+      "Trong *Bình Ngô đại cáo*, **nhân nghĩa** gắn liền với **yên dân** và **trừ bạo** (chống quân xâm lược).",
+      "*Bình Ngô đại cáo* được coi là bản Tuyên ngôn độc lập lần thứ hai vì khẳng định **toàn diện** các yếu tố quốc gia độc lập: **văn hiến, lãnh thổ (bờ cõi), phong tục, lịch sử, chủ quyền** ngang hàng với phương Bắc.",
+      "Điểm chung nghệ thuật kết thúc chiến tranh giữa Lam Sơn (1427) và chống Mông–Nguyên (TK XIII): đánh bại ý chí xâm lược + **mở đường hòa hiếu, giữ thể diện** cho đối phương rút quân."
+    ],
+    "miniExample": "**Sử liệu gốc (Nguyễn Trãi, *Bình Ngô đại cáo*, năm 1428):**\n«Việc nhân nghĩa cốt ở yên dân, / Quân điếu phạt trước lo trừ bạo. / Như nước Đại Việt ta từ trước, / Vốn xưng nền văn hiến đã lâu. / Núi sông bờ cõi đã chia, / Phong tục Bắc Nam cũng khác. / Từ Triệu, Đinh, Lý, Trần bao đời gây nền độc lập, / Cùng Hán, Đường, Tống, Nguyên mỗi bên xưng đế một phương.»"
+  },
+  "practice": [
+    {
+      "id": "ls11-cd08b-q1",
+      "question": "[Câu hỏi chùm tư liệu] Văn kiện *Bình Ngô đại cáo* (trích ở phần Trọng tâm HSA) được Nguyễn Trãi soạn thảo nhân sự kiện lịch sử nào?",
+      "options": [
+        "Thắng lợi của cuộc kháng chiến chống quân Tống năm 1077.",
+        "Thắng lợi của ba lần kháng chiến chống quân Mông – Nguyên thế kỉ XIII.",
+        "Thắng lợi của cuộc khởi nghĩa Lam Sơn chống quân Minh năm 1427.",
+        "Thắng lợi của phong trào Tây Sơn đại phá quân Thanh năm 1789."
+      ],
+      "correctIndex": 2,
+      "explanation": "Văn kiện ra đời đầu năm 1428, tuyên cáo thắng lợi của **cuộc khởi nghĩa Lam Sơn (1418–1427)** đánh đuổi giặc Minh."
+    },
+    {
+      "id": "ls11-cd08b-q2",
+      "question": "[Câu hỏi chùm tư liệu] Trong đoạn trích *Bình Ngô đại cáo*, tư tưởng cốt lõi về \"nhân nghĩa\" của Nguyễn Trãi được gắn liền với mục tiêu nào?",
+      "options": [
+        "Mở rộng lãnh thổ về phía Bắc để khẳng định uy quyền của triều đại mới.",
+        "Mang lại cuộc sống bình yên cho nhân dân và tiêu diệt thế lực bạo tàn xâm lược.",
+        "Duy trì chế độ cống nạp hòa hiếu với triều đình phương Bắc vô điều kiện.",
+        "Tập trung xây dựng thành lũy kiên cố thay vì huy động sức mạnh của nhân dân."
+      ],
+      "correctIndex": 1,
+      "explanation": "Hai câu đầu nêu rõ: \"Việc nhân nghĩa cốt ở yên dân / Quân điếu phạt trước lo trừ bạo\"."
+    },
+    {
+      "id": "ls11-cd08b-q3",
+      "question": "[Câu hỏi chùm tư liệu] Đoạn trích *Bình Ngô đại cáo* được coi là bản \"Tuyên ngôn độc lập\" lần thứ hai của dân tộc Việt Nam vì đã:",
+      "options": [
+        "lần đầu tiên sử dụng chữ Quốc ngữ để công bố chủ quyền lãnh thổ trước thế giới.",
+        "khẳng định toàn diện các yếu tố cấu thành quốc gia độc lập (văn hiến, lãnh thổ, phong tục, lịch sử, chủ quyền).",
+        "chính thức thiết lập quan hệ ngoại giao bình đẳng với các nước phương Tây.",
+        "xóa bỏ hoàn toàn chế độ quân chủ chuyên chế để thành lập nhà nước cộng hòa."
+      ],
+      "correctIndex": 1,
+      "explanation": "Khác với *Nam quốc sơn hà* (chủ yếu khẳng định lãnh thổ và chủ quyền), *Bình Ngô đại cáo* khẳng định đầy đủ **nền văn hiến, bờ cõi, phong tục và lịch sử lâu đời** ngang hàng với phương Bắc."
+    },
+    {
+      "id": "ls11-cd08b-q4",
+      "question": "Điểm tương đồng trong nghệ thuật kết thúc chiến tranh của cuộc khởi nghĩa Lam Sơn (1427) và ba lần kháng chiến chống Mông – Nguyên (thế kỉ XIII) là gì?",
+      "options": [
+        "Đều sử dụng chiến thuật \"vườn không nhà trống\" ngay từ đầu tại kinh thành Thăng Long.",
+        "Đều kết hợp đánh bại ý chí xâm lược trên chiến trường với mở đường hòa hiếu, giữ thể diện cho đối phương rút quân.",
+        "Đều tổ chức các trận thủy chiến quyết định trên cửa sông Bạch Đằng để tiêu diệt toàn bộ tàn quân.",
+        "Đều dựa vào sự chi viện quân sự trực tiếp từ các vương quốc láng giềng ở Đông Nam Á."
+      ],
+      "correctIndex": 1,
+      "explanation": "Cả hai đều kết hợp quân sự quyết chiến và ngoại giao **mở đường hiếu sinh** (Hội thề Đông Quan năm 1427; tha tù binh, cấp lương thuyền cho quân Nguyên rút về)."
+    }
+  ]
+}

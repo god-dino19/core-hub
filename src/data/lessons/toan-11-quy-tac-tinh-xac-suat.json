@@ -1,0 +1,119 @@
+{
+  "id": "toan-11-quy-tac-tinh-xac-suat",
+  "title": "Quy tắc tính xác suất",
+  "subject": "toan",
+  "grade": "11",
+  "scope": "BOTH",
+  "examScope": "BOTH",
+  "estimatedMinutes": 15,
+  "visualModelId": "math-stats-bayes",
+  "tags": [
+    "Toán 11",
+    "Xác suất",
+    "Xung khắc",
+    "Độc lập",
+    "HSA",
+    "TSA"
+  ],
+  "essence3Min": "Lên lớp 11, thay vì đếm trực tiếp không gian mẫu khổng lồ như lớp 10, bạn học cách ghép xác suất từ các biến cố đơn giản dựa trên hai khái niệm cốt lõi rất dễ nhầm nhau: **Xung khắc** ($A \\cap B = \\emptyset$) nghĩa là hai sự kiện không thể xảy ra cùng lúc (như tung $1$ đồng xu không thể vừa Sấp vừa Ngửa), khi đó xác suất *\"A hoặc B\"* bằng tổng $P(A) + P(B)$; nếu chúng có thể xảy ra đồng thời thì phải trừ đi phần giao $P(AB)$ bị cộng đúp.\n\nCòn **Độc lập** nghĩa là việc $A$ xảy ra hay không không làm thay đổi xác suất xảy ra của $B$ (như hai xạ thủ bắn riêng biệt); khi $A, B$ độc lập, xác suất *\"cả A và B cùng xảy ra\"* tính thẳng bằng phép nhân $P(AB) = P(A) \\cdot P(B)$.",
+  "coreFormulas": [
+    {
+      "label": "Quy tắc cộng tổng quát",
+      "latex": "P(A \\cup B) = P(A) + P(B) - P(AB)",
+      "note": "Đúng cho mọi cặp biến cố $A, B$. **Lỗi sai kinh điển:** Quên trừ $P(AB)$ khi $A, B$ không xung khắc (cộng ra lớn hơn $1$)."
+    },
+    {
+      "label": "Quy tắc cộng (Hai biến cố xung khắc)",
+      "latex": "P(A \\cup B) = P(A) + P(B)\\quad (A \\cap B = \\emptyset)",
+      "note": "**Nhầm lẫn phổ biến nhất:** Đánh đồng *\"độc lập\"* với *\"xung khắc\"* (hai biến cố có xác suất dương đã độc lập thì $P(AB) > 0$, không bao giờ xung khắc)."
+    },
+    {
+      "label": "Quy tắc nhân (Hai biến cố độc lập)",
+      "latex": "P(AB) = P(A) \\cdot P(B)",
+      "note": "Chỉ áp dụng khi $A, B$ độc lập nhau. **Lỗi sai kinh điển:** Nhân thẳng $P(A)\\cdot P(B)$ trong bài rút bi không hoàn lại (phải dùng xác suất có điều kiện lớp 12)."
+    },
+    {
+      "label": "Hệ quả cặp biến cố đối độc lập",
+      "latex": "A, B \\text{ độc lập} \\Rightarrow (A, \\overline{B}),\\ (\\overline{A}, B),\\ (\\overline{A}, \\overline{B}) \\text{ cũng độc lập}",
+      "note": "Dùng cực nhanh cho bài bắn súng, mạch điện, linh kiện. **Lỗi sai kinh điển:** Tính xác suất *\"đúng 1 người trúng\"* chỉ lấy $P(A)P(\\overline{B})$ mà quên cộng thêm $P(\\overline{A})P(B)$."
+    }
+  ],
+  "hsaStream": {
+    "focus": "Hai xạ thủ bắn độc lập (đúng 1 người trúng, ít nhất 1 người trúng) và khảo sát hộ gia đình dùng công thức cộng $1 - P(A \\cup B)$ (Câu 41 & 42 Đề tham khảo HSA 2025).",
+    "tips": [
+      "Xác suất \"ít nhất 1 người trúng\" luôn tính bằng biến cố đối: $1 - P(\\overline{A})P(\\overline{B})$ cho nhanh và ít sai sót.",
+      "Khi điền đáp án HSA, đổi ngay xác suất thập phân về phân số tối giản (ví dụ $0,38 = \\frac{19}{50}$)."
+    ],
+    "miniExample": "60% thích bóng đá, 50% thích cầu lông, 25% thích cả hai $\\Rightarrow$ không thích môn nào là $1 - (0,6 + 0,5 - 0,25) = 0,15 = \\frac{3}{20}$."
+  },
+  "tsaStream": {
+    "focus": "Mạch điện nối tiếp – song song và bảng Đúng/Sai kiểm tra sự khác biệt giữa xung khắc và độc lập.",
+    "tips": [
+      "Mạch nối tiếp sống khi TẤT CẢ linh kiện sống $\\rightarrow$ nhân xác suất sống; mạch song song sống khi ÍT NHẤT 1 linh kiện sống $\\rightarrow$ lấy $1$ trừ tích xác suất hỏng.",
+      "Muốn kiểm tra $A, B$ có độc lập không, tính trực tiếp $P(AB)$ rồi so với $P(A)\\cdot P(B)$."
+    ],
+    "miniExample": "Gieo xúc xắc: $A=\\{2;4;6\\}$ và $B=\\{3;6\\}$ có $P(AB)=\\frac{1}{6}=\\frac{1}{2}\\cdot\\frac{1}{3}$ nên độc lập, nhưng $A\\cap B=\\{6\\}\\ne\\emptyset$ nên không xung khắc."
+  },
+  "practice": [
+    {
+      "id": "t11-cd15-q1",
+      "question": "Cho hai biến cố độc lập $A$ và $B$ với $P(A) = 0,4$ và $P(B) = 0,5$. Xác suất của biến cố hợp $P(A \\cup B)$ bằng:",
+      "options": [
+        "$0,9$",
+        "$0,2$",
+        "$0,7$",
+        "$0,6$"
+      ],
+      "correctIndex": 2,
+      "explanation": "Vì $A, B$ độc lập nên $P(AB) = 0,4 \\cdot 0,5 = 0,2$, suy ra $P(A \\cup B) = 0,4 + 0,5 - 0,2 = 0,7$. Phương án A ($0,9$) là bẫy nhầm độc lập thành xung khắc nên cộng thẳng; B ($0,2$) là $P(AB)$; D ($0,6$) là $1 - P(A)$."
+    },
+    {
+      "id": "t11-cd15-q2",
+      "question": "Hai xạ thủ bắn độc lập vào cùng một mục tiêu. Xác suất bắn trúng mục tiêu của xạ thủ thứ nhất là $0,8$, của xạ thủ thứ hai là $0,7$. Xác suất để có đúng một xạ thủ bắn trúng mục tiêu bằng:",
+      "options": [
+        "$\\frac{6}{25}$",
+        "$\\frac{19}{50}$",
+        "$\\frac{14}{25}$",
+        "$\\frac{47}{50}$"
+      ],
+      "correctIndex": 1,
+      "explanation": "Gọi $A, B$ là biến cố người 1, người 2 bắn trúng ($P(\\overline{A}) = 0,2; P(\\overline{B}) = 0,3$). Biến cố \"đúng một người trúng\" là $A\\overline{B} \\cup \\overline{A}B$ (xung khắc): $P = 0,8\\cdot 0,3 + 0,2\\cdot 0,7 = 0,24 + 0,14 = 0,38 = \\frac{19}{50}$. Bẫy hay gặp là chỉ tính một trường hợp ($0,24$) hoặc tính sang \"ít nhất một người trúng\" ($0,94$)."
+    },
+    {
+      "id": "t11-cd15-q3",
+      "question": "Gieo một con xúc xắc cân đối đồng chất một lần. Xét ba biến cố: $A$: \"Xuất hiện mặt chẵn\", $B$: \"Xuất hiện mặt chia hết cho $3$\", $C$: \"Xuất hiện mặt $1$ chấm\". Xét các khẳng định sau:\na) Hai biến cố $A$ và $B$ xung khắc với nhau.\nb) Hai biến cố $A$ và $C$ xung khắc với nhau.\nc) Hai biến cố $A$ và $B$ độc lập với nhau.\nd) $P(A \\cup B) = \\frac{2}{3}$.\nTổ hợp kết quả nào sau đây chính xác?",
+      "options": [
+        "a) Sai, b) Đúng, c) Đúng, d) Đúng",
+        "a) Đúng, b) Đúng, c) Sai, d) Đúng",
+        "a) Sai, b) Đúng, c) Sai, d) Đúng",
+        "a) Sai, b) Đúng, c) Đúng, d) Sai"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ta có $A = \\{2; 4; 6\\}$ ($P(A) = \\frac{1}{2}$), $B = \\{3; 6\\}$ ($P(B) = \\frac{1}{3}$), $C = \\{1\\}$ ($P(C) = \\frac{1}{6}$). Ý (a) sai vì $A \\cap B = \\{6\\} \\ne \\emptyset$. Ý (b) đúng vì $A \\cap C = \\emptyset$. Ý (c) đúng vì $P(AB) = P(\\{6\\}) = \\frac{1}{6} = P(A)\\cdot P(B)$. Ý (d) đúng vì $P(A \\cup B) = \\frac{1}{2} + \\frac{1}{3} - \\frac{1}{6} = \\frac{2}{3}$."
+    },
+    {
+      "id": "t11-cd15-q4",
+      "question": "Khảo sát toàn thể học sinh một trường THPT cho thấy $60\\%$ học sinh thích bóng đá, $50\\%$ thích cầu lông và $25\\%$ thích cả hai môn. Chọn ngẫu nhiên một học sinh của trường đó, xác suất để học sinh đó không thích môn nào trong hai môn trên là:",
+      "options": [
+        "$\\frac{3}{20}$",
+        "$\\frac{17}{20}$",
+        "$\\frac{1}{4}$",
+        "$\\frac{1}{10}$"
+      ],
+      "correctIndex": 0,
+      "explanation": "Xác suất thích ít nhất một môn là $P(A \\cup B) = 0,6 + 0,5 - 0,25 = 0,85$, nên xác suất không thích môn nào là $1 - 0,85 = 0,15 = \\frac{3}{20}$. Phương án B ($\\frac{17}{20} = 0,85$) là xác suất thích ít nhất $1$ môn; C ($\\frac{1}{4}$) là xác suất thích cả hai môn."
+    },
+    {
+      "id": "t11-cd15-q5",
+      "question": "Một hệ thống điện gồm linh kiện $1$ mắc nối tiếp với một cụm gồm linh kiện $2$ và linh kiện $3$ mắc song song nhau. Các linh kiện hoạt động độc lập với xác suất bị hỏng trong một năm lần lượt là $0,1$; $0,2$ và $0,25$. Xác suất để hệ thống điện hoạt động bình thường trong năm đó bằng:",
+      "options": [
+        "$\\frac{27}{50}$",
+        "$\\frac{171}{200}$",
+        "$\\frac{9}{10}$",
+        "$\\frac{19}{20}$"
+      ],
+      "correctIndex": 1,
+      "explanation": "Hệ thống sống khi linh kiện $1$ sống và cụm song song $(2, 3)$ sống. Xác suất linh kiện $1$ sống là $1 - 0,1 = 0,9$. Cụm song song $(2, 3)$ chỉ hỏng khi cả $2$ và $3$ cùng hỏng ($0,2 \\cdot 0,25 = 0,05$), nên xác suất cụm $(2, 3)$ sống là $1 - 0,05 = 0,95$. Do độc lập, xác suất toàn hệ thống hoạt động bình thường là $P = 0,9 \\cdot 0,95 = 0,855 = \\frac{171}{200}$. Bẫy hay gặp là tính mạch song song như mạch nối tiếp ($0,54 = \\frac{27}{50}$)."
+    }
+  ]
+}

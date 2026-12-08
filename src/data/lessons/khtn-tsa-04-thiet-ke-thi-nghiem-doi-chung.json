@@ -1,0 +1,65 @@
+{
+  "id": "khtn-tsa-04-thiet-ke-thi-nghiem-doi-chung",
+  "title": "Mô-đun 4: Phân tích thiết kế thí nghiệm khoa học (Chủ đề 8 TSA)",
+  "subject": "khtn_tsa",
+  "grade": "12",
+  "scope": "TSA_ONLY",
+  "examScope": "TSA_ONLY",
+  "visualModelId": "phys-circuit-lever-lab",
+  "estimatedMinutes": 20,
+  "tags": ["KHTN TSA", "Thiết kế thí nghiệm", "Đối chứng", "Biến gây nhiễu"],
+  "essence3Min": "Mô-đun 4 ánh xạ trọn vẹn **Chủ đề 8 (Phân tích thí nghiệm)** trong Cẩm nang TSA:\n\n- **Bước 1 — Phân tách \"Bộ ba biến số\":**\n  1. **Biến độc lập:** Yếu tố nguyên nhân nhà nghiên cứu chủ động thay đổi giữa các lô (mỗi phép so sánh cặp hợp lệ chỉ thay đổi **duy nhất 1 biến độc lập**).\n  2. **Biến phụ thuộc:** Đại lượng kết quả đem đi đo và ghi vào bảng/đồ thị.\n  3. **Biến kiểm soát:** Toàn bộ thông số nền (nhiệt độ, pH, thể tích, ánh sáng) phải khóa cố định như nhau ở mọi lô.\n- **Bước 2 — Nhóm đối chứng (Control Group):** Đối chứng âm (không tác động biến độc lập $\\to$ chứng minh hiệu ứng không tự phát/tạp nhiễm) vs. Đối chứng dương (dùng tác nhân đã biết chắc gây hiệu ứng $\\to$ xác nhận hệ đo chuẩn).\n- **Bước 3 — Phát hiện biến gây nhiễu:** Nếu hai lô khác nhau đồng thời ở 2 thông số trở lên, kết luận quy nguyên nhân cho một yếu tố đơn lẻ lập tức vô hiệu.",
+  "coreFormulas": [
+    {
+      "label": "Nguyên tắc vàng thiết kế thực nghiệm hợp lệ",
+      "latex": "\\text{1 Biến độc lập thay đổi} + \\text{Khóa mọi biến kiểm soát} + \\text{Đối chứng âm/dương} + \\text{Lặp lại } (n \\ge 3)",
+      "note": "Số lần lặp lại $n = 3, 5\\dots$ có vai trò giảm sai số ngẫu nhiên và tăng độ tin cậy thống kê."
+    }
+  ],
+  "tsaStream": {
+    "focus": "2 Bài tập minh họa chuẩn TSA kèm lời giải từng bước (Ánh xạ Chủ đề 8):",
+    "tips": [
+      "**Bài tập minh họa 4.1 (Phơi nhiễm từ trường lên vi khuẩn):** 2 chủng vi khuẩn (*S. aureus* và *E. coli*), cùng $10\\text{ mL}$ môi trường pH $7{,}0$, cấy $10^6\\text{ CFU/mL}$, giữ $37\\ ^\\circ\\text{C}$, chia 4 lô: $0\\text{ mT}$ (Lô 1), $50, 150, 300\\text{ mT}$ (Lô 2–4) trong $8\\text{ giờ}$.\n  - *(a) Bộ ba biến số:* Biến độc lập: cường độ từ trường ($0, 50, 150, 300\\text{ mT}$) và chủng vi khuẩn. Biến phụ thuộc: mật độ tế bào sống sau 8h (CFU/mL). Biến kiểm soát: thể tích $10\\text{ mL}$, pH $7{,}0$, mật độ cấy $10^6$, nhiệt độ $37\\ ^\\circ\\text{C}$, thời gian 8h. Đối chứng âm: Lô 1 ($0\\text{ mT}$).\n  - *(b) Biến gây nhiễu:* Nếu Lô 4 ($300\\text{ mT}$) tỏa nhiệt làm ống tăng lên $43\\ ^\\circ\\text{C}$ còn Lô 1 ở $37\\ ^\\circ\\text{C}$ thì kết luận \"từ trường $300\\text{ mT}$ ức chế vi khuẩn\" **không hợp lệ**, vì nhiệt độ $43\\ ^\\circ\\text{C}$ là biến gây nhiễu (không tách bạch được tác động từ trường khỏi sốc nhiệt).",
+      "**Bài tập minh họa 4.2 (Miễn dịch ấu trùng san hô với lợi khuẩn):** 3 nghiệm thức ($n = 5$ đĩa, 100 ấu trùng/đĩa): (1) Đối chứng (nước biển sạch); (2) Gây bệnh (thêm *Vibrio coralliilyticus* $\\to$ 100% chết sau 24h); (3) Lợi khuẩn (thêm chủng S4 $\\to$ sống bình thường).\n  - *Bổ sung cần thiết:* Muốn chứng minh lợi khuẩn S4 bảo vệ ấu trùng khi bị *V. coralliilyticus* tấn công, bắt buộc bổ sung **Lô (4): Lợi khuẩn S4 + tác nhân gây bệnh *V. coralliilyticus***, sau đó đối chiếu tỷ lệ sống của Lô (4) với **Lô (2) làm đối chứng dương** (khẳng định độc lực mầm bệnh) và **Lô (1) làm đối chứng âm**."
+    ],
+    "miniExample": "Phân biệt: Biến kiểm soát là *thông số giữ không đổi* (như $37\\ ^\\circ\\text{C}$, pH $7{,}0$), còn Nhóm đối chứng là *một lô mẫu vật lý* để đối chiếu nền."
+  },
+  "practice": [
+    {
+      "id": "khtn4-q1",
+      "question": "Trong thí nghiệm phơi nhiễm từ trường ($0, 50, 150, 300\\text{ mT}$) lên vi khuẩn ở $37\\ ^\\circ\\text{C}$, nếu cuộn dây ở lô $300\\text{ mT}$ làm nhiệt độ tăng lên $43\\ ^\\circ\\text{C}$, vì sao không thể kết luận từ trường $300\\text{ mT}$ ức chế trực tiếp vi khuẩn?",
+      "options": [
+        "Vì $n$ lần lặp lại chưa đủ lớn.",
+        "Vì nhiệt độ tăng lên $43\\ ^\\circ\\text{C}$ tạo ra biến gây nhiễu, không tách được tác động từ trường khỏi sốc nhiệt.",
+        "Vì Lô 1 ($0\\text{ mT}$) không phải là đối chứng hợp lệ.",
+        "Vì pH $7{,}0$ không phù hợp cho cả hai chủng vi khuẩn."
+      ],
+      "correctIndex": 1,
+      "explanation": "Thay đổi đồng thời hai yếu tố (từ trường và nhiệt độ) vi phạm quy tắc khóa biến kiểm soát, tạo biến gây nhiễu."
+    },
+    {
+      "id": "khtn4-q2",
+      "question": "Trong nghiên cứu miễn dịch ấu trùng san hô (Lô 1: nước biển sạch; Lô 2: *Vibrio*; Lô 3: Lợi khuẩn S4), để chứng minh S4 bảo vệ được san hô trước *Vibrio*, cần bổ sung lô nào và dùng lô nào làm đối chứng dương?",
+      "options": [
+        "Bổ sung Lô (S4 + *Vibrio*), dùng Lô 1 làm đối chứng dương.",
+        "Bổ sung Lô (S4 + *Vibrio*), dùng Lô 2 làm đối chứng dương.",
+        "Chỉ cần lặp lại Lô 3 thêm 5 đĩa nữa.",
+        "Bổ sung Lô (nước ngọt + *Vibrio*), dùng Lô 3 làm đối chứng dương."
+      ],
+      "correctIndex": 1,
+      "explanation": "Lô (4) gồm S4 + *Vibrio* kiểm chứng hiệu quả bảo vệ; Lô (2) chỉ có *Vibrio* (100% tử vong) đóng vai trò đối chứng dương khẳng định mầm bệnh vẫn có độc lực."
+    },
+    {
+      "id": "khtn4-q3",
+      "question": "Mục đích chính của việc lặp lại mỗi nghiệm thức $n = 5$ đĩa độc lập trong thí nghiệm sinh học là gì?",
+      "options": [
+        "Thay thế hoàn toàn vai trò của nhóm đối chứng âm.",
+        "Giảm sai số ngẫu nhiên và tăng độ tin cậy thống kê của kết quả.",
+        "Tăng số lượng biến độc lập khảo sát được trong cùng một lần chạy.",
+        "Loại bỏ hoàn toàn sai số hệ thống của cân điện tử."
+      ],
+      "correctIndex": 1,
+      "explanation": "Lặp lại nhiều lần ($n = 3, 5\\dots$) nhằm giảm sai số ngẫu nhiên và đánh giá độ ổn định thống kê."
+    }
+  ]
+}

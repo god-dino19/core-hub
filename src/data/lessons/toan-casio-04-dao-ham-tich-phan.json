@@ -1,0 +1,54 @@
+{
+  "id": "toan-casio-04-dao-ham-tich-phan",
+  "title": "Casio 04: Kỹ thuật Đạo hàm (d/dx) & Tích phân (∫)",
+  "subject": "toan",
+  "grade": "12",
+  "scope": "BOTH",
+  "examScope": "BOTH",
+  "visualModelId": "casio-master-academy",
+  "estimatedMinutes": 16,
+  "tags": ["Casio", "Đạo hàm", "Tích phân", "Nguyên hàm", "Gán biến"],
+  "essence3Min": "Các câu Nguyên hàm – Tích phân trong HSA và TSA hoàn toàn có thể kiểm chứng hoặc giải ngược 100% bằng máy tính:\n\n- **Kiểm tra Nguyên hàm $F(x)$ của $f(x)$:** Tính $\\left.\\frac{d}{dx}[F(x)]\\right|_{x=2{,}3} - f(2{,}3)$. Nếu ra $\\approx 0$ (cỡ $10^{-9}$) thì $F(x)$ là nguyên hàm đúng.\n- **Tìm ẩn nguyên $a, b$ trong $I = a + b\\ln 2$:** Bấm tích phân $\\int_{\\alpha}^{\\beta} f(x)\\,dx$ rồi gán vào biến `A`. Vào `TABLE` nhập $f(X) = A - X\\ln 2$, quét $X$ nguyên từ $-10$ đến $10$ — dòng nào cho $f(X)$ là **số nguyên** thì chốt ngay $a = f(X), b = X$!",
+  "coreFormulas": [
+    {
+      "label": "Kiểm tra nguyên hàm & Tìm ẩn nguyên a, b",
+      "latex": "\\left.\\frac{d}{dx}[F(x)]\\right|_{x=2{,}3} - f(2{,}3) \\approx 0 \\qquad | \\qquad a = A - b\\ln 2 \\text{ (quét TABLE } X \\in \\mathbb{Z}\\text{)}",
+      "note": "Tránh chọn $x = 0, 1, 2$ khi thử đạo hàm vì dễ trùng ngẫu nhiên ở đa thức bậc thấp; $x = 2{,}3$ là điểm thử an toàn."
+    }
+  ],
+  "hsaStream": {
+    "focus": "Trọng tâm HSA: Câu điền đáp án số yêu cầu tính $a + b$ hoặc $2a - b$ từ tích phân $I = a + b\\ln c$.",
+    "tips": [
+      "Nếu biểu thức tích phân có dạng $\\int_a^b f(x)\\,dx = \\frac{p}{q} + r\\ln 2$, nhân thêm mẫu dự kiến hoặc quét `TABLE` $f(X) = A - X\\ln 2$ để tìm phân số đẹp."
+    ],
+    "miniExample": "$\\int_1^2 \\frac{2x+1}{x}\\,dx = a + b\\ln 2$: gán `A`, quét $A - X\\ln 2$ tại $X = 1$ ra $2 \\Rightarrow a = 2, b = 1 \\Rightarrow a + b = 3$."
+  },
+  "tsaStream": {
+    "focus": "Trọng tâm TSA: Tính nhanh diện tích hình phẳng $\\int_a^b |f(x) - g(x)|\\,dx$ và thể tích tròn xoay $\\pi\\int_a^b [f(x)]^2\\,dx$.",
+    "tips": [
+      "Nếu cận tích phân chưa cho sẵn, dùng `SOLVE` hoặc `MENU 9` tìm giao điểm rồi lưu ngay hai nghiệm vào `A` và `B`, sau đó bấm $\\int_A^B |f(x) - g(x)|\\,dx$."
+    ],
+    "miniExample": "Diện tích giữa $y = x^2$ và $y = 2x$: bấm $\\int_0^2 |x^2 - 2x|\\,dx = 4/3$."
+  },
+  "practice": [
+    {
+      "id": "casio4-q1",
+      "question": "Biết $\\int_1^2 \\frac{2x+1}{x}\\,dx = a + b\\ln 2$ ($a, b \\in \\mathbb{Z}$). Giá trị của $a + b$ là:",
+      "options": ["$2$", "$3$", "$4$", "$5$"],
+      "correctIndex": 1,
+      "explanation": "Gán tích phân vào `A`, quét $A - X\\ln 2$ thấy $X = 1 \\Rightarrow f(1) = 2$. Vậy $a = 2, b = 1 \\Rightarrow a + b = 3$."
+    },
+    {
+      "id": "casio4-q2",
+      "question": "Để kiểm tra xem $F(x)$ có phải là một nguyên hàm của $f(x)$ trên khoảng xác định hay không, thao tác bấm máy chuẩn xác nhất là:",
+      "options": [
+        "Tính $F(1) - f(1)$",
+        "Tính $\\left.\\frac{d}{dx}[F(x)]\\right|_{x=2{,}3} - f(2{,}3)$ xem có xấp xỉ $0$ không",
+        "Tính $\\int_0^1 F(x)\\,dx$",
+        "Bấm `SOLVE` phương trình $F(x) = f(x)$"
+      ],
+      "correctIndex": 1,
+      "explanation": "Theo định nghĩa, $F'(x) = f(x)$ nên kiểm tra hiệu $\\frac{d}{dx}[F(x)] - f(x)$ tại một điểm không đặc biệt như $x = 2{,}3$."
+    }
+  ]
+}

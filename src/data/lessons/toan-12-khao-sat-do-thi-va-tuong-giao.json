@@ -1,0 +1,66 @@
+{
+  "id": "toan-12-khao-sat-do-thi-va-tuong-giao",
+  "title": "Khảo sát đồ thị hàm số và Tương giao",
+  "subject": "toan",
+  "grade": "12",
+  "scope": "BOTH",
+  "examScope": "BOTH",
+  "estimatedMinutes": 12,
+  "visualModelId": "math-graph-explorer",
+  "tags": [
+    "Toán 12",
+    "Giải tích",
+    "Khảo sát đồ thị",
+    "Tâm đối xứng",
+    "HSA",
+    "TSA"
+  ],
+  "essence3Min": "Khi bác sĩ nhìn biểu đồ nhịp tim hay nhà phân tích nhìn biểu đồ chứng khoán, chỉ cần quan sát hướng đi ở nhánh cuối cùng, điểm cắt trục tung và \"tâm xoay\" của đường cong là đã nắm được cấu trúc tổng thể.\n\nVới **3 dạng đồ thị cốt lõi của Toán 12 GDPT 2018** (hàm bậc ba, hàm phân thức $1/1$ và hàm phân thức $2/1$), bạn chỉ cần nắm chắc 3 chìa khóa: **dấu hệ số cao nhất $a$** (quyết định nhánh phải cùng đi lên hay đi xuống), **giao điểm trục $Oy$** (cho ngay hệ số tự do), và **tâm đối xứng $I$** (là điểm uốn của hàm bậc 3, hoặc giao điểm hai đường tiệm cận của hàm phân thức).",
+  "coreFormulas": [
+    {
+      "label": "Nhận diện đồ thị hàm bậc ba",
+      "latex": "y = ax^3 + bx^2 + cx + d \\quad (a \\ne 0): \\quad \\text{Tâm đối xứng (điểm uốn) } x_I = -\\frac{b}{3a}",
+      "note": "Nhìn nhánh phải cùng của đồ thị để chốt dấu $a$: đi lên $\\Rightarrow a > 0$, đi xuống $\\Rightarrow a < 0$. Giao với trục $Oy$ tại $(0; d)$ cho ngay dấu $d$."
+    },
+    {
+      "label": "Nhận diện đồ thị hàm phân thức 1/1",
+      "latex": "y = \\frac{ax+b}{cx+d}: \\quad \\text{TCĐ: } x = -\\frac{d}{c}; \\quad \\text{TCN: } y = \\frac{a}{c}; \\quad \\text{Tâm đối xứng } I\\left(-\\frac{d}{c}; \\frac{a}{c}\\right)",
+      "note": "Đồ thị nhận giao điểm $I$ của TCĐ và TCN làm tâm đối xứng. Hai nhánh đồ thị luôn nằm ở hai góc đối diện nhau qua $I$ và luôn đơn điệu cùng chiều."
+    },
+    {
+      "label": "Nhận diện đồ thị hàm phân thức 2/1",
+      "latex": "y = \\frac{ax^2 + bx + c}{dx + e}: \\quad \\text{Tâm đối xứng } I = \\text{TCĐ} \\cap \\text{TCX}",
+      "note": "Nếu hàm có 2 cực trị $x_1, x_2$ thì tâm đối xứng $I$ chính là trung điểm của đoạn nối 2 điểm cực trị đồ thị. Đồ thị cắt $Oy$ tại $(0; c/e)$."
+    }
+  ],
+  "hsaStream": {
+    "focus": "Trọng tâm HSA là câu nhận diện đồ thị hàm số (đặc biệt hàm $y = \\frac{ax^2+bx+c}{x+d}$) và tìm số giao điểm của hai đồ thị.",
+    "tips": [
+      "Với câu nhận diện đồ thị hàm $y = \\frac{ax^2+bx+c}{x+d}$, đọc ngay TCĐ ($x = -d$), TCX và thay 1 điểm đẹp trên đồ thị để chốt hệ số cực nhanh.",
+      "Bài toán tương giao $f(x) = m$: cô lập $m$ nếu có thể rồi đếm số giao điểm với đường thẳng nằm ngang $y = m$ trên bảng biến thiên."
+    ],
+    "miniExample": "Đồ thị $y = \\frac{x^2-2x+4}{x-2} = x + \\frac{4}{x-2}$ có TCĐ $x = 2$, TCX $y = x$, suy ra tâm đối xứng là $I(2; 2)$."
+  },
+  "tsaStream": {
+    "focus": "TSA hay ra bảng Đúng/Sai 4 mệnh đề khảo sát đầy đủ hàm bậc 2/bậc 1 (đạo hàm, tiệm cận, đơn điệu, tâm đối xứng).",
+    "tips": [
+      "Kiểm tra kỹ mệnh đề đơn điệu: bất kỳ khoảng nào chứa điểm gián đoạn $x_0$ của mẫu đều KHÔNG thể kết luận đồng biến/nghịch biến trên cả khoảng đó.",
+      "Kiểm tra tâm đối xứng bằng cách lấy giao điểm của TCĐ và TCX."
+    ],
+    "miniExample": "Với $f(x) = \\frac{x^2-2x+4}{x-2}$, $f'(x) < 0$ trên $(0;2)$ và $(2;4)$, nhưng phát biểu \"nghịch biến trên $(0;4)$\" là **Sai** vì thiếu loại điểm $x=2$."
+  },
+  "practice": [
+    {
+      "id": "t12-cd17c-q1",
+      "question": "Cho hàm số $f(x) = \\frac{x^2 - 2x + 4}{x - 2}$. Xét tính Đúng/Sai của 4 khẳng định sau:\n(a) Đạo hàm của hàm số là $f'(x) = \\frac{x(x - 4)}{(x - 2)^2}$ với mọi $x \\ne 2$.\n(b) Đồ thị hàm số có tiệm cận đứng là $x = 2$ và tiệm cận xiên là $y = x$.\n(c) Hàm số nghịch biến trên khoảng $(0; 4)$.\n(d) Đồ thị hàm số nhận điểm $I(2; 2)$ làm tâm đối xứng.\nTổ hợp Đúng – Sai lần lượt của (a), (b), (c), (d) là:",
+      "options": [
+        "Đúng – Đúng – Sai – Đúng",
+        "Đúng – Đúng – Đúng – Đúng",
+        "Đúng – Sai – Sai – Đúng",
+        "Sai – Đúng – Sai – Đúng"
+      ],
+      "correctIndex": 0,
+      "explanation": "Đáp án đúng là **A** (Đúng – Đúng – Sai – Đúng). Chia đa thức được $f(x) = x + \\frac{4}{x - 2}$. Ý (a) **Đúng** vì $f'(x) = 1 - \\frac{4}{(x-2)^2} = \\frac{x(x-4)}{(x-2)^2}$. Ý (b) **Đúng** vì $\\lim_{x\\to 2^\\pm} f(x) = \\pm\\infty$ (TCĐ $x = 2$) và $\\lim_{x\\to\\pm\\infty}[f(x)-x] = 0$ (TCX $y = x$). Ý (c) **Sai** vì hàm số không xác định tại $x = 2 \\in (0; 4)$; phát biểu đúng phải là nghịch biến trên từng khoảng $(0; 2)$ và $(2; 4)$. Ý (d) **Đúng** vì giao điểm của TCĐ $x = 2$ và TCX $y = x$ là $I(2; 2)$."
+    }
+  ]
+}

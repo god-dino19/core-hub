@@ -1,0 +1,76 @@
+{
+  "id": "lich-su-11-chien-tranh-bao-ve-to-quoc-truoc-1945",
+  "title": "Chiến tranh bảo vệ Tổ quốc trong lịch sử Việt Nam (trước 1945)",
+  "subject": "lich_su",
+  "grade": "11",
+  "scope": "HSA_ONLY",
+  "examScope": "HSA_ONLY",
+  "estimatedMinutes": 12,
+  "tags": [
+    "Lịch sử 11",
+    "HSA Q02",
+    "Bảo vệ Tổ quốc",
+    "Bạch Đằng",
+    "Mông-Nguyên"
+  ],
+  "essence3Min": "**Bản chất lịch sử:** Chiến tranh bảo vệ Tổ quốc diễn ra khi dân tộc **đã có chính quyền tự chủ, có nhà nước độc lập** đứng lên chống ngoại xâm để **giữ vững** chủ quyền và toàn vẹn lãnh thổ. Thắng lợi đến từ nghệ thuật quân sự sáng tạo (**lấy nhỏ thắng lớn, tiên phát chế nhân, vườn không nhà trống**) và sức mạnh **đại đoàn kết toàn dân**; thất bại (chống Triệu Đà, nhà Hồ chống Minh, triều Nguyễn chống Pháp) bắt nguồn từ **mất lòng dân** hoặc đường lối chỉ đạo bảo thủ, sai lầm.\n\n### So sánh chống bẫy nhiễu HSA: Kháng chiến thành công ↔ Kháng chiến không thành công\n- **Bối cảnh & Lực lượng:** Các cuộc kháng chiến thành công (Ngô Quyền, Tiền Lê, Lý, Trần, Tây Sơn) đều gắn kết chặt chẽ triều đình với nhân dân, phát huy thế trận toàn dân đánh giặc ↔ Các cuộc kháng chiến không thành công (Triệu Đà, nhà Hồ, triều Nguyễn) đều thiếu sự ủng hộ rộng rãi của nhân dân hoặc nội bộ chia rẽ.\n- **Đường lối chỉ đạo:** Thành công nhờ chủ động, sáng tạo (**tiên phát chế nhân** năm 1075, **vườn không nhà trống** thời Trần, đánh nhanh thắng nhanh thời Tây Sơn) ↔ Thất bại do chủ quan mất cảnh giác (An Dương Vương 179 TCN), quá ỷ lại vào thành lũy phòng ngự thụ động (nhà Hồ 1406–1407), hoặc bảo thủ, bạc nhược, cầu hòa (triều Nguyễn 1858–1884).\n- **Mục tiêu trực tiếp (tránh nhầm với Giải phóng dân tộc):** Chiến tranh bảo vệ Tổ quốc nhằm **giữ vững** nền độc lập đang có ↔ Khởi nghĩa/chiến tranh giải phóng dân tộc (khi đã mất nước) nhằm **giành lại** độc lập.",
+  "coreFormulas": [
+    {
+      "label": "Các cuộc kháng chiến bảo vệ Tổ quốc thắng lợi (938 – 1789)",
+      "latex": "\\text{938 (Bạch Đằng)} \\rightarrow \\text{981, 1075–1077 (Chống Tống)} \\rightarrow \\text{1258–1288 (3 lần Mông–Nguyên)} \\rightarrow \\text{1785, 1789 (Tây Sơn: Xiêm, Thanh)}",
+      "note": "Đỉnh cao nghệ thuật quân sự: **tiên phát chế nhân** (Lý Thường Kiệt), **vườn không nhà trống** & Bạch Đằng 1288 (Trần Quốc Tuấn), tiến công thần tốc (Quang Trung)."
+    },
+    {
+      "label": "Các cuộc kháng chiến không thành công",
+      "latex": "\\text{179 TCN (Chống Triệu Đà)} \\rightarrow \\text{1406–1407 (Nhà Hồ chống Minh)} \\rightarrow \\text{1858–1884 (Triều Nguyễn chống Pháp)}",
+      "note": "Bài học xương máu: Mất lòng dân, phòng ngự thụ động hoặc đường lối bảo thủ, cầu hòa dẫn đến mất nước."
+    }
+  ],
+  "hsaStream": {
+    "focus": "Phân biệt chính xác **Chiến tranh bảo vệ Tổ quốc** (đang có độc lập -> giữ nước) với **Chiến tranh giải phóng dân tộc** (đang mất nước -> giành lại nước); nắm bài học nguyên nhân thất bại của nhà Hồ và triều Nguyễn.",
+    "tips": [
+      "Bẫy phân loại HSA: Bạch Đằng (938), chống Tống, Mông–Nguyên, Rạch Gầm–Xoài Mút (1785), Ngọc Hồi–Đống Đa (1789) là **bảo vệ Tổ quốc**; Hai Bà Trưng, Lý Bí, Lam Sơn là **giải phóng dân tộc**.",
+      "Nghệ thuật **tiên phát chế nhân** (1075) của Lý Thường Kiệt nhằm **phá hủy kho tàng, hậu cần** ở Ung Châu, Khâm Châu, Liêm Châu để làm chậm bước tiến của quân Tống — không phải để sáp nhập lãnh thổ Trung Quốc.",
+      "Điểm chung thất bại của **nhà Hồ (1406–1407)** và **triều Nguyễn (1858–1884)**: thiếu sự gắn kết toàn dân và mắc sai lầm trong đường lối chỉ đạo."
+    ],
+    "miniExample": "**Tư liệu chiến lược (Lý Thường Kiệt, 1075):** «Ngồi yên đợi giặc không bằng đem quân đánh trước để chặn thế mạnh của giặc.» (Chủ trương *tiên phát chế nhân*, chủ động tập kích các căn cứ hậu cần của nhà Tống tại Ung Châu, Khâm Châu, Liêm Châu trước khi lui về lập phòng tuyến sông Như Nguyệt năm 1077)."
+  },
+  "practice": [
+    {
+      "id": "ls11-cd08a-q1",
+      "question": "Cuộc kháng chiến chống quân xâm lược Tống (1075–1077) dưới thời nhà Lý gắn liền với tên tuổi của vị danh tướng nào?",
+      "options": [
+        "Trần Quốc Tuấn.",
+        "Lý Thường Kiệt.",
+        "Ngô Quyền.",
+        "Quang Trung."
+      ],
+      "correctIndex": 1,
+      "explanation": "Cuộc kháng chiến chống Tống (1075–1077) thời Lý gắn liền với tài thao lược của **Lý Thường Kiệt** (chủ trương *tiên phát chế nhân* và phòng tuyến sông Như Nguyệt)."
+    },
+    {
+      "id": "ls11-cd08a-q2",
+      "question": "Điểm chung dẫn đến thất bại của nhà Hồ trong kháng chiến chống Minh (1406–1407) và triều Nguyễn trong kháng chiến chống Pháp (1858–1884) là gì?",
+      "options": [
+        "Cả hai triều đại đều không có lực lượng quân đội thường trực và vũ khí phòng thủ.",
+        "Đều thiếu sự gắn kết, huy động sức mạnh toàn dân và mắc sai lầm trong đường lối chỉ đạo.",
+        "Đều bị quân xâm lược tấn công bất ngờ mà không có bất kì sự chuẩn bị nào trước đó.",
+        "Đều chủ trương tấn công sang tận lãnh thổ chính quốc của kẻ thù dẫn đến kiệt sức."
+      ],
+      "correctIndex": 1,
+      "explanation": "Bài học lịch sử từ hai cuộc kháng chiến không thành công là **không dựa vào dân** và **đường lối chỉ đạo sai lầm, bảo thủ**."
+    },
+    {
+      "id": "ls11-cd08a-q3",
+      "question": "Nghệ thuật quân sự \"tiên phát chế nhân\" (đánh trước để chế ngự thế mạnh của giặc) của Lý Thường Kiệt năm 1075 nhằm mục đích trực tiếp gì?",
+      "options": [
+        "Xâm chiếm và sáp nhập vĩnh viễn các tỉnh miền Nam Trung Quốc vào Đại Việt.",
+        "Phá hủy căn cứ hậu cần, làm suy yếu và làm chậm bước tiến công của quân Tống.",
+        "Thể hiện sức mạnh hải quân vượt trội của Đại Việt trên vùng biển Đông Bắc.",
+        "Buộc nhà Tống phải cắt đất nhường cho nhà Lý ngay tại kinh thành Khai Phong."
+      ],
+      "correctIndex": 1,
+      "explanation": "Đánh sang Ung Châu, Khâm Châu, Liêm Châu nhằm **phá hủy kho tàng, hậu cần**, làm suy yếu và làm chậm bước tiến công của quân Tống."
+    }
+  ]
+}

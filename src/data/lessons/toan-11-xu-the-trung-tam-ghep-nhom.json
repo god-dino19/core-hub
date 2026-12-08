@@ -1,0 +1,118 @@
+{
+  "id": "toan-11-xu-the-trung-tam-ghep-nhom",
+  "title": "Các số đặc trưng đo xu thế trung tâm của mẫu số liệu ghép nhóm",
+  "subject": "toan",
+  "grade": "11",
+  "scope": "BOTH",
+  "examScope": "BOTH",
+  "estimatedMinutes": 18,
+  "visualModelId": "math-stats-bayes",
+  "tags": [
+    "Toán 11",
+    "Thống kê",
+    "Mẫu ghép nhóm",
+    "HSA",
+    "TSA"
+  ],
+  "essence3Min": "Khi khảo sát chiều cao của $1.000$ học sinh, người ta gom dữ liệu vào các khoảng (nhóm) kiểu $[150; 155), [155; 160)\\dots$ gọi là **mẫu số liệu ghép nhóm**. Vì không biết chính xác từng giá trị riêng lẻ trong mỗi nhóm, các số đặc trưng tính ra đều là **giá trị xấp xỉ** cho mẫu số liệu gốc.\n\nBốn thước đo xu thế trung tâm đại diện cho 4 góc nhìn khác nhau: **Số trung bình** ($\\bar{x}$) coi mọi phần tử trong nhóm $[a_i; a_{i+1})$ đều bằng điểm giữa $x_i = \\frac{a_i+a_{i+1}}{2}$ rồi chia đều tổng; **Trung vị** ($M_e$ hay $Q_2$) tìm giá trị đứng đúng giữa hàng chia đôi đám đông $50\\% - 50\\%$; **Tứ phân vị** ($Q_1, Q_2, Q_3$) chia hàng số liệu thành $4$ phần đều nhau, mỗi phần $25\\%$; và **Mốt** ($M_o$) dự đoán đỉnh phổ biến nhất trong nhóm đông phần tử nhất, lệch nhẹ về phía nhóm lân cận đông hơn.",
+  "coreFormulas": [
+    {
+      "label": "Số trung bình mẫu ghép nhóm",
+      "latex": "\\bar{x} = \\frac{m_1 x_1 + m_2 x_2 + \\dots + m_k x_k}{n};\\quad x_i = \\frac{a_i + a_{i+1}}{2};\\quad n = \\sum_{i=1}^k m_i",
+      "note": "$x_i$ là giá trị đại diện của nhóm thứ $i$. **Lỗi sai kinh điển:** Chia nhầm cho số nhóm $k$ thay vì tổng tần số $n$."
+    },
+    {
+      "label": "Trung vị (Me = Q2)",
+      "latex": "M_e = a_p + \\frac{\\frac{n}{2} - (m_1 + \\dots + m_{p-1})}{m_p} \\cdot (a_{p+1} - a_p)",
+      "note": "Nhóm $[a_p; a_{p+1})$ là nhóm đầu tiên có tần số tích lũy $\\ge \\frac{n}{2}$ (nếu $p=1$ thì $C=0$). **Lỗi sai kinh điển:** Lấy $C$ là tần số tích lũy của chính nhóm $p$ thay vì tổng tần số các nhóm đứng trước $p$."
+    },
+    {
+      "label": "Tứ phân vị Q1 và Q3",
+      "latex": "Q_1 = a_p + \\frac{\\frac{n}{4} - C}{m_p}(a_{p+1}-a_p);\\quad Q_3 = a_q + \\frac{\\frac{3n}{4} - C'}{m_q}(a_{q+1}-a_q)",
+      "note": "Nhóm chứa $Q_1, Q_3$ là nhóm đầu tiên có tần số tích lũy $\\ge \\frac{n}{4}$ hoặc $\\ge \\frac{3n}{4}$. **Lỗi sai kinh điển:** Chọn sai nhóm khi tần số tích lũy chạm đúng mốc $\\frac{3n}{4}$."
+    },
+    {
+      "label": "Mốt (Mo) & Hiệu chỉnh nhóm rời rạc",
+      "latex": "M_o = a_j + \\frac{m_j - m_{j-1}}{(m_j - m_{j-1}) + (m_j - m_{j+1})} \\cdot (a_{j+1} - a_j)",
+      "note": "Nhóm $j$ có tần số lớn nhất (quy ước $m_0 = 0, m_{k+1}=0$). **Lỗi sai kinh điển:** Quên nhân độ dài nhóm $h = a_{j+1}-a_j$; hoặc bảng cho nhóm số nguyên rời rạc dạng $[11;15], [16;20]$ mà quên hiệu chỉnh đầu trái $-0,5$, đầu phải $+0,5$ thành $[10,5;15,5), [15,5;20,5)$."
+    }
+  ],
+  "hsaStream": {
+    "focus": "Tính nhanh số trung bình, trung vị, tứ phân vị và mốt của bảng tần số ghép nhóm thực tế (đã xuất hiện ở Câu 40 Đề tham khảo HSA 2025).",
+    "tips": [
+      "Để tính nhanh $\\bar{x}$ trên Casio, bật cột tần số (`Frequency: On`) trong `Statistics -> 1-Variable`, nhập giá trị đại diện vào cột `x` và tần số vào cột `Freq`.",
+      "Cảnh báo sống còn: Các số `Q1, Med, Q3` hiển thị trên Casio là tính cho mẫu rời rạc gán tại các điểm giữa, KHÔNG phải công thức nội suy ghép nhóm SGK — tuyệt đối phải bấm theo công thức nội suy!"
+    ],
+    "miniExample": "Lập cột tần số tích lũy $cf_i$ ngay dưới mỗi cột để xác định nhóm chứa $Q_1, M_e, Q_3$ trong 5 giây."
+  },
+  "tsaStream": {
+    "focus": "Bảng dữ liệu khuyết hai tần số $x, y$ kèm $\\bar{x}$ cho trước, bài toán hiệu chỉnh nhóm rời rạc và bẫy khái niệm đa mốt / không có mốt.",
+    "tips": [
+      "Từ $n = \\sum m_i$ và $\\sum m_i x_i = n\\bar{x}$ lập hệ 2 phương trình tìm $x, y$, sau đó mới tính $M_o$ hoặc $M_e$.",
+      "Nếu bảng cho nhóm nguyên rời rạc $[11; 15], [16; 20]$ thì độ dài nhóm sau hiệu chỉnh là $h = 5$ (không phải $15-11=4$)."
+    ],
+    "miniExample": "Mẫu số liệu có tất cả các nhóm cùng tần số thì không có mốt; mẫu có nhiều nhóm đạt tần số lớn nhất có thể có nhiều mốt."
+  },
+  "practice": [
+    {
+      "id": "t11-cd10-q1",
+      "question": "Chiều cao (cm) của $40$ học sinh lớp 11A được cho bởi bảng: $[150; 155): 4$; $[155; 160): 8$; $[160; 165): 14$; $[165; 170): 10$; $[170; 175): 4$. Số trung bình của mẫu số liệu ghép nhóm trên là:",
+      "options": [
+        "162,25 cm",
+        "162,50 cm",
+        "162,75 cm",
+        "163,00 cm"
+      ],
+      "correctIndex": 2,
+      "explanation": "Các giá trị đại diện lần lượt là $152,5; 157,5; 162,5; 167,5; 172,5$: $\\bar{x} = \\frac{4(152,5) + 8(157,5) + 14(162,5) + 10(167,5) + 4(172,5)}{40} = \\frac{6510}{40} = 162,75\\text{ cm}$. Các phương án A, B, D sai do lấy nhầm đầu mút làm giá trị đại diện hoặc cộng nhầm tử số."
+    },
+    {
+      "id": "t11-cd10-q2",
+      "question": "Cho mẫu số liệu ghép nhóm gồm $4$ nhóm $[10; 20), [20; 30), [30; 40), [40; 50)$ có tần số tương ứng là $5; 11; 14; 10$. Mốt $M_o$ của mẫu số liệu trên là:",
+      "options": [
+        "$\\frac{240}{7}$",
+        "$\\frac{230}{7}$",
+        "$\\frac{213}{7}$",
+        "$35$"
+      ],
+      "correctIndex": 0,
+      "explanation": "Nhóm có tần số lớn nhất là $[30; 40)$ với $a_3 = 30, h = 10, m_3 = 14, m_2 = 11, m_4 = 10$: $M_o = 30 + \\frac{14 - 11}{(14 - 11) + (14 - 10)} \\cdot 10 = 30 + \\frac{3}{7}\\cdot 10 = \\frac{240}{7}$. Bẫy hay gặp là quên nhân độ dài nhóm $h = 10$."
+    },
+    {
+      "id": "t11-cd10-q3",
+      "question": "Thời gian tự học trong tuần (giờ) của $40$ học sinh được thống kê: $[0; 4): 5$; $[4; 8): 12$; $[8; 12): 14$; $[12; 16): 9$. Xét các phát biểu sau:\na) Tứ phân vị thứ nhất là $Q_1 = \\frac{17}{3}$.\nb) Trung vị của mẫu số liệu là $M_e = \\frac{62}{7}$.\nc) Tứ phân vị thứ ba là $Q_3 = \\frac{82}{7}$.\nd) Nhóm chứa trung vị và nhóm chứa tứ phân vị thứ ba là hai nhóm khác nhau.\nTổ hợp kết quả nào sau đây chính xác?",
+      "options": [
+        "a) Đúng, b) Đúng, c) Đúng, d) Sai",
+        "a) Đúng, b) Đúng, c) Sai, d) Sai",
+        "a) Sai, b) Đúng, c) Đúng, d) Sai",
+        "a) Đúng, b) Đúng, c) Đúng, d) Đúng"
+      ],
+      "correctIndex": 0,
+      "explanation": "Cột tần số tích lũy lần lượt là $5; 17; 31; 40$. Ý (a) đúng vì $\\frac{n}{4} = 10 \\in (5; 17] \\Rightarrow$ nhóm $[4; 8)$, $Q_1 = 4 + \\frac{10-5}{12}\\cdot 4 = \\frac{17}{3}$. Ý (b) đúng vì $\\frac{n}{2} = 20 \\in (17; 31] \\Rightarrow$ nhóm $[8; 12)$, $M_e = 8 + \\frac{20-17}{14}\\cdot 4 = \\frac{62}{7}$. Ý (c) đúng vì $\\frac{3n}{4} = 30 \\in (17; 31] \\Rightarrow$ nhóm $[8; 12)$, $Q_3 = 8 + \\frac{30-17}{14}\\cdot 4 = \\frac{82}{7}$. Ý (d) sai vì cả $M_e$ và $Q_3$ cùng rơi vào nhóm $[8; 12)$."
+    },
+    {
+      "id": "t11-cd10-q4",
+      "question": "Số cuốn sách đọc trong năm của $40$ học sinh được ghi theo các nhóm số nguyên: $[11; 15]: 6$; $[16; 20]: 10$; $[21; 25]: 16$; $[26; 30]: 8$. Sau khi hiệu chỉnh về các nhóm liên tiếp, trung vị của mẫu số liệu ghép nhóm bằng:",
+      "options": [
+        "21,75",
+        "22,00",
+        "22,25",
+        "21,50"
+      ],
+      "correctIndex": 0,
+      "explanation": "Hiệu chỉnh đầu trái giảm $0,5$ và đầu phải tăng $0,5$ thu được $[10,5; 15,5): 6$; $[15,5; 20,5): 10$; $[20,5; 25,5): 16$; $[25,5; 30,5): 8$ với độ dài mỗi nhóm $h = 5$. Tần số tích lũy là $6; 16; 32; 40$. Do $\\frac{n}{2} = 20$ thuộc nhóm $[20,5; 25,5)$: $M_e = 20,5 + \\frac{20 - 16}{16} \\cdot 5 = 21,75$. Phương án B ($22,00$) sai do không hiệu chỉnh; C ($22,25$) sai do lấy đầu mút $21$; D ($21,50$) sai do lấy $h = 4$."
+    },
+    {
+      "id": "t11-cd10-q5",
+      "question": "Một mẫu số liệu ghép nhóm cỡ $n = 50$ có bảng tần số: $[0; 10): 6$; $[10; 20): x$; $[20; 30): 18$; $[30; 40): y$; $[40; 50): 6$. Biết số trung bình của mẫu số liệu ghép nhóm là $\\bar{x} = 24,2$. Mốt $M_o$ của mẫu số liệu này bằng:",
+      "options": [
+        "$\\frac{95}{4}$",
+        "$\\frac{93}{4}$",
+        "$\\frac{45}{2}$",
+        "$\\frac{49}{2}$"
+      ],
+      "correctIndex": 0,
+      "explanation": "Từ tổng tần số $6 + x + 18 + y + 6 = 50 \\Rightarrow x + y = 20$. Từ $\\bar{x} = 24,2$, tổng $\\sum m_i x_i = 50 \\cdot 24,2 = 1210$, nên $6(5) + 15x + 18(25) + 35y + 6(45) = 1210 \\Leftrightarrow 15x + 35y = 460 \\Leftrightarrow 3x + 7y = 92$. Giải hệ thu được $x = 12, y = 8$. Nhóm có tần số lớn nhất là $[20; 30)$ ($m_3 = 18, m_2 = 12, m_4 = 8$), do đó $M_o = 20 + \\frac{18 - 12}{(18 - 12) + (18 - 8)} \\cdot 10 = 20 + \\frac{6}{16}\\cdot 10 = \\frac{95}{4}$."
+    }
+  ]
+}

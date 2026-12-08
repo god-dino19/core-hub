@@ -1,0 +1,79 @@
+{
+  "id": "hoa-hoc-12-pin-dien-galvani",
+  "title": "Pin điện Galvani và Thế điện cực chuẩn",
+  "subject": "hoa_hoc",
+  "grade": "12",
+  "scope": "BOTH",
+  "examScope": "BOTH",
+  "estimatedMinutes": 15,
+  "visualModelId": "chem-electrochem-lab",
+  "tags": [
+    "Hóa học 12",
+    "HSA",
+    "TSA",
+    "IUPAC",
+    "Pin Galvani",
+    "Thế điện cực"
+  ],
+  "essence3Min": "Mọi phản ứng oxi hóa – khử đều là quá trình chuyển dịch electron. **Thế điện cực chuẩn ($E^\\circ$)** đo khả năng nhận electron của dạng oxi hóa so với điện cực hydrogen chuẩn ($E^\\circ_{2\\text{H}^+/\\text{H}_2} = 0,000\\text{ V}$): giá trị $E^\\circ$ càng nhỏ (càng âm) thì dạng khử (kim loại) nhường electron càng mạnh còn dạng oxi hóa nhận electron càng yếu; ngược lại $E^\\circ$ càng lớn (càng dương) thì dạng oxi hóa hút electron càng mạnh.\n\nKhi ghép hai cặp oxi hóa – khử, phản ứng tự diễn biến tuân theo **quy tắc alpha ($\\alpha$)**: chất khử của cặp có $E^\\circ$ nhỏ hơn tác dụng với chất oxi hóa của cặp có $E^\\circ$ lớn hơn để tạo dạng oxi hóa và dạng khử tương ứng. Nếu tách riêng hai quá trình nhường và nhận electron vào hai điện cực nối qua dây dẫn và cầu muối, ta thu được dòng điện một chiều — đó là **Pin Galvani** (chuyển hóa hóa năng thành điện năng).\n\nQuy tắc vàng bất biến: **Anode luôn xảy ra Oxi hóa — Cathode luôn xảy ra Khử**. Ở Pin Galvani $\\text{Zn}-\\text{Cu}$, **thanh $\\text{Zn}$ (cực âm, anode) bị ăn mòn dần**, **thanh $\\text{Cu}$ (cực dương, cathode) có lớp đồng màu đỏ bám thêm làm tăng khối lượng**, kim vôn kế lệch về phía cực dương và dung dịch $\\text{CuSO}_4$ màu xanh lam nhạt dần.",
+  "coreFormulas": [
+    {
+      "label": "Phản ứng tổng quát trong Pin Galvani Zn–Cu",
+      "latex": "\\text{Zn}(s) + \\text{Cu}^{2+}(aq) \\xrightarrow{} \\text{Zn}^{2+}(aq) + \\text{Cu}(s)",
+      "note": "Tại anode ($-$): $\\text{Zn} \\rightarrow \\text{Zn}^{2+} + 2\\text{e}$ (oxi hóa). Tại cathode ($+$): $\\text{Cu}^{2+} + 2\\text{e} \\rightarrow \\text{Cu}$ (khử). Dòng electron mạch ngoài chạy từ Anode ($\\text{Zn}$) sang Cathode ($\\text{Cu}$)."
+    },
+    {
+      "label": "Sức điện động chuẩn của Pin Galvani",
+      "latex": "E^\\circ_{\\text{pin}} = E^\\circ_{\\text{cathode}} - E^\\circ_{\\text{anode}}",
+      "note": "Ví dụ pin $\\text{Zn}-\\text{Cu}$: $E^\\circ_{\\text{pin}} = +0,340 - (-0,762) = 1,102\\text{ V}$. Bẫy sai: luôn lấy thế điện cực chuẩn lớn hơn (cathode) trừ thế nhỏ hơn (anode), không nhân hệ số cân bằng vào $E^\\circ$."
+    },
+    {
+      "label": "Vai trò cầu muối (KCl / KNO3 bão hòa)",
+      "latex": "\\text{Anion } (\\text{Cl}^-,\\ \\text{NO}_3^-) \\xrightarrow{} \\text{Anode}; \\quad \\text{Cation } (\\text{K}^+) \\xrightarrow{} \\text{Cathode}",
+      "note": "Cầu muối giúp khép kín mạch điện và trung hòa điện tích hai dung dịch bán pin khi pin hoạt động."
+    }
+  ],
+  "hsaStream": {
+    "focus": "Trọng tâm HSA: Đọc bảng giá trị thế điện cực chuẩn $E^\\circ$ để dự đoán chiều phản ứng theo quy tắc alpha, xác định cặp oxi hóa – khử đóng vai trò anode/cathode và tính nhanh sức điện động chuẩn $E^\\circ_{\\text{pin}}$.",
+    "tips": [
+      "Sắp xếp các cặp oxi hóa – khử theo chiều tăng dần $E^\\circ$ từ trái sang phải, áp dụng quy tắc alpha: chất khử mạnh hơn (bên trái, phía dưới) khử được chất oxi hóa mạnh hơn (bên phải, phía trên).",
+      "Sức điện động chuẩn $E^\\circ_{\\text{pin}} > 0$ chứng tỏ phản ứng giữa hai cặp tự diễn biến; tuyệt đối không nhân hệ số phương trình vào giá trị $E^\\circ$."
+    ],
+    "miniExample": "Cho $E^\\circ_{\\text{Fe}^{2+}/\\text{Fe}} = -0,440\\text{ V}$ và $E^\\circ_{\\text{Cu}^{2+}/\\text{Cu}} = +0,340\\text{ V}$. Pin $\\text{Fe}-\\text{Cu}$ có anode là $\\text{Fe}$, cathode là $\\text{Cu}$ và $E^\\circ_{\\text{pin}} = 0,340 - (-0,440) = 0,780\\text{ V}$."
+  },
+  "tsaStream": {
+    "focus": "Trọng tâm TSA: Thao tác lắp pin Galvani thực tế (pin quả chanh SGK Kết nối tri thức Bài 15), xử lý bề mặt điện cực, tránh đoản mạch và đọc đúng chiều vôn kế.",
+    "tips": [
+      "Phải đánh sạch lớp oxide bề mặt thanh $\\text{Zn}$ và thanh $\\text{Cu}$ bằng giấy nhám trước khi cắm vào quả chanh hoặc dung dịch điện li.",
+      "Tuyệt đối không để hai thanh kim loại chạm vào nhau bên trong quả chanh vì sẽ gây đoản mạch khiến số chỉ vôn kế về $0$.",
+      "Nối cực âm ($-$) vôn kế với thanh $\\text{Zn}$ (anode) và cực dương ($+$) với thanh $\\text{Cu}$ (cathode) để kim vôn kế đo đúng chiều dương."
+    ],
+    "miniExample": "Khi lắp pin quả chanh $\\text{Zn}-\\text{Cu}$, nếu thấy số chỉ vôn kế bằng $0\\text{ V}$, nguyên nhân thường gặp nhất là hai thanh kim loại chạm vào nhau bên trong quả chanh gây đoản mạch hoặc kẹp nối bị lỏng/lớp oxide chưa được đánh sạch."
+  },
+  "practice": [
+    {
+      "id": "hh12-c17a-q1",
+      "question": "Cho thế điện cực chuẩn: $E^\\circ_{\\text{Fe}^{2+}/\\text{Fe}} = -0,440\\text{ V}$; $E^\\circ_{\\text{Cu}^{2+}/\\text{Cu}} = +0,340\\text{ V}$; $E^\\circ_{\\text{Fe}^{3+}/\\text{Fe}^{2+}} = +0,771\\text{ V}$; $E^\\circ_{\\text{Ag}^+/\\text{Ag}} = +0,799\\text{ V}$. Ở điều kiện chuẩn, phản ứng nào sau đây không tự xảy ra?",
+      "options": [
+        "$\\text{Fe} + \\text{Cu}^{2+} \\rightarrow \\text{Fe}^{2+} + \\text{Cu}$",
+        "$\\text{Cu} + 2\\text{Fe}^{3+} \\rightarrow \\text{Cu}^{2+} + 2\\text{Fe}^{2+}$",
+        "$\\text{Fe}^{2+} + \\text{Ag}^+ \\rightarrow \\text{Fe}^{3+} + \\text{Ag}$",
+        "$\\text{Cu} + \\text{Fe}^{2+} \\rightarrow \\text{Cu}^{2+} + \\text{Fe}$"
+      ],
+      "correctIndex": 3,
+      "explanation": "Theo quy tắc alpha, chất khử ở cặp có $E^\\circ$ nhỏ hơn khử được chất oxi hóa ở cặp có $E^\\circ$ lớn hơn. Vì $E^\\circ_{\\text{Cu}^{2+}/\\text{Cu}} = +0,340\\text{ V} > E^\\circ_{\\text{Fe}^{2+}/\\text{Fe}} = -0,440\\text{ V}$ nên $\\text{Cu}$ không thể khử $\\text{Fe}^{2+}$. Chốt đáp án D."
+    },
+    {
+      "id": "hh12-c17a-q2",
+      "question": "Lắp pin Galvani $\\text{Fe}-\\text{Ag}$ ở điều kiện chuẩn từ hai cặp $\\text{Fe}^{2+}/\\text{Fe}$ ($E^\\circ = -0,440\\text{ V}$) và $\\text{Ag}^+/\\text{Ag}$ ($E^\\circ = +0,799\\text{ V}$). Xét 4 nhận định sau:\n(a) Thanh sắt đóng vai trò là anode (cực âm), thanh bạc đóng vai trò là cathode (cực dương).\n(b) Ở mạch ngoài, dòng electron di chuyển từ thanh bạc sang thanh sắt.\n(c) Sức điện động chuẩn của pin $\\text{Fe}-\\text{Ag}$ bằng $1,239\\text{ V}$.\n(d) Trong quá trình pin hoạt động, khối lượng thanh sắt giảm dần còn khối lượng thanh bạc tăng dần.\nCác nhận định đúng là:",
+      "options": [
+        "(a), (c), (d)",
+        "(a), (b), (c)",
+        "(b), (c), (d)",
+        "(a), (b), (c), (d)"
+      ],
+      "correctIndex": 0,
+      "explanation": "(a) Đúng: Vì $E^\\circ_{\\text{Fe}^{2+}/\\text{Fe}} < E^\\circ_{\\text{Ag}^+/\\text{Ag}}$ nên $\\text{Fe}$ làm anode ($-$) và $\\text{Ag}$ làm cathode ($+$).\n(b) Sai: Dòng electron di chuyển ở mạch ngoài từ anode (thanh sắt) sang cathode (thanh bạc).\n(c) Đúng: $E^\\circ_{\\text{pin}} = +0,799 - (-0,440) = 1,239\\text{ V}$.\n(d) Đúng: Tại anode xảy ra $\\text{Fe} \\rightarrow \\text{Fe}^{2+} + 2\\text{e}$ (tan dần), tại cathode xảy ra $\\text{Ag}^+ + \\text{e} \\rightarrow \\text{Ag}$ (bám thêm).\nVậy có 3 nhận định đúng là (a), (c), (d)."
+    }
+  ]
+}

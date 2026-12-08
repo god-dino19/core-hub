@@ -1,0 +1,87 @@
+{
+  "id": "vat-li-11-mach-dien-va-dinh-luat-ohm",
+  "title": "Mạch điện không đổi, Định luật Ohm & Công suất nguồn",
+  "subject": "vat_li",
+  "grade": "11",
+  "scope": "BOTH",
+  "examScope": "BOTH",
+  "visualModelId": "phys-circuit-lever-lab",
+  "estimatedMinutes": 20,
+  "tags": ["Vật lí 11", "Mạch điện", "Định luật Ohm", "Công suất cực đại"],
+  "essence3Min": "Hãy hình dung mạch điện kín như một vòng ống nước tuần hoàn. Nguồn điện (pin, ắc quy) đóng vai trò **\"máy bơm\"** đưa hạt mang điện lên điện thế cao; khả năng bơm tối đa khi mạch hở là **suất điện động $\\mathcal{E}$**. Tuy nhiên, hóa chất bên trong pin cũng cản trở dòng điện bằng **điện trở trong $r$**, nên ngay khi có dòng $I$ chạy ra ngoài, một phần áp $Ir$ sụt ngay trong nguồn khiến hiệu điện thế mạch ngoài $U = \\mathcal{E} - Ir$ nhỏ hơn $\\mathcal{E}$.\n\nMột điểm thú vị: đèn sáng tức thì khi bấm công tắc vì điện trường lan truyền với tốc độ cỡ ánh sáng, nhưng bản thân từng electron tự do trong dây đồng lại trôi có hướng rất chậm (chỉ cỡ $0{,}1\\text{ mm/s}$, theo $I = Snve$) — giống nước ở đầu vòi chảy ra ngay dù giọt nước trong bể mới nhích đi chút xíu.",
+  "coreFormulas": [
+    {
+      "label": "Cường độ dòng điện & Điện trở",
+      "latex": "I = \\frac{\\Delta q}{\\Delta t} = Snve, \\quad R = \\frac{U}{I} = \\rho\\frac{l}{S}",
+      "note": "$1\\text{ A}\\cdot\\text{h} = 3600\\text{ C}$. Nối tiếp: $R_b = R_1 + R_2$; Song song: $\\frac{1}{R_b} = \\frac{1}{R_1} + \\frac{1}{R_2}$."
+    },
+    {
+      "label": "Định luật Ohm toàn mạch",
+      "latex": "I = \\frac{\\mathcal{E}}{R_N + r}, \\quad U_N = I R_N = \\mathcal{E} - I r",
+      "note": "Đoản mạch ($R_N = 0$): $I_{\\max} = \\frac{\\mathcal{E}}{r}$ rất lớn dễ gây cháy nổ."
+    },
+    {
+      "label": "Công suất, Joule-Lenz & Hiệu suất nguồn",
+      "latex": "\\mathcal{P}_N = UI = R_N I^2, \\quad \\mathcal{P}_{\\max} = \\frac{\\mathcal{E}^2}{4r} \\text{ khi } R_N = r, \\quad H = \\frac{U_N}{\\mathcal{E}} = \\frac{R_N}{R_N + r}",
+      "note": "Khi $\\mathcal{P}_N$ đạt cực đại ($R_N = r$) thì hiệu suất nguồn đúng bằng $50\\%$."
+    }
+  ],
+  "hsaStream": {
+    "focus": "Trọng tâm HSA Q02: Bài toán mạch kín tính $I, U_N, \\mathcal{P}, H$, tìm $R$ để công suất mạch ngoài cực đại ($R = r$), và phân biệt nhiệt điện trở NTC với quang điện trở LDR.",
+    "tips": [
+      "Nhiệt điện trở **NTC**: nhiệt độ tăng $\\Rightarrow$ điện trở giảm mạnh (ngược với dây tóc kim loại nóng lên thì $R$ tăng).",
+      "Quang điện trở **LDR**: ánh sáng chiếu vào càng mạnh $\\Rightarrow$ điện trở càng giảm."
+    ],
+    "miniExample": "Nguồn $\\mathcal{E} = 12\\text{ V}, r = 2\\ \\Omega$ cấp cho biến trở $R$. Công suất trên $R$ cực đại khi $R = r = 2\\ \\Omega$, giá trị $\\mathcal{P}_{\\max} = \\frac{12^2}{4\\cdot 2} = 18\\text{ W}$."
+  },
+  "tsaStream": {
+    "focus": "Trọng tâm TSA: Đường đặc trưng Vôn–Ampe ($I-U$), bài thực hành đo $\\mathcal{E}$ và $r$ của pin điện hóa (Bài 26 KNTT), và ý nghĩa dung lượng pin ($\\text{A}\\cdot\\text{h}$).",
+    "tips": [
+      "Trên đồ thị $U(I) = \\mathcal{E} - I(r + R_0)$, giao điểm trục tung ($I=0$) là $\\mathcal{E}$ và độ lớn hệ số góc $|\\frac{\\Delta U}{\\Delta I}|$ là $r + R_0$.",
+      "Sử dụng **Phòng Lab Mạch điện thực hành** bên trên để kéo biến trở $R$ và quan sát kim Ampe kế, Vôn kế cùng đỉnh $\\mathcal{P}_{\\max}$."
+    ],
+    "miniExample": "Đồ thị $U(I)$ qua $(0; 1{,}50\\text{ V})$ và $(0{,}50\\text{ A}; 1{,}20\\text{ V})$ cho ngay $\\mathcal{E} = 1{,}50\\text{ V}$ và $r = \\frac{1{,}50 - 1{,}20}{0{,}50} = 0{,}60\\ \\Omega$."
+  },
+  "practice": [
+    {
+      "id": "vl11-c11-q1",
+      "question": "[M1] Trong $20\\text{ s}$, có điện lượng $\\Delta q = 5\\text{ C}$ chuyển qua tiết diện dây dẫn. Cường độ dòng điện là:",
+      "options": ["$0{,}25\\text{ A}$", "$4\\text{ A}$", "$25\\text{ A}$", "$100\\text{ A}$"],
+      "correctIndex": 0,
+      "explanation": "$I = \\frac{5}{20} = 0{,}25\\text{ A}$."
+    },
+    {
+      "id": "vl11-c11-q2",
+      "question": "[M1] Nguồn điện $\\mathcal{E} = 12\\text{ V}$, $r = 1\\ \\Omega$ nối kín với điện trở ngoài $R = 5\\ \\Omega$. Hiệu điện thế hai cực nguồn là:",
+      "options": ["$2\\text{ V}$", "$10\\text{ V}$", "$11\\text{ V}$", "$12\\text{ V}$"],
+      "correctIndex": 1,
+      "explanation": "$I = \\frac{12}{5 + 1} = 2\\text{ A} \\Rightarrow U = IR = 10\\text{ V}$."
+    },
+    {
+      "id": "vl11-c11-q3",
+      "question": "[M2] Dây đồng tiết diện $S = 1\\text{ mm}^2$, mật độ electron tự do $n = 8{,}5\\cdot 10^{28}\\text{ m}^{-3}$ có dòng $I = 1{,}36\\text{ A}$ ($|e| = 1{,}6\\cdot 10^{-19}\\text{ C}$). Tốc độ trôi của electron là:",
+      "options": ["$10^{-3}\\text{ m/s}$", "$10^{-4}\\text{ m/s}$", "$10^{-5}\\text{ m/s}$", "$10^4\\text{ m/s}$"],
+      "correctIndex": 1,
+      "explanation": "$v = \\frac{1{,}36}{10^{-6}\\cdot 8{,}5\\cdot 10^{28}\\cdot 1{,}6\\cdot 10^{-19}} = 10^{-4}\\text{ m/s}$."
+    },
+    {
+      "id": "vl11-c11-q4",
+      "question": "[M2 – Thực hành KNTT] Đồ thị $U(I)$ của pin điện hóa ($R_0 = 0$) qua $(0\\text{ A}; 1{,}50\\text{ V})$ và $(0{,}50\\text{ A}; 1{,}20\\text{ V})$. Phát biểu nào sau đây **SAI**?",
+      "options": [
+        "Suất điện động của pin bằng $1{,}50\\text{ V}$.",
+        "Điện trở trong của pin bằng $0{,}60\\ \\Omega$.",
+        "Khi đoản mạch ($R = 0$), dòng qua pin đạt $2{,}5\\text{ A}$.",
+        "Khi pin dùng lâu ngày (pin cũ), điện trở trong $r$ sẽ giảm dần về $0\\ \\Omega$."
+      ],
+      "correctIndex": 3,
+      "explanation": "Khi pin cũ, phản ứng điện hóa suy giảm làm điện trở trong $r$ **tăng lên**, không giảm về $0$."
+    },
+    {
+      "id": "vl11-c11-q5",
+      "question": "[M3] Nguồn điện $\\mathcal{E} = 12\\text{ V}$, $r = 2\\ \\Omega$ mắc với biến trở $R$. Công suất tiêu thụ cực đại trên biến trở bằng:",
+      "options": ["$12\\text{ W}$", "$18\\text{ W}$", "$24\\text{ W}$", "$36\\text{ W}$"],
+      "correctIndex": 1,
+      "explanation": "Khi $R = r = 2\\ \\Omega$, $\\mathcal{P}_{\\max} = \\frac{12^2}{4\\cdot 2} = 18\\text{ W}$."
+    }
+  ]
+}

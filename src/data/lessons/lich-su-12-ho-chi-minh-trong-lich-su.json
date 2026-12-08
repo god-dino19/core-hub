@@ -1,0 +1,130 @@
+{
+  "id": "lich-su-12-ho-chi-minh-trong-lich-su",
+  "title": "Hồ Chí Minh trong lịch sử Việt Nam",
+  "subject": "lich_su",
+  "grade": "12",
+  "scope": "HSA_ONLY",
+  "examScope": "HSA_ONLY",
+  "estimatedMinutes": 15,
+  "tags": [
+    "Lịch sử 12",
+    "HSA Q02",
+    "Hồ Chí Minh",
+    "Anh hùng giải phóng dân tộc",
+    "Nhà văn hóa kiệt xuất",
+    "UNESCO 24C/18.65"
+  ],
+  "essence3Min": "### Bản chất sự kiện\nChủ tịch Hồ Chí Minh (1890–1969) là hiện thân của sự kết hợp giữa **tinh hoa văn hóa dân tộc** và **trí tuệ thời đại**. Người không chỉ là **Anh hùng giải phóng dân tộc** (tìm ra con đường cứu nước đúng đắn, sáng lập Đảng, lập nên nước Việt Nam Dân chủ Cộng hòa, lãnh đạo hai cuộc kháng chiến) mà còn được thế giới tôn vinh là **Nhà văn hóa kiệt xuất** qua Nghị quyết 24C/18.65 của UNESCO (1987).\n\n### Bảng so sánh chống bẫy nhiễu HSA: Anh hùng giải phóng dân tộc vs Danh nhân văn hóa thế giới\n- **Cơ sở lịch sử / Văn kiện:** Thực tiễn lãnh đạo cách mạng Việt Nam thắng lợi (1930, 1945, 1954, chống Mỹ) ↔ **Nghị quyết 24C/18.65** của UNESCO (Khóa 24, năm 1987) nhân kỷ niệm 100 năm Ngày sinh Hồ Chí Minh (1990).\n- **Đóng góp cốt lõi:** Tìm ra con đường cách mạng vô sản; sáng lập Đảng Cộng sản Việt Nam và nước Việt Nam Dân chủ Cộng hòa; lãnh đạo giải phóng dân tộc ↔ Kết tinh truyền thống văn hóa Việt Nam với tinh hoa văn hóa nhân loại; đề cao tư tưởng **hòa bình, nhân văn, chống áp bức** trên các lĩnh vực văn hóa, giáo dục, nghệ thuật, báo chí.\n- **Sức lan tỏa quốc tế:** Cổ vũ mạnh mẽ phong trào giải phóng dân tộc ở các nước thuộc địa Á – Phi – Mỹ La-tinh ↔ Thúc đẩy sự hiểu biết lẫn nhau giữa các dân tộc, đóng góp vào lý tưởng hòa bình và tiến bộ của UNESCO.",
+  "coreFormulas": [
+    {
+      "label": "Hành trình tìm đường cứu nước & lập Đảng (1911–1930)",
+      "latex": "\\text{5/6/1911 (Bến Nhà Rồng)} \\rightarrow \\text{7/1920 (Luận cương Lê-nin)} \\rightarrow \\text{12/1920 (Đại hội Tua)} \\rightarrow \\text{3/2/1930 (ĐCSVN)}",
+      "note": "Tìm ra con đường **cách mạng vô sản**, chuyển từ người yêu nước thành **chiến sĩ cộng sản** và chấm dứt khủng hoảng đường lối."
+    },
+    {
+      "label": "Lãnh đạo giành độc lập & kháng chiến (1941–1969)",
+      "latex": "\\text{5/1941 (Việt Minh)} \\rightarrow \\text{2/9/1945 (Tuyên ngôn Độc lập)} \\rightarrow \\text{1945–1969 (Kháng chiến & Di chúc)}",
+      "note": "Lập nên nước Việt Nam Dân chủ Cộng hòa, lãnh đạo thắng lợi các cuộc kháng chiến bảo vệ độc lập dân tộc."
+    },
+    {
+      "label": "Tôn vinh tầm vóc quốc tế (UNESCO 1987)",
+      "latex": "\\text{Nghị quyết 24C/18.65 (1987)} \\rightarrow \\text{100 năm Ngày sinh (1990)} \\rightarrow \\text{Anh hùng GPDT & Nhà văn hóa kiệt xuất}",
+      "note": "Khẳng định giá trị tư tưởng **hòa bình, nhân văn** và đóng góp to lớn của Chủ tịch Hồ Chí Minh đối với nhân loại."
+    }
+  ],
+  "hsaStream": {
+    "focus": "Nắm chắc các mốc bước ngoặt 1911, 7/1920, 12/1920, 3/2/1930, 1941–1945; phân biệt rõ năm thông qua Nghị quyết 24C/18.65 của UNESCO (1987) với năm kỷ niệm 100 năm Ngày sinh (1990) và nội dung tư tưởng đại đoàn kết trong Lời kêu gọi Toàn quốc kháng chiến.",
+    "tips": [
+      "Bẫy 1 (Năm ban hành vs Năm kỷ niệm của Nghị quyết UNESCO): UNESCO thông qua Nghị quyết 24C/18.65 vào năm 1987 (Khóa họp lần thứ 24), nhằm kỷ niệm 100 năm Ngày sinh Chủ tịch Hồ Chí Minh vào năm 1990. Đề thi rất hay đánh tráo hai mốc năm 1987 và 1990.",
+      "Bẫy 2 (Nguyên văn danh hiệu trong Nghị quyết 24C/18.65): Danh hiệu chính thức trong văn kiện UNESCO là \"Anh hùng giải phóng dân tộc và Nhà văn hóa kiệt xuất của Việt Nam\" (trong SGK thường diễn đạt gắn với nội dung Danh nhân văn hóa thế giới)."
+    ],
+    "miniExample": "**Sử liệu gốc (Lời kêu gọi Toàn quốc kháng chiến, Chủ tịch Hồ Chí Minh, ngày 19/12/1946):** «Chúng ta muốn hòa bình, chúng ta phải nhân nhượng. Nhưng chúng ta càng nhân nhượng, thực dân Pháp càng lấn tới, vì chúng quyết tâm cướp nước ta lần nữa! Không! Chúng ta thà hy sinh tất cả, chứ nhất định không chịu mất nước, nhất định không chịu làm nô lệ.»"
+  },
+  "practice": [
+    {
+      "id": "ls12-cd19-q1",
+      "question": "[Câu hỏi chùm tư liệu] Dựa vào đoạn trích Lời kêu gọi Toàn quốc kháng chiến của Chủ tịch Hồ Chí Minh ngày 19/12/1946: Theo đoạn tư liệu, lý do nào buộc nhân dân Việt Nam không thể tiếp tục nhân nhượng thực dân Pháp vào tháng 12/1946?",
+      "options": [
+        "Vì thực dân Pháp đã rút hết quân khỏi miền Bắc Việt Nam.",
+        "Vì thực dân Pháp càng lấn tới, quyết tâm cướp nước ta lần nữa.",
+        "Vì quân đội Đồng minh yêu cầu Việt Nam phải phát động chiến tranh.",
+        "Vì Việt Nam đã nhận được viện trợ vũ khí hiện đại từ Liên Xô."
+      ],
+      "correctIndex": 1,
+      "explanation": "Đoạn trích nêu rõ: \"Nhưng chúng ta càng nhân nhượng, thực dân Pháp càng lấn tới, vì chúng quyết tâm cướp nước ta lần nữa!\"."
+    },
+    {
+      "id": "ls12-cd19-q2",
+      "question": "[Câu hỏi chùm tư liệu] Dựa vào Lời kêu gọi Toàn quốc kháng chiến (19/12/1946): Câu văn \"Bất kì đàn ông, đàn bà, bất kì người già, người trẻ, không chia tôn giáo, đảng phái, dân tộc. Hễ là người Việt Nam thì phải đứng lên đánh thực dân Pháp để cứu Tổ quốc\" thể hiện tư tưởng cốt lõi nào của Hồ Chí Minh?",
+      "options": [
+        "Tư tưởng đại đoàn kết toàn dân tộc trong kháng chiến toàn dân.",
+        "Tư tưởng chỉ dựa vào lực lượng quân đội chính quy để tác chiến.",
+        "Tư tưởng đấu tranh giai cấp triệt để trong nội bộ dân tộc.",
+        "Tư tưởng dựa vào sự viện trợ của quốc tế là nhân tố quyết định."
+      ],
+      "correctIndex": 0,
+      "explanation": "Lời kêu gọi huy động mọi tầng lớp nhân dân không phân biệt tuổi tác, giới tính, tôn giáo, đảng phái, thể hiện rõ tư tưởng đại đoàn kết toàn dân tộc và đường lối kháng chiến toàn dân."
+    },
+    {
+      "id": "ls12-cd19-q3",
+      "question": "[Câu hỏi chùm tư liệu] Giá trị lịch sử và thời đại sâu sắc nhất của Lời kêu gọi Toàn quốc kháng chiến (19/12/1946) đối với sự nghiệp bảo vệ Tổ quốc Việt Nam là gì?",
+      "options": [
+        "Khẳng định Việt Nam luôn ưu tiên sử dụng giải pháp quân sự trước mọi bất đồng.",
+        "Kết tinh ý chí độc lập, tự chủ và khát vọng hòa bình chân chính nhưng kiên quyết không khuất phục trước xâm lược.",
+        "Đánh dấu thời điểm Việt Nam chính thức gia nhập phe xã hội chủ nghĩa.",
+        "Chứng minh sự thất bại hoàn toàn của các biện pháp ngoại giao trong năm 1946."
+      ],
+      "correctIndex": 1,
+      "explanation": "Mở đầu bằng \"Chúng ta muốn hòa bình\" rồi mới khẳng định \"thà hy sinh tất cả, chứ nhất định không chịu mất nước\" đã thể hiện thiện chí hòa bình đi đôi với ý chí quyết tâm bảo vệ độc lập dân tộc."
+    },
+    {
+      "id": "ls12-cd19-q4",
+      "question": "Sự kiện nào năm 1920 đã đánh dấu bước ngoặt quyết định trong cuộc đời hoạt động của Nguyễn Ái Quốc: từ người yêu nước trở thành chiến sĩ cộng sản?",
+      "options": [
+        "Gửi Bản yêu sách của nhân dân An Nam tới Hội nghị Véc-xai.",
+        "Bỏ phiếu tán thành gia nhập Quốc tế Cộng sản và tham gia sáng lập Đảng Cộng sản Pháp.",
+        "Chủ trì Hội nghị hợp nhất các tổ chức cộng sản tại Hương Cảng.",
+        "Trở về nước trực tiếp lãnh đạo phong trào giải phóng dân tộc tại Cao Bằng."
+      ],
+      "correctIndex": 1,
+      "explanation": "Tại Đại hội Tua (12/1920), Nguyễn Ái Quốc bỏ phiếu tán thành gia nhập Quốc tế Cộng sản và tham gia sáng lập Đảng Cộng sản Pháp, chuyển từ người yêu nước thành chiến sĩ cộng sản. Chốt từ khóa: 1920 + trở thành chiến sĩ cộng sản -> Đại hội Tua (Pháp)."
+    },
+    {
+      "id": "ls12-cd19-q5",
+      "question": "Công lao to lớn đầu tiên của Nguyễn Ái Quốc đối với lịch sử dân tộc Việt Nam trong giai đoạn 1911–1930 là gì?",
+      "options": [
+        "Lãnh đạo nhân dân tiến hành Tổng khởi nghĩa tháng Tám thành công.",
+        "Tìm ra con đường cứu nước đúng đắn – con đường cách mạng vô sản.",
+        "Ký kết Hiệp định Sơ bộ bảo vệ chính quyền cách mạng non trẻ.",
+        "Hoàn thành cuộc cách mạng dân tộc dân chủ nhân dân trên cả nước."
+      ],
+      "correctIndex": 1,
+      "explanation": "Tháng 7/1920, khi đọc Sơ thảo luận cương của Lê-nin, Nguyễn Ái Quốc đã tìm ra con đường cứu nước đúng đắn cho dân tộc Việt Nam – con đường cách mạng vô sản. Chốt từ khóa: công lao đầu tiên + 1911–1930 -> tìm ra con đường cứu nước đúng đắn."
+    },
+    {
+      "id": "ls12-cd19-q6",
+      "question": "Nghị quyết 24C/18.65 của UNESCO (1987) tôn vinh Chủ tịch Hồ Chí Minh dựa trên sự đóng góp nổi bật nào của Người đối với nhân loại?",
+      "options": [
+        "Những đóng góp quan trọng về văn hóa, giáo dục, nghệ thuật và khát vọng hòa bình, hữu nghị giữa các dân tộc.",
+        "Việc Người trực tiếp giữ chức vụ lãnh đạo cao nhất trong tổ chức Liên Hợp Quốc.",
+        "Việc Người sáng lập ra tổ chức Hiệp hội các quốc gia Đông Nam Á (ASEAN).",
+        "Những phát minh khoa học – kĩ thuật mang tính đột phá trong cuộc Cách mạng công nghiệp lần thứ ba."
+      ],
+      "correctIndex": 0,
+      "explanation": "UNESCO tôn vinh Chủ tịch Hồ Chí Minh là Anh hùng giải phóng dân tộc và Nhà văn hóa kiệt xuất vì những đóng góp quan trọng về văn hóa, giáo dục, nghệ thuật và khát vọng hòa bình, hữu nghị giữa các dân tộc. Chốt từ khóa: Nghị quyết 24C/18.65 UNESCO -> văn hóa, giáo dục, nghệ thuật + hòa bình, hữu nghị."
+    },
+    {
+      "id": "ls12-cd19-q7",
+      "question": "Sức sống trường tồn của tư tưởng, đạo đức, phong cách Hồ Chí Minh trong lòng nhân dân Việt Nam và bạn bè thế giới hiện nay bắt nguồn chủ yếu từ đâu?",
+      "options": [
+        "Sự kết hợp hài hòa giữa lòng yêu nước nồng nàn, đức hy sinh vì dân với tinh thần nhân văn, hòa bình cao cả.",
+        "Việc Người chỉ tập trung vào hoạt động văn chương, không tham gia các cuộc đấu tranh chính trị.",
+        "Chủ trương đóng cửa văn hóa dân tộc để giữ gìn bản sắc truyền thống.",
+        "Đường lối phát triển kinh tế thị trường hoàn toàn theo mô hình phương Tây."
+      ],
+      "correctIndex": 0,
+      "explanation": "Tư tưởng, đạo đức, phong cách Hồ Chí Minh sống mãi nhờ sự kết hợp hài hòa giữa lòng yêu nước nồng nàn, đức hy sinh vì dân với tinh thần nhân văn, hòa bình cao cả. Chốt từ khóa: sức sống trường tồn -> yêu nước, vì dân + nhân văn, hòa bình."
+    }
+  ],
+  "visualModelId": "hist-timeline-builder"
+}

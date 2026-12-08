@@ -1,0 +1,87 @@
+{
+  "id": "vat-li-11-giao-thoa-anh-sang-va-song-dien-tu",
+  "title": "Giao thoa ánh sáng Young & Thang sóng điện từ",
+  "subject": "vat_li",
+  "grade": "11",
+  "scope": "BOTH",
+  "examScope": "BOTH",
+  "visualModelId": "phys-wave-lab",
+  "estimatedMinutes": 15,
+  "tags": ["Vật lí 11", "Giao thoa Young", "Sóng điện từ", "Thang sóng"],
+  "essence3Min": "Khác với sóng cơ cần môi trường vật chất (dây đàn, mặt nước, không khí), **sóng điện từ** là điện từ trường lan truyền được cả trong chân không với tốc độ ánh sáng $c = 3\\cdot 10^8\\text{ m/s}$.\n\nTrong đời sống, ta gặp dải sóng điện từ ở khắp nơi: **sóng vô tuyến** mang tín hiệu Wi-Fi/5G, **vi ba** làm nóng thức ăn trong **lò vi sóng**, **tia hồng ngoại** từ điều khiển TV, **ánh sáng nhìn thấy** giúp ta quan sát, **tia tử ngoại** khử trùng, **tia X** chụp X-quang y tế và **tia gamma** phát ra từ hạt nhân. Khi chiếu ánh sáng qua hai khe hẹp Young, các vạch sáng tối xen kẽ đều đặn trên màn chứng minh ánh sáng mang bản chất sóng.",
+  "coreFormulas": [
+    {
+      "label": "Giao thoa ánh sáng Young",
+      "latex": "i = \\frac{\\lambda D}{a}, \\quad x_s = k i, \\quad x_t = (k + 0{,}5)i",
+      "note": "Bộ đơn vị nhanh: $\\lambda\\ (\\mu\\text{m}), D\\ (\\text{m}), a\\ (\\text{mm}) \\Rightarrow i\\ (\\text{mm})$. Ánh sáng nhìn thấy: $0{,}38\\ \\mu\\text{m} \\le \\lambda \\le 0{,}76\\ \\mu\\text{m}$."
+    },
+    {
+      "label": "Thang sóng điện từ (KNTT)",
+      "latex": "c = \\lambda f = 3\\cdot 10^8\\text{ m/s} \\quad (\\text{trong chân không})",
+      "note": "Chiều giảm $\\lambda$ (tăng $f$ và khả năng đâm xuyên): Vô tuyến $\\to$ Hồng ngoại $\\to$ Nhìn thấy $\\to$ Tử ngoại $\\to$ Tia X $\\to$ Gamma."
+    }
+  ],
+  "hsaStream": {
+    "focus": "Trọng tâm HSA Q02: Tính khoảng vân Young $i = \\frac{\\lambda D}{a}$, tìm vị trí vân sáng/tối và nhận biết nguồn phát – ứng dụng thang sóng điện từ.",
+    "tips": [
+      "Mọi vật có nhiệt độ lớn hơn môi trường ($> 0\\text{ K}$) đều phát tia hồng ngoại; vật nung nóng trên $2000^\\circ\\text{C}$ mới phát mạnh tia tử ngoại.",
+      "Dùng bộ đơn vị $\\lambda(\\mu\\text{m}), D(\\text{m}), a(\\text{mm})$ cho ngay $i(\\text{mm})$ không cần đổi ra mét."
+    ],
+    "miniExample": "Thí nghiệm Young có $\\lambda = 0{,}6\\ \\mu\\text{m}$, $a = 1\\text{ mm}$, $D = 2\\text{ m}$ cho khoảng vân $i = \\frac{0{,}6\\cdot 2}{1} = 1{,}2\\text{ mm}$."
+  },
+  "tsaStream": {
+    "focus": "Trọng tâm TSA: Phân biệt sóng vô tuyến truyền thẳng xuyên tầng điện li (VHF, UHF, vi ba cho vệ tinh/di động) với sóng bị phản xạ bởi tầng điện li, và thiết bị công nghệ.",
+    "tips": [
+      "Sóng cực ngắn (VHF/UHF) và vi ba đi xuyên qua tầng điện li nên dùng liên lạc vệ tinh, GPS, điện thoại di động.",
+      "Tia X và tia gamma có bước sóng cực ngắn nên đâm xuyên mạnh, ứng dụng chụp X-quang và xạ trị."
+    ],
+    "miniExample": "Sóng Wi-Fi $2{,}4\\text{ GHz}$ có bước sóng trong chân không $\\lambda = \\frac{3\\cdot 10^8}{2{,}4\\cdot 10^9} = 0{,}125\\text{ m} = 12{,}5\\text{ cm}$."
+  },
+  "practice": [
+    {
+      "id": "vl11-c9b-q1",
+      "question": "[M1] Trong thí nghiệm Young với $\\lambda = 0{,}6\\ \\mu\\text{m}$, $a = 1\\text{ mm}$, $D = 2\\text{ m}$. Khoảng vân giao thoa $i$ bằng:",
+      "options": ["$0{,}6\\text{ mm}$", "$1{,}2\\text{ mm}$", "$1{,}8\\text{ mm}$", "$2{,}4\\text{ mm}$"],
+      "correctIndex": 1,
+      "explanation": "$i = \\frac{0{,}6\\cdot 2}{1} = 1{,}2\\text{ mm}$."
+    },
+    {
+      "id": "vl11-c9b-q2",
+      "question": "[M1] Trong chân không, sắp xếp nào đúng theo thứ tự **bước sóng giảm dần**?",
+      "options": [
+        "Tia X, tử ngoại, ánh sáng nhìn thấy, hồng ngoại",
+        "Sóng vô tuyến, hồng ngoại, ánh sáng nhìn thấy, tia X",
+        "Gamma, tia X, hồng ngoại, sóng vô tuyến",
+        "Ánh sáng tím, ánh sáng đỏ, hồng ngoại, vô tuyến"
+      ],
+      "correctIndex": 1,
+      "explanation": "Thứ tự bước sóng giảm dần: Vô tuyến $\\to$ Hồng ngoại $\\to$ Nhìn thấy $\\to$ Tử ngoại $\\to$ Tia X $\\to$ Gamma."
+    },
+    {
+      "id": "vl11-c9b-q3",
+      "question": "[M2] Thí nghiệm Young có $i = 1{,}2\\text{ mm}$. Khoảng cách từ vân sáng trung tâm đến vân tối thứ 3 là:",
+      "options": ["$2{,}4\\text{ mm}$", "$3{,}0\\text{ mm}$", "$3{,}6\\text{ mm}$", "$4{,}2\\text{ mm}$"],
+      "correctIndex": 1,
+      "explanation": "Vân tối thứ 3 ứng với $k = 2$: $x_{t3} = 2{,}5 i = 2{,}5\\cdot 1{,}2 = 3{,}0\\text{ mm}$."
+    },
+    {
+      "id": "vl11-c9b-q4",
+      "question": "[M2] Một đài phát thanh phát sóng điện từ có tần số $100\\text{ MHz}$ trong chân không ($c = 3\\cdot 10^8\\text{ m/s}$). Bước sóng của sóng này là:",
+      "options": ["$0{,}3\\text{ m}$", "$3\\text{ m}$", "$30\\text{ m}$", "$300\\text{ m}$"],
+      "correctIndex": 1,
+      "explanation": "$\\lambda = \\frac{3\\cdot 10^8}{100\\cdot 10^6} = 3\\text{ m}$."
+    },
+    {
+      "id": "vl11-c9b-q5",
+      "question": "[M3] Loại sóng điện từ nào truyền thẳng xuyên qua tầng điện li để liên lạc với vệ tinh và dẫn đường GPS?",
+      "options": [
+        "Sóng dài và sóng trung",
+        "Sóng ngắn bị phản xạ liên tiếp",
+        "Sóng cực ngắn (VHF, UHF) và vi ba",
+        "Tia hồng ngoại"
+      ],
+      "correctIndex": 2,
+      "explanation": "Sóng cực ngắn (VHF, UHF) và vi ba không bị tầng điện li phản xạ mà xuyên qua để liên lạc vệ tinh."
+    }
+  ]
+}

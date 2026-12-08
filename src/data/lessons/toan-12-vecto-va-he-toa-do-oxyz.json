@@ -1,0 +1,118 @@
+{
+  "id": "toan-12-vecto-va-he-toa-do-oxyz",
+  "title": "Vectơ và Hệ trục tọa độ trong không gian Oxyz",
+  "subject": "toan",
+  "grade": "12",
+  "scope": "BOTH",
+  "examScope": "BOTH",
+  "estimatedMinutes": 15,
+  "visualModelId": "math-3d-geometry",
+  "tags": [
+    "Toán 12",
+    "Hình học Oxyz",
+    "Vectơ 3D",
+    "HSA",
+    "TSA"
+  ],
+  "essence3Min": "Hệ trục $Oxyz$ giống hệt một **căn phòng hình hộp chữ nhật**: bạn chọn một góc tường dưới sàn làm gốc $O(0;0;0)$, hai mép sàn vuông góc nhau là trục $Ox, Oy$, và mép tường dựng thẳng đứng lên trần nhà là trục $Oz$.\n\nNhờ bổ sung thêm cao độ $z$, mọi công thức vectơ ở mặt phẳng $Oxy$ lớp 10 đều mở rộng nguyên vẹn sang không gian $Oxyz$ chỉ bằng cách thêm thành phần thứ ba. Trong chương trình GDPT 2018, $Oxyz$ được ứng dụng mạnh để **định vị máy bay không người lái (drone)**, **tổng hợp lực căng dây 3 chiều**, và giải nhanh bài toán **cực trị khoảng cách** qua phép đối xứng mặt phẳng tọa độ.",
+  "coreFormulas": [
+    {
+      "label": "Vectơ và Độ dài trong không gian Oxyz",
+      "latex": "\\overrightarrow{AB} = (x_B - x_A;\\; y_B - y_A;\\; z_B - z_A); \\quad |\\vec{u}| = \\sqrt{x^2 + y^2 + z^2}",
+      "note": "Luôn lấy tọa độ điểm sau trừ điểm trước ($B - A$). Độ dài vectơ là căn bậc hai tổng bình phương 3 tọa độ."
+    },
+    {
+      "label": "Trung điểm, Trọng tâm và Hình bình hành",
+      "latex": "I = \\frac{A + B}{2}; \\quad G_{\\triangle ABC} = \\frac{A + B + C}{3}; \\quad G_{ABCD} = \\frac{A + B + C + D}{4}; \\quad ABCD \\text{ là HBH} \\Leftrightarrow D = A + C - B",
+      "note": "Lỗi sai kinh điển: Đọc nhầm thứ tự đỉnh hình bình hành $ABCD$ thành $ABDC$ dẫn đến cộng nhầm công thức $D = A + B - C$."
+    },
+    {
+      "label": "Hình chiếu và Đối xứng lên trục/mặt tọa độ",
+      "latex": "\\text{Chiếu } M(x_0; y_0; z_0) \\text{ lên } Ox: (x_0; 0; 0), \\text{ lên } (Oxy): (x_0; y_0; 0); \\quad \\text{Đối xứng qua } (Oxy): (x_0; y_0; -z_0)",
+      "note": "Mẹo nhớ nhanh: **\"Chiếu thì giữ tên, xóa thiếu; Đối xứng thì giữ tên, đổi dấu thiếu\"**. Lỗi sai kinh điển: đối xứng qua $(Oxy)$ lại đổi dấu $x, y$ thay vì $z$."
+    },
+    {
+      "label": "Tích vô hướng và Tích có hướng",
+      "latex": "\\vec{u}\\cdot\\vec{v} = x_1x_2 + y_1y_2 + z_1z_2; \\quad |[\\vec{u}, \\vec{v}]| = |\\vec{u}||\\vec{v}|\\sin(\\vec{u}, \\vec{v})",
+      "note": "Tích vô hướng bằng $0 \\Leftrightarrow \\vec{u} \\perp \\vec{v}$. Tích có hướng $[\\vec{u}, \\vec{v}]$ tạo ra một vectơ vuông góc với cả $\\vec{u}$ và $\\vec{v}$, độ dài bằng diện tích hình bình hành dựng trên hai vectơ đó."
+    }
+  ],
+  "hsaStream": {
+    "focus": "Mảng ghi điểm tốc độ cao nhờ chế độ Vector 3D trên máy tính cầm tay Casio.",
+    "tips": [
+      "Trên Casio fx-580VN X: vào `MENU -> 5 -> 1 (VctA) -> 3 (3 chiều)`, nhập tiếp VctB qua `OPTN -> 1`, tính tích có hướng bằng `VctA × VctB` và tích vô hướng bằng `OPTN -> xuống -> 2 (Dot Product)`.",
+      "Trên Casio fx-880BTG: vào `HOME -> Vector -> TOOLS -> chọn VctA -> Dimensions -> 3 Dimensions -> Confirm`, sau đó gọi `CATALOG -> Vector -> Vector Calc` cho Dot Product, Cross Product, Angle và `CATALOG -> Numeric Calc -> Absolute Value` cho độ dài."
+    ],
+    "miniExample": "Với $\\vec{u} = (2; -1; 2)$ và $\\vec{v} = (1; 2; -2)$, nhập vào Vector 3D và gọi Dot Product cho ngay $\\vec{u}\\cdot\\vec{v} = -4$."
+  },
+  "tsaStream": {
+    "focus": "Thường ra bài toán thực tiễn về vị trí máy bay/drone/camera theo thời gian, tổng hợp 3 lực giữ vật cân bằng và cực trị tổng khoảng cách $MA + MB$.",
+    "tips": [
+      "Bài toán tổng hợp lực: hợp lực $\\vec{F} = \\vec{F}_1 + \\vec{F}_2 + \\vec{F}_3$, độ lớn bằng $|\\vec{F}|$. Nếu vật cân bằng thì $\\vec{F} = \\vec{0}$.",
+      "Bài toán cực trị $MA + MB$ với $M \\in (Oxy)$: kiểm tra dấu tích $z_A \\cdot z_B$. Nếu $z_A \\cdot z_B > 0$ ($A, B$ cùng phía), bắt buộc lấy $A'$ đối xứng $A$ qua $(Oxy)$ rồi tính $A'B$."
+    ],
+    "miniExample": "Cho $A(1;2;4)$ và $B(5;5;8)$ cùng phía $(Oxy)$ vì $z_A z_B = 32 > 0$. Lấy $A'(1;2;-4)$, suy ra $\\min(MA+MB) = A'B = 13$."
+  },
+  "practice": [
+    {
+      "id": "t12-cd18-q1",
+      "question": "Trong không gian $Oxyz$, cho $A(1; -2; 3)$ và $B(3; 2; -1)$. Tọa độ vectơ $\\overrightarrow{AB}$ và trung điểm $I$ của đoạn thẳng $AB$ lần lượt là:",
+      "options": [
+        "$(2; 4; -4)$ và $(2; 0; 1)$",
+        "$(-2; -4; 4)$ và $(2; 0; 1)$",
+        "$(2; 4; -4)$ và $(1; 2; -2)$",
+        "$(4; 0; 2)$ và $(2; 0; 1)$"
+      ],
+      "correctIndex": 0,
+      "explanation": "Đáp án đúng là **A**. Ta có $\\overrightarrow{AB} = (3-1;\\; 2-(-2);\\; -1-3) = (2; 4; -4)$ và $I = \\left(\\frac{1+3}{2}; \\frac{-2+2}{2}; \\frac{3-1}{2}\\right) = (2; 0; 1)$. Phương án B tính ngược $\\overrightarrow{BA}$; C lấy $\\frac{1}{2}\\overrightarrow{AB}$ làm trung điểm; D cộng $A + B$ thay vì $B - A$."
+    },
+    {
+      "id": "t12-cd18-q2",
+      "question": "Trong không gian $Oxyz$, cho $\\vec{u} = (2; -1; 2)$ và $\\vec{v} = (1; 2; -2)$. Tích vô hướng $\\vec{u} \\cdot \\vec{v}$ bằng:",
+      "options": [
+        "$-4$",
+        "$4$",
+        "$0$",
+        "$8$"
+      ],
+      "correctIndex": 0,
+      "explanation": "Đáp án đúng là **A** ($-4$). Ta có $\\vec{u}\\cdot\\vec{v} = 2(1) + (-1)(2) + 2(-2) = 2 - 2 - 4 = -4$. Bẫy hay gặp là nhầm dấu số hạng cuối $(-2)\\cdot 2$ thành $+4$ dẫn đến kết quả $4$ hoặc $0$."
+    },
+    {
+      "id": "t12-cd18-q3",
+      "question": "Trong không gian $Oxyz$, cho ba điểm $A(2; 0; 1)$, $B(0; 4; -1)$, $C(1; 2; 3)$. Xét tính Đúng/Sai của 4 khẳng định sau:\n(a) Trọng tâm tam giác $ABC$ là điểm $G(1; 2; 1)$.\n(b) Điểm $D(3; -2; 5)$ thỏa mãn $ABCD$ là hình bình hành.\n(c) Tích vô hướng $\\overrightarrow{AB} \\cdot \\overrightarrow{AC} = 6$.\n(d) Tam giác $ABC$ là tam giác vuông tại $A$.\nTổ hợp Đúng – Sai lần lượt của (a), (b), (c), (d) là:",
+      "options": [
+        "Đúng – Đúng – Đúng – Sai",
+        "Đúng – Đúng – Đúng – Đúng",
+        "Đúng – Sai – Đúng – Sai",
+        "Sai – Đúng – Đúng – Sai"
+      ],
+      "correctIndex": 0,
+      "explanation": "Đáp án đúng là **A** (Đúng – Đúng – Đúng – Sai). Ý (a) **Đúng** vì $G = \\frac{A+B+C}{3} = (1; 2; 1)$. Ý (b) **Đúng** vì $D = A + C - B = (3; -2; 5)$. Ý (c) **Đúng** vì $\\overrightarrow{AB} = (-2; 4; -2)$ và $\\overrightarrow{AC} = (-1; 2; 2)$, nên $\\overrightarrow{AB}\\cdot\\overrightarrow{AC} = 2 + 8 - 4 = 6$. Ý (d) **Sai** vì $\\overrightarrow{AB}\\cdot\\overrightarrow{AC} = 6 \\ne 0$."
+    },
+    {
+      "id": "t12-cd18-q4",
+      "question": "Một vật chịu tác động đồng thời của ba lực $\\vec{F}_1 = (2; -3; 4)$, $\\vec{F}_2 = (-5; 1; 2)$, $\\vec{F}_3 = (6; 6; 6)$ (đơn vị: N) trong hệ tọa độ $Oxyz$. Độ lớn hợp lực tác dụng lên vật bằng:",
+      "options": [
+        "$11$ N",
+        "$13$ N",
+        "$15$ N",
+        "$\\sqrt{145}$ N"
+      ],
+      "correctIndex": 1,
+      "explanation": "Đáp án đúng là **B** ($13$ N). Hợp lực $\\vec{F} = \\vec{F}_1 + \\vec{F}_2 + \\vec{F}_3 = (3; 4; 12)$, nên độ lớn là $|\\vec{F}| = \\sqrt{3^2 + 4^2 + 12^2} = \\sqrt{169} = 13$ N. Các phương án nhiễu A, C, D phát sinh từ việc cộng nhầm dấu $-3$ hoặc $-5$."
+    },
+    {
+      "id": "t12-cd18-q5",
+      "question": "Trong không gian $Oxyz$, cho hai điểm $A(1; 2; 4)$ và $B(5; 5; 8)$. Xét điểm $M$ di động trên mặt phẳng $(Oxy)$. Giá trị nhỏ nhất của tổng độ dài $MA + MB$ bằng:",
+      "options": [
+        "$13$",
+        "$\\sqrt{41}$",
+        "$12$",
+        "$15$"
+      ],
+      "correctIndex": 0,
+      "explanation": "Đáp án đúng là **A** ($13$). Vì $z_A \\cdot z_B = 4 \\cdot 8 = 32 > 0$ nên $A$ và $B$ nằm cùng phía đối với $(Oxy)$ ($z = 0$). Lấy $A'(1; 2; -4)$ đối xứng với $A$ qua $(Oxy)$, khi đó $MA = MA'$ nên $MA + MB = MA' + MB \\ge A'B = \\sqrt{(5-1)^2 + (5-2)^2 + (8 - (-4))^2} = \\sqrt{4^2 + 3^2 + 12^2} = 13$. Bẫy hay gặp là quên lấy đối xứng nên tính thẳng $AB = \\sqrt{41}$."
+    }
+  ]
+}

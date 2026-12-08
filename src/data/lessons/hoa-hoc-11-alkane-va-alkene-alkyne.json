@@ -1,0 +1,91 @@
+{
+  "id": "hoa-hoc-11-alkane-va-alkene-alkyne",
+  "title": "Hydrocarbon no (Alkane) và Hydrocarbon không no (Alkene, Alkyne)",
+  "subject": "hoa_hoc",
+  "grade": "11",
+  "scope": "BOTH",
+  "examScope": "BOTH",
+  "estimatedMinutes": 16,
+  "visualModelId": "chem-molecule-3d",
+  "tags": [
+    "Hóa học 11",
+    "Alkane",
+    "Alkene",
+    "Alkyne",
+    "HSA",
+    "TSA",
+    "IUPAC"
+  ],
+  "essence3Min": "**Alkane** (toàn liên kết đơn $\\sigma$ bền chặt) giống một người đã ăn no nê — cực kỳ trơ ở điều kiện thường (không làm mất màu nước bromine hay $\\text{KMnO}_4$). Muốn phản ứng phải chiếu sáng/đun nóng để thế $\\text{H}$ (nguyên tắc: carbon bậc cao ít $\\text{H}$ hơn lại dễ bị thế hơn), hoặc dùng nhiệt độ cao bẻ gãy mạch dài (**cracking**) và chuyển mạch thẳng thành mạch nhánh/vòng thơm (**reforming**) để nâng chỉ số octane.\n\nTrái ngược hoàn toàn, **Alkene** (nối đôi $\\text{C}=\\text{C}$) và **Alkyne** (nối ba $\\text{C}\\equiv\\text{C}$) chứa liên kết $\\pi$ lỏng lẻo nên cực dễ cộng $\\text{H}_2, \\text{Br}_2, \\text{HX}, \\text{H}_2\\text{O}$ (**làm mất màu ngay nước bromine và $\\text{KMnO}_4$ ở nhiệt độ thường**), hoặc trùng hợp tạo polymer. Khi cộng tác nhân bất đối xứng ($\\text{HBr}, \\text{H}_2\\text{O}$), nhớ quy tắc **Markovnikov**: \"Giàu càng giàu thêm\" — $\\text{H}$ ưu tiên gắn vào carbon nối đôi có nhiều $\\text{H}$ hơn. Riêng **alk-1-yne** ($\\text{R}-\\text{C}\\equiv\\text{CH}$) có $\\text{H}$ linh động đầu mạch tạo ngay **kết tủa vàng nhạt với $\\text{AgNO}_3/\\text{NH}_3$**.",
+  "coreFormulas": [
+    {
+      "label": "Phản ứng cộng H2 có điều khiển xúc tác của Alkyne",
+      "latex": "\\text{RC}\\equiv\\text{CR}' + 2\\text{H}_2 \\xrightarrow{\\text{Ni},\\ t^\\circ} \\text{RCH}_2-\\text{CH}_2\\text{R}'; \\quad \\text{RC}\\equiv\\text{CR}' + \\text{H}_2 \\xrightarrow{\\text{Lindlar},\\ t^\\circ} \\text{RCH}=\\text{CHR}'",
+      "note": "Xúc tác $\\text{Ni}, t^\\circ$ cộng hoàn toàn ra alkane; xúc tác Lindlar ($\\text{Pd}/\\text{PbCO}_3$ hoặc $\\text{Pd}/\\text{BaSO}_4$) dừng ở alkene."
+    },
+    {
+      "label": "Quy tắc Markovnikov và cộng nước vào Alkyne",
+      "latex": "\\text{CH}_2=\\text{CH}-\\text{CH}_3 + \\text{HBr} \\rightarrow \\text{CH}_3-\\text{CHBr}-\\text{CH}_3; \\quad \\text{HC}\\equiv\\text{CH} + \\text{H}_2\\text{O} \\xrightarrow{\\text{HgSO}_4/\\text{H}_2\\text{SO}_4,\\ 80\\ ^\\circ\\text{C}} \\text{CH}_3\\text{CHO}",
+      "note": "Chỉ $\\text{HC}\\equiv\\text{CH}$ cộng nước tạo aldehyde ($\\text{CH}_3\\text{CHO}$); các alkyne khác như propyne cộng nước tạo ketone ($\\text{CH}_3\\text{COCH}_3$)."
+    },
+    {
+      "label": "Nhận biết alk-1-yne và oxi hóa không hoàn toàn bằng KMnO4",
+      "latex": "\\text{HC}\\equiv\\text{CH} + 2\\text{AgNO}_3 + 2\\text{NH}_3 \\rightarrow \\text{AgC}\\equiv\\text{CAg}\\downarrow\\text{ (vàng nhạt)} + 2\\text{NH}_4\\text{NO}_3",
+      "note": "$3\\text{CH}_2=\\text{CH}_2 + 2\\text{KMnO}_4 + 4\\text{H}_2\\text{O} \\rightarrow 3\\text{HOCH}_2-\\text{CH}_2\\text{OH} + 2\\text{MnO}_2\\downarrow + 2\\text{KOH}$ (mất màu tím, có kết tủa nâu đen)."
+    }
+  ],
+  "hsaStream": {
+    "focus": "Trọng tâm HSA Q02: Đếm đồng phân (gồm đồng phân hình học cis–trans), phản ứng thế $\\text{AgNO}_3/\\text{NH}_3$ và đốt cháy nhanh.",
+    "tips": [
+      "Mốc đếm chuẩn: $\\text{C}_4\\text{H}_8$ có 3 đồng phân cấu tạo alkene (4 nếu tính cả cis–trans ở but-2-ene); $\\text{C}_5\\text{H}_8$ có 3 đồng phân alkyne (chỉ 2 alk-1-yne phản ứng $\\text{AgNO}_3/\\text{NH}_3$).",
+      "Đốt cháy: $n_{\\text{H}_2\\text{O}} > n_{\\text{CO}_2} \\Rightarrow$ alkane ($n_{\\text{alkane}} = n_{\\text{H}_2\\text{O}} - n_{\\text{CO}_2}$); $n_{\\text{CO}_2} = n_{\\text{H}_2\\text{O}} \\Rightarrow$ alkene; $n_{\\text{CO}_2} > n_{\\text{H}_2\\text{O}} \\Rightarrow$ alkyne ($n_{\\text{alkyne}} = n_{\\text{CO}_2} - n_{\\text{H}_2\\text{O}}$)."
+    ],
+    "miniExample": "Phân tử khối $\\text{Ag}_2\\text{C}_2 = 240\\text{ g/mol}$: tạo $24,0\\text{ g}$ kết tủa vàng nhạt ứng với $0,1\\text{ mol }\\text{C}_2\\text{H}_2$."
+  },
+  "tsaStream": {
+    "focus": "Trọng tâm TSA: Thí nghiệm điều chế ethylene (từ $\\text{C}_2\\text{H}_5\\text{OH} + \\text{H}_2\\text{SO}_4$ đặc ở $170\\text{–}180\\ ^\\circ\\text{C}$) và acetylene (từ $\\text{CaC}_2 + \\text{H}_2\\text{O}$).",
+    "tips": [
+      "Điều chế ethylene luôn thêm đá bọt để sôi đều và đặt bông tẩm $\\text{NaOH}$ (hoặc dẫn qua bình $\\text{NaOH}$) để hấp thụ tạp khí $\\text{SO}_2, \\text{CO}_2$.",
+      "Nếu không hấp thụ $\\text{SO}_2$, chính $\\text{SO}_2$ sẽ làm mất màu nước $\\text{Br}_2$ và $\\text{KMnO}_4$, gây sai lệch kết luận."
+    ],
+    "miniExample": "Monobromine hóa propane (127 °C, $as$) cho 96% 2-bromopropane và 4% 1-bromopropane (bromine chọn lọc cao hơn chlorine)."
+  },
+  "practice": [
+    {
+      "id": "hh11-c10a-q1",
+      "question": "Theo quy tắc Markovnikov, khi cho propene ($\\text{CH}_2=\\text{CH}-\\text{CH}_3$) tác dụng với $\\text{HBr}$, sản phẩm chính thu được là:",
+      "options": [
+        "1-bromopropane ($\\text{CH}_2\\text{Br}-\\text{CH}_2-\\text{CH}_3$).",
+        "2-bromopropane ($\\text{CH}_3-\\text{CHBr}-\\text{CH}_3$).",
+        "1,2-dibromopropane.",
+        "Propane."
+      ],
+      "correctIndex": 1,
+      "explanation": "Phần dương ($\\text{H}^+$) cộng vào carbon mang nối đôi có nhiều $\\text{H}$ hơn ($\\text{CH}_2=$), phần âm ($\\text{Br}^-$) cộng vào carbon có ít $\\text{H}$ hơn ($-\\text{CH}=$), tạo sản phẩm chính $\\text{CH}_3-\\text{CHBr}-\\text{CH}_3$ (2-bromopropane). Chọn B."
+    },
+    {
+      "id": "hh11-c10a-q2",
+      "question": "Để thực hiện phản ứng cộng $\\text{H}_2$ chuyển hóa propyne ($\\text{CH}_3-\\text{C}\\equiv\\text{CH}$) dừng lại ở giai đoạn tạo thành propene ($\\text{CH}_3-\\text{CH}=\\text{CH}_2$), cần sử dụng hệ xúc tác nào sau đây?",
+      "options": [
+        "$\\text{Ni}, t^\\circ$.",
+        "$\\text{FeBr}_3, t^\\circ$.",
+        "Xúc tác Lindlar ($\\text{Pd}/\\text{PbCO}_3$), $t^\\circ$.",
+        "$\\text{HgSO}_4/\\text{H}_2\\text{SO}_4$, 80 °C."
+      ],
+      "correctIndex": 2,
+      "explanation": "Dùng xúc tác $\\text{Ni}, t^\\circ$ sẽ cộng hoàn toàn tạo propane; muốn dừng ở alkene bắt buộc dùng xúc tác Lindlar ($\\text{Pd}/\\text{PbCO}_3$ hoặc $\\text{Pd}/\\text{BaSO}_4$), $t^\\circ$. Chọn C."
+    },
+    {
+      "id": "hh11-c10a-q3",
+      "question": "Dẫn 4,958 lít hỗn hợp khí $X$ (đo ở đkc 25 °C, 1 bar) gồm ethylene ($\\text{C}_2\\text{H}_4$) và acetylene ($\\text{C}_2\\text{H}_2$) đi từ từ qua dung dịch $\\text{AgNO}_3/\\text{NH}_3$ dư, thấy tạo thành 24,0 gam kết tủa màu vàng nhạt. Phần trăm thể tích của khí ethylene trong hỗn hợp $X$ là:",
+      "options": [
+        "25%",
+        "40%",
+        "50%",
+        "75%"
+      ],
+      "correctIndex": 2,
+      "explanation": "Bước 1: $n_X = \\frac{4,958}{24,79} = 0,2\\text{ mol}$.\nBước 2: Chỉ $\\text{C}_2\\text{H}_2$ phản ứng với $\\text{AgNO}_3/\\text{NH}_3$ tạo kết tủa $\\text{Ag}_2\\text{C}_2$ ($M = 240\\text{ g/mol}$): $n_{\\text{C}_2\\text{H}_2} = n_{\\text{Ag}_2\\text{C}_2} = \\frac{24,0}{240} = 0,1\\text{ mol}$.\nBước 3: $n_{\\text{C}_2\\text{H}_4} = 0,2 - 0,1 = 0,1\\text{ mol} \\Rightarrow \\%V(\\text{C}_2\\text{H}_4) = \\frac{0,1}{0,2} \\times 100\\% = 50\\%$. Chọn C."
+    }
+  ]
+}

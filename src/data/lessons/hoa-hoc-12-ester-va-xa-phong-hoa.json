@@ -1,0 +1,114 @@
+{
+  "id": "hoa-hoc-12-ester-va-xa-phong-hoa",
+  "title": "Ester và Phản ứng xà phòng hóa",
+  "subject": "hoa_hoc",
+  "grade": "12",
+  "scope": "BOTH",
+  "examScope": "BOTH",
+  "estimatedMinutes": 20,
+  "visualModelId": "chem-molecule-3d",
+  "tags": [
+    "Hóa học 12",
+    "Chương 13",
+    "Ester",
+    "Xà phòng hóa",
+    "HSA",
+    "TSA",
+    "IUPAC"
+  ],
+  "essence3Min": "Ester ($\\text{R}-\\text{COO}-\\text{R}'$) hình thành khi thay nhóm $-\\text{OH}$ của carboxylic acid bằng nhóm $-\\text{OR}'$. Vì không còn nguyên tử $\\text{H}$ linh động gắn trên oxygen, các phân tử ester **không tạo được liên kết hydrogen với nhau**, nên chúng có nhiệt độ sôi thấp hơn hẳn carboxylic acid và alcohol cùng phân tử khối, **hầu như không tan trong nước (tách lớp nổi lên trên)** và **thường có mùi thơm hoa quả đặc trưng** (isoamyl acetate có mùi chuối chín, ethyl butyrate có mùi dứa).\n\nPhản ứng đặc trưng nhất của ester là **thủy phân** (cắt đứt liên kết $\\text{C}-\\text{O}$ ở nhóm $-\\text{COO}-$):\n- Trong **môi trường acid** ($\\text{H}^+, t^\\circ$): phản ứng xảy ra **thuận nghịch**, tạo ra carboxylic acid và alcohol (vẫn còn lớp ester dư nổi trên bề mặt).\n- Trong **môi trường kiềm** ($\\text{NaOH}/\\text{KOH}, t^\\circ$, gọi là phản ứng **xà phòng hóa**): phản ứng xảy ra **một chiều hoàn toàn** vì muối carboxylate ($\\text{RCOO}^-$) sinh ra bền vững, không quay lại kết hợp với alcohol; hỗn hợp sau phản ứng trở nên đồng nhất nếu alcohol sinh ra tan tốt trong nước.",
+  "coreFormulas": [
+    {
+      "label": "Danh pháp IUPAC của Ester",
+      "latex": "\\text{Tên ester} = \\text{Tên gốc } \\text{R}' + \\text{Tên gốc acid } \\text{RCOO}^- \\text{ (đuôi -ic} \\rightarrow \\text{-ate)}",
+      "note": "Ví dụ: $\\text{CH}_3\\text{COOC}_2\\text{H}_5$ là **ethyl acetate**, $\\text{HCOOCH}_3$ là **methyl formate**. Đọc tên gốc $\\text{R}'$ (phần gắn với O) trước rồi mới đọc tên gốc acid."
+    },
+    {
+      "label": "Thủy phân ester trong môi trường acid (thuận nghịch)",
+      "latex": "\\text{R}-\\text{COO}-\\text{R}' + \\text{H}_2\\text{O} \\xrightleftharpoons{\\text{H}^+,\\ t^\\circ} \\text{R}-\\text{COOH} + \\text{R}'-\\text{OH}",
+      "note": "Phản ứng không hoàn toàn. Hỗn hợp sau phản ứng vẫn tách lớp do còn ester chưa thủy phân."
+    },
+    {
+      "label": "Xà phòng hóa ester thường (một chiều)",
+      "latex": "\\text{R}-\\text{COO}-\\text{R}' + \\text{NaOH} \\xrightarrow{t^\\circ} \\text{R}-\\text{COONa} + \\text{R}'-\\text{OH}",
+      "note": "Tỉ lệ mol $1 : 1$. Áp dụng bảo toàn khối lượng: $m_{\\text{ester}} + m_{\\text{NaOH}} = m_{\\text{rắn khan}} + m_{\\text{alcohol}}$ (lưu ý $\\text{NaOH}$ dư vẫn nằm lại trong rắn khan)."
+    },
+    {
+      "label": "Bẫy 1 — Ester của phenol (tỉ lệ 1 : 2 NaOH)",
+      "latex": "\\text{CH}_3\\text{COOC}_6\\text{H}_5 + 2\\text{NaOH} \\xrightarrow{t^\\circ} \\text{CH}_3\\text{COONa} + \\text{C}_6\\text{H}_5\\text{ONa} + \\text{H}_2\\text{O}",
+      "note": "Nhóm $-\\text{COO}-$ gắn trực tiếp vào vòng thơm (gốc phenyl) khi thủy phân sinh phenol, mà phenol tiếp tục phản ứng với $\\text{NaOH}$ tạo muối $\\text{C}_6\\text{H}_5\\text{ONa}$ và $\\text{H}_2\\text{O}$ nên **không thu được alcohol**."
+    },
+    {
+      "label": "Bẫy 2 — Ester gốc vinyl (tạo aldehyde)",
+      "latex": "\\text{CH}_3\\text{COOCH}=\\text{CH}_2 + \\text{NaOH} \\xrightarrow{t^\\circ} \\text{CH}_3\\text{COONa} + \\text{CH}_3\\text{CHO}",
+      "note": "Vinyl alcohol ($\\text{CH}_2=\\text{CH}-\\text{OH}$) kém bền tự chuyển vị ngay thành aldehyde $\\text{CH}_3\\text{CHO}$ (có khả năng tham gia phản ứng tráng bạc với thuốc thử Tollens)."
+    }
+  ],
+  "hsaStream": {
+    "focus": "Trọng tâm HSA Q02: Kết hợp phổ khối lượng (MS) + phổ hồng ngoại (IR) tìm công thức ester, tính khối lượng chất rắn khan sau khi đun với kiềm dư, và câu hỏi lý thuyết/bài toán về hợp chất tạp chức chứa ester của phenol như aspirin.",
+    "tips": [
+      "Phổ IR của ester: có đỉnh $\\text{C}=\\text{O}$ sắc nhọn vùng $1750\\text{–}1715\\text{ cm}^{-1}$ và hoàn toàn vắng mặt dải rộng $\\text{O}-\\text{H}$ vùng $3600\\text{–}2500\\text{ cm}^{-1}$.",
+      "Nếu thấy $n_{\\text{NaOH phản ứng}} = 2 n_{\\text{ester đơn chức}}$ (hoặc $3 n_{\\text{hợp chất}}$ với aspirin), nghĩ ngay đến ester của phenol tạo muối + $\\text{H}_2\\text{O}$.",
+      "Tính khối lượng chất rắn khan: dùng thẳng $m_{\\text{rắn}} = m_{\\text{ester}} + m_{\\text{NaOH ban đầu}} - m_{\\text{alcohol}}$ (hoặc $- m_{\\text{H}_2\\text{O}}$ nếu là ester của phenol)."
+    ],
+    "miniExample": "**Ngữ liệu Aspirin**: Aspirin (acetylsalicylic acid, $\\text{CH}_3\\text{COO}-\\text{C}_6\\text{H}_4-\\text{COOH}$, $M = 180$) là hợp chất tạp chức (chứa $-\\text{COOH}$ và ester của phenol). Khi đun nóng 1 mol aspirin với $\\text{NaOH}$ dư, phản ứng cần tối đa **3 mol** $\\text{NaOH}$ (1 mol trung hòa $-\\text{COOH}$ và 2 mol thủy phân nhóm ester của phenol)."
+  },
+  "tsaStream": {
+    "focus": "Trọng tâm TSA: Phân tích phổ IR nhận diện nhóm chức ester so với carboxylic acid/alcohol, an toàn hóa chất với kiềm đặc và quy trình thủy phân ester.",
+    "tips": [
+      "Phân biệt phổ IR: Ester có $\\text{C}=\\text{O}$ ($1750\\text{–}1715\\text{ cm}^{-1}$) nhưng không có $\\text{O}-\\text{H}$ ($3600\\text{–}2500\\text{ cm}^{-1}$); Acid có cả $\\text{C}=\\text{O}$ lẫn dải rộng $\\text{O}-\\text{H}$ tù; Alcohol chỉ có $\\text{O}-\\text{H}$ ($3600\\text{–}3200\\text{ cm}^{-1}$).",
+      "Khi dùng $\\text{NaOH}$ đặc (40%) cần đeo kính bảo hộ, găng tay; nếu dính kiềm lên da phải xả ngay dưới vòi nước sạch tối thiểu 15 phút."
+    ],
+    "miniExample": "Hợp chất $X$ có peak ion phân tử $m/z = 88$ và phổ IR có đỉnh mạnh ở $1740\\text{ cm}^{-1}$, không có tín hiệu ở $3600\\text{–}2500\\text{ cm}^{-1}$ $\\implies X$ chắc chắn là ester no, đơn chức, mạch hở $\\text{C}_4\\text{H}_8\\text{O}_2$."
+  },
+  "practice": [
+    {
+      "id": "hh12-c13-1-q1",
+      "question": "Hợp chất hữu cơ đơn chức $X$ (chứa $\\text{C}, \\text{H}, \\text{O}$) có phổ MS cho peak ion phân tử tại $m/z = 88$ và phổ IR có đỉnh hấp thụ mạnh ở $1740\\text{ cm}^{-1}$ nhưng không có tín hiệu hấp thụ ở vùng $3600\\text{–}2500\\text{ cm}^{-1}$. Cho $0,1\\text{ mol}$ $X$ tác dụng hoàn toàn với $150\\text{ mL}$ dung dịch $\\text{NaOH } 1,0\\text{ M}$, cô cạn dung dịch sau phản ứng thu được $10,2\\text{ g}$ chất rắn khan. Phân tử khối của alcohol sinh ra trong phản ứng là bao nhiêu?",
+      "options": [
+        "32",
+        "46",
+        "60",
+        "74"
+      ],
+      "correctIndex": 1,
+      "explanation": "Bước 1: Từ phổ IR (có peak $\\text{C}=\\text{O}$ ở $1740\\text{ cm}^{-1}$, không có $\\text{O}-\\text{H}$) và $M_X = 88 \\implies X$ là ester no, đơn chức, mạch hở $\\text{C}_4\\text{H}_8\\text{O}_2$.\nBước 2: Ta có $n_{\\text{NaOH ban đầu}} = 0,15 \\times 1,0 = 0,15\\text{ mol} > n_X = 0,1\\text{ mol} \\implies \\text{NaOH}$ dư.\nBước 3: Áp dụng bảo toàn khối lượng: $m_X + m_{\\text{NaOH ban đầu}} = m_{\\text{rắn khan}} + m_{\\text{alcohol}}$.\nThay số: $0,1 \\times 88 + 0,15 \\times 40 = 10,2 + m_{\\text{alcohol}} \\implies m_{\\text{alcohol}} = 14,8 - 10,2 = 4,6\\text{ g}$.\nBước 4: $M_{\\text{alcohol}} = \\frac{4,6}{0,1} = 46$ ($\\text{C}_2\\text{H}_5\\text{OH}$).\n**Chốt từ khóa**: Bảo toàn khối lượng tính luôn cả lượng $\\text{NaOH}$ dư trong rắn khan."
+    },
+    {
+      "id": "hh12-c13-1-q2",
+      "question": "Aspirin (acetylsalicylic acid, $\\text{CH}_3\\text{COO}-\\text{C}_6\\text{H}_4-\\text{COOH}$, $M = 180$) là thuốc giảm đau, hạ sốt phổ biến. Phân tử aspirin chứa đồng thời một nhóm $-\\text{COOH}$ và một nhóm ester gắn trực tiếp vào vòng thơm ở vị trí ortho. Phát biểu nào sau đây đúng về aspirin?",
+      "options": [
+        "Aspirin là hợp chất hữu cơ đa chức và tham gia phản ứng tráng bạc với thuốc thử Tollens.",
+        "Aspirin là hợp chất hữu cơ tạp chức và không phản ứng với thuốc thử Tollens.",
+        "Aspirin là hợp chất hữu cơ đơn chức và có phản ứng với thuốc thử Tollens.",
+        "Aspirin là hợp chất hữu cơ tạp chức và làm mất màu nước bromine ở điều kiện thường."
+      ],
+      "correctIndex": 1,
+      "explanation": "Phân tử aspirin chứa hai loại nhóm chức khác nhau là carboxylic acid ($-\\text{COOH}$) và ester ($-\\text{COO}-$) nên thuộc loại **hợp chất hữu cơ tạp chức**.\nAspirin không có nhóm aldehyde ($-\\text{CHO}$) nên **không phản ứng với thuốc thử Tollens**.\n**Chốt từ khóa**: Nhiều nhóm chức khác loại = tạp chức; không có $-\\text{CHO}$ = không tráng bạc."
+    },
+    {
+      "id": "hh12-c13-1-q3",
+      "question": "Khi đun nóng $1\\text{ mol}$ aspirin ($\\text{CH}_3\\text{COO}-\\text{C}_6\\text{H}_4-\\text{COOH}$) với dung dịch $\\text{NaOH}$ dư, số mol $\\text{NaOH}$ phản ứng tối đa là bao nhiêu?",
+      "options": [
+        "1 mol",
+        "2 mol",
+        "3 mol",
+        "4 mol"
+      ],
+      "correctIndex": 2,
+      "explanation": "Aspirin có 1 nhóm $-\\text{COOH}$ (tác dụng với $1\\text{ mol NaOH}$) và 1 nhóm ester của phenol $\\text{CH}_3\\text{COO}-\\text{C}_6\\text{H}_4-$ (tác dụng với $2\\text{ mol NaOH}$).\nPhương trình: $\\text{CH}_3\\text{COO}-\\text{C}_6\\text{H}_4-\\text{COOH} + 3\\text{NaOH} \\xrightarrow{t^\\circ} \\text{CH}_3\\text{COONa} + \\text{NaO}-\\text{C}_6\\text{H}_4-\\text{COONa} + 2\\text{H}_2\\text{O}$.\nTổng số mol $\\text{NaOH}$ phản ứng tối đa là **3 mol**.\n**Chốt từ khóa**: Ester của phenol tỉ lệ $1 : 2\\text{ NaOH}$, cộng thêm $1\\text{ NaOH}$ cho $-\\text{COOH}$."
+    },
+    {
+      "id": "hh12-c13-1-q4",
+      "question": "Từ $13,8\\text{ g}$ salicylic acid ($\\text{HO}-\\text{C}_6\\text{H}_4-\\text{COOH}$, $M = 138$) phản ứng với lượng dư acetic anhydride để tổng hợp aspirin ($M = 180$), hiệu suất phản ứng đạt $80\\%$. Khối lượng aspirin thu được là bao nhiêu gam?",
+      "options": [
+        "14,4 g",
+        "18,0 g",
+        "11,52 g",
+        "22,5 g"
+      ],
+      "correctIndex": 0,
+      "explanation": "Bước 1: Tính số mol salicylic acid: $n_{\\text{salicylic acid}} = \\frac{13,8}{138} = 0,1\\text{ mol}$.\nBước 2: Theo tỉ lệ phương trình $1 : 1$, số mol aspirin lý thuyết là $0,1\\text{ mol}$.\nBước 3: Do hiệu suất đạt $80\\%$, khối lượng aspirin thực tế thu được là: $m = 0,1 \\times 180 \\times 0,8 = 14,4\\text{ g}$.\n**Chốt từ khóa**: Tính thuận (tìm khối lượng sản phẩm) $\\implies$ nhân hiệu suất $H\\%$."
+    }
+  ]
+}

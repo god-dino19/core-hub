@@ -1,0 +1,113 @@
+{
+  "id": "toan-10-dai-so-to-hop-va-xac-suat",
+  "title": "Đại số tổ hợp và Xác suất cổ điển",
+  "subject": "toan",
+  "grade": "10",
+  "scope": "BOTH",
+  "examScope": "BOTH",
+  "estimatedMinutes": 15,
+  "tags": [
+    "Toán 10",
+    "HSA",
+    "TSA",
+    "Tổ hợp",
+    "Nhị thức Newton",
+    "Xác suất"
+  ],
+  "essence3Min": "Sáng nay bạn mở tủ đồ: có 3 chiếc áo và 2 chiếc quần. Nếu chọn 1 áo **và** 1 quần để mặc đi học, bạn có $3 \\times 2 = 6$ bộ đồ (**Quy tắc Nhân** — làm nối tiếp nhiều công đoạn). Còn nếu đi học bằng xe buýt (2 tuyến) **hoặc** xe đạp (1 chiếc), bạn có $2 + 1 = 3$ lựa chọn (**Quy tắc Cộng** — chia trường hợp rời nhau).\n\nBa công cụ **Hoán vị ($P_n$)**, **Chỉnh hợp ($A_n^k$)**, **Tổ hợp ($C_n^k$)** phân biệt nhau trong một câu hỏi duy nhất: *\"Chọn xong rồi có XẾP THỨ TỰ không?\"*\n- Lấy tất cả $n$ người xếp hàng ngang: **Hoán vị** $P_n = n!$.\n- Lấy $k$ người từ $n$ người rồi phân vai hoặc xếp thứ tự (lớp trưởng – lớp phó, lập số có $k$ chữ số): **Chỉnh hợp** $A_n^k$.\n- Chỉ bốc ra một nhóm $k$ người vai trò như nhau (trực nhật, bốc bi đồng thời): **Tổ hợp** $C_n^k$.\n\nCòn **Nhị thức Newton** $(a+b)^n$ (GDPT 2018 lớp 10 nhấn mạnh khai triển trực tiếp $n = 4, 5$ theo tam giác Pascal cùng công thức tổ hợp tổng quát) giúp nhân tung lũy thừa mà không phải khai triển tay. Cuối cùng, **Xác suất cổ điển** $P(A) = \\frac{n(A)}{n(\\Omega)}$ đơn giản là tỉ lệ giữa số kết quả thuận lợi và tổng số kết quả đồng khả năng.",
+  "coreFormulas": [
+    {
+      "label": "Hoán vị, Chỉnh hợp, Tổ hợp",
+      "latex": "P_n = n! \\quad ; \\quad A_n^k = \\frac{n!}{(n-k)!} \\quad ; \\quad C_n^k = \\frac{n!}{k!(n-k)!} = \\frac{A_n^k}{k!}",
+      "note": "Mẹo nhớ: **$A$ = Arrange** (có xếp thứ tự); **$C$ = Choose** (chỉ chọn nhóm). **Lỗi sai kinh điển:** Nhầm $A_n^k$ với $C_n^k$; quên loại trừ chữ số $0$ đứng đầu khi lập số tự nhiên."
+    },
+    {
+      "label": "Nhị thức Newton (n = 4, 5 & tổng quát)",
+      "latex": "(a+b)^4 = a^4 + 4a^3b + 6a^2b^2 + 4ab^3 + b^4 \\quad ; \\quad T_{k+1} = C_n^k a^{n-k} b^k",
+      "note": "Hệ số Pascal: $n=4$ là $1-4-6-4-1$; $n=5$ là $1-5-10-10-5-1$. **Lỗi sai kinh điển:** Quên dấu âm của $b$ trong $(a-b)^n$; nhầm \"hệ số\" (chỉ phần số) với \"số hạng\" (gồm cả phần biến $x^m$)."
+    },
+    {
+      "label": "Xác suất cổ điển & Biến cố đối",
+      "latex": "P(A) = \\frac{n(A)}{n(\\Omega)} \\quad (0 \\le P(A) \\le 1) \\quad ; \\quad P(\\overline{A}) = 1 - P(A)",
+      "note": "Gặp từ khóa **\"ít nhất một\"** $\\to$ tính qua biến cố đối **\"không có cái nào\"**. **Lỗi sai kinh điển:** Tính $n(A)$ theo chỉnh hợp (có thứ tự) nhưng tính $n(\\Omega)$ theo tổ hợp (không thứ tự) — cả tử và mẫu phải cùng một cách đếm."
+    }
+  ],
+  "hsaStream": {
+    "focus": "Hay ra bài tìm hệ số khai triển $(ax+b)^n$ ($n=4, 5$ hoặc số mũ lớn hơn ở mức suy luận), đếm số tự nhiên thỏa điều kiện chẵn/lẻ/chia hết cho 5, và tính xác suất rút bi/rút thẻ chia hết cho 3.",
+    "tips": [
+      "Trên Casio, bấm `nPr` (`SHIFT + ×` trên fx-580VN X; `CATALOG -> Probability -> Permutation` trên fx-880BTG) và `nCr` (`SHIFT + ÷` trên fx-580VN X; `Combination` trên fx-880BTG).",
+      "Luôn rút gọn phân số xác suất về dạng tối giản trước khi nhập ô điền số HSA."
+    ],
+    "miniExample": "Tìm hệ số của $x^2$ trong $(2x-3)^5$: số hạng tổng quát $C_5^k (2x)^{5-k}(-3)^k$, cho $5-k=2 \\Rightarrow k=3$, bấm $C_5^3 \\cdot 2^2 \\cdot (-3)^3 = -1080$."
+  },
+  "tsaStream": {
+    "focus": "Rất thích kết hợp tổ hợp với số học (chia hết cho 3 bằng cách phân hoạch tập theo số dư $\\bmod 3$, hoặc đếm số có ít nhất hai chữ số 5) và tính tổng các hệ số trong khai triển.",
+    "tips": [
+      "Tính tổng các hệ số trong khai triển $P(x)$ bằng mẹo thay $x = 1$ (kết hợp $P(1)$ và $P(-1)$ để tách tổng hệ số chẵn/lẻ).",
+      "Với bài lập số chẵn có chữ số $0$ trong tập chữ số, bắt buộc tách làm 2 trường hợp riêng: tận cùng bằng $0$ và tận cùng khác $0$."
+    ],
+    "miniExample": "Chọn 3 số từ $\\{1..9\\}$ có tổng chia hết cho 3: chia thành 3 nhóm dư $0, 1, 2$ (mỗi nhóm 3 số). Số cách thuận lợi $= C_3^3 + C_3^3 + C_3^3 + 3\\cdot 3\\cdot 3 = 30$, xác suất $= \\frac{30}{C_9^3} = \\frac{5}{14}$."
+  },
+  "practice": [
+    {
+      "id": "t10-cd07-q1",
+      "question": "Một lớp có 30 học sinh. Số cách chọn ra 2 bạn để giữ hai chức vụ khác nhau là lớp trưởng và lớp phó học tập là:",
+      "options": [
+        "435",
+        "870",
+        "60",
+        "59"
+      ],
+      "correctIndex": 1,
+      "explanation": "Đáp án đúng là 870. Vì hai chức vụ khác nhau (có phân biệt thứ tự), số cách chọn là chỉnh hợp chập 2 của 30: $A_{30}^2 = 30 \\cdot 29 = 870$. Phương án 435 ($C_{30}^2$) sai vì coi hai vai trò như nhau; 60 ($30 \\cdot 2$) và 59 ($30 + 29$) sai do dùng nhầm phép nhân/cộng đơn giản."
+    },
+    {
+      "id": "t10-cd07-q2",
+      "question": "Trong khai triển nhị thức $(2x - 3)^5$, hệ số của $x^2$ bằng bao nhiêu?",
+      "options": [
+        "$-1080$",
+        "$1080$",
+        "$720$",
+        "$-720$"
+      ],
+      "correctIndex": 0,
+      "explanation": "Đáp án đúng là $-1080$. Số hạng tổng quát là $C_5^k (2x)^{5-k} (-3)^k = C_5^k 2^{5-k} (-3)^k x^{5-k}$. Để có $x^2$ thì $5 - k = 2 \\Leftrightarrow k = 3$. Hệ số tương ứng là $C_5^3 \\cdot 2^2 \\cdot (-3)^3 = 10 \\cdot 4 \\cdot (-27) = -1080$. Bẫy hay gặp là quên dấu âm của $(-3)^3$ (ra 1080) hoặc lấy nhầm $k = 2$ (tính sang hệ số của $x^3$ là 720)."
+    },
+    {
+      "id": "t10-cd07-q3",
+      "question": "Từ tập chữ số $E = \\{0; 1; 2; 3; 4; 5\\}$, lập tất cả các số tự nhiên có 3 chữ số đôi một khác nhau. Xét các khẳng định sau:\na) Có tất cả 100 số được lập.\nb) Có tất cả 50 số chẵn được lập.\nc) Có tất cả 36 số chia hết cho 5 được lập.\nd) Chọn ngẫu nhiên một số từ các số đã lập, xác suất để số đó chia hết cho 5 là $\\frac{9}{25}$.\nTổ hợp kết quả nào sau đây chính xác?",
+      "options": [
+        "a) Đúng; b) Sai; c) Đúng; d) Đúng",
+        "a) Đúng; b) Đúng; c) Đúng; d) Đúng",
+        "a) Đúng; b) Sai; c) Sai; d) Đúng",
+        "a) Sai; b) Sai; c) Đúng; d) Sai"
+      ],
+      "correctIndex": 0,
+      "explanation": "Đáp án đúng là: a) Đúng; b) Sai; c) Đúng; d) Đúng. Ý (a) đúng vì hàng trăm $a \\ne 0$ có 5 cách, hàng chục $b \\ne a$ có 5 cách, hàng đơn vị $c$ có 4 cách $\\Rightarrow 5 \\cdot 5 \\cdot 4 = 100$ số. Ý (b) sai vì phải tách hai trường hợp cho chữ số tận cùng $c$: nếu $c = 0$ thì $a$ có 5 cách và $b$ có 4 cách ($20$ số); nếu $c \\in \\{2; 4\\}$ (2 cách) thì $a \\ne 0, c$ có 4 cách và $b$ có 4 cách ($2 \\cdot 4 \\cdot 4 = 32$ số), suy ra tổng số chẵn là $20 + 32 = 52$ số (bẫy 50 do lấy $100 : 2$). Ý (c) đúng vì tách $c = 0$ (20 số) và $c = 5$ ($4 \\cdot 4 = 16$ số) được 36 số. Ý (d) đúng vì $P = \\frac{36}{100} = \\frac{9}{25}$."
+    },
+    {
+      "id": "t10-cd07-q4",
+      "question": "Một hộp đựng 6 viên bi đỏ và 4 viên bi xanh. Lấy ngẫu nhiên đồng thời 3 viên bi. Xác suất để trong 3 viên bi lấy ra có ít nhất 1 viên bi đỏ là:",
+      "options": [
+        "$\\frac{1}{30}$",
+        "$\\frac{29}{30}$",
+        "$\\frac{1}{6}$",
+        "$\\frac{5}{6}$"
+      ],
+      "correctIndex": 1,
+      "explanation": "Đáp án đúng là $\\frac{29}{30}$. Không gian mẫu $n(\\Omega) = C_{10}^3 = 120$. Biến cố đối $\\overline{A}$ (\"không có bi đỏ nào\", tức cả 3 bi đều xanh) có $n(\\overline{A}) = C_4^3 = 4$. Do đó $P(A) = 1 - \\frac{4}{120} = 1 - \\frac{1}{30} = \\frac{29}{30}$. Phương án $\\frac{1}{30}$ là xác suất biến cố đối (quên lấy $1 - P(\\overline{A})$); $\\frac{1}{6}$ là xác suất cả 3 bi đều đỏ ($\\frac{C_6^3}{120} = \\frac{1}{6}$); $\\frac{5}{6}$ là $1 - \\frac{1}{6}$."
+    },
+    {
+      "id": "t10-cd07-q5",
+      "question": "Chọn ngẫu nhiên 3 số khác nhau từ tập hợp $S = \\{1; 2; 3; 4; 5; 6; 7; 8; 9\\}$. Tính xác suất để tổng 3 số được chọn chia hết cho 3.",
+      "options": [
+        "$\\frac{1}{28}$",
+        "$\\frac{5}{14}$",
+        "$\\frac{3}{14}$",
+        "$\\frac{11}{28}$"
+      ],
+      "correctIndex": 1,
+      "explanation": "Đáp án đúng là $\\frac{5}{14}$. Số phần tử không gian mẫu là $n(\\Omega) = C_9^3 = 84$. Chia $S$ thành 3 nhóm theo số dư khi chia cho 3: $S_0 = \\{3; 6; 9\\}$ (3 số dư 0), $S_1 = \\{1; 4; 7\\}$ (3 số dư 1), $S_2 = \\{2; 5; 8\\}$ (3 số dư 2). Tổng 3 số chia hết cho 3 xảy ra trong 4 trường hợp rời nhau: cả 3 số thuộc $S_0$ ($C_3^3 = 1$ cách), cả 3 số thuộc $S_1$ (1 cách), cả 3 số thuộc $S_2$ (1 cách), hoặc mỗi nhóm lấy đúng 1 số ($3 \\cdot 3 \\cdot 3 = 27$ cách, vì tổng số dư $0+1+2=3 \\vdots 3$). Tổng số cách thuận lợi là $n(A) = 1 + 1 + 1 + 27 = 30$, nên xác suất là $P(A) = \\frac{30}{84} = \\frac{5}{14}$. Bẫy hay gặp là bỏ sót trường hợp lấy mỗi nhóm 1 số (chỉ ra 3 cách, dẫn đến $\\frac{3}{84} = \\frac{1}{28}$)."
+    }
+  ]
+}

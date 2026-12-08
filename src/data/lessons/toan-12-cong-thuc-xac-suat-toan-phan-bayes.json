@@ -1,0 +1,89 @@
+{
+  "id": "toan-12-cong-thuc-xac-suat-toan-phan-bayes",
+  "title": "Công thức Xác suất toàn phần & Công thức Bayes",
+  "subject": "toan",
+  "grade": "12",
+  "scope": "BOTH",
+  "examScope": "BOTH",
+  "estimatedMinutes": 15,
+  "visualModelId": "math-stats-bayes",
+  "tags": [
+    "Toán 12",
+    "Xác suất",
+    "Bayes",
+    "HSA",
+    "TSA"
+  ],
+  "essence3Min": "Một nhà máy có 2 dây chuyền sản xuất khẩu trang, thỉnh thoảng bạn nhặt được một chiếc bị lỗi từ kho chung. Làm sao tính được tỉ lệ lỗi chung của cả nhà máy, và khi đã cầm chiếc khẩu trang lỗi trên tay, khả năng nó đến từ dây chuyền I là bao nhiêu?\n\nHai câu hỏi đó chính là ứng dụng của **Công thức Xác suất toàn phần** và **Công thức Bayes**:\n- **Xác suất toàn phần**: Cộng dồn mọi nhánh trên **sơ đồ hình cây** dẫn tới cùng một kết quả $B$ (ví dụ sản phẩm lỗi đến từ dây chuyền I cộng với sản phẩm lỗi đến từ dây chuyền II).\n- **Công thức Bayes**: Là phép **\"lần ngược từ kết quả tìm nguyên nhân\"**. Khi đã thấy kết quả $B$ xảy ra, muốn biết khả năng do nguyên nhân $A$ gây ra, ta lấy nhánh đi từ $A$ đến $B$ chia cho tổng mọi nhánh dẫn đến $B$ — giúp giải thích cả **nghịch lý xét nghiệm y khoa** mà trực giác thông thường rất dễ đoán sai.",
+  "coreFormulas": [
+    {
+      "label": "Công thức Xác suất toàn phần",
+      "latex": "P(B) = P(A)P(B|A) + P(\\overline{A})P(B|\\overline{A})",
+      "note": "Cộng tổng xác suất của mọi con đường đi tới $B$. **Lỗi sai kinh điển:** Quên cộng nhánh $\\overline{A}$ hoặc nhầm $P(B|\\overline{A})$ với $P(\\overline{B}|\\overline{A})$."
+    },
+    {
+      "label": "Công thức Bayes",
+      "latex": "P(A|B) = \\frac{P(A)\\cdot P(B|A)}{P(A)P(B|A) + P(\\overline{A})P(B|\\overline{A})}",
+      "note": "Lần ngược từ kết quả $B$ về nguyên nhân $A$. **Lỗi sai kinh điển:** Chỉ tính tử số $P(A)P(B|A)$ (tức $P(AB)$) mà quên chia cho mẫu số $P(B)$."
+    },
+    {
+      "label": "Phân tách hợp biến cố qua điều kiện",
+      "latex": "P(B \\cup C) = P(B) + P(\\overline{B})P(C|\\overline{B})",
+      "note": "Tách $B \\cup C$ thành hai biến cố xung khắc $B$ và $\\overline{B} \\cap C$. **Lỗi sai kinh điển:** Dùng nhầm $P(C|B)$ thay cho $P(C|\\overline{B})$ hoặc áp dụng nhầm công thức xung khắc $P(B)+P(C)$."
+    }
+  ],
+  "hsaStream": {
+    "focus": "Rất hay ra ở dạng điền số và câu chùm thực tế (kiểm định phế phẩm từ 2–3 phân xưởng, xét nghiệm y khoa, chuyển bi giữa hai hộp).",
+    "tips": [
+      "Vẽ thẳng sơ đồ cây 2 tầng ra giấy nháp, ghi xác suất lên từng nhánh, nhân dọc từng nhánh rồi bấm phân số (nhánh mục tiêu chia tổng các nhánh đích) trên Casio.",
+      "Trong bài xét nghiệm y khoa, phân biệt rõ: độ nhạy là $P(\\text{Dương tính}|\\text{Bệnh})$ và dương tính giả là $P(\\text{Dương tính}|\\text{Không bệnh})$."
+    ],
+    "miniExample": "Dây chuyền I chiếm $60\\%$ sản lượng (lỗi $3\\%$), dây chuyền II chiếm $40\\%$ (lỗi $2\\%$). Xác suất phế phẩm thuộc dây chuyền I là $\\frac{0{,}6\\cdot 0{,}03}{0{,}6\\cdot 0{,}03 + 0{,}4\\cdot 0{,}02} = \\frac{9}{13}$."
+  },
+  "tsaStream": {
+    "focus": "Bài toán xác suất có điều kiện trừu tượng với 3 biến cố $A, B, C$ và cài dữ kiện thừa để thử tư duy biến đổi xác suất.",
+    "tips": [
+      "Khi đề cho nhiều xác suất điều kiện giữa 3 biến cố, hãy viết biểu thức mục tiêu trước để nhận diện dữ kiện nào là dữ kiện thừa (bẫy nhiễu).",
+      "Với câu Đúng/Sai về xét nghiệm y khoa, luôn kiểm tra lại kết quả Bayes vì tỉ lệ dương tính thật thường thấp hơn trực giác khi tỉ lệ bệnh trong cộng đồng nhỏ."
+    ],
+    "miniExample": "Khi tính $P(B\\cup C) = P(B) + (1-P(B))P(C|\\overline{B})$, dữ kiện $P(C|B)$ không hề được sử dụng."
+  },
+  "practice": [
+    {
+      "id": "t12-cd22-2-q1",
+      "question": "Trong một cộng đồng, tỉ lệ người mắc bệnh $X$ là $2\\%$. Một loại xét nghiệm nhanh bệnh $X$ có đặc điểm: nếu người thực sự mắc bệnh thì xác suất cho kết quả dương tính là $95\\%$; nếu người không mắc bệnh thì xác suất cho kết quả dương tính giả là $5\\%$. Chọn ngẫu nhiên một người trong cộng đồng để xét nghiệm. Gọi $A$ là biến cố \"người đó mắc bệnh $X$\", $B$ là biến cố \"kết quả xét nghiệm dương tính\". Xét 4 khẳng định sau:\n(a) $P(B|A) = 0{,}95$.\n(b) $P(\\overline{B}|\\overline{A}) = 0{,}95$.\n(c) Tỉ lệ người trong cộng đồng có kết quả xét nghiệm dương tính là $6{,}8\\%$.\n(d) Nếu một người nhận kết quả xét nghiệm dương tính, xác suất người đó thực sự mắc bệnh $X$ lớn hơn $50\\%$.\nTổ hợp Đúng/Sai theo thứ tự (a)-(b)-(c)-(d) nào sau đây là chính xác?",
+      "options": [
+        "Đúng – Đúng – Đúng – Sai",
+        "Đúng – Đúng – Đúng – Đúng",
+        "Đúng – Sai – Đúng – Sai",
+        "Đúng – Đúng – Sai – Sai"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ý (a) đúng theo độ nhạy $95\\%$. Ý (b) đúng vì $P(\\overline{B}|\\overline{A}) = 1 - 0{,}05 = 0{,}95$. Ý (c) đúng theo xác suất toàn phần: $P(B) = 0{,}02(0{,}95) + 0{,}98(0{,}05) = 0{,}019 + 0{,}049 = 0{,}068 = 6{,}8\\%$. Ý (d) sai vì theo công thức Bayes, $P(A|B) = \\frac{0{,}019}{0{,}068} = \\frac{19}{68} \\approx 27{,}94\\% < 50\\%$."
+    },
+    {
+      "id": "t12-cd22-2-q2",
+      "question": "Một nhà máy có hai dây chuyền sản xuất cùng một loại linh kiện. Dây chuyền I sản xuất $60\\%$ tổng sản phẩm với tỉ lệ phế phẩm là $3\\%$; dây chuyền II sản xuất $40\\%$ tổng sản phẩm với tỉ lệ phế phẩm là $2\\%$. Lấy ngẫu nhiên một sản phẩm từ kho chung thì thấy đó là phế phẩm. Xác suất để phế phẩm đó do dây chuyền I sản xuất là:",
+      "options": [
+        "$\\frac{9}{13}$",
+        "$\\frac{3}{5}$",
+        "$\\frac{4}{13}$",
+        "$\\frac{9}{500}$"
+      ],
+      "correctIndex": 0,
+      "explanation": "Gọi $D$ là biến cố phế phẩm, $I$ là biến cố sản phẩm từ dây chuyền I. Theo công thức Bayes: $P(I|D) = \\frac{0{,}6 \\cdot 0{,}03}{0{,}6 \\cdot 0{,}03 + 0{,}4 \\cdot 0{,}02} = \\frac{0{,}018}{0{,}026} = \\frac{9}{13}$. Phương án B ($\\frac{3}{5}$) là xác suất ban đầu $P(I)$ chưa dùng thông tin phế phẩm; C ($\\frac{4}{13}$) là xác suất của dây chuyền II; D ($\\frac{9}{500}$) là xác suất giao $P(I \\cap D)$ quên chia $P(D)$."
+    },
+    {
+      "id": "t12-cd22-2-q3",
+      "question": "Cho ba biến cố $A, B, C$ thỏa mãn $P(B|A) = 0{,}8$; $P(B|\\overline{A}) = 0{,}3$; $P(C|B) = 0{,}4$; $P(C|\\overline{B}) = 0{,}1$ và $P(B \\cup C) = 0{,}47$. Biết rằng $P(A) = \\frac{a}{b}$ với $\\frac{a}{b}$ là phân số tối giản ($a, b \\in \\mathbb{N}^*$). Tính $a + b$.",
+      "options": [
+        "11",
+        "9",
+        "13",
+        "7"
+      ],
+      "correctIndex": 0,
+      "explanation": "Phân tách $B \\cup C$ thành hai biến cố xung khắc $B$ và $\\overline{B} \\cap C$ (nhận ra dữ kiện $P(C|B) = 0{,}4$ là dữ kiện thừa): $P(B \\cup C) = P(B) + (1 - P(B))\\cdot P(C|\\overline{B}) \\Leftrightarrow 0{,}47 = P(B) + 0{,}1(1 - P(B)) = 0{,}9 P(B) + 0{,}1$, suy ra $P(B) = \\frac{37}{90}$. Đặt $p = P(A)$, theo xác suất toàn phần có $P(B) = 0{,}8p + 0{,}3(1 - p) = 0{,}5p + 0{,}3 = \\frac{37}{90} \\Leftrightarrow 0{,}5p = \\frac{10}{90} = \\frac{1}{9} \\Leftrightarrow p = \\frac{2}{9}$. Do đó $a = 2, b = 9 \\Rightarrow a + b = 11$."
+    }
+  ]
+}

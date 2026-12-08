@@ -1,0 +1,122 @@
+{
+  "id": "lich-su-11-cach-mang-tu-san-va-cntb",
+  "title": "Cách mạng tư sản và sự phát triển của chủ nghĩa tư bản",
+  "subject": "lich_su",
+  "grade": "11",
+  "scope": "HSA_ONLY",
+  "examScope": "HSA_ONLY",
+  "estimatedMinutes": 15,
+  "tags": [
+    "Lịch sử 11",
+    "HSA Q02",
+    "Cách mạng tư sản",
+    "Chủ nghĩa tư bản hiện đại"
+  ],
+  "essence3Min": "### 1. Bản chất cốt lõi\n- **Cách mạng tư sản (CMTS):** Do giai cấp tư sản (hoặc liên minh tư sản – quý tộc mới/chủ nô) lãnh đạo, động lực quyết định là **quần chúng nhân dân**, giải quyết 2 nhiệm vụ: **dân tộc** (giành độc lập/thống nhất thị trường) và **dân chủ** (xóa bỏ phong kiến chuyên chế, xác lập quyền tự do tư sản), mở đường cho CNTB phát triển.\n- **Tiềm năng của CNTB hiện đại:** Trình độ khoa học – công nghệ, năng suất vượt trội; kinh nghiệm quản lí kinh tế thị trường; khả năng **tự điều chỉnh** (can thiệp vĩ mô của nhà nước, phúc lợi xã hội) để thích ứng với toàn cầu hóa.\n- **Thách thức của CNTB hiện đại:** Không thể giải quyết triệt để mâu thuẫn giữa tính xã hội hóa của lực lượng sản xuất với chế độ chiếm hữu tư nhân; thường xuyên đối mặt với **khủng hoảng kinh tế – tài chính theo chu kì**, **phân hóa giàu nghèo sâu sắc**, xung đột xã hội và khủng hoảng sinh thái.\n\n### 2. Bảng so sánh chống bẫy nhiễu HSA\n- **Vai trò điều tiết của Nhà nước:** CNTB Cận đại (tự do cạnh tranh hạn chế can thiệp; độc quyền nhà nước mới bắt đầu hình thành) ↔ CNTB Hiện đại (nhà nước **can thiệp sâu, điều tiết vĩ mô** qua pháp luật, tài chính, thuế và phúc lợi).\n- **Phương thức mở rộng & Bóc lột:** CNTB Cận đại (**xâm lược, thống trị thuộc địa** trực tiếp bằng vũ lực) ↔ CNTB Hiện đại (**xuất khẩu tư bản, công nghệ, tài chính** và mạng lưới **công ty xuyên quốc gia TNCs**).\n- **Nền tảng lực lượng sản xuất:** CNTB Cận đại (CMCN lần 1 và 2: cơ khí, hơi nước, điện) ↔ CNTB Hiện đại (CMCN lần 3 và 4: tự động hóa, kinh tế tri thức, AI, công nghệ số).\n- **Bẫy nhiễu HSA:** Đề gài *\"Các cuộc CMTS thế kỉ XVI–XVIII đều lập thể chế cộng hòa và xóa sạch phong kiến\"* → **SAI** (CMTS Anh lập **quân chủ lập hiến**; CMTS Pháp mới triệt để). Đề gài *\"CNTB hiện đại đã khắc phục hoàn toàn khủng hoảng và bất bình đẳng\"* → **SAI**.",
+  "coreFormulas": [
+    {
+      "label": "Các cuộc Cách mạng tư sản tiêu biểu",
+      "latex": "\\text{1566–1648 (Nê-đéc-lan)} \\rightarrow \\text{1640–1688 (Anh)} \\rightarrow \\text{1775–1783 (Bắc Mĩ)} \\rightarrow \\text{1789–1799 (Pháp)}",
+      "note": "Từ cuộc CMTS đầu tiên (Nê-đéc-lan) đến cuộc CMTS **triệt để nhất** thời cận đại (Pháp)."
+    },
+    {
+      "label": "Các giai đoạn phát triển của Chủ nghĩa tư bản",
+      "latex": "\\text{Tự do cạnh tranh} \\rightarrow \\text{Độc quyền (Cuối XIX – đầu XX)} \\rightarrow \\text{CNTB hiện đại (Sau 1945 – nay)}",
+      "note": "CNTB hiện đại kết hợp **độc quyền nhà nước**, điều tiết vĩ mô và thành tựu CMCN lần 3, 4."
+    }
+  ],
+  "hsaStream": {
+    "focus": "Trọng tâm HSA Q02: Phân biệt đặc trưng các cuộc CMTS tiêu biểu (Anh, Mĩ, Pháp); bản chất hai mặt (tiềm năng tự điều chỉnh vs mâu thuẫn nội tại) của Chủ nghĩa tư bản hiện đại.",
+    "tips": [
+      "CMTS Anh = tư sản + quý tộc mới → lập Quân chủ lập hiến (1689); CMTS Pháp = triệt để nhất (lật đổ phong kiến + chia ruộng đất thời Gia-cô-banh).",
+      "Với CNTB hiện đại, luôn chọn đáp án thể hiện cả 2 vế: 'có khả năng tự điều chỉnh để phát triển' NHƯNG 'vẫn tồn tại mâu thuẫn nội tại, khủng hoảng chu kì, phân hóa giàu nghèo'."
+    ],
+    "miniExample": "**Sử liệu gốc (Tuyên ngôn Độc lập Hợp chúng quốc Hoa Kì, Tô-mát Giép-phéc-xơn, 4/7/1776):** «Mọi người sinh ra đều bình đẳng, Tạo hóa đã ban cho họ những quyền tất yếu và bất khả xâm phạm, trong đó có quyền sống, quyền tự do và quyền mưu cầu hạnh phúc... các chính phủ được lập ra giữa loài người, lấy sự đồng thuận của người bị trị làm nguồn gốc sức mạnh chính đáng.»"
+  },
+  "practice": [
+    {
+      "id": "ls11-cd05-q1",
+      "question": "[Câu hỏi chùm tư liệu] Theo đoạn trích Tuyên ngôn Độc lập năm 1776 của nước Mĩ, nguồn gốc sức mạnh chính đáng của một chính phủ bắt nguồn từ đâu?",
+      "options": [
+        "Quyền lực tối cao do nhà vua phong kiến ban phát.",
+        "Sự đồng thuận của nhân dân (người bị trị).",
+        "Sức mạnh quân sự của các tập đoàn công nghiệp.",
+        "Các sắc lệnh của nghị viện thực dân Anh."
+      ],
+      "correctIndex": 1,
+      "explanation": "Tư liệu viết rõ các chính phủ \"lấy sự đồng thuận của người bị trị làm nguồn gốc sức mạnh chính đáng\"."
+    },
+    {
+      "id": "ls11-cd05-q2",
+      "question": "[Câu hỏi chùm tư liệu] Tư tưởng \"nhân dân có quyền thay đổi hoặc xóa bỏ\" chính thể khi chính thể đó phá hoại các quyền tự nhiên của con người phản ánh tính chất nào của Chiến tranh giành độc lập ở Bắc Mĩ?",
+      "options": [
+        "Tính chất của một cuộc chiến tranh bảo vệ chế độ phong kiến.",
+        "Tính chất của một cuộc cách mạng tư sản mang tư tưởng dân chủ, tiến bộ.",
+        "Tính chất của một cuộc nội chiến giành quyền lợi giữa các bang miền Nam.",
+        "Tính chất của một cuộc cách mạng vô sản nhằm xóa bỏ tư hữu."
+      ],
+      "correctIndex": 1,
+      "explanation": "Khẳng định quyền con người, chủ quyền nhân dân và quyền lật đổ chế độ áp bức là biểu hiện tiêu biểu của tư tưởng dân chủ tư sản tiến bộ thời cận đại."
+    },
+    {
+      "id": "ls11-cd05-q3",
+      "question": "[Câu hỏi chùm tư liệu] Điểm hạn chế thực tế trong việc thực thi tuyên ngôn \"mọi người sinh ra đều bình đẳng\" ở nước Mĩ ngay sau khi giành được độc lập (cuối thế kỉ XVIII) là gì?",
+      "options": [
+        "Nước Mĩ vẫn tiếp tục duy trì chế độ quân chủ chuyên chế dưới quyền vua Anh.",
+        "Quyền tự do, bình đẳng chỉ thực sự thuộc về giai cấp tư sản, chủ nô da trắng; chế độ nô lệ da đen vẫn tồn tại và phụ nữ chưa có quyền bầu cử.",
+        "Toàn bộ các bang ở Bắc Mĩ đều bị chia cắt thành các thuộc địa của thực dân Pháp.",
+        "Giai cấp công nhân nắm toàn bộ quyền lực chính trị trong bộ máy nhà nước liên bang."
+      ],
+      "correctIndex": 1,
+      "explanation": "Dù Tuyên ngôn mang tính nhân văn cao, nhưng Hiến pháp 1787 vẫn duy trì chế độ nô lệ da đen ở các bang miền Nam và chưa thừa nhận quyền bầu cử của phụ nữ, người bản địa."
+    },
+    {
+      "id": "ls11-cd05-q4",
+      "question": "Lực lượng lãnh đạo cuộc Cách mạng tư sản Anh (1640 – 1688) là giai cấp nào?",
+      "options": [
+        "Giai cấp vô sản và nông dân.",
+        "Liên minh giai cấp tư sản và quý tộc mới.",
+        "Tầng lớp tăng lữ và quý tộc phong kiến bảo thủ.",
+        "Giai cấp chủ nô và thợ thủ công."
+      ],
+      "correctIndex": 1,
+      "explanation": "CMTS Anh do liên minh giai cấp tư sản và quý tộc mới (tầng lớp quý tộc kinh doanh theo lối tư bản) lãnh đạo. Chốt từ khóa: CMTS Anh = tư sản + quý tộc mới."
+    },
+    {
+      "id": "ls11-cd05-q5",
+      "question": "Vì sao Cách mạng tư sản Pháp cuối thế kỉ XVIII được đánh giá là cuộc cách mạng tư sản triệt để nhất thời cận đại?",
+      "options": [
+        "Vì diễn ra trong thời gian ngắn nhất và không có đổ máu.",
+        "Vì đã lật đổ chế độ phong kiến chuyên chế, giải quyết vấn đề ruộng đất cho nông dân và thiết lập nền cộng hòa.",
+        "Vì đã xóa bỏ hoàn toàn sự bóc lột của giai cấp tư sản đối với công nhân.",
+        "Vì được sự ủng hộ của tất cả các vương triều phong kiến châu Âu."
+      ],
+      "correctIndex": 1,
+      "explanation": "CMTS Pháp (đỉnh cao thời Gia-cô-banh) đã xóa bỏ chế độ phong kiến chuyên chế và giải quyết vấn đề ruộng đất cho nông dân. Chốt từ khóa: Lật đổ phong kiến + giải quyết ruộng đất."
+    },
+    {
+      "id": "ls11-cd05-q6",
+      "question": "Sự kiện nào đánh dấu chủ nghĩa tư bản bắt đầu chuyển từ giai đoạn tự do cạnh tranh sang giai đoạn độc quyền?",
+      "options": [
+        "Sự bùng nổ của Cách mạng tư sản Nê-đéc-lan ở thế kỉ XVI.",
+        "Quá trình tích tụ, tập trung sản xuất và tư bản cuối thế kỉ XIX – đầu thế kỉ XX.",
+        "Sự sụp đổ của hệ thống thuộc địa kiểu cũ sau Chiến tranh thế giới thứ hai.",
+        "Cuộc khủng hoảng tài chính toàn cầu năm 2008."
+      ],
+      "correctIndex": 1,
+      "explanation": "Nhờ CMCN lần thứ hai và quá trình tích tụ, tập trung tư bản cuối thế kỉ XIX – đầu thế kỉ XX, CNTB chuyển sang giai đoạn độc quyền. Chốt từ khóa: Cuối XIX – đầu XX (tích tụ tư bản)."
+    },
+    {
+      "id": "ls11-cd05-q7",
+      "question": "Nhận định nào sau đây phản ánh đúng bản chất của Chủ nghĩa tư bản hiện đại?",
+      "options": [
+        "Đã hoàn toàn thay đổi bản chất bóc lột giá trị thặng dư để trở thành chủ nghĩa xã hội.",
+        "Có khả năng tự điều chỉnh để thích ứng và phát triển, nhưng vẫn tồn tại những mâu thuẫn nội tại không thể tự giải quyết triệt để.",
+        "Đã chấm dứt hoàn toàn tình trạng khủng hoảng kinh tế chu kì và phân hóa giàu nghèo.",
+        "Không còn dựa vào sự phát triển của khoa học – công nghệ để tăng năng suất lao động."
+      ],
+      "correctIndex": 1,
+      "explanation": "CNTB hiện đại có khả năng tự điều chỉnh và tiềm năng công nghệ lớn, nhưng vẫn tồn tại mâu thuẫn nội tại, khủng hoảng chu kì và bất bình đẳng. Chốt từ khóa: Tự điều chỉnh + còn mâu thuẫn nội tại."
+    }
+  ]
+}

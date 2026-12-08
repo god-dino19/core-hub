@@ -1,0 +1,87 @@
+{
+  "id": "van-10-12-thao-tac-lap-luan-va-cau-truc-nghi-luan",
+  "title": "6 Thao tác lập luận & Cấu trúc Văn bản Nghị luận – Thông tin",
+  "subject": "ngu_van",
+  "grade": "11",
+  "scope": "BOTH",
+  "examScope": "BOTH",
+  "visualModelId": "lit-text-highlighter",
+  "estimatedMinutes": 20,
+  "tags": ["Ngữ văn 10-12", "Thao tác lập luận", "Nghị luận", "Văn bản thông tin"],
+  "essence3Min": "Khi đọc một bài báo dài gần 1.000 từ hay một đoạn nghị luận, hãy nhìn văn bản như **một tòa nhà có khung xương 4 tầng** từ trên xuống dưới:\n\n1. **Luận đề:** Câu hỏi lớn nhất bao trùm toàn bài (vd: *Có nên đánh thuế carbon xuyên biên giới không?*).\n2. **Luận điểm:** Các ý kiến khẳng định hoặc phủ định từng khía cạnh của luận đề.\n3. **Lý lẽ:** Chuỗi suy luận logic giải thích tại sao luận điểm lại đúng.\n4. **Bằng chứng:** Con số, sự kiện thực tế, trích dẫn nghiên cứu chứng minh lý lẽ không phải nói suông.\n\nCòn trong **Văn bản Thông tin**, mục tiêu là truyền đạt tri thức khách quan (sắp xếp theo thời gian, nhân – quả, phân loại) thường đi kèm phương tiện phi ngôn ngữ (biểu đồ, bảng số liệu).\n\n### Bảng dấu hiệu 6 Thao tác lập luận\n| Thao tác lập luận | Bản chất hành động | Dấu hiệu nhận diện trong đoạn văn | Ví dụ minh họa từ ngữ liệu |\n| --- | --- | --- | --- |\n| **Giải thích** | Cắt nghĩa khái niệm, từ khóa để làm rõ bản chất vấn đề | Cấu trúc *\"là...\", \"có nghĩa là...\", \"được hiểu là...\"* | *\"Rò rỉ carbon là tình trạng doanh nghiệp chuyển cơ sở sản xuất...\"* |\n| **Phân tích** | Chia tách đối tượng tổng thể thành các yếu tố nhỏ | Chia vế rõ rệt (*\"xét về mặt A...\", \"thứ nhất... thứ hai...\"*) | *\"Các mô hình AI đòi hỏi năng lượng ở hai giai đoạn chính: huấn luyện và suy luận.\"* |\n| **Chứng minh** | Đưa dẫn chứng thực tế, số liệu thống kê đã kiểm chứng | Con số, tỷ lệ %, tên tổ chức nghiên cứu | *\"Theo IEA, tiêu thụ điện tăng từ 460 TWh (2022) lên hơn 1.000 TWh (2026).\"* |\n| **Bác bỏ** | Chỉ ra sự sai lầm, phi logic của quan điểm đối lập | Từ phủ định (*\"đó không phải là... mà là...\", \"ngược lại...\"*) | *\"Hoài niệm không phải sự ủy mị. Ngược lại, đó là hành vi kháng cự văn hóa.\"* |\n| **Bình luận** | Đánh giá đúng – sai, tốt – xấu và mở rộng giải pháp | Lời kêu gọi (*\"đã đến lúc...\", \"cần phải...\", \"chiến lược khôn ngoan...\"*) | *\"Đã đến lúc chúng ta cần nhìn nhận quy hoạch đô thị từ góc độ sinh thái học văn hóa.\"* |\n| **So sánh** | Đặt hai hay nhiều đối tượng cạnh nhau làm rõ giống/khác | Từ đối chiếu (*\"gấp... lần\", \"trong khi đó...\", \"so với...\"*) | *\"Một truy vấn AI tốn 2,9 Wh, gấp gần 10 lần tìm kiếm truyền thống (0,3 Wh).\"* |",
+  "coreFormulas": [
+    {
+      "label": "Phân biệt Giải thích vs. Chứng minh trong 3 giây",
+      "latex": "\\text{Giải thích} = \\text{Là gì? Tại sao? (bằng lý lẽ)} \\quad|\\quad \\text{Chứng minh} = \\text{Bằng chứng nào? (bằng số liệu/sự kiện)}",
+      "note": "Trộn lẫn Giải thích và Chứng minh là bẫy kinh điển nhất của đề HSA."
+    }
+  ],
+  "hsaStream": {
+    "focus": "Trọng tâm HSA: Xác định thao tác lập luận chính, luận đề toàn bài và luận điểm của từng đoạn.",
+    "tips": [
+      "Luận đề là ý bao trùm cả văn bản; luận điểm chỉ đại diện cho một phần/đoạn.",
+      "Thấy từ phủ định đối lập (*\"không phải là... ngược lại...\"*) là dấu hiệu của **Bác bỏ**."
+    ],
+    "miniExample": "Chi tiết *\"tỷ trọng tiêu thụ điện trung tâm dữ liệu chiếm hơn 20% tổng điện năng bang Virginia\"* đóng vai trò **Bằng chứng**."
+  },
+  "tsaStream": {
+    "focus": "Trọng tâm TSA: Dạng **Kéo – Thả hoàn thành sơ đồ lập luận** và xác định mục đích/vai trò của một dẫn chứng hoặc đoạn phản biện.",
+    "tips": [
+      "Đáp án cho câu hỏi *\"Tác giả dẫn số liệu X nhằm mục đích gì?\"* luôn gắn với **luận điểm** mà dẫn chứng đó phục vụ.",
+      "Sử dụng **Trạm Đọc Hiểu & Bóc Tách Văn Bản** bên trên để luyện tô màu Luận điểm, Lý lẽ, Bằng chứng."
+    ],
+    "miniExample": "Đưa tiếng nói phản biện của nhóm BASIC tố cáo CBAM là \"bảo hộ xanh\" giúp bài viết đa chiều trước khi rút ra chiến lược thích ứng ở đoạn kết."
+  },
+  "practice": [
+    {
+      "id": "van-c3-q1",
+      "question": "[M1] Đoạn văn sau sử dụng thao tác lập luận chính nào? *\"Cơ chế Điều chỉnh Carbon Biên giới (CBAM) về bản chất là một công cụ thuế quan carbon áp lên các mặt hàng nhập khẩu vào thị trường EU dựa trên lượng phát thải khí nhà kính trong quá trình sản xuất tại nước xuất khẩu.\"*",
+      "options": ["Bác bỏ", "Giải thích", "Bình luận", "So sánh"],
+      "correctIndex": 1,
+      "explanation": "Đáp án B (Giải thích): Dùng cấu trúc \"về bản chất là...\" để cắt nghĩa khái niệm CBAM."
+    },
+    {
+      "id": "van-c3-q2",
+      "question": "[M1] Chi tiết *\"Tại một số bang như Virginia, tỷ trọng tiêu thụ điện của các trung tâm dữ liệu đã chiếm tới hơn 20% tổng điện năng toàn bang\"* đóng vai trò là thành phần nào trong văn bản nghị luận?",
+      "options": ["Luận đề", "Bằng chứng", "Thao tác bác bỏ", "Lời kêu gọi bình luận"],
+      "correctIndex": 1,
+      "explanation": "Đáp án B (Bằng chứng): Số liệu định lượng cụ thể (>20% điện năng bang Virginia) dùng để thực chứng cho áp lực phụ tải điện."
+    },
+    {
+      "id": "van-c3-q3",
+      "question": "[M2] Đoạn trích: *\"Điệu thức hoài niệm, do đó, không phải là sự phản ứng tiêu cực hay lòng luyến tiếc quá khứ một cách ủy mị. Ngược lại, hoài niệm trong văn học và nghệ thuật đương đại là một hành vi kháng cự chính trị mang tính văn hóa.\"* sử dụng kết hợp thao tác nào?",
+      "options": [
+        "Bác bỏ và Giải thích (khẳng định lại bản chất)",
+        "Chứng minh và Thuyết minh",
+        "Tự sự và Miêu tả",
+        "Thống kê và Phân loại"
+      ],
+      "correctIndex": 0,
+      "explanation": "Đáp án A: Câu đầu bác bỏ cách hiểu sai lệch (\"không phải là...\"), câu sau dùng \"Ngược lại\" để giải thích khẳng định bản chất thực."
+    },
+    {
+      "id": "van-c3-q4",
+      "question": "[M2] Trong bài đọc về CBAM, vì sao tác giả đưa quan điểm của nhóm nước BASIC tố cáo CBAM là \"bảo hộ xanh\" trá hình ở Đoạn 5?",
+      "options": [
+        "Để chứng minh tác giả hoàn toàn phản đối EU.",
+        "Để bổ sung góc nhìn phản biện đa chiều trước khi rút ra chiến lược thích ứng thực tế cho doanh nghiệp ở Đoạn 6.",
+        "Để hướng dẫn các nước châu Âu sửa luật WTO.",
+        "Để chuyển chủ đề sang lịch sử công nghiệp hóa."
+      ],
+      "correctIndex": 1,
+      "explanation": "Đáp án B: Nêu góc nhìn phản biện giúp bài viết khách quan, đa chiều trước khi đưa ra giải pháp thích ứng."
+    },
+    {
+      "id": "van-c3-q5",
+      "question": "[M3 – Kéo thả TSA] Cho 3 mảnh ghép: (1) *Tăng chi phí tuân thủ thuế carbon*; (2) *Mất lợi thế cạnh tranh về giá tại EU*; (3) *Sản xuất công nghiệp dựa vào điện than phát thải cao*. Thứ tự đúng cho mạch *Nguyên nhân khởi nguồn $\\to$ Tác động trung gian $\\to$ Hệ quả thị trường* là:",
+      "options": [
+        "(1) $\\to$ (2) $\\to$ (3)",
+        "(2) $\\to$ (1) $\\to$ (3)",
+        "(3) $\\to$ (1) $\\to$ (2)",
+        "(3) $\\to$ (2) $\\to$ (1)"
+      ],
+      "correctIndex": 2,
+      "explanation": "Đáp án C: Điện than phát thải cao (3) $\\to$ bị áp thuế làm tăng chi phí tuân thủ (1) $\\to$ mất lợi thế cạnh tranh về giá tại EU (2)."
+    }
+  ]
+}

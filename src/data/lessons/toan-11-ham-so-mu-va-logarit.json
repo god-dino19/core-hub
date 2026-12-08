@@ -1,0 +1,118 @@
+{
+  "id": "toan-11-ham-so-mu-va-logarit",
+  "title": "Hàm số mũ và Hàm số lôgarit",
+  "subject": "toan",
+  "grade": "11",
+  "scope": "BOTH",
+  "examScope": "BOTH",
+  "estimatedMinutes": 20,
+  "visualModelId": "math-graph-explorer",
+  "tags": [
+    "Toán 11",
+    "Hàm số mũ",
+    "Lôgarit",
+    "HSA",
+    "TSA"
+  ],
+  "essence3Min": "Lũy thừa $a^x = b$ và lôgarit $x = \\log_a b$ là **hai chiều ngược nhau** của cùng một phép tính, giống như nhân và chia: lũy thừa hỏi *\"nâng $2$ lên mũ $3$ được mấy?\"* ($2^3 = 8$), còn lôgarit hỏi ngược *\"nâng $2$ lên mũ mấy thì được $8$?\"* ($\\log_2 8 = 3$). Bởi vì lôgarit thực chất chính là **số mũ**, mọi quy tắc lôgarit đi theo đúng quy tắc số mũ: nhân hai lũy thừa thì cộng số mũ ($\\log(xy) = \\log x + \\log y$), chia thì trừ số mũ ($\\log\\frac{x}{y} = \\log x - \\log y$).\n\nVới đồ thị và bất phương trình, quy luật sống còn phụ thuộc duy nhất vào **cơ số $a$**: nếu $a > 1$ ($2^x, \\log_2 x$) thì hàm **đồng biến** (đi lên), bỏ cơ số trong bất phương trình phải **giữ nguyên chiều**; nếu $0 < a < 1$ ($(\\frac{1}{2})^x, \\log_{1/3} x$) thì hàm **nghịch biến** (đi xuống), bỏ cơ số bắt buộc **đổi chiều bất đẳng thức**.",
+  "coreFormulas": [
+    {
+      "label": "Lũy thừa với số mũ thực",
+      "latex": "a^{\\frac{m}{n}} = \\sqrt[n]{a^m}\\ (a > 0);\\quad a^{-n} = \\frac{1}{a^n};\\quad a^\\alpha \\cdot a^\\beta = a^{\\alpha+\\beta};\\quad (a^\\alpha)^\\beta = a^{\\alpha\\beta}",
+      "note": "**Lỗi sai kinh điển:** Quên điều kiện cơ số $a > 0$ khi số mũ không nguyên (ví dụ $(x-1)^{1/3}$ yêu cầu $x > 1$, khác với $\\sqrt[3]{x-1}$)."
+    },
+    {
+      "label": "Quy tắc Lôgarit (0 < a, b khác 1; x, y > 0)",
+      "latex": "\\log_a(xy) = \\log_a x + \\log_a y;\\quad \\log_a\\frac{x}{y} = \\log_a x - \\log_a y;\\quad \\log_{a^\\beta}(x^\\alpha) = \\frac{\\alpha}{\\beta}\\log_a x;\\quad a^{\\log_a b} = b;\\quad \\log_a b = \\frac{\\log_c b}{\\log_c a}",
+      "note": "**Lỗi sai kinh điển:** Nhầm $\\log_a(x+y) = \\log_a x + \\log_a y$; hạ mũ $\\log_a(x^2) = 2\\log_a x$ mà quên trị tuyệt đối $2\\log_a|x|$."
+    },
+    {
+      "label": "Đồ thị Hàm số Mũ & Lôgarit",
+      "latex": "y = a^x\\text{ (TXĐ }\\mathbb{R},\\text{ TGT }(0;+\\infty),\\text{ TCN }y=0\\text{)};\\quad y = \\log_a x\\text{ (TXĐ }(0;+\\infty),\\text{ TGT }\\mathbb{R},\\text{ TCĐ }x=0\\text{)}",
+      "note": "Mẹo so sánh cơ số trên đồ thị: kẻ đường $x = 1$ (cắt $y=a^x$ tại tung độ $a$) và kẻ đường $y = 1$ (cắt $y=\\log_a x$ tại hoành độ $a$)."
+    },
+    {
+      "label": "Phương trình & Bất phương trình Mũ – Lôgarit",
+      "latex": "\\log_a f(x) > b \\Leftrightarrow \\begin{cases} f(x) > a^b & (a > 1) \\\\ 0 < f(x) < a^b & (0 < a < 1) \\end{cases}",
+      "note": "**Hai lỗi mất điểm phổ biến nhất:** (1) Quên điều kiện $f(x) > 0$ trong biểu thức $\\log$; (2) Quên đổi chiều bất đẳng thức khi $0 < a < 1$."
+    }
+  ],
+  "hsaStream": {
+    "focus": "Rút gọn biểu thức mũ/lôgarit, đếm nghiệm nguyên bất phương trình tích mũ – lôgarit và bài toán thực tế (phóng xạ, tăng trưởng vi khuẩn, cường độ âm).",
+    "tips": [
+      "Với câu rút gọn chứa biến $a, b$, gán thử $a = 2, b = 3$ trên Casio để đối chiếu $4$ đáp án.",
+      "Với BPT đếm nghiệm nguyên, nhập vế trái vào `Table` với `Step = 1` để đếm trực tiếp số nguyên thỏa mãn (các dòng báo `ERROR` là nằm ngoài tập xác định)."
+    ],
+    "miniExample": "Phân rã phóng xạ $m(t) = 64\\cdot 2^{-t/8}$ còn $2\\text{ g}$ khi $2^{-t/8} = 2^{-5} \\Leftrightarrow t = 40$ ngày."
+  },
+  "tsaStream": {
+    "focus": "Bài toán liên môn Vật lí – Hóa học – Sinh học dùng thang lôgarit (decibel, độ pH $= -\\log[H^+]$, thang Richter) và so sánh cơ số $a, b, c$ từ đồ thị.",
+    "tips": [
+      "Khi giải BPT tích $(2^{x^2-4x}-1)(\\log_{1/2}(x+2)+2) \\ge 0$, luôn đặt điều kiện xác định $x + 2 > 0$ trước tiên rồi lập bảng xét dấu từng nhân tử.",
+      "Nhớ kỹ: cơ số $\\frac{1}{2} < 1$ làm hàm $\\log_{1/2}(u)$ nghịch biến (dương khi $0 < u < 1$, âm khi $u > 1$)."
+    ],
+    "miniExample": "Kẻ $x = 1$ cắt các đồ thị hàm mũ để xếp thứ tự cơ số từ dưới lên trên."
+  },
+  "practice": [
+    {
+      "id": "t11-cd14-q1",
+      "question": "Với số thực dương $a$ khác $1$, giá trị của biểu thức $P = \\log_a\\left(a^3\\sqrt{a}\\right) + a^{2\\log_a 3}$ bằng:",
+      "options": [
+        "$\\frac{19}{2}$",
+        "$\\frac{25}{2}$",
+        "$12$",
+        "$\\frac{21}{2}$"
+      ],
+      "correctIndex": 1,
+      "explanation": "Ta có $a^3\\sqrt{a} = a^{3 + \\frac{1}{2}} = a^{\\frac{7}{2}} \\Rightarrow \\log_a(a^{\\frac{7}{2}}) = \\frac{7}{2}$, còn $a^{2\\log_a 3} = a^{\\log_a 3^2} = 9$. Suy ra $P = \\frac{7}{2} + 9 = \\frac{25}{2}$. Phương án A ($\\\\frac{19}{2}$) sai vì tính nhầm $a^{2\\log_a 3} = 2\\cdot 3 = 6$; C ($12$) bỏ sót $\\sqrt{a}$; D ($\\\\frac{21}{2}$) sai do nhân nhầm số mũ."
+    },
+    {
+      "id": "t11-cd14-q2",
+      "question": "Tổng tất cả các nghiệm của phương trình $\\log_2(x^2 - 3x + 2) = 1$ bằng bao nhiêu?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "correctIndex": 2,
+      "explanation": "Điều kiện $x^2 - 3x + 2 > 0$. Phương trình tương đương $x^2 - 3x + 2 = 2^1 = 2$ (tự động thỏa dương) $\\Leftrightarrow x^2 - 3x = 0 \\Leftrightarrow x = 0$ hoặc $x = 3$. Tổng hai nghiệm là $0 + 3 = 3$. Bẫy hay gặp là giữ nguyên vế phải bằng $1$ hoặc loại nhầm $x = 0$."
+    },
+    {
+      "id": "t11-cd14-q3",
+      "question": "Xét tính Đúng/Sai của các khẳng định sau:\na) Tập xác định của hàm số $y = \\log_2(x^2 - 4)$ là $(-\\infty; -2) \\cup (2; +\\infty)$.\nb) Tổng các nghiệm của phương trình $4^x - 5\\cdot 2^x + 4 = 0$ bằng $5$.\nc) Tập nghiệm của bất phương trình $\\log_{\\frac{1}{3}}(x - 1) \\ge -1$ là $(1; 4]$.\nd) Hàm số $y = \\left(\\frac{2}{3}\\right)^x$ nghịch biến trên $\\mathbb{R}$.\nTổ hợp kết quả nào sau đây chính xác?",
+      "options": [
+        "a) Đúng, b) Sai, c) Đúng, d) Đúng",
+        "a) Đúng, b) Đúng, c) Đúng, d) Đúng",
+        "a) Đúng, b) Sai, c) Sai, d) Đúng",
+        "a) Sai, b) Sai, c) Đúng, d) Đúng"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ý (a) đúng vì $x^2 - 4 > 0 \\Leftrightarrow |x| > 2$. Ý (b) sai vì đặt $t = 2^x > 0$ có $t^2 - 5t + 4 = 0 \\Leftrightarrow t = 1$ hoặc $t = 4$, suy ra $x = 0$ hoặc $x = 2$, nên tổng nghiệm là $0 + 2 = 2$ (số $5$ là tổng $t_1 + t_2$). Ý (c) đúng vì cơ số $\\frac{1}{3} \\in (0; 1)$ nên đổi chiều kèm chặn dương: $0 < x - 1 \\le (\\frac{1}{3})^{-1} = 3 \\Leftrightarrow 1 < x \\le 4$. Ý (d) đúng vì cơ số $\\frac{2}{3} \\in (0; 1)$."
+    },
+    {
+      "id": "t11-cd14-q4",
+      "question": "Khối lượng còn lại $m(t)$ (gam) của một chất phóng xạ sau $t$ ngày tuân theo công thức $m(t) = 64 \\cdot 2^{-\\frac{t}{8}}$. Hỏi sau bao nhiêu ngày kể từ thời điểm ban đầu thì khối lượng chất phóng xạ còn lại đúng $2$ gam?",
+      "options": [
+        "32 ngày",
+        "40 ngày",
+        "48 ngày",
+        "256 ngày"
+      ],
+      "correctIndex": 1,
+      "explanation": "Giải $64 \\cdot 2^{-\\frac{t}{8}} = 2 \\Leftrightarrow 2^{-\\frac{t}{8}} = \\frac{1}{32} = 2^{-5} \\Leftrightarrow -\\frac{t}{8} = -5 \\Leftrightarrow t = 40$ ngày. Phương án A ($32$) sai do nhầm $2^4 = 32$; C ($48$) sai do tính nhầm vế phải bằng $1$; D sai do chia tuyến tính."
+    },
+    {
+      "id": "t11-cd14-q5",
+      "question": "Bất phương trình $\\left(2^{x^2 - 4x} - 1\\right)\\left(\\log_{\\frac{1}{2}}(x + 2) + 2\\right) \\ge 0$ có bao nhiêu nghiệm nguyên?",
+      "options": [
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "correctIndex": 2,
+      "explanation": "Điều kiện xác định là $x + 2 > 0 \\Leftrightarrow x > -2$. Nhân tử $2^{x^2 - 4x} - 1 = 0 \\Leftrightarrow x = 0$ hoặc $x = 4$ (dương khi $x < 0$ hoặc $x > 4$, âm khi $0 < x < 4$). Nhân tử $\\log_{\\frac{1}{2}}(x + 2) + 2 = 0 \\Leftrightarrow x = 2$ (dương khi $-2 < x < 2$, âm khi $x > 2$). Xét dấu tích trên $(-2; +\\infty)$: tích không âm trên $(-2; 0] \\cup [2; 4]$, chứa đúng $5$ nghiệm nguyên là $\\{-1; 0; 2; 3; 4\\}$. Bẫy hay gặp là xét nhầm dấu lôgarit cơ số $\\frac{1}{2}$ hoặc lấy cả $x = -2$."
+    }
+  ]
+}

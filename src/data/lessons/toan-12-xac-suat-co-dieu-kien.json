@@ -1,0 +1,88 @@
+{
+  "id": "toan-12-xac-suat-co-dieu-kien",
+  "title": "Xác suất có điều kiện & Công thức nhân xác suất",
+  "subject": "toan",
+  "grade": "12",
+  "scope": "BOTH",
+  "examScope": "BOTH",
+  "estimatedMinutes": 15,
+  "visualModelId": "math-stats-bayes",
+  "tags": [
+    "Toán 12",
+    "Xác suất",
+    "HSA",
+    "TSA"
+  ],
+  "essence3Min": "Giả sử bạn rút ngẫu nhiên một lá bài từ bộ bài tây 52 lá. Ban đầu cơ hội rút được lá Át cơ chỉ là $1/52$, nhưng nếu người chia bài hé lộ **\"lá bài rút ra có màu đỏ\"** (biến cố $B$ đã xảy ra), không gian lựa chọn lập tức thu hẹp từ 52 lá xuống chỉ còn đúng 26 lá đỏ!\n\nĐó chính là bản chất của **xác suất có điều kiện $P(A|B)$** — phần kiến thức trọng tâm mới của Toán 12 GDPT 2018:\n- **Thu hẹp không gian mẫu**: Khi biết chắc $B$ xảy ra, ta chỉ xét các kết quả nằm trong $B$, nên lấy phần chung $P(AB)$ chia cho $P(B)$.\n- **Công thức nhân xác suất**: Giúp tính xác suất hai biến cố xảy ra liên tiếp (như rút bi không hoàn lại từng viên một) bằng cách nhân xác suất bước 1 với xác suất có điều kiện ở bước 2.\n- **Bảng thống kê chéo $2 \\times 2$**: Khi đề cho bảng số liệu, $P(A|B)$ đơn giản là lấy ô giao chia cho tổng dòng hoặc cột tương ứng với $B$.",
+  "coreFormulas": [
+    {
+      "label": "Xác suất có điều kiện P(A|B)",
+      "latex": "P(A|B) = \\frac{P(AB)}{P(B)} = \\frac{n(AB)}{n(B)} \\quad (P(B) > 0)",
+      "note": "Nhận diện qua từ khóa \"biết rằng...\", \"giả sử...\", \"trong số...\". **Lỗi sai kinh điển:** Đảo ngược mẫu số $P(A)$ và $P(B)$ (nhầm $P(A|B)$ với $P(B|A)$)."
+    },
+    {
+      "label": "Công thức nhân xác suất tổng quát",
+      "latex": "P(AB) = P(A)\\cdot P(B|A) = P(B)\\cdot P(A|B)",
+      "note": "Dùng cho các phép thử liên tiếp không hoàn lại. **Lỗi sai kinh điển:** Tính nhầm như phép thử có hoàn lại (quên giảm số phần tử ở lần rút thứ 2)."
+    },
+    {
+      "label": "Biến cố độc lập",
+      "latex": "A, B \\text{ độc lập} \\Leftrightarrow P(A|B) = P(A) \\Leftrightarrow P(AB) = P(A)\\cdot P(B)",
+      "note": "Khi độc lập, việc $B$ xảy ra không ảnh hưởng tới xác suất của $A$. **Lỗi sai kinh điển:** Nhầm lẫn giữa hai biến cố độc lập ($P(AB)=P(A)P(B)$) và hai biến cố xung khắc ($AB = \\emptyset$)."
+    }
+  ],
+  "hsaStream": {
+    "focus": "Xuất hiện ở dạng điền số và câu hỏi từ bảng thống kê chéo 2×2 hoặc rút bi không hoàn lại.",
+    "tips": [
+      "Với bảng thống kê chéo 2×2, khoanh tròn ngay dòng/cột của biến cố điều kiện (sau chữ \"biết rằng\") để dùng làm mẫu số.",
+      "Khi rút không hoàn lại, ghi rõ phân số ở từng lượt rút (ví dụ $\\frac{7}{10} \\cdot \\frac{6}{9}$) rồi rút gọn phân số tối giản bằng Casio."
+    ],
+    "miniExample": "Lớp có 40 học sinh, 25 bạn thích Toán, 15 bạn thích cả Toán và Lý. Chọn 1 bạn biết rằng bạn đó thích Toán, xác suất bạn đó thích Lý là $\\frac{15}{25} = \\frac{3}{5}$."
+  },
+  "tsaStream": {
+    "focus": "Kiểm tra tính độc lập của hai biến cố và biến đổi công thức xác suất có điều kiện qua $P(A\\cup B)$, $P(\\overline{A}|B)$.",
+    "tips": [
+      "Nhớ nhanh quy tắc bù trên cùng một điều kiện: $P(\\overline{A}|B) = 1 - P(A|B)$, nhưng $P(A|\\overline{B})$ không bằng $1 - P(A|B)$.",
+      "Kiểm tra nhanh giá trị xác suất tính ra luôn phải nằm trong đoạn $[0; 1]$."
+    ],
+    "miniExample": "Nếu $P(A)=0{,}4$, $P(B)=0{,}5$, $P(AB)=0{,}25$ thì $P(A|B)=0{,}5 \\ne P(A)$, chứng tỏ $A$ và $B$ không độc lập."
+  },
+  "practice": [
+    {
+      "id": "t12-cd22-1-q1",
+      "question": "Cho hai biến cố $A$ và $B$ có $P(A) = 0{,}4$, $P(B) = 0{,}5$ và $P(AB) = 0{,}25$. Giá trị của $P(A|B)$ và $P(B|A)$ lần lượt là:",
+      "options": [
+        "$\\frac{1}{2}$ và $\\frac{5}{8}$",
+        "$\\frac{5}{8}$ và $\\frac{1}{2}$",
+        "$\\frac{1}{2}$ và $\\frac{1}{2}$",
+        "$\\frac{4}{5}$ và $\\frac{5}{4}$"
+      ],
+      "correctIndex": 0,
+      "explanation": "Tính $P(A|B) = \\frac{P(AB)}{P(B)} = \\frac{0{,}25}{0{,}5} = \\frac{1}{2}$ và $P(B|A) = \\frac{P(AB)}{P(A)} = \\frac{0{,}25}{0{,}4} = \\frac{5}{8}$. Phương án B đảo ngược mẫu số; C coi hai xác suất bằng nhau; D chia thẳng $P(A)/P(B)$ (vô lí vì $\\frac{5}{4} > 1$)."
+    },
+    {
+      "id": "t12-cd22-1-q2",
+      "question": "Một hộp chứa 7 viên bi đỏ và 3 viên bi xanh. Rút ngẫu nhiên lần lượt từng viên bi (không hoàn lại) ra khỏi hộp 2 lần. Xác suất để cả 2 viên bi rút ra đều có màu đỏ bằng bao nhiêu?",
+      "options": [
+        "7/15",
+        "49/100",
+        "1/3",
+        "14/45"
+      ],
+      "correctIndex": 0,
+      "explanation": "Lần 1 rút bi đỏ có xác suất $\\frac{7}{10}$; khi đó còn 6 đỏ trong 9 bi nên xác suất lần 2 rút bi đỏ là $\\frac{6}{9} = \\frac{2}{3}$. Suy ra $P = \\frac{7}{10}\\cdot\\frac{2}{3} = \\frac{7}{15}$. Bẫy hay gặp là tính như có hoàn lại ($\\frac{49}{100}$) hoặc quên rút gọn $\\frac{42}{90}$."
+    },
+    {
+      "id": "t12-cd22-1-q3",
+      "question": "Khảo sát 100 sinh viên về việc chơi thể thao và đọc sách thu được: 60 bạn chơi thể thao; trong số các bạn chơi thể thao có 24 bạn thích đọc sách. Chọn ngẫu nhiên 1 sinh viên trong nhóm chơi thể thao, xác suất để bạn đó thích đọc sách là bao nhiêu?",
+      "options": [
+        "0,4",
+        "0,24",
+        "0,6",
+        "0,15"
+      ],
+      "correctIndex": 0,
+      "explanation": "Gọi $A$ là biến cố thích đọc sách, $B$ là biến cố chơi thể thao. Đề cho $n(B) = 60$ và $n(AB) = 24$, nên $P(A|B) = \\frac{24}{60} = 0{,}4$. Bẫy hay gặp là lấy $24/100 = 0{,}24$ (quên thu hẹp không gian mẫu về 60)."
+    }
+  ]
+}

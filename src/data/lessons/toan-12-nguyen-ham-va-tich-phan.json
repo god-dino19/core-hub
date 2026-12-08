@@ -1,0 +1,78 @@
+{
+  "id": "toan-12-nguyen-ham-va-tich-phan",
+  "title": "Nguyên hàm và Tích phân xác định",
+  "subject": "toan",
+  "grade": "12",
+  "scope": "BOTH",
+  "examScope": "BOTH",
+  "estimatedMinutes": 12,
+  "visualModelId": "math-graph-explorer",
+  "tags": [
+    "Toán 12",
+    "Giải tích",
+    "Nguyên hàm",
+    "Tích phân",
+    "HSA",
+    "TSA"
+  ],
+  "essence3Min": "Nếu đạo hàm giống như đọc đồng hồ công-tơ-mét để biết tốc độ biến thiên $f(x)$ từ hàm vị trí $F(x)$, thì **Nguyên hàm** là phép **\"tua ngược\"**: biết tốc độ $f(x)$, tìm lại hàm gốc $F(x)$ sao cho $F'(x) = f(x)$. Vì đạo hàm mọi hằng số $C$ đều bằng $0$ nên họ nguyên hàm luôn có đuôi $+ C$ (ứng với vị trí xuất phát ban đầu có thể khác nhau).\n\nCòn **Tích phân xác định** $\\int_a^b f(x)\\,dx = F(b) - F(a)$ là phép đo **lượng thay đổi ròng** khi cộng dồn vô hạn các lát cắt siêu mỏng từ mốc $a$ đến mốc $b$.",
+  "coreFormulas": [
+    {
+      "label": "Nguyên hàm hàm lũy thừa và phân thức cơ bản",
+      "latex": "\\int x^\\alpha\\,dx = \\frac{x^{\\alpha+1}}{\\alpha+1} + C \\; (\\alpha \\ne -1); \\quad \\int \\frac{1}{x}\\,dx = \\ln|x| + C",
+      "note": "Lỗi sai kinh điển: Quên dấu giá trị tuyệt đối trong $\\ln|x|$ khi không biết dấu của $x$, hoặc nhầm nguyên hàm sang phép lấy đạo hàm."
+    },
+    {
+      "label": "Nguyên hàm hàm mũ, lượng giác (mở rộng ax + b)",
+      "latex": "\\int e^{ax+b}\\,dx = \\frac{1}{a}e^{ax+b} + C; \\quad \\int \\sin(ax+b)\\,dx = -\\frac{1}{a}\\cos(ax+b) + C",
+      "note": "Khi mở rộng từ $x$ thành $ax+b$ ($a \\ne 0$), bắt buộc phải **nhân thêm $\\frac{1}{a}$** ở phía trước. Rất hay nhầm dấu giữa $\\int \\sin x\\,dx = -\\cos x + C$ và đạo hàm $(\\sin x)' = \\cos x$."
+    },
+    {
+      "label": "Tính chất Tích phân xác định",
+      "latex": "\\int_a^b f(x)\\,dx = -\\int_b^a f(x)\\,dx; \\quad \\int_a^b f(x)\\,dx = \\int_a^c f(x)\\,dx + \\int_c^b f(x)\\,dx; \\quad \\int_a^b k\\,dx = k(b - a)",
+      "note": "Lỗi sai kinh điển: Quên nhân độ dài đoạn $(b - a)$ khi lấy tích phân hằng số (ví dụ $\\int_1^3 4\\,dx$ phải là $4(3-1) = 8$, không phải $4$)."
+    }
+  ],
+  "hsaStream": {
+    "focus": "Tính nhanh tích phân số bằng phím tích phân trên Casio và kiểm tra ngược câu trắc nghiệm tìm nguyên hàm.",
+    "tips": [
+      "Trên Casio fx-580VN X và fx-880BTG (`CATALOG -> Func Analysis -> Integration`), bấm trực tiếp $\\int_a^b f(x)\\,dx$ cho kết quả ngay.",
+      "Với câu tìm nguyên hàm $F(x)$ của $f(x)$, kiểm tra ngược nhanh bằng đạo hàm: bấm $\\left.\\frac{d}{dx}F(x)\\right|_{x=1{,}5} - f(1{,}5) \\approx 0$ (chú ý bật chế độ Radian nếu có hàm lượng giác)."
+    ],
+    "miniExample": "Kiểm tra nguyên hàm $F(x) = \\ln x + \\frac{1}{2}e^{2x} + \\cos x$ của $f(x) = \\frac{1}{x} + e^{2x} - \\sin x$ bằng cách tính $\\frac{d}{dx}F(x) - f(x)$ tại $x = 1{,}5$ cho ra $0$."
+  },
+  "tsaStream": {
+    "focus": "Thường hạn chế bấm máy trực tiếp bằng cách hỏi tích phân ẩn hàm, tính chất tuyến tính, và câu Đúng/Sai kiểm tra hiểu sâu bản chất định nghĩa.",
+    "tips": [
+      "Phân biệt rõ: mọi hàm liên tục trên $[a; b]$ đều có nguyên hàm trên $[a; b]$, nhưng KHÔNG nhất thiết có đạo hàm trên $[a; b]$ (ví dụ kinh điển $f(x) = |x|$ liên tục tại $0$ nên có nguyên hàm, nhưng không có đạo hàm tại $0$).",
+      "Tách tích phân tuyến tính cẩn thận từng hệ số và chú ý tích phân hằng số $k(b-a)$."
+    ],
+    "miniExample": "Biết $\\int_1^3 f(x)dx = 5, \\int_1^3 g(x)dx = -2 \\Rightarrow \\int_1^3 [2f(x)-3g(x)+4]dx = 2(5)-3(-2)+4(3-1) = 24$."
+  },
+  "practice": [
+    {
+      "id": "t12-cd20a-q1",
+      "question": "Họ tất cả các nguyên hàm của hàm số $f(x) = \\frac{1}{x} + e^{2x} - \\sin x$ trên khoảng $(0; +\\infty)$ là:",
+      "options": [
+        "$\\ln x + e^{2x} + \\cos x + C$",
+        "$\\ln x + \\frac{1}{2}e^{2x} + \\cos x + C$",
+        "$\\ln x + \\frac{1}{2}e^{2x} - \\cos x + C$",
+        "$-\\frac{1}{x^2} + 2e^{2x} - \\cos x + C$"
+      ],
+      "correctIndex": 1,
+      "explanation": "Đáp án đúng là **B**. Trên $(0; +\\infty)$ ta có $|x| = x$, nên nguyên hàm là $\\ln x + \\frac{1}{2}e^{2x} + \\cos x + C$. Phương án A quên nhân $\\frac{1}{2}$ ở $e^{2x}$; C sai dấu $\\int(-\\sin x)\\,dx$; D nhầm hẳn sang phép lấy đạo hàm $f'(x)$."
+    },
+    {
+      "id": "t12-cd20a-q2",
+      "question": "Biết $\\int_1^3 f(x)\\,dx = 5$ và $\\int_1^3 g(x)\\,dx = -2$. Giá trị của tích phân $I = \\int_1^3 [2f(x) - 3g(x) + 4]\\,dx$ bằng:",
+      "options": [
+        "$24$",
+        "$20$",
+        "$12$",
+        "$16$"
+      ],
+      "correctIndex": 0,
+      "explanation": "Đáp án đúng là **A** ($24$). Áp dụng tính chất tuyến tính: $I = 2(5) - 3(-2) + 4(3 - 1) = 10 + 6 + 8 = 24$. Bẫy hay gặp là viết $\\int_1^3 4\\,dx = 4$ (ra $20$) hoặc quên đổi dấu $-3(-2)$ (ra $12$)."
+    }
+  ]
+}

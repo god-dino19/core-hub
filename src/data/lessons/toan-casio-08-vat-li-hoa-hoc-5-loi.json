@@ -1,0 +1,54 @@
+{
+  "id": "toan-casio-08-vat-li-hoa-hoc-5-loi",
+  "title": "Casio 08: Bấm nhanh Lí – Hóa & 5 Lỗi Bấm Máy Chết Người",
+  "subject": "toan",
+  "grade": "12",
+  "scope": "BOTH",
+  "examScope": "BOTH",
+  "visualModelId": "casio-master-academy",
+  "estimatedMinutes": 15,
+  "tags": ["Casio", "Vật lí", "Hóa học", "CONST", "CONV", "5 lỗi chết người"],
+  "essence3Min": "Không chỉ cho Toán, máy tính Casio còn giải quyết cực nhanh phần Vật lí – Hóa học (HSA Q02 & TSA Khoa học):\n\n- **Giải hệ bảo toàn 3–4 ẩn (`Equation`):** `580` bấm `[MENU] [9] [1] [3/4]`; `880` bấm `[HOME] → Equation → Simul Equation → 3/4 Unknowns` để giải thẳng hệ bảo toàn khối lượng, mol e, điện tích.\n- **Hằng số Vật lí (`CONST`) & Đổi đơn vị (`CONV`):** `580` dùng `[SHIFT] [7]` (`CONST`) và `[SHIFT] [8]` (`CONV`); `880` vào `[CATALOG] → Scientific Const / Unit Conversion` để gọi chuẩn $h, c, e, N_A, R, k$ và đổi $\\text{eV} \\leftrightarrow \\text{J}$, $\\text{atm} \\leftrightarrow \\text{Pa}$.\n- **5 Lỗi bấm máy chết người:**\n  1. Quên chuyển `Rad` khi bấm tích phân/đạo hàm lượng giác.\n  2. Bấm `SOLVE` gặp mẫu số bằng 0 hoặc nghiệm kép dẫn đến tràn/treo.\n  3. Làm tròn số trung gian quá sớm (phải lưu vào biến `A, B, C`).\n  4. Quên bật `Frequency: ON` khi bấm thống kê ghép nhóm.\n  5. Chia `Step` trong `TABLE` quá thô nên nhảy qua mất cực trị hoặc khoảng nghiệm hẹp.",
+  "coreFormulas": [
+    {
+      "label": "Checklist 3 giây trước khi chốt đáp số điền số HSA",
+      "latex": "\\text{Kiểm tra } D/R \\quad \\longrightarrow \\quad \\text{Giữ full biến } A,B,C \\quad \\longrightarrow \\quad \\text{Làm tròn đúng chữ số đề yêu cầu}",
+      "note": "Với câu điền số HSA, tuyệt đối không gõ đơn vị hay ký hiệu `%` vào ô trả lời."
+    }
+  ],
+  "hsaStream": {
+    "focus": "Trọng tâm HSA Q02: Giải hệ 3 ẩn hỗn hợp kim loại/este trong 15 giây và tra hằng số `CONST` không sợ sai số.",
+    "tips": [
+      "Trong bài toán điện phân hoặc hỗn hợp kim loại, lập 3 phương trình (số mol hỗn hợp, khối lượng, bảo toàn electron) rồi nạp thẳng vào hệ 3 ẩn."
+    ],
+    "miniExample": "Hệ $x + y + z = 0{,}5$; $27x + 56y + 64z = 26{,}6$; $3x + 2y + 2z = 1{,}1 \\Rightarrow x = 0{,}1; y = 0{,}1; z = 0{,}3$."
+  },
+  "tsaStream": {
+    "focus": "Trọng tâm TSA: Quy đổi đơn vị chuẩn SI bằng `CONV` và giữ đúng chữ số có nghĩa (CSCN).",
+    "tips": [
+      "Khi tính động năng/bước sóng de Broglie hay năng lượng photon, gọi trực tiếp $h, c, e$ từ `CONST` để đảm bảo độ chính xác đến 4–5 CSCN."
+    ],
+    "miniExample": "Đổi $1\\text{ atm} = 101325\\text{ Pa}$ hoặc $1\\text{ eV} = 1{,}602176634\\times 10^{-19}\\text{ J}$ trực tiếp qua `CONV`."
+  },
+  "practice": [
+    {
+      "id": "casio8-q1",
+      "question": "Giải hệ phương trình bảo toàn 3 ẩn: $x + y + z = 0{,}5$; $27x + 56y + 64z = 26{,}6$; $3x + 2y + 2z = 1{,}1$. Giá trị của $x$ bằng:",
+      "options": ["$0{,}1$", "$0{,}2$", "$0{,}3$", "$0{,}4$"],
+      "correctIndex": 0,
+      "explanation": "Nhập hệ số vào `Simul Equation (3 Unknowns)` thu được $x = 0{,}1; y = 0{,}1; z = 0{,}3$."
+    },
+    {
+      "id": "casio8-q2",
+      "question": "Lỗi nào sau đây thường khiến kết quả bấm tích phân $\\int_0^{\\pi/2} x\\sin x\\,dx$ bị sai hoàn toàn dù nhập đúng biểu thức?",
+      "options": [
+        "Quên bật `Frequency: ON`",
+        "Để máy ở chế độ đơn vị góc `D` (Degree) thay vì `R` (Radian)",
+        "Không lưu biến `A`",
+        "Đặt `Step` quá nhỏ"
+      ],
+      "correctIndex": 1,
+      "explanation": "Mọi phép tính vi tích phân lượng giác bắt buộc máy phải ở chế độ Radian (`R`)."
+    }
+  ]
+}

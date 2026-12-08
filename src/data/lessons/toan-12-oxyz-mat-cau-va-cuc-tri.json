@@ -1,0 +1,89 @@
+{
+  "id": "toan-12-oxyz-mat-cau-va-cuc-tri",
+  "title": "Oxyz: Mặt cầu, Tương giao & Bài toán Cực trị Không gian",
+  "subject": "toan",
+  "grade": "12",
+  "scope": "BOTH",
+  "examScope": "BOTH",
+  "estimatedMinutes": 15,
+  "visualModelId": "math-3d-geometry",
+  "tags": [
+    "Toán 12",
+    "Oxyz",
+    "Mặt cầu",
+    "HSA",
+    "TSA"
+  ],
+  "essence3Min": "Hãy tưởng tượng một **trạm radar kiểm soát không lưu** đặt trên đỉnh tháp điều khiển, phát sóng đều ra mọi hướng trong bán kính $R = 5\\text{ km}$. Toàn bộ vùng phủ sóng đó tạo thành một khối cầu trong không gian 3D, còn lớp vỏ ngoài cùng chính là **mặt cầu $(S)$** gồm mọi điểm cách tâm $I(a;b;c)$ đúng một khoảng bằng bán kính $R$.\n\nMặt cầu là công cụ trực tiếp để mô hình hóa **vùng phủ sóng radar**, trạm phát sóng và **tọa độ địa lí trên bề mặt Trái Đất**:\n- **Nhận diện mặt cầu**: Từ phương trình khai triển, chia hệ số $x, y, z$ cho $-2$ để lấy tọa độ tâm $I(a;b;c)$ và kiểm tra điều kiện $a^2+b^2+c^2-d > 0$.\n- **Tương giao đường thẳng – mặt cầu**: Khi máy bay bay theo đường thẳng $d$ xuyên qua vùng phủ sóng, quãng đường nằm trong vùng phủ sóng chính là độ dài **dây cung $AB$** tính qua định lý Pytago từ $R$ và khoảng cách $h = d(I, d)$.\n- **Cực trị không gian**: Tìm điểm $M$ thuộc đường thẳng hoặc mặt phẳng sao cho khoảng cách thỏa mãn giá trị nhỏ nhất/lớn nhất bằng **hình chiếu vuông góc** hoặc **bất đẳng thức tam giác**.",
+  "coreFormulas": [
+    {
+      "label": "Phương trình Mặt cầu (S)",
+      "latex": "(x-a)^2+(y-b)^2+(z-c)^2 = R^2 \\Leftrightarrow x^2+y^2+z^2-2ax-2by-2cz+d=0",
+      "note": "Điều kiện tồn tại mặt cầu: $a^2+b^2+c^2-d > 0$, bán kính $R = \\sqrt{a^2+b^2+c^2-d}$. **Lỗi sai kinh điển:** Quên chia $-2$ hệ số $x,y,z$ hoặc quên khai căn $R^2$."
+    },
+    {
+      "label": "Dây cung đường thẳng cắt mặt cầu",
+      "latex": "AB = 2\\sqrt{R^2 - d^2(I, d)} \\quad (\\text{với } d(I, d) < R)",
+      "note": "Ứng dụng tính quãng đường hoặc thời gian máy bay bay trong vùng phủ sóng radar. **Lỗi sai kinh điển:** Quên nhân $2$ sau khi tính nửa dây cung $\\sqrt{R^2 - h^2}$."
+    },
+    {
+      "label": "Cực trị khoảng cách điểm đến mặt cầu",
+      "latex": "\\min_{M\\in(S)} MA = |IA - R|; \\quad \\max_{M\\in(S)} MA = IA + R",
+      "note": "Điểm $M$ đạt cực trị nằm trên đường thẳng $IA$. **Lỗi sai kinh điển:** Viết $IA - R$ không có trị tuyệt đối khi điểm $A$ nằm bên trong mặt cầu ($IA < R$)."
+    }
+  ],
+  "hsaStream": {
+    "focus": "Xác định nhanh tâm, bán kính mặt cầu từ phương trình khai triển và tính khoảng cách $d(I, d)$ bằng Casio Vector 3D.",
+    "tips": [
+      "Khi gặp bài tương giao đường thẳng – mặt cầu, luôn tính $h = d(I, d) = \\frac{|[\\overrightarrow{IA}, \\vec{u}_d]|}{|\\vec{u}_d|}$ trước, không cần giải phương trình bậc hai tìm giao điểm.",
+      "Kiểm tra kỹ đơn vị câu hỏi (km, m) và yêu cầu đề bài hỏi quãng đường $L$ hay thời gian $t = L/v$."
+    ],
+    "miniExample": "Mặt cầu tâm $I(1;2;-1), R=5$, khoảng cách từ $I$ đến $d$ là $h=3$. Độ dài dây cung cắt được là $L = 2\\sqrt{5^2-3^2} = 8$."
+  },
+  "tsaStream": {
+    "focus": "Mô hình hóa thực tế: trạm radar kiểm soát không lưu, định vị theo kinh độ – vĩ độ trên mặt cầu Trái Đất và bài toán tìm điểm $M$ thỏa cực trị hình học.",
+    "tips": [
+      "Với bài toán cực trị dạng $MA + MB$ nhỏ nhất khi $M \\in (P)$: kiểm tra xem $A, B$ cùng phía hay khác phía với $(P)$ bằng cách thay tọa độ vào vế trái của $(P)$ rồi xét dấu tích.",
+      "Nếu $A, B$ cùng phía, lấy đối xứng $A'$ qua $(P)$ để quy về $A'B$."
+    ],
+    "miniExample": "Máy bay bay dọc đường thẳng $d$ qua vùng radar tâm $I$, bán kính $R=5\\text{ km}$. Nếu $d(I,d) = 3\\text{ km}$ thì quãng đường trong vùng phủ sóng là $2\\sqrt{25-9} = 8\\text{ km}$."
+  },
+  "practice": [
+    {
+      "id": "t12-cd21-2-q1",
+      "question": "Trong không gian $Oxyz$, mặt cầu $(S): x^2 + y^2 + z^2 - 4x + 2y - 6z + 5 = 0$ có tọa độ tâm $I$ và bán kính $R$ lần lượt là:",
+      "options": [
+        "$I(2; -1; 3)$ và $R = 3$",
+        "$I(-2; 1; -3)$ và $R = 3$",
+        "$I(2; -1; 3)$ và $R = 9$",
+        "$I(4; -2; 6)$ và $R = \\sqrt{51}$"
+      ],
+      "correctIndex": 0,
+      "explanation": "Chia hệ số của $x, y, z$ cho $-2$ được tâm $I(2; -1; 3)$ và $d = 5$, nên $R = \\sqrt{2^2 + (-1)^2 + 3^2 - 5} = \\sqrt{9} = 3$. Phương án B quên đổi dấu khi chia $-2$; C quên khai căn $R^2 = 9$; D quên chia $2$ cho tâm."
+    },
+    {
+      "id": "t12-cd21-2-q2",
+      "question": "Trong không gian $Oxyz$ (đơn vị trên mỗi trục là kilômét), một trạm kiểm soát không lưu đặt tại tâm $I(1; 2; -1)$ có vùng phủ sóng radar là khối cầu bán kính $R = 5\\text{ km}$. Một máy bay bay theo đường thẳng $d$ đi qua điểm $A(6; 0; 3)$ với vectơ chỉ phương $\\vec{u} = (2; -2; 1)$. Hỏi quãng đường máy bay nằm trong vùng phủ sóng của radar dài bao nhiêu kilômét?",
+      "options": [
+        "8",
+        "4",
+        "3",
+        "6"
+      ],
+      "correctIndex": 0,
+      "explanation": "Quãng đường trong vùng phủ sóng chính là độ dài dây cung cắt mặt cầu tâm $I(1; 2; -1), R = 5$ bởi đường thẳng $d$. Tính $\\overrightarrow{IA} = (5; -2; 4)$ và $|\\vec{u}| = 3$. Tích có hướng $[\\overrightarrow{IA}, \\vec{u}] = (6; 3; -6)$ có độ dài $\\sqrt{36 + 9 + 36} = 9$, suy ra khoảng cách từ $I$ đến $d$ là $h = \\frac{9}{3} = 3\\text{ km} < R$. Do đó độ dài dây cung là $L = 2\\sqrt{R^2 - h^2} = 2\\sqrt{25 - 9} = 8\\text{ km}$. Bẫy hay gặp là quên nhân đôi (chọn 4) hoặc điền nhầm khoảng cách $h = 3$."
+    },
+    {
+      "id": "t12-cd21-2-q3",
+      "question": "Trong không gian $Oxyz$, cho điểm $A(1; -2; 3)$ và mặt cầu $(S): (x-3)^2 + (y+1)^2 + (z-1)^2 = 4$. Điểm $M$ di động trên mặt cầu $(S)$. Độ dài đoạn thẳng $MA$ nhỏ nhất bằng bao nhiêu?",
+      "options": [
+        "1",
+        "3",
+        "5",
+        "2"
+      ],
+      "correctIndex": 0,
+      "explanation": "Mặt cầu $(S)$ có tâm $I(3; -1; 1)$ và bán kính $R = 2$. Khoảng cách $IA = \\sqrt{(1-3)^2 + (-2+1)^2 + (3-1)^2} = \\sqrt{4 + 1 + 4} = 3 > R$, nên $A$ nằm ngoài mặt cầu. Do đó $\\min MA = IA - R = 3 - 2 = 1$."
+    }
+  ]
+}

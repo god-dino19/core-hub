@@ -1,0 +1,140 @@
+{
+  "id": "hoa-hoc-12-amino-acid-peptide-protein",
+  "title": "Hợp chất chứa Nitrogen: Amino acid, Peptide và Protein",
+  "subject": "hoa_hoc",
+  "grade": "12",
+  "scope": "BOTH",
+  "examScope": "BOTH",
+  "estimatedMinutes": 25,
+  "tags": [
+    "Hóa học 12",
+    "Chương 15",
+    "Amino acid",
+    "Peptide",
+    "Protein",
+    "Enzyme",
+    "HSA",
+    "TSA",
+    "IUPAC"
+  ],
+  "essence3Min": "Khi kết hợp cả nhóm base ($-\\text{NH}_2$) và nhóm acid ($-\\text{COOH}$) trong cùng phân tử, ta có **amino acid**. Nhóm $-\\text{COOH}$ tự chuyển proton $\\text{H}^+$ sang nhóm $-\\text{NH}_2$, khiến amino acid tồn tại chủ yếu ở dạng **ion lưỡng cực** ($\\text{H}_3\\text{N}^+-\\text{R}-\\text{COO}^-$) giống muối ion: ở điều kiện thường chúng là chất rắn kết tinh, nhiệt độ nóng chảy cao, dễ tan trong nước và **có tính lưỡng tính**. Trong điện trường, chiều di chuyển của amino acid phụ thuộc vào tương quan giữa $\\text{pH}$ dung dịch và **điểm đẳng điện ($\\text{pI}$)**: nếu $\\text{pH} < \\text{pI}$ mang điện dương (về cực âm); nếu $\\text{pH} > \\text{pI}$ mang điện âm (về cực dương); nếu $\\text{pH} = \\text{pI}$ hầu như đứng yên.\n\nCác đơn vị $\\alpha$-amino acid ghép nối qua **liên kết peptide** ($-\\text{CO}-\\text{NH}-$) tạo thành **peptide** (2–50 gốc) và **protein**. **Phản ứng màu biuret** tạo **phức màu tím** với $\\text{Cu(OH)}_2/\\text{OH}^-$ đòi hỏi phân tử có từ **hai liên kết peptide trở lên** (từ tripeptide trở lên; dipeptide không có phản ứng này). Phần lớn **enzyme** có bản chất protein đóng vai trò chất xúc tác sinh học có tính chọn lọc cao và dễ mất hoạt tính khi protein bị **đông tụ/biến tính** bởi nhiệt độ cao hoặc acid, base, muối kim loại nặng.",
+  "coreFormulas": [
+    {
+      "label": "Năm α-amino acid trọng tâm",
+      "latex": "\\text{Gly }(75,\\text{ pI}\\approx 6{,}0);\\ \\text{Ala }(89,\\text{ pI}\\approx 6{,}0);\\ \\text{Val }(117,\\text{ pI}\\approx 6{,}0);\\ \\text{Lys }(146,\\text{ pI}\\approx 9{,}7);\\ \\text{Glu }(147,\\text{ pI}\\approx 3{,}2)",
+      "note": "Gly, Ala, Val có 1 $-\\text{NH}_2$ và 1 $-\\text{COOH}$ (không đổi màu quỳ); Lys có 2 $-\\text{NH}_2$, 1 $-\\text{COOH}$ (làm quỳ **hóa xanh**); Glu có 1 $-\\text{NH}_2$, 2 $-\\text{COOH}$ (làm quỳ **hóa đỏ**)."
+    },
+    {
+      "label": "Bẫy ester hóa amino acid trong môi trường HCl khí",
+      "latex": "\\text{H}_2\\text{N}-\\text{CH}_2-\\text{COOH} + \\text{C}_2\\text{H}_5\\text{OH} + \\text{HCl} \\xrightarrow{} \\text{ClH}_3\\text{N}-\\text{CH}_2-\\text{COOC}_2\\text{H}_5 + \\text{H}_2\\text{O}",
+      "note": "Sản phẩm thu được là **muối của ester** ($\\text{ClH}_3\\text{N}-\\text{CH}_2-\\text{COOC}_2\\text{H}_5$), không phải dạng ester tự do."
+    },
+    {
+      "label": "Thủy phân peptide trong kiềm",
+      "latex": "\\text{Tripeptide} + 3\\text{NaOH} \\xrightarrow{t^\\circ} 3\\text{ muối amino acid} + \\text{H}_2\\text{O}",
+      "note": "Mạch peptide viết từ **đầu N** (trái, còn $-\\text{NH}_2$) đến **đầu C** (phải, còn $-\\text{COOH}$). $M_{\\text{peptide}} = \\sum M_{\\text{amino acid}} - (k - 1)\\times 18$ (với $k$ là số gốc $\\alpha$-amino acid)."
+    }
+  ],
+  "hsaStream": {
+    "focus": "Trọng tâm HSA Q02: Xác định amino acid đầu N/đầu C, đếm số dipeptide khi thủy phân không hoàn toàn, điện di theo $\\text{pI}$, và bài toán amino acid tác dụng nối tiếp $\\text{HCl}$ rồi $\\text{NaOH}$.",
+    "tips": [
+      "Bài toán nối tiếp $\\text{HCl}$ rồi $\\text{NaOH}$ dư: coi amino acid và $\\text{HCl}$ tác dụng độc lập với $\\text{NaOH}$: $n_{\\text{NaOH}} = n_{-\\text{COOH}} + n_{\\text{HCl}}$.",
+      "Quy tắc điện di: $\\text{pH} < \\text{pI} \\implies$ cation (về cực âm); $\\text{pH} > \\text{pI} \\implies$ anion (về cực dương)."
+    ],
+    "miniExample": "Hòa tan $0,1\\text{ mol}$ Glu (2 nhóm $-\\text{COOH}$) vào $0,3\\text{ mol HCl}$ rồi cho tác dụng $\\text{NaOH}$ dư: $n_{\\text{NaOH}} = 2 \\times 0,1 + 0,3 = 0,5\\text{ mol}$."
+  },
+  "tsaStream": {
+    "focus": "Trọng tâm TSA: Thao tác phản ứng màu biuret với lòng trắng trứng và đọc đồ thị động học enzyme Michaelis–Menten.",
+    "tips": [
+      "Phản ứng màu biuret: tạo $\\text{Cu(OH)}_2$ tươi (nhỏ vài giọt $\\text{CuSO}_4$ vào $\\text{NaOH}$ dư) rồi mới thêm lòng trắng trứng, không đun nóng trước vì nhiệt làm protein đông tụ.",
+      "Động học enzyme Michaelis–Menten $v(x) = \\frac{V_{\\max}\\cdot x}{K_M + x}$: đồ thị có tiệm cận ngang $y = V_{\\max}$, và $K_M$ là nồng độ chất nền tại đó tốc độ đạt $\\frac{V_{\\max}}{2}$."
+    ],
+    "miniExample": "Trong đồ thị Michaelis–Menten, khi nồng độ chất nền $x = K_M$ thì tốc độ phản ứng enzyme bằng đúng một nửa tốc độ cực đại ($V_{\\max}/2$)."
+  },
+  "practice": [
+    {
+      "id": "hh12-c15-2-q1",
+      "question": "Chất nào sau đây không có phản ứng màu biuret với $\\text{Cu(OH)}_2$ trong môi trường kiềm?",
+      "options": [
+        "Gly-Ala.",
+        "Gly-Ala-Val.",
+        "Val-Ala-Gly-Glu.",
+        "Lòng trắng trứng (albumin)."
+      ],
+      "correctIndex": 0,
+      "explanation": "Phản ứng màu biuret chỉ xảy ra với các peptide có từ hai liên kết peptide trở lên (từ tripeptide) và protein. Gly-Ala là dipeptide (chỉ có 1 liên kết peptide) nên không cho phản ứng màu biuret.\n**Chốt từ khóa**: Biuret $\\rightarrow$ từ **tripeptide** (2 liên kết peptide) trở lên."
+    },
+    {
+      "id": "hh12-c15-2-q2",
+      "question": "Biết điểm đẳng điện ($\\text{pI}$) của Gly, Glu và Lys lần lượt là $6,0$; $3,2$ và $9,7$. Xét sự điện di của hỗn hợp ba amino acid trên:\n(a) Ở $\\text{pH} = 6,0$, Gly tồn tại chủ yếu ở dạng ion lưỡng cực nên hầu như không di chuyển.\n(b) Ở $\\text{pH} = 6,0$, Glu tồn tại ở dạng cation và di chuyển về cực âm.\n(c) Ở $\\text{pH} = 6,0$, Lys di chuyển về cực âm.\n(d) Ở $\\text{pH} = 2,0$, cả ba amino acid đều tồn tại chủ yếu ở dạng cation và cùng di chuyển về cực âm.\n\nTổ hợp nhận định Đúng/Sai theo thứ tự (a)–(b)–(c)–(d) là:",
+      "options": [
+        "Đúng – Sai – Đúng – Đúng",
+        "Đúng – Đúng – Đúng – Sai",
+        "Sai – Sai – Đúng – Đúng",
+        "Đúng – Sai – Sai – Đúng"
+      ],
+      "correctIndex": 0,
+      "explanation": "(a) **Đúng**: $\\text{pH} = \\text{pI} = 6,0$.\n(b) **Sai**: Ở $\\text{pH} = 6,0 > 3,2$, Glu mang điện âm (anion) nên di chuyển về cực dương.\n(c) **Đúng**: Ở $\\text{pH} = 6,0 < 9,7$, Lys mang điện dương (cation) nên di chuyển về cực âm.\n(d) **Đúng**: $\\text{pH} = 2,0$ nhỏ hơn $\\text{pI}$ của cả ba amino acid nên cả ba đều tồn tại chủ yếu ở dạng cation.\n**Chốt từ khóa**: $\\text{pH} < \\text{pI}$ $\\rightarrow$ cation về cực âm; $\\text{pH} > \\text{pI}$ $\\rightarrow$ anion về cực dương."
+    },
+    {
+      "id": "hh12-c15-2-q3",
+      "question": "Đun nóng $24,5\\text{ g}$ tripeptide mạch hở Gly-Ala-Val tác dụng vừa đủ với dung dịch $\\text{NaOH}$. Cô cạn cẩn thận dung dịch sau phản ứng thu được bao nhiêu gam hỗn hợp muối khan?",
+      "options": [
+        "36,5 g",
+        "34,7 g",
+        "32,9 g",
+        "28,5 g"
+      ],
+      "correctIndex": 1,
+      "explanation": "Bước 1: $M_{\\text{Gly-Ala-Val}} = 75 + 89 + 117 - 2 \\times 18 = 245 \\implies n_{\\text{peptide}} = \\frac{24,5}{245} = 0,1\\text{ mol}$.\nBước 2: Phương trình: $\\text{Gly-Ala-Val} + 3\\text{NaOH} \\xrightarrow{t^\\circ} \\text{Gly-Na} + \\text{Ala-Na} + \\text{Val-Na} + \\text{H}_2\\text{O}$.\nBước 3: Bảo toàn khối lượng: $m_{\\text{muối}} = 24,5 + 0,3 \\times 40 - 0,1 \\times 18 = 34,7\\text{ g}$.\n**Chốt từ khóa**: Tripeptide + $3\\text{ NaOH}$ $\\rightarrow$ 3 muối + $1\\text{ H}_2\\text{O}$."
+    },
+    {
+      "id": "hh12-c15-2-q4",
+      "question": "Hòa tan $0,1\\text{ mol}$ glutamic acid vào $300\\text{ mL}$ dung dịch $\\text{HCl } 1,0\\text{ M}$ thu được dung dịch $X$. Cho toàn bộ dung dịch $X$ tác dụng với dung dịch $\\text{NaOH}$ dư. Số mol $\\text{NaOH}$ đã tham gia phản ứng là bao nhiêu?",
+      "options": [
+        "0,3 mol",
+        "0,4 mol",
+        "0,5 mol",
+        "0,6 mol"
+      ],
+      "correctIndex": 2,
+      "explanation": "Bước 1: $n_{\\text{HCl}} = 0,3 \\times 1,0 = 0,3\\text{ mol}$. Glutamic acid có 2 nhóm $-\\text{COOH}$ và 1 nhóm $-\\text{NH}_2$.\nBước 2: Khi cho $\\text{NaOH}$ dư vào dung dịch $X$, toàn bộ $\\text{HCl}$ và các nhóm $-\\text{COOH}$ của glutamic acid đều phản ứng hết với $\\text{NaOH}$ (nhóm $-\\text{NH}_2$ trả về trạng thái tự do).\nBước 3: $n_{\\text{NaOH}} = 2n_{\\text{Glu}} + n_{\\text{HCl}} = 2 \\times 0,1 + 0,3 = 0,5\\text{ mol}$.\n**Chốt từ khóa**: Tác dụng nối tiếp: $n_{\\text{NaOH}} = n_{-\\text{COOH}} + n_{\\text{HCl}}$."
+    },
+    {
+      "id": "hh12-c15-2-q5",
+      "question": "Một tetrapeptide mạch hở $P$ có trình tự Val-Ala-Lys-Gly. Amino acid đầu N và amino acid đầu C của $P$ lần lượt là:",
+      "options": [
+        "Glycine và valine.",
+        "Valine và glycine.",
+        "Alanine và lysine.",
+        "Lysine và valine."
+      ],
+      "correctIndex": 1,
+      "explanation": "Theo quy ước viết trình tự mạch peptide từ trái sang phải, amino acid đầu N (còn nhóm $-\\text{NH}_2$) nằm bên trái là **valine**, còn amino acid đầu C (còn nhóm $-\\text{COOH}$) nằm bên phải là **glycine**.\n**Chốt từ khóa**: Đầu N bên trái, đầu C bên phải."
+    },
+    {
+      "id": "hh12-c15-2-q6",
+      "question": "Khi thủy phân không hoàn toàn tetrapeptide mạch hở $P$ có trình tự Val-Ala-Lys-Gly bằng xúc tác enzyme, có thể thu được tối đa bao nhiêu loại dipeptide khác nhau?",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "6"
+      ],
+      "correctIndex": 1,
+      "explanation": "Các dipeptide thu được phải giữ nguyên thứ tự liên kết liền kề trên mạch Val-Ala-Lys-Gly, gồm **3 loại**: Val-Ala, Ala-Lys và Lys-Gly.\n**Chốt từ khóa**: Cắt đôi liền kề trên mạch $k$ gốc $\\rightarrow$ tối đa $(k - 1)$ dipeptide (nếu không trùng)."
+    },
+    {
+      "id": "hh12-c15-2-q7",
+      "question": "Thủy phân hoàn toàn tetrapeptide $P$ (Val-Ala-Lys-Gly) rồi đem hỗn hợp các amino acid tách bằng phương pháp điện di ở dung dịch đệm $\\text{pH} = 6,0$ (biết $\\text{pI}$ của Val, Ala, Gly đều khoảng $6,0$; của Lys khoảng $9,7$). Amino acid nào di chuyển rõ rệt về phía cực âm?",
+      "options": [
+        "Valine",
+        "Alanine",
+        "Lysine",
+        "Glycine"
+      ],
+      "correctIndex": 2,
+      "explanation": "Ở $\\text{pH} = 6,0$: Val, Ala, Gly có $\\text{pI} \\approx 6,0$ nên tồn tại chủ yếu ở dạng ion lưỡng cực trung hòa điện (hầu như không di chuyển). Riêng **lysine** có $\\text{pI} = 9,7 > 6,0$ nên tồn tại chủ yếu ở dạng cation mang điện dương và di chuyển về cực âm.\n**Chốt từ khóa**: $\\text{pH} < \\text{pI}$ $\\rightarrow$ cation di chuyển về cực âm."
+    }
+  ]
+}

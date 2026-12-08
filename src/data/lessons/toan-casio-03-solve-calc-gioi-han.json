@@ -1,0 +1,49 @@
+{
+  "id": "toan-casio-03-solve-calc-gioi-han",
+  "title": "Casio 03: Kỹ thuật SOLVE, CALC, Cô lập m & Giới hạn",
+  "subject": "toan",
+  "grade": "12",
+  "scope": "BOTH",
+  "examScope": "BOTH",
+  "visualModelId": "casio-master-academy",
+  "estimatedMinutes": 15,
+  "tags": ["Casio", "SOLVE", "CALC", "Giới hạn", "Cô lập m"],
+  "essence3Min": "Khi gặp phương trình mũ – lôgarit – lượng giác phức tạp hoặc câu hỏi giới hạn, bộ đôi `SOLVE` và `CALC` giúp giải quyết trong vài giây:\n\n- **Dò nhiều nghiệm với `SHIFT + CALC` (`SOLVE`):** Sau khi tìm được nghiệm $x_1$ (lưu vào `A`), nhập biểu thức chia cho $(X - A)$ rồi `SOLVE` tiếp để tìm nghiệm $x_2$ (lưu vào `B`)...\n- **Cô lập tham số $m$:** Đưa PT về $m = g(x)$, dùng `TABLE` quét $g(x)$ để tìm điều kiện có $1, 2, 3$ nghiệm.\n- **Tính nhanh Giới hạn:** $\\lim_{x\\to a^\\pm} f(x)$ bấm `CALC` tại $a \\pm 10^{-6}$; $\\lim_{x\\to\\pm\\infty} f(x)$ bấm `CALC` tại $\\pm 10^9$.",
+  "coreFormulas": [
+    {
+      "label": "Mẹo bấm Giới hạn bằng CALC",
+      "latex": "\\lim_{x \\to a^+} f(x) \\approx f(a + 10^{-6}); \\qquad \\lim_{x \\to +\\infty} f(x) \\approx f(10^9)",
+      "note": "Nếu kết quả có dạng $1{,}23\\times 10^{-8}$ $\\to$ Giới hạn bằng $0$; dạng $10^{12}$ $\\to$ $\\pm\\infty$."
+    }
+  ],
+  "hsaStream": {
+    "focus": "Trọng tâm HSA: Giải nhanh PT mũ/lôgarit không đẹp và tìm số nghiệm bằng chia nghiệm cũ $(X - A)$.",
+    "tips": [
+      "Với phương trình chứa $\\log_a(u)$, luôn đặt giá trị khởi tạo `x₀` nằm trong tập xác định $u > 0$ khi bấm `SOLVE`."
+    ],
+    "miniExample": "Tính $\\lim_{x\\to 2} \\frac{x^2 - 4}{x - 2}$: bấm `CALC` tại $x = 2{,}000001$ ra ngay $4{,}000001 \\Rightarrow L = 4$."
+  },
+  "tsaStream": {
+    "focus": "Trọng tâm TSA: Thử đáp án ngược bằng `CALC` và loại trừ hàm số không thỏa mãn.",
+    "tips": [
+      "Khi `SOLVE` báo `Can't Solve`, kiểm tra xem phương trình có mẫu số gây chia cho $0$ hoặc vô nghiệm thực hay không."
+    ],
+    "miniExample": "Tìm nghiệm $\\log_2(x+1) + \\log_2(x-1) = 3$: thử `x₀ = 3` ra ngay $x = 3$."
+  },
+  "practice": [
+    {
+      "id": "casio3-q1",
+      "question": "Để tính nhanh giới hạn $\\lim_{x \\to 2^+} \\frac{\\sqrt{x+2} - 2}{x - 2}$ bằng phím `CALC`, giá trị $x$ hợp lý nhất cần nhập là:",
+      "options": ["$x = 2$", "$x = 2 + 10^{-6}$", "$x = 2 - 10^{-6}$", "$x = 10^9$"],
+      "correctIndex": 1,
+      "explanation": "Giới hạn phải $x \\to 2^+$ nhập $x = 2 + 10^{-6} = 2{,}000001$ (kết quả $\\approx 0{,}25 = 1/4$)."
+    },
+    {
+      "id": "casio3-q2",
+      "question": "Khi bấm `CALC` tại $x = 10^9$ cho một phân thức hữu tỉ và máy hiển thị `3.000000001`, điều đó chứng tỏ:",
+      "options": ["Hàm số có tiệm cận đứng $x = 3$", "Hàm số có tiệm cận ngang $y = 3$ khi $x \\to +\\infty$", "Hàm số không có giới hạn", "Giới hạn bằng $0$"],
+      "correctIndex": 1,
+      "explanation": "$\\lim_{x\\to +\\infty} f(x) = 3$ nên đường thẳng $y = 3$ là tiệm cận ngang."
+    }
+  ]
+}

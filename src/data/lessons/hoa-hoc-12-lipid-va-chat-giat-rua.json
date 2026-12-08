@@ -1,0 +1,105 @@
+{
+  "id": "hoa-hoc-12-lipid-va-chat-giat-rua",
+  "title": "Lipid, Chất béo và Chất giặt rửa",
+  "subject": "hoa_hoc",
+  "grade": "12",
+  "scope": "BOTH",
+  "examScope": "BOTH",
+  "estimatedMinutes": 20,
+  "tags": [
+    "Hóa học 12",
+    "Chương 13",
+    "Lipid",
+    "Chất béo",
+    "Xà phòng",
+    "Chất giặt rửa",
+    "HSA",
+    "TSA",
+    "IUPAC"
+  ],
+  "essence3Min": "**Chất béo (triglyceride)** bản chất là triester của glycerol ($\\text{C}_3\\text{H}_5(\\text{OH})_3$) với 3 acid béo (monocarboxylic acid mạch thẳng không nhánh, số nguyên tử $\\text{C}$ chẵn, thường 12–24 $\\text{C}$). Chất béo chứa chủ yếu gốc acid béo no (mạch thẳng xếp khít như stearic, palmitic) tồn tại ở **thể rắn (mỡ động vật)**, trong khi chất béo chứa nhiều gốc acid béo không no (có nối đôi *cis* gấp khúc như oleic, linoleic) tồn tại ở **thể lỏng (dầu thực vật)**.\n\n**Xà phòng** ($\\text{RCOONa}/\\text{RCOOK}$) và **chất giặt rửa tổng hợp** ($\\text{R}-\\text{OSO}_3\\text{Na}$ hoặc $\\text{R}-\\text{C}_6\\text{H}_4-\\text{SO}_3\\text{Na}$) đều là chất hoạt động bề mặt mang cấu trúc hai phần đối lập: một **đuôi hydrocarbon dài kị nước** nhưng tan tốt trong dầu mỡ và một **đầu ion phân cực ưa nước**. Khi giặt rửa, các phân tử này bao quanh vết dầu mỡ để xé nhỏ và phân tán vết bẩn vào nước.\n\nĐiểm phân biệt thực tiễn quan trọng nhất: trong **nước cứng** (chứa nhiều $\\text{Ca}^{2+}, \\text{Mg}^{2+}$), đầu carboxylate ($-\\text{COO}^-$) của xà phòng **tạo kết tủa trắng không tan bám cặn lên sợi vải** và làm mất tác dụng tẩy rửa; trong khi muối $\\text{Ca}^{2+}, \\text{Mg}^{2+}$ của chất giặt rửa tổng hợp vẫn tan tốt nên giữ nguyên hiệu quả làm sạch.",
+  "coreFormulas": [
+    {
+      "label": "Hydrogen hóa chất béo lỏng thành rắn",
+      "latex": "(\\text{C}_{17}\\text{H}_{33}\\text{COO})_3\\text{C}_3\\text{H}_5 + 3\\text{H}_2 \\xrightarrow{\\text{Ni},\\ t^\\circ,\\ p} (\\text{C}_{17}\\text{H}_{35}\\text{COO})_3\\text{C}_3\\text{H}_5",
+      "note": "Chuyển triolein (lỏng, $M = 884$) thành tristearin (rắn, $M = 890$) để sản xuất bơ thực vật và thuận tiện bảo quản."
+    },
+    {
+      "label": "Xà phòng hóa chất béo (tỉ lệ 1 : 3 NaOH)",
+      "latex": "(\\text{RCOO})_3\\text{C}_3\\text{H}_5 + 3\\text{NaOH} \\xrightarrow{t^\\circ} 3\\text{RCOONa} + \\text{C}_3\\text{H}_5(\\text{OH})_3",
+      "note": "Sản phẩm luôn có glycerol $\\text{C}_3\\text{H}_5(\\text{OH})_3$ ($M = 92$). Bảo toàn khối lượng: $m_{\\text{chất béo}} + m_{\\text{NaOH}} = m_{\\text{xà phòng}} + m_{\\text{glycerol}}$."
+    },
+    {
+      "label": "Các acid béo và triglyceride trọng tâm",
+      "latex": "\\text{Palmitic } (\\text{C}_{15}\\text{H}_{31}\\text{COOH}, M_{\\text{tri}}=806);\\ \\text{Stearic } (\\text{C}_{17}\\text{H}_{35}\\text{COOH}, M_{\\text{tri}}=890);\\ \\text{Oleic } (\\text{C}_{17}\\text{H}_{33}\\text{COOH}, M_{\\text{tri}}=884)",
+      "note": "Ngoài ra cần nhớ acid béo không no thiết yếu: **Linoleic acid** ($\\text{C}_{17}\\text{H}_{31}\\text{COOH}$, 2 nối đôi, **omega-6**, $M_{\\text{tri}} = 878$) và **$\\alpha$-Linolenic acid** ($\\text{C}_{17}\\text{H}_{29}\\text{COOH}$, 3 nối đôi, **omega-3**, $M_{\\text{tri}} = 872$). Quy tắc đánh số omega: đếm từ nhóm $-\\text{CH}_3$ cuối mạch."
+    }
+  ],
+  "hsaStream": {
+    "focus": "Trọng tâm HSA Q02: Bài toán bảo toàn khối lượng xà phòng hóa 3 bước ($n_{\\text{NaOH}} = 3n_{\\text{glycerol}}$), bài toán tính chỉ số xà phòng hóa, và nhận diện acid béo omega-3 / omega-6.",
+    "tips": [
+      "Thuộc nhanh $M$ của 5 triglyceride: Tripalmitin (806), Trilinolenin (872), Trilinolein (878), Triolein (884), Tristearin (890).",
+      "Chỉ số xà phòng hóa = số mg $\\text{KOH}$ cần để xà phòng hóa hết triglyceride và trung hòa hết acid béo tự do trong 1 g chất béo (nhớ đổi đơn vị g sang mg: $\\times 1000$)."
+    ],
+    "miniExample": "Trong 1 g chất béo có $0,89\\text{ g}$ tristearin ($M = 890$) và $0,0568\\text{ g}$ stearic acid ($M = 284$). Tổng $n_{\\text{KOH}} = 3 \\times 0,001 + 0,0002 = 0,0032\\text{ mol} \\implies m_{\\text{KOH}} = 0,0032 \\times 56 \\times 1000 = 179,2\\text{ mg}$."
+  },
+  "tsaStream": {
+    "focus": "Trọng tâm TSA: Quy trình thí nghiệm xà phòng hóa dầu ăn trong bát sứ, vai trò của dung dịch $\\text{NaCl}$ bão hòa nóng và tính phân hủy sinh học của chất giặt rửa.",
+    "tips": [
+      "Đun sôi nhẹ và khuấy liên tục giúp tăng diện tích tiếp xúc giữa dầu ăn và dung dịch kiềm, đẩy nhanh tốc độ phản ứng; thêm vài giọt nước cất định kỳ để giữ thể tích hỗn hợp không đổi (tránh cháy khét).",
+      "Rót $\\text{NaCl}$ bão hòa nóng nhằm làm giảm độ tan của muối acid béo (xà phòng) và tăng khối lượng riêng lớp nước, giúp lớp xà phòng rắn màu trắng nổi lên trên.",
+      "Chất giặt rửa tổng hợp mạch không phân nhánh dễ bị vi sinh vật phân hủy sinh học nên thân thiện môi trường hơn loại mạch phân nhánh."
+    ],
+    "miniExample": "Nếu thay dầu thực vật bằng dầu bôi trơn máy (hydrocarbon) trong thí nghiệm xà phòng hóa, sẽ không thu được lớp xà phòng nổi lên vì hydrocarbon không có nhóm chức ester."
+  },
+  "practice": [
+    {
+      "id": "hh12-c13-2-q1",
+      "question": "Acid béo nào sau đây thuộc nhóm omega-3 thiết yếu đối với cơ thể người?",
+      "options": [
+        "Stearic acid.",
+        "Palmitic acid.",
+        "Linoleic acid.",
+        "α-Linolenic acid."
+      ],
+      "correctIndex": 3,
+      "explanation": "$\\alpha$-Linolenic acid ($\\text{C}_{17}\\text{H}_{29}\\text{COOH}$) có liên kết đôi đầu tiên ở vị trí $\\text{C}_3$ tính từ đầu $-\\text{CH}_3$ (omega-3); linoleic acid thuộc nhóm omega-6; stearic acid và palmitic acid là acid béo no.\n**Chốt từ khóa**: Đếm từ đầu $-\\text{CH}_3$: $\\alpha$-linolenic = omega-3, linoleic = omega-6."
+    },
+    {
+      "id": "hh12-c13-2-q2",
+      "question": "Khi giặt rửa quần áo bằng nước cứng (chứa nhiều $\\text{Ca}^{2+}, \\text{Mg}^{2+}$), vì sao không nên dùng xà phòng mà ưu tiên dùng chất giặt rửa tổng hợp?",
+      "options": [
+        "Xà phòng không tạo được bọt trong mọi loại nước.",
+        "Xà phòng tạo kết tủa với $\\text{Ca}^{2+}, \\text{Mg}^{2+}$ làm giảm tác dụng giặt rửa và bám lên sợi vải.",
+        "Chất giặt rửa tổng hợp hòa tan hoàn toàn ion $\\text{Ca}^{2+}$ thành chất khí bay ra ngoài.",
+        "Xà phòng bị thủy phân hoàn toàn trong nước cứng tạo ra glycerol."
+      ],
+      "correctIndex": 1,
+      "explanation": "Muối $\\text{Ca}^{2+}, \\text{Mg}^{2+}$ của acid béo (xà phòng) không tan nên lắng cặn lên bề mặt vải làm hỏng vải và mất khả năng tẩy rửa, còn muối $\\text{Ca}^{2+}, \\text{Mg}^{2+}$ của alkyl sulfate hoặc alkylbenzene sulfonate (chất giặt rửa tổng hợp) tan tốt trong nước.\n**Chốt từ khóa**: Xà phòng + nước cứng $\\rightarrow$ kết tủa bám vải; chất giặt rửa tổng hợp $\\rightarrow$ muối tan."
+    },
+    {
+      "id": "hh12-c13-2-q3",
+      "question": "Xét thí nghiệm xà phòng hóa: đun sôi nhẹ hỗn hợp $1\\text{ g}$ dầu thực vật và $2,5\\text{ mL}$ dung dịch $\\text{NaOH } 40\\%$ trong bát sứ, khuấy đều và thêm vài giọt nước cất định kỳ; sau 8 phút rót $5\\text{ mL}$ dung dịch $\\text{NaCl}$ bão hòa nóng rồi để nguội.\n(a) Ở bước đun sôi, việc khuấy liên tục giúp tăng diện tích tiếp xúc giữa dầu ăn và dung dịch kiềm, đẩy nhanh tốc độ phản ứng.\n(b) Thêm dung dịch $\\text{NaCl}$ bão hòa nóng nhằm mục đích ngăn chặn phản ứng thủy phân xà phòng.\n(c) Sau khi để nguội thu được hỗn hợp tách lớp, trong đó lớp chất rắn màu trắng nổi lên trên chứa muối sodium của các acid béo.\n(d) Nếu thay dầu thực vật bằng dầu bôi trơn máy (thành phần chính là hydrocarbon), hiện tượng thu được vẫn hoàn toàn tương tự.\n\nTổ hợp nhận định Đúng/Sai theo thứ tự (a)–(b)–(c)–(d) là:",
+      "options": [
+        "Đúng – Sai – Đúng – Sai",
+        "Đúng – Đúng – Đúng – Sai",
+        "Sai – Sai – Đúng – Đúng",
+        "Đúng – Sai – Sai – Đúng"
+      ],
+      "correctIndex": 0,
+      "explanation": "(a) **Đúng**: Đun nóng và khuấy đều làm tăng tốc độ phản ứng dị thể giữa hai pha dầu và nước.\n(b) **Sai**: $\\text{NaCl}$ bão hòa nóng nhằm làm giảm độ tan của muối xà phòng và tăng khối lượng riêng lớp nước để tách xà phòng nổi lên trên.\n(c) **Đúng**: Muối $\\text{RCOONa}$ nhẹ hơn nước muối bão hòa và ít tan nên nổi thành lớp rắn màu trắng phía trên.\n(d) **Sai**: Dầu bôi trơn là hydrocarbon, không chứa nhóm chức ester nên không xảy ra phản ứng xà phòng hóa.\n**Chốt từ khóa**: $\\text{NaCl}$ bão hòa = tách lớp (salting out), không phải ngăn thủy phân."
+    },
+    {
+      "id": "hh12-c13-2-q4",
+      "question": "Chỉ số xà phòng hóa là số miligam $\\text{KOH}$ cần để xà phòng hóa hết triglyceride và trung hòa hết acid béo tự do có trong $1\\text{ g}$ chất béo. Một mẫu chất béo chứa $89\\%$ tristearin và $5,68\\%$ stearic acid về khối lượng, phần còn lại không phản ứng với $\\text{KOH}$. Chỉ số xà phòng hóa của mẫu chất béo trên bằng bao nhiêu?",
+      "options": [
+        "168,0",
+        "179,2",
+        "190,4",
+        "112,0"
+      ],
+      "correctIndex": 1,
+      "explanation": "Bước 1: Trong $1\\text{ g}$ chất béo có $0,89\\text{ g}$ tristearin ($M = 890$) và $0,0568\\text{ g}$ stearic acid ($M = 284$).\nBước 2: Tính số mol $\\text{KOH}$:\n- $n_{\\text{tristearin}} = \\frac{0,89}{890} = 0,001\\text{ mol} \\implies n_{\\text{KOH (1)}} = 3 \\times 0,001 = 0,003\\text{ mol}$.\n- $n_{\\text{stearic acid}} = \\frac{0,0568}{284} = 0,0002\\text{ mol} \\implies n_{\\text{KOH (2)}} = 0,0002\\text{ mol}$.\nBước 3: Tổng $n_{\\text{KOH}} = 0,0032\\text{ mol} \\implies m_{\\text{KOH}} = 0,0032 \\times 56 = 0,1792\\text{ g} = 179,2\\text{ mg}$.\n**Chốt từ khóa**: 1 triglyceride cần $3\\text{ KOH}$; 1 acid béo cần $1\\text{ KOH}$; đổi ra mg."
+    }
+  ]
+}

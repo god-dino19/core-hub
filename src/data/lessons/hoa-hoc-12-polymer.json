@@ -1,0 +1,154 @@
+{
+  "id": "hoa-hoc-12-polymer",
+  "title": "Đại cương Polymer và Vật liệu Polymer",
+  "subject": "hoa_hoc",
+  "grade": "12",
+  "scope": "BOTH",
+  "examScope": "BOTH",
+  "estimatedMinutes": 25,
+  "tags": [
+    "Hóa học 12",
+    "Chương 16",
+    "Polymer",
+    "Chất dẻo",
+    "Tơ",
+    "Cao su",
+    "Keo dán",
+    "HSA",
+    "TSA",
+    "IUPAC"
+  ],
+  "essence3Min": "Polymer là hợp chất có phân tử khối rất lớn do nhiều mắt xích liên kết với nhau. Để tổng hợp polymer từ monomer, có hai phương pháp nền tảng:\n- **Trùng hợp**: monomer có liên kết đôi $\\text{C}=\\text{C}$ hoặc vòng kém bền (như caprolactam) mở liên kết nối trực tiếp với nhau, **không tách loại phân tử nhỏ**.\n- **Trùng ngưng**: monomer có ít nhất hai nhóm chức phản ứng được với nhau (như $-\\text{NH}_2$ và $-\\text{COOH}$), mỗi lần nối mạch **tách ra phân tử nhỏ** thường là $\\text{H}_2\\text{O}$.\n\nTính chất cơ lý của vật liệu do cấu trúc mạch chi phối: polymer **mạch không nhánh** (PE, PVC, tơ sợi) có thể kéo sợi hoặc nấu chảy tái chế; trong khi polymer có cầu nối ngang thành **mạng không gian** (cao su lưu hóa có cầu $-\\text{S}-\\text{S}-$, nhựa poly(phenol formaldehyde), keo dán epoxy hoặc poly(urea-formaldehyde) sau đóng rắn) rất cứng bền, **không nóng chảy và không hòa tan**.",
+  "coreFormulas": [
+    {
+      "label": "Phản ứng cắt mạch polymer (thủy phân tơ polyamide)",
+      "latex": "[-\\text{NH}-(\\text{CH}_2)_5-\\text{CO}-]_n + n\\text{NaOH} \\xrightarrow{t^\\circ} n\\text{H}_2\\text{N}-(\\text{CH}_2)_5-\\text{COONa}",
+      "note": "Liên kết amide ($-\\text{CO}-\\text{NH}-$) của tơ capron, nylon-6,6 và tơ tằm bị cắt đứt trong môi trường acid hoặc kiềm mạnh."
+    },
+    {
+      "label": "Phản ứng giữ nguyên mạch polymer",
+      "latex": "[-\\text{CH}_2-\\text{CH(OOCCH}_3)-]_n + n\\text{NaOH} \\xrightarrow{t^\\circ} [-\\text{CH}_2-\\text{CH(OH)}-]_n + n\\text{CH}_3\\text{COONa}",
+      "note": "Thủy phân poly(vinyl acetate) thành poly(vinyl alcohol) vẫn giữ nguyên khung mạch chính carbon."
+    },
+    {
+      "label": "Hệ số polymer hóa và đồng trùng hợp",
+      "latex": "n = \\frac{M_{\\text{polymer}}}{M_{\\text{mắt xích}}}",
+      "note": "Cao su buna-S là đồng trùng hợp buta-1,3-diene ($M = 54$, có 1 nối đôi $\\text{C}=\\text{C}$ cộng $1\\text{ Br}_2$) và styrene ($M = 104$, không cộng nước $\\text{Br}_2$)."
+    }
+  ],
+  "hsaStream": {
+    "focus": "Trọng tâm HSA Q02: Phân loại trùng hợp vs trùng ngưng, bẫy phân loại 3 nhóm tơ (tơ visco và tơ cellulose acetate là tơ bán tổng hợp), tính hệ số polymer hóa $n$ và tỉ lệ mắt xích đồng trùng hợp (buna-S / buna-N).",
+    "tips": [
+      "Tơ tự nhiên: bông, đay, gai, len lông cừu, tơ tằm. Tơ bán tổng hợp: tơ visco, tơ cellulose acetate. Tơ tổng hợp: nylon-6,6, capron, nitron (olon).",
+      "Keo dán kết dính bề mặt hai vật liệu rắn mà không làm biến đổi bản chất hóa học của vật liệu được dán."
+    ],
+    "miniExample": "PVC ($-\\text{CH}_2-\\text{CHCl}-$, $M_{\\text{mắt xích}} = 62,5$) có phân tử khối trung bình $312\\,500$ $\\implies n = \\frac{312\\,500}{62,5} = 5000$."
+  },
+  "tsaStream": {
+    "focus": "Trọng tâm TSA: Ô nhiễm rác thải nhựa và khí độc sinh ra khi đốt các loại polymer khác nhau.",
+    "tips": [
+      "Đốt nhựa PVC sinh khí $\\text{HCl}$ gây ăn mòn và dioxin cực độc.",
+      "Đốt tơ nitron (chứa nhóm $-\\text{CN}$) sinh khí $\\text{HCN}$ cực độc.",
+      "Chôn lấp nhựa làm đất giảm khả năng giữ nước, giữ dinh dưỡng và tiêu diệt vi sinh vật có lợi."
+    ],
+    "miniExample": "Khi xử lý rác thải nhựa, không nên đốt PVC hoặc tơ nitron ở điều kiện thường vì sẽ giải phóng các khí độc như $\\text{HCl}$, dioxin và $\\text{HCN}$."
+  },
+  "practice": [
+    {
+      "id": "hh12-c16-q1",
+      "question": "Loại tơ nào sau đây thuộc loại tơ bán tổng hợp?",
+      "options": [
+        "Tơ tằm.",
+        "Tơ nylon-6,6.",
+        "Tơ visco.",
+        "Tơ nitron."
+      ],
+      "correctIndex": 2,
+      "explanation": "Tơ tằm là tơ tự nhiên; tơ nylon-6,6 và tơ nitron là tơ tổng hợp; tơ visco (cùng tơ cellulose acetate) được chế biến hóa học từ cellulose tự nhiên nên là **tơ bán tổng hợp**.\n**Chốt từ khóa**: Tơ bán tổng hợp = tơ visco, tơ cellulose acetate."
+    },
+    {
+      "id": "hh12-c16-q2",
+      "question": "Nhận định nào sau đây sai khi nói về các loại keo dán tổng hợp?",
+      "options": [
+        "Nhựa vá săm là dung dịch dạng keo của cao su trong dung môi hữu cơ.",
+        "Keo dán epoxy gồm hai thành phần là hợp chất chứa hai nhóm epoxy ở hai đầu và chất đóng rắn.",
+        "Keo dán poly(urea-formaldehyde) được tổng hợp từ urea và formaldehyde.",
+        "Sau khi đóng rắn, keo dán epoxy tạo thành polymer có cấu trúc mạch không nhánh."
+      ],
+      "correctIndex": 3,
+      "explanation": "Bản chất đóng rắn của keo dán epoxy (và poly(urea-formaldehyde)) là tạo polymer có **cấu trúc mạng không gian** bền chắc, không nóng chảy và không hòa tan.\n**Chốt từ khóa**: Keo epoxy đóng rắn $\\rightarrow$ mạng không gian."
+    },
+    {
+      "id": "hh12-c16-q3",
+      "question": "Xét các phát biểu về tổng hợp và tính chất hóa học của polymer:\n(a) Poly(phenol formaldehyde) (PPF) và tơ nylon-6,6 đều được điều chế bằng phản ứng trùng ngưng.\n(b) Lưu hóa cao su thiên nhiên là phản ứng tăng mạch polymer tạo cấu trúc mạng không gian.\n(c) Thủy phân hoàn toàn poly(vinyl acetate) trong dung dịch $\\text{NaOH}$ đun nóng là phản ứng cắt mạch polymer.\n(d) Không nên giặt quần áo bằng len lông cừu hoặc tơ tằm với xà phòng có độ kiềm cao.\n\nTổ hợp nhận định Đúng/Sai theo thứ tự (a)–(b)–(c)–(d) là:",
+      "options": [
+        "Đúng – Đúng – Sai – Đúng",
+        "Đúng – Sai – Sai – Đúng",
+        "Sai – Đúng – Đúng – Đúng",
+        "Đúng – Đúng – Đúng – Sai"
+      ],
+      "correctIndex": 0,
+      "explanation": "(a) **Đúng**: PPF (phenol + formaldehyde) và tơ nylon-6,6 (hexamethylenediamine + adipic acid) đều trùng ngưng tách $\\text{H}_2\\text{O}$.\n(b) **Đúng**: Lưu hóa tạo các cầu nối $-\\text{S}-\\text{S}-$ nối ngang mạch polyisoprene.\n(c) **Sai**: Thủy phân nhánh $-\\text{OOCCH}_3$ thành $-\\text{OH}$ tạo poly(vinyl alcohol) vẫn giữ nguyên khung mạch chính carbon (phản ứng giữ nguyên mạch).\n(d) **Đúng**: Len và tơ tằm có bản chất protein chứa liên kết peptide/amide dễ bị thủy phân trong môi trường kiềm mạnh.\n**Chốt từ khóa**: Thủy phân nhánh acetate = giữ nguyên mạch; tơ tằm/len kị kiềm."
+    },
+    {
+      "id": "hh12-c16-q4",
+      "question": "Một đoạn mạch poly(vinyl chloride) (PVC) có phân tử khối trung bình là $312\\,500\\text{ amu}$. Số mắt xích (hệ số polymer hóa $n$) trong đoạn mạch PVC trên là bao nhiêu?",
+      "options": [
+        "4000",
+        "4500",
+        "5000",
+        "5500"
+      ],
+      "correctIndex": 2,
+      "explanation": "Mắt xích PVC là $-\\text{CH}_2-\\text{CHCl}-$, có phân tử khối $M_{\\text{mắt xích}} = 12 \\times 2 + 3 + 35,5 = 62,5$.\nSố mắt xích: $n = \\frac{312\\,500}{62,5} = 5000$.\n**Chốt từ khóa**: $M_{\\text{mắt xích PVC}} = 62,5$."
+    },
+    {
+      "id": "hh12-c16-q5",
+      "question": "Cao su buna-S được tổng hợp bằng cách đồng trùng hợp buta-1,3-diene ($\\text{C}_4\\text{H}_6$) và styrene ($\\text{C}_8\\text{H}_8$). Khi cho $5,32\\text{ g}$ một mẫu cao su buna-S phản ứng cộng tối đa với dung dịch bromine thì cần vừa đủ $9,6\\text{ g } \\text{Br}_2$ (vòng benzene không phản ứng). Tỉ lệ số mắt xích buta-1,3-diene chia cho số mắt xích styrene trong mẫu cao su trên bằng bao nhiêu?",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "1"
+      ],
+      "correctIndex": 1,
+      "explanation": "Bước 1: Mỗi mắt xích buta-1,3-diene ($-\\text{CH}_2-\\text{CH}=\\text{CH}-\\text{CH}_2-$, $M = 54$) chứa 1 liên kết đôi $\\text{C}=\\text{C}$ nên cộng $1\\text{ mol Br}_2$; mắt xích styrene ($M = 104$) không cộng nước $\\text{Br}_2$.\nBước 2: $n_{\\text{Br}_2} = \\frac{9,6}{160} = 0,06\\text{ mol} \\implies n_{\\text{C}_4\\text{H}_6} = 0,06\\text{ mol} \\implies m_{\\text{C}_4\\text{H}_6} = 0,06 \\times 54 = 3,24\\text{ g}$.\nBước 3: $m_{\\text{styrene}} = 5,32 - 3,24 = 2,08\\text{ g} \\implies n_{\\text{styrene}} = \\frac{2,08}{104} = 0,02\\text{ mol}$.\nBước 4: Tỉ lệ $\\frac{n_{\\text{C}_4\\text{H}_6}}{n_{\\text{styrene}}} = \\frac{0,06}{0,02} = 3$.\n**Chốt từ khóa**: Chỉ mắt xích buta-1,3-diene ($M = 54$) cộng $\\text{Br}_2$."
+    },
+    {
+      "id": "hh12-c16-q6",
+      "question": "Trong công nghiệp gỗ và xây dựng, keo dán poly(urea-formaldehyde) được dùng để dán gỗ ván ép. Để đóng rắn keo poly(urea-formaldehyde), người ta thường bổ sung thêm chất đóng rắn nào sau đây?",
+      "options": [
+        "$\\text{NaCl}$ hoặc $\\text{KNO}_3$.",
+        "$\\text{NH}_4\\text{Cl}$ hoặc oxalic acid.",
+        "$\\text{NaOH}$ hoặc $\\text{Ca(OH)}_2$.",
+        "Ethanol hoặc acetone."
+      ],
+      "correctIndex": 1,
+      "explanation": "Để đóng rắn keo poly(urea-formaldehyde) tạo mạng không gian bền chắc, người ta thường bổ sung thêm chất đóng rắn có tính acid nhẹ hoặc muối tạo môi trường acid như $\\text{NH}_4\\text{Cl}$ hoặc oxalic acid.\n**Chốt từ khóa**: Đóng rắn poly(urea-formaldehyde) $\\rightarrow$ $\\text{NH}_4\\text{Cl}$ hoặc oxalic acid."
+    },
+    {
+      "id": "hh12-c16-q7",
+      "question": "Vì sao nhựa vá săm (dung dịch dạng keo của cao su trong dung môi hữu cơ) không cần phối trộn chất đóng rắn hai thành phần như keo dán epoxy?",
+      "options": [
+        "Vì nhựa vá săm tự phản ứng với oxygen không khí tạo mạng không gian.",
+        "Vì dung môi hữu cơ bay hơi nhanh để lại lớp màng cao su dính chặt lên bề mặt săm xe mà không cần phản ứng tạo mạng không gian tại chỗ.",
+        "Vì cao su trong nhựa vá săm đã bị cắt mạch hoàn toàn thành monomer.",
+        "Vì nhựa vá săm chỉ dùng để dán các vật liệu kim loại."
+      ],
+      "correctIndex": 1,
+      "explanation": "Nhựa vá săm hoạt động theo cơ chế vật lý: dung môi hữu cơ bay hơi nhanh, để lại lớp màng cao su bám dính chặt lên bề mặt săm xe mà không cần phản ứng hóa học tạo mạng không gian tại chỗ như keo epoxy.\n**Chốt từ khóa**: Nhựa vá săm = bay hơi dung môi hữu cơ."
+    },
+    {
+      "id": "hh12-c16-q8",
+      "question": "Nhận định về cơ chế hoạt động của keo dán tổng hợp nào sau đây là đúng?",
+      "options": [
+        "Keo dán kết dính hai vật liệu rắn nhờ hòa tan và làm biến đổi hoàn toàn bản chất hóa học của vật liệu cần dán.",
+        "Keo dán kết dính bề mặt hai vật liệu rắn mà không làm biến đổi bản chất của vật liệu được kết dính.",
+        "Mọi loại keo dán đều phải đun nóng chảy ở nhiệt độ trên $200\\ ^\\circ\\text{C}$ mới kết dính được.",
+        "Keo dán epoxy chỉ gồm một thành phần duy nhất là chất đóng rắn amine."
+      ],
+      "correctIndex": 1,
+      "explanation": "Khái niệm chuẩn: Keo dán là vật liệu có khả năng kết dính bề mặt của hai vật liệu rắn khác nhau (hoặc giống nhau) mà **không làm biến đổi bản chất hóa học** của các vật liệu được kết dính.\n**Chốt từ khóa**: Keo dán $\\rightarrow$ không làm biến đổi bản chất vật liệu."
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "id": "van-10-12-chien-thuat-doc-hieu-van-ban-dai",
+  "title": "Chiến thuật Đọc hiểu Văn bản Dài (800–1.000 từ) & Bóc bẫy 5 Dạng Câu hỏi",
+  "subject": "ngu_van",
+  "grade": "12",
+  "scope": "BOTH",
+  "examScope": "BOTH",
+  "visualModelId": "lit-text-highlighter",
+  "estimatedMinutes": 22,
+  "tags": ["Ngữ văn 10-12", "Skimming", "Scanning", "All-or-Nothing TSA"],
+  "essence3Min": "Đọc một bài văn bản dài gần 1.000 từ trên màn hình máy tính dưới áp lực 15 phút/bài (TSA) hoặc 1,2 phút/câu (HSA) mà đọc từ chữ đầu đến chữ cuối giống như đi siêu thị đẩy xe hết mọi dãy hàng chỉ để mua 3 món đồ: **chắc chắn hết giờ**.\n\nQuy trình chuẩn của người thi điểm cao là **3 bước Đọc Tốc Độ**:\n1. **Skimming vĩ mô (60–90 giây):** Đọc lướt tiêu đề, sa-pô, **câu đầu và câu cuối mỗi đoạn** để vẽ \"bản đồ vị trí\" trong đầu.\n2. **Bắt từ khóa câu hỏi:** Tách **Từ khóa cứng** (tên riêng *IEA, CBAM, Virginia*, con số *2,9 Wh, 2026*) và **Từ khóa mềm** (động/tính từ có thể bị diễn đạt lại bằng từ đồng nghĩa).\n3. **Micro-Scanning (Đọc quét vi mô):** Nhảy thẳng đến đoạn chứa từ khóa, đối chiếu từng chữ và **tuyệt đối không suy diễn kiến thức ngoài bài**.\n\n### Bảng tổng hợp các loại bẫy đọc hiểu dài & Cách hóa giải\n| Dạng câu hỏi | Loại bẫy thường gặp | Dấu hiệu nhận diện bẫy | Quy tắc bóc bẫy |\n| --- | --- | --- | --- |\n| **Chọn 1/4 đáp án** | Bẫy quá rộng hoặc quá hẹp (câu Ý chính); đánh tráo chi tiết nhỏ | Đáp án chỉ đúng cho 1 đoạn nhỏ nhưng lại nhận là ý chính toàn bài | Đáp án ý chính phải bao trùm từ Mở bài đến Kết bài |\n| **Đúng / Sai nhiều mệnh đề** | **Bẫy từ tuyệt đối hóa**; Bẫy đảo ngược nhân – quả; Bẫy ngoài phạm vi | Mệnh đề chứa từ *luôn luôn, tất cả, hoàn toàn, duy nhất, không thể*; hoặc đảo nguyên nhân thành hệ quả | Tách mệnh đề thành Chủ thể + Hành động, soi đối chiếu từng từ chỉ mức độ với bài gốc |\n| **Kéo – Thả tóm tắt** | Bẫy sai trật tự thời gian/logic; khớp từ khóa nhưng lệch ngữ pháp | Ghép vào thấy câu bị cụt nghĩa hoặc sai quan hệ từ (*tuy nhiên, do đó*) | Xác định trước từ loại ô trống và đọc kỹ từ nối logic; điền ô dễ trước để loại trừ |\n| **Điền từ giới hạn số tiếng** | Tự đổi dạng từ; vượt quá số tiếng quy định; thừa dấu câu/khoảng trắng | Đề yêu cầu *\"không quá HAI tiếng\"* nhưng gõ 3 tiếng hoặc đổi danh từ thành động từ | Đoán từ loại ô trống, trích **nguyên văn** từ bài đọc và đếm kỹ số tiếng |",
+  "coreFormulas": [
+    {
+      "label": "Luật sinh tử TSA: All-or-Nothing (Tất cả hoặc Không)",
+      "latex": "\\text{Đúng } 4/4 \\text{ ý} \\Rightarrow 100\\% \\text{ điểm} \\quad|\\quad \\text{Sai } 1/4 \\text{ ý} \\Rightarrow 0 \\text{ điểm}",
+      "note": "Tuyệt đối không làm ẩu hay đoán mò từng ý trong bảng Đúng/Sai 4 mệnh đề hoặc Kéo–Thả của TSA."
+    }
+  ],
+  "hsaStream": {
+    "focus": "Trọng tâm HSA (5 chùm × 5 câu): Toàn bộ 25 câu đọc hiểu đều là trắc nghiệm 1/4 và tính điểm độc lập từng câu.",
+    "tips": [
+      "Đánh nhanh câu nhận biết/chi tiết trong 30–40 giây để dành thời gian cho câu suy luận ý chính, thái độ tác giả.",
+      "Ngữ liệu HSA trải rộng cả thơ, truyện, sử học, nghệ thuật (500–1.000 từ)."
+    ],
+    "miniExample": "Dựa vào Đoạn 2 bài AI & Năng lượng, câu hỏi chi tiết mức tiêu thụ điện truy vấn AI (2,9 Wh so với 0,3 Wh) giải trong chưa đầy 20 giây."
+  },
+  "tsaStream": {
+    "focus": "Trọng tâm TSA (2 bài × 10 câu): Chia đôi màn hình trái/phải với 5 dạng câu hỏi và chấm điểm IRT 2 tham số theo luật All-or-Nothing.",
+    "tips": [
+      "Với câu **Điền từ giới hạn số tiếng**, trích nguyên văn 100% từ trong bài đọc, không tự biến đổi từ loại và đếm kỹ số tiếng.",
+      "Sử dụng **Trạm Đọc Hiểu & Bóc Tách Văn Bản** bên trên để luyện tô màu từ khóa tuyệt đối hóa bẫy Đúng/Sai."
+    ],
+    "miniExample": "Mệnh đề *\"Tất cả các trung tâm dữ liệu AI đều có thể vận hành 24/7 chỉ bằng năng lượng mặt trời\"* mắc bẫy từ tuyệt đối hóa (*\"Tất cả\", \"chỉ bằng\"*) $\\Rightarrow$ **Sai**."
+  },
+  "practice": [
+    {
+      "id": "van-c5-q1",
+      "question": "[M1 – Điền từ TSA] Đoạn 4 bài AI & Năng lượng viết: *\"Các nguồn năng lượng tái tạo như năng lượng mặt trời và năng lượng gió lại mang tính chập chờn, phụ thuộc hoàn toàn vào điều kiện thời tiết.\"* Từ **không quá HAI tiếng** trích nguyên văn điền vào chỗ trống *\"Điểm yếu cố hữu của năng lượng tái tạo là mang tính _______\"* là:",
+      "options": ["chập chờn", "ổn định", "phụ thuộc hoàn toàn", "thiếu hụt đắt đỏ"],
+      "correctIndex": 0,
+      "explanation": "Đáp án A (\"chập chờn\"): Gồm đúng 2 tiếng, trích nguyên văn từ Đoạn 4 và khớp ngữ pháp sau \"mang tính...\"."
+    },
+    {
+      "id": "van-c5-q2",
+      "question": "[M1 – Chuẩn HSA] Theo ngữ liệu về AI, mức tiêu thụ điện năng của một truy vấn tìm kiếm tích hợp AI so với tìm kiếm truyền thống trên Google là bao nhiêu?",
+      "options": [
+        "Thấp hơn khoảng 10 lần.",
+        "Gấp gần 10 lần (khoảng 2,9 Wh so với 0,3 Wh).",
+        "Tương đương khí thải của 5 chiếc ô tô chạy xăng.",
+        "Chỉ tiêu tốn 0,3 Wh điện năng."
+      ],
+      "correctIndex": 1,
+      "explanation": "Đáp án B: Đoạn 2 nêu rõ truy vấn AI tốn ~2,9 Wh, gấp gần 10 lần tìm kiếm Google truyền thống (~0,3 Wh)."
+    },
+    {
+      "id": "van-c5-q3",
+      "question": "[M2 – Chuẩn HSA] Theo Đoạn 4, nguyên nhân trực tiếp buộc các tập đoàn công nghệ lớn vẫn phải ký hợp đồng mua điện từ nhà máy nhiệt điện than và khí đốt là gì?",
+      "options": [
+        "Nhiệt điện có chi phí xây dựng trung tâm dữ liệu rẻ hơn pin lưu trữ.",
+        "Các chính phủ cấm dùng năng lượng gió cho siêu máy tính.",
+        "Năng lượng tái tạo không ổn định 24/7 và hệ thống lưu trữ pin (BESS) quy mô lớn còn thiếu hụt, đắt đỏ.",
+        "Các tập đoàn công nghệ không cam kết cắt giảm carbon."
+      ],
+      "correctIndex": 2,
+      "explanation": "Đáp án C: Đoạn 4 nêu đủ hai vế: trung tâm dữ liệu cần chạy 24/7 trong khi năng lượng tái tạo \"chập chờn\" và pin BESS thiếu hụt, đắt đỏ."
+    },
+    {
+      "id": "van-c5-q4",
+      "question": "[M2 – Kéo thả TSA] Ghép đúng 3 cụm từ vào sơ đồ giải pháp hạ tầng AI: (1) Giải pháp Phần cứng | (2) Giải pháp Phần mềm | (3) Giải pháp Nguồn cấp điện — với (a) *Tối ưu hóa kiến trúc vi chip GPU*, (b) *Lò phản ứng hạt nhân mô-đun nhỏ (SMRs)*, (c) *Thuật toán Pruning và Quantization*.",
+      "options": ["1-(a), 2-(c), 3-(b)", "1-(c), 2-(a), 3-(b)", "1-(b), 2-(c), 3-(a)", "1-(a), 2-(b), 3-(c)"],
+      "correctIndex": 0,
+      "explanation": "Đáp án A: Vi chip GPU thuộc Phần cứng (a); thuật toán Pruning/Quantization thuộc Phần mềm (c); lò SMRs thuộc Nguồn cấp điện (b)."
+    },
+    {
+      "id": "van-c5-q5",
+      "question": "[M3 – Đúng/Sai TSA All-or-Nothing] Xét 4 mệnh đề: (a) *Huấn luyện AI tiêu tốn điện năng dài hạn hơn suy luận*; (b) *Tất cả trung tâm dữ liệu AI đều chạy 24/7 chỉ bằng điện mặt trời không cần pin*; (c) *ĐH Massachusetts Amherst so sánh phát thải huấn luyện 1 AI lớn với 5 ô tô chạy xăng suốt vòng đời*; (d) *AI chỉ tốn điện khi huấn luyện, truy vấn không tốn điện*. Tổ hợp đúng là:",
+      "options": [
+        "(a) Đúng, (b) Sai, (c) Đúng, (d) Sai",
+        "(a) Sai, (b) Sai, (c) Đúng, (d) Sai",
+        "(a) Sai, (b) Đúng, (c) Đúng, (d) Sai",
+        "(a) Sai, (b) Sai, (c) Sai, (d) Đúng"
+      ],
+      "correctIndex": 1,
+      "explanation": "Đáp án B: (a) Sai (suy luận mới tốn dài hạn); (b) Sai (bẫy tuyệt đối hóa \"Tất cả\", \"không cần\"); (c) Đúng; (d) Sai (tốn ở cả hai giai đoạn)."
+    }
+  ]
+}

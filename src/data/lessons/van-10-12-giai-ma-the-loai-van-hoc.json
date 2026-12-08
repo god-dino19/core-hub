@@ -1,0 +1,96 @@
+{
+  "id": "van-10-12-giai-ma-the-loai-van-hoc",
+  "title": "Giải mã Đặc trưng Thể loại Văn học ngoài SGK (Thơ, Truyện, Kí, Kịch)",
+  "subject": "ngu_van",
+  "grade": "11",
+  "scope": "BOTH",
+  "examScope": "BOTH",
+  "estimatedMinutes": 20,
+  "tags": ["Ngữ văn 10-12", "Thơ - Truyện", "Kí - Kịch", "GDPT 2018"],
+  "essence3Min": "Chương trình GDPT 2018 không kiểm tra thuộc lòng tiểu sử tác giả, mà kiểm tra bạn có biết dùng **\"chiếc chìa khóa thể loại\"** để tự mở cánh cửa văn bản mới ngoài SGK hay không:\n\n- **Thơ:** Ai đang cảm nhận (**Chủ thể trữ tình** — xưng \"tôi/ta\" hoặc ẩn mình)? Nhạc điệu ra sao (**Vần và nhịp**)? Hình ảnh nào thành biểu tượng? Cảm xúc đi từ đâu đến đâu (**Mạch cảm xúc**)?\n- **Truyện:** Chuyện gì xảy ra (**Cốt truyện**)? Ai kể và quan sát (**Điểm nhìn trần thuật** — ngôi 1 *hạn tri* hay ngôi 3 *toàn trí*)? Giọng kể gồm những gì (**Lời trần thuật**: đối thoại, độc thoại, nửa trực tiếp)?\n- **Kí (tản văn, tùy bút) & Kịch:** Kí đề cao **cái tôi trữ tình chân thực** ghi chép người thật việc thật giàu chất suy tưởng; còn Kịch đặt trọng tâm vào **xung đột kịch** và **lời chỉ dẫn sân khấu** (hành động, cử chỉ, bối cảnh trong ngoặc đơn).\n\n### Bảng mã thể loại chuẩn GDPT 2018\n| Thể loại | Thành tố cốt lõi | Dấu hiệu nhận diện nhanh trên văn bản | Tác dụng nghệ thuật thường hỏi |\n| --- | --- | --- | --- |\n| **Thơ** | **Chủ thể trữ tình** | Đại từ (*tôi, anh, em, ta*) hoặc chủ thể ẩn sau bức tranh thiên nhiên | Xác định điểm tựa cảm xúc và góc nhìn cái tôi trữ tình |\n| **Thơ** | **Vần và Nhịp** | Cách ngắt nhịp chẵn/lẻ (2/2, 3/4, 4/3) và gieo vần chân/vần lưng | Tạo nhạc tính, thể hiện sự dồn nén hay khoan thai tâm trạng |\n| **Thơ** | **Hình ảnh thơ & Mạch cảm xúc** | Chi tiết chọn lọc gắn tu từ; sự chuyển biến tâm lý từ đầu đến cuối | Biểu tượng thẩm mỹ chuyên chở tư tưởng, chủ đề xuyên suốt |\n| **Truyện** | **Cốt truyện & Điểm nhìn** | Chuỗi sự kiện mở–thắt–cao trào–mở nút; ngôi thứ 1 (*hạn tri*) hoặc ngôi thứ 3 (*toàn trí*) | Quyết định độ tin cậy, chiều sâu tâm lý và góc quan sát |\n| **Truyện** | **Lời trần thuật** | Lời người kể, đối thoại (gạch đầu dòng/ngoặc kép), độc thoại, nửa trực tiếp | Thể hiện đa thanh, bộc lộ trực tiếp nội tâm hoặc xung đột |\n| **Kí** *(GDPT 2018)* | **Tản văn, Tùy bút** | Cái tôi trữ tình trực tiếp, kết hợp tự sự/quan sát đời sống với trữ tình – chính luận | Bộc lộ suy tư, cảm xúc cá nhân tinh tế trước hiện thực đời sống |\n| **Kịch** *(GDPT 2018)* | **Xung đột & Chỉ dẫn sân khấu** | Lời thoại nhân vật đối đáp trực tiếp + **lời chỉ dẫn sân khấu** (in nghiêng trong ngoặc) | Đẩy cao kịch tính, bộc lộ tính cách qua hành động và đối thoại |",
+  "coreFormulas": [
+    {
+      "label": "Đánh đổi nghệ thuật giữa Ngôi thứ nhất (Hạn tri) vs Ngôi thứ ba (Toàn trí)",
+      "latex": "\\text{Ngôi 1 (Hạn tri)} = \\text{Chân thực, gần gũi, tò mò} \\quad|\\quad \\text{Ngôi 3 (Toàn trí)} = \\text{Bao quát đa chiều, thấu suốt nội tâm}",
+      "note": "Trong thơ trữ tình, mọi bài thơ đều có chủ thể trữ tình (trực tiếp hoặc ẩn mình sau cảnh vật)."
+    }
+  ],
+  "hsaStream": {
+    "focus": "Trọng tâm HSA: Hỏi trực tiếp kỹ thuật thể loại trong chùm 5–10 câu Văn học (ngôi kể, điểm nhìn, chủ thể trữ tình, mạch cảm xúc, xung đột kịch).",
+    "tips": [
+      "Nếu bài thơ không có đại từ \"tôi/ta/em\", chủ thể trữ tình đang **ẩn mình** qua góc nhìn và giọng điệu quan sát.",
+      "Trong kịch, chú ý đọc cả **lời chỉ dẫn sân khấu** để hiểu tâm lý nhân vật."
+    ],
+    "miniExample": "Người kể ngôi thứ ba biết rõ mọi suy nghĩ thầm kín nhất của tất cả nhân vật $\\Rightarrow$ **Điểm nhìn ngôi thứ ba toàn trí**."
+  },
+  "tsaStream": {
+    "focus": "Trọng tâm TSA: Ngữ liệu thường là tản văn đương đại hoặc truyện ngắn triết lý – xã hội; hỏi giải mã thông điệp nhân văn và mối liên hệ nhân – quả giữa các chi tiết.",
+    "tips": [
+      "Tập trung vào sự tương phản giữa các hình ảnh (vd: *vòm cửa cong thơ mộng* vs *tháp kính tối màu vô cảm*).",
+      "Không suy diễn ngoài ngữ liệu văn bản."
+    ],
+    "miniExample": "Cảm giác *\"mồ côi về mặt ký ức\"* của người trẻ nảy sinh do không gian sống bị đồng dạng hóa thành \"phi-nơi-chốn\" thiếu bản sắc."
+  },
+  "practice": [
+    {
+      "id": "van-c4-q1",
+      "question": "[M1] Trong văn bản tự sự, người kể chuyện ngôi thứ ba biết rõ cả những suy nghĩ thầm kín nhất trong đầu mọi nhân vật thuộc kiểu điểm nhìn nào?",
+      "options": [
+        "Điểm nhìn ngôi thứ nhất hạn tri",
+        "Điểm nhìn ngôi thứ ba toàn trí",
+        "Điểm nhìn kết hợp văn bản hành chính",
+        "Chủ thể trữ tình ẩn mình"
+      ],
+      "correctIndex": 1,
+      "explanation": "Đáp án B: Ngôi thứ ba toàn trí nắm bắt toàn bộ diễn biến không gian, thời gian và thế giới nội tâm của mọi nhân vật."
+    },
+    {
+      "id": "van-c4-q2",
+      "question": "[M1] Trong đoạn tản văn: *\"Những ngôi biệt thự thời Pháp thuộc với vòm cửa cong thơ mộng bị đập bỏ để nhường chỗ cho những tòa tháp căn hộ chọc trời bọc kính tối màu. Đô thị trở nên láng bóng, phẳng lì và hoàn hảo một cách vô cảm.\"* Hình ảnh tương phản nhằm làm nổi bật:",
+      "options": [
+        "Sự chênh lệch giá vật liệu xây dựng.",
+        "Sự biến mất của nét đẹp ký ức mềm mại trước không gian thương mại lạnh lẽo, vô cảm.",
+        "Kỹ thuật thi công kính tối màu tiết kiệm điện.",
+        "Sự phát triển ngành du lịch Đông Nam Á."
+      ],
+      "correctIndex": 1,
+      "explanation": "Đáp án B: Đối lập đường nét cổ điển ấm áp và khối hình học lạnh lẽo khắc họa bi kịch đô thị hóa triệt tiêu linh hồn văn hóa."
+    },
+    {
+      "id": "van-c4-q3",
+      "question": "[M2] Khi đọc một bài thơ mới ngoài SGK không hề xuất hiện đại từ *\"tôi\", \"ta\", \"em\"*, làm thế nào xác định chủ thể trữ tình?",
+      "options": [
+        "Khẳng định bài thơ không có chủ thể trữ tình.",
+        "Mặc định là nhân vật được nhắc tên ở tiêu đề.",
+        "Nhận diện chủ thể trữ tình ẩn mình qua góc nhìn, điểm tựa quan sát và giọng điệu cảm xúc trước cảnh vật/đời sống.",
+        "Tìm từ nối nguyên nhân – kết quả."
+      ],
+      "correctIndex": 2,
+      "explanation": "Đáp án C: Chủ thể trữ tình có hai dạng: xuất hiện trực tiếp qua đại từ hoặc ẩn mình sau bức tranh thiên nhiên, đời sống."
+    },
+    {
+      "id": "van-c4-q4",
+      "question": "[M2] Theo đoạn tản văn về ký ức đô thị: *\"Một thế hệ trẻ sinh ra trong đô thị mới... sống ngay trên quê hương mình nhưng luôn cảm thấy mồ côi về mặt ký ức.\"* Nguyên nhân sâu xa là gì?",
+      "options": [
+        "Thế hệ trẻ phải rời bỏ quê hương đi du học.",
+        "Không gian sống bị đồng dạng hóa thành các \"phi-nơi-chốn\" thiếu bản sắc, cắt đứt sự gắn kết cảm xúc thơ ấu.",
+        "Thiếu thư viện công cộng lưu trữ sách lịch sử.",
+        "Họ không muốn tìm hiểu quá khứ gia đình."
+      ],
+      "correctIndex": 1,
+      "explanation": "Đáp án B: Sự đồng dạng hóa kiến trúc làm đứt gãy ký ức ngay trên quê hương mình."
+    },
+    {
+      "id": "van-c4-q5",
+      "question": "[M3] Nếu chuyển một truyện ngắn từ ngôi thứ nhất (*\"tôi\"* — nhân vật phụ chứng kiến) sang ngôi thứ ba toàn trí, sự thay đổi lớn nhất về hiệu quả nghệ thuật là gì?",
+      "options": [
+        "Mất tính khách quan nhưng tăng số liệu khoa học.",
+        "Mở rộng biên độ hiểu biết (thấy rõ nội tâm nhân vật chính từ đầu), nhưng giảm tính chân thực chủ quan và sự đồng cảm trực tiếp từ góc nhìn người chứng kiến.",
+        "Tự động chuyển thành Văn bản thông tin.",
+        "Xuất hiện nhiều câu hỏi tu từ hơn."
+      ],
+      "correctIndex": 1,
+      "explanation": "Đáp án B: Bản chất đánh đổi giữa điểm nhìn hạn tri (chân thực, tò mò) và toàn trí (bao quát tâm lý đa chiều)."
+    }
+  ]
+}

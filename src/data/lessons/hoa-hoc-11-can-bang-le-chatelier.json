@@ -1,0 +1,73 @@
+{
+  "id": "hoa-hoc-11-can-bang-le-chatelier",
+  "title": "Cân bằng hóa học và Nguyên lý Le Chatelier",
+  "subject": "hoa_hoc",
+  "grade": "11",
+  "scope": "BOTH",
+  "examScope": "BOTH",
+  "estimatedMinutes": 15,
+  "tags": [
+    "Hóa học 11",
+    "Cân bằng hóa học",
+    "Le Chatelier",
+    "HSA",
+    "TSA",
+    "IUPAC"
+  ],
+  "essence3Min": "Phản ứng thuận nghịch ($\\rightleftharpoons$) giống như một siêu thị vào giờ cao điểm: cửa vào có khách đi vào (chiều thuận) và cửa ra cũng liên tục có khách đi ra (chiều nghịch). Khi số người vào mỗi phút bằng đúng số người ra mỗi phút ($v_{\\text{thuận}} = v_{\\text{nghịch}}$), tổng số người trong siêu thị giữ nguyên không đổi dù dòng người vẫn đi lại tấp nập — đó chính là **trạng thái cân bằng động**.\n\nNếu bạn tác động từ bên ngoài làm phá vỡ cân bằng đó (thêm chất, nén áp suất, hơ nóng...), hệ sẽ hành xử đúng như một \"đứa trẻ bướng bỉnh\" theo **Nguyên lý Le Chatelier**: bạn cố làm tăng cái gì, hệ lập tức chạy theo chiều làm giảm cái đó! Đun nóng lên, hệ chạy theo chiều thu nhiệt ($\\Delta_r H > 0$) để tự hạ nhiệt; nén áp suất lại, hệ chạy theo chiều ít phân tử khí hơn cho đỡ chật chội. **Dấu hiệu nhận biết thực tế** qua thí nghiệm chuẩn SGK KNTT: hệ khí $2\\text{NO}_2(g,\\text{ nâu đỏ}) \\rightleftharpoons \\text{N}_2\\text{O}_4(g,\\text{ không màu})$ ($\\Delta_r H^\\circ_{298} = -58\\text{ kJ}$) — khi ngâm ống khí vào nước nóng, **màu nâu đỏ đậm dần** (chiều nghịch thu nhiệt); khi ngâm nước đá, **màu nhạt dần** (chiều thuận tỏa nhiệt).",
+  "coreFormulas": [
+    {
+      "label": "Biểu thức hằng số cân bằng Kc",
+      "latex": "a\\text{A} + b\\text{B} \\rightleftharpoons c\\text{C} + d\\text{D} \\Rightarrow K_C = \\frac{[\\text{C}]^c [\\text{D}]^d}{[\\text{A}]^a [\\text{B}]^b}",
+      "note": "Không đưa nồng độ chất rắn $(s)$ và dung môi lỏng tinh khiết vào biểu thức $K_C$. Giá trị $K_C$ chỉ phụ thuộc vào bản chất phản ứng và nhiệt độ (không đổi khi thay đổi nồng độ, áp suất hay dùng xúc tác)."
+    },
+    {
+      "label": "Thí nghiệm chuyển dịch cân bằng NO2 / N2O4",
+      "latex": "2\\text{NO}_2(g) \\rightleftharpoons \\text{N}_2\\text{O}_4(g), \\quad \\Delta_r H^\\circ_{298} = -58\\text{ kJ}",
+      "note": "Chiều thuận tỏa nhiệt (từ **nâu đỏ** sang **không màu**), giảm số mol khí ($2 \\rightarrow 1$). Chất xúc tác làm tăng đồng thời $v_{\\text{thuận}}$ và $v_{\\text{nghịch}}$ như nhau nên không làm chuyển dịch cân bằng, chỉ giúp hệ đạt cân bằng nhanh hơn."
+    }
+  ],
+  "hsaStream": {
+    "focus": "Trọng tâm HSA Q02: Tính hằng số cân bằng $K_C$ theo bảng 3 dòng (Ban đầu – Phản ứng – Cân bằng) và xác định chiều chuyển dịch cân bằng.",
+    "tips": [
+      "Bước 1: Luôn quy đổi hết về nồng độ mol/L ($C = n/V$), rất hay quên chia thể tích bình $V$.",
+      "Bước 2: Trừ/cộng dòng phản ứng theo đúng hệ số phương trình hóa học.",
+      "Bước 3: Thay nồng độ ở dòng cân bằng vào biểu thức $K_C$."
+    ],
+    "miniExample": "Nạp 1,0 mol $\\text{H}_2$ và 1,0 mol $\\text{I}_2$ vào bình 2 L ($C_0 = 0,5\\text{ M}$). Khi đạt cân bằng với hiệu suất 80%: $[\\text{H}_2] = [\\text{I}_2] = 0,1\\text{ M}$; $[\\text{HI}] = 0,8\\text{ M} \\Rightarrow K_C = 0,8^2 / (0,1 \\times 0,1) = 64$."
+  },
+  "tsaStream": {
+    "focus": "Trọng tâm TSA: Phân tích hiện tượng thí nghiệm bình khí $\\text{NO}_2/\\text{N}_2\\text{O}_4$ khi thay đổi nhiệt độ, áp suất và phân biệt yếu tố làm đổi $K_C$ với yếu tố chỉ làm chuyển dịch cân bằng.",
+    "tips": [
+      "Tăng áp suất chỉ làm chuyển dịch cân bằng khi tổng hệ số khí hai vế khác nhau ($\\Delta n_{\\text{khí}} \\ne 0$).",
+      "Thay đổi áp suất hoặc nồng độ làm chuyển dịch cân bằng nhưng hằng số $K_C$ KHÔNG đổi nếu nhiệt độ giữ nguyên."
+    ],
+    "miniExample": "Khi nén pit-tông bình chứa $2\\text{NO}_2 \\rightleftharpoons \\text{N}_2\\text{O}_4$ ở nhiệt độ không đổi: màu khí nhạt dần (chiều giảm mol khí) nhưng $K_C$ không đổi."
+  },
+  "practice": [
+    {
+      "id": "hh11-c7a-q1",
+      "question": "Nạp 1,0 mol khí $\\text{H}_2$ và 1,0 mol khí $\\text{I}_2$ vào bình kín dung tích 2 lít ở nhiệt độ không đổi để thực hiện phản ứng: $\\text{H}_2(g) + \\text{I}_2(g) \\rightleftharpoons 2\\text{HI}(g)$. Khi hệ đạt cân bằng, hiệu suất phản ứng đạt 80%. Hằng số cân bằng $K_C$ của phản ứng ở nhiệt độ trên bằng:",
+      "options": [
+        "16",
+        "32",
+        "64",
+        "80"
+      ],
+      "correctIndex": 2,
+      "explanation": "Bước 1: Nồng độ ban đầu $C_0(\\text{H}_2) = C_0(\\text{I}_2) = 1,0 / 2 = 0,5\\text{ M}$.\nBước 2: Với hiệu suất 80%, lượng $\\text{H}_2$ và $\\text{I}_2$ phản ứng là $0,5 \\times 0,80 = 0,4\\text{ M}$, tạo ra $2 \\times 0,4 = 0,8\\text{ M}$ khí $\\text{HI}$. Tại cân bằng: $[\\text{H}_2] = [\\text{I}_2] = 0,5 - 0,4 = 0,1\\text{ M}$; $[\\text{HI}] = 0,8\\text{ M}$.\nBước 3: $K_C = \\frac{[\\text{HI}]^2}{[\\text{H}_2][\\text{I}_2]} = \\frac{0,8^2}{0,1 \\times 0,1} = 64$. Chọn C."
+    },
+    {
+      "id": "hh11-c7a-q2",
+      "question": "Xét bình kín chứa cân bằng: $2\\text{NO}_2(g,\\text{ nâu đỏ}) \\rightleftharpoons \\text{N}_2\\text{O}_4(g,\\text{ không màu})$, $\\Delta_r H^\\circ_{298} = -58\\text{ kJ}$, cùng một số thí nghiệm trong dung dịch nước. Có các phát biểu sau:\n(a) Khi ngâm bình khí trên vào cốc nước nóng, màu nâu đỏ trong bình đậm dần do cân bằng chuyển dịch theo chiều nghịch (thu nhiệt).\n(b) Khi nén pit-tông làm tăng áp suất bình khí ở nhiệt độ không đổi, màu khí nhạt dần và hằng số cân bằng $K_C$ tăng lên.\n(c) Dung dịch $\\text{Na}_2\\text{CO}_3$ làm phenolphthalein chuyển màu hồng, còn dung dịch $\\text{AlCl}_3$ có $\\text{pH} < 7$ do ion $\\text{Al}^{3+}$ bị thủy phân.\n(d) Khi chuẩn độ dung dịch $\\text{NaOH}$ (trên burette) bằng dung dịch chuẩn $\\text{HCl}$ (trong bình tam giác), nếu học sinh quên tráng burette bằng $\\text{NaOH}$ (còn đọng nước cất trên thành burette) thì nồng độ $\\text{NaOH}$ tính được sẽ thấp hơn nồng độ thật.\nSố phát biểu ĐÚNG là:",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "correctIndex": 2,
+      "explanation": "Phân tích từng phát biểu:\n- (a) Đúng: tăng nhiệt độ đẩy cân bằng về chiều thu nhiệt tạo thêm khí $\\text{NO}_2$ màu nâu đỏ.\n- (b) Sai: màu nhạt đi vì chuyển dịch theo chiều giảm mol khí là đúng, nhưng $K_C$ chỉ phụ thuộc nhiệt độ nên không đổi.\n- (c) Đúng: $\\text{CO}_3^{2-}$ thủy phân tạo $\\text{OH}^-$ cho $\\text{pH} > 8$; $\\text{Al}^{3+}$ thủy phân tạo $\\text{H}^+$ cho $\\text{pH} < 7$.\n- (d) Đúng: nước cất còn đọng làm loãng dung dịch $\\text{NaOH}$ trên burette $\\Rightarrow$ cần xả thể tích $V_{\\text{NaOH}}$ lớn hơn để trung hòa hết $\\text{HCl} \\Rightarrow C_{\\text{NaOH}} = \\frac{C_{\\text{HCl}}V_{\\text{HCl}}}{V_{\\text{NaOH}}}$ tính được nhỏ hơn thực tế.\nVậy có 3 phát biểu đúng (a, c, d). Chọn C."
+    }
+  ]
+}

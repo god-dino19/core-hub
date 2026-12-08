@@ -1,0 +1,73 @@
+{
+  "id": "lich-su-12-khang-chien-chong-phap-1951-1954",
+  "title": "Kháng chiến chống thực dân Pháp (1951–1954)",
+  "subject": "lich_su",
+  "grade": "12",
+  "scope": "HSA_ONLY",
+  "examScope": "HSA_ONLY",
+  "estimatedMinutes": 15,
+  "tags": [
+    "Lịch sử 12",
+    "HSA Q02",
+    "Kháng chiến chống Pháp",
+    "1951–1954",
+    "Điện Biên Phủ",
+    "Giơ-ne-vơ"
+  ],
+  "essence3Min": "**Mạch vận động bản chất:** Sau thắng lợi Biên giới 1950, cuộc kháng chiến bước vào giai đoạn phát triển toàn diện từ **Đại hội đại biểu toàn quốc lần thứ II của Đảng (2/1951)** (đưa Đảng ra hoạt động công khai với tên gọi Đảng Lao động Việt Nam). Trên chiến trường, quân ta mở **Cuộc Tiến công chiến lược Đông – Xuân 1953–1954** buộc thực dân Pháp phải phân tán lực lượng, làm phá sản bước đầu kế hoạch Na-va, và đỉnh cao là **Chiến dịch Điện Biên Phủ (13/3–7/5/1954)** đập tan tập đoàn cứ điểm mạnh nhất Đông Dương. Thắng lợi quân sự quyết định này buộc Pháp phải ký **Hiệp định Giơ-ne-vơ (21/7/1954)**, chấm dứt chiến tranh xâm lược của Pháp, giải phóng hoàn toàn miền Bắc.\n\n### So sánh chống bẫy nhiễu HSA: Chiến dịch Biên giới (1950) ↔ Tiến công Đông – Xuân (1953–1954) & Điện Biên Phủ (1954)\n- **Thế của quân ta:** Chủ động tiến công chiến dịch quy mô lớn đầu tiên (Biên giới 1950) ↔ **Tổng tiến công quyết chiến chiến lược** trên nhiều hướng (Đông – Xuân 1953–1954) và tập trung vào tập đoàn cứ điểm mạnh nhất (Điện Biên Phủ 1954).\n- **Kế hoạch bị phá sản:** Kế hoạch Rơ-ve (1950) ↔ Kế hoạch **Na-va** (mưu đồ xoay chuyển cục diện Đông Dương trong 18 tháng).\n- **Bước ngoặt cục diện:** Giành quyền chủ động chiến trường chính Bắc Bộ (1950) ↔ Đập tan hoàn toàn ý chí xâm lược của Pháp, **quyết định thắng lợi tại Hội nghị Giơ-ne-vơ (21/7/1954)**.\n- **Bẫy nhiễu từ khóa HSA:** Nhầm Điện Biên Phủ trực tiếp *thống nhất hoàn toàn đất nước* (thực tế: Hiệp định Giơ-ne-vơ mới giải phóng miền Bắc; đất nước còn tạm chia cắt ở **vĩ tuyến 17**, đặt ra nhiệm vụ tiếp tục đấu tranh thống nhất).",
+  "coreFormulas": [
+    {
+      "label": "Bước phát triển toàn diện & Quyết chiến chiến lược (1951–1954)",
+      "latex": "\\text{Đại hội II (2/1951)} \\rightarrow \\text{Đông--Xuân (1953--1954)} \\rightarrow \\text{Điện Biên Phủ (13/3--7/5/1954)} \\rightarrow \\text{Hiệp định Giơ-ne-vơ (21/7/1954)}",
+      "note": "Từ củng cố hậu phương toàn diện đến đánh bại hoàn toàn **kế hoạch Na-va** và kết thúc thắng lợi cuộc kháng chiến chống Pháp."
+    }
+  ],
+  "hsaStream": {
+    "focus": "Nắm vững phương châm tác chiến Đông – Xuân 1953–1954 (buộc Na-va phân tán lực lượng), vai trò quyết định của Điện Biên Phủ 1954 đối với Hội nghị Giơ-ne-vơ và giới hạn lịch sử của Hiệp định Giơ-ne-vơ (tạm chia cắt ở vĩ tuyến 17).",
+    "tips": [
+      "Phương châm Đông – Xuân 1953–1954: **Tích cực, chủ động, cơ động, linh hoạt**, đánh vào nơi địch sơ hở nhưng quan trọng, buộc Na-va phân tán ra 5 điểm tập trung.",
+      "**Điện Biên Phủ (7/5/1954)** = thắng lợi quân sự quyết định làm xoay chuyển cục diện chiến tranh, buộc Pháp ký Hiệp định Giơ-ne-vơ.",
+      "Cảnh giác bẫy: Hiệp định Giơ-ne-vơ **chưa thống nhất ngay đất nước**, mà tạm thời chia cắt hai miền ở **vĩ tuyến 17**."
+    ],
+    "miniExample": "**Điểm chốt Hiệp định Giơ-ne-vơ (21/7/1954):** Các nước tham dự hội nghị cam kết tôn trọng độc lập, chủ quyền, thống nhất và toàn vẹn lãnh thổ của Việt Nam, Lào, Cam-pu-chia; chấm dứt chiến tranh xâm lược của thực dân Pháp ở Đông Dương; miền Bắc Việt Nam được hoàn toàn giải phóng, lấy vĩ tuyến 17 làm giới tuyến quân sự tạm thời."
+  },
+  "practice": [
+    {
+      "id": "ls12-cd14p2-q1",
+      "question": "Chiến thắng nào của quân dân Việt Nam trong cuộc kháng chiến chống Pháp (1945–1954) được ví như \"chiến thắng quyết định làm xoay chuyển cục diện chiến tranh, buộc Pháp phải ký Hiệp định Giơ-ne-vơ\"?",
+      "options": [
+        "Chiến thắng Việt Bắc thu – đông 1947.",
+        "Chiến thắng Biên giới thu – đông 1950.",
+        "Chiến thắng Hòa Bình đông – xuân 1951–1952.",
+        "Chiến thắng Điện Biên Phủ năm 1954."
+      ],
+      "correctIndex": 3,
+      "explanation": "Chốt từ khóa: Điện Biên Phủ 1954 = thắng lợi quân sự quyết định -> Hiệp định Giơ-ne-vơ."
+    },
+    {
+      "id": "ls12-cd14p2-q2",
+      "question": "Điểm nổi bật trong phương châm tác chiến của cuộc Tiến công chiến lược Đông – Xuân 1953–1954 của quân dân Việt Nam là gì?",
+      "options": [
+        "Tập trung toàn bộ chủ lực đánh thẳng vào các đô thị lớn ở đồng bằng Bắc Bộ.",
+        "Tích cực, chủ động, cơ động, linh hoạt; đánh vào những nơi địch sơ hở nhưng quan trọng, buộc Pháp phải phân tán lực lượng.",
+        "Rút toàn bộ lực lượng về cố thủ tại căn cứ địa Việt Bắc để bảo toàn quân số.",
+        "Chuyển sang chiến tranh du kích hoàn toàn, không mở các chiến dịch quy mô lớn."
+      ],
+      "correctIndex": 1,
+      "explanation": "Chốt từ khóa: Đông – Xuân 1953–1954 = buộc Na-va phân tán lực lượng ra nhiều nơi (5 điểm tập trung)."
+    },
+    {
+      "id": "ls12-cd14p2-q3",
+      "question": "Vì sao Hiệp định Giơ-ne-vơ năm 1954 chưa mang lại thắng lợi trọn vẹn ngay lập tức cho toàn bộ dân tộc Việt Nam?",
+      "options": [
+        "Vì thực dân Pháp không chịu rút quân khỏi miền Bắc Việt Nam.",
+        "Vì đất nước tạm thời bị chia cắt thành hai miền ở vĩ tuyến 17, đặt ra nhiệm vụ tiếp tục đấu tranh thống nhất nước nhà.",
+        "Vì các nước tham dự hội nghị không công nhận quyền dân tộc cơ bản của nhân dân Việt Nam.",
+        "Vì quân đội Việt Nam bị giải tán hoàn toàn sau khi ký kết hiệp định."
+      ],
+      "correctIndex": 1,
+      "explanation": "Chốt từ khóa: Giơ-ne-vơ 1954 = giải phóng miền Bắc nhưng tạm chia cắt ở vĩ tuyến 17."
+    }
+  ],
+  "visualModelId": "hist-trap-comparator"
+}

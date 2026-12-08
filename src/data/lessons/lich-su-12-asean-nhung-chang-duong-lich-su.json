@@ -1,0 +1,126 @@
+{
+  "id": "lich-su-12-asean-nhung-chang-duong-lich-su",
+  "title": "ASEAN: Những chặng đường lịch sử",
+  "subject": "lich_su",
+  "grade": "12",
+  "scope": "HSA_ONLY",
+  "examScope": "HSA_ONLY",
+  "estimatedMinutes": 15,
+  "tags": [
+    "Lịch sử 12",
+    "HSA Q02",
+    "ASEAN",
+    "Cộng đồng ASEAN",
+    "ASEAN 2045",
+    "Timor-Leste"
+  ],
+  "essence3Min": "**Mạch vận động bản chất:** ASEAN ra đời năm 1967 từ nhu cầu liên kết khu vực để bảo vệ độc lập và phát triển kinh tế trong bối cảnh Chiến tranh lạnh. Từ một tổ chức non trẻ gồm 5 nước sáng lập, ASEAN từng bước vượt qua nghi kỵ ý thức hệ để **mở rộng thành \"ASEAN-10\"** (1999), chuẩn hóa thể chế qua **Hiến chương ASEAN** (2007) và nâng tầm thành **Cộng đồng ASEAN** (2015) dựa trên 3 trụ cột. Giai đoạn thực tế **2025–2026** đánh dấu bước chuyển mình lịch sử khi ASEAN thông qua **Tầm nhìn Cộng đồng ASEAN 2045** và chính thức kết nạp **Timor-Leste làm thành viên thứ 11**.\n\n### So sánh chống bẫy nhiễu HSA: 3 Trụ cột Cộng đồng ASEAN (từ 2015) ↔ Tiến trình ASEAN 2025–2026\n- **Cộng đồng Chính trị – An ninh (APSC):** Bảo đảm môi trường hòa bình, ổn định, tuân thủ luật pháp quốc tế, giữ vai trò trung tâm của ASEAN ↔ Tiếp tục củng cố **vai trò trung tâm ASEAN** trước cạnh tranh nước lớn theo Tầm nhìn **ASEAN 2045**; tích hợp Timor-Leste vào cơ chế an ninh – quốc phòng.\n- **Cộng đồng Kinh tế (AEC):** Tạo thị trường và cơ sở sản xuất chung, lưu chuyển tự do hàng hóa, dịch vụ, đầu tư và lao động có tay nghề ↔ Kế hoạch Chiến lược AEC (2026–2030) hướng tới kinh tế số, kinh tế xanh và kết nối Timor-Leste vào Khu vực Mậu dịch Tự do ASEAN (AFTA).\n- **Cộng đồng Văn hóa – Xã hội (ASCC):** Nâng cao đời sống người dân, gắn kết bản sắc khu vực, hướng tới cộng đồng lấy con người làm trung tâm ↔ Nhấn mạnh phát triển bao trùm, thu hẹp khoảng cách phát triển khi kết nạp thành viên thứ 11 và ứng phó biến đổi khí hậu.\n- **Bẫy nhiễu từ khóa HSA:** Nhầm ASEAN là **Liên minh chính trị siêu quốc gia** (ASEAN không phải nhà nước siêu quốc gia như EU; hoạt động theo nguyên tắc đồng thuận) ↔ Nhầm **thời điểm Timor-Leste là thành viên chính thức**: năm **2022** mới chỉ kết nạp *về nguyên tắc / quan sát viên*; ngày **26/10/2025** mới chính thức là **thành viên thứ 11**.",
+  "coreFormulas": [
+    {
+      "label": "4 giai đoạn phát triển của ASEAN (1967–nay)",
+      "latex": "\\text{Tuyên bố Băng Cốc (1967)} \\rightarrow \\text{Hiệp ước Ba-li (1976)} \\rightarrow \\text{ASEAN-10 (1999)} \\rightarrow \\text{Hiến chương (2007)} \\rightarrow \\text{Cộng đồng ASEAN (2015)}",
+      "note": "Từ 5 nước sáng lập phát triển thành **Cộng đồng ASEAN** dựa trên 3 trụ cột (APSC, AEC, ASCC)."
+    },
+    {
+      "label": "Bước ngoặt cập nhật thực tế ASEAN (2025–2026)",
+      "latex": "\\text{ASEAN 2045 (26/5/2025)} \\rightarrow \\text{Kết nạp Timor-Leste thành viên 11 (26/10/2025)} \\rightarrow \\text{Sửa đổi Hiến chương (2026)}",
+      "note": "Tuyên bố Kuala Lumpur xác lập tầm nhìn 20 năm **ASEAN 2045** và hoàn thiện ASEAN-11."
+    }
+  ],
+  "hsaStream": {
+    "focus": "Nắm vững 4 chặng đường lịch sử ASEAN, nguyên tắc đồng thuận (Hiệp ước Ba-li 1976), ý nghĩa Việt Nam gia nhập (1995) và cập nhật Tầm nhìn Cộng đồng ASEAN 2045 cùng việc Timor-Leste gia nhập ASEAN ngày 26/10/2025.",
+    "tips": [
+      "5 nước sáng lập ASEAN (8/8/1967): **In – Ma – Phi – Xin – Thái** (In-đô-nê-xi-a, Ma-lai-xi-a, Phi-líp-pin, Xin-ga-po, Thái Lan).",
+      "Phân biệt mốc Timor-Leste: **2022** mới kết nạp về nguyên tắc (quan sát viên); **26/10/2025** tại Hội nghị Cấp cao ASEAN 47 mới chính thức là **thành viên thứ 11**.",
+      "ASEAN **không phải** tổ chức siêu quốc gia hay liên minh quân sự, mà hoạt động theo **nguyên tắc tham vấn và đồng thuận**."
+    ],
+    "miniExample": "**Tổng hợp bối cảnh lịch sử ASEAN giai đoạn 2025–2026 (Tuyên bố Kuala Lumpur 5/2025 và Hội nghị Cấp cao ASEAN 47 tháng 10/2025):** «Tuyên bố Kuala Lumpur về 'ASEAN 2045: Tương lai chung của chúng ta' được các nhà lãnh đạo ASEAN ký thông qua ngày 26/5/2025 tại Hội nghị Cấp cao ASEAN lần thứ 46 (Malaysia) đã xác lập lộ trình chiến lược 20 năm (2025–2045) nhằm xây dựng một Cộng đồng ASEAN tự cường, sáng tạo, năng động và lấy người dân làm trung tâm. Tiếp nối dấu mốc đó, ngày 26/10/2025, tại Hội nghị Cấp cao ASEAN lần thứ 47, Tuyên bố kết nạp Timor-Leste được ký kết, chính thức đưa quốc gia này trở thành thành viên thứ 11 của ASEAN, mở ra giai đoạn hội nhập mới và tiến trình sửa đổi Hiến chương ASEAN trong năm 2026.»"
+  },
+  "practice": [
+    {
+      "id": "ls12-cd12-q1",
+      "question": "[Câu hỏi chùm tư liệu] Dựa vào bối cảnh lịch sử ASEAN giai đoạn 2025–2026 (Tuyên bố Kuala Lumpur 5/2025 và Hội nghị Cấp cao ASEAN 47): Theo đoạn tư liệu, sự kiện nào đánh dấu Timor-Leste chính thức trở thành thành viên thứ 11 của ASEAN?",
+      "options": [
+        "Hội nghị Cấp cao ASEAN lần thứ 46 (5/2025).",
+        "Hội nghị Cấp cao ASEAN lần thứ 47 (10/2025).",
+        "Hội nghị Bộ trưởng Ngoại giao ASEAN (8/2025).",
+        "Hội nghị Cấp cao ASEAN năm 2022 tại Cam-pu-chia."
+      ],
+      "correctIndex": 1,
+      "explanation": "Tư liệu nêu rõ ngày 26/10/2025 tại Hội nghị Cấp cao ASEAN lần thứ 47, Timor-Leste chính thức trở thành thành viên thứ 11."
+    },
+    {
+      "id": "ls12-cd12-q2",
+      "question": "[Câu hỏi chùm tư liệu] Dựa vào Tuyên bố Kuala Lumpur (26/5/2025) về \"ASEAN 2045: Tương lai chung của chúng ta\": Điểm mới về tầm vóc của Tuyên bố Kuala Lumpur (5/2025) so với Tầm nhìn Cộng đồng ASEAN 2025 trước đó là gì?",
+      "options": [
+        "Lần đầu tiên thiết lập khung chiến lược dài hạn trong chu kỳ 20 năm (2025–2045) thay vì 10 năm.",
+        "Chuyển đổi ASEAN từ hiệp hội hợp tác sang một liên minh quân sự phòng thủ chung.",
+        "Xóa bỏ hoàn toàn nguyên tắc đồng thuận trong việc ra quyết định của khối.",
+        "Thành lập đồng tiền chung duy nhất áp dụng cho cả 11 nước thành viên."
+      ],
+      "correctIndex": 0,
+      "explanation": "ASEAN 2045 là khuôn khổ chiến lược 20 năm (2025–2045), nhấn mạnh tính tự cường, sáng tạo, năng động và lấy người dân làm trung tâm; ASEAN không lập liên minh quân sự hay đồng tiền chung."
+    },
+    {
+      "id": "ls12-cd12-q3",
+      "question": "[Câu hỏi chùm tư liệu] Việc kết nạp Timor-Leste làm thành viên thứ 11 (26/10/2025) và triển khai Tầm nhìn Cộng đồng ASEAN 2045 mang lại ý nghĩa chiến lược nào đối với khu vực Đông Nam Á?",
+      "options": [
+        "Thu hẹp phạm vi địa lý của khu vực để tập trung vào cạnh tranh nội khối.",
+        "Hoàn thiện tính toàn vẹn địa – chính trị của khu vực Đông Nam Á trong mái nhà chung ASEAN và củng cố vai trò trung tâm của khối.",
+        "Biến ASEAN thành tổ chức đóng cửa, tách rời khỏi các đối tác ngoài khu vực.",
+        "Thay thế hoàn toàn vai trò của Liên Hợp Quốc tại khu vực châu Á – Thái Bình Dương."
+      ],
+      "correctIndex": 1,
+      "explanation": "Sự gia nhập của Timor-Leste giúp ASEAN bao trùm toàn bộ các quốc gia độc lập ở Đông Nam Á, tăng cường đoàn kết và vai trò trung tâm của khối."
+    },
+    {
+      "id": "ls12-cd12-q4",
+      "question": "Năm nước sáng lập Hiệp hội các quốc gia Đông Nam Á (ASEAN) tại Băng Cốc (8/8/1967) gồm những nước nào?",
+      "options": [
+        "Việt Nam, Lào, Thái Lan, Xin-ga-po, Ma-lai-xi-a.",
+        "In-đô-nê-xi-a, Ma-lai-xi-a, Phi-líp-pin, Xin-ga-po, Thái Lan.",
+        "In-đô-nê-xi-a, Ma-lai-xi-a, Bru-nây, Xin-ga-po, Thái Lan.",
+        "Phi-líp-pin, Xin-ga-po, Thái Lan, Mi-an-ma, Cam-pu-chia."
+      ],
+      "correctIndex": 1,
+      "explanation": "Chốt từ khóa: 5 nước sáng lập 1967: In – Ma – Phi – Xin – Thái."
+    },
+    {
+      "id": "ls12-cd12-q5",
+      "question": "Ý nghĩa quan trọng nhất của Hiệp ước thân thiện và hợp tác ở Đông Nam Á (Hiệp ước Ba-li, 2/1976) đối với sự phát triển của ASEAN là gì?",
+      "options": [
+        "Kết nạp thêm Bru-nây làm thành viên thứ 6 của tổ chức.",
+        "Thông qua Hiến chương ASEAN để tạo tư cách pháp nhân cho khối.",
+        "Xác lập những nguyên tắc cơ bản trong quan hệ giữa các nước, đánh dấu sự khởi sắc của ASEAN.",
+        "Chính thức thành lập Khu vực Mậu dịch Tự do ASEAN (AFTA)."
+      ],
+      "correctIndex": 2,
+      "explanation": "Chốt từ khóa: Hiệp ước Ba-li 1976 = nguyên tắc cơ bản + bước ngoặt khởi sắc."
+    },
+    {
+      "id": "ls12-cd12-q6",
+      "question": "Việc Việt Nam gia nhập ASEAN (28/7/1995) có tác động như thế nào đến cục diện khu vực Đông Nam Á?",
+      "options": [
+        "Làm gia tăng sự đối đầu giữa nhóm nước Đông Dương và nhóm nước ASEAN-5.",
+        "Xóa bỏ rào cản ý thức hệ, mở đường cho quá trình mở rộng thành ASEAN-10.",
+        "Chấm dứt hoàn toàn mọi tranh chấp biên giới trên đất liền giữa các nước Đông Nam Á.",
+        "Đưa Việt Nam trở thành nước có nền kinh tế phát triển nhất trong khối ngay lập tức."
+      ],
+      "correctIndex": 1,
+      "explanation": "Chốt từ khóa: Việt Nam gia nhập ASEAN (1995) = phá thế đối đầu, mở đường tới ASEAN-10."
+    },
+    {
+      "id": "ls12-cd12-q7",
+      "question": "Nguyên tắc hoạt động cốt lõi nào vừa là điểm tựa giữ vững đoàn kết nội khối ASEAN trong gần 6 thập kỷ qua, vừa đặt ra thách thức về tốc độ ra quyết định trước các biến động nhanh hiện nay?",
+      "options": [
+        "Nguyên tắc bỏ phiếu theo đa số tuyệt đối.",
+        "Nguyên tắc tham vấn và đồng thuận.",
+        "Nguyên tắc can thiệp nhân đạo bắt buộc.",
+        "Nguyên tắc luân phiên quyền phủ quyết của 5 nước sáng lập."
+      ],
+      "correctIndex": 1,
+      "explanation": "Chốt từ khóa: Đồng thuận (Consensus) = bảo vệ chủ quyền từng nước nhưng dễ làm chậm phản ứng chung."
+    }
+  ],
+  "visualModelId": "hist-timeline-builder"
+}

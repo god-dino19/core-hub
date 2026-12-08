@@ -1,0 +1,115 @@
+{
+  "id": "hoa-hoc-10-toc-do-phan-ung",
+  "title": "Tốc độ phản ứng hóa học",
+  "subject": "hoa_hoc",
+  "grade": "10",
+  "scope": "BOTH",
+  "examScope": "BOTH",
+  "estimatedMinutes": 15,
+  "tags": [
+    "Hóa học 10",
+    "HSA",
+    "TSA",
+    "IUPAC",
+    "Tốc độ phản ứng",
+    "Van 't Hoff"
+  ],
+  "essence3Min": "Để hai phân tử phản ứng được với nhau, chúng phải thực hiện được **\"va chạm hiệu quả\"**: vừa gặp đúng hướng, vừa đủ mạnh để vượt qua \"bức tường năng lượng\" (gọi là **năng lượng hoạt hóa**). Hãy tưởng tượng dòng ô tô muốn vượt đỉnh đồi sang thung lũng bên kia. Để tăng số xe sang được bên kia trong 1 phút (tăng tốc độ phản ứng), ta có hai chiến lược:\n1. **Tăng số lần và sức mạnh va chạm:** Tăng nồng độ (tăng mật độ xe), tăng áp suất với chất khí (ép hẹp không gian), tăng diện tích bề mặt chất rắn (nghiền thành bột mịn), hoặc tăng nhiệt độ (xe chạy nhanh hơn, dễ vượt đỉnh đồi).\n2. **Đào đường hầm xuyên chân đồi (Chất xúc tác):** Chất xúc tác hạ thấp năng lượng hoạt hóa để nhiều phân tử vượt qua dễ dàng hơn, giúp phản ứng nhanh gấp bội mà bản thân chất xúc tác không bị tiêu hao hay biến đổi bản chất sau phản ứng.\n\n**Dấu hiệu nhận biết thực tế:** Khi nhỏ $\\text{H}_2\\text{SO}_4$ vào $\\text{Na}_2\\text{S}_2\\text{O}_3$ có nồng độ cao hơn (hoặc đun nóng), **kết tủa vàng nhạt của lưu huỳnh ($\\text{S}$) xuất hiện và che mờ dấu chữ X nhanh hơn**. Khi rắc ít bột đen $\\text{MnO}_2$ vào dung dịch $\\text{H}_2\\text{O}_2$, **bọt khí $\\text{O}_2$ sủi lên mãnh liệt ngay lập tức** (nhưng tổng lượng khí thu được cuối cùng không đổi so với khi không dùng $\\text{MnO}_2$).",
+  "coreFormulas": [
+    {
+      "label": "Tốc độ trung bình của phản ứng",
+      "latex": "v_{tb} = -\\frac{1}{a}\\frac{\\Delta C_A}{\\Delta t} = -\\frac{1}{b}\\frac{\\Delta C_B}{\\Delta t} = \\frac{1}{d}\\frac{\\Delta C_D}{\\Delta t} = \\frac{1}{e}\\frac{\\Delta C_E}{\\Delta t}",
+      "note": "Cho phản ứng $a\\text{A} + b\\text{B} \\rightarrow d\\text{D} + e\\text{E}$. Chất tham gia có dấu âm vì nồng độ giảm, sản phẩm có dấu dương."
+    },
+    {
+      "label": "Định luật tác dụng khối lượng (phản ứng đơn giản)",
+      "latex": "v = k \\cdot C_A^a \\cdot C_B^b",
+      "note": "Hằng số tốc độ $k$ chỉ phụ thuộc **bản chất phản ứng, nhiệt độ và chất xúc tác**, hoàn toàn không phụ thuộc vào nồng độ hay áp suất."
+    },
+    {
+      "label": "Quy tắc hệ số nhiệt độ Van 't Hoff",
+      "latex": "\\frac{v_{T_2}}{v_{T_1}} = \\frac{t_1}{t_2} = \\gamma^{\\frac{T_2 - T_1}{10}}",
+      "note": "Tốc độ $v$ tăng bao nhiêu lần thì thời gian hoàn thành $t$ **giảm** bấy nhiêu lần (tỉ lệ nghịch!)."
+    }
+  ],
+  "hsaStream": {
+    "focus": "Trọng tâm HSA Q02: Tính hệ số thay đổi tốc độ theo định luật tác dụng khối lượng khi thay đổi nồng độ/áp suất, và bài toán Van 't Hoff tính thời gian hoặc tốc độ phản ứng.",
+    "tips": [
+      "Khi nén thể tích bình khí giảm $n$ lần ở nhiệt độ không đổi, nồng độ mỗi khí tăng $n$ lần $\\Rightarrow$ thay $n$ vào đúng số mũ của từng chất khí.",
+      "Trong công thức Van 't Hoff, kiểm tra kỹ đề hỏi tốc độ ($v_2/v_1$) hay thời gian ($t_2 = t_1 / \\text{hệ số tăng}$) để tránh chia ngược.",
+      "Nhớ: hằng số tốc độ $k$ không đổi khi thay đổi nồng độ."
+    ],
+    "miniExample": "Phản ứng đơn giản $2\\text{NO}(g) + \\text{O}_2(g) \\rightarrow 2\\text{NO}_2(g)$: tăng $C_{\\text{NO}}$ gấp 2 lần và $C_{\\text{O}_2}$ gấp 3 lần thì tốc độ mới tăng $2^2 \\times 3 = 12$ lần."
+  },
+  "tsaStream": {
+    "focus": "Trọng tâm TSA: Đọc đồ thị động học (thể tích khí thoát ra theo thời gian) và thiết kế thí nghiệm đối chứng (giữ nguyên các biến kiểm soát, chỉ thay đổi 1 biến độc lập).",
+    "tips": [
+      "Trên đồ thị $V_{\\text{khí}}$ theo thời gian $t$: đường càng dốc thì tốc độ càng nhanh; độ cao đường nằm ngang cuối cùng phụ thuộc vào **lượng chất đầu giới hạn**, không phụ thuộc xúc tác hay kích thước hạt.",
+      "Áp suất chỉ ảnh hưởng đến phản ứng có **chất khí ở vế chất đầu** (không ảnh hưởng phản ứng chỉ gồm dung dịch như $\\text{Na}_2\\text{S}_2\\text{O}_3 + \\text{H}_2\\text{SO}_4$).",
+      "Diện tích bề mặt chỉ áp dụng cho phản ứng có **chất rắn** tham gia."
+    ],
+    "miniExample": "Phân hủy cùng lượng $\\text{H}_2\\text{O}_2$ 10%: bình có $\\text{MnO}_2$ sinh $\\text{O}_2$ nhanh hơn (đường đồ thị dốc hơn, chạm trần sớm hơn), nhưng tổng thể tích $\\text{O}_2$ cuối cùng ở hai bình bằng nhau."
+  },
+  "practice": [
+    {
+      "id": "hh10-c5-q1",
+      "question": "Trong biểu thức định luật tác dụng khối lượng $v = k \\cdot C_A^a \\cdot C_B^b$ của một phản ứng đơn giản, hằng số tốc độ $k$ phụ thuộc vào yếu tố nào sau đây?",
+      "options": [
+        "Nồng độ ban đầu của chất A",
+        "Thời gian thực hiện phản ứng",
+        "Nhiệt độ của phản ứng",
+        "Thể tích bình chứa dung dịch"
+      ],
+      "correctIndex": 2,
+      "explanation": "Bước 1: Hằng số tốc độ $k$ đặc trưng cho từng phản ứng hóa học.\nBước 2: $k$ chỉ phụ thuộc vào bản chất phản ứng, nhiệt độ (và chất xúc tác), hoàn toàn không phụ thuộc nồng độ chất phản ứng hay thời gian. Chốt từ khóa: $k$ phụ thuộc nhiệt độ và bản chất."
+    },
+    {
+      "id": "hh10-c5-q2",
+      "question": "Khi thêm một lượng nhỏ bột $\\text{MnO}_2$ vào dung dịch $\\text{H}_2\\text{O}_2\\ 10\\%$, khí $\\text{O}_2$ thoát ra rất mạnh. Vai trò của $\\text{MnO}_2$ trong phản ứng này là:",
+      "options": [
+        "Làm tăng năng lượng hoạt hóa của phản ứng",
+        "Làm giảm năng lượng hoạt hóa của phản ứng và không bị biến đổi về khối lượng, bản chất hóa học sau phản ứng",
+        "Cung cấp thêm nguyên tử oxygen để tạo nhiều khí $\\text{O}_2$ hơn",
+        "Làm tăng nồng độ của dung dịch $\\text{H}_2\\text{O}_2$"
+      ],
+      "correctIndex": 1,
+      "explanation": "Bước 1: $\\text{MnO}_2$ đóng vai trò chất xúc tác cho phản ứng phân hủy $\\text{H}_2\\text{O}_2$.\nBước 2: Chất xúc tác mở ra con đường phản ứng có năng lượng hoạt hóa thấp hơn giúp phản ứng nhanh hơn, nhưng khối lượng và bản chất hóa học của nó giữ nguyên sau phản ứng. Chốt từ khóa: xúc tác hạ năng lượng hoạt hóa."
+    },
+    {
+      "id": "hh10-c5-q3",
+      "question": "Xét phản ứng đơn giản xảy ra trong bình kín ở nhiệt độ không đổi: $2\\text{NO}(g) + \\text{O}_2(g) \\rightarrow 2\\text{NO}_2(g)$. Nếu giữ nguyên nhiệt độ, tăng nồng độ của $\\text{NO}$ lên 2 lần và tăng nồng độ của $\\text{O}_2$ lên 3 lần thì tốc độ phản ứng thay đổi như thế nào?",
+      "options": [
+        "Tăng 6 lần",
+        "Tăng 12 lần",
+        "Tăng 18 lần",
+        "Tăng 5 lần"
+      ],
+      "correctIndex": 1,
+      "explanation": "Bước 1: Viết biểu thức định luật tác dụng khối lượng: $v_1 = k \\cdot C_{\\text{NO}}^2 \\cdot C_{\\text{O}_2}$.\nBước 2: Khi tăng $C_{\\text{NO}}$ lên 2 lần và $C_{\\text{O}_2}$ lên 3 lần: $\\frac{v_2}{v_1} = \\frac{k \\cdot (2C_{\\text{NO}})^2 \\cdot (3C_{\\text{O}_2})}{k \\cdot C_{\\text{NO}}^2 \\cdot C_{\\text{O}_2}} = 2^2 \\times 3 = 12$ lần. Chốt từ khóa: lũy thừa đúng hệ số $2^2 \\times 3$."
+    },
+    {
+      "id": "hh10-c5-q4",
+      "question": "Học sinh làm thí nghiệm phân hủy hai mẫu dung dịch $\\text{H}_2\\text{O}_2\\ 10\\%$ có cùng thể tích ở $25\\ ^\\circ\\text{C}$: Bình (1) không dùng xúc tác, Bình (2) thêm một ít bột $\\text{MnO}_2$, rồi vẽ đồ thị thể tích khí $\\text{O}_2$ thu được theo thời gian. Xét 4 phát biểu sau:\n(a) Trước khi phản ứng kết thúc, tại cùng một thời điểm $t$, đường biểu diễn thể tích $\\text{O}_2$ của Bình (2) luôn nằm cao hơn Bình (1).\n(b) Khi phản ứng kết thúc hoàn toàn ở cả hai bình, tổng thể tích khí $\\text{O}_2$ thu được ở Bình (2) lớn hơn Bình (1).\n(c) Trong thí nghiệm giữa cùng khối lượng đá vôi ($\\text{CaCO}_3$) và dung dịch $\\text{HCl}$ dư, nghiền nhỏ đá vôi thành bột mịn giúp khí $\\text{CO}_2$ thoát ra nhanh hơn do tăng diện tích tiếp xúc.\n(d) Việc tăng áp suất bên ngoài sẽ làm tăng đáng kể tốc độ phản ứng giữa dung dịch $\\text{Na}_2\\text{S}_2\\text{O}_3$ và dung dịch $\\text{H}_2\\text{SO}_4$ loãng.\nTổ hợp đánh giá Đúng/Sai lần lượt cho (a), (b), (c), (d) là:",
+      "options": [
+        "Đúng – Sai – Đúng – Sai",
+        "Đúng – Đúng – Đúng – Sai",
+        "Sai – Sai – Đúng – Sai",
+        "Đúng – Sai – Sai – Đúng"
+      ],
+      "correctIndex": 0,
+      "explanation": "Bước 1: Ý (a) Đúng vì Bình (2) có xúc tác phản ứng nhanh hơn nên sinh nhiều $\\text{O}_2$ hơn tại cùng thời điểm $t$.\nBước 2: Ý (b) Sai vì cùng lượng $\\text{H}_2\\text{O}_2$ ban đầu nên tổng lượng $\\text{O}_2$ cuối cùng bằng nhau.\nBước 3: Ý (c) Đúng vì nghiền nhỏ chất rắn làm tăng diện tích tiếp xúc.\nBước 4: Ý (d) Sai vì phản ứng $\\text{Na}_2\\text{S}_2\\text{O}_3(aq) + \\text{H}_2\\text{SO}_4(aq)$ không có chất khí ở vế chất đầu nên áp suất không ảnh hưởng tốc độ. Chốt từ khóa: xúc tác không tăng tổng sản phẩm."
+    },
+    {
+      "id": "hh10-c5-q5",
+      "question": "Một phản ứng hóa học có hệ số nhiệt độ Van 't Hoff $\\gamma = 2,5$. Ở $25\\ ^\\circ\\text{C}$, phản ứng hoàn thành sau $125\\text{ phút}$. Giữ nguyên nồng độ các chất, nếu nâng nhiệt độ lên $55\\ ^\\circ\\text{C}$ thì thời gian để phản ứng hoàn thành là bao nhiêu phút?",
+      "options": [
+        "5 phút",
+        "8 phút",
+        "10 phút",
+        "16 phút"
+      ],
+      "correctIndex": 1,
+      "explanation": "Bước 1: Tính số lần tăng tốc độ khi nâng nhiệt độ từ $25\\ ^\\circ\\text{C}$ lên $55\\ ^\\circ\\text{C}$: $\\frac{v_{55}}{v_{25}} = \\gamma^{\\frac{55 - 25}{10}} = 2,5^3 = 15,625$ lần.\nBước 2: Vì thời gian tỉ lệ nghịch với tốc độ: $t_{55} = \\frac{t_{25}}{15,625} = \\frac{125}{15,625} = 8\\text{ phút}$. Chốt từ khóa: thời gian tỉ lệ nghịch tốc độ."
+    }
+  ]
+}

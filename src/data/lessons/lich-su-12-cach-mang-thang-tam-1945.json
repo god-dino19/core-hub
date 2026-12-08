@@ -1,0 +1,125 @@
+{
+  "id": "lich-su-12-cach-mang-thang-tam-1945",
+  "title": "Cách mạng tháng Tám năm 1945",
+  "subject": "lich_su",
+  "grade": "12",
+  "scope": "HSA_ONLY",
+  "examScope": "HSA_ONLY",
+  "estimatedMinutes": 15,
+  "tags": [
+    "Lịch sử 12",
+    "HSA Q02",
+    "Cách mạng tháng Tám 1945",
+    "Tuyên ngôn Độc lập",
+    "Thời cơ"
+  ],
+  "essence3Min": "**Mạch vận động bản chất:** Cách mạng tháng Tám năm 1945 là cuộc cách mạng giải phóng dân tộc điển hình, kết hợp tài tình giữa **sự chuẩn bị lâu dài (1939–1945)** về đường lối, lực lượng chính trị – vũ trang, căn cứ địa với nghệ thuật **chớp thời cơ \"ngàn năm có một\"** (khoảng trống quyền lực từ lúc Nhật đầu hàng Đồng minh đến trước khi quân Đồng minh vào Đông Dương). Trong vòng **15 ngày (14–28/8/1945)**, nhân dân cả nước dưới sự lãnh đạo của Đảng và Mặt trận Việt Minh đã giành chính quyền thắng lợi nhanh gọn, ít đổ máu, khai sinh nước Việt Nam Dân chủ Cộng hòa.\n\n### So sánh chống bẫy nhiễu HSA: Cao trào kháng Nhật cứu nước (3/1945 – giữa 8/1945) ↔ Tổng khởi nghĩa tháng Tám (14/8 – 28/8/1945)\n- **Hình thái đấu tranh:** **Khởi nghĩa từng phần** ở nhiều địa phương (lập Khu giải phóng Việt Bắc 6/1945), phá kho thóc Nhật giải quyết nạn đói ↔ **Tổng khởi nghĩa** đồng loạt trên quy mô toàn quốc, kết hợp lực lượng chính trị (giữ vai trò quyết định) và lực lượng vũ trang.\n- **Kẻ thù trực tiếp:** Phát xít Nhật và tay sai (sau khi Nhật đảo chính hất cẳng Pháp ngày 9/3/1945) ↔ Quân Nhật đã đầu hàng Đồng minh (mất ý chí chiến đấu) và chính quyền tay sai Trần Trọng Kim rệu rã.\n- **Mục tiêu đạt được:** Tích lũy lực lượng, tập dượt quần chúng, giành chính quyền bộ phận ở một số vùng nông thôn, miền núi ↔ Giành chính quyền **trong cả nước** trước khi quân Đồng minh (Anh, Trung Hoa Dân quốc) tiến vào Đông Dương.\n- **Bẫy nhiễu từ khóa HSA:** Nhầm **9/3/1945** là thời điểm *bắt đầu Tổng khởi nghĩa* (thực tế: 9/3 chỉ phát động *cao trào kháng Nhật – khởi nghĩa từng phần*) ↔ Nhầm thắng lợi tháng Tám là do *ăn may / khoảng trống quyền lực đơn thuần* (thực tế: **nội lực chuẩn bị suốt 15 năm** từ 1930 mới là nhân tố quyết định chớp được thời cơ).",
+  "coreFormulas": [
+    {
+      "label": "Từ Cao trào kháng Nhật đến Thời cơ Tổng khởi nghĩa (1945)",
+      "latex": "\\text{Nhật đảo chính Pháp (9/3)} \\rightarrow \\text{Chỉ thị 12/3} \\rightarrow \\text{Nhật đầu hàng (15/8)} \\rightarrow \\text{Tân Trào (14--17/8)}",
+      "note": "Thời cơ chín muồi chỉ tồn tại từ khi Nhật đầu hàng (15/8) đến trước khi quân Đồng minh vào Đông Dương."
+    },
+    {
+      "label": "Tiến trình giành chính quyền toàn quốc (14/8 – 2/9/1945)",
+      "latex": "\\text{4 tỉnh sớm (18/8)} \\rightarrow \\text{Hà Nội (19/8)} \\rightarrow \\text{Huế (23/8)} \\rightarrow \\text{Sài Gòn (25/8)} \\rightarrow \\text{Bảo Đại thoái vị (30/8)} \\rightarrow \\text{Tuyên ngôn Độc lập (2/9)}",
+      "note": "Chấm dứt ách thực dân và chế độ quân chủ, khai sinh nước **Việt Nam Dân chủ Cộng hòa**."
+    }
+  ],
+  "hsaStream": {
+    "focus": "Phân biệt khởi nghĩa từng phần (từ 9/3/1945) với Tổng khởi nghĩa (từ 14/8/1945); nắm rõ bản chất thời cơ 'ngàn năm có một' và vai trò quyết định của lực lượng chính trị quần chúng.",
+    "tips": [
+      "4 tỉnh giành chính quyền sớm nhất ngày **18/8/1945**: **Bắc Giang – Hải Dương – Hà Tĩnh – Quảng Nam**.",
+      "Thời cơ 1945 = **Nhật đã hàng** (15/8/1945) nhưng **Đồng minh chưa kịp vào** (đầu 9/1945).",
+      "Trong Tổng khởi nghĩa tháng Tám, **lực lượng chính trị của quần chúng** giữ vai trò quyết định, lực lượng vũ trang đóng vai trò xung kích hỗ trợ."
+    ],
+    "miniExample": "**Sử liệu gốc (Tuyên ngôn Độc lập, Chủ tịch Hồ Chí Minh, ngày 2/9/1945):** «Pháp chạy, Nhật hàng, vua Bảo Đại thoái vị. Dân ta đã đánh đổ các xiềng xích thực dân gần 100 năm nay để gây dựng nên nước Việt Nam độc lập. Dân ta lại đánh đổ chế độ quân chủ mấy mươi thế kỷ mà lập nên chế độ Dân chủ Cộng hòa... Toàn thể dân tộc Việt Nam quyết đem tất cả tinh thần và lực lượng, tính mạng và của cải để giữ vững quyền tự do, độc lập ấy.»"
+  },
+  "practice": [
+    {
+      "id": "ls12-cd13-q1",
+      "question": "[Câu hỏi chùm tư liệu] Dựa vào đoạn trích Tuyên ngôn Độc lập (2/9/1945): \"Pháp chạy, Nhật hàng, vua Bảo Đại thoái vị. Dân ta đã đánh đổ các xiềng xích thực dân gần 100 năm nay... lại đánh đổ chế độ quân chủ mấy mươi thế kỷ mà lập nên chế độ Dân chủ Cộng hòa...\" — Theo đoạn trích, thắng lợi của Cách mạng tháng Tám năm 1945 đã xóa bỏ những chế độ áp bức nào tại Việt Nam?",
+      "options": [
+        "Chế độ thực dân và chế độ quân chủ.",
+        "Chế độ chiếm hữu nô lệ và chế độ quân chủ.",
+        "Chế độ thực dân mới và chế độ quân phiệt.",
+        "Chế độ phong kiến tập quyền và chế độ phân biệt chủng tộc."
+      ],
+      "correctIndex": 0,
+      "explanation": "Đoạn trích nêu trực tiếp: \"đánh đổ các xiềng xích thực dân gần 100 năm\" và \"đánh đổ chế độ quân chủ mấy mươi thế kỷ\"."
+    },
+    {
+      "id": "ls12-cd13-q2",
+      "question": "[Câu hỏi chùm tư liệu] Dựa vào đoạn trích Tuyên ngôn Độc lập (2/9/1945): Ba sự kiện \"Pháp chạy, Nhật hàng, vua Bảo Đại thoái vị\" được nhắc tới trong đoạn trích phản ánh điều gì về cục diện chính trị Việt Nam năm 1945?",
+      "options": [
+        "Sự chuyển giao quyền lực êm thấm do thực dân Pháp tự nguyện trao trả độc lập.",
+        "Sự sụp đổ liên tiếp của cả thực dân Pháp, phát xít Nhật và chế độ phong kiến tay sai trước sức mạnh của nhân dân Việt Nam.",
+        "Quân Đồng minh đã trực tiếp giải phóng toàn bộ lãnh thổ Việt Nam khỏi ách phát xít.",
+        "Chính phủ Trần Trọng Kim đã chủ động liên kết với Việt Minh để chống Nhật."
+      ],
+      "correctIndex": 1,
+      "explanation": "Ba sự kiện tóm tắt sự tan rã lần lượt của 3 thế lực thống trị (Pháp thua Nhật 3/1945, Nhật đầu hàng 8/1945, Bảo Đại thoái vị 30/8/1945)."
+    },
+    {
+      "id": "ls12-cd13-q3",
+      "question": "[Câu hỏi chùm tư liệu] Câu văn cuối trong đoạn trích Tuyên ngôn Độc lập (\"Toàn thể dân tộc Việt Nam quyết đem tất cả tinh thần và lực lượng, tính mạng và của cải để giữ vững quyền tự do, độc lập ấy\") thể hiện tầm nhìn lịch sử nào của Chủ tịch Hồ Chí Minh ngay trong ngày khai sinh nước mới?",
+      "options": [
+        "Cảnh báo nguy cơ nội chiến giữa các đảng phái trong nước.",
+        "Dự báo trước âm mưu quay trở lại xâm lược của các thế lực đế quốc, khẳng định ý chí bảo vệ nền độc lập vừa giành được.",
+        "Kêu gọi nhân dân chuẩn bị tiến hành cuộc cách mạng xã hội chủ nghĩa ngay lập tức.",
+        "Đề nghị các nước Đồng minh cử quân đội ở lại bảo hộ cho Việt Nam."
+      ],
+      "correctIndex": 1,
+      "explanation": "Ngay ngày 2/9/1945, trước nguy cơ quân Đồng minh và Pháp quay lại, Tuyên ngôn đã khẳng định quyết tâm bảo vệ độc lập bằng mọi giá."
+    },
+    {
+      "id": "ls12-cd13-q4",
+      "question": "Địa phương nào sau đây giành được chính quyền sớm nhất trong Tổng khởi nghĩa tháng Tám năm 1945 (cùng ngày 18/8/1945)?",
+      "options": [
+        "Hà Nội, Hải Phòng, Nam Định, Thanh Hóa.",
+        "Bắc Giang, Hải Dương, Hà Tĩnh, Quảng Nam.",
+        "Cao Bằng, Bắc Kạn, Lạng Sơn, Thái Nguyên.",
+        "Huế, Đà Nẵng, Sài Gòn, Mỹ Tho."
+      ],
+      "correctIndex": 1,
+      "explanation": "Chốt từ khóa: 4 tỉnh đầu tiên (18/8/1945): Bắc Giang – Hải Dương – Hà Tĩnh – Quảng Nam."
+    },
+    {
+      "id": "ls12-cd13-q5",
+      "question": "Thời cơ \"ngàn năm có một\" của Cách mạng tháng Tám năm 1945 chỉ tồn tại trong khoảng thời gian nào?",
+      "options": [
+        "Từ khi Nhật đảo chính Pháp (9/3/1945) đến khi Nhật đầu hàng Đồng minh (15/8/1945).",
+        "Từ khi Nhật đầu hàng Đồng minh (15/8/1945) đến trước khi quân Đồng minh vào Đông Dương giải giáp quân Nhật (đầu 9/1945).",
+        "Từ khi phát xít Đức đầu hàng (5/1945) đến khi Liên Xô tuyên chiến với Nhật (8/1945).",
+        "Từ khi Chủ tịch Hồ Chí Minh đọc Tuyên ngôn Độc lập (2/9/1945) đến khi thực dân Pháp nổ súng ở Nam Bộ (23/9/1945)."
+      ],
+      "correctIndex": 1,
+      "explanation": "Chốt từ khóa: Thời cơ 1945 = Nhật đã hàng nhưng Đồng minh chưa kịp vào."
+    },
+    {
+      "id": "ls12-cd13-q6",
+      "question": "Trong Cách mạng tháng Tám năm 1945, lực lượng nào giữ vai trò quyết định trực tiếp đến thắng lợi nhanh gọn, ít đổ máu của cuộc Tổng khởi nghĩa?",
+      "options": [
+        "Lực lượng vũ trang chính quy với vũ khí hiện đại.",
+        "Lực lượng chính trị của đông đảo quần chúng nhân dân được tổ chức trong Mặt trận Việt Minh.",
+        "Lực lượng binh lính người Việt trong quân đội Nhật chuyển sang hàng ngũ cách mạng.",
+        "Sự hỗ trợ trực tiếp về quân sự của quân đội Đồng minh tại các đô thị lớn."
+      ],
+      "correctIndex": 1,
+      "explanation": "Chốt từ khóa: CM tháng Tám = Lực lượng chính trị (quần chúng) quyết định + Lực lượng vũ trang xung kích."
+    },
+    {
+      "id": "ls12-cd13-q7",
+      "question": "Vì sao thắng lợi của Cách mạng tháng Tám năm 1945 ở Việt Nam có ý nghĩa quốc tế sâu sắc?",
+      "options": [
+        "Đánh dấu sự sụp đổ hoàn toàn của chủ nghĩa thực dân kiểu mới trên phạm vi toàn cầu.",
+        "Mở đầu cuộc tiến công vào thành trì của chủ nghĩa thực dân cũ, cổ vũ mạnh mẽ phong trào giải phóng dân tộc trên thế giới.",
+        "Trực tiếp buộc chính phủ Pháp phải trao trả độc lập cho toàn bộ các thuộc địa ở châu Phi ngay năm 1945.",
+        "Đưa Việt Nam trở thành nước đầu tiên ở châu Á hoàn thành xây dựng chủ nghĩa xã hội."
+      ],
+      "correctIndex": 1,
+      "explanation": "Chốt từ khóa: Chọc thủng khâu yếu nhất của hệ thống thuộc địa -> cổ vũ phong trào giải phóng dân tộc."
+    }
+  ],
+  "visualModelId": "hist-timeline-builder"
+}

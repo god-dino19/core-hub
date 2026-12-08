@@ -1,0 +1,86 @@
+{
+  "id": "vat-li-10-dong-luong-va-va-cham",
+  "title": "Động lượng, Xung lượng & Định luật bảo toàn động lượng",
+  "subject": "vat_li",
+  "grade": "10",
+  "scope": "BOTH",
+  "examScope": "BOTH",
+  "estimatedMinutes": 18,
+  "tags": ["Vật lí 10", "Động lượng", "Va chạm mềm", "Va chạm đàn hồi"],
+  "essence3Min": "Một chiếc xe tải nặng chạy chậm $10\\text{ km/h}$ vẫn khó chặn đứng hơn nhiều so với quả bóng đá bay nhanh $60\\text{ km/h}$ vì khả năng truyền chuyển động phụ thuộc vào tích cả khối lượng lẫn vận tốc — gọi là **động lượng $\\vec{p} = m\\vec{v}$**.\n\n- **Xung lượng & Túi khí ô tô:** Để đổi động lượng cần xung lượng $\\vec{F}\\Delta t = \\Delta\\vec{p}$. Túi khí ô tô, đệm nhảy cao hay động tác chùng gối tiếp đất hoạt động theo cùng nguyên lí: kéo dài thời gian va chạm $\\Delta t$ để với cùng $\\Delta p$, lực va đập $F = \\frac{\\Delta p}{\\Delta t}$ giảm mạnh.\n- **Hệ kín & Tên lửa:** Trong hệ kín, tổng vectơ động lượng luôn bảo toàn — đó là cơ chế đẩy tên lửa trong chân không. Va chạm mềm (dính nhau) làm hao hụt một phần động năng sang nhiệt, còn va chạm đàn hồi bảo toàn cả động lượng lẫn động năng.",
+  "coreFormulas": [
+    {
+      "label": "Động lượng, Xung lượng & Bảo toàn động lượng",
+      "latex": "\\vec{p} = m\\vec{v}, \\quad \\vec{F}\\Delta t = \\Delta\\vec{p} = \\vec{p}_2 - \\vec{p}_1, \\quad \\vec{p}_1 + \\vec{p}_2 = \\vec{p}_1' + \\vec{p}_2'",
+      "note": "Vật bật ngược chiều cùng tốc độ thì $|\\Delta p| = 2mv$ (không phải $0$!)."
+    },
+    {
+      "label": "Va chạm mềm & Va chạm đàn hồi 1D",
+      "latex": "v_{\\text{mềm}} = \\frac{m_1v_1 + m_2v_2}{m_1 + m_2}, \\quad v_1' = \\frac{(m_1 - m_2)v_1 + 2m_2v_2}{m_1 + m_2}",
+      "note": "Khi $v_2 = 0$, tỉ lệ động năng mất trong va chạm mềm luôn bằng $\\frac{m_2}{m_1 + m_2}$."
+    },
+    {
+      "label": "Liên hệ động lượng – động năng",
+      "latex": "W_đ = \\frac{p^2}{2m} \\iff p = \\sqrt{2mW_đ}",
+      "note": "Hai mảnh nổ có $p_1 = p_2 \\Rightarrow \\frac{W_{đ1}}{W_{đ2}} = \\frac{m_2}{m_1}$ (vật nhẹ hơn nhận động năng lớn hơn)."
+    }
+  ],
+  "hsaStream": {
+    "focus": "Trọng tâm HSA Q02: Tính lực va chạm trung bình $F = |\\Delta p|/\\Delta t$, va chạm mềm, và bài đạn nổ hai mảnh vuông góc ($p = \\sqrt{p_1^2 + p_2^2}$).",
+    "tips": [
+      "Bẫy bóng đập tường bật ngược lại: $\\Delta p = m(-v_2 - v_1)$, mang dấu âm nếu chọn chiều dương là chiều bay tới.",
+      "Với câu điền số vận tốc sau va chạm đàn hồi khi vật nhỏ đập vào vật lớn hơn ($m_1 < m_2$), vật nhỏ bật ngược chiều dương nên phải điền dấu âm `-`."
+    ],
+    "miniExample": "Bi $1\\text{ kg}$ tốc độ $6\\text{ m/s}$ va chạm đàn hồi trực diện với bi $2\\text{ kg}$ đứng yên cho $v_1' = \\frac{1 - 2}{1 + 2}\\cdot 6 = -2\\text{ m/s}$."
+  },
+  "tsaStream": {
+    "focus": "Trọng tâm TSA: Thí nghiệm đệm khí Bài 30 KNTT (vai trò đệm khí giảm ma sát để tạo hệ kín), phân loại va chạm từ bảng số liệu và đọc diện tích dưới đồ thị $F(t)$.",
+    "tips": [
+      "Diện tích hình phẳng dưới đồ thị $F(t)$ chính là xung lượng lực $\\Delta p$.",
+      "Giải thích cơ chế giảm lực va chạm của túi khí, mũ bảo hiểm qua việc kéo dài $\\Delta t$."
+    ],
+    "miniExample": "Trên đệm khí, xe $2\\text{ kg}$ ($v = 6\\text{ m/s}$) va chạm mềm vào xe $4\\text{ kg}$ đứng yên đi chung với $v = 2\\text{ m/s}$, hao hụt $\\frac{4}{2+4} \\approx 66{,}7\\%$ động năng."
+  },
+  "practice": [
+    {
+      "id": "vl10-c5-q1",
+      "question": "[M1] Quả bóng $0{,}5\\text{ kg}$ bay ngang tốc độ $10\\text{ m/s}$ đập vuông góc vào tường rồi bật ngược lại với cùng tốc độ $10\\text{ m/s}$. Độ lớn độ biến thiên động lượng là:",
+      "options": ["$0\\text{ kg}\\cdot\\text{m/s}$", "$5\\text{ kg}\\cdot\\text{m/s}$", "$10\\text{ kg}\\cdot\\text{m/s}$", "$20\\text{ kg}\\cdot\\text{m/s}$"],
+      "correctIndex": 2,
+      "explanation": "$|\\Delta p| = |0{,}5(-10 - 10)| = 10\\text{ kg}\\cdot\\text{m/s}$."
+    },
+    {
+      "id": "vl10-c5-q2",
+      "question": "[M1] Trên đệm khí không ma sát, xe A ($2\\text{ kg}$) chạy tốc độ $6\\text{ m/s}$ va chạm mềm vào xe B ($4\\text{ kg}$) đang đứng yên. Tốc độ chung sau va chạm là:",
+      "options": ["$1{,}5\\text{ m/s}$", "$2{,}0\\text{ m/s}$", "$3{,}0\\text{ m/s}$", "$4{,}0\\text{ m/s}$"],
+      "correctIndex": 1,
+      "explanation": "$v = \\frac{2\\cdot 6}{2 + 4} = 2\\text{ m/s}$."
+    },
+    {
+      "id": "vl10-c5-q3",
+      "question": "[M2] Trong bài toán va chạm mềm ở Câu 2, phần trăm động năng ban đầu bị chuyển hóa thành nhiệt và biến dạng xấp xỉ:",
+      "options": ["$33{,}3\\%$", "$50{,}0\\%$", "$66{,}7\\%$", "$0\\%$"],
+      "correctIndex": 2,
+      "explanation": "Tỉ lệ hao hụt: $\\frac{m_2}{m_1 + m_2} = \\frac{4}{6} \\approx 66{,}7\\%$."
+    },
+    {
+      "id": "vl10-c5-q4",
+      "question": "[M2] Khẩu súng $M = 4\\text{ kg}$ đặt nằm ngang bắn viên đạn $m = 20\\text{ g}$ với tốc độ $400\\text{ m/s}$ trong thời gian $\\Delta t = 0{,}01\\text{ s}$. Phát biểu nào sau đây **SAI**?",
+      "options": [
+        "Độ lớn động lượng viên đạn ngay khi rời nòng là $8\\text{ kg}\\cdot\\text{m/s}$.",
+        "Súng giật lùi ngược chiều đạn bay với tốc độ $2\\text{ m/s}$.",
+        "Lực đẩy trung bình của khí thuốc lên viên đạn là $800\\text{ N}$.",
+        "Tổng động năng của hệ súng và đạn trước và sau khi bắn được bảo toàn."
+      ],
+      "correctIndex": 3,
+      "explanation": "Trước khi bắn động năng bằng $0\\text{ J}$, sau khi bắn cả súng và đạn đều có động năng dương nhờ hóa năng thuốc súng chuyển hóa."
+    },
+    {
+      "id": "vl10-c5-q5",
+      "question": "[M3] Trên máng đệm khí, bi 1 ($m_1 = 1\\text{ kg}$) chuyển động theo chiều dương với $v_1 = 6\\text{ m/s}$ va chạm đàn hồi trực diện với bi 2 ($m_2 = 2\\text{ kg}$) đứng yên. Vận tốc $v_1'$ ngay sau va chạm là:",
+      "options": ["$-2\\text{ m/s}$", "$+2\\text{ m/s}$", "$-4\\text{ m/s}$", "$+4\\text{ m/s}$"],
+      "correctIndex": 0,
+      "explanation": "$v_1' = \\frac{m_1 - m_2}{m_1 + m_2}v_1 = \\frac{1 - 2}{1 + 2}\\cdot 6 = -2\\text{ m/s}$ (bật ngược chiều dương)."
+    }
+  ]
+}

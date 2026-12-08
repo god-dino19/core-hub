@@ -1,0 +1,122 @@
+{
+  "id": "lich-su-10-cac-cuoc-cach-mang-cong-nghiep",
+  "title": "Các cuộc cách mạng công nghiệp trong lịch sử thế giới",
+  "subject": "lich_su",
+  "grade": "10",
+  "scope": "HSA_ONLY",
+  "examScope": "HSA_ONLY",
+  "estimatedMinutes": 15,
+  "tags": [
+    "Lịch sử 10",
+    "HSA Q02",
+    "Cách mạng công nghiệp",
+    "Công nghiệp 4.0"
+  ],
+  "essence3Min": "### 1. Bản chất cốt lõi\n- **Cách mạng công nghiệp (CMCN):** Là những bước nhảy vọt về chất trong **lực lượng sản xuất** nhờ ứng dụng khoa học – kĩ thuật – công nghệ vào sản xuất, làm thay đổi căn bản phương thức lao động, cơ cấu kinh tế và đời sống xã hội.\n- **Tiến hóa qua 4 lần CMCN:** **Cơ khí hóa** (Lần 1, Anh, hơi nước 1784) → **Điện khí hóa & sản xuất dây chuyền** (Lần 2, Tây Âu – Mĩ, điện năng, động cơ đốt trong) → **Tự động hóa & CNTT** (Lần 3, máy tính điện tử, Internet) → **Số hóa, kết nối vạn vật & AI** (Lần 4, AI, IoT, Big Data).\n\n### 2. Bảng so sánh chống bẫy nhiễu HSA\n- **Đặc trưng công nghệ:** CMCN Cận đại (**Lần 1:** cơ khí hóa, hơi nước; **Lần 2:** điện khí hóa, động cơ đốt trong, dây chuyền) ↔ CMCN Hiện đại (**Lần 3:** tự động hóa, máy tính, Internet; **Lần 4:** AI, IoT, Big Data).\n- **Quan hệ Khoa học – Kĩ thuật:** CMCN Cận đại (Lần 1 kĩ thuật đi trước do thợ thủ công cải tiến; Lần 2 khoa học bắt đầu gắn với sản xuất) ↔ CMCN Hiện đại (**khoa học trở thành lực lượng sản xuất trực tiếp**, đi trước mở đường).\n- **Tác động xã hội & Kinh tế:** CMCN Cận đại (hình thành giai cấp **tư sản** và **vô sản**, đô thị hóa, xâm lược thuộc địa) ↔ CMCN Hiện đại (hình thành **kinh tế tri thức**, toàn cầu hóa, chuyển dịch lao động sang dịch vụ – công nghệ cao).\n- **Bẫy nhiễu HSA:** Đề gài *\"Động cơ đốt trong và điện năng là thành tựu CMCN lần 1\"* → **SAI** (đó là **Lần 2**; Lần 1 là **hơi nước**). Đề gài *\"Internet và máy tính điện tử ra đời ở CMCN lần 4\"* → **SAI** (ra đời ở **Lần 3**; Lần 4 là **AI, IoT, Big Data**).",
+  "coreFormulas": [
+    {
+      "label": "4 bước nhảy vọt lực lượng sản xuất",
+      "latex": "\\text{Lần 1 (Hơi nước)} \\rightarrow \\text{Lần 2 (Điện, đốt trong)} \\rightarrow \\text{Lần 3 (Máy tính, Internet)} \\rightarrow \\text{Lần 4 (AI, IoT, Big Data)}",
+      "note": "Chuyển dịch từ **cơ khí hóa** → **điện khí hóa** → **tự động hóa** → **số hóa thông minh**."
+    },
+    {
+      "label": "Mốc thời gian 4 cuộc CMCN",
+      "latex": "\\text{Nửa sau TK XVIII (Anh)} \\rightarrow \\text{Nửa sau TK XIX (Âu - Mĩ)} \\rightarrow \\text{1940–1970 (Mĩ)} \\rightarrow \\text{Đầu TK XXI (Toàn cầu)}",
+      "note": "Tốc độ lan tỏa ngày càng nhanh, đặc biệt **CMCN lần 4** phát triển theo cấp số nhân."
+    }
+  ],
+  "hsaStream": {
+    "focus": "Trọng tâm HSA Q02: Phân biệt chính xác thành tựu đặc trưng của từng cuộc CMCN (tránh nhầm lẫn Lần 1 vs Lần 2 và Lần 3 vs Lần 4); tác động của CMCN 4.0 đến lao động và kinh tế.",
+    "tips": [
+      "Nhớ cặp đôi chống bẫy: Lần 1 = Hơi nước (Giêm Oát); Lần 2 = Điện + Đốt trong + Dây chuyền (Pho); Lần 3 = Máy tính + Internet; Lần 4 = AI + IoT + Big Data.",
+      "Câu hỏi vận dụng về CMCN 4.0 tại Việt Nam luôn nhấn mạnh nâng cao kĩ năng số, trình độ chuyên môn và năng lực sáng tạo của người lao động."
+    ],
+    "miniExample": "**Tư liệu bối cảnh (Cách mạng công nghiệp lần thứ tư, WEF 2016):** «Cách mạng công nghiệp lần thứ tư diễn ra với tốc độ hàm mũ, hội tụ các công nghệ như trí tuệ nhân tạo (AI), Internet vạn vật (IoT), dữ liệu lớn (Big Data) và công nghệ sinh học... đồng thời đặt ra thách thức lớn về nguy cơ thất nghiệp đối với lao động giản đơn, rủi ro an ninh mạng và bất bình đẳng số.»"
+  },
+  "practice": [
+    {
+      "id": "ls10-cd03-q1",
+      "question": "[Câu hỏi chùm tư liệu] Theo bối cảnh Cách mạng công nghiệp lần thứ tư (từ đầu thế kỉ XXI), công nghệ nào sau đây là một trong những trụ cột hội tụ của cuộc cách mạng này?",
+      "options": [
+        "Động cơ hơi nước và máy kéo sợi.",
+        "Trí tuệ nhân tạo (AI) và Internet vạn vật (IoT).",
+        "Sản xuất hàng loạt theo dây chuyền cơ khí.",
+        "Điện thoại hữu tuyến và máy điện báo."
+      ],
+      "correctIndex": 1,
+      "explanation": "Tư liệu nêu rõ CMCN lần thứ tư hội tụ các công nghệ như trí tuệ nhân tạo (AI), Internet vạn vật (IoT), dữ liệu lớn (Big Data)."
+    },
+    {
+      "id": "ls10-cd03-q2",
+      "question": "[Câu hỏi chùm tư liệu] Điểm khác biệt nổi bật về tốc độ và phạm vi tác động của Cách mạng công nghiệp lần thứ tư so với các cuộc cách mạng công nghiệp trước đó là gì?",
+      "options": [
+        "Diễn ra chậm chạp và chỉ giới hạn trong ngành công nghiệp nặng ở châu Âu.",
+        "Diễn ra với tốc độ hàm mũ, hội tụ đa công nghệ trên phạm vi toàn cầu.",
+        "Chỉ sử dụng nguồn năng lượng hóa thạch truyền thống như than đá và dầu mỏ.",
+        "Không làm thay đổi cơ cấu lao động và chuỗi cung ứng của nền kinh tế thế giới."
+      ],
+      "correctIndex": 1,
+      "explanation": "Tư liệu đối chiếu rõ các cuộc CMCN trước tác động cục bộ, còn CMCN 4.0 diễn ra với tốc độ hàm mũ và hội tụ đa công nghệ tác động đến chuỗi cung ứng toàn cầu."
+    },
+    {
+      "id": "ls10-cd03-q3",
+      "question": "[Câu hỏi chùm tư liệu] Trước thách thức \"nguy cơ thất nghiệp đối với lao động giản đơn\" trong bối cảnh Cách mạng công nghiệp lần thứ tư, giải pháp mang tính chiến lược đối với người lao động Việt Nam hiện nay là gì?",
+      "options": [
+        "Từ chối tiếp cận công nghệ số để bảo vệ các ngành nghề thủ công truyền thống.",
+        "Chỉ tập trung đào tạo lao động giá rẻ trong các ngành gia công, lắp ráp.",
+        "Chủ động nâng cao trình độ chuyên môn, kĩ năng số và năng lực thích ứng sáng tạo.",
+        "Hạn chế hội nhập quốc tế để tránh sự cạnh tranh của các tập đoàn công nghệ nước ngoài."
+      ],
+      "correctIndex": 2,
+      "explanation": "Khi AI và tự động hóa thay thế lao động giản đơn, giải pháp bền vững nhất là nâng cao chất lượng nguồn nhân lực, kĩ năng số và tư duy sáng tạo."
+    },
+    {
+      "id": "ls10-cd03-q4",
+      "question": "Cuộc Cách mạng công nghiệp lần thứ nhất (nửa sau thế kỉ XVIII – đầu thế kỉ XIX) khởi phát đầu tiên ở quốc gia nào?",
+      "options": [
+        "Pháp.",
+        "Đức.",
+        "Anh.",
+        "Mĩ."
+      ],
+      "correctIndex": 2,
+      "explanation": "Nước Anh là nơi khởi phát CMCN lần thứ nhất và trở thành \"công xưởng của thế giới\". Chốt từ khóa: CMCN lần 1 → nước Anh."
+    },
+    {
+      "id": "ls10-cd03-q5",
+      "question": "Phát minh nào trong Cách mạng công nghiệp lần thứ nhất đã giải phóng con người khỏi sự lệ thuộc vào điều kiện tự nhiên (sức nước, sức gió) khi xây dựng nhà máy?",
+      "options": [
+        "Máy kéo sợi Gien-ni.",
+        "Động cơ hơi nước của Giêm Oát.",
+        "Lò luyện gang của H. Cót.",
+        "Động cơ đốt trong."
+      ],
+      "correctIndex": 1,
+      "explanation": "Động cơ hơi nước của Giêm Oát (1784) cho phép xây dựng nhà máy ở bất cứ đâu mà không phụ thuộc vào dòng sông hay sức gió. Chốt từ khóa: Giêm Oát (1784) + động cơ hơi nước."
+    },
+    {
+      "id": "ls10-cd03-q6",
+      "question": "Việc phát minh ra điện năng và động cơ đốt trong trong Cách mạng công nghiệp lần thứ hai đã tạo ra chuyển biến quan trọng nào cho nền kinh tế tư bản chủ nghĩa?",
+      "options": [
+        "Chuyển từ lao động thủ công sang sử dụng máy móc chạy bằng hơi nước.",
+        "Chuyển từ tự do cạnh tranh sang giai đoạn tư bản độc quyền với quy mô sản xuất lớn.",
+        "Xóa bỏ hoàn toàn sự phụ thuộc của công nghiệp vào nguồn nguyên liệu khoáng sản.",
+        "Chấm dứt cuộc chạy đua tìm kiếm thị trường và thuộc địa giữa các nước đế quốc."
+      ],
+      "correctIndex": 1,
+      "explanation": "CMCN lần thứ hai thúc đẩy sản xuất dây chuyền quy mô lớn, tích tụ tư bản và đưa chủ nghĩa tư bản sang giai đoạn độc quyền. Chốt từ khóa: CMCN lần 2 → CNTB độc quyền."
+    },
+    {
+      "id": "ls10-cd03-q7",
+      "question": "Điểm tương đồng về tác động xã hội của cả bốn cuộc cách mạng công nghiệp trong lịch sử nhân loại là gì?",
+      "options": [
+        "Đều xóa bỏ hoàn toàn tình trạng ô nhiễm môi trường và bất bình đẳng xã hội.",
+        "Đều làm tăng năng suất lao động, thúc đẩy chuyển dịch cơ cấu lao động và đặt ra yêu cầu thích ứng mới.",
+        "Đều chỉ mang lại lợi ích kinh tế cho các quốc gia ở khu vực Tây Âu và Bắc Mĩ.",
+        "Đều làm mất đi hoàn toàn vai trò của con người trong mọi khâu của quá trình sản xuất."
+      ],
+      "correctIndex": 1,
+      "explanation": "Mọi cuộc CMCN đều nâng cao năng suất lao động, làm chuyển dịch cơ cấu lao động và đòi hỏi con người phải thích ứng. Chốt từ khóa: Tăng năng suất + chuyển dịch cơ cấu lao động."
+    }
+  ]
+}

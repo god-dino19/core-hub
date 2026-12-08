@@ -1,0 +1,120 @@
+{
+  "id": "hoa-hoc-10-phan-ung-oxi-hoa-khu",
+  "title": "Phản ứng oxi hóa – khử",
+  "subject": "hoa_hoc",
+  "grade": "10",
+  "scope": "BOTH",
+  "examScope": "BOTH",
+  "estimatedMinutes": 15,
+  "tags": [
+    "Hóa học 10",
+    "HSA",
+    "TSA",
+    "IUPAC",
+    "Oxi hóa - khử",
+    "Thăng bằng electron"
+  ],
+  "essence3Min": "Đừng bao giờ nhớ nhầm \"chất khử là cho hay nhận, quá trình oxi hóa là tăng hay giảm\". Hãy đóng đinh đúng 4 chữ khẩu quyết: **\"Khử cho – O nhận\"** (tương ứng **\"Khử tăng – O giảm\"**). Một phản ứng oxi hóa – khử thực chất chỉ là cuộc chuyển electron giữa hai bên:\n- **Chất khử** hào phóng **cho electron** (mang điện âm) đi, nên số oxi hóa của nó **tăng lên** (trải qua **quá trình oxi hóa** / bị oxi hóa).\n- **Chất oxi hóa** **nhận electron** vào, nên số oxi hóa của nó **giảm xuống** (trải qua **quá trình khử** / bị khử).\n\nMẹo nhận diện 1 giây trong phòng thi: cứ thấy **đơn chất** (như $\\text{Fe}, \\text{Cu}, \\text{O}_2, \\text{Cl}_2, \\text{H}_2$) đứng riêng ở một vế rồi chui vào hợp chất ở vế kia (hoặc ngược lại), chắc chắn $100\\%$ là phản ứng oxi hóa – khử vì đơn chất luôn có số oxi hóa bằng $0$.\n\n**Dấu hiệu nhận biết thực tế:** Khi cho lá đồng ($\\text{Cu}$ đỏ) vào $\\text{HNO}_3$ đặc, **dung dịch chuyển màu xanh lam** ($\\text{Cu}^{2+}$) và **thoát khí $\\text{NO}_2$ màu nâu đỏ** (còn với $\\text{HNO}_3$ loãng là **khí $\\text{NO}$ không màu hóa nâu đỏ ngoài không khí**). Trong chuẩn độ dung dịch $\\text{Fe}^{2+}$ bằng $\\text{KMnO}_4$ (môi trường $\\text{H}_2\\text{SO}_4$), màu tím đậm của $\\text{KMnO}_4$ bị mất màu ngay khi nhỏ xuống; tại điểm tương đương, **chỉ cần dư 1 giọt $\\text{KMnO}_4$ thì dung dịch xuất hiện màu hồng nhạt bền**.",
+  "coreFormulas": [
+    {
+      "label": "Quy tắc xác định số oxi hóa",
+      "latex": "\\sum \\text{Số oxi hóa (phân tử)} = 0 \\quad ; \\quad \\sum \\text{Số oxi hóa (ion)} = \\text{điện tích ion}",
+      "note": "Đơn chất $= 0$. Trong hợp chất: $\\text{H}$ là $+1$ (trừ hydride kim loại như $\\text{NaH}$), $\\text{O}$ là $-2$ (trừ $\\text{OF}_2$, $\\text{H}_2\\text{O}_2$), kim loại IA ($+1$), IIA ($+2$), $\\text{Al}$ ($+3$), $\\text{F}$ luôn là $-1$."
+    },
+    {
+      "label": "Định luật Bảo toàn electron",
+      "latex": "\\sum n_{e\\text{ nhường}} = \\sum n_{e\\text{ nhận}}",
+      "note": "Áp dụng trực tiếp từ trạng thái đầu đến trạng thái cuối, bỏ qua mọi giai đoạn trung gian để tính nhanh số mol chất khử/chất oxi hóa trong HSA."
+    },
+    {
+      "label": "Phản ứng kim loại + acid có tính oxi hóa mạnh",
+      "latex": "3\\text{Cu} + 8\\text{HNO}_3\\text{ (loãng)} \\xrightarrow{} 3\\text{Cu(NO}_3)_2 + 2\\text{NO}\\uparrow + 4\\text{H}_2\\text{O}",
+      "note": "Trong $8$ phân tử $\\text{HNO}_3$, chỉ có $2$ phân tử đóng vai trò **chất oxi hóa** (tạo $\\text{NO}$), còn $6$ phân tử là **môi trường** (tạo muối $\\text{Cu(NO}_3)_2$)."
+    },
+    {
+      "label": "Chuẩn độ Fe2+ bằng KMnO4 trong môi trường H2SO4",
+      "latex": "2\\text{KMnO}_4 + 10\\text{FeSO}_4 + 8\\text{H}_2\\text{SO}_4 \\xrightarrow{} \\text{K}_2\\text{SO}_4 + 2\\text{MnSO}_4 + 5\\text{Fe}_2(\\text{SO}_4)_3 + 8\\text{H}_2\\text{O}",
+      "note": "Nhẩm nhanh: $\\text{Mn}^{+7} + 5e \\rightarrow \\text{Mn}^{+2}$ và $\\text{Fe}^{+2} \\rightarrow \\text{Fe}^{+3} + 1e \\implies n_{\\text{Fe}^{2+}} = 5n_{\\text{MnO}_4^-}$."
+    }
+  ],
+  "hsaStream": {
+    "focus": "Trọng tâm HSA Q02: Giải bài toán kim loại/hợp chất khử tác dụng với $\\text{HNO}_3$, $\\text{H}_2\\text{SO}_4$ đặc bằng Bảo toàn electron 3 bước; đếm tổng hệ số cân bằng tối giản và tỉ lệ phân tử chất khử / chất oxi hóa / môi trường.",
+    "tips": [
+      "Không cân bằng cả phương trình dài khi đề chỉ hỏi số mol khí hoặc lượng kim loại: viết thẳng $\\sum n_{e\\text{ nhường}} = \\sum n_{e\\text{ nhận}}$.",
+      "Với hợp chất nhiều nguyên tố cùng đổi số oxi hóa như $\\text{FeS}_2$: coi cả phân tử có tổng số oxi hóa bằng $0$, khi lên $\\text{Fe}^{+3} + 2\\text{S}^{+4}$ sẽ nhường tổng cộng $11e$.",
+      "Chú ý thể tích khí ở đkc ($25\\ ^\\circ\\text{C}, 1\\text{ bar}$): $V = n \\times 24,79\\text{ L}$."
+    ],
+    "miniExample": "Hòa tan $6,4\\text{ g } \\text{Cu}$ ($0,1\\text{ mol}$) trong $\\text{HNO}_3$ đặc dư thu $\\text{NO}_2$: Bảo toàn e có $2n_{\\text{Cu}} = 1n_{\\text{NO}_2} \\Rightarrow n_{\\text{NO}_2} = 0,2\\text{ mol} \\Rightarrow V = 0,2 \\times 24,79 = 4,958\\text{ L}$."
+  },
+  "tsaStream": {
+    "focus": "Trọng tâm TSA: Thực hành chuẩn độ oxi hóa – khử (dung dịch $\\text{FeSO}_4$ hoặc muối Mohr bằng $\\text{KMnO}_4$), phản ứng công nghiệp (đốt quặng pyrite $\\text{FeS}_2$, điều chế $\\text{Cl}_2$ trong PTN) và đánh giá mệnh đề Đúng/Sai.",
+    "tips": [
+      "Trong chuẩn độ $\\text{KMnO}_4$, bản thân $\\text{KMnO}_4$ tự làm chất chỉ thị màu (không màu $\\rightarrow$ hồng nhạt bền khi dư 1 giọt).",
+      "Kiểm tra kỹ vai trò của acid ($\\\\text{HCl}, \\text{HNO}_3$): thường đóng đồng thời hai vai trò là chất oxi hóa (hoặc chất khử với $\\text{HCl}$) và môi trường tạo muối.",
+      "Cẩn thận tỉ lệ hệ số tối giản khi đề hỏi $a:b$ hay tổng $(a+b+c+d)$."
+    ],
+    "miniExample": "Chuẩn độ $20,0\\text{ mL } \\text{FeSO}_4$ hết $15,0\\text{ mL } \\text{KMnO}_4\\ 0,02\\text{ M}$ ($3\\times 10^{-4}\\text{ mol}$). Bảo toàn e: $n_{\\text{FeSO}_4} = 5 \\times 3\\times 10^{-4} = 1,5\\times 10^{-3}\\text{ mol} \\Rightarrow C_M = \\frac{1,5\\times 10^{-3}}{0,020} = 0,075\\text{ M}$."
+  },
+  "practice": [
+    {
+      "id": "hh10-c3-q1",
+      "question": "Số oxi hóa của nguyên tử $\\text{Mn}$ trong $\\text{KMnO}_4$, $\\text{S}$ trong $\\text{H}_2\\text{SO}_4$ và $\\text{N}$ trong ion $\\text{NH}_4^+$ lần lượt là:",
+      "options": [
+        "$+7, +6, -3$",
+        "$+6, +4, -3$",
+        "$+7, +6, +3$",
+        "$+5, +6, -3$"
+      ],
+      "correctIndex": 0,
+      "explanation": "Bước 1: $\\text{KMnO}_4$: $(+1) + x + 4(-2) = 0 \\Rightarrow x = +7$.\nBước 2: $\\text{H}_2\\text{SO}_4$: $2(+1) + y + 4(-2) = 0 \\Rightarrow y = +6$.\nBước 3: $\\text{NH}_4^+$: $z + 4(+1) = +1 \\Rightarrow z = -3$. Chốt từ khóa: tổng phân tử $= 0$, tổng ion $= \\text{điện tích}$."
+    },
+    {
+      "id": "hh10-c3-q2",
+      "question": "Trong phản ứng điều chế khí chlorine trong phòng thí nghiệm: $\\text{MnO}_2 + 4\\text{HCl (đặc)} \\xrightarrow{t^\\circ} \\text{MnCl}_2 + \\text{Cl}_2\\uparrow + 2\\text{H}_2\\text{O}$, vai trò của $\\text{HCl}$ là:",
+      "options": [
+        "Chỉ là chất oxi hóa",
+        "Chỉ là chất khử",
+        "Vừa là chất khử, vừa là môi trường",
+        "Vừa là chất oxi hóa, vừa là môi trường"
+      ],
+      "correctIndex": 2,
+      "explanation": "Bước 1: Trong 4 phân tử $\\text{HCl}$, có 2 nguyên tử $\\text{Cl}^{-1}$ tăng số oxi hóa lên $\\text{Cl}_2^0$ (đóng vai trò chất khử).\nBước 2: 2 nguyên tử $\\text{Cl}^{-1}$ còn lại giữ nguyên số oxi hóa đi vào muối $\\text{MnCl}_2$ (đóng vai trò môi trường). Chốt từ khóa: $\\text{Cl}^{-1} \\rightarrow \\text{Cl}^0$ tăng nên là chất khử + môi trường."
+    },
+    {
+      "id": "hh10-c3-q3",
+      "question": "Hòa tan hoàn toàn $6,4\\text{ gam}$ kim loại $\\text{Cu}$ trong dung dịch $\\text{HNO}_3$ đặc, nóng dư, thu được $V\\text{ lít}$ khí $\\text{NO}_2$ (sản phẩm khử duy nhất, đo ở đkc $25\\ ^\\circ\\text{C}, 1\\text{ bar}$). Giá trị của $V$ là:",
+      "options": [
+        "2,479 L",
+        "4,958 L",
+        "7,437 L",
+        "9,916 L"
+      ],
+      "correctIndex": 1,
+      "explanation": "Bước 1: Tính $n_{\\text{Cu}} = \\frac{6,4}{64} = 0,1\\text{ mol}$.\nBước 2: Bảo toàn electron: $\\text{Cu}^0 \\rightarrow \\text{Cu}^{+2} + 2e$ và $\\text{N}^{+5} + 1e \\rightarrow \\text{N}^{+4}\\ (\\text{NO}_2) \\Rightarrow 2n_{\\text{Cu}} = 1n_{\\text{NO}_2} \\Rightarrow n_{\\text{NO}_2} = 0,2\\text{ mol}$.\nBước 3: Thể tích ở đkc: $V = 0,2 \\times 24,79 = 4,958\\text{ L}$. Chốt từ khóa: bảo toàn e + nhân $24,79$."
+    },
+    {
+      "id": "hh10-c3-q4",
+      "question": "Xét phản ứng đốt cháy quặng pyrite sắt trong sản xuất sulfuric acid: $a\\text{FeS}_2 + b\\text{O}_2 \\xrightarrow{t^\\circ} c\\text{Fe}_2\\text{O}_3 + d\\text{SO}_2$ (với $a, b, c, d$ là các số nguyên dương tối giản). Xét 4 phát biểu sau:\n(a) Trong phản ứng trên, $\\text{FeS}_2$ là chất khử và $\\text{O}_2$ là chất oxi hóa.\n(b) Mỗi phân tử $\\text{FeS}_2$ đã nhường tổng cộng 11 electron.\n(c) Tỉ lệ hệ số tối giản $a : b$ bằng $2 : 5$.\n(d) Tổng các hệ số cân bằng tối giản $(a + b + c + d)$ bằng 25.\nTổ hợp đánh giá Đúng/Sai lần lượt cho (a), (b), (c), (d) là:",
+      "options": [
+        "Đúng – Đúng – Sai – Đúng",
+        "Đúng – Sai – Sai – Đúng",
+        "Đúng – Đúng – Đúng – Sai",
+        "Sai – Đúng – Sai – Đúng"
+      ],
+      "correctIndex": 0,
+      "explanation": "Bước 1: Ý (a) Đúng ($\\text{FeS}_2$ tăng số oxi hóa thành $\\text{Fe}^{+3}$ và $\\text{S}^{+4}$; $\\text{O}_2^0$ giảm xuống $\\text{O}^{-2}$).\nBước 2: Ý (b) Đúng ($\\text{FeS}_2 \\rightarrow \\text{Fe}^{+3} + 2\\text{S}^{+4} + 11e$).\nBước 3: Ý (c) Sai vì quá trình khử $\\text{O}_2 + 4e \\rightarrow 2\\text{O}^{-2}$, thăng bằng electron cho $4\\text{FeS}_2 + 11\\text{O}_2 \\xrightarrow{t^\\circ} 2\\text{Fe}_2\\text{O}_3 + 8\\text{SO}_2$, nên $a : b = 4 : 11$.\nBước 4: Ý (d) Đúng ($4 + 11 + 2 + 8 = 25$). Chốt từ khóa: $4\\text{FeS}_2 + 11\\text{O}_2$."
+    },
+    {
+      "id": "hh10-c3-q5",
+      "question": "Để xác định nồng độ dung dịch $\\text{FeSO}_4$, người ta chuẩn độ $20,0\\text{ mL}$ dung dịch $\\text{FeSO}_4$ (đã acid hóa bằng $\\text{H}_2\\text{SO}_4$ loãng dư) bằng dung dịch chuẩn $\\text{KMnO}_4\\ 0,02\\text{ M}$ theo sơ đồ: $\\text{KMnO}_4 + \\text{FeSO}_4 + \\text{H}_2\\text{SO}_4 \\rightarrow \\text{K}_2\\text{SO}_4 + \\text{MnSO}_4 + \\text{Fe}_2(\\text{SO}_4)_3 + \\text{H}_2\\text{O}$. Tại điểm tương đương, thể tích dung dịch $\\text{KMnO}_4$ đã tiêu tốn là $15,0\\text{ mL}$. Nồng độ mol/L của dung dịch $\\text{FeSO}_4$ là bao nhiêu?",
+      "options": [
+        "0,015 M",
+        "0,050 M",
+        "0,075 M",
+        "0,150 M"
+      ],
+      "correctIndex": 2,
+      "explanation": "Bước 1: Tính $n_{\\text{KMnO}_4} = 0,015 \\times 0,02 = 3 \\times 10^{-4}\\text{ mol}$.\nBước 2: Bảo toàn electron: $\\text{Fe}^{+2} \\rightarrow \\text{Fe}^{+3} + 1e$ và $\\text{Mn}^{+7} + 5e \\rightarrow \\text{Mn}^{+2} \\implies 1 \\cdot n_{\\text{FeSO}_4} = 5 \\cdot n_{\\text{KMnO}_4} = 5 \\times 3 \\times 10^{-4} = 1,5 \\times 10^{-3}\\text{ mol}$.\nBước 3: Suy ra nồng độ $C_M(\\text{FeSO}_4) = \\frac{1,5 \\times 10^{-3}}{0,020} = 0,075\\text{ M}$. Chốt từ khóa: $n_{\\text{Fe}^{2+}} = 5n_{\\text{KMnO}_4}$."
+    }
+  ]
+}

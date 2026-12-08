@@ -1,0 +1,115 @@
+{
+  "id": "hoa-hoc-10-nang-luong-hoa-hoc",
+  "title": "Năng lượng hóa học",
+  "subject": "hoa_hoc",
+  "grade": "10",
+  "scope": "BOTH",
+  "examScope": "BOTH",
+  "estimatedMinutes": 15,
+  "tags": [
+    "Hóa học 10",
+    "HSA",
+    "TSA",
+    "IUPAC",
+    "Enthalpy",
+    "Năng lượng liên kết"
+  ],
+  "essence3Min": "Mọi phản ứng hóa học đều giống như tháo dỡ một ngôi nhà Lego cũ (phá vỡ liên kết ở chất đầu — tốn năng lượng) để lắp thành ngôi nhà mới (hình thành liên kết ở sản phẩm — nhả năng lượng). Sự chênh lệch năng lượng này gọi là biến thiên enthalpy ($\\Delta_r H$).\n\nĐể không bao giờ nhầm dấu âm dương, hãy đứng ở góc nhìn **\"tài khoản năng lượng của chính hệ chất phản ứng\"**:\n- **Phản ứng tỏa nhiệt ($\\Delta_r H < 0$):** Hệ nhả nhiệt ra ngoài, tài khoản năng lượng của hệ bị hao hụt đi (mức năng lượng sản phẩm thấp hơn chất đầu).\n- **Phản ứng thu nhiệt ($\\Delta_r H > 0$):** Hệ hút nhiệt từ môi trường vào, tài khoản năng lượng của hệ được nạp thêm (mức năng lượng sản phẩm cao hơn chất đầu).\n\n**Dấu hiệu nhận biết thực tế:** Khi thực hiện phản ứng tỏa nhiệt (như đốt gas, tôi vôi sống $\\text{CaO} + \\text{H}_2\\text{O}$, trung hòa acid–base $\\text{HCl} + \\text{NaOH}$), **sờ thành cốc thấy nóng lên, nhiệt kế tăng**. Ngược lại, phản ứng thu nhiệt (như nung đá vôi $\\text{CaCO}_3$ phải cấp lửa liên tục, hòa tan viên sủi hoặc $\\text{NH}_4\\text{NO}_3$ vào nước) làm **nhiệt kế giảm, sờ thành cốc thấy lạnh đi**.",
+  "coreFormulas": [
+    {
+      "label": "Tính biến thiên enthalpy chuẩn theo nhiệt tạo thành",
+      "latex": "\\Delta_r H^\\circ_{298} = \\sum \\Delta_f H^\\circ_{298}(\\text{sp}) - \\sum \\Delta_f H^\\circ_{298}(\\text{cđ})",
+      "note": "Thần chú: **Tạo thành lấy SAU trừ ĐẦU**. Áp dụng cho mọi trạng thái $(s, l, g, aq)$ miễn tra đúng thể. Nhớ $\\Delta_f H^\\circ_{298}$ của đơn chất bền nhất tại đkc (như $\\text{O}_2(g), \\text{C}(\\text{graphite}, s)$) bằng $0$."
+    },
+    {
+      "label": "Tính biến thiên enthalpy chuẩn theo năng lượng liên kết",
+      "latex": "\\Delta_r H^\\circ_{298} = \\sum E_b(\\text{cđ}) - \\sum E_b(\\text{sp})",
+      "note": "Thần chú: **Liên kết lấy ĐẦU trừ SAU**. Chỉ áp dụng khi **tất cả các chất** đều là hợp chất cộng hóa trị ở **thể khí $(g)$**. Vẽ công thức cấu tạo để đếm đúng số lượng từng liên kết."
+    },
+    {
+      "label": "Bài toán nhiệt lượng thực tế (đun nóng)",
+      "latex": "Q_{\\text{ích}} = m \\cdot c \\cdot \\Delta T \\quad ; \\quad Q_{\\text{cần}} = \\frac{Q_{\\text{ích}}}{H} \\quad ; \\quad n_{\\text{nhiên liệu}} = \\frac{Q_{\\text{cần}}}{|\\Delta_r H^\\circ_{298}|}",
+      "note": "Chú ý đơn vị đồng nhất (thường quy về $\\text{kJ}$, $m$ tính theo $\\text{kg}$ với $c_{\\text{nước}} = 4,2\\text{ kJ/(kg}\\cdot\\text{K)}$). 'Nhiệt lượng tỏa ra' ghi số dương; $\\Delta_r H$ phản ứng tỏa nhiệt ghi dấu âm."
+    }
+  ],
+  "hsaStream": {
+    "focus": "Trọng tâm HSA Q02: Tính $\\Delta_r H^\\circ_{298}$ của phản ứng cháy nhiên liệu hoặc nhiệt phân từ bảng số liệu; bài toán đun nước thực tế có hiệu suất hấp thụ nhiệt $H\\%$.",
+    "tips": [
+      "Kiểm tra kỹ trạng thái $\\text{H}_2\\text{O}(l)$ ($-285,8\\text{ kJ/mol}$) hay $\\text{H}_2\\text{O}(g)$ ($-241,8\\text{ kJ/mol}$) trước khi bấm máy.",
+      "Luôn nhân đủ hệ số tỉ lượng trong phương trình nhiệt hóa học.",
+      "Khi đề cho hiệu suất $H\\%$ trong bài toán đun nước, phải **chia** $Q_{\\text{ích}}$ cho $H$ để tìm lượng nhiệt nhiên liệu cần tỏa ra."
+    ],
+    "miniExample": "Nhiệt phân $\\text{CaCO}_3(s) \\rightarrow \\text{CaO}(s) + \\text{CO}_2(g)$: $\\Delta_r H^\\circ_{298} = (-635,1 - 393,5) - (-1206,9) = +178,3\\text{ kJ}$ (thu nhiệt)."
+  },
+  "tsaStream": {
+    "focus": "Trọng tâm TSA: Đọc giản đồ biến thiên enthalpy (bậc thang đi xuống là tỏa nhiệt, đi lên là thu nhiệt), thí nghiệm nhiệt lượng kế đo $\\Delta T$ khi trộn acid–base, và phân biệt điều kiện áp dụng giữa $E_b$ với $\\Delta_f H^\\circ_{298}$.",
+    "tips": [
+      "Nếu dung dịch pha loãng hơn (số mol chất phản ứng ít hơn), lượng nhiệt tỏa ra giảm $\\Rightarrow$ độ tăng nhiệt độ $\\Delta T$ nhỏ hơn.",
+      "Không dùng công thức $E_b$ trực tiếp nếu có chất lỏng $\\text{H}_2\\text{O}(l)$ hoặc chất rắn.",
+      "Giá trị tính từ $E_b$ và từ $\\Delta_f H^\\circ_{298}$ thường hơi chênh nhau vài kJ vì $E_b$ là năng lượng liên kết trung bình."
+    ],
+    "miniExample": "Đốt $\\text{CH}_4(g)$ sinh $\\text{H}_2\\text{O}(l)$ tỏa $890,3\\text{ kJ/mol}$, nhiều hơn so với sinh $\\text{H}_2\\text{O}(g)$ ($802,3\\text{ kJ/mol}$) vì khi nước ngưng tụ từ khí sang lỏng giải phóng thêm nhiệt."
+  },
+  "practice": [
+    {
+      "id": "hh10-c4-q1",
+      "question": "Ở điều kiện chuẩn ($25\\ ^\\circ\\text{C}, 1\\text{ bar}$), chất nào sau đây có enthalpy tạo thành chuẩn $\\Delta_f H^\\circ_{298}$ bằng $0\\text{ kJ/mol}$?",
+      "options": [
+        "$\\text{CO}_2(g)$",
+        "$\\text{O}_2(g)$",
+        "$\\text{H}_2\\text{O}(l)$",
+        "$\\text{C}(\\text{kim cương}, s)$"
+      ],
+      "correctIndex": 1,
+      "explanation": "Bước 1: Theo quy ước, enthalpy tạo thành chuẩn của đơn chất ở trạng thái bền vững nhất tại điều kiện chuẩn bằng $0$.\nBước 2: $\\text{O}_2(g)$ là đơn chất bền nhất của oxygen; còn dạng bền nhất của carbon là $\\text{C}(\\text{graphite}, s)$ chứ không phải kim cương. Chốt từ khóa: đơn chất bền nhất $\\Delta_f H^\\circ_{298} = 0$."
+    },
+    {
+      "id": "hh10-c4-q2",
+      "question": "Trong thí nghiệm theo dõi nhiệt độ phản ứng trung hòa giữa $50\\text{ mL}$ dung dịch $\\text{HCl}\\ 0,5\\text{ M}$ và $50\\text{ mL}$ dung dịch $\\text{NaOH}\\ 0,5\\text{ M}$, người ta thấy nhiệt kế chỉ nhiệt độ tăng lên sau khi trộn. Phát biểu nào sau đây đúng?",
+      "options": [
+        "Đây là phản ứng thu nhiệt, có $\\Delta_r H^\\circ_{298} > 0$",
+        "Đây là phản ứng tỏa nhiệt, có $\\Delta_r H^\\circ_{298} < 0$",
+        "Mức năng lượng của sản phẩm cao hơn chất đầu",
+        "Nếu pha loãng gấp đôi cả hai dung dịch thì nhiệt độ tăng mạnh hơn"
+      ],
+      "correctIndex": 1,
+      "explanation": "Bước 1: Nhiệt độ dung dịch tăng chứng tỏ phản ứng giải phóng nhiệt ra môi trường (tỏa nhiệt, $\\Delta_r H^\\circ_{298} < 0$), mức năng lượng sản phẩm thấp hơn chất đầu.\nBước 2: Khi pha loãng dung dịch, số mol phản ứng giảm nên nhiệt tỏa ra ít hơn, nhiệt độ tăng ít hơn. Chốt từ khóa: nhiệt độ tăng $\\rightarrow$ tỏa nhiệt ($\\Delta_r H < 0$)."
+    },
+    {
+      "id": "hh10-c4-q3",
+      "question": "Cho phản ứng nhiệt phân đá vôi: $\\text{CaCO}_3(s) \\xrightarrow{t^\\circ} \\text{CaO}(s) + \\text{CO}_2(g)$. Biết nhiệt tạo thành chuẩn $\\Delta_f H^\\circ_{298}$ (kJ/mol) của $\\text{CaCO}_3(s)$, $\\text{CaO}(s)$ và $\\text{CO}_2(g)$ lần lượt là $-1206,9$; $-635,1$ và $-393,5$. Biến thiên enthalpy chuẩn của phản ứng trên là:",
+      "options": [
+        "$\\Delta_r H^\\circ_{298} = -178,3\\text{ kJ}$ (tỏa nhiệt)",
+        "$\\Delta_r H^\\circ_{298} = +178,3\\text{ kJ}$ (thu nhiệt)",
+        "$\\Delta_r H^\\circ_{298} = -2235,5\\text{ kJ}$ (tỏa nhiệt)",
+        "$\\Delta_r H^\\circ_{298} = +965,3\\text{ kJ}$ (thu nhiệt)"
+      ],
+      "correctIndex": 1,
+      "explanation": "Bước 1: Áp dụng công thức (Sau trừ Đầu): $\\Delta_r H^\\circ_{298} = \\Delta_f H^\\circ_{298}(\\text{CaO}) + \\Delta_f H^\\circ_{298}(\\text{CO}_2) - \\Delta_f H^\\circ_{298}(\\text{CaCO}_3)$.\nBước 2: Thay số: $(-635,1 - 393,5) - (-1206,9) = -1028,6 + 1206,9 = +178,3\\text{ kJ}$.\nBước 3: Vì $\\Delta_r H^\\circ_{298} > 0$ nên phản ứng thu nhiệt. Chốt từ khóa: Sau trừ Đầu."
+    },
+    {
+      "id": "hh10-c4-q4",
+      "question": "Xét phản ứng đốt cháy hoàn toàn khí methane: $\\text{CH}_4(g) + 2\\text{O}_2(g) \\xrightarrow{t^\\circ} \\text{CO}_2(g) + 2\\text{H}_2\\text{O}(l)$. Biết $\\Delta_f H^\\circ_{298}$ (kJ/mol) của $\\text{CH}_4(g) = -74,8$; $\\text{CO}_2(g) = -393,5$; $\\text{H}_2\\text{O}(l) = -285,8$; $\\text{H}_2\\text{O}(g) = -241,8$. Xét 4 phát biểu sau:\n(a) Biến thiên enthalpy chuẩn của phản ứng tạo $\\text{H}_2\\text{O}(l)$ là $\\Delta_r H^\\circ_{298} = -890,3\\text{ kJ}$.\n(b) Nếu sản phẩm nước tạo thành ở thể khí $\\text{H}_2\\text{O}(g)$ thì lượng nhiệt tỏa ra sẽ lớn hơn $890,3\\text{ kJ}$ trên mỗi mol $\\text{CH}_4$.\n(c) Trên giản đồ năng lượng, mức enthalpy của hệ chất đầu ($\\text{CH}_4 + 2\\text{O}_2$) nằm cao hơn hệ sản phẩm ($\\text{CO}_2 + 2\\text{H}_2\\text{O}$).\n(d) Có thể dùng trực tiếp công thức hiệu tổng năng lượng liên kết $E_b$ để tính chính xác $\\Delta_r H^\\circ_{298}$ cho phản ứng tạo $\\text{H}_2\\text{O}(l)$ mà không cần xét nhiệt ngưng tụ.\nTổ hợp đánh giá Đúng/Sai lần lượt cho (a), (b), (c), (d) là:",
+      "options": [
+        "Đúng – Sai – Đúng – Sai",
+        "Đúng – Đúng – Đúng – Sai",
+        "Sai – Sai – Đúng – Sai",
+        "Đúng – Sai – Sai – Đúng"
+      ],
+      "correctIndex": 0,
+      "explanation": "Bước 1: Ý (a) Đúng: $\\Delta_r H^\\circ_{298} = [-393,5 + 2(-285,8)] - (-74,8 + 0) = -965,1 + 74,8 = -890,3\\text{ kJ}$.\nBước 2: Ý (b) Sai: Với $\\text{H}_2\\text{O}(g)$, $\\Delta_r H^\\circ_{298} = [-393,5 + 2(-241,8)] - (-74,8) = -802,3\\text{ kJ}$ (tỏa nhiệt ít hơn vì một phần nhiệt dùng để hóa hơi nước).\nBước 3: Ý (c) Đúng: Phản ứng tỏa nhiệt ($\\Delta_r H < 0$) nên chất đầu ở mức năng lượng cao hơn sản phẩm.\nBước 4: Ý (d) Sai: Công thức $E_b$ chỉ áp dụng khi tất cả các chất đều ở thể khí. Chốt từ khóa: $E_b$ chỉ dùng cho thể khí."
+    },
+    {
+      "id": "hh10-c4-q5",
+      "question": "Xét phản ứng đốt cháy khí methane ở thể khí: $\\text{CH}_4(g) + 2\\text{O}_2(g) \\xrightarrow{t^\\circ} \\text{CO}_2(g) + 2\\text{H}_2\\text{O}(g)$. Biết năng lượng liên kết $E_b$ (kJ/mol): $\\text{C}-\\text{H} = 418$; $\\text{O}=\\text{O} = 495$; $\\text{C}=\\text{O}$ (trong $\\text{CO}_2$) $= 799$; $\\text{O}-\\text{H} = 467$. Để đun sôi $2\\text{ lít}$ nước (khối lượng riêng $1\\text{ kg/L}$, nhiệt dung riêng $4,2\\text{ kJ/(kg}\\cdot\\text{K)}$) từ $25\\ ^\\circ\\text{C}$ lên $100\\ ^\\circ\\text{C}$ với hiệu suất hấp thụ nhiệt đạt $75\\%$, cần đốt cháy tối thiểu bao nhiêu gam khí $\\text{CH}_4$ (làm tròn đến hàng phần mười)?",
+      "options": [
+        "12,5 g",
+        "15,0 g",
+        "16,7 g",
+        "22,3 g"
+      ],
+      "correctIndex": 2,
+      "explanation": "Bước 1: Tính $\\Delta_r H^\\circ_{298}$ theo $E_b$ (Đầu trừ Sau): $\\Delta_r H^\\circ_{298} = (4 \\times 418 + 2 \\times 495) - (2 \\times 799 + 4 \\times 467) = 2662 - 3466 = -804\\text{ kJ/mol}$.\nBước 2: Nhiệt lượng hữu ích đun nước: $Q_{\\text{ích}} = 2 \\times 4,2 \\times (100 - 25) = 630\\text{ kJ}$. Với hiệu suất $75\\%$, nhiệt cần cung cấp là $Q_{\\text{cần}} = \\frac{630}{0,75} = 840\\text{ kJ}$.\nBước 3: Số mol và khối lượng $\\text{CH}_4$: $n_{\\text{CH}_4} = \\frac{840}{804} \\approx 1,0448\\text{ mol} \\Rightarrow m_{\\text{CH}_4} = 1,0448 \\times 16 \\approx 16,72\\text{ g} \\approx 16,7\\text{ g}$. Chốt từ khóa: Đầu trừ Sau + chia hiệu suất."
+    }
+  ]
+}

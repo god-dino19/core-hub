@@ -1,0 +1,123 @@
+{
+  "id": "lich-su-10-van-minh-the-gioi-co-trung-dai",
+  "title": "Một số nền văn minh thế giới thời cổ – trung đại",
+  "subject": "lich_su",
+  "grade": "10",
+  "scope": "HSA_ONLY",
+  "examScope": "HSA_ONLY",
+  "estimatedMinutes": 15,
+  "tags": [
+    "Lịch sử 10",
+    "HSA Q02",
+    "Văn minh phương Đông",
+    "Văn minh phương Tây",
+    "Phục hưng"
+  ],
+  "essence3Min": "### 1. Bản chất cốt lõi\n- **Phân biệt Văn hóa và Văn minh:** *Văn hóa* là tổng thể giá trị vật chất và tinh thần từ khi con người xuất hiện; *Văn minh* là trạng thái tiến bộ của xã hội khi xuất hiện **nhà nước** và **chữ viết**.\n- **Văn minh phương Đông (Ai Cập, Trung Hoa, Ấn Độ):** Hình thành sớm trên lưu vực các dòng sông lớn; kinh tế **nông nghiệp tưới tiêu**; thể chế **quân chủ chuyên chế** tập quyền. Thành tựu thiên về kinh nghiệm thực tiễn, chữ tượng hình/chữ Phạn, tôn giáo – triết học (Phật giáo, Hin-đu giáo, Nho giáo, Đạo giáo), \"tứ đại phát minh\" Trung Hoa (giấy, kĩ thuật in, la bàn, thuốc súng).\n- **Văn minh phương Tây (Hy Lạp – La Mã & Phục hưng):** Hình thành trên bán đảo ven Địa Trung Hải; kinh tế **thủ công nghiệp và thương nghiệp đường biển**; thể chế **dân chủ chủ nô** (A-ten) hoặc **cộng hòa/đế chế** (La Mã). Khoa học đạt trình độ **khái quát thành định lí, tiên đề**; chữ cái La-tinh; Luật La Mã.\n- **Văn hóa Phục hưng (thế kỉ XIV – XVII):** Cuộc đấu tranh tư tưởng của giai cấp tư sản chống thần quyền phong kiến, khôi phục tinh hoa Hy Lạp – La Mã và đề cao **chủ nghĩa nhân văn** (tôn vinh con người, lí trí, khoa học).\n\n### 2. Bảng so sánh chống bẫy nhiễu HSA\n- **Điều kiện tự nhiên & Kinh tế:** Phương Đông (lưu vực sông lớn, **nông nghiệp** chủ đạo) ↔ Phương Tây (bán đảo ven Địa Trung Hải, **thủ công nghiệp và thương nghiệp biển**).\n- **Thể chế chính trị:** Phương Đông (**quân chủ chuyên chế** tập quyền) ↔ Phương Tây (**dân chủ chủ nô** A-ten, **cộng hòa/đế chế** La Mã).\n- **Khoa học tự nhiên:** Phương Đông (gắn thực tiễn nông nghiệp, mang tính **kinh nghiệm**) ↔ Phương Tây (trình độ **lí thuyết, khái quát cao** thành định lí, tiên đề).\n- **Chữ viết & Lịch pháp:** Phương Đông (chữ tượng hình, chữ Phạn; âm lịch/nông lịch, riêng Ai Cập có dương lịch cổ) ↔ Phương Tây (**chữ cái La-tinh** 26 chữ, **Dương lịch** Giu-li-an, Grê-gô-ri-an).\n- **Bẫy nhiễu HSA:** Đề gài *\"Chữ cái La-tinh là phát minh phương Đông\"* hoặc *\"Trung Hoa cổ đại là văn minh thương nghiệp biển\"* → **SAI**. Đề gài *\"Văn hóa Phục hưng chỉ là sao chép nguyên xi Hy Lạp – La Mã\"* → **SAI** (là phong trào tư tưởng mới của **giai cấp tư sản**).",
+  "coreFormulas": [
+    {
+      "label": "Tiến trình Văn minh phương Đông cổ đại",
+      "latex": "\\text{TNK IV TCN (Ai Cập - sông Nin)} \\rightarrow \\text{TNK III–II TCN (Ấn Độ, Trung Hoa)}",
+      "note": "Ra đời sớm trên lưu vực các dòng sông lớn, gắn liền với **nhà nước** và **chữ viết**."
+    },
+    {
+      "label": "Tiến trình Văn minh phương Tây cổ – trung đại",
+      "latex": "\\text{TK VIII–VI TCN (Hy Lạp, La Mã)} \\rightarrow \\text{TK V TCN (Dân chủ A-ten)} \\rightarrow \\text{TK XIV–XVII (Phục hưng Tây Âu)}",
+      "note": "Từ nền tảng Địa Trung Hải đến bước ngoặt tư tưởng **chủ nghĩa nhân văn**, mở đường cho thời cận đại."
+    }
+  ],
+  "hsaStream": {
+    "focus": "Trọng tâm HSA Q02: Phân biệt đặc trưng kinh tế – thể chế – khoa học giữa Phương Đông và Phương Tây cổ đại; bản chất giai cấp và tư tưởng của Phong trào Văn hóa Phục hưng.",
+    "tips": [
+      "Khoa học Phương Đông = kinh nghiệm thực tiễn; Khoa học Hy Lạp – La Mã = khái quát thành định lí, tiên đề (Ta-lét, Pi-ta-go, Ơ-clít).",
+      "Văn hóa Phục hưng mượn tinh hoa cổ đại để phục vụ hệ tư tưởng tư sản đang lên, lấy con người và lí trí làm trung tâm."
+    ],
+    "miniExample": "**Tư liệu bối cảnh (Phong trào Văn hóa Phục hưng, thế kỉ XIV – XVII):** «Sự phát triển của kinh tế hàng hóa tại các thành thị I-ta-li-a đã sản sinh ra giai cấp tư sản đang lên... Với ngọn cờ \"chủ nghĩa nhân văn\", các nhà văn hóa Phục hưng như Lê-ô-na đơ Vanh-xi, Mi-ken-lăng-giơ, Sếch-xpia, Cô-péc-ních đã ca ngợi vẻ đẹp của con người, đề cao tự do cá nhân và lí trí khoa học.»"
+  },
+  "practice": [
+    {
+      "id": "ls10-cd02-q1",
+      "question": "[Câu hỏi chùm tư liệu] Theo bối cảnh lịch sử Phong trào Văn hóa Phục hưng (thế kỉ XIV – XVII), phong trào này khởi phát đầu tiên từ khu vực nào ở Tây Âu?",
+      "options": [
+        "Các thành thị của nước Anh.",
+        "Các thành thị của I-ta-li-a.",
+        "Các công quốc ở nước Đức.",
+        "Bán đảo I-bê-ri-a (Tây Ban Nha)."
+      ],
+      "correctIndex": 1,
+      "explanation": "Tư liệu chỉ rõ từ thế kỉ XIV, kinh tế hàng hóa tại các thành thị I-ta-li-a phát triển làm nảy sinh phong trào Phục hưng."
+    },
+    {
+      "id": "ls10-cd02-q2",
+      "question": "[Câu hỏi chùm tư liệu] Điểm chung cốt lõi trong tư tưởng \"chủ nghĩa nhân văn\" của các nhà văn hóa Phục hưng là gì?",
+      "options": [
+        "Phủ nhận hoàn toàn sự tồn tại của mọi tôn giáo trên thế giới.",
+        "Đề cao giá trị con người, tự do cá nhân và sức mạnh của lí trí khoa học.",
+        "Kêu gọi khôi phục chế độ chiếm hữu nô lệ kiểu Hy Lạp – La Mã cổ đại.",
+        "Ủng hộ quyền lực tối cao của Giáo hội Thiên Chúa giáo đối với nhà nước."
+      ],
+      "correctIndex": 1,
+      "explanation": "Chủ nghĩa nhân văn thời Phục hưng lấy con người làm trung tâm, ca ngợi vẻ đẹp con người, đề cao tự do cá nhân và lí trí khoa học."
+    },
+    {
+      "id": "ls10-cd02-q3",
+      "question": "[Câu hỏi chùm tư liệu] Vì sao Phong trào Văn hóa Phục hưng được coi là bước chuyển mang tính cách mạng về tư tưởng của châu Âu từ thời trung đại sang thời cận đại?",
+      "options": [
+        "Vì phong trào đã trực tiếp lật đổ toàn bộ chế độ phong kiến ở Tây Âu bằng bạo lực vũ trang.",
+        "Vì phong trào đã giải phóng tư tưởng con người khỏi sự trói buộc của thần quyền, mở đường cho khoa học tự nhiên và chủ nghĩa tư bản phát triển.",
+        "Vì phong trào đã xóa bỏ hoàn toàn sự phân chia giai cấp trong xã hội Tây Âu thời bấy giờ.",
+        "Vì phong trào đã chấm dứt các cuộc phát kiến địa lí và sự bành trướng của thương nhân châu Âu."
+      ],
+      "correctIndex": 1,
+      "explanation": "Phục hưng là cuộc cách mạng trên lĩnh vực văn hóa – tư tưởng, giáng đòn mạnh vào thần quyền phong kiến, tạo tiền đề tinh thần cho khoa học hiện đại và cách mạng tư sản."
+    },
+    {
+      "id": "ls10-cd02-q4",
+      "question": "Trong \"tứ đại phát minh\" về kĩ thuật của văn minh Trung Hoa thời cổ – trung đại, phát minh nào đã tạo điều kiện thuận lợi cho các cuộc phát kiến địa lí của người châu Âu?",
+      "options": [
+        "Kĩ thuật làm giấy.",
+        "Kĩ thuật in.",
+        "La bàn.",
+        "Thuốc súng."
+      ],
+      "correctIndex": 2,
+      "explanation": "La bàn giúp định hướng đi biển an toàn trong các chuyến hải trình xa bờ. Chốt từ khóa: La bàn → phát kiến địa lí."
+    },
+    {
+      "id": "ls10-cd02-q5",
+      "question": "So với văn minh phương Đông cổ đại, điểm khác biệt nổi bật về trình độ phát triển khoa học tự nhiên của văn minh Hy Lạp – La Mã cổ đại là gì?",
+      "options": [
+        "Chỉ tập trung nghiên cứu thiên văn học phục vụ sản xuất nông nghiệp.",
+        "Đạt đến trình độ khái quát thành các định lí, định luật, tiên đề có giá trị nền tảng.",
+        "Không có sự liên hệ nào với thực tiễn đời sống và kĩ thuật xây dựng.",
+        "Chỉ kế thừa nguyên vẹn thành tựu của Trung Hoa mà không có sáng tạo mới."
+      ],
+      "correctIndex": 1,
+      "explanation": "Khoa học Hy Lạp – La Mã phát triển vượt bậc về lí thuyết với các định lí, tiên đề của Ta-lét, Pi-ta-go, Ơ-clít. Chốt từ khóa: Khái quát thành định lí, tiên đề."
+    },
+    {
+      "id": "ls10-cd02-q6",
+      "question": "Thành tựu văn minh Ấn Độ thời cổ – trung đại nào sau đây có ảnh hưởng sâu rộng nhất đến đời sống văn hóa – tinh thần của khu vực Đông Nam Á?",
+      "options": [
+        "Chữ Giáp cốt và tư tưởng Nho giáo.",
+        "Hệ thống Luật La Mã và chữ cái La-tinh.",
+        "Phật giáo, Hin-đu giáo và chữ Phạn.",
+        "Tín ngưỡng đa thần gắn với sông Nin và kĩ thuật ướp xác."
+      ],
+      "correctIndex": 2,
+      "explanation": "Văn minh Ấn Độ truyền bá sâu rộng sang Đông Nam Á qua tôn giáo (Phật giáo, Hin-đu giáo) và chữ Phạn. Chốt từ khóa: Ấn Độ → Đông Nam Á = Phật giáo, Hin-đu giáo, chữ Phạn."
+    },
+    {
+      "id": "ls10-cd02-q7",
+      "question": "Nhận định nào sau đây đánh giá đúng nhất giá trị trường tồn của hệ thống chữ viết và luật pháp thời La Mã cổ đại đối với thế giới ngày nay?",
+      "options": [
+        "Chữ viết La-tinh là hệ thống chữ viết duy nhất được sử dụng ở tất cả các quốc gia châu Á.",
+        "Bộ chữ cái La-tinh và các nguyên tắc của Luật La Mã trở thành nền tảng cho hệ thống chữ viết và pháp luật dân sự ở nhiều quốc gia hiện đại.",
+        "Luật La Mã đã xóa bỏ hoàn toàn bất bình đẳng giữa chủ nô và nô lệ từ thế kỉ I.",
+        "Chữ cái La-tinh chỉ được dùng trong các nghi lễ tôn giáo tại châu Âu."
+      ],
+      "correctIndex": 1,
+      "explanation": "Chữ cái La-tinh trở thành hệ thống chữ viết phổ biến toàn cầu, còn Luật La Mã là nền tảng của luật dân sự hiện đại. Chốt từ khóa: Di sản La Mã = chữ cái La-tinh + luật dân sự."
+    }
+  ]
+}

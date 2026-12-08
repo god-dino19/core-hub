@@ -1,0 +1,117 @@
+{
+  "id": "toan-11-day-so-cap-so-cong-nhan",
+  "title": "Dãy số, Cấp số cộng và Cấp số nhân",
+  "subject": "toan",
+  "grade": "11",
+  "scope": "BOTH",
+  "examScope": "BOTH",
+  "estimatedMinutes": 15,
+  "tags": [
+    "Toán 11",
+    "Cấp số cộng",
+    "Cấp số nhân",
+    "HSA",
+    "TSA"
+  ],
+  "essence3Min": "Một dãy số là một chuỗi số sắp xếp theo thứ tự $1, 2, 3\\dots$ Trong thực tiễn có hai quy luật tăng trưởng phổ biến nhất: **Cấp số cộng (CSC)** tăng đều theo kiểu cộng thêm cùng một lượng cố định $d$ sau mỗi kỳ (như lương năm nay $120$ triệu, mỗi năm tăng đúng $15$ triệu); muốn tính tổng $n$ số hạng đầu chỉ cần lấy (số đầu + số cuối) nhân số lượng rồi chia đôi.\n\nNgược lại, **Cấp số nhân (CSN)** tăng bùng nổ theo kiểu nhân với cùng một tỉ lệ $q$ sau mỗi kỳ (như vi khuẩn nhân đôi mỗi giờ hay gửi tiết kiệm **lãi suất kép** để lãi đẻ ra lãi). Khi $|q| < 1$ (như quả bóng nảy lên giảm dần độ cao còn $0,8$ lần trước), các số hạng thu nhỏ dần về $0$ giúp ta cộng trọn tổng vô hạn bằng một công thức rất gọn.",
+  "coreFormulas": [
+    {
+      "label": "Cấp số cộng (công sai d)",
+      "latex": "u_n = u_1 + (n-1)d;\\quad S_n = \\frac{n(u_1 + u_n)}{2} = \\frac{n[2u_1 + (n-1)d]}{2};\\quad u_{k-1} + u_{k+1} = 2u_k",
+      "note": "**Lỗi sai kinh điển:** Dùng nhầm $n$ thay vì $(n-1)$; quên hệ số $2$ ở $2u_1$ trong công thức $S_n$."
+    },
+    {
+      "label": "Cấp số nhân (công bội q khác 1)",
+      "latex": "u_n = u_1 \\cdot q^{n-1};\\quad S_n = u_1 \\cdot \\frac{1 - q^n}{1 - q} = u_1 \\cdot \\frac{q^n - 1}{q - 1};\\quad u_{k-1} \\cdot u_{k+1} = u_k^2",
+      "note": "**Lỗi sai kinh điển:** Lẫn mũ $q^n$ trong $u_n$ thành $q^{n-1}$ và ngược lại ở $S_n$; quên xét trường hợp đặc biệt $q = 1 \\Rightarrow S_n = n u_1$."
+    },
+    {
+      "label": "Lãi suất kép (gửi 1 lần số tiền A)",
+      "latex": "T_n = A(1 + r)^n",
+      "note": "Sau $n$ kỳ hạn với lãi suất $r$/kỳ. **Lỗi sai kinh điển:** Không đồng bộ kỳ hạn (lãi suất năm $r$ nhưng ghép lãi theo quý thì phải chia $4$ lãi suất và nhân $4$ số kỳ)."
+    },
+    {
+      "label": "Gửi góp đều A đầu mỗi kỳ",
+      "latex": "T_n = A(1+r)\\frac{(1+r)^n - 1}{r}",
+      "note": "Kỳ cuối vẫn sinh lãi $1$ kỳ. **Lỗi sai kinh điển:** Nhầm giữa gửi đầu kỳ (có nhân thêm $1+r$) và gửi cuối kỳ (không nhân $1+r$)."
+    }
+  ],
+  "hsaStream": {
+    "focus": "Bài toán thực tế tăng lương theo CSC và bài toán lãi suất kép tìm số năm tối thiểu để tài sản vượt mốc cho trước.",
+    "tips": [
+      "Tính tổng nhanh bằng phím tổng $\\Sigma$ trên Casio (trên phím biến $x$ ở fx-580VN X; `CATALOG -> Func Analysis -> Summation` ở fx-880BTG).",
+      "Với dãy truy hồi tuyến tính ($u_{n+1} = 3u_n - 2$), dùng vòng lặp `Ans`: nhập $u_1$ bấm `=`, gõ `3Ans - 2` rồi bấm `=` liên tiếp đúng số bước."
+    ],
+    "miniExample": "Tìm số năm tối thiểu để $100(1,08)^n > 200 \\Leftrightarrow n > \\log_{1,08} 2 \\approx 9,0065 \\Rightarrow n = 10$ năm."
+  },
+  "tsaStream": {
+    "focus": "Dãy truy hồi $u_{n+1} = a u_n + b$, xác suất chọn các số lập thành CSC và bảng Đúng/Sai kiểm tra mốc vượt ngưỡng.",
+    "tips": [
+      "Với dãy $u_{n+1} = au_n + b$, tìm hằng số $c = ac + b \\Rightarrow c = \\frac{b}{1-a}$ rồi đặt dãy phụ $v_n = u_n - c$ để đưa ngay về CSN công bội $a$.",
+      "Phân biệt cực kỹ câu chữ \"sau $n$ năm\" và \"ở năm thứ $n$\" khi đọc bảng Đúng/Sai."
+    ],
+    "miniExample": "Cho $u_1 = 2, u_{n+1} = 3u_n - 2$. Đặt $v_n = u_n - 1 \\Rightarrow v_{n+1} = 3v_n$, suy ra $u_n = 3^{n-1} + 1$."
+  },
+  "practice": [
+    {
+      "id": "t11-cd09-q1",
+      "question": "Cho cấp số cộng $(u_n)$ có $u_1 = 3$ và công sai $d = 4$. Giá trị của $u_{10}$ và tổng $10$ số hạng đầu $S_{10}$ lần lượt là:",
+      "options": [
+        "39 và 210",
+        "43 và 230",
+        "39 và 420",
+        "35 và 190"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ta có $u_{10} = u_1 + 9d = 3 + 9\\cdot 4 = 39$, suy ra $S_{10} = \\frac{10(3 + 39)}{2} = 210$. Phương án B sai do dùng nhầm $u_{10} = u_1 + 10d = 43$; C sai vì quên chia $2$ trong công thức $S_{10}$; D sai do dùng $8d$."
+    },
+    {
+      "id": "t11-cd09-q2",
+      "question": "Cho cấp số nhân $(u_n)$ có $u_1 = 2$ và $u_4 = 54$. Tổng $5$ số hạng đầu tiên $S_5$ của cấp số nhân đó bằng bao nhiêu?",
+      "options": [
+        "80",
+        "162",
+        "242",
+        "484"
+      ],
+      "correctIndex": 2,
+      "explanation": "Từ $u_4 = u_1 q^3 \\Leftrightarrow 54 = 2q^3 \\Leftrightarrow q^3 = 27 \\Leftrightarrow q = 3$, ta tính $S_5 = 2 \\cdot \\frac{3^5 - 1}{3 - 1} = 3^5 - 1 = 243 - 1 = 242$. Bẫy hay gặp là viết nhầm $q^4 = 27$ hoặc viết sai mũ $S_5 = 2\\cdot\\frac{3^4-1}{2} = 80$."
+    },
+    {
+      "id": "t11-cd09-q3",
+      "question": "Anh Nam ký hợp đồng lao động với mức lương năm đầu tiên là $120$ triệu đồng, và kể từ năm thứ hai trở đi mỗi năm được tăng thêm $15$ triệu đồng so với năm liền trước. Xét tính Đúng/Sai của các phát biểu sau:\na) Mức lương hằng năm của anh Nam lập thành một cấp số cộng với $u_1 = 120$ và $d = 15$.\nb) Mức lương của anh Nam ở năm thứ $5$ là $180$ triệu đồng.\nc) Tổng số tiền lương anh Nam nhận được trong $6$ năm đầu là $945$ triệu đồng.\nd) Bắt đầu từ năm thứ $9$, mức lương năm của anh Nam vượt quá $250$ triệu đồng.\nTổ hợp kết quả nào sau đây chính xác?",
+      "options": [
+        "a) Đúng, b) Đúng, c) Đúng, d) Sai",
+        "a) Đúng, b) Sai, c) Đúng, d) Sai",
+        "a) Đúng, b) Đúng, c) Sai, d) Đúng",
+        "a) Đúng, b) Đúng, c) Đúng, d) Đúng"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ý (a) đúng theo định nghĩa CSC. Ý (b) đúng vì $u_5 = 120 + 4\\cdot 15 = 180$ triệu đồng. Ý (c) đúng vì $S_6 = \\frac{6[2\\cdot 120 + 5\\cdot 15]}{2} = 3(240 + 75) = 945$ triệu đồng. Ý (d) sai vì $u_9 = 120 + 8\\cdot 15 = 240 < 250$; phải tới năm thứ $10$ ($u_{10} = 255 > 250$) lương năm mới vượt $250$ triệu đồng."
+    },
+    {
+      "id": "t11-cd09-q4",
+      "question": "Bác Hùng gửi tiết kiệm $100$ triệu đồng vào ngân hàng theo hình thức lãi kép, lãi suất $8\\%$/năm (kỳ hạn $1$ năm, không rút gốc và lãi). Hỏi sau ít nhất bao nhiêu năm thì tổng số tiền bác Hùng nhận được lớn hơn $200$ triệu đồng?",
+      "options": [
+        "9 năm",
+        "10 năm",
+        "12 năm",
+        "13 năm"
+      ],
+      "correctIndex": 1,
+      "explanation": "Sau $n$ năm ($n \\in \\mathbb{N}^*$), số tiền là $T_n = 100(1,08)^n$. Giải $100(1,08)^n > 200 \\Leftrightarrow (1,08)^n > 2 \\Leftrightarrow n > \\log_{1,08} 2 \\approx 9,0065$. Do $n$ nguyên dương nên giá trị nhỏ nhất là $n = 10$ năm. Phương án A ($9$ năm) là bẫy cực sát vì $9,0065$ dễ bị làm tròn xuống $9$ (thực tế sau $9$ năm mới được khoảng $199,90$ triệu); C và D sai vì tính theo lãi đơn."
+    },
+    {
+      "id": "t11-cd09-q5",
+      "question": "Cho dãy số $(u_n)$ xác định bởi $u_1 = 2$ và $u_{n+1} = 3u_n - 2$ với mọi $n \\ge 1$. Giá trị của $u_6$ bằng:",
+      "options": [
+        "82",
+        "243",
+        "244",
+        "730"
+      ],
+      "correctIndex": 2,
+      "explanation": "Tìm hằng số $c = 3c - 2 \\Rightarrow c = 1$ và đặt $v_n = u_n - 1$. Khi đó $v_{n+1} = u_{n+1} - 1 = 3u_n - 3 = 3v_n$, nên $(v_n)$ là CSN với $v_1 = 1, q = 3 \\Rightarrow v_n = 3^{n-1} \\Rightarrow u_n = 3^{n-1} + 1$, suy ra $u_6 = 3^5 + 1 = 244$. Trên máy tính có thể kiểm tra bằng vòng lặp `Ans`: bấm `2 =`, gõ `3Ans - 2` rồi bấm `=` đúng $5$ lần ra $244$. Bẫy hay gặp là bấm thừa $1$ lần ra $u_7 = 730$."
+    }
+  ]
+}

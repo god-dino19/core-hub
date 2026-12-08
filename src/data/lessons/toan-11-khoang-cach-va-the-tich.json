@@ -1,0 +1,95 @@
+{
+  "id": "toan-11-khoang-cach-va-the-tich",
+  "title": "Khoảng cách trong không gian và Thể tích khối đa diện",
+  "subject": "toan",
+  "grade": "11",
+  "scope": "BOTH",
+  "examScope": "BOTH",
+  "estimatedMinutes": 20,
+  "visualModelId": "math-3d-geometry",
+  "tags": [
+    "Toán 11",
+    "Hình học không gian",
+    "Khoảng cách",
+    "Thể tích",
+    "HSA",
+    "TSA"
+  ],
+  "essence3Min": "Hãy tưởng tượng bạn muốn đo **chiều cao thực tế** của một chiếc thang dựa vào tường hay **khoảng cách ngắn nhất** giữa hai thanh xà ngang không cắt nhau trên mái nhà — trong không gian, khoảng cách luôn phải đi theo **đường vuông góc ngắn nhất** chứ không thể đo xiên.\n\nVề **thể tích**, khối lăng trụ có cột thẳng đứng nên $V = S_{\\text{đáy}} \\cdot h$; khối chóp vót nhọn lên đỉnh chỉ chiếm đúng một phần ba: $V = \\frac{1}{3} S_{\\text{đáy}} \\cdot h$. Còn **khối chóp cụt đều** (như cái xô hay chậu cây cắt ngọn) có thể tích $V = \\frac{1}{3}h(S_1 + S_2 + \\sqrt{S_1 S_2})$, trong đó số hạng $\\sqrt{S_1 S_2}$ là **trung bình nhân** phản ánh tiết diện thu hẹp theo quy luật bậc hai chứ không phải trung bình cộng.",
+  "coreFormulas": [
+    {
+      "label": "Khoảng cách từ chân đường cao A đến mặt bên (SBC)",
+      "latex": "\\frac{1}{AK^2} = \\frac{1}{SA^2} + \\frac{1}{AH^2}\\quad (AH \\perp BC,\\ AK \\perp SH)",
+      "note": "Quy tắc **3 nét kẻ**: (1) Kẻ $AH \\perp BC$ trong đáy; (2) Nối $SH$; (3) Kẻ $AK \\perp SH \\Rightarrow d(A, (SBC)) = AK$. **Lỗi sai kinh điển:** Kẻ thẳng từ $A$ lên $SB$ hay $SC$ khi $AB$ không vuông góc $BC$; quên tỉ lệ dời điểm $\\frac{d(M,(P))}{d(A,(P))} = \\frac{MI}{AI}$."
+    },
+    {
+      "label": "Khoảng cách giữa hai đường thẳng chéo nhau d(a, b)",
+      "latex": "d(a, b) = d(a, (P))\\text{ với }(P) \\supset b,\\ (P) \\parallel a",
+      "note": "Nếu $a \\perp b$: chọn $(P) \\supset b$ và $(P) \\perp a$ tại $I$, kẻ $IJ \\perp b \\Rightarrow d(a, b) = IJ$. **Lỗi sai kinh điển:** Nhầm khoảng cách hai đường chéo nhau với đoạn nối hai trung điểm bất kỳ."
+    },
+    {
+      "label": "Thể tích khối chóp và khối lăng trụ",
+      "latex": "V_{\\text{chóp}} = \\frac{1}{3} S_{\\text{đáy}} \\cdot h;\\quad V_{\\text{lăng trụ}} = S_{\\text{đáy}} \\cdot h",
+      "note": "**Lỗi sai kinh điển:** Quên hệ số $\\frac{1}{3}$ ở khối chóp hoặc lấy độ dài cạnh bên xiên thay cho chiều cao $h$."
+    },
+    {
+      "label": "Thể tích khối chóp cụt đều",
+      "latex": "V = \\frac{1}{3} h \\left(S_1 + S_2 + \\sqrt{S_1 S_2}\\right)",
+      "note": "$S_1, S_2$ là diện tích hai đáy, $h$ là chiều cao. **Lỗi sai kinh điển:** Dùng công thức ước lượng $\\frac{S_1+S_2}{2} h$ (luôn ra lớn hơn đáp số đúng) hoặc thay thẳng cạnh đáy vào chỗ diện tích $S_1, S_2$."
+    }
+  ],
+  "hsaStream": {
+    "focus": "Tính thể tích chóp, lăng trụ, chóp cụt đều, khoảng cách từ điểm đến mặt phẳng và khoảng cách hai đường thẳng chéo nhau.",
+    "tips": [
+      "Nếu $SA \\perp$ đáy và đáy là hình vuông/chữ nhật/tam giác vuông, có thể gắn hệ trục $Oxyz$ (lớp 12) để tính $d(SC, BD) = \\frac{|[\\vec{u}_1, \\vec{u}_2] \\cdot \\vec{M_1 M_2}|}{|[\\vec{u}_1, \\vec{u}_2]|}$ kiểm chứng cực nhanh.",
+      "Bài toán chóp cụt đều luôn tính diện tích hai đáy $S_1, S_2$ trước rồi mới lắp vào công thức $\\frac{1}{3}h(S_1 + S_2 + \\sqrt{S_1 S_2})$."
+    ],
+    "miniExample": "Chóp cụt tứ giác đều cạnh đáy $6\\text{ cm}, 3\\text{ cm}$, cao $4\\text{ cm}$ có $S_1 = 36, S_2 = 9 \\Rightarrow V = \\frac{4}{3}(36 + 9 + 18) = 84\\text{ cm}^3$."
+  },
+  "tsaStream": {
+    "focus": "Tỉ số thể tích khối tứ diện cắt ra từ hình lập phương hoặc hình lăng trụ và dựng đoạn vuông góc chung của hai đường chéo nhau vuông góc.",
+    "tips": [
+      "Ghi nhớ tỉ số thể tích kinh điển trong hình hộp/lăng trụ $ABCD.A'B'C'D'$: $V_{A'.ABD} = \\frac{V}{6}$, $V_{A'BC'D} = \\frac{V}{3}$.",
+      "Khi $BD \\perp AC$ và $BD \\perp SA \\Rightarrow BD \\perp (SAC)$ tại $O$, chỉ cần kẻ $OK \\perp SC$ trong $(SAC)$ thì $OK$ chính là đoạn vuông góc chung của $BD$ và $SC$."
+    ],
+    "miniExample": "Trong hình chóp $S.ABCD$ đáy vuông $ABCD$ tâm $O$, $SA \\perp (ABCD)$, $d(SC, BD) = OK = OC \\cdot \\frac{SA}{SC}$."
+  },
+  "practice": [
+    {
+      "id": "t11-cd12b-q1",
+      "question": "Một khối chóp cụt tứ giác đều có cạnh đáy lớn bằng $6\\text{ cm}$, cạnh đáy bé bằng $3\\text{ cm}$ và chiều cao bằng $4\\text{ cm}$. Thể tích khối chóp cụt đều đó bằng bao nhiêu $\\text{cm}^3$?",
+      "options": [
+        "84",
+        "90",
+        "108",
+        "252"
+      ],
+      "correctIndex": 0,
+      "explanation": "Diện tích hai đáy hình vuông là $S_1 = 6^2 = 36\\text{ cm}^2$ và $S_2 = 3^2 = 9\\text{ cm}^2$. Áp dụng công thức thể tích chóp cụt đều: $V = \\frac{1}{3} \\cdot 4 \\cdot (36 + 9 + \\sqrt{36\\cdot 9}) = \\frac{4}{3}(45 + 18) = 84\\text{ cm}^3$. Bẫy hay gặp là lấy trung bình cộng hai đáy $\\frac{36+9}{2}\\cdot 4 = 90$ hoặc quên chia $3$ ra $252$."
+    },
+    {
+      "id": "t11-cd12b-q2",
+      "question": "Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình vuông cạnh bằng $3$, $SA \\perp (ABCD)$ và $SA = 4$. Khoảng cách từ điểm $A$ đến mặt phẳng $(SBC)$ bằng:",
+      "options": [
+        "$\\frac{12}{5}$",
+        "$\\frac{12}{7}$",
+        "$2,5$",
+        "$3$"
+      ],
+      "correctIndex": 0,
+      "explanation": "Do $BC \\perp AB$ và $BC \\perp SA$ nên $BC \\perp (SAB)$. Kẻ $AK \\perp SB$ tại $K$ thì $AK \\perp (SBC)$, nên $d(A, (SBC)) = AK$. Trong tam giác vuông $SAB$ ($AB = 3, SA = 4 \\Rightarrow SB = 5$): $AK = \\frac{SA \\cdot AB}{SB} = \\frac{4 \\cdot 3}{5} = \\frac{12}{5}$. Phương án B sai vì cộng thẳng $3+4=7$ ở mẫu; C lấy nhầm trung tuyến $\\frac{SB}{2}$; D lấy nhầm cạnh đáy $AB = 3$."
+    },
+    {
+      "id": "t11-cd12b-q3",
+      "question": "Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình vuông cạnh bằng $2$, cạnh bên $SA \\perp (ABCD)$ và $SA = 8$. Khoảng cách giữa hai đường thẳng chéo nhau $SC$ và $BD$ bằng:",
+      "options": [
+        "$\\frac{2}{3}$",
+        "$\\frac{4}{3}$",
+        "$\\frac{8}{3}$",
+        "$\\sqrt{2}$"
+      ],
+      "correctIndex": 1,
+      "explanation": "Gọi $O = AC \\cap BD$. Vì $BD \\perp AC$ và $BD \\perp SA$ nên $BD \\perp (SAC)$ tại $O$. Trong $(SAC)$ kẻ $OK \\perp SC$ tại $K$; do $OK \\subset (SAC)$ nên $OK \\perp BD$ và $OK \\perp SC$, suy ra $OK$ là đoạn vuông góc chung của $BD$ và $SC$. Ta có $AC = 2\\sqrt{2} \\Rightarrow OC = \\sqrt{2}$, $SC = \\sqrt{64 + 8} = 6\\sqrt{2}$. Từ $\\triangle OKC \\sim \\triangle SAC$: $OK = OC \\cdot \\frac{SA}{SC} = \\sqrt{2} \\cdot \\frac{8}{6\\sqrt{2}} = \\frac{4}{3}$. Bẫy hay gặp là tính nhầm khoảng cách từ $A$ đến $SC$ (gấp đôi $OK$ ra $\\frac{8}{3}$)."
+    }
+  ]
+}

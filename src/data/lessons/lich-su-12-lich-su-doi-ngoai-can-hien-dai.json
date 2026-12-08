@@ -1,0 +1,131 @@
+{
+  "id": "lich-su-12-lich-su-doi-ngoai-can-hien-dai",
+  "title": "Lịch sử đối ngoại của Việt Nam thời cận – hiện đại",
+  "subject": "lich_su",
+  "grade": "12",
+  "scope": "HSA_ONLY",
+  "examScope": "HSA_ONLY",
+  "estimatedMinutes": 15,
+  "tags": [
+    "Lịch sử 12",
+    "HSA Q02",
+    "Đối ngoại Việt Nam",
+    "Hiệp định Giơ-ne-vơ",
+    "Hiệp định Pa-ri",
+    "Ngoại giao cây tre",
+    "16 Đối tác Chiến lược Toàn diện"
+  ],
+  "essence3Min": "### Bản chất sự kiện\nĐối ngoại Việt Nam thời cận – hiện đại là một **mặt trận đấu tranh chiến lược** xuyên suốt, chuyển hóa từ hoạt động tìm đường cứu nước của các sĩ phu và Nguyễn Ái Quốc (đầu thế kỉ XX – 1945), sang ngoại giao phục vụ kháng chiến giành độc lập và thống nhất (1945–1975), rồi chuyển mạnh sang ngoại giao hòa bình, đa phương hóa, đa dạng hóa (\"ngoại giao cây tre Việt Nam\") nhằm kiến tạo môi trường thuận lợi cho phát triển và nâng cao vị thế đất nước (1975–2026).\n\n### Bảng so sánh chống bẫy nhiễu HSA: Ngoại giao chống Pháp (1945–1954) vs Ngoại giao chống Mỹ (1954–1975)\n- **Bối cảnh xuất phát:** Nhà nước non trẻ bị bao vây tứ phía, chưa có nước nào công nhận ngoại giao (giai đoạn 1945–1949) ↔ Miền Bắc là hậu phương XHCN, được các nước XHCN công nhận từ sớm; có sự ủng hộ rộng rãi của nhân dân tiến bộ thế giới (kể cả nhân dân Mỹ).\n- **Vị trí & Phương châm:** Phục vụ trực tiếp cho việc giữ vững chính quyền và kháng chiến; sách lược mềm dẻo (\"thêm bạn bớt thù\") ↔ Từ năm 1967, ngoại giao trở thành **một mặt trận chiến lược** độc lập tương đối, thực hiện phương châm **\"vừa đánh, vừa đàm\"**.\n- **Văn kiện kết thúc:** **Hiệp định Giơ-ne-vơ (21/7/1954):** Công nhận độc lập, chủ quyền, thống nhất và toàn vẹn lãnh thổ của 3 nước Đông Dương; chia cắt tạm thời ở vĩ tuyến 17 ↔ **Hiệp định Pa-ri (27/1/1973):** Mỹ cam kết tôn trọng độc lập, chủ quyền, thống nhất, toàn vẹn lãnh thổ Việt Nam và **rút hết quân Mỹ và quân đồng minh**.",
+  "coreFormulas": [
+    {
+      "label": "Đối ngoại giành độc lập & kháng chiến (Đầu TK XX – 1975)",
+      "latex": "\\text{1911–1945 (Tìm đường cứu nước)} \\rightarrow \\text{21/7/1954 (Hiệp định Giơ-ne-vơ)} \\rightarrow \\text{27/1/1973 (Hiệp định Pa-ri)}",
+      "note": "Chuyển từ vận động cứu nước sang ngoại giao **\"hòa để tiến\"** (1946) và **\"vừa đánh, vừa đàm\"** (nâng thành mặt trận từ 1/1967)."
+    },
+    {
+      "label": "Phá thế bao vây & Hội nhập đa phương (1975–2025)",
+      "latex": "\\text{20/9/1977 (LHQ)} \\rightarrow \\text{1991 (Đại hội VII)} \\rightarrow \\text{28/7/1995 (ASEAN, Mỹ)} \\rightarrow \\text{2007 (WTO)}",
+      "note": "Đường lối đối ngoại độc lập, tự chủ, **đa phương hóa, đa dạng hóa**, trúng cử HĐBA LHQ (2008–2009, 2020–2021)."
+    },
+    {
+      "label": "Đỉnh cao vị thế đối ngoại (Cuối năm 2026)",
+      "latex": "\\text{Ngoại giao cây tre} \\rightarrow \\text{Việt Nam – Đan Mạch (2026)} \\rightarrow \\text{16 Đối tác Chiến lược Toàn diện}",
+      "note": "Bao gồm cả **5 nước Ủy viên thường trực HĐBA LHQ** và nhiều đối tác chủ chốt tại châu Á – Thái Bình Dương, châu Âu."
+    }
+  ],
+  "hsaStream": {
+    "focus": "Phân biệt chính xác nội dung các văn kiện ngoại giao (Hiệp định Sơ bộ 6/3/1946, Giơ-ne-vơ 1954, Pa-ri 1973), thời điểm nâng ngoại giao thành mặt trận (1/1967), bước ngoặt Đại hội VII (1991) và thành tựu 16 Đối tác Chiến lược Toàn diện năm 2026.",
+    "tips": [
+      "Bẫy 1 (Hiệp định Sơ bộ 6/3/1946 vs Hiệp định Pa-ri 1973): Trong Hiệp định Sơ bộ 6/3/1946, Pháp chỉ công nhận Việt Nam là \"quốc gia tự do\" (nằm trong Liên hiệp Pháp), chưa phải độc lập hoàn toàn. Chỉ đến Hiệp định Giơ-ne-vơ (1954) và Hiệp định Pa-ri (1973), quyền dân tộc cơ bản (độc lập, chủ quyền, thống nhất, toàn vẹn lãnh thổ) mới được các nước lớn cam kết tôn trọng.",
+      "Bẫy 2 (Thời điểm nâng ngoại giao thành mặt trận): Ngoại giao chính thức được nâng lên thành một mặt trận từ Hội nghị Trung ương 13 khóa III (1/1967) trong kháng chiến chống Mỹ, không phải từ năm 1945 hay 1954."
+    ],
+    "miniExample": "**Sử liệu gốc (Văn kiện Đại hội đại biểu toàn quốc lần thứ VII, Đảng Cộng sản Việt Nam, tháng 6/1991):** «Trước yêu cầu cấp thiết phải phá thế bao vây, cô lập và mở rộng quan hệ quốc tế phục vụ công cuộc Đổi mới, Đại hội VII đã đề ra định hướng đối ngoại mang tính bước ngoặt: \"Việt Nam muốn là bạn với tất cả các nước trong cộng đồng thế giới, phấn đấu vì hòa bình, độc lập và phát triển\".»"
+  },
+  "practice": [
+    {
+      "id": "ls12-cd18-q1",
+      "question": "[Câu hỏi chùm tư liệu] Dựa vào Văn kiện Đại hội VII (6/1991) trong bối cảnh Đông Âu sụp đổ, Liên Xô đứng trước nguy cơ tan rã và yêu cầu phá thế bao vây, cô lập phục vụ Đổi mới: Theo đoạn tư liệu, tuyên bố \"Việt Nam muốn là bạn với tất cả các nước trong cộng đồng thế giới, phấn đấu vì hòa bình, độc lập và phát triển\" được đưa ra tại kỳ Đại hội nào của Đảng?",
+      "options": [
+        "Đại hội VI (1986).",
+        "Đại hội VII (1991).",
+        "Đại hội VIII (1996).",
+        "Đại hội IX (2001)."
+      ],
+      "correctIndex": 1,
+      "explanation": "Tư liệu nêu rõ tuyên bố được đề ra tại Đại hội đại biểu toàn quốc lần thứ VII (tháng 6/1991)."
+    },
+    {
+      "id": "ls12-cd18-q2",
+      "question": "[Câu hỏi chùm tư liệu] Dựa vào đoạn tư liệu về Đại hội VII (6/1991): Bối cảnh quốc tế trực tiếp thúc đẩy Đảng Cộng sản Việt Nam đề ra tuyên bố đối ngoại tại Đại hội VII (1991) là gì?",
+      "options": [
+        "Chiến tranh lạnh mới bắt đầu bùng nổ trên phạm vi toàn cầu.",
+        "Hệ thống xã hội chủ nghĩa ở Đông Âu sụp đổ, Liên Xô khủng hoảng trầm trọng.",
+        "Việt Nam vừa ký Hiệp định Pa-ri chấm dứt chiến tranh, lập lại hòa bình.",
+        "Việt Nam đã chính thức gia nhập Tổ chức Thương mại Thế giới (WTO)."
+      ],
+      "correctIndex": 1,
+      "explanation": "Năm 1991, Đông Âu đã sụp đổ và Liên Xô đứng trước nguy cơ tan rã, buộc Việt Nam phải đa phương hóa, đa dạng hóa để phá thế bao vây, cô lập."
+    },
+    {
+      "id": "ls12-cd18-q3",
+      "question": "[Câu hỏi chùm tư liệu] Từ định hướng đối ngoại tại Đại hội VII (1991) trong đoạn tư liệu, tuyên bố này đã mở đường cho thành tựu ngoại giao nổi bật nào của Việt Nam trong nửa đầu thập niên 1990?",
+      "options": [
+        "Việt Nam thiết lập quan hệ ngoại giao đầu tiên với Liên Xô và Trung Quốc.",
+        "Việt Nam bình thường hóa quan hệ với Trung Quốc (1991), Mỹ (1995) và gia nhập ASEAN (1995).",
+        "Việt Nam hoàn thành mạng lưới 16 Đối tác Chiến lược Toàn diện.",
+        "Việt Nam đảm nhiệm vai trò Chủ tịch Hội đồng Bảo an Liên Hợp Quốc."
+      ],
+      "correctIndex": 1,
+      "explanation": "Ngay sau Đại hội VII (1991), Việt Nam liên tiếp bình thường hóa quan hệ với Trung Quốc (11/1991), Mỹ (7/1995) và gia nhập ASEAN (28/7/1995)."
+    },
+    {
+      "id": "ls12-cd18-q4",
+      "question": "Đầu thế kỉ XX, nhà yêu nước nào đã sang Nhật Bản tổ chức phong trào Đông Du nhằm tìm kiếm sự giúp đỡ từ bên ngoài để đánh đuổi thực dân Pháp?",
+      "options": [
+        "Phan Châu Trinh.",
+        "Phan Bội Châu.",
+        "Huỳnh Thúc Kháng.",
+        "Lương Văn Can."
+      ],
+      "correctIndex": 1,
+      "explanation": "Đầu thế kỉ XX, Phan Bội Châu tổ chức phong trào Đông Du đưa thanh niên sang Nhật Bản học tập để chuẩn bị lực lượng cứu nước. Chốt từ khóa: Đông Du + sang Nhật Bản -> Phan Bội Châu."
+    },
+    {
+      "id": "ls12-cd18-q5",
+      "question": "Điểm giống nhau cơ bản trong hoạt động đối ngoại của Phan Bội Châu và Phan Châu Trinh đầu thế kỉ XX là gì?",
+      "options": [
+        "Đều chủ trương bạo động vũ trang lật đổ chế độ phong kiến.",
+        "Đều xuất phát từ lòng yêu nước, hướng ra bên ngoài để tìm con đường cứu nước, canh tân đất nước.",
+        "Đều thiết lập được liên minh chặt chẽ với Quốc tế Cộng sản.",
+        "Đều chủ trương dựa hoàn toàn vào thực dân Pháp để cải cách xã hội."
+      ],
+      "correctIndex": 1,
+      "explanation": "Dù khác nhau về phương pháp (bạo động vs cải cách) và đối tượng cầu viện/vận động (Nhật Bản/Trung Quốc vs Pháp), cả hai cụ đều xuất phát từ lòng yêu nước, hướng ra bên ngoài để tìm đường cứu nước, canh tân đất nước. Chốt từ khóa: điểm giống Phan Bội Châu & Phan Châu Trinh -> lòng yêu nước + hướng ra bên ngoài."
+    },
+    {
+      "id": "ls12-cd18-q6",
+      "question": "Việc Việt Nam hoàn thiện mạng lưới 16 Đối tác Chiến lược Toàn diện tính đến cuối năm 2026 (trong đó có tất cả 5 nước Ủy viên thường trực Hội đồng Bảo an LHQ) phản ánh điều gì?",
+      "options": [
+        "Việt Nam đã từ bỏ chính sách quốc phòng \"bốn không\" để tham gia liên minh quân sự.",
+        "Vị thế, uy tín quốc tế và hiệu quả đường lối đối ngoại độc lập, tự chủ, đa phương hóa của Việt Nam.",
+        "Việt Nam chỉ ưu tiên hợp tác kinh tế với các nước phương Tây, thu hẹp quan hệ với khu vực.",
+        "Toàn bộ các tranh chấp trên Biển Đông đã được giải quyết dứt điểm bằng thỏa thuận song phương."
+      ],
+      "correctIndex": 1,
+      "explanation": "Mạng lưới 16 Đối tác Chiến lược Toàn diện (bao gồm cả 5 nước Ủy viên thường trực HĐBA LHQ) khẳng định vị thế, uy tín quốc tế ngày càng cao và hiệu quả đường lối đối ngoại độc lập, tự chủ, đa phương hóa, đa dạng hóa của Việt Nam. Chốt từ khóa: 16 Đối tác Chiến lược Toàn diện -> vị thế, uy tín + độc lập, tự chủ, đa phương hóa."
+    },
+    {
+      "id": "ls12-cd18-q7",
+      "question": "So với Hiệp định Giơ-ne-vơ (1954), Hiệp định Pa-ri (1973) đánh dấu bước tiến vượt bậc của ngoại giao Việt Nam trên bàn đàm phán vì",
+      "options": [
+        "buộc quân đội Mỹ và quân đồng minh phải rút hết khỏi miền Nam Việt Nam, còn lực lượng cách mạng vẫn ở lại.",
+        "lần đầu tiên Pháp phải công nhận độc lập, chủ quyền, thống nhất và toàn vẹn lãnh thổ của Việt Nam.",
+        "quy định tổng tuyển cử tự do thống nhất đất nước ngay trong tháng 7/1973.",
+        "xóa bỏ hoàn toàn sự chia cắt hai miền Bắc – Nam ngay tại thời điểm ký kết."
+      ],
+      "correctIndex": 0,
+      "explanation": "Hiệp định Pa-ri (1973) buộc Mỹ và quân đồng minh phải rút hết quân về nước, trong khi quân giải phóng miền Nam vẫn ở lại giữ vững địa bàn, làm thay đổi căn bản so sánh lực lượng có lợi cho cách mạng. Chốt từ khóa: bước tiến Hiệp định Pa-ri so với Giơ-ne-vơ -> Mỹ rút hết quân, lực lượng cách mạng ở lại."
+    }
+  ],
+  "visualModelId": "hist-timeline-builder"
+}

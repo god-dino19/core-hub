@@ -1,0 +1,121 @@
+{
+  "id": "hoa-hoc-11-carbonyl-va-carboxylic-acid",
+  "title": "Hợp chất Carbonyl (Aldehyde – Ketone) và Carboxylic Acid",
+  "subject": "hoa_hoc",
+  "grade": "11",
+  "scope": "BOTH",
+  "examScope": "BOTH",
+  "estimatedMinutes": 18,
+  "visualModelId": "chem-molecule-3d",
+  "tags": [
+    "Hóa học 11",
+    "Aldehyde",
+    "Ketone",
+    "Carboxylic acid",
+    "HSA",
+    "TSA",
+    "IUPAC"
+  ],
+  "essence3Min": "Cả aldehyde ($\\text{R}-\\text{CH}=\\text{O}$), ketone ($\\text{R}-\\text{CO}-\\text{R}'$) và carboxylic acid ($\\text{R}-\\text{COOH}$) đều sở hữu nhóm carbonyl ($>\\text{C}^{\\delta+}=\\text{O}^{\\delta-}$) nên dễ tham gia phản ứng cộng tác nhân giàu electron ($\\text{NaBH}_4/\\text{LiAlH}_4$, $\\text{HCN}$).\n\nKhác biệt mấu chốt: **aldehyde** có nguyên tử $\\text{H}$ gắn trực tiếp vào carbon carbonyl nên dễ bị oxi hóa bởi nước $\\text{Br}_2$, thuốc thử Tollens (**tạo lớp bạc sáng bóng**) và $\\text{Cu(OH)}_2/\\text{OH}^-$ đun nóng (**tạo kết tủa đỏ gạch $\\text{Cu}_2\\text{O}$**), trong khi **ketone không phản ứng** với cả ba thuốc thử này. Tuy nhiên, mọi aldehyde hay ketone có nhóm $\\text{CH}_3-\\text{CO}-$ đều tạo **kết tủa vàng iodoform ($\\text{CHI}_3$)** với $\\text{I}_2/\\text{NaOH}$.\n\nVới **carboxylic acid ($\\text{R}-\\text{COOH}$)**: tính acid mạnh hơn $\\text{H}_2\\text{CO}_3$ (**sủi bọt khí $\\text{CO}_2$ với $\\text{NaHCO}_3, \\text{CaCO}_3$**) và liên kết hydrogen dạng vòng dimer khiến nhiệt độ sôi của nó cao nhất trong các hợp chất hữu cơ cùng phân tử khối.",
+  "coreFormulas": [
+    {
+      "label": "Phản ứng khử hợp chất carbonyl (NaBH4 / LiAlH4)",
+      "latex": "\\text{R}-\\text{CHO} + 2[\\text{H}] \\xrightarrow{\\text{NaBH}_4} \\text{R}-\\text{CH}_2\\text{OH}; \\quad \\text{R}-\\text{CO}-\\text{R}' + 2[\\text{H}] \\xrightarrow{\\text{NaBH}_4} \\text{R}-\\text{CH(OH)}-\\text{R}'",
+      "note": "Aldehyde bị khử thành alcohol bậc I; ketone bị khử thành alcohol bậc II. Cả aldehyde và ketone đều cộng $\\text{HCN}$ tạo cyanohydrin."
+    },
+    {
+      "label": "Oxi hóa Aldehyde (Tollens và Cu(OH)2/OH-)",
+      "latex": "\\text{R}-\\text{CHO} + 2[\\text{Ag(NH}_3)_2]\\text{OH} \\xrightarrow{t^\\circ} \\text{R}-\\text{COONH}_4 + 2\\text{Ag}\\downarrow + 3\\text{NH}_3 + \\text{H}_2\\text{O}",
+      "note": "Ngoại lệ: $\\text{HCHO}$ tráng bạc tỉ lệ $1 : 4\\text{ Ag}$; $\\text{HCOOH}$ tráng bạc tỉ lệ $1 : 2\\text{ Ag}$. Với $\\text{Cu(OH)}_2/\\text{OH}^-$ đun nóng tạo kết tủa đỏ gạch $\\text{Cu}_2\\text{O}$."
+    },
+    {
+      "label": "Phản ứng tạo iodoform (nhóm CH3-CO-)",
+      "latex": "\\text{CH}_3\\text{CHO} + 3\\text{I}_2 + 4\\text{NaOH} \\rightarrow \\text{HCOONa} + \\text{CHI}_3\\downarrow\\text{ (vàng)} + 3\\text{NaI} + 3\\text{H}_2\\text{O}",
+      "note": "Trong họ aldehyde chỉ duy nhất ethanal ($\\text{CH}_3\\text{CHO}$) cho phản ứng iodoform; ketone dạng $\\text{CH}_3\\text{COR}$ (như propanone) cũng tạo kết tủa vàng $\\text{CHI}_3$."
+    },
+    {
+      "label": "Phản ứng với NaHCO3 và Ester hóa thuận nghịch",
+      "latex": "\\text{CH}_3\\text{COOH} + \\text{NaHCO}_3 \\rightarrow \\text{CH}_3\\text{COONa} + \\text{CO}_2\\uparrow + \\text{H}_2\\text{O}; \\quad \\text{R}-\\text{COOH} + \\text{R}'-\\text{OH} \\xrightleftharpoons{\\text{H}_2\\text{SO}_4\\text{ đặc},\\ t^\\circ} \\text{R}-\\text{COO}-\\text{R}' + \\text{H}_2\\text{O}",
+      "note": "$\\text{H}_2\\text{SO}_4$ đặc vừa làm xúc tác vừa hút nước giúp chuyển dịch cân bằng theo chiều thuận."
+    }
+  ],
+  "hsaStream": {
+    "focus": "Trọng tâm HSA Q02: Phản ứng tráng bạc ($\\text{HCHO}$ tỉ lệ 4 Ag, hỗn hợp chứa $\\text{HCOOH}$), so sánh nhiệt độ sôi và bài toán hiệu suất ester hóa 3 bước.",
+    "tips": [
+      "Bước 1: Đổi số mol cả acid và alcohol để xác định chất hết (tính hiệu suất theo chất ít mol hơn).",
+      "Bước 2: $n_{\\text{ester}} = n_{\\text{chất hết}} \\times H$; Bước 3: $m_{\\text{ester}} = n_{\\text{ester}} \\times M_{\\text{ester}}$.",
+      "Nhiệt độ sôi (cùng $M$): Alkane $<$ Aldehyde/Ketone $<$ Alcohol $<$ Carboxylic acid."
+    ],
+    "miniExample": "Lên men giấm $460\\text{ g}$ ethanol ($10\\text{ mol}$), hiệu suất 60% thu được $10 \\times 60 \\times 0,6 = 360\\text{ g}$ acetic acid."
+  },
+  "tsaStream": {
+    "focus": "Trọng tâm TSA: Đọc phổ IR (lọc 2 tầng vùng $\\text{O}-\\text{H}$ và vùng $\\text{C}=\\text{O}$), thao tác thí nghiệm tráng bạc và điều chế ethyl acetate.",
+    "tips": [
+      "Tráng bạc: tráng ống nghiệm bằng $\\text{NaOH}$ loãng rồi nước cất, đun cách thủy $60\\text{–}70\\ ^\\circ\\text{C}$ và không lắc. Xử lý thuốc thử Tollens dư bằng acid loãng (tránh chất dễ nổ).",
+      "Điều chế ethyl acetate: rót hỗn hợp sau phản ứng vào dung dịch $\\text{NaCl}$ bão hòa để giảm độ tan ester và tăng khối lượng riêng lớp nước giúp ester nổi tách lớp."
+    ],
+    "miniExample": "Cảnh giác bẫy phổ IR: đỉnh nhọn quanh $2980\\text{ cm}^{-1}$ là dao động $\\text{C}-\\text{H}$ của gốc hydrocarbon, không phải tín hiệu $\\text{O}-\\text{H}$ của acid."
+  },
+  "practice": [
+    {
+      "id": "hh11-c12-q1",
+      "question": "Hợp chất hữu cơ nào sau đây vừa tham gia phản ứng tráng bạc với thuốc thử Tollens, vừa tạo kết tủa màu vàng khi tác dụng với $\\text{I}_2$ trong dung dịch $\\text{NaOH}$?",
+      "options": [
+        "$\\text{HCHO}$.",
+        "$\\text{CH}_3\\text{CHO}$.",
+        "$\\text{CH}_3\\text{COCH}_3$.",
+        "$\\text{CH}_3\\text{CH}_2\\text{CHO}$."
+      ],
+      "correctIndex": 1,
+      "explanation": "Để tráng bạc cần nhóm $-\\text{CHO}$ (loại C); để tạo kết tủa vàng iodoform ($\\text{CHI}_3$) cần nhóm $\\text{CH}_3-\\text{CO}-$ (loại A và D). Chỉ $\\text{CH}_3\\text{CHO}$ đáp ứng cả hai điều kiện. Chọn B."
+    },
+    {
+      "id": "hh11-c12-q2",
+      "question": "Dãy các chất sắp xếp theo chiều tăng dần nhiệt độ sôi là:",
+      "options": [
+        "$\\text{CH}_3\\text{COOH},\\ \\text{C}_3\\text{H}_7\\text{OH},\\ \\text{C}_2\\text{H}_5\\text{CHO},\\ \\text{C}_4\\text{H}_{10}$.",
+        "$\\text{C}_4\\text{H}_{10},\\ \\text{C}_2\\text{H}_5\\text{CHO},\\ \\text{C}_3\\text{H}_7\\text{OH},\\ \\text{CH}_3\\text{COOH}$.",
+        "$\\text{C}_4\\text{H}_{10},\\ \\text{C}_3\\text{H}_7\\text{OH},\\ \\text{C}_2\\text{H}_5\\text{CHO},\\ \\text{CH}_3\\text{COOH}$.",
+        "$\\text{C}_2\\text{H}_5\\text{CHO},\\ \\text{C}_4\\text{H}_{10},\\ \\text{C}_3\\text{H}_7\\text{OH},\\ \\text{CH}_3\\text{COOH}$."
+      ],
+      "correctIndex": 1,
+      "explanation": "Các chất có phân tử khối tương đương (58–60). Alkane ($\\text{C}_4\\text{H}_{10}$) không phân cực sôi thấp nhất; aldehyde ($\\text{C}_2\\text{H}_5\\text{CHO}$) phân cực nhưng không tạo liên kết hydrogen liên phân tử; alcohol ($\\text{C}_3\\text{H}_7\\text{OH}$) có liên kết hydrogen liên phân tử; carboxylic acid ($\\text{CH}_3\\text{COOH}$) tạo liên kết hydrogen dạng dimer bền nhất nên sôi cao nhất. Chọn B."
+    },
+    {
+      "id": "hh11-c12-q3",
+      "question": "Xét thí nghiệm điều chế ethyl acetate từ acetic acid và ethanol có mặt $\\text{H}_2\\text{SO}_4$ đặc với các phát biểu sau:\n(a) $\\text{H}_2\\text{SO}_4$ đặc vừa đóng vai trò chất xúc tác vừa hút nước làm chuyển dịch cân bằng theo chiều thuận.\n(b) Phản ứng ester hóa giữa acetic acid và ethanol xảy ra hoàn toàn.\n(c) Rót hỗn hợp sau phản ứng vào dung dịch $\\text{NaCl}$ bão hòa giúp tách lớp ethyl acetate nổi lên trên.\n(d) Nếu thay $\\text{H}_2\\text{SO}_4$ đặc bằng $\\text{H}_2\\text{SO}_4$ loãng, hiệu suất tạo ester sẽ tăng lên.\nSố phát biểu ĐÚNG là:",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "correctIndex": 1,
+      "explanation": "Phân tích từng phát biểu:\n- (a) Đúng: $\\text{H}_2\\text{SO}_4$ đặc làm xúc tác và hút $\\text{H}_2\\text{O}$ đẩy cân bằng sang chiều tạo ester.\n- (b) Sai: Phản ứng ester hóa là phản ứng thuận nghịch, không hoàn toàn.\n- (c) Đúng: Dung dịch $\\text{NaCl}$ bão hòa làm giảm độ tan của ester và tăng khối lượng riêng lớp nước, giúp lớp ethyl acetate nổi tách lên trên.\n- (d) Sai: $\\text{H}_2\\text{SO}_4$ loãng thêm nước vào hệ làm cân bằng dịch chuyển theo chiều nghịch (thủy phân ester), làm giảm hiệu suất.\nVậy có 2 phát biểu đúng (a, c). Chọn B."
+    },
+    {
+      "id": "hh11-c12-q4",
+      "question": "Đun nóng 12,0 g acetic acid với 13,8 g ethanol (xúc tác $\\text{H}_2\\text{SO}_4$ đặc), hiệu suất phản ứng ester hóa đạt 75%. Khối lượng ethyl acetate thu được là:",
+      "options": [
+        "13,2 g",
+        "19,8 g",
+        "17,6 g",
+        "26,4 g"
+      ],
+      "correctIndex": 0,
+      "explanation": "Bước 1: $n_{\\text{CH}_3\\text{COOH}} = \\frac{12,0}{60} = 0,2\\text{ mol}$; $n_{\\text{C}_2\\text{H}_5\\text{OH}} = \\frac{13,8}{46} = 0,3\\text{ mol}$. Vì $0,2 < 0,3$, hiệu suất tính theo acetic acid.\nBước 2: $n_{\\text{CH}_3\\text{COOC}_2\\text{H}_5} = 0,2 \\times 75\\% = 0,15\\text{ mol}$.\nBước 3: $m_{\\text{ester}} = 0,15 \\times 88 = 13,2\\text{ g}$. Chọn A."
+    },
+    {
+      "id": "hh11-c12-q5",
+      "question": "Cho 10,6 g hỗn hợp $X$ gồm $\\text{HCOOH}$ và $\\text{CH}_3\\text{COOH}$ tác dụng vừa đủ với 200 mL dung dịch $\\text{NaOH}$ 1,0 M. Nếu cho toàn bộ 10,6 g hỗn hợp $X$ trên tác dụng với lượng dư thuốc thử Tollens đun nóng thì thu được khối lượng kết tủa bạc là:",
+      "options": [
+        "10,8 g",
+        "21,6 g",
+        "43,2 g",
+        "32,4 g"
+      ],
+      "correctIndex": 1,
+      "explanation": "Bước 1: $n_{\\text{NaOH}} = 0,2 \\times 1,0 = 0,2\\text{ mol}$. Đặt $x = n_{\\text{HCOOH}}$ và $y = n_{\\text{CH}_3\\text{COOH}}$.\nBước 2: Giải hệ $x + y = 0,2$ và $46x + 60y = 10,6 \\Rightarrow 14y = 1,4 \\Rightarrow y = 0,1\\text{ mol}$ và $x = 0,1\\text{ mol}$.\nBước 3: Chỉ $\\text{HCOOH}$ tráng bạc theo tỉ lệ $1\\text{ HCOOH} \\rightarrow 2\\text{ Ag}$, do đó $n_{\\text{Ag}} = 2 \\times 0,1 = 0,2\\text{ mol} \\Rightarrow m_{\\text{Ag}} = 0,2 \\times 108 = 21,6\\text{ g}$. Chọn B."
+    }
+  ]
+}

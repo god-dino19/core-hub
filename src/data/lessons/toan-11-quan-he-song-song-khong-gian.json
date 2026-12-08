@@ -1,0 +1,118 @@
+{
+  "id": "toan-11-quan-he-song-song-khong-gian",
+  "title": "Quan hệ song song trong không gian",
+  "subject": "toan",
+  "grade": "11",
+  "scope": "BOTH",
+  "examScope": "BOTH",
+  "estimatedMinutes": 20,
+  "visualModelId": "math-3d-geometry",
+  "tags": [
+    "Toán 11",
+    "Hình học không gian",
+    "Song song",
+    "HSA",
+    "TSA"
+  ],
+  "essence3Min": "Trong mặt phẳng, hai đường thẳng không cắt nhau thì chắc chắn song song. Bước ra không gian 3 chiều, ta có thêm vị trí **hai đường thẳng chéo nhau** — giống như đường cầu vượt trên cao và con đường chạy phía dưới, không cắt nhau nhưng cũng không song song.\n\nToàn bộ chương quan hệ song song bám trên 3 cầu nối logic: đường $d$ ngoài $(P)$ song song với $(P)$ chỉ cần song song với đúng $1$ đường $d' \\subset (P)$; hai mặt phẳng $(P)$ và $(Q)$ song song khi $(P)$ chứa ít nhất $2$ đường cắt nhau cùng song song với $(Q)$ ($1$ đường là chưa đủ vì mặt phẳng vẫn xoay được quanh đường đó như cánh cửa xoay quanh bản lề); còn **phép chiếu song song** chính là cái bóng dưới ánh nắng mặt trời — bảo toàn tính thẳng hàng, thứ tự điểm, quan hệ song song và tỉ số đoạn thẳng trên hai đường song song, nhưng không bảo toàn góc vuông hay độ dài, nên bóng của hình vuông là hình bình hành và bóng của hình tròn là hình elip.",
+  "coreFormulas": [
+    {
+      "label": "Giao tuyến 2 mặt chứa 2 đường song song",
+      "latex": "\\begin{cases} a \\subset (P),\\ b \\subset (Q) \\\\ a \\parallel b,\\ M \\in (P) \\cap (Q) \\end{cases} \\Rightarrow (P) \\cap (Q) = Mx \\parallel a \\parallel b",
+      "note": "Dùng tìm giao tuyến nhanh khi mới biết $1$ điểm chung $M$. **Lỗi sai kinh điển:** Vẽ giao tuyến tùy tiện không song song với $a, b$."
+    },
+    {
+      "label": "Giao tuyến khi Đường song song Mặt",
+      "latex": "\\begin{cases} d \\parallel (P) \\\\ d \\subset (Q),\\ (P) \\cap (Q) = \\Delta \\end{cases} \\Rightarrow \\Delta \\parallel d",
+      "note": "Dùng dựng thiết diện song song với đường thẳng cho trước. **Lỗi sai kinh điển:** Cho rằng $d \\parallel (P)$ thì $d$ song song với mọi đường trong $(P)$ (sai vì $d$ có thể chéo với nhiều đường trong $(P)$)."
+    },
+    {
+      "label": "Định lí Thalès trong không gian",
+      "latex": "\\frac{AB}{A'B'} = \\frac{BC}{B'C'} = \\frac{AC}{A'C'}",
+      "note": "Ba mặt phẳng đôi một song song chắn trên hai cát tuyến các đoạn thẳng tương ứng tỉ lệ. **Lỗi sai kinh điển:** Áp dụng nhầm tỉ số cho hai đoạn không bị chắn bởi $3$ mặt song song."
+    },
+    {
+      "label": "Phép chiếu song song",
+      "latex": "\\text{Bảo toàn: thẳng hàng, thứ tự, song song (hoặc trùng), tỉ số trên 2 đường song song}",
+      "note": "Hình biểu diễn hình vuông/chữ nhật/thoi là hình bình hành; hình tròn là elip. **Lỗi sai kinh điển:** Tin nhầm phép chiếu song song biến tam giác đều thành tam giác cân hoặc đều (thực tế biến thành tam giác bất kỳ)."
+    }
+  ],
+  "hsaStream": {
+    "focus": "Nhận diện mệnh đề đúng/sai về phép chiếu song song, xác định giao tuyến và tính diện tích thiết diện song song với hai cạnh đối của tứ diện.",
+    "tips": [
+      "Thiết diện của tứ diện $ABCD$ song song với cặp cạnh đối $AB$ và $CD$ luôn là hình bình hành có hai cạnh tỉ lệ theo Thalès: $x = (1-k)AB$ và $y = k\\cdot CD$ (với $k = \\frac{AM}{AC}$).",
+      "Nếu đề cho thêm $AB \\perp CD$ thì thiết diện đó là hình chữ nhật, diện tích $S = xy = k(1-k)AB\\cdot CD$."
+    ],
+    "miniExample": "Khi $M$ di động trên $AC$, $S(k) = k(1-k)AB\\cdot CD$ đạt cực đại tại $k = \\frac{1}{2}$ (trung điểm $AC$)."
+  },
+  "tsaStream": {
+    "focus": "Bảng Đúng/Sai kiểm tra bẫy từ khóa tuyệt đối trong hình không gian và phép chiếu song song.",
+    "tips": [
+      "Kiểm tra kỹ trường hợp \"hoặc trùng nhau\" khi nói về hình chiếu của hai đường thẳng song song qua phép chiếu song song.",
+      "Phân biệt rõ: $a \\parallel (P)$ và $b \\subset (P)$ thì $a$ và $b$ chỉ có thể song song hoặc chéo nhau."
+    ],
+    "miniExample": "Phép chiếu song song luôn biến hai đường song song thành hai đường song song? $\\rightarrow$ Sai vì có thể trùng nhau khi mặt phẳng chứa chúng song song với phương chiếu."
+  },
+  "practice": [
+    {
+      "id": "t11-cd11-q1",
+      "question": "Qua phép chiếu song song lên mặt phẳng $(P)$ theo phương chiếu $\\Delta$ (với $\\Delta$ cắt $(P)$), khẳng định nào sau đây là đúng?",
+      "options": [
+        "Hình chiếu của một hình vuông luôn là một hình chữ nhật.",
+        "Hình chiếu của một tam giác đều luôn là một tam giác cân.",
+        "Hình chiếu của hai đường thẳng cắt nhau có thể là hai đường thẳng song song.",
+        "Hình chiếu của một hình bình hành (không nằm trong mặt phẳng song song với $\\Delta$) là một hình bình hành."
+      ],
+      "correctIndex": 3,
+      "explanation": "Phép chiếu song song biến hai cặp cạnh đối song song của hình bình hành thành hai cặp đoạn thẳng song song (khi mặt phẳng chứa hình không song song phương chiếu). Phương án A và B sai vì phép chiếu song song không bảo toàn góc vuông hay độ dài cạnh bằng nhau; C sai vì hình chiếu của giao điểm hai đường cắt nhau là điểm chung của hai hình chiếu nên chúng không thể song song."
+    },
+    {
+      "id": "t11-cd11-q2",
+      "question": "Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình bình hành. Giao tuyến của hai mặt phẳng $(SAB)$ và $(SCD)$ là đường thẳng:",
+      "options": [
+        "Đi qua $S$ và song song với $AD$.",
+        "Đi qua $S$ và song song với $AB$.",
+        "Đi qua $S$ và tâm $O$ của đáy $ABCD$.",
+        "Đi qua $S$ và song song với $AC$."
+      ],
+      "correctIndex": 1,
+      "explanation": "Hai mặt phẳng $(SAB)$ và $(SCD)$ có điểm chung $S$ và lần lượt chứa hai đường thẳng song song $AB \\parallel CD$, nên giao tuyến là đường thẳng $Sx \\parallel AB \\parallel CD$. Phương án A là giao tuyến của $(SAD)$ và $(SBC)$; C là giao tuyến của $(SAC)$ và $(SBD)$; D sai phương."
+    },
+    {
+      "id": "t11-cd11-q3",
+      "question": "Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình thang với $AD \\parallel BC$ và $AD = 2BC$. Gọi $G_1, G_2$ lần lượt là trọng tâm các tam giác $SAB, SBC$; gọi $M, N, P$ lần lượt là trung điểm các cạnh $SA, SB, SC$. Xét các khẳng định sau:\na) Đường thẳng $G_1G_2$ song song với đường thẳng $AC$.\nb) $G_1G_2 = \\frac{1}{2} AC$.\nc) Đường thẳng $G_1G_2$ song song với mặt phẳng $(ABCD)$.\nd) Mặt phẳng $(MNP)$ song song với mặt phẳng $(ABCD)$ và $S_{\\triangle MNP} = \\frac{1}{4} S_{\\triangle ABC}$.\nTổ hợp kết quả nào sau đây chính xác?",
+      "options": [
+        "a) Đúng, b) Sai, c) Đúng, d) Đúng",
+        "a) Đúng, b) Đúng, c) Đúng, d) Đúng",
+        "a) Sai, b) Sai, c) Đúng, d) Đúng",
+        "a) Đúng, b) Sai, c) Sai, d) Đúng"
+      ],
+      "correctIndex": 0,
+      "explanation": "Gọi $E, F$ là trung điểm $AB, BC$. Vì $G_1, G_2$ là trọng tâm nên $\\frac{SG_1}{SE} = \\frac{SG_2}{SF} = \\frac{2}{3} \\Rightarrow G_1G_2 \\parallel EF$ và $G_1G_2 = \\frac{2}{3}EF$. Lại có $EF$ là đường trung bình $\\triangle ABC$ nên $EF \\parallel AC$ và $EF = \\frac{1}{2}AC$. Do đó $G_1G_2 \\parallel AC$ (ý (a) đúng) nhưng $G_1G_2 = \\frac{1}{3}AC$ (ý (b) sai). Ý (c) đúng vì $G_1G_2 \\parallel AC \\subset (ABCD)$ và $G_1G_2 \\not\\subset (ABCD)$. Ý (d) đúng vì $MN \\parallel AB, NP \\parallel BC \\Rightarrow (MNP) \\parallel (ABCD)$ và $\\triangle MNP \\sim \\triangle ABC$ theo tỉ số $\\frac{1}{2}$ nên tỉ số diện tích là $\\frac{1}{4}$."
+    },
+    {
+      "id": "t11-cd11-q4",
+      "question": "Cho tứ diện $ABCD$ có $AB = 6, CD = 8$ và $AB \\perp CD$. Điểm $M$ nằm trên cạnh $AC$ sao cho $AM = 2MC$. Mặt phẳng $(\\alpha)$ đi qua $M$ và song song với cả $AB$ và $CD$ cắt tứ diện theo một thiết diện có diện tích bằng:",
+      "options": [
+        "$\\frac{16}{3}$",
+        "$\\frac{32}{3}$",
+        "$\\frac{64}{3}$",
+        "$12$"
+      ],
+      "correctIndex": 1,
+      "explanation": "Mặt phẳng $(\\alpha)$ cắt các cạnh $AC, BC, BD, AD$ lần lượt tại $M, N, P, Q$ tạo thành tứ giác $MNPQ$ có $MN \\parallel PQ \\parallel AB$ và $MQ \\parallel NP \\parallel CD$. Vì $AB \\perp CD$ nên $MNPQ$ là hình chữ nhật. Theo định lí Thalès: $MN = \\frac{MC}{AC}\\cdot AB = \\frac{1}{3}\\cdot 6 = 2$ và $MQ = \\frac{AM}{AC}\\cdot CD = \\frac{2}{3}\\cdot 8 = \\frac{16}{3}$. Diện tích thiết diện là $S = 2 \\cdot \\frac{16}{3} = \\frac{32}{3}$."
+    },
+    {
+      "id": "t11-cd11-q5",
+      "question": "Với tứ diện $ABCD$ ($AB = 6, CD = 8, AB \\perp CD$), cho điểm $M$ di động trên cạnh $AC$. Diện tích lớn nhất của thiết diện tạo bởi mặt phẳng qua $M$ song song với $AB$ và $CD$ bằng bao nhiêu?",
+      "options": [
+        "10",
+        "12",
+        "16",
+        "24"
+      ],
+      "correctIndex": 1,
+      "explanation": "Đặt $k = \\frac{AM}{AC}$ ($0 < k < 1$), suy ra $\\frac{MC}{AC} = 1 - k$. Hai cạnh hình chữ nhật thiết diện là $MN = 6(1-k)$ và $MQ = 8k$, cho diện tích $S(k) = 48k(1 - k)$. Theo bất đẳng thức Cauchy, $k(1-k) \\le \\left(\\frac{k + 1 - k}{2}\\right)^2 = \\frac{1}{4}$, đạt dấu bằng khi $k = \\frac{1}{2}$ ($M$ là trung điểm $AC$). Do đó $S_{\\max} = 48 \\cdot \\frac{1}{4} = 12$."
+    }
+  ]
+}

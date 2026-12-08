@@ -1,0 +1,86 @@
+{
+  "id": "vat-li-11-dien-truong-va-tu-dien",
+  "title": "Điện trường, Điện thế & Tụ điện",
+  "subject": "vat_li",
+  "grade": "11",
+  "scope": "BOTH",
+  "examScope": "BOTH",
+  "estimatedMinutes": 20,
+  "tags": ["Vật lí 11", "Coulomb", "Điện trường đều", "Tụ điện"],
+  "essence3Min": "Mùa đông hanh khô, tiếng lách tách khi cởi áo len xuất phát từ tương tác giữa các điện tích. Hai điện tích đứng cách xa nhau vẫn tương tác được là nhờ **điện trường** bao quanh, vẽ bằng các đường sức đi ra từ điện tích dương và đi vào điện tích âm.\n\n- **Điện trường đều & Quỹ đạo parabol:** Đặt một electron vào giữa hai bản kim loại song song tích điện trái dấu, nó chịu lực không đổi giống hệt quả bóng trong trọng trường, nên khi bắn ngang sẽ bay theo quỹ đạo **parabol** (ứng dụng trong máy in phun mực, ống phóng tia X).\n- **Tụ điện:** Gồm hai bản dẫn ngăn cách bởi điện môi, đóng vai trò \"bình tích điện siêu tốc\" nạp từ nguồn rồi phóng cực nhanh cho **đèn flash máy ảnh** hay **máy khử rung tim**.",
+  "coreFormulas": [
+    {
+      "label": "Định luật Coulomb & Cường độ điện trường",
+      "latex": "F = k\\frac{|q_1 q_2|}{\\varepsilon r^2}, \\quad E = \\frac{F}{|q|} = k\\frac{|Q|}{\\varepsilon r^2}, \\quad k = 9\\cdot 10^9\\text{ N}\\cdot\\text{m}^2/\\text{C}^2",
+      "note": "Điện tích dương chịu lực $\\vec{F}$ cùng chiều $\\vec{E}$; điện tích âm chịu lực ngược chiều $\\vec{E}$."
+    },
+    {
+      "label": "Điện trường đều, Công lực điện & Điện thế",
+      "latex": "E = \\frac{U}{d}, \\quad A_{MN} = qEd_{MN} = q(V_M - V_N) = qU_{MN}",
+      "note": "Công lực điện không phụ thuộc hình dạng đường đi; trên đường cong kín $A = 0$."
+    },
+    {
+      "label": "Tụ điện & Năng lượng điện trường trong tụ",
+      "latex": "Q = CU, \\quad W = \\frac{1}{2}QU = \\frac{1}{2}CU^2 = \\frac{Q^2}{2C}",
+      "note": "Nối tiếp: $Q_b = Q_1 = Q_2, \\frac{1}{C_b} = \\frac{1}{C_1} + \\frac{1}{C_2}$. Song song: $U_b = U_1 = U_2, C_b = C_1 + C_2$."
+    }
+  ],
+  "hsaStream": {
+    "focus": "Trọng tâm HSA Q02: Tổng hợp $\\vec{E}$, tính công lực điện $A = qEd$, và ghép bộ tụ điện.",
+    "tips": [
+      "Luôn mang đúng dấu của cả $q$ và hình chiếu $d_{MN}$ khi tính công lực điện $A = qEd$.",
+      "Với 2 tụ nối tiếp: $C_b = \\frac{C_1 C_2}{C_1 + C_2}$ và tụ có $C$ nhỏ hơn sẽ gánh $U$ lớn hơn."
+    ],
+    "miniExample": "Hai tụ $C_1 = 6\\ \\mu\\text{F}, C_2 = 3\\ \\mu\\text{F}$ mắc nối tiếp vào $U = 12\\text{ V}$ cho $C_b = 2\\ \\mu\\text{F}, Q = 24\\ \\mu\\text{C} \\Rightarrow U_2 = \\frac{24}{3} = 8\\text{ V}$."
+  },
+  "tsaStream": {
+    "focus": "Trọng tâm TSA: Ứng dụng điện trường đều Bài 18 KNTT (ống phóng tia X, máy in phun mực, máy lọc không khí ion âm) và quỹ đạo parabol hạt mang điện.",
+    "tips": [
+      "Luôn kiểm tra dấu điện tích đầu tiên để biết hạt lệch về bản dương hay bản âm.",
+      "Tách chuyển động: dọc bản tụ là thẳng đều ($t = l/v_0$), dọc đường sức là nhanh dần đều ($y = \\frac{1}{2}\\frac{|q|E}{m}t^2$)."
+    ],
+    "miniExample": "Ống phát tia X có $U = 120\\text{ kV}, d = 2\\text{ cm} \\Rightarrow E = 6\\cdot 10^6\\text{ V/m}$, lực lên electron là $F = 9{,}6\\cdot 10^{-13}\\text{ N}$."
+  },
+  "practice": [
+    {
+      "id": "vl11-c10-q1",
+      "question": "[M1] Hai điện tích $q_1 = 2\\ \\mu\\text{C}$ và $q_2 = -4\\ \\mu\\text{C}$ đặt cách nhau $20\\text{ cm}$ trong chân không ($k = 9\\cdot 10^9$). Lực tương tác giữa chúng là:",
+      "options": ["Lực hút, $1{,}8\\text{ N}$", "Lực đẩy, $1{,}8\\text{ N}$", "Lực hút, $0{,}36\\text{ N}$", "Lực đẩy, $3{,}6\\text{ N}$"],
+      "correctIndex": 0,
+      "explanation": "Trái dấu nên hút nhau; $F = 9\\cdot 10^9\\cdot \\frac{8\\cdot 10^{-12}}{0{,}04} = 1{,}8\\text{ N}$."
+    },
+    {
+      "id": "vl11-c10-q2",
+      "question": "[M1] Tụ điện có $C = 20\\ \\mu\\text{F}$ tích điện dưới hiệu điện thế $U = 100\\text{ V}$. Năng lượng điện trường tích trữ trong tụ là:",
+      "options": ["$10\\text{ mJ}$", "$100\\text{ mJ}$", "$200\\text{ mJ}$", "$1000\\text{ mJ}$"],
+      "correctIndex": 1,
+      "explanation": "$W = \\frac{1}{2}CU^2 = 0{,}5\\cdot 20\\cdot 10^{-6}\\cdot 100^2 = 0{,}1\\text{ J} = 100\\text{ mJ}$."
+    },
+    {
+      "id": "vl11-c10-q3",
+      "question": "[M2] Trong ống phát tia X, điện trường đều giữa hai cực cách nhau $d = 2\\text{ cm}$ có hiệu điện thế $U = 120\\text{ kV}$. Lực điện tác dụng lên một electron ($|e| = 1{,}6\\cdot 10^{-19}\\text{ C}$) là:",
+      "options": ["$9{,}6\\cdot 10^{-15}\\text{ N}$", "$9{,}6\\cdot 10^{-13}\\text{ N}$", "$3{,}84\\cdot 10^{-14}\\text{ N}$", "$1{,}92\\cdot 10^{-12}\\text{ N}$"],
+      "correctIndex": 1,
+      "explanation": "$E = \\frac{120\\cdot 10^3}{0{,}02} = 6\\cdot 10^6\\text{ V/m} \\Rightarrow F = 1{,}6\\cdot 10^{-19}\\cdot 6\\cdot 10^6 = 9{,}6\\cdot 10^{-13}\\text{ N}$."
+    },
+    {
+      "id": "vl11-c10-q4",
+      "question": "[M2] Hai tụ điện $C_1 = 6\\ \\mu\\text{F}$ và $C_2 = 3\\ \\mu\\text{F}$ mắc vào nguồn $U = 12\\text{ V}$. Phát biểu nào sau đây **SAI**?",
+      "options": [
+        "Khi mắc song song, điện dung bộ tụ bằng $9\\ \\mu\\text{F}$.",
+        "Khi mắc nối tiếp, điện dung bộ tụ bằng $2\\ \\mu\\text{F}$.",
+        "Khi mắc nối tiếp, điện tích trên tụ $C_1$ lớn gấp đôi trên tụ $C_2$.",
+        "Khi mắc nối tiếp, hiệu điện thế giữa hai bản tụ $C_2$ bằng $8\\text{ V}$."
+      ],
+      "correctIndex": 2,
+      "explanation": "Mắc nối tiếp thì điện tích trên các tụ bằng nhau: $Q_1 = Q_2 = 24\\ \\mu\\text{C}$."
+    },
+    {
+      "id": "vl11-c10-q5",
+      "question": "[M3] Electron ($m = 9{,}1\\cdot 10^{-31}\\text{ kg}, |e| = 1{,}6\\cdot 10^{-19}\\text{ C}$) bay vuông góc vào điện trường đều dài $l = 4\\text{ cm}$ với $v_0 = 2\\cdot 10^7\\text{ m/s}$, $E = 9{,}1\\cdot 10^3\\text{ V/m}$. Độ lệch theo phương đường sức khi ra khỏi bản tụ là:",
+      "options": ["$1{,}6\\text{ mm}$", "$3{,}2\\text{ mm}$", "$4{,}8\\text{ mm}$", "$6{,}4\\text{ mm}$"],
+      "correctIndex": 1,
+      "explanation": "$t = 2\\cdot 10^{-9}\\text{ s}$, $a = 1{,}6\\cdot 10^{15}\\text{ m/s}^2 \\Rightarrow y = \\frac{1}{2}at^2 = 3{,}2\\cdot 10^{-3}\\text{ m} = 3{,}2\\text{ mm}$."
+    }
+  ]
+}

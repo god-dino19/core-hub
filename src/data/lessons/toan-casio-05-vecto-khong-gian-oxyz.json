@@ -1,0 +1,49 @@
+{
+  "id": "toan-casio-05-vecto-khong-gian-oxyz",
+  "title": "Casio 05: Kỹ thuật Vectơ & Tọa độ Oxyz (Không gian 3D)",
+  "subject": "toan",
+  "grade": "12",
+  "scope": "BOTH",
+  "examScope": "BOTH",
+  "visualModelId": "casio-master-academy",
+  "estimatedMinutes": 15,
+  "tags": ["Casio", "Oxyz", "Vectơ", "Tích có hướng", "Thể tích"],
+  "essence3Min": "Chế độ Vector (`MENU 5` trên 580VN X; `HOME → Vector` trên 880BTG) biến mọi bài toán tọa độ không gian `Oxyz` thành vài phím bấm không sai dấu:\n\n- **Nhập nhanh 3 vectơ `VctA`, `VctB`, `VctC` (3 chiều):** Dùng để chứa $\\overrightarrow{AB}, \\overrightarrow{AC}, \\overrightarrow{AD}$ hoặc các vectơ chỉ phương/pháp tuyến.\n- **Tích có hướng $[\\vec{u}, \\vec{v}]$:** Chỉ cần bấm `VctA × VctB` (dấu nhân `×` thông thường), máy xuất ngay tọa độ vectơ pháp tuyến.\n- **Tích vô hướng & Góc:** Gọi `DotP(VctA, VctB)` hoặc `Angle(VctA, VctB)` trong `OPTN` (580) / `CATALOG → Vector` (880).\n- **Thể tích tứ diện & Diện tích tam giác:** $S_{\\triangle ABC} = \\frac{1}{2}\\text{Abs}(\\text{VctA} \\times \\text{VctB})$; $V_{ABCD} = \\frac{1}{6}\\text{Abs}(\\text{DotP}(\\text{VctA} \\times \\text{VctB}, \\text{VctC}))$.",
+  "coreFormulas": [
+    {
+      "label": "Công thức bấm 1 dòng trên Vector App",
+      "latex": "S_{\\triangle} = \\frac{1}{2}|[\\vec{u}, \\vec{v}]|; \\qquad V_{\\text{tứ diện}} = \\frac{1}{6}|[\\vec{u}, \\vec{v}]\\cdot\\vec{w}|; \\qquad d(M, d) = \\frac{|[\\overrightarrow{AM}, \\vec{u}_d]|}{|\\vec{u}_d|}",
+      "note": "Trong máy tính, `Abs(Vct)` (phím `SHIFT + (`) chính là độ dài $|\\text{Vct}|$."
+    }
+  ],
+  "hsaStream": {
+    "focus": "Trọng tâm HSA: Tính nhanh khoảng cách điểm đến đường thẳng, diện tích tam giác và thể tích khối chóp Oxyz.",
+    "tips": [
+      "Khi lưu kết quả `[VctA × VctB]` vào `VctAns`, bạn có thể gọi tiếp `VctAns` để nhân vô hướng với `VctC` mà không cần gõ lại."
+    ],
+    "miniExample": "Với $\\vec{u} = (1; 2; -1)$ và $\\vec{v} = (2; -1; 3)$, bấm `VctA × VctB` ra ngay $(5; -5; -5)$."
+  },
+  "tsaStream": {
+    "focus": "Trọng tâm TSA: Kiểm tra đồng phẳng, vuông góc, góc giữa hai đường thẳng/mặt phẳng cho câu Đúng/Sai.",
+    "tips": [
+      "Ba vectơ đồng phẳng $\\iff \\text{DotP}(\\text{VctA} \\times \\text{VctB}, \\text{VctC}) = 0$."
+    ],
+    "miniExample": "Bấm `Angle(VctA, VctB)` nhớ kiểm tra đơn vị góc `Deg` hay `Rad` đúng theo yêu cầu đề."
+  },
+  "practice": [
+    {
+      "id": "casio5-q1",
+      "question": "Trên Casio fx-580VN X và fx-880BTG, để tính tích có hướng $[\\text{VctA}, \\text{VctB}]$ trong chế độ Vector, ta sử dụng phép toán nào?",
+      "options": ["`VctA × VctB` (phím nhân)", "`DotP(VctA, VctB)`", "`VctA + VctB`", "`Angle(VctA, VctB)`"],
+      "correctIndex": 0,
+      "explanation": "Phép nhân `×` giữa hai vectơ trong Vector App thực hiện tích có hướng; còn `DotP` là tích vô hướng."
+    },
+    {
+      "id": "casio5-q2",
+      "question": "Cho $\\vec{u} = (1; 2; -1)$ và $\\vec{v} = (2; -1; 3)$. Tích có hướng $[\\vec{u}, \\vec{v}]$ có tọa độ là:",
+      "options": ["$(5; -5; -5)$", "$(5; 5; -5)$", "$(-5; -5; 5)$", "$(3; 1; 2)$"],
+      "correctIndex": 0,
+      "explanation": "$[\\vec{u}, \\vec{v}] = (2\\cdot 3 - (-1)(-1); (-1)\\cdot 2 - 1\\cdot 3; 1\\cdot(-1) - 2\\cdot 2) = (5; -5; -5)$."
+    }
+  ]
+}

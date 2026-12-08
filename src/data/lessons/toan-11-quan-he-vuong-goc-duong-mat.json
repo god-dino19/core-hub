@@ -1,0 +1,95 @@
+{
+  "id": "toan-11-quan-he-vuong-goc-duong-mat",
+  "title": "Quan hệ vuông góc giữa đường thẳng và mặt phẳng, Góc nhị diện",
+  "subject": "toan",
+  "grade": "11",
+  "scope": "BOTH",
+  "examScope": "BOTH",
+  "estimatedMinutes": 20,
+  "visualModelId": "math-3d-geometry",
+  "tags": [
+    "Toán 11",
+    "Hình học không gian",
+    "Vuông góc",
+    "Góc nhị diện",
+    "HSA",
+    "TSA"
+  ],
+  "essence3Min": "Mọi bài toán góc, khoảng cách và thể tích hình học không gian lớp 11 đều khởi đầu từ một thao tác cốt lõi: **xác định chân đường cao** (đường vuông góc với mặt). Cắm một chiếc cột vuông góc với mặt bàn chỉ cần nó vuông góc với **2 đường cắt nhau** trên mặt bàn. Góc giữa đường thẳng và mặt phẳng là góc giữa chiếc gậy cắm xiên và cái bóng thẳng đứng của nó dưới mặt sàn, luôn nằm trong $[0^\\circ; 90^\\circ]$.\n\nĐiểm nhấn mới quan trọng của GDPT 2018 là **góc nhị diện** $[P, d, Q]$: hãy tưởng tượng mở một cuốn sách có gáy là cạnh $d$ và hai trang là hai nửa mặt phẳng $(P), (Q)$. Khi mở rộng cuốn sách hơn một nửa, góc mở giữa hai trang có thể là **góc tù** — vì vậy số đo góc nhị diện chạy từ $0^\\circ$ đến $180^\\circ$, khác với góc giữa hai mặt phẳng vô hạn chỉ nằm trong $[0^\\circ; 90^\\circ]$.",
+  "coreFormulas": [
+    {
+      "label": "Đường thẳng vuông góc với mặt phẳng",
+      "latex": "\\begin{cases} d \\perp a,\\ d \\perp b \\\\ a, b \\subset (P),\\ a \\cap b = I \\end{cases} \\Rightarrow d \\perp (P)",
+      "note": "**Lỗi sai kinh điển:** Chỉ kiểm tra đường thẳng $d$ vuông góc với $1$ đường trong $(P)$ hoặc $2$ đường song song nhau."
+    },
+    {
+      "label": "Định lí ba đường vuông góc",
+      "latex": "a \\subset (P),\\ b \\not\\subset (P),\\ b' = \\text{hình chiếu}(b) \\text{ lên } (P) \\Rightarrow (a \\perp b \\Leftrightarrow a \\perp b')",
+      "note": "Công cụ cực mạnh để chứng minh hai cạnh chéo nhau vuông góc hoặc dựng cạnh vuông góc với giao tuyến."
+    },
+    {
+      "label": "Góc giữa đường thẳng và mặt phẳng",
+      "latex": "(SC, (P)) = \\widehat{SCA} \\in [0^\\circ; 90^\\circ]\\ (SA \\perp (P)\\text{ tại }A)",
+      "note": "Tìm giao điểm $C = SC \\cap (P)$ và hình chiếu $A$ của $S$ lên $(P)$."
+    },
+    {
+      "label": "Góc nhị diện [M, d, N]",
+      "latex": "\\text{Từ } O \\in d,\\text{ dựng } Ox \\subset (M,d),\\ Oy \\subset (N,d)\\text{ cùng } \\perp d \\Rightarrow [M, d, N] = \\widehat{xOy} \\in [0^\\circ; 180^\\circ]",
+      "note": "**Bẫy GDPT 2018:** Thấy góc tù lại tự động lấy $180^\\circ - \\alpha$ như góc giữa hai mặt phẳng cũ; thực tế góc nhị diện hoàn toàn có thể nhận số đo tù như $120^\\circ, 135^\\circ$."
+    }
+  ],
+  "hsaStream": {
+    "focus": "Tính góc giữa đường thẳng và mặt phẳng, xác định số đo góc nhị diện trong hình chóp có cạnh bên vuông góc với đáy.",
+    "tips": [
+      "Khi đã thành thạo Hình học tọa độ lớp 12 ($Oxyz$), mọi khối chóp có $SA \\perp$ đáy vuông, chữ nhật, tam giác vuông đều có thể gắn hệ trục $Oxyz$ để kiểm chứng góc nhanh chóng.",
+      "Luôn kiểm tra kỹ ký hiệu góc nhị diện $[M, d, N]$ xem hai nửa mặt phẳng mở về phía nào để biết góc nhọn hay góc tù."
+    ],
+    "miniExample": "Trong hình chóp $S.ABCD$ đáy hình thoi $ABCD$ có $\\widehat{ABC}=60^\\circ, SA \\perp (ABCD)$, góc nhị diện $[B, SA, D]$ chính là $\\widehat{BAD} = 120^\\circ$."
+  },
+  "tsaStream": {
+    "focus": "Câu chọn nhiều đáp án nhận diện các tam giác vuông trong hình chóp và bảng Đúng/Sai kiểm tra chính xác số đo góc nhị diện nhọn hay tù.",
+    "tips": [
+      "Nếu $SA \\perp (ABCD)$ và $AB \\perp BC$ thì $BC \\perp (SAB) \\Rightarrow BC \\perp SB$, do đó $\\triangle SBC$ vuông tại $B$.",
+      "Hai góc nhị diện $[S, BD, A]$ và $[S, BD, C]$ (với $O = AC \\cap BD$) là hai góc kề bù: $\\widehat{SOA} + \\widehat{SOC} = 180^\\circ$."
+    ],
+    "miniExample": "Nếu $[S, BD, A] = 45^\\circ$ thì $[S, BD, C] = 180^\\circ - 45^\\circ = 135^\\circ$."
+  },
+  "practice": [
+    {
+      "id": "t11-cd12a-q1",
+      "question": "Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình chữ nhật với $AB = a, BC = a\\sqrt{2}$, cạnh bên $SA \\perp (ABCD)$ và $SA = a\\sqrt{3}$. Góc giữa đường thẳng $SC$ và mặt phẳng $(ABCD)$ bằng:",
+      "options": [
+        "$30^\\circ$",
+        "$45^\\circ$",
+        "$60^\\circ$",
+        "$90^\\circ$"
+      ],
+      "correctIndex": 1,
+      "explanation": "Vì $SA \\perp (ABCD)$ nên $AC$ là hình chiếu vuông góc của $SC$ lên $(ABCD)$, suy ra $(SC, (ABCD)) = \\widehat{SCA}$. Ta có $AC = \\sqrt{a^2 + 2a^2} = a\\sqrt{3}$, do đó trong $\\triangle SAC$ vuông tại $A$ có $\\tan\\widehat{SCA} = \\frac{SA}{AC} = 1 \\Rightarrow \\widehat{SCA} = 45^\\circ$. Phương án A và C sai do lấy nhầm hình chiếu là $BC$ hoặc $AB$."
+    },
+    {
+      "id": "t11-cd12a-q2",
+      "question": "Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình thoi cạnh bằng $1$, $\\widehat{ABC} = 60^\\circ$, $SA \\perp (ABCD)$ và $SA = \\frac{1}{2}$. Xét tính Đúng/Sai của các khẳng định sau:\na) Số đo của góc nhị diện $[B, SA, D]$ bằng $120^\\circ$.\nb) Số đo của góc nhị diện $[S, BD, A]$ bằng $45^\\circ$.\nc) Số đo của góc nhị diện $[S, BD, C]$ bằng $45^\\circ$.\nd) Thể tích khối chóp $S.ABCD$ bằng $\\frac{\\sqrt{3}}{12}$.\nTổ hợp kết quả nào sau đây chính xác?",
+      "options": [
+        "a) Đúng, b) Đúng, c) Sai, d) Đúng",
+        "a) Đúng, b) Đúng, c) Đúng, d) Đúng",
+        "a) Sai, b) Đúng, c) Sai, d) Đúng",
+        "a) Đúng, b) Sai, c) Đúng, d) Sai"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ý (a) đúng vì $SA \\perp AB, SA \\perp AD$ nên góc phẳng nhị diện của $[B, SA, D]$ là $\\widehat{BAD} = 180^\\circ - 60^\\circ = 120^\\circ$. Gọi $O = AC \\cap BD$; do $\\triangle ABC$ đều cạnh $1$ nên $AC = 1 \\Rightarrow AO = \\frac{1}{2}$ và $BD = \\sqrt{3}$. Vì $BD \\perp (SAC)$ nên $BD \\perp SO, BD \\perp OA$. Ý (b) đúng vì góc phẳng nhị diện của $[S, BD, A]$ là $\\widehat{SOA} = 45^\\circ$ ($SA = AO = \\frac{1}{2}$). Ý (c) sai vì góc phẳng nhị diện của $[S, BD, C]$ là $\\widehat{SOC} = 180^\\circ - 45^\\circ = 135^\\circ$. Ý (d) đúng vì $S_{ABCD} = \\frac{1}{2}AC\\cdot BD = \\frac{\\sqrt{3}}{2} \\Rightarrow V = \\frac{1}{3}\\cdot\\frac{1}{2}\\cdot\\frac{\\sqrt{3}}{2} = \\frac{\\sqrt{3}}{12}$."
+    },
+    {
+      "id": "t11-cd12a-q3",
+      "question": "Cho hình chóp $S.ABC$ có $SA \\perp (ABC)$ và tam giác $ABC$ vuông tại $B$. Khẳng định nào sau đây SAI?",
+      "options": [
+        "$BC \\perp (SAB)$",
+        "$\\triangle SBC$ vuông tại $B$",
+        "$SA \\perp BC$",
+        "$AB \\perp (SAC)$"
+      ],
+      "correctIndex": 3,
+      "explanation": "Vì $SA \\perp (ABC)$ nên $SA \\perp BC$, kết hợp $BC \\perp AB$ suy ra $BC \\perp (SAB)$ (A, C đúng), từ đó $BC \\perp SB$ nên $\\triangle SBC$ vuông tại $B$ (B đúng). Khẳng định D sai vì $AB$ chỉ vuông góc với $SA$, không vuông góc với $AC$ (trong tam giác $ABC$ vuông tại $B$, $\\widehat{BAC} < 90^\\circ$)."
+    }
+  ]
+}

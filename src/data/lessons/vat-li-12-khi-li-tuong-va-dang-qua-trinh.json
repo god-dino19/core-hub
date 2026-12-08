@@ -1,0 +1,87 @@
+{
+  "id": "vat-li-12-khi-li-tuong-va-dang-qua-trinh",
+  "title": "Khí lí tưởng, 3 Đẳng quá trình & Động học phân tử",
+  "subject": "vat_li",
+  "grade": "12",
+  "scope": "BOTH",
+  "examScope": "BOTH",
+  "visualModelId": "phys-gas-thermo-lab",
+  "estimatedMinutes": 22,
+  "tags": ["Vật lí 12", "Khí lí tưởng", "Boyle - Charles", "Clapeyron"],
+  "essence3Min": "Hãy tưởng tượng một hộp kín nhốt hàng triệu quả bóng bàn tí hon bay loạn xạ và va đập đàn hồi vào thành hộp — đó là mô hình **khí lí tưởng**. Áp suất ta đo được chính là tổng lực đập liên thanh của vô số phân tử lên mỗi đơn vị diện tích thành bình.\n\nTừ hình ảnh đó, **3 đẳng quá trình** hiện ra tự nhiên: nén **nồi áp suất** hay xi-lanh ở nhiệt độ không đổi (đẳng nhiệt – Boyle) làm mật độ va chạm tăng nên áp suất tăng ($pV = \\text{const}$); nung nóng mà giữ nguyên áp suất (đẳng áp – Charles) thì hộp phải giãn thể tích tỉ lệ thuận với $T$; còn nung trong **nồi áp suất** đậy kín giữ nguyên thể tích (đẳng tích) làm phân tử đập vừa mạnh hơn vừa mau hơn nên áp suất tăng tỉ lệ thuận với $T$. Nhiệt độ tuyệt đối $T$ chính là thước đo trực tiếp động năng trung bình của phân tử khí.",
+  "coreFormulas": [
+    {
+      "label": "3 Đẳng quá trình (Boyle, Charles, Đẳng tích)",
+      "latex": "p_1V_1 = p_2V_2 \\; (T=\\text{const}); \\quad \\frac{V_1}{T_1} = \\frac{V_2}{T_2} \\; (p=\\text{const}); \\quad \\frac{p_1}{T_1} = \\frac{p_2}{T_2} \\; (V=\\text{const})",
+      "note": "Bắt buộc đổi $T(\\text{K}) = t(^\\circ\\text{C}) + 273$ trước mọi phép chia tỉ lệ."
+    },
+    {
+      "label": "Phương trình trạng thái & Clapeyron",
+      "latex": "\\frac{p_1V_1}{T_1} = \\frac{p_2V_2}{T_2}, \\quad pV = nRT = \\frac{m}{M}RT",
+      "note": "$R = 8{,}31\\text{ J/(mol}\\cdot\\text{K)}$. Khi dùng $R = 8{,}31$, bắt buộc đổi $p$ sang $\\text{Pa}$ và $V$ sang $\\text{m}^3$ ($1\\text{ L} = 10^{-3}\\text{ m}^3$)."
+    },
+    {
+      "label": "Áp suất ĐHPT, Động năng & Tốc độ căn quân phương",
+      "latex": "p = \\frac{1}{3}\\mu m \\overline{v^2} = \\mu k T, \\quad \\overline{E_đ} = \\frac{3}{2}kT, \\quad v_{rms} = \\sqrt{\\frac{3RT}{M}}",
+      "note": "$k \\approx 1{,}38\\cdot 10^{-23}\\text{ J/K}$. Tính $v_{rms}$ bắt buộc đổi $M$ sang $\\text{kg/mol}$."
+    }
+  ],
+  "hsaStream": {
+    "focus": "Trọng tâm HSA Q02: Các bài toán 3 đẳng quá trình, phương trình Clapeyron và bài toán bình khí bị rò rỉ hoặc bơm thêm khí.",
+    "tips": [
+      "Bẫy kinh điển: quên đổi $^\u00b0\\text{C} \\to \\text{K}$, hoặc dùng $R = 8{,}31$ mà vẫn để $p(\\text{atm}), V(\\text{L})$.",
+      "Khi bình khí rò rỉ hoặc bơm thêm (số mol $n$ thay đổi), **không** dùng $\\frac{p_1V_1}{T_1} = \\frac{p_2V_2}{T_2}$ mà phải tính riêng $n_1, n_2$ từ $pV = nRT$ rồi lấy hiệu $\\Delta n$."
+    ],
+    "miniExample": "Bình $8{,}31\\text{ L}$ chứa $\\text{O}_2$ ở $300\\text{ K}, 3\\cdot 10^5\\text{ Pa}$ ($n_1 = 1\\text{ mol}$), sau khi dùng còn $285\\text{ K}, 2{,}28\\cdot 10^5\\text{ Pa}$ ($n_2 = 0{,}8\\text{ mol}$) $\\Rightarrow \\Delta m = 0{,}2\\cdot 32 = 6{,}4\\text{ g}$."
+  },
+  "tsaStream": {
+    "focus": "Trọng tâm TSA: Chuyển đổi đồ thị giữa 3 hệ trục $(p-V \\leftrightarrow p-T \\leftrightarrow V-T)$, khinh khí cầu, bọt khí đáy hồ và kiểm chứng định luật Boyle.",
+    "tips": [
+      "Dùng **Phòng Lab Xi-lanh Piston** bên trên để kéo pít-tông / bật đèn đốt nhiệt và xem đồng thời 3 đồ thị $p-V, p-T, V-T$.",
+      "Trên đồ thị $p-V$, diện tích hình phẳng dưới đường quá trình là độ lớn công khí thực hiện ($|A| = p\\Delta V$ với đẳng áp)."
+    ],
+    "miniExample": "Khinh khí cầu bay lên khi lực đẩy Archimedes thắng tổng trọng lượng vỏ và khí nóng: $\\rho_{\\text{ngoài}} g V > P_{\\text{vỏ}} + \\rho_{\\text{trong}} g V$."
+  },
+  "practice": [
+    {
+      "id": "vl12-c13-q1",
+      "question": "[M1] Nén đẳng nhiệt một lượng khí lí tưởng từ thể tích $6\\text{ L}$ ở áp suất $1\\text{ atm}$ xuống thể tích $2\\text{ L}$. Áp suất khí sau khi nén là:",
+      "options": ["$0{,}33\\text{ atm}$", "$2\\text{ atm}$", "$3\\text{ atm}$", "$12\\text{ atm}$"],
+      "correctIndex": 2,
+      "explanation": "$p_2 = \\frac{1\\cdot 6}{2} = 3\\text{ atm}$."
+    },
+    {
+      "id": "vl12-c13-q2",
+      "question": "[M1] Động năng tịnh tiến trung bình của phân tử khí lí tưởng ở $27^\\circ\\text{C}$ ($k = 1{,}38\\cdot 10^{-23}\\text{ J/K}$) là:",
+      "options": ["$4{,}14\\cdot 10^{-21}\\text{ J}$", "$6{,}21\\cdot 10^{-21}\\text{ J}$", "$8{,}28\\cdot 10^{-21}\\text{ J}$", "$5{,}59\\cdot 10^{-22}\\text{ J}$"],
+      "correctIndex": 1,
+      "explanation": "$T = 300\\text{ K} \\Rightarrow \\overline{E_đ} = 1{,}5\\cdot 1{,}38\\cdot 10^{-23}\\cdot 300 = 6{,}21\\cdot 10^{-21}\\text{ J}$."
+    },
+    {
+      "id": "vl12-c13-q3",
+      "question": "[M2] Một lượng khí lí tưởng ở $27^\\circ\\text{C}$ có thể tích $3\\text{ L}$. Đun nóng đẳng áp đến khi thể tích tăng lên $4\\text{ L}$ thì nhiệt độ lúc sau theo thang Celsius là:",
+      "options": ["$36^\\circ\\text{C}$", "$100^\\circ\\text{C}$", "$127^\\circ\\text{C}$", "$400^\\circ\\text{C}$"],
+      "correctIndex": 2,
+      "explanation": "$T_2 = 300\\cdot \\frac{4}{3} = 400\\text{ K} \\Rightarrow t_2 = 400 - 273 = 127^\\circ\\text{C}$."
+    },
+    {
+      "id": "vl12-c13-q4",
+      "question": "[M2] Xét $1\\text{ mol}$ khí lí tưởng biến đổi đẳng tích từ $(p_1 = 10^5\\text{ Pa}, T_1 = 300\\text{ K})$ sang $(2)$ có $T_2 = 600\\text{ K}$, rồi dãn đẳng áp sang $(3)$ có $V_3 = 2V_1$. Phát biểu nào **SAI**?",
+      "options": [
+        "Áp suất ở trạng thái $(2)$ bằng $2\\cdot 10^5\\text{ Pa}$.",
+        "Nhiệt độ tuyệt đối ở trạng thái $(3)$ bằng $1200\\text{ K}$.",
+        "Trong quá trình đẳng tích $(1) \\to (2)$, mật độ phân tử khí $\\mu = N/V$ tăng gấp đôi.",
+        "Trong quá trình $(1) \\to (2)$, tốc độ căn quân phương tăng $\\sqrt{2}$ lần."
+      ],
+      "correctIndex": 2,
+      "explanation": "Quá trình đẳng tích trong bình kín có $V$ và $N$ không đổi nên mật độ $\\mu = N/V$ **không đổi**."
+    },
+    {
+      "id": "vl12-c13-q5",
+      "question": "[M3] Bình thép kín $V = 8{,}31\\text{ L}$ chứa khí $\\text{O}_2$ ($M = 32\\text{ g/mol}$) ở $27^\\circ\\text{C}$, $p_1 = 3{,}00\\cdot 10^5\\text{ Pa}$. Lấy bớt khí ra thì bình còn $p_2 = 2{,}28\\cdot 10^5\\text{ Pa}$ ở $12^\\circ\\text{C}$ ($R = 8{,}31$). Khối lượng khí $\\text{O}_2$ đã thoát ra là:",
+      "options": ["$3{,}2\\text{ g}$", "$6{,}4\\text{ g}$", "$9{,}6\\text{ g}$", "$12{,}8\\text{ g}$"],
+      "correctIndex": 1,
+      "explanation": "$n_1 = 1{,}0\\text{ mol}$, $n_2 = 0{,}8\\text{ mol} \\Rightarrow \\Delta m = 0{,}2\\cdot 32 = 6{,}4\\text{ g}$."
+    }
+  ]
+}

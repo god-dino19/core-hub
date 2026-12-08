@@ -1,0 +1,124 @@
+{
+  "id": "lich-su-11-chu-nghia-xa-hoi-1917-den-nay",
+  "title": "Chủ nghĩa xã hội từ năm 1917 đến nay",
+  "subject": "lich_su",
+  "grade": "11",
+  "scope": "HSA_ONLY",
+  "examScope": "HSA_ONLY",
+  "estimatedMinutes": 15,
+  "tags": [
+    "Lịch sử 11",
+    "HSA Q02",
+    "CNXH",
+    "Liên Xô",
+    "Đổi mới"
+  ],
+  "essence3Min": "**Bản chất lịch sử:** Chủ nghĩa xã hội (CNXH) đi từ lý luận khoa học trở thành hiện thực sinh động (**1917**), phát triển thành **hệ thống thế giới** đối trọng với chủ nghĩa tư bản (sau **1945**), trải qua khủng hoảng và sụp đổ mô hình ở **Đông Âu – Liên Xô (1989–1991)**, nhưng tiếp tục được duy trì, cải cách, đổi mới linh hoạt tại **Trung Quốc, Việt Nam, Lào, Cuba** phù hợp với thực tiễn từng quốc gia.\n\n### So sánh chống bẫy nhiễu HSA: Mô hình CNXH Liên Xô – Đông Âu ↔ Cải cách (Trung Quốc) & Đổi mới (Việt Nam)\n- **Bối cảnh & Mục tiêu:** Mô hình Liên Xô – Đông Âu (trước 1991) cải tổ chậm trễ (Goóc-ba-chốp từ 1985), thiếu chuẩn bị, nhằm khắc phục trì trệ nhưng mất kiểm soát ↔ Cải cách (Trung Quốc 1978) & Đổi mới (Việt Nam 1986) xuất phát từ khủng hoảng kinh tế - xã hội, nhằm phát triển kinh tế và giữ vững ổn định chính trị.\n- **Trọng tâm cải cách:** Liên Xô – Đông Âu thực hiện **đa nguyên chính trị**, từ bỏ vai trò lãnh đạo của Đảng Cộng sản trước khi ổn định kinh tế ↔ Trung Quốc & Việt Nam lấy **đổi mới kinh tế làm trọng tâm**, từng bước đổi mới chính trị trên cơ sở giữ vững vai trò lãnh đạo của Đảng Cộng sản.\n- **Cơ chế kinh tế:** Liên Xô – Đông Âu duy trì lâu dài cơ chế kế hoạch hóa tập trung, quan liêu, bao cấp; thiếu động lực thị trường ↔ Trung Quốc & Việt Nam chuyển sang **kinh tế thị trường định hướng XHCN** (Việt Nam) / **kinh tế thị trường XHCN** (Trung Quốc), mở cửa hội nhập.\n- **Kết quả:** Liên Xô – Đông Âu khủng hoảng trầm trọng hơn, chế độ XHCN sụp đổ (Đông Âu 1989, Liên Xô 1991) ↔ Trung Quốc & Việt Nam đạt thành tựu to lớn về kinh tế, nâng cao vị thế quốc tế, chứng minh sức sống của CNXH hiện đại.",
+  "coreFormulas": [
+    {
+      "label": "Hình thành & Mở rộng CNXH (1917 – 1975)",
+      "latex": "\\text{1917 (CM Tháng Mười)} \\rightarrow \\text{30/12/1922 (Thành lập Liên Xô)} \\rightarrow \\text{1945–1949 (Hệ thống thế giới)} \\rightarrow \\text{1959–1961 (Cuba)} \\rightarrow \\text{1975 (Việt Nam, Lào)}",
+      "note": "Từ một nước đơn lẻ (1917) trở thành **hệ thống thế giới** (sau 1945), mở rộng sang Mỹ La-tinh (Cuba) và Đông Nam Á (Việt Nam, Lào)."
+    },
+    {
+      "label": "Cải cách, Đổi mới & Bước ngoặt (1978 – 1991)",
+      "latex": "\\text{12/1978 (Trung Quốc Cải cách–Mở cửa)} \\rightarrow \\text{12/1986 (Việt Nam Đổi mới)} \\rightarrow \\text{1989–1991 (Đông Âu, Liên Xô sụp đổ)}",
+      "note": "Mô hình **tập trung, quan liêu, bao cấp** chấm dứt ở Đông Âu – Liên Xô (`25/12/1991`); CNXH tiếp tục phát triển nhờ cải cách kinh tế đúng hướng ở Trung Quốc, Việt Nam."
+    }
+  ],
+  "hsaStream": {
+    "focus": "Phân biệt bản chất giữa công cuộc **Cải tổ ở Liên Xô (1985)** với **Cải cách – Mở cửa ở Trung Quốc (1978)** và **Đổi mới ở Việt Nam (1986)**; nắm vững nguyên nhân bên trong dẫn đến sụp đổ mô hình Liên Xô – Đông Âu.",
+    "tips": [
+      "Bẫy nhiễu thường đánh tráo trọng tâm: Việt Nam & Trung Quốc lấy **đổi mới kinh tế làm trọng tâm**, giữ vững vai trò lãnh đạo của Đảng; Liên Xô cải tổ chính trị đa nguyên trước khi ổn định kinh tế.",
+      "Nhớ các mốc hay hỏi M1: Thành lập Liên Xô (`30/12/1922`), Hiến pháp đầu tiên của Liên Xô (`1924`), Liên Xô tan rã (`25/12/1991`).",
+      "Nguyên nhân chủ yếu làm CNXH ở Liên Xô – Đông Âu sụp đổ là **nguyên nhân bên trong** (đường lối chủ quan, duy ý chí, sai lầm trong cải tổ), không phải do tấn công quân sự từ bên ngoài."
+    ],
+    "miniExample": "**Sử liệu gốc (Tóm lược tinh thần Văn kiện Đại hội VI – 1986 và Cương lĩnh 1991 của ĐCSVN):** «Đổi mới không phải là thay đổi mục tiêu xã hội chủ nghĩa, mà là làm cho mục tiêu ấy được thực hiện có hiệu quả bằng những quan niệm đúng đắn về chủ nghĩa xã hội, những hình thức, bước đi và biện pháp thích hợp... Trong quá trình đổi mới phải kiên định mục tiêu độc lập dân tộc và chủ nghĩa xã hội trên nền tảng chủ nghĩa Mác - Lênin và tư tưởng Hồ Chí Minh; kết hợp sức mạnh dân tộc với sức mạnh thời đại.»"
+  },
+  "practice": [
+    {
+      "id": "ls11-cd06-q1",
+      "question": "[Câu hỏi chùm tư liệu] Dựa vào tư liệu Văn kiện Đại hội VI (1986) và Cương lĩnh 1991 ở phần Trọng tâm HSA, mục đích cốt lõi của công cuộc Đổi mới ở Việt Nam được xác định là gì?",
+      "options": [
+        "Thay đổi hoàn toàn mục tiêu xã hội chủ nghĩa sang mô hình tư bản chủ nghĩa.",
+        "Thực hiện có hiệu quả mục tiêu xã hội chủ nghĩa bằng hình thức và biện pháp phù hợp.",
+        "Chỉ tập trung cải cách hệ thống chính trị theo hướng đa nguyên, đa đảng.",
+        "Tách rời hoàn toàn sức mạnh dân tộc khỏi bối cảnh hội nhập quốc tế."
+      ],
+      "correctIndex": 1,
+      "explanation": "Tư liệu khẳng định rõ: \"Đổi mới không phải là thay đổi mục tiêu xã hội chủ nghĩa, mà là làm cho mục tiêu ấy được thực hiện có hiệu quả bằng... hình thức, bước đi và biện pháp thích hợp\". Chốt từ khóa: **không thay đổi mục tiêu**, đổi mới **hình thức, bước đi, biện pháp**."
+    },
+    {
+      "id": "ls11-cd06-q2",
+      "question": "[Câu hỏi chùm tư liệu] Dựa vào tư liệu về đường lối Đổi mới của Việt Nam, điểm khác biệt căn bản trong đường lối Đổi mới của Việt Nam (từ 1986) so với công cuộc cải tổ ở Liên Xô (từ 1985) là gì?",
+      "options": [
+        "Việt Nam tiến hành cải cách kinh tế trước, giữ vững định hướng XHCN và sự lãnh đạo của Đảng.",
+        "Việt Nam xóa bỏ hoàn toàn vai trò quản lý của Nhà nước đối với nền kinh tế thị trường.",
+        "Liên Xô giữ vững nền tảng tư tưởng Mác - Lênin chặt chẽ hơn so với Việt Nam.",
+        "Cả hai quốc gia đều ưu tiên cải tổ thể chế chính trị đa đảng trước khi phát triển kinh tế."
+      ],
+      "correctIndex": 0,
+      "explanation": "Tư liệu nhấn mạnh kiên định mục tiêu độc lập dân tộc và CNXH, khác với cải tổ ở Liên Xô vốn buông lỏng vai trò lãnh đạo của Đảng và dẫn tới sụp đổ. Chốt từ khóa: **cải cách kinh tế trước + giữ vững vai trò lãnh đạo của Đảng**."
+    },
+    {
+      "id": "ls11-cd06-q3",
+      "question": "[Câu hỏi chùm tư liệu] Từ tư liệu về Đổi mới ở Việt Nam và thực tiễn thành công của Cải cách – Mở cửa ở Trung Quốc, bài học lịch sử quan trọng nhất được rút ra cho công cuộc xây dựng CNXH hiện nay là gì?",
+      "options": [
+        "Tuyệt đối sao chép nguyên xi mô hình kế hoạch hóa tập trung của Liên Xô trước đây.",
+        "Đóng cửa nền kinh tế để bảo vệ tuyệt đối chủ quyền và bản sắc văn hóa dân tộc.",
+        "Vận dụng sáng tạo lý luận vào thực tiễn dân tộc, kết hợp nội lực với xu thế thời đại.",
+        "Chỉ ưu tiên phát triển công nghiệp nặng, hạn chế mọi thành phần kinh tế tư nhân."
+      ],
+      "correctIndex": 2,
+      "explanation": "Tư liệu và thực tiễn đều chỉ ra sự kết hợp giữa \"sức mạnh dân tộc với sức mạnh thời đại\" và lựa chọn \"bước đi, biện pháp thích hợp\" với điều kiện thực tiễn từng nước."
+    },
+    {
+      "id": "ls11-cd06-q4",
+      "question": "Bản Hiến pháp đầu tiên của Liên bang Cộng hòa xã hội chủ nghĩa Xô viết được thông qua vào năm nào?",
+      "options": [
+        "1917.",
+        "1922.",
+        "1924.",
+        "1936."
+      ],
+      "correctIndex": 2,
+      "explanation": "Liên Xô thành lập vào ngày 30/12/1922 và thông qua bản Hiến pháp đầu tiên vào năm **1924**. Chốt từ khóa: **Thành lập Liên Xô (12/1922) -> Hiến pháp đầu tiên (1924)**."
+    },
+    {
+      "id": "ls11-cd06-q5",
+      "question": "Ý nghĩa quốc tế quan trọng nhất của việc thành lập Liên bang Cộng hòa xã hội chủ nghĩa Xô viết (1922) là gì?",
+      "options": [
+        "Đánh dấu sự sụp đổ hoàn toàn của chủ nghĩa thực dân cũ trên toàn thế giới.",
+        "Tạo chỗ dựa tinh thần, vật chất cho phong trào giải phóng dân tộc và cách mạng thế giới.",
+        "Chấm dứt hoàn toàn mọi cuộc chiến tranh và xung đột sắc tộc ở châu Âu.",
+        "Đưa nước Nga trở thành cường quốc công nghiệp đứng đầu thế giới ngay trong năm 1922."
+      ],
+      "correctIndex": 1,
+      "explanation": "Sự ra đời của Liên Xô khẳng định sức mạnh của nhà nước XHCN liên bang và trở thành **chỗ dựa tinh thần, vật chất, cổ vũ** phong trào cách mạng và giải phóng dân tộc trên thế giới."
+    },
+    {
+      "id": "ls11-cd06-q6",
+      "question": "Nguyên nhân chủ yếu dẫn đến sự sụp đổ của mô hình chủ nghĩa xã hội ở Đông Âu và Liên Xô (1989–1991) là gì?",
+      "options": [
+        "Sự tấn công quân sự trực tiếp của khối quân sự NATO vào lãnh thổ Liên Xô.",
+        "Đường lối lãnh đạo chủ quan, duy ý chí và những sai lầm nghiêm trọng trong công cuộc cải tổ.",
+        "Nhân dân Liên Xô và Đông Âu hoàn toàn không có nhu cầu phát triển kinh tế - xã hội.",
+        "Cuộc khủng hoảng năng lượng toàn cầu năm 1973 làm cạn kiệt tài nguyên của Liên Xô."
+      ],
+      "correctIndex": 1,
+      "explanation": "Nguyên nhân bên trong giữ vai trò quyết định: mô hình kinh tế - xã hội chậm đổi mới, đường lối lãnh đạo **chủ quan, duy ý chí** và những **sai lầm nghiêm trọng trong công cuộc cải tổ**."
+    },
+    {
+      "id": "ls11-cd06-q7",
+      "question": "Điểm tương đồng nổi bật giữa công cuộc Cải cách – Mở cửa ở Trung Quốc (1978) và công cuộc Đổi mới ở Việt Nam (1986) là gì?",
+      "options": [
+        "Đều khởi đầu từ đổi mới nông nghiệp, chuyển sang kinh tế thị trường nhưng giữ vững ổn định chính trị.",
+        "Đều thực hiện tư nhân hóa toàn bộ đất đai và áp dụng thể chế chính trị đa nguyên.",
+        "Đều diễn ra sau khi hệ thống XHCN ở Liên Xô và Đông Âu đã sụp đổ hoàn toàn.",
+        "Đều nhận được viện trợ tài chính trực tiếp và toàn diện từ kế hoạch Mác-san của Mỹ."
+      ],
+      "correctIndex": 0,
+      "explanation": "Cả Trung Quốc (1978) và Việt Nam (1986) đều **lấy kinh tế làm trọng tâm** (khoán nông nghiệp, chuyển sang kinh tế thị trường), đồng thời giữ vững ổn định chính trị và vai trò lãnh đạo của Đảng."
+    }
+  ]
+}

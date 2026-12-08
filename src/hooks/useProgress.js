@@ -1,9 +1,10 @@
 import { useState, useEffect, useCallback, useMemo } from 'react';
-import { CURRICULUM } from '../data/curriculum';
+import { LESSONS } from '../data/lessons';
+import { DEFAULT_ROADMAP_STAGES } from '../data/subjects';
 
-const STORAGE_KEY = 'algopath_hsg_v1';
+const STORAGE_KEY = 'core_hub_v1';
 const VALID_STATUSES = new Set(['not_started', 'in_progress', 'completed']);
-const VALID_LESSON_IDS = new Set(CURRICULUM.map((item) => item.id));
+const VALID_FLOW_MODES = new Set(['BOTH', 'HSA_ONLY', 'TSA_ONLY']);
 const DATE_REGEX = /^\d{4}-\d{2}-\d{2}$/;
 
 export function getLocalDateString(date = new Date()) {
@@ -13,7 +14,7 @@ export function getLocalDateString(date = new Date()) {
   return `${year}-${month}-${day}`;
 }
 
-function shiftDateString(dateStr, deltaDays) {
+export function shiftDateString(dateStr, deltaDays) {
   const [year, month, day] = dateStr.split('-').map(Number);
   const d = new Date(year, month - 1, day);
   d.setDate(d.getDate() + deltaDays);
@@ -31,7 +32,17 @@ const DEFAULT_STATE = {
   studyDates: [],
   completedDatesMap: {},
   lastLessonId: null,
-  dailyGoal: 2,
+  studyFlowMode: 'BOTH',
+  theme: 'dark',
+  examDates: {
+    tsaDate: '2028-01-16',
+    hsaDate: '2028-03-18',
+  },
+  targets: {
+    hsaScore: 115,
+    tsaScore: 76,
+  },
+  roadmapStages: DEFAULT_ROADMAP_STAGES,
 };
 
 function sanitizeState(raw) {
@@ -57,40 +68,42 @@ function sanitizeState(raw) {
     }
   }
 
+  const today = getLocalDateString();
   const mistakes = Array.isArray(raw.mistakes)
     ? raw.mistakes
         .filter((item) => isPlainObject(item))
-        .map((item, idx) => ({
-          ...item,
-          id:
-            typeof item.id === 'string' || typeof item.id === 'number'
-              ? String(item.id)
-              : `mistake_${Date.now()}_${idx}`,
-          date:
-            typeof item.date === 'string' && item.date.trim()
+        .map((item, idx) => {
+          const date =
+            typeof item.date === 'string' && DATE_REGEX.test(item.date)
               ? item.date
-              : getLocalDateString(),
-          problemName:
-            typeof item.problemName === 'string'
-              ? item.problemName
-              : typeof item.title === 'string'
-                ? item.title
-                : 'Bài tập chưa đặt tên',
-          errorType:
-            typeof item.errorType === 'string'
-              ? item.errorType
-              : typeof item.type === 'string'
-                ? item.type
-                : 'WA',
-          lessonLearned:
-            typeof item.lessonLearned === 'string'
-              ? item.lessonLearned
-              : typeof item.takeaway === 'string'
-                ? item.takeaway
-                : typeof item.note === 'string'
-                  ? item.note
-                  : '',
-        }))
+              : today;
+          const nextReviewDate =
+            typeof item.nextReviewDate === 'string' && DATE_REGEX.test(item.nextReviewDate)
+              ? item.nextReviewDate
+              : shiftDateString(date, 7);
+          return {
+            id:
+              typeof item.id === 'string' || typeof item.id === 'number'
+                ? String(item.id)
+                : `mistake_${Date.now()}_${idx}`,
+            date,
+            nextReviewDate,
+            reviewedCount: Number.isFinite(Number(item.reviewedCount))
+              ? Number(item.reviewedCount)
+              : 0,
+            subject: typeof item.subject === 'string' ? item.subject : 'toan',
+            problemName:
+              typeof item.problemName === 'string' && item.problemName.trim()
+                ? item.problemName
+                : 'Câu hỏi chưa đặt tên',
+            reason:
+              typeof item.reason === 'string' && item.reason.trim()
+                ? item.reason
+                : 'Hổng gốc',
+            keyTakeaway:
+              typeof item.keyTakeaway === 'string' ? item.keyTakeaway : '',
+          };
+        })
     : [];
 
   const studyDatesSet = new Set();
@@ -119,15 +132,42 @@ function sanitizeState(raw) {
 
   const studyDates = Array.from(studyDatesSet).sort();
 
-  const lastLessonId =
-    typeof raw.lastLessonId === 'string' && VALID_LESSON_IDS.has(raw.lastLessonId)
-      ? raw.lastLessonId
-      : null;
+  const studyFlowMode = VALID_FLOW_MODES.has(raw.studyFlowMode)
+    ? raw.studyFlowMode
+    : 'BOTH';
 
-  const parsedGoal = Number(raw.dailyGoal);
-  const dailyGoal = Number.isFinite(parsedGoal)
-    ? Math.min(5, Math.max(1, Math.round(parsedGoal)))
-    : 2;
+  const theme = raw.theme === 'light' ? 'light' : 'dark';
+
+  const examDates = {
+    tsaDate:
+      isPlainObject(raw.examDates) && DATE_REGEX.test(raw.examDates.tsaDate)
+        ? raw.examDates.tsaDate
+        : DEFAULT_STATE.examDates.tsaDate,
+    hsaDate:
+      isPlainObject(raw.examDates) && DATE_REGEX.test(raw.examDates.hsaDate)
+        ? raw.examDates.hsaDate
+        : DEFAULT_STATE.examDates.hsaDate,
+  };
+
+  const targets = {
+    hsaScore:
+      isPlainObject(raw.targets) && Number.isFinite(Number(raw.targets.hsaScore))
+        ? Math.min(150, Math.max(0, Number(raw.targets.hsaScore)))
+        : DEFAULT_STATE.targets.hsaScore,
+    tsaScore:
+      isPlainObject(raw.targets) && Number.isFinite(Number(raw.targets.tsaScore))
+        ? Math.min(100, Math.max(0, Number(raw.targets.tsaScore)))
+        : DEFAULT_STATE.targets.tsaScore,
+  };
+
+  const roadmapStages =
+    Array.isArray(raw.roadmapStages) && raw.roadmapStages.length > 0
+      ? raw.roadmapStages.map((st, idx) => ({
+          ...(DEFAULT_ROADMAP_STAGES[idx] || {}),
+          ...(isPlainObject(st) ? st : {}),
+          tasks: Array.isArray(st?.tasks) ? st.tasks : [],
+        }))
+      : DEFAULT_ROADMAP_STAGES;
 
   return {
     progressMap,
@@ -135,80 +175,23 @@ function sanitizeState(raw) {
     mistakes,
     studyDates,
     completedDatesMap,
-    lastLessonId,
-    dailyGoal,
+    lastLessonId: typeof raw.lastLessonId === 'string' ? raw.lastLessonId : null,
+    studyFlowMode,
+    theme,
+    examDates,
+    targets,
+    roadmapStages,
   };
 }
 
 function loadInitialState() {
-  if (typeof window === 'undefined') {
-    return { ...DEFAULT_STATE };
-  }
   try {
-    const saved = window.localStorage.getItem(STORAGE_KEY);
-    if (!saved) return { ...DEFAULT_STATE };
-    const parsed = JSON.parse(saved);
-    return sanitizeState(parsed);
+    const raw = window.localStorage.getItem(STORAGE_KEY);
+    if (!raw) return { ...DEFAULT_STATE };
+    return sanitizeState(JSON.parse(raw));
   } catch {
     return { ...DEFAULT_STATE };
   }
-}
-
-function calculateStreak(studyDates) {
-  if (!Array.isArray(studyDates) || studyDates.length === 0) return 0;
-  const dateSet = new Set(studyDates);
-  const today = getLocalDateString();
-  const yesterday = shiftDateString(today, -1);
-
-  let cursor = null;
-  if (dateSet.has(today)) {
-    cursor = today;
-  } else if (dateSet.has(yesterday)) {
-    cursor = yesterday;
-  } else {
-    return 0;
-  }
-
-  let count = 0;
-  while (dateSet.has(cursor)) {
-    count += 1;
-    cursor = shiftDateString(cursor, -1);
-  }
-  return count;
-}
-
-function validateBackupPayload(parsed) {
-  if (!isPlainObject(parsed)) {
-    throw new Error('File JSON không đúng định dạng đối tượng dữ liệu AlgoPath.');
-  }
-
-  const recognizedKeys = [
-    'progressMap',
-    'notesMap',
-    'mistakes',
-    'studyDates',
-    'lastLessonId',
-    'dailyGoal',
-  ];
-  const hasAnyKey = recognizedKeys.some((key) => key in parsed);
-  if (!hasAnyKey) {
-    throw new Error('File JSON không chứa dữ liệu tiến độ hợp lệ của AlgoPath HSG.');
-  }
-
-  if ('progressMap' in parsed && !isPlainObject(parsed.progressMap)) {
-    throw new Error('Trường "progressMap" trong file backup không hợp lệ.');
-  }
-  if ('notesMap' in parsed && !isPlainObject(parsed.notesMap)) {
-    throw new Error('Trường "notesMap" trong file backup không hợp lệ.');
-  }
-  if ('mistakes' in parsed && !Array.isArray(parsed.mistakes)) {
-    throw new Error('Trường "mistakes" trong file backup phải là mảng.');
-  }
-  if ('studyDates' in parsed && !Array.isArray(parsed.studyDates)) {
-    throw new Error('Trường "studyDates" trong file backup phải là mảng.');
-  }
-
-  return sanitizeState(parsed);
 }
 
 export function useProgress() {
@@ -218,233 +201,272 @@ export function useProgress() {
     try {
       window.localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
     } catch {
-      // Ignore quota / private-mode write errors gracefully
+      // Ignore quota errors
     }
   }, [state]);
 
+  useEffect(() => {
+    const root = document.documentElement;
+    if (state.theme === 'dark') {
+      root.classList.add('dark');
+    } else {
+      root.classList.remove('dark');
+    }
+  }, [state.theme]);
+
   const setStatus = useCallback((lessonId, status) => {
     if (!lessonId || !VALID_STATUSES.has(status)) return;
+    const today = getLocalDateString();
 
     setState((prev) => {
-      const today = getLocalDateString();
-      const prevStatus = prev.progressMap[lessonId] || 'not_started';
-      const nextProgressMap = {
-        ...prev.progressMap,
-        [lessonId]: status,
-      };
+      const nextProgressMap = { ...prev.progressMap, [lessonId]: status };
       const nextCompletedDatesMap = { ...prev.completedDatesMap };
-      const nextStudyDatesSet = new Set(prev.studyDates);
 
       if (status === 'completed') {
-        if (prevStatus !== 'completed' || !nextCompletedDatesMap[lessonId]) {
-          nextCompletedDatesMap[lessonId] = today;
-        }
-        nextStudyDatesSet.add(today);
+        nextCompletedDatesMap[lessonId] = nextCompletedDatesMap[lessonId] || today;
       } else {
-        const wasCompletedToday = nextCompletedDatesMap[lessonId] === today;
         delete nextCompletedDatesMap[lessonId];
-        if (wasCompletedToday) {
-          const stillHasTodayCompletion = Object.values(nextCompletedDatesMap).some(
-            (d) => d === today
-          );
-          if (!stillHasTodayCompletion) {
-            nextStudyDatesSet.delete(today);
-          }
-        }
+      }
+
+      const studyDatesSet = new Set(prev.studyDates);
+      if (status === 'in_progress' || status === 'completed') {
+        studyDatesSet.add(today);
       }
 
       return {
         ...prev,
         progressMap: nextProgressMap,
         completedDatesMap: nextCompletedDatesMap,
-        studyDates: Array.from(nextStudyDatesSet).sort(),
-        lastLessonId: VALID_LESSON_IDS.has(lessonId) ? lessonId : prev.lastLessonId,
+        studyDates: Array.from(studyDatesSet).sort(),
+        lastLessonId: lessonId,
       };
     });
   }, []);
 
   const saveNote = useCallback((lessonId, text) => {
     if (!lessonId) return;
-    const safeText = typeof text === 'string' ? text : String(text ?? '');
-
     setState((prev) => ({
       ...prev,
       notesMap: {
         ...prev.notesMap,
-        [lessonId]: safeText,
+        [lessonId]: typeof text === 'string' ? text : '',
       },
-      lastLessonId: VALID_LESSON_IDS.has(lessonId) ? lessonId : prev.lastLessonId,
     }));
   }, []);
 
   const addMistake = useCallback((item) => {
-    if (!item || typeof item !== 'object') return;
-
-    const generatedId =
-      typeof crypto !== 'undefined' && typeof crypto.randomUUID === 'function'
-        ? crypto.randomUUID()
-        : `m_${Date.now()}_${Math.random().toString(36).slice(2, 8)}`;
-
-    const newMistake = {
-      ...item,
-      id: item.id ? String(item.id) : generatedId,
-      date:
-        typeof item.date === 'string' && item.date.trim()
-          ? item.date
-          : getLocalDateString(),
-      problemName:
-        typeof item.problemName === 'string' && item.problemName.trim()
-          ? item.problemName.trim()
-          : typeof item.title === 'string' && item.title.trim()
-            ? item.title.trim()
-            : 'Bài tập chưa đặt tên',
-      errorType:
-        typeof item.errorType === 'string' && item.errorType.trim()
-          ? item.errorType.trim()
-          : typeof item.type === 'string' && item.type.trim()
-            ? item.type.trim()
-            : 'WA',
-      lessonLearned:
-        typeof item.lessonLearned === 'string' && item.lessonLearned.trim()
-          ? item.lessonLearned.trim()
-          : typeof item.takeaway === 'string' && item.takeaway.trim()
-            ? item.takeaway.trim()
-            : typeof item.note === 'string'
-              ? item.note.trim()
-              : '',
+    const today = getLocalDateString();
+    const newItem = {
+      id: `mistake_${Date.now()}_${Math.random().toString(36).slice(2, 7)}`,
+      date: today,
+      nextReviewDate: item?.nextReviewDate || shiftDateString(today, 7),
+      reviewedCount: 0,
+      subject: item?.subject || 'toan',
+      problemName: (item?.problemName || 'Câu hỏi chưa đặt tên').trim(),
+      reason: item?.reason || 'Hổng gốc',
+      keyTakeaway: (item?.keyTakeaway || '').trim(),
     };
 
     setState((prev) => ({
       ...prev,
-      mistakes: [newMistake, ...prev.mistakes],
+      mistakes: [newItem, ...prev.mistakes],
+      studyDates: Array.from(new Set([...prev.studyDates, today])).sort(),
+    }));
+    return newItem;
+  }, []);
+
+  const markMistakeReviewed = useCallback((id) => {
+    const today = getLocalDateString();
+    setState((prev) => ({
+      ...prev,
+      mistakes: prev.mistakes.map((m) =>
+        m.id === id
+          ? {
+              ...m,
+              reviewedCount: (m.reviewedCount || 0) + 1,
+              nextReviewDate: shiftDateString(today, 7),
+            }
+          : m
+      ),
     }));
   }, []);
 
   const deleteMistake = useCallback((id) => {
-    const targetId = String(id);
     setState((prev) => ({
       ...prev,
-      mistakes: prev.mistakes.filter((m) => String(m.id) !== targetId),
+      mistakes: prev.mistakes.filter((m) => m.id !== id),
+    }));
+  }, []);
+
+  const setStudyFlowMode = useCallback((mode) => {
+    if (!VALID_FLOW_MODES.has(mode)) return;
+    setState((prev) => ({ ...prev, studyFlowMode: mode }));
+  }, []);
+
+  const toggleTheme = useCallback(() => {
+    setState((prev) => ({
+      ...prev,
+      theme: prev.theme === 'dark' ? 'light' : 'dark',
+    }));
+  }, []);
+
+  const setExamDates = useCallback((updates) => {
+    setState((prev) => ({
+      ...prev,
+      examDates: { ...prev.examDates, ...updates },
+    }));
+  }, []);
+
+  const setTargets = useCallback((updates) => {
+    setState((prev) => ({
+      ...prev,
+      targets: { ...prev.targets, ...updates },
+    }));
+  }, []);
+
+  const toggleRoadmapTask = useCallback((stageId, taskId) => {
+    const today = getLocalDateString();
+    setState((prev) => {
+      let becameDone = false;
+      const nextStages = prev.roadmapStages.map((stage) =>
+        stage.id === stageId
+          ? {
+              ...stage,
+              tasks: (stage.tasks || []).map((t) => {
+                if (t.id !== taskId) return t;
+                becameDone = !t.done;
+                return { ...t, done: !t.done };
+              }),
+            }
+          : stage
+      );
+      const nextStudyDates = becameDone
+        ? Array.from(new Set([...prev.studyDates, today])).sort()
+        : prev.studyDates;
+      return {
+        ...prev,
+        roadmapStages: nextStages,
+        studyDates: nextStudyDates,
+      };
+    });
+  }, []);
+
+  const addRoadmapTask = useCallback((stageId, text) => {
+    const clean = text.trim();
+    if (!clean) return;
+    setState((prev) => ({
+      ...prev,
+      roadmapStages: prev.roadmapStages.map((stage) =>
+        stage.id === stageId
+          ? {
+              ...stage,
+              tasks: [
+                ...stage.tasks,
+                { id: `task_${Date.now()}`, text: clean, done: false },
+              ],
+            }
+          : stage
+      ),
     }));
   }, []);
 
   const setLastLessonId = useCallback((lessonId) => {
-    if (!lessonId || !VALID_LESSON_IDS.has(lessonId)) return;
-    setState((prev) =>
-      prev.lastLessonId === lessonId ? prev : { ...prev, lastLessonId: lessonId }
-    );
-  }, []);
-
-  const setDailyGoal = useCallback((goal) => {
-    const numeric = Number(goal);
-    if (!Number.isFinite(numeric)) return;
-    const clamped = Math.min(5, Math.max(1, Math.round(numeric)));
-    setState((prev) => ({
-      ...prev,
-      dailyGoal: clamped,
-    }));
+    setState((prev) => ({ ...prev, lastLessonId: lessonId }));
   }, []);
 
   const exportData = useCallback(() => {
-    const today = getLocalDateString();
     const payload = {
-      app: 'AlgoPath HSG',
+      app: 'Core-Hub',
       version: 1,
       exportedAt: new Date().toISOString(),
-      progressMap: state.progressMap,
-      notesMap: state.notesMap,
-      mistakes: state.mistakes,
-      studyDates: state.studyDates,
-      completedDatesMap: state.completedDatesMap,
-      lastLessonId: state.lastLessonId,
-      dailyGoal: state.dailyGoal,
+      data: state,
     };
-
     const blob = new Blob([JSON.stringify(payload, null, 2)], {
-      type: 'application/json;charset=utf-8',
+      type: 'application/json',
     });
     const url = URL.createObjectURL(blob);
-    const link = document.createElement('a');
-    link.href = url;
-    link.download = `algopath-backup-${today}.json`;
-    document.body.appendChild(link);
-    link.click();
-    document.body.removeChild(link);
+    const a = document.createElement('a');
+    a.href = url;
+    a.download = 'core-hub-backup.json';
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
     URL.revokeObjectURL(url);
   }, [state]);
 
-  const importData = useCallback(async (fileOrData) => {
-    if (!fileOrData) {
-      throw new Error('Vui lòng chọn một file JSON để nhập dữ liệu.');
-    }
-
-    let parsed;
-    if (typeof fileOrData === 'string') {
-      try {
-        parsed = JSON.parse(fileOrData);
-      } catch {
-        throw new Error('Nội dung file không phải định dạng JSON hợp lệ.');
+  const importData = useCallback((file) => {
+    return new Promise((resolve, reject) => {
+      if (!file) {
+        reject(new Error('Chưa chọn tệp JSON.'));
+        return;
       }
-    } else if (typeof Blob !== 'undefined' && fileOrData instanceof Blob) {
-      const text = await fileOrData.text();
-      try {
-        parsed = JSON.parse(text);
-      } catch {
-        throw new Error('File đã chọn bị lỗi cú pháp JSON hoặc không đọc được.');
-      }
-    } else if (isPlainObject(fileOrData)) {
-      parsed = fileOrData;
-    } else {
-      throw new Error('Định dạng đầu vào không được hỗ trợ.');
-    }
-
-    const nextState = validateBackupPayload(parsed);
-    setState(nextState);
-    return nextState;
+      const reader = new FileReader();
+      reader.onload = () => {
+        try {
+          const parsed = JSON.parse(String(reader.result || '{}'));
+          const candidate = parsed?.data && isPlainObject(parsed.data) ? parsed.data : parsed;
+          const sanitized = sanitizeState(candidate);
+          setState(sanitized);
+          resolve(sanitized);
+        } catch {
+          reject(new Error('Tệp JSON không hợp lệ hoặc bị hỏng.'));
+        }
+      };
+      reader.onerror = () => reject(new Error('Không thể đọc tệp đã chọn.'));
+      reader.readAsText(file);
+    });
   }, []);
 
   const resetData = useCallback(() => {
-    const fresh = { ...DEFAULT_STATE };
-    setState(fresh);
+    setState({ ...DEFAULT_STATE });
     try {
-      window.localStorage.setItem(STORAGE_KEY, JSON.stringify(fresh));
+      window.localStorage.removeItem(STORAGE_KEY);
     } catch {
-      // Ignore storage error
+      // Ignore
     }
   }, []);
 
-  const todayCount = useMemo(() => {
+  const streak = useMemo(() => {
+    const dateSet = new Set(state.studyDates);
+    if (dateSet.size === 0) return 0;
     const today = getLocalDateString();
+    const yesterday = shiftDateString(today, -1);
+    let cursor = dateSet.has(today) ? today : dateSet.has(yesterday) ? yesterday : null;
+    if (!cursor) return 0;
     let count = 0;
-    for (const [lessonId, completedDate] of Object.entries(state.completedDatesMap)) {
-      if (completedDate === today && state.progressMap[lessonId] === 'completed') {
-        count += 1;
-      }
+    while (dateSet.has(cursor)) {
+      count += 1;
+      cursor = shiftDateString(cursor, -1);
     }
     return count;
+  }, [state.studyDates]);
+
+  const todayCount = useMemo(() => {
+    const today = getLocalDateString();
+    const validIds = new Set(LESSONS.map((l) => l.id));
+    return Object.entries(state.completedDatesMap).filter(
+      ([id, d]) => validIds.has(id) && d === today && state.progressMap[id] === 'completed'
+    ).length;
   }, [state.completedDatesMap, state.progressMap]);
 
-  const streak = useMemo(() => calculateStreak(state.studyDates), [state.studyDates]);
-
   return {
-    progressMap: state.progressMap,
-    notesMap: state.notesMap,
-    mistakes: state.mistakes,
-    studyDates: state.studyDates,
-    lastLessonId: state.lastLessonId,
-    dailyGoal: state.dailyGoal,
+    ...state,
     streak,
     todayCount,
     setStatus,
     saveNote,
     addMistake,
+    markMistakeReviewed,
     deleteMistake,
+    setStudyFlowMode,
+    toggleTheme,
+    setExamDates,
+    setTargets,
+    toggleRoadmapTask,
+    addRoadmapTask,
     setLastLessonId,
-    setDailyGoal,
     exportData,
     importData,
     resetData,
   };
 }
-
-export default useProgress;

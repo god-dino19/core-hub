@@ -1,0 +1,49 @@
+{
+  "id": "toan-casio-06-thong-ke-ghep-nhom",
+  "title": "Casio 06: Thống kê Mẫu số liệu ghép nhóm (GDPT 2018)",
+  "subject": "toan",
+  "grade": "12",
+  "scope": "BOTH",
+  "examScope": "BOTH",
+  "visualModelId": "casio-master-academy",
+  "estimatedMinutes": 15,
+  "tags": ["Casio", "Thống kê ghép nhóm", "Frequency ON", "Phương sai", "Tứ phân vị"],
+  "essence3Min": "Chương trình GDPT 2018 đưa **Mẫu số liệu ghép nhóm** (Số trung bình $\\bar{x}$, Phương sai $\\sigma^2$, Độ lệch chuẩn $\\sigma$, Tứ phân vị $Q_1, Q_2, Q_3$) vào trọng tâm cả HSA và TSA. Máy tính Casio xuất toàn bộ chỉ số này trong 1 giây nếu biết cách bật cột Tần số:\n\n- **Bước 1 — Bật `Frequency: ON`:**\n  - `580VN X`: `[SHIFT] [MENU] → [▼] → [3] (Statistics) → [1] (On)`.\n  - `880BTG`: `[HOME] → Statistics → 1-Variable → [TOOLS] → Frequency: On`.\n- **Bước 2 — Nhập bảng:** Cột `x` nhập **giá trị đại diện** $x_i = \\frac{a_i + b_i}{2}$ của mỗi nhóm; cột `Freq` nhập **tần số** $n_i$.\n- **Bước 3 — Đọc kết quả `1-Var`:** `580` bấm `[OPTN] [2]`; `880` bấm `[EXE]` chọn `1-Var Results`.",
+  "coreFormulas": [
+    {
+      "label": "Ý nghĩa ký hiệu trên màn hình Casio Statistics",
+      "latex": "\\bar{x}: \\text{Trung bình} \\quad | \\quad \\sigma^2_x: \\text{Phương sai} \\quad | \\quad \\sigma_x: \\text{Độ lệch chuẩn} \\quad | \\quad Q_1, \\text{Med}, Q_3: \\text{Tứ phân vị}",
+      "note": "Lưu ý: Chương trình Toán 12 GDPT 2018 dùng $\\sigma^2_x$ (chia cho $n$), KHÔNG dùng $s^2_x$ (chia cho $n-1$)."
+    }
+  ],
+  "hsaStream": {
+    "focus": "Trọng tâm HSA: Tính nhanh phương sai $\\sigma^2$ hoặc độ lệch chuẩn $\\sigma$ làm tròn 2 chữ số thập phân cho câu điền số.",
+    "tips": [
+      "Nếu quên bật `Frequency: ON`, máy sẽ mặc định mọi $n_i = 1$ dẫn đến sai hoàn toàn đáp số."
+    ],
+    "miniExample": "Mẫu $x = \\{5, 7, 9\\}$ với tần số $\\{2, 5, 3\\}$: máy xuất ngay $\\bar{x} = 7{,}2$; $\\sigma^2_x = 1{,}96$; $\\sigma_x = 1{,}4$."
+  },
+  "tsaStream": {
+    "focus": "Trọng tâm TSA: So sánh mức độ phân tán (độ lệch chuẩn $\\sigma$) giữa hai mẫu số liệu A và B trong câu Đúng/Sai.",
+    "tips": [
+      "Lưu ý phân biệt tứ phân vị tính từ giá trị đại diện trên máy với công thức nội suy tuyến tính trên từng nhóm $[u_m; u_{m+1})$ theo SGK Toán 12!"
+    ],
+    "miniExample": "Mẫu có $\\sigma_x$ càng nhỏ thì số liệu càng tập trung đồng đều quanh $\\bar{x}$."
+  },
+  "practice": [
+    {
+      "id": "casio6-q1",
+      "question": "Khi tính phương sai của mẫu số liệu ghép nhóm theo SGK Toán 12 GDPT 2018 trên màn hình `1-Var` của Casio, ta phải đọc giá trị nào?",
+      "options": ["$s^2_x$", "$\\sigma^2_x$", "$\\sum x^2$", "$\\text{Med}$"],
+      "correctIndex": 1,
+      "explanation": "SGK GDPT 2018 định nghĩa phương sai mẫu ghép nhóm chia cho cỡ mẫu $n$, tương ứng ký hiệu $\\sigma^2_x$ trên Casio."
+    },
+    {
+      "id": "casio6-q2",
+      "question": "Nhập mẫu số liệu $x = \\{5; 7; 9\\}$ với tần số tương ứng $n = \\{2; 5; 3\\}$ (đã bật `Frequency: ON`). Số trung bình $\\bar{x}$ và độ lệch chuẩn $\\sigma_x$ là:",
+      "options": ["$\\bar{x} = 7{,}0;\\ \\sigma_x = 1{,}63$", "$\\bar{x} = 7{,}2;\\ \\sigma_x = 1{,}40$", "$\\bar{x} = 7{,}5;\\ \\sigma_x = 1{,}25$", "$\\bar{x} = 7{,}2;\\ \\sigma_x = 1{,}96$"],
+      "correctIndex": 1,
+      "explanation": "$\\bar{x} = 7{,}2$, phương sai $\\sigma^2_x = 1{,}96$, độ lệch chuẩn $\\sigma_x = \\sqrt{1{,}96} = 1{,}40$."
+    }
+  ]
+}

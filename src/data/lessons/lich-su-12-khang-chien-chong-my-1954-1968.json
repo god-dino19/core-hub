@@ -1,0 +1,49 @@
+{
+  "id": "lich-su-12-khang-chien-chong-my-1954-1968",
+  "title": "Kháng chiến chống Mỹ, cứu nước (1954–1968)",
+  "subject": "lich_su",
+  "grade": "12",
+  "scope": "HSA_ONLY",
+  "examScope": "HSA_ONLY",
+  "estimatedMinutes": 15,
+  "tags": [
+    "Lịch sử 12",
+    "HSA Q02",
+    "Kháng chiến chống Mỹ",
+    "1954–1968",
+    "Đồng khởi",
+    "Mậu Thân 1968"
+  ],
+  "essence3Min": "**Mạch vận động bản chất:** Sau Hiệp định Giơ-ne-vơ 1954, Mỹ hất cẳng Pháp, dựng lên chính quyền tay sai ở miền Nam nhằm chia cắt lâu dài Việt Nam. Dân tộc ta tiến hành đồng thời hai nhiệm vụ chiến lược: **xây dựng CNXH ở miền Bắc (hậu phương lớn)** và **cách mạng dân tộc dân chủ nhân dân ở miền Nam (tiền tuyến lớn)**. Giai đoạn 1954–1968, cách mạng miền Nam chuyển từ thế giữ gìn lực lượng sang **thế tiến công qua Phong trào Đồng khởi (1959–1960)**, lần lượt đánh bại chiến lược **\"Chiến tranh đặc biệt\" (1961–1965)** và **\"Chiến tranh cục bộ\" (1965–1968)** với đỉnh cao là **Tổng tiến công và nổi dậy Tết Mậu Thân (1968)**, buộc Mỹ phải xuống thang và ngồi vào bàn đàm phán Pa-ri.\n\n### So sánh chống bẫy nhiễu HSA: Chiến tranh đặc biệt (1961–1965) ↔ Chiến tranh cục bộ (1965–1968)\n- **Lực lượng chủ yếu:** Quân đội Sài Gòn + cố vấn Mỹ + vũ khí, trang bị của Mỹ ↔ **Quân viễn chinh Mỹ**, quân đồng minh Mỹ và quân đội Sài Gòn.\n- **Quy mô chiến trường:** Chủ yếu ở miền Nam (quốc sách \"Ấp chiến lược\") ↔ Mở rộng cả hai miền (tiến hành chiến tranh phá hoại miền Bắc lần 1).\n- **Đòn đánh quyết định:** Chiến thắng **Ấp Bắc (1963)**, Bình Giã (1964), Ba Gia, Đồng Xoài (1965) ↔ Chiến thắng Vạn Tường (1965), hai mùa khô (1965–1967) và **Tết Mậu Thân (1968)**.\n- **Bẫy nhiễu từ khóa HSA:** Nhầm \"Chiến tranh đặc biệt\" đã có *quân chiến đấu Mỹ trực tiếp tham chiến quy mô lớn* (thực tế: phải đến *Chiến tranh cục bộ 1965* Mỹ mới ồ ạt đưa quân viễn chinh vào) ↔ Nhầm Tết Mậu Thân 1968 *buộc Mỹ ký ngay Hiệp định Pa-ri* (thực tế: chỉ mới **buộc Mỹ xuống thang và chấp nhận đàm phán Pa-ri**).",
+  "coreFormulas": [
+    {
+      "label": "Từ Đồng khởi đến đánh bại Chiến tranh đặc biệt & Chiến tranh cục bộ (1959–1968)",
+      "latex": "\\text{Đồng khởi (1959--1960)} \\rightarrow \\text{Ấp Bắc (1963) / Phá Chiến tranh đặc biệt (1965)} \\rightarrow \\text{Vạn Tường (1965) \\& Mậu Thân (1968)}",
+      "note": "Chuyển cách mạng miền Nam sang thế tiến công, đánh bại quân viễn chinh Mỹ trực tiếp tham chiến và buộc Mỹ **đàm phán tại Pa-ri**."
+    }
+  ],
+  "hsaStream": {
+    "focus": "Phân biệt lực lượng và quy mô giữa Chiến tranh đặc biệt (1961–1965) với Chiến tranh cục bộ (1965–1968); nắm đúng vai trò của hậu phương miền Bắc và ý nghĩa thực chất của Tết Mậu Thân 1968.",
+    "tips": [
+      "**Đồng khởi (1959–1960)** là bước ngoặt đưa cách mạng miền Nam từ thế giữ gìn lực lượng sang **thế tiến công**.",
+      "Phân biệt: **Chiến tranh đặc biệt** = quân đội Sài Gòn + cố vấn Mỹ; **Chiến tranh cục bộ** = **quân viễn chinh Mỹ** trực tiếp tham chiến.",
+      "**Tết Mậu Thân 1968** làm lung lay ý chí xâm lược, buộc Mỹ ngừng ném bom miền Bắc và **chấp nhận đàm phán Pa-ri** (chưa ký ngay Hiệp định Pa-ri)."
+    ],
+    "miniExample": "**Điểm chốt giai đoạn 1954–1968:** Miền Bắc xây dựng tiềm lực kinh tế – quốc phòng vững mạnh, giữ vai trò **hậu phương lớn** chi viện liên tục sức người, sức của cho tiền tuyến lớn miền Nam; cùng quân dân miền Nam đánh bại hai chiến lược chiến tranh liên tiếp của Mỹ."
+  },
+  "practice": [
+    {
+      "id": "ls12-cd15p1-q1",
+      "question": "Vai trò quyết định nhất của hậu phương miền Bắc đối với cuộc kháng chiến chống Mỹ, cứu nước ở miền Nam (1954–1975) là gì?",
+      "options": [
+        "Trực tiếp tiếp quản toàn bộ hệ thống đồn bốt của Pháp để lại.",
+        "Xây dựng tiềm lực kinh tế – quốc phòng vững mạnh, chi viện liên tục sức người, sức của cho tiền tuyến lớn miền Nam.",
+        "Đóng vai trò là nơi tập kết duy nhất để chuẩn bị cho tổng tuyển cử năm 1956.",
+        "Thay thế hoàn toàn vai trò chiến đấu trực tiếp của nhân dân miền Nam."
+      ],
+      "correctIndex": 1,
+      "explanation": "Chốt từ khóa: Miền Bắc = hậu phương lớn, chi viện sức người, sức của quyết định cho miền Nam."
+    }
+  ],
+  "visualModelId": "hist-trap-comparator"
+}

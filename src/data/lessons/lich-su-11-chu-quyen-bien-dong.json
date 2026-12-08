@@ -1,0 +1,125 @@
+{
+  "id": "lich-su-11-chu-quyen-bien-dong",
+  "title": "Lịch sử bảo vệ chủ quyền của Việt Nam ở Biển Đông",
+  "subject": "lich_su",
+  "grade": "11",
+  "scope": "HSA_ONLY",
+  "examScope": "HSA_ONLY",
+  "estimatedMinutes": 15,
+  "tags": [
+    "Lịch sử 11",
+    "HSA Q02",
+    "Biển Đông",
+    "Hoàng Sa",
+    "Trường Sa",
+    "UNCLOS 1982"
+  ],
+  "essence3Min": "**Bản chất lịch sử:** Biển Đông giữ vị trí chiến lược đặc biệt quan trọng về giao thông hàng hải (**con đường biển ngắn nhất nối Thái Bình Dương – Ấn Độ Dương**), kinh tế và an ninh quốc phòng. Nhà nước Việt Nam qua các thời kì lịch sử (từ chúa Nguyễn, nhà Nguyễn đến hiện nay) đã **xác lập và thực thi chủ quyền liên tục, hòa bình** đối với hai quần đảo **Hoàng Sa** và **Trường Sa**, đồng thời kiên trì giải quyết tranh chấp bằng **biện pháp hòa bình** trên cơ sở **luật pháp quốc tế (UNCLOS 1982)**.\n\n### So sánh chống bẫy nhiễu HSA: Quần đảo Hoàng Sa ↔ Quần đảo Trường Sa\n- **Đơn vị hành chính hiện nay:** Huyện đảo Hoàng Sa trực thuộc **thành phố Đà Nẵng** ↔ Huyện đảo Trường Sa trực thuộc **tỉnh Khánh Hòa** (cùng thành lập năm 1982).\n- **Tổ chức thực thi chủ quyền thời phong kiến:** **Đội Hoàng Sa** (hoạt động chủ yếu ở khu vực Hoàng Sa từ thời chúa Nguyễn – nhà Nguyễn) ↔ **Đội Bắc Hải** (do đội Hoàng Sa kiêm quản, hoạt động ở vùng biển phía Nam và quần đảo Trường Sa).\n- **Chứng cứ thư tịch cổ tiêu biểu:** Hoàng Sa có *Toản tập Thiên Nam tứ chí lộ đồ thư* (Đỗ Bá), *Phủ biên tạp lục* (Lê Quý Đôn, 1776), *Đại Nam thực lục*, *Đại Nam nhất thống toàn đồ* (1838) ↔ Trường Sa có *Phủ biên tạp lục* (1776 – gọi là Đại Trường Sa/Vạn Lý Trường Sa), *Đại Nam nhất thống toàn đồ* (1838), Châu bản triều Nguyễn.\n- **Cơ sở pháp lý hiện đại:** Cả hai quần đảo đều áp dụng nguyên tắc **chiếm hữu thực sự, liên tục, hòa bình** cùng **UNCLOS 1982** và **Luật Biển Việt Nam 2012**.",
+  "coreFormulas": [
+    {
+      "label": "Xác lập & Thực thi chủ quyền thời phong kiến – cận đại",
+      "latex": "\\text{TK XVII–XVIII (Đội Hoàng Sa, Bắc Hải)} \\rightarrow \\text{1816 (Gia Long cắm cờ)} \\rightarrow \\text{1838 (Đại Nam nhất thống toàn đồ)} \\rightarrow \\text{9/1951 (San Francisco)}",
+      "note": "Chứng minh quá trình xác lập và thực thi chủ quyền **liên tục, hòa bình, ở cấp độ nhà nước** từ rất sớm."
+    },
+    {
+      "label": "Cơ sở pháp lý & Quản lý hành chính hiện đại (1982 – 2012)",
+      "latex": "\\text{1982 (UNCLOS \\& Huyện đảo HS, TS)} \\rightarrow \\text{1994 (VN phê chuẩn UNCLOS)} \\rightarrow \\text{2002 (DOC)} \\rightarrow \\text{2012 (Luật Biển VN)}",
+      "note": "Phân biệt: **UNCLOS 1982** (Việt Nam phê chuẩn 1994), **DOC (2002)**, **Luật Biển Việt Nam (2012)**."
+    }
+  ],
+  "hsaStream": {
+    "focus": "Giá trị pháp lý quốc tế của nguyên tắc **chiếm hữu thực sự, liên tục, hòa bình** qua sử liệu *Phủ biên tạp lục* (1776); phân biệt các mốc pháp lý (1982, 1994, 2002, 2012) và đơn vị hành chính của Hoàng Sa – Trường Sa.",
+    "tips": [
+      "Hoàng Sa thuộc **TP. Đà Nẵng**; Trường Sa thuộc **tỉnh Khánh Hòa** (đều thành lập huyện đảo năm 1982).",
+      "Đừng nhầm các mốc: UNCLOS ra đời **1982**, Việt Nam phê chuẩn **1994**, ASEAN–Trung Quốc kí DOC **2002**, Quốc hội thông qua Luật Biển Việt Nam **2012**.",
+      "Chủ trương nhất quán của Việt Nam: giải quyết tranh chấp bằng **biện pháp hòa bình** trên cơ sở **luật pháp quốc tế (UNCLOS 1982)**."
+    ],
+    "miniExample": "**Sử liệu gốc (Lê Quý Đôn, *Phủ biên tạp lục*, năm 1776):** «Phủ Quảng Ngãi, huyện Bình Sơn có xã An Vĩnh ở gần biển, ngoài biển về phía đông bắc có nhiều cù lao, các núi linh tinh hơn 130 ngọn... Trước họ Nguyễn đặt đội Hoàng Sa 70 suất, lấy người xã An Vĩnh sung vào, cắt phiên mỗi năm cứ tháng 2 nhận giấy sai đi, mang lương đủ ăn 6 tháng, đi bằng 5 chiếc thuyền câu nhỏ, ra biển 3 ngày 3 đêm thì đến đảo ấy... đến tháng 8 thì về, vào cửa Eo, đến thành Phú Xuân để nộp...»"
+  },
+  "practice": [
+    {
+      "id": "ls11-cd10-q1",
+      "question": "[Câu hỏi chùm tư liệu] Theo đoạn trích *Phủ biên tạp lục* (1776) ở phần Trọng tâm HSA, chính quyền chúa Nguyễn đã tuyển chọn lực lượng cho đội Hoàng Sa từ địa phương nào?",
+      "options": [
+        "Xã An Vĩnh, huyện Bình Sơn, phủ Quảng Ngãi.",
+        "Phủ Thừa Thiên, kinh đô Phú Xuân.",
+        "Huyện đảo Phú Quốc, tỉnh Kiên Giang.",
+        "Cửa biển Đà Nẵng, tỉnh Quảng Nam."
+      ],
+      "correctIndex": 0,
+      "explanation": "Tư liệu ghi rõ: \"Phủ Quảng Ngãi, huyện Bình Sơn có xã An Vĩnh... đặt đội Hoàng Sa 70 suất, lấy người xã An Vĩnh sung vào\"."
+    },
+    {
+      "id": "ls11-cd10-q2",
+      "question": "[Câu hỏi chùm tư liệu] Hoạt động định kỳ hằng năm của đội Hoàng Sa được mô tả trong tư liệu *Phủ biên tạp lục* phản ánh điều gì?",
+      "options": [
+        "Đây chỉ là hoạt động đánh bắt tự phát của ngư dân không có sự quản lý của nhà nước.",
+        "Nhà nước phong kiến Việt Nam đã tổ chức quản lý và khai thác Biển Đông một cách có hệ thống, thường xuyên.",
+        "Đội Hoàng Sa chỉ hoạt động vào mùa đông để tránh bão và thu gom hải sản ven bờ.",
+        "Chính quyền chúa Nguyễn chỉ quan tâm đến thương mại mà không chú trọng chủ quyền biển đảo."
+      ],
+      "correctIndex": 1,
+      "explanation": "Việc \"đặt đội Hoàng Sa 70 suất\", \"nhận giấy sai đi\", \"đến thành Phú Xuân để nộp\" chứng tỏ đây là tổ chức **do nhà nước thành lập, quản lý chặt chẽ**."
+    },
+    {
+      "id": "ls11-cd10-q3",
+      "question": "[Câu hỏi chùm tư liệu] Giá trị pháp lý quốc tế lớn nhất của đoạn tư liệu *Phủ biên tạp lục* (1776) trong cuộc đấu tranh bảo vệ chủ quyền Biển Đông hiện nay là gì?",
+      "options": [
+        "Chứng minh Việt Nam đã xác lập và thực thi chủ quyền từ rất sớm một cách hòa bình, liên tục khi các đảo còn vô chủ.",
+        "Là cơ sở để Việt Nam yêu cầu phân chia lại toàn bộ ranh giới trên đất liền với các nước láng giềng.",
+        "Khẳng định Việt Nam là quốc gia duy nhất có quyền khai thác dầu khí trên toàn bộ Biển Đông.",
+        "Thay thế hoàn toàn vai trò của Công ước Liên Hợp Quốc về Luật Biển năm 1982 (UNCLOS)."
+      ],
+      "correctIndex": 0,
+      "explanation": "Trong luật pháp quốc tế, nguyên tắc **chiếm hữu thực sự** (xác lập sớm, thực thi liên tục, hòa bình ở cấp độ nhà nước) là chứng cứ có giá trị pháp lý cao nhất."
+    },
+    {
+      "id": "ls11-cd10-q4",
+      "question": "Quốc hội nước Cộng hòa xã hội chủ nghĩa Việt Nam đã thông qua Luật Biển Việt Nam vào năm nào?",
+      "options": [
+        "1994.",
+        "2002.",
+        "2012.",
+        "2018."
+      ],
+      "correctIndex": 2,
+      "explanation": "Việt Nam phê chuẩn UNCLOS (1994), ASEAN–Trung Quốc kí DOC (2002) và Quốc hội thông qua **Luật Biển Việt Nam năm 2012**."
+    },
+    {
+      "id": "ls11-cd10-q5",
+      "question": "Vì sao Biển Đông được coi là tuyến đường giao thông hàng hải huyết mạch có tầm quan trọng chiến lược hàng đầu thế giới?",
+      "options": [
+        "Vì là con đường biển ngắn nhất nối liền Thái Bình Dương với Ấn Độ Dương.",
+        "Vì Biển Đông là vùng biển kín hoàn toàn, không chịu ảnh hưởng của thiên tai hay bão tố.",
+        "Vì đây là nơi duy nhất trên thế giới có trữ lượng dầu khí và băng cháy.",
+        "Vì toàn bộ các nước công nghiệp G7 đều có đường bờ biển giáp trực tiếp với Biển Đông."
+      ],
+      "correctIndex": 0,
+      "explanation": "Biển Đông giữ vị trí địa chiến lược là **con đường biển ngắn nhất nối liền Thái Bình Dương với Ấn Độ Dương**, tuyến hàng hải quốc tế nhộn nhịp."
+    },
+    {
+      "id": "ls11-cd10-q6",
+      "question": "Chủ trương nhất quán của Đảng và Nhà nước Việt Nam trong việc giải quyết các tranh chấp ở Biển Đông hiện nay là gì?",
+      "options": [
+        "Sử dụng biện pháp quân sự để giải quyết dứt điểm mọi tranh chấp trên biển.",
+        "Giải quyết bằng biện pháp hòa bình, trên cơ sở luật pháp quốc tế (đặc biệt là UNCLOS 1982).",
+        "Nhượng bộ một phần chủ quyền tại Trường Sa để đổi lấy lợi ích thương mại song phương.",
+        "Từ chối tham gia các diễn đàn đa phương như ASEAN để giải quyết tranh chấp."
+      ],
+      "correctIndex": 1,
+      "explanation": "Chủ trương nhất quán của Việt Nam là giải quyết bằng **biện pháp hòa bình**, trên cơ sở **luật pháp quốc tế (UNCLOS 1982)**."
+    },
+    {
+      "id": "ls11-cd10-q7",
+      "question": "Ý nghĩa quan trọng nhất của việc Nhà nước Việt Nam thành lập huyện đảo Hoàng Sa và huyện đảo Trường Sa (năm 1982) là gì?",
+      "options": [
+        "Khẳng định sự tiếp nối liên tục về quản lý hành chính nhà nước đối với hai quần đảo phù hợp với luật pháp quốc tế.",
+        "Chấm dứt hoàn toàn mọi hành vi xâm phạm vùng đặc quyền kinh tế của các nước khác trên Biển Đông.",
+        "Biến hai quần đảo thành hai trung tâm công nghiệp đóng tàu lớn nhất khu vực Đông Nam Á.",
+        "Chính thức đưa toàn bộ lực lượng hải quân quốc tế vào tuần tra thường trực tại hai quần đảo."
+      ],
+      "correctIndex": 0,
+      "explanation": "Việc thành lập hai huyện đảo (1982) khẳng định sự **quản lý hành chính nhà nước liên tục**, củng cố giá trị pháp lý về chủ quyền phù hợp với luật pháp quốc tế."
+    }
+  ]
+}

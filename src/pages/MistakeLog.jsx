@@ -1,343 +1,284 @@
-import { useMemo, useState } from 'react';
+import { useState, useMemo } from 'react';
 import {
-  AlertOctagon,
   BookMarked,
-  Calendar,
-  Filter,
-  PlusCircle,
+  Plus,
   Trash2,
+  CalendarCheck,
+  CheckCircle2,
+  Filter,
 } from 'lucide-react';
+import { SUBJECTS, SUBJECT_MAP } from '../data/subjects';
+import { getLocalDateString } from '../hooks/useProgress';
 
-const ERROR_TYPES = [
-  'TLE - Quá thời gian',
-  'MLE - Tràn bộ nhớ',
-  'WA - Sai thuật toán',
-  'Tràn số (int/long long)',
-  'Sai biên mảng / File I/O',
+const REASON_TAGS = [
+  'Hổng gốc',
+  'Sai tính toán/Casio',
+  'Sai cú pháp điền số',
+  'Sập bẫy Đúng/Sai',
 ];
 
-const ERROR_BADGE_STYLES = {
-  'TLE - Quá thời gian': 'bg-orange-50 text-orange-700 border-orange-200',
-  'MLE - Tràn bộ nhớ': 'bg-purple-50 text-purple-700 border-purple-200',
-  'WA - Sai thuật toán': 'bg-rose-50 text-rose-700 border-rose-200',
-  'Tràn số (int/long long)': 'bg-amber-50 text-amber-800 border-amber-200',
-  'Sai biên mảng / File I/O': 'bg-sky-50 text-sky-700 border-sky-200',
+const REASON_STYLES = {
+  'Hổng gốc': 'bg-rose-500/15 text-rose-500 dark:text-rose-300 border-rose-500/30',
+  'Sai tính toán/Casio': 'bg-amber-500/15 text-amber-600 dark:text-amber-300 border-amber-500/30',
+  'Sai cú pháp điền số': 'bg-cyan-500/15 text-cyan-600 dark:text-cyan-300 border-cyan-500/30',
+  'Sập bẫy Đúng/Sai': 'bg-violet-500/15 text-violet-600 dark:text-violet-300 border-violet-500/30',
 };
 
-function getItemProblem(item) {
-  return item.problemName || item.title || item.problem || 'Bài tập chưa đặt tên';
-}
-
-function getItemErrorType(item) {
-  return item.errorType || item.type || item.category || ERROR_TYPES[2];
-}
-
-function getItemTakeaway(item) {
-  return item.takeaway || item.lessonLearned || item.lesson || item.note || '';
-}
-
-function formatDate(dateStr) {
-  if (!dateStr) return null;
-  try {
-    const d = new Date(dateStr);
-    if (Number.isNaN(d.getTime())) return null;
-    return d.toLocaleDateString('vi-VN', {
-      day: '2-digit',
-      month: '2-digit',
-      year: 'numeric',
-    });
-  } catch {
-    return null;
-  }
-}
-
-export default function MistakeLog({ mistakes = [], onAddMistake, onDeleteMistake }) {
+export default function MistakeLog({
+  mistakes = [],
+  onAddMistake,
+  onMarkReviewed,
+  onDeleteMistake,
+}) {
+  const [subject, setSubject] = useState('toan');
   const [problemName, setProblemName] = useState('');
-  const [errorType, setErrorType] = useState(ERROR_TYPES[0]);
-  const [takeaway, setTakeaway] = useState('');
-  const [selectedFilter, setSelectedFilter] = useState('ALL');
+  const [reason, setReason] = useState(REASON_TAGS[0]);
+  const [keyTakeaway, setKeyTakeaway] = useState('');
+  const [dueOnly, setDueOnly] = useState(false);
+  const [filterReason, setFilterReason] = useState('ALL');
 
-  const safeMistakes = useMemo(
-    () => (Array.isArray(mistakes) ? mistakes : []),
-    [mistakes]
+  const today = getLocalDateString();
+
+  const dueCount = useMemo(
+    () => mistakes.filter((m) => (m.nextReviewDate || today) <= today).length,
+    [mistakes, today]
   );
 
-  const countsByType = useMemo(() => {
-    const counts = {};
-    ERROR_TYPES.forEach((t) => {
-      counts[t] = 0;
+  const visibleMistakes = useMemo(() => {
+    return mistakes.filter((m) => {
+      if (dueOnly && (m.nextReviewDate || today) > today) return false;
+      if (filterReason !== 'ALL' && m.reason !== filterReason) return false;
+      return true;
     });
-    safeMistakes.forEach((item) => {
-      const t = getItemErrorType(item);
-      counts[t] = (counts[t] || 0) + 1;
-    });
-    return counts;
-  }, [safeMistakes]);
-
-  const filteredMistakes = useMemo(() => {
-    if (selectedFilter === 'ALL') return safeMistakes;
-    return safeMistakes.filter((item) => getItemErrorType(item) === selectedFilter);
-  }, [safeMistakes, selectedFilter]);
+  }, [mistakes, dueOnly, filterReason, today]);
 
   const handleSubmit = (e) => {
     e.preventDefault();
-    if (!problemName.trim() || !takeaway.trim()) return;
-
-    if (onAddMistake) {
-      onAddMistake({
-        id: `${Date.now()}-${Math.random().toString(36).slice(2, 7)}`,
-        problemName: problemName.trim(),
-        errorType,
-        takeaway: takeaway.trim(),
-        createdAt: new Date().toISOString(),
-      });
-    }
-
+    if (!problemName.trim()) return;
+    onAddMistake?.({
+      subject,
+      problemName,
+      reason,
+      keyTakeaway,
+    });
     setProblemName('');
-    setTakeaway('');
+    setKeyTakeaway('');
   };
 
   return (
-    <div className="mx-auto max-w-4xl space-y-6 px-4 py-6 pb-16">
+    <div className="space-y-6">
       {/* Header */}
-      <header className="rounded-[16px] border-[1.5px] border-slate-200 bg-white p-5 shadow-xs sm:p-6">
-        <div className="flex flex-wrap items-center justify-between gap-4">
-          <div className="flex items-center gap-3">
-            <div className="flex h-11 w-11 items-center justify-center rounded-2xl border border-rose-200 bg-rose-50 text-rose-600">
-              <AlertOctagon className="h-6 w-6" />
-            </div>
-            <div>
-              <h1 className="text-2xl font-extrabold tracking-tight text-slate-900">
-                Sổ tay lỗi sai
-              </h1>
-              <p className="text-sm text-slate-500">
-                Ghi chép lại các bẫy Themis, lỗi TLE/MLE/WA để tránh mắc lại trong phòng thi.
-              </p>
-            </div>
+      <div className="bento-card p-6 flex flex-col md:flex-row md:items-center justify-between gap-4">
+        <div className="space-y-1.5">
+          <div className="inline-flex items-center gap-2 text-xs font-mono font-bold uppercase tracking-wider text-rose-500 dark:text-rose-300">
+            <BookMarked className="w-4 h-4" /> Error Log & Spaced Repetition 7 ngày
           </div>
-
-          <div className="rounded-xl border-[1.5px] border-slate-200 bg-slate-50 px-4 py-2 text-right">
-            <p className="text-[11px] font-bold tracking-wider text-slate-500 uppercase">
-              Tổng số lỗi đã lưu
-            </p>
-            <p className="font-mono text-xl font-extrabold text-slate-900">{safeMistakes.length}</p>
-          </div>
-        </div>
-      </header>
-
-      {/* Form thêm lỗi mới */}
-      <section className="rounded-[16px] border-[1.5px] border-slate-200 bg-white p-5 shadow-xs sm:p-6">
-        <div className="mb-4 flex items-center gap-2">
-          <PlusCircle className="h-5 w-5 text-blue-600" />
-          <h2 className="text-base font-bold text-slate-900">Thêm lỗi sai mới</h2>
+          <h1 className="text-2xl font-extrabold text-slate-900 dark:text-white">
+            Sổ Tay Lỗi Sai
+          </h1>
+          <p className="text-sm text-slate-600 dark:text-slate-400">
+            Ghi lại câu sai kèm nhãn nguyên nhân và chìa khóa tư duy 2 dòng để không lặp lại lỗi trong phòng thi.
+          </p>
         </div>
 
-        <form onSubmit={handleSubmit} className="space-y-4">
-          <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
-            <div>
-              <label
-                htmlFor="mistake-problem-name"
-                className="mb-1.5 block text-xs font-bold tracking-wide text-slate-700 uppercase"
-              >
-                Tên bài
-              </label>
-              <input
-                id="mistake-problem-name"
-                type="text"
-                required
-                value={problemName}
-                onChange={(e) => setProblemName(e.target.value)}
-                placeholder="VD: VNOJ - QMAX, Đề HSG Tỉnh 2024 Bài 2..."
-                className="w-full rounded-xl border-[1.5px] border-slate-200 bg-slate-50/50 px-3.5 py-2.5 text-sm text-slate-900 placeholder:text-slate-400 focus:border-blue-500 focus:bg-white focus:outline-none"
-              />
-            </div>
+        <button
+          type="button"
+          onClick={() => setDueOnly((d) => !d)}
+          className={`inline-flex items-center gap-2 px-4 py-2.5 rounded-xl text-xs font-bold border transition cursor-pointer shrink-0 ${
+            dueOnly
+              ? 'tsa-gradient text-white border-transparent shadow-lg shadow-rose-500/20'
+              : 'border-rose-500/40 bg-rose-500/10 text-rose-600 dark:text-rose-300'
+          }`}
+        >
+          <CalendarCheck className="w-4 h-4" />
+          Ôn lại câu đến hạn 7 ngày ({dueCount})
+        </button>
+      </div>
 
-            <div>
-              <label
-                htmlFor="mistake-error-type"
-                className="mb-1.5 block text-xs font-bold tracking-wide text-slate-700 uppercase"
-              >
-                Loại lỗi
-              </label>
-              <select
-                id="mistake-error-type"
-                value={errorType}
-                onChange={(e) => setErrorType(e.target.value)}
-                className="w-full rounded-xl border-[1.5px] border-slate-200 bg-slate-50/50 px-3.5 py-2.5 text-sm font-medium text-slate-900 focus:border-blue-500 focus:bg-white focus:outline-none"
-              >
-                {ERROR_TYPES.map((type) => (
-                  <option key={type} value={type}>
-                    {type}
-                  </option>
-                ))}
-              </select>
-            </div>
+      {/* Form thêm lỗi sai */}
+      <form onSubmit={handleSubmit} className="bento-card p-6 space-y-4">
+        <div className="text-sm font-bold text-slate-900 dark:text-white flex items-center gap-2">
+          <Plus className="w-4 h-4 text-violet-400" /> Ghi nhận lỗi sai mới
+        </div>
+
+        <div className="grid sm:grid-cols-3 gap-3">
+          <div>
+            <label className="block text-xs text-slate-500 dark:text-slate-400 mb-1">
+              Môn học
+            </label>
+            <select
+              value={subject}
+              onChange={(e) => setSubject(e.target.value)}
+              className="w-full rounded-xl border border-slate-200 dark:border-white/15 bg-white dark:bg-slate-950/80 px-3 py-2 text-sm text-slate-900 dark:text-white"
+            >
+              {SUBJECTS.map((s) => (
+                <option key={s.id} value={s.id}>
+                  {s.name}
+                </option>
+              ))}
+            </select>
           </div>
 
           <div>
-            <label
-              htmlFor="mistake-takeaway"
-              className="mb-1.5 block text-xs font-bold tracking-wide text-slate-700 uppercase"
-            >
-              Bài học rút ra
+            <label className="block text-xs text-slate-500 dark:text-slate-400 mb-1">
+              Nhãn nguyên nhân
             </label>
-            <textarea
-              id="mistake-takeaway"
-              rows={3}
-              required
-              value={takeaway}
-              onChange={(e) => setTakeaway(e.target.value)}
-              placeholder="Tại sao bị lỗi? Lần sau cần kiểm tra điều gì trước khi nộp bài?"
-              className="w-full rounded-xl border-[1.5px] border-slate-200 bg-slate-50/50 p-3.5 text-sm leading-relaxed text-slate-900 placeholder:text-slate-400 focus:border-blue-500 focus:bg-white focus:outline-none"
+            <select
+              value={reason}
+              onChange={(e) => setReason(e.target.value)}
+              className="w-full rounded-xl border border-slate-200 dark:border-white/15 bg-white dark:bg-slate-950/80 px-3 py-2 text-sm text-slate-900 dark:text-white"
+            >
+              {REASON_TAGS.map((tag) => (
+                <option key={tag} value={tag}>
+                  {tag}
+                </option>
+              ))}
+            </select>
+          </div>
+
+          <div>
+            <label className="block text-xs text-slate-500 dark:text-slate-400 mb-1">
+              Tên câu hỏi / Dạng bài
+            </label>
+            <input
+              type="text"
+              value={problemName}
+              onChange={(e) => setProblemName(e.target.value)}
+              placeholder="Vd: Câu 34 HSA — Tích phân hàm ẩn..."
+              className="w-full rounded-xl border border-slate-200 dark:border-white/15 bg-white dark:bg-slate-950/80 px-3 py-2 text-sm text-slate-900 dark:text-white focus:outline-none focus:border-violet-500"
             />
-          </div>
-
-          <div className="flex justify-end">
-            <button
-              type="submit"
-              className="inline-flex items-center gap-2 rounded-xl border-[1.5px] border-slate-900 bg-slate-900 px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-slate-800 active:scale-[0.99]"
-            >
-              <PlusCircle className="h-4 w-4" />
-              <span>Lưu vào Sổ tay</span>
-            </button>
-          </div>
-        </form>
-      </section>
-
-      {/* Bộ lọc theo Loại lỗi */}
-      <section className="space-y-4">
-        <div className="rounded-[16px] border-[1.5px] border-slate-200 bg-white p-4 shadow-xs">
-          <div className="mb-2.5 flex items-center gap-2 text-xs font-bold tracking-wide text-slate-500 uppercase">
-            <Filter className="h-3.5 w-3.5" />
-            <span>Lọc theo loại lỗi</span>
-          </div>
-
-          <div className="flex flex-wrap gap-2">
-            <button
-              type="button"
-              onClick={() => setSelectedFilter('ALL')}
-              className={`inline-flex items-center gap-1.5 rounded-xl border-[1.5px] px-3 py-1.5 text-xs font-semibold transition ${
-                selectedFilter === 'ALL'
-                  ? 'border-slate-900 bg-slate-900 text-white'
-                  : 'border-slate-200 bg-white text-slate-600 hover:border-slate-300 hover:bg-slate-50'
-              }`}
-            >
-              <span>Tất cả</span>
-              <span
-                className={`rounded-md px-1.5 py-0.5 font-mono text-[11px] ${
-                  selectedFilter === 'ALL'
-                    ? 'bg-white/20 text-white'
-                    : 'bg-slate-100 text-slate-600'
-                }`}
-              >
-                {safeMistakes.length}
-              </span>
-            </button>
-
-            {ERROR_TYPES.map((type) => {
-              const isSelected = selectedFilter === type;
-              const count = countsByType[type] || 0;
-              return (
-                <button
-                  key={type}
-                  type="button"
-                  onClick={() => setSelectedFilter(type)}
-                  className={`inline-flex items-center gap-1.5 rounded-xl border-[1.5px] px-3 py-1.5 text-xs font-semibold transition ${
-                    isSelected
-                      ? 'border-blue-600 bg-blue-600 text-white'
-                      : 'border-slate-200 bg-white text-slate-600 hover:border-slate-300 hover:bg-slate-50'
-                  }`}
-                >
-                  <span>{type}</span>
-                  <span
-                    className={`rounded-md px-1.5 py-0.5 font-mono text-[11px] ${
-                      isSelected ? 'bg-white/20 text-white' : 'bg-slate-100 text-slate-600'
-                    }`}
-                  >
-                    {count}
-                  </span>
-                </button>
-              );
-            })}
           </div>
         </div>
 
-        {/* Danh sách thẻ lỗi */}
-        {filteredMistakes.length === 0 ? (
-          <div className="rounded-[16px] border-[1.5px] border-dashed border-slate-300 bg-white/80 p-10 text-center">
-            <div className="mx-auto mb-3 flex h-12 w-12 items-center justify-center rounded-2xl bg-slate-100 text-slate-400">
-              <BookMarked className="h-6 w-6" />
-            </div>
-            <p className="text-sm font-semibold text-slate-700">
-              {safeMistakes.length === 0
-                ? 'Chưa có lỗi sai nào được ghi lại.'
-                : 'Không có lỗi sai nào thuộc bộ lọc này.'}
-            </p>
-            <p className="mt-1 text-xs text-slate-500">
-              {safeMistakes.length === 0
-                ? 'Hãy thêm lỗi đầu tiên ở biểu mẫu phía trên để bắt đầu xây dựng sổ tay cá nhân.'
-                : 'Thử chọn "Tất cả" để xem toàn bộ danh sách lỗi đã lưu.'}
-            </p>
-          </div>
-        ) : (
-          <div className="space-y-3">
-            {filteredMistakes.map((item, idx) => {
-              const type = getItemErrorType(item);
-              const badgeStyle =
-                ERROR_BADGE_STYLES[type] || 'bg-slate-100 text-slate-700 border-slate-200';
-              const formattedDate = formatDate(item.createdAt);
+        <div>
+          <label className="block text-xs text-slate-500 dark:text-slate-400 mb-1">
+            Chìa khóa tư duy 2 dòng
+          </label>
+          <textarea
+            rows={2}
+            value={keyTakeaway}
+            onChange={(e) => setKeyTakeaway(e.target.value)}
+            placeholder="Dòng 1: Bản chất sai ở đâu? — Dòng 2: Lần sau gặp dạng này làm bước nào trước?"
+            className="w-full rounded-xl border border-slate-200 dark:border-white/15 bg-white dark:bg-slate-950/80 p-3 text-sm text-slate-900 dark:text-white focus:outline-none focus:border-violet-500"
+          />
+        </div>
 
-              return (
-                <article
-                  key={item.id ?? idx}
-                  className="rounded-[16px] border-[1.5px] border-slate-200 bg-white p-5 shadow-xs transition hover:border-slate-300"
-                >
-                  <div className="flex items-start justify-between gap-4">
-                    <div className="min-w-0 flex-1">
-                      <div className="flex flex-wrap items-center gap-2">
-                        <span
-                          className={`inline-flex items-center rounded-lg border px-2.5 py-0.5 text-xs font-bold ${badgeStyle}`}
-                        >
-                          {type}
-                        </span>
-                        {item.lessonId && (
-                          <span className="rounded-lg border border-slate-200 bg-slate-50 px-2 py-0.5 font-mono text-[11px] font-semibold text-slate-600">
-                            Bài {item.lessonId}
-                          </span>
-                        )}
-                        {formattedDate && (
-                          <span className="inline-flex items-center gap-1 text-xs text-slate-400">
-                            <Calendar className="h-3.5 w-3.5" />
-                            <span>{formattedDate}</span>
-                          </span>
-                        )}
-                      </div>
+        <div className="flex justify-end">
+          <button
+            type="submit"
+            className="inline-flex items-center gap-2 px-5 py-2 rounded-xl prism-gradient text-white text-xs font-bold cursor-pointer"
+          >
+            <Plus className="w-4 h-4" /> Lưu vào Sổ tay
+          </button>
+        </div>
+      </form>
 
-                      <h3 className="mt-2 text-base font-bold text-slate-900">
-                        {getItemProblem(item)}
-                      </h3>
+      {/* Bộ lọc nhãn */}
+      <div className="flex flex-wrap items-center gap-2">
+        <span className="inline-flex items-center gap-1 text-xs font-bold text-slate-500 dark:text-slate-400 mr-1">
+          <Filter className="w-3.5 h-3.5" /> Lọc nguyên nhân:
+        </span>
+        <button
+          type="button"
+          onClick={() => setFilterReason('ALL')}
+          className={`px-3 py-1 rounded-xl text-xs font-bold border cursor-pointer ${
+            filterReason === 'ALL'
+              ? 'prism-gradient text-white border-transparent'
+              : 'border-slate-200 dark:border-white/10 text-slate-600 dark:text-slate-300'
+          }`}
+        >
+          Tất cả ({mistakes.length})
+        </button>
+        {REASON_TAGS.map((tag) => (
+          <button
+            key={tag}
+            type="button"
+            onClick={() => setFilterReason(tag)}
+            className={`px-3 py-1 rounded-xl text-xs font-bold border cursor-pointer ${
+              filterReason === tag
+                ? 'prism-gradient text-white border-transparent'
+                : 'border-slate-200 dark:border-white/10 text-slate-600 dark:text-slate-300'
+            }`}
+          >
+            {tag}
+          </button>
+        ))}
+      </div>
 
-                      <p className="mt-2 whitespace-pre-line text-sm leading-relaxed text-slate-700">
-                        {getItemTakeaway(item)}
-                      </p>
-                    </div>
-
-                    <button
-                      type="button"
-                      onClick={() => onDeleteMistake && onDeleteMistake(item.id)}
-                      title="Xóa ghi chép này"
-                      aria-label={`Xóa lỗi ${getItemProblem(item)}`}
-                      className="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-xl border border-slate-200 bg-white text-slate-400 transition hover:border-rose-200 hover:bg-rose-50 hover:text-rose-600"
+      {/* Danh sách lỗi sai */}
+      {visibleMistakes.length === 0 ? (
+        <div className="bento-card p-8 text-center text-sm text-slate-500 dark:text-slate-400">
+          {dueOnly
+            ? 'Tuyệt vời! Không có câu nào đến hạn ôn hôm nay.'
+            : 'Chưa có lỗi sai nào được ghi lại. Bạn có thể thêm trực tiếp ở trên hoặc đẩy từ bài luyện tập.'}
+        </div>
+      ) : (
+        <div className="space-y-3">
+          {visibleMistakes.map((item) => {
+            const subj = SUBJECT_MAP[item.subject];
+            const isDue = (item.nextReviewDate || today) <= today;
+            return (
+              <div
+                key={item.id}
+                className="bento-card p-4 sm:p-5 flex flex-col sm:flex-row sm:items-start justify-between gap-4"
+              >
+                <div className="space-y-2">
+                  <div className="flex flex-wrap items-center gap-2">
+                    <span className="px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-slate-500/15 text-slate-600 dark:text-slate-300">
+                      {subj?.name || item.subject}
+                    </span>
+                    <span
+                      className={`px-2.5 py-0.5 rounded-full text-[11px] font-bold border ${
+                        REASON_STYLES[item.reason] || REASON_STYLES['Hổng gốc']
+                      }`}
                     >
-                      <Trash2 className="h-4 w-4" />
-                    </button>
+                      {item.reason}
+                    </span>
+                    <span className="font-mono text-[11px] text-slate-400">
+                      Ghi ngày: {item.date} • Ôn tiếp: {item.nextReviewDate}
+                    </span>
+                    {isDue && (
+                      <span className="px-2 py-0.5 rounded-full text-[10px] font-mono font-bold bg-rose-500/20 text-rose-400">
+                        Đến hạn ôn
+                      </span>
+                    )}
                   </div>
-                </article>
-              );
-            })}
-          </div>
-        )}
-      </section>
+
+                  <h3 className="text-sm sm:text-base font-bold text-slate-900 dark:text-white">
+                    {item.problemName}
+                  </h3>
+
+                  {item.keyTakeaway && (
+                    <div className="rounded-xl bg-violet-500/10 border border-violet-500/25 px-3.5 py-2 text-xs sm:text-sm text-slate-700 dark:text-slate-200 whitespace-pre-line">
+                      <span className="font-bold text-violet-500 dark:text-violet-300 mr-1.5">
+                        Chìa khóa 2 dòng:
+                      </span>
+                      {item.keyTakeaway}
+                    </div>
+                  )}
+                </div>
+
+                <div className="flex sm:flex-col items-center sm:items-end gap-2 shrink-0">
+                  <button
+                    type="button"
+                    onClick={() => onMarkReviewed?.(item.id)}
+                    className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-emerald-500/15 hover:bg-emerald-500/25 border border-emerald-500/30 text-emerald-600 dark:text-emerald-300 text-xs font-bold cursor-pointer"
+                  >
+                    <CheckCircle2 className="w-3.5 h-3.5" /> Đã ôn (+7 ngày)
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => onDeleteMistake?.(item.id)}
+                    className="inline-flex items-center gap-1 px-2.5 py-1 rounded-xl text-xs text-slate-400 hover:text-rose-400 cursor-pointer"
+                  >
+                    <Trash2 className="w-3.5 h-3.5" /> Xóa
+                  </button>
+                </div>
+              </div>
+            );
+          })}
+        </div>
+      )}
     </div>
   );
 }

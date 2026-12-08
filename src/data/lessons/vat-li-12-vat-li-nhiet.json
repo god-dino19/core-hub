@@ -1,0 +1,87 @@
+{
+  "id": "vat-li-12-vat-li-nhiet",
+  "title": "Vật lí nhiệt, Định luật I Nhiệt động lực học & Chuyển thể",
+  "subject": "vat_li",
+  "grade": "12",
+  "scope": "BOTH",
+  "examScope": "BOTH",
+  "visualModelId": "phys-gas-thermo-lab",
+  "estimatedMinutes": 20,
+  "tags": ["Vật lí 12", "Nhiệt học", "Nội năng", "Chuyển thể"],
+  "essence3Min": "Mọi vật chất đều cấu tạo từ vô số phân tử chuyển động nhiệt không ngừng: ở thể rắn chúng dao động quanh vị trí cố định; ở thể lỏng chúng trượt lên nhau; còn ở thể khí chúng bay hỗn loạn tự do. Tổng động năng chuyển động nhiệt và thế năng tương tác giữa các phân tử tạo nên **nội năng $U$**.\n\nKhi đun **nước đá đang tan ở $0^\\circ\\text{C}$** hay **nước đang sôi ở $100^\\circ\\text{C}$** (hoặc trong **nồi áp suất** giữ hơi nước tăng nhiệt độ sôi), dù bếp vẫn cấp nhiệt liên tục nhưng nhiệt kế vẫn đứng yên tại giai đoạn chuyển thể. Nguyên nhân là toàn bộ nhiệt lượng nhận vào lúc đó không làm phân tử chạy nhanh thêm (nhiệt độ giữ nguyên), mà dồn hết vào việc bẻ gãy liên kết giữa các phân tử (tăng thế năng tương tác).",
+  "coreFormulas": [
+    {
+      "label": "Thang nhiệt độ & Định luật I Nhiệt động lực học",
+      "latex": "T(\\text{K}) = t(^\\circ\\text{C}) + 273, \\quad \\Delta U = A + Q",
+      "note": "$Q > 0$: nhận nhiệt; $Q < 0$: tỏa nhiệt. $A > 0$: nhận công (bị nén); $A < 0$: sinh công (dãn nở). Chú ý $\\Delta T(\\text{K}) = \\Delta t(^\\circ\\text{C})$."
+    },
+    {
+      "label": "Nhiệt dung riêng (đổi nhiệt độ)",
+      "latex": "Q = m c \\Delta T = m c (T_2 - T_1)",
+      "note": "Nước: $c \\approx 4200\\text{ J/(kg}\\cdot\\text{K)}$. Cân bằng nhiệt: $Q_{\\text{thu}} = Q_{\\text{tỏa}}$."
+    },
+    {
+      "label": "Nhiệt nóng chảy riêng & Nhiệt hóa hơi riêng",
+      "latex": "Q_{nc} = \\lambda m, \\quad Q_{hh} = L m, \\quad L = \\frac{\\overline{\\mathcal{P}}(\\tau_Q - \\tau_P)}{m_P - m_Q}",
+      "note": "Nước đá ($0^\\circ\\text{C}$): $\\lambda \\approx 3{,}34\\cdot 10^5\\text{ J/kg}$; Nước ($100^\\circ\\text{C}$): $L \\approx 2{,}26\\cdot 10^6\\text{ J/kg}$."
+    }
+  ],
+  "hsaStream": {
+    "focus": "Trọng tâm HSA Q02: Tính $\\Delta U = A + Q$ (giấu dấu qua từ khóa dãn nở/bị nén), đun chuyển thể nhiều giai đoạn gắn với ấm điện $H\\mathcal{P}t$, và cân bằng nhiệt nước đá.",
+    "tips": [
+      "Khí dãn nở đẩy pít-tông $\\Rightarrow$ sinh công $\\Rightarrow A < 0$; khí bị nén $\\Rightarrow$ nhận công $\\Rightarrow A > 0$.",
+      "Khi thả nước đá vào nước nóng, luôn kiểm tra xem đá có tan hết hay không trước khi tính nhiệt độ cuối."
+    ],
+    "miniExample": "Ấm điện $1250\\text{ W}$ hiệu suất $80\\%$ ($\\mathcal{P}_{ci} = 1000\\text{ W}$) đun $1\\text{ kg}$ nước từ $20^\\circ\\text{C}$ và hóa hơi $100\\text{ g}$ cần $Q_{ci} = 336\\,000 + 226\\,000 = 562\\,000\\text{ J} \\Rightarrow t = 562\\text{ s}$."
+  },
+  "tsaStream": {
+    "focus": "Trọng tâm TSA: Bộ 3 thí nghiệm thực hành KNTT (Bài 4, 5, 6) dùng nhiệt lượng kế, oát kế và cân điện tử; đọc đồ thị $t(\\tau)$ và phân tích sai số hệ thống.",
+    "tips": [
+      "Trên đồ thị $t(\\tau)$: đoạn xiên ứng với $Q = mc\\Delta t$ có độ dốc $\\frac{\\mathcal{P}}{mc}$ nhỏ hơn khi $c$ lớn hơn; đoạn nằm ngang ứng với nóng chảy hoặc sôi.",
+      "Do luôn có nhiệt tỏa ra môi trường ($Q_{\\text{cấp}} = Q_{\\text{thực}} + Q_{\\text{hao phí}}$), giá trị $L_{\\text{đo}} = \\frac{\\overline{\\mathcal{P}}\\Delta\\tau}{\\Delta m}$ luôn **lớn hơn** giá trị thực tế."
+    ],
+    "miniExample": "Bỏng hơi nước $100^\\circ\\text{C}$ nguy hiểm hơn bỏng nước sôi $100^\\circ\\text{C}$ vì hơi ngưng tụ tỏa thêm nhiệt hóa hơi khổng lồ $L = 2{,}26\\cdot 10^6\\text{ J/kg}$."
+  },
+  "practice": [
+    {
+      "id": "vl12-c12-q1",
+      "question": "[M1] Khi đun nóng một ấm nước, nhiệt độ nước tăng từ $20^\\circ\\text{C}$ lên $50^\\circ\\text{C}$. Trong thang Kelvin, độ tăng nhiệt độ là:",
+      "options": ["$30\\text{ K}$", "$293\\text{ K}$", "$303\\text{ K}$", "$323\\text{ K}$"],
+      "correctIndex": 0,
+      "explanation": "$\\Delta T(\\text{K}) = \\Delta t(^\\circ\\text{C}) = 50 - 20 = 30\\text{ K}$."
+    },
+    {
+      "id": "vl12-c12-q2",
+      "question": "[M1] Truyền cho khối khí trong xi-lanh nhiệt lượng $500\\text{ J}$. Khối khí nở ra và thực hiện công $300\\text{ J}$ đẩy pít-tông. Độ biến thiên nội năng $\\Delta U$ là:",
+      "options": ["$-800\\text{ J}$", "$-200\\text{ J}$", "$200\\text{ J}$", "$800\\text{ J}$"],
+      "correctIndex": 2,
+      "explanation": "$Q = +500\\text{ J}$, $A = -300\\text{ J} \\Rightarrow \\Delta U = -300 + 500 = 200\\text{ J}$."
+    },
+    {
+      "id": "vl12-c12-q3",
+      "question": "[M2] Nhiệt lượng cần cung cấp để chuyển hoàn toàn $0{,}5\\text{ kg}$ nước đá ở $0^\\circ\\text{C}$ thành nước lỏng ở $20^\\circ\\text{C}$ ($\\lambda = 3{,}34\\cdot 10^5\\text{ J/kg}$, $c = 4200\\text{ J/(kg}\\cdot\\text{K)}$) là:",
+      "options": ["$42\\text{ kJ}$", "$167\\text{ kJ}$", "$209\\text{ kJ}$", "$418\\text{ kJ}$"],
+      "correctIndex": 2,
+      "explanation": "$Q = 0{,}5\\cdot 3{,}34\\cdot 10^5 + 0{,}5\\cdot 4200\\cdot 20 = 167 + 42 = 209\\text{ kJ}$."
+    },
+    {
+      "id": "vl12-c12-q4",
+      "question": "[M2 – Thực hành KNTT] Đo nhiệt hóa hơi riêng nước sôi ở $100^\\circ\\text{C}$ với $\\overline{\\mathcal{P}} = 16{,}0\\text{ W}$. Tại $\\tau_P = 120\\text{ s}$ cân chỉ $120{,}0\\text{ g}$; tại $\\tau_Q = 720\\text{ s}$ cân chỉ $116{,}0\\text{ g}$. Phát biểu nào **SAI**?",
+      "options": [
+        "Trong suốt giai đoạn sôi, nhiệt lượng cung cấp dùng để phá vỡ liên kết phân tử còn nhiệt độ không đổi.",
+        "Khối lượng nước đã hóa hơi trong khoảng thời gian theo dõi là $4{,}0\\text{ g}$.",
+        "Nhiệt lượng dòng điện cung cấp trong khoảng thời gian đó là $9600\\text{ J}$.",
+        "Khi bỏ qua hao phí ra môi trường, giá trị $L$ đo được theo công thức lí tưởng sẽ nhỏ hơn giá trị thực tế."
+      ],
+      "correctIndex": 3,
+      "explanation": "Do có hao phí ra môi trường, $L_{\\text{đo}} = \\frac{9600}{0{,}004} = 2{,}40\\cdot 10^6\\text{ J/kg} > L_{\\text{thực}} \\approx 2{,}26\\cdot 10^6\\text{ J/kg}$ (lớn hơn thực tế)."
+    },
+    {
+      "id": "vl12-c12-q5",
+      "question": "[M3] Ấm điện công suất $1250\\text{ W}$, hiệu suất $80\\%$ đun $1{,}0\\text{ kg}$ nước từ $20^\\circ\\text{C}$ đến sôi ở $100^\\circ\\text{C}$ rồi hóa hơi $100\\text{ g}$ nước ($c = 4200, L = 2{,}26\\cdot 10^6$). Tổng thời gian đun là:",
+      "options": ["$336\\text{ s}$", "$450\\text{ s}$", "$562\\text{ s}$", "$702\\text{ s}$"],
+      "correctIndex": 2,
+      "explanation": "$Q_{ci} = 1\\cdot 4200\\cdot 80 + 2{,}26\\cdot 10^6\\cdot 0{,}1 = 562\\,000\\text{ J}$; $\\mathcal{P}_{ci} = 1000\\text{ W} \\Rightarrow t = 562\\text{ s}$."
+    }
+  ]
+}

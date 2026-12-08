@@ -1,0 +1,49 @@
+{
+  "id": "toan-casio-02-ky-thuat-table",
+  "title": "Casio 02: Kỹ thuật TABLE — Quét bảng giá trị 30 giây",
+  "subject": "toan",
+  "grade": "12",
+  "scope": "BOTH",
+  "examScope": "BOTH",
+  "visualModelId": "casio-master-academy",
+  "estimatedMinutes": 15,
+  "tags": ["Casio", "TABLE", "GTLN-GTNN", "Tiệm cận", "Số nghiệm"],
+  "essence3Min": "`TABLE` (`MENU 8` trên 580; `HOME → Table` trên 880) là vũ khí số 1 cho cả HSA và TSA:\n\n- **Tắt hàm $g(x)$ trên 580VN X:** Vào `[SHIFT] [MENU] → Table → f(x)` để mở khóa tối đa **45 dòng** thay vì 30 dòng.\n- **Công thức vàng chia Step:** Đặt $\\text{Step} = \\frac{\\text{End} - \\text{Start}}{44}$ để quét kín đoạn $[\\text{Start}; \\text{End}]$ không bị tràn bộ nhớ `Insufficient Memory`.\n- **Ứng dụng 5 trong 1:** Tìm GTLN–GTNN trên đoạn, nhận diện khoảng đồng biến/nghịch biến, đếm số nghiệm qua số lần đổi dấu, dò tiệm cận ngang ($x = \\pm 10^9$) và tiệm cận đứng ($x_0 \\pm 10^{-4}$), chọn hàm số từ đồ thị đề bài.",
+  "coreFormulas": [
+    {
+      "label": "Bước nhảy tối ưu 45 dòng trên fx-580VN X",
+      "latex": "\\text{Step} = \\frac{\\text{End} - \\text{Start}}{44}",
+      "note": "Ví dụ trên $[-2; 4]$: $\\text{Step} = (4 - (-2)) / 44 = 6/44$. Nếu cực trị nguyên, có thể dùng $\\text{Step} = 0{,}5$."
+    }
+  ],
+  "hsaStream": {
+    "focus": "Trọng tâm HSA: Tìm GTLN/GTNN hàm lạ và đếm số nghiệm phương trình $f(x) = m$ trong 30 giây.",
+    "tips": [
+      "Khi quét thấy giá trị nhỏ nhất/lớn nhất quanh một điểm $x_0$, thu hẹp $[x_0 - \\text{Step}; x_0 + \\text{Step}]$ và chia tiếp cho 44 để lấy 4–5 chữ số thập phân chính xác."
+    ],
+    "miniExample": "Quét $f(x) = x^3 - 3x^2 - 9x + 5$ trên $[-2; 4]$ thấy cực đại tại $x = -1$ cho $\\max = 10$."
+  },
+  "tsaStream": {
+    "focus": "Trọng tâm TSA: Soi đồ thị đối chiếu điểm đi qua, tiệm cận và bảng biến thiên cho câu Đúng/Sai nhiều ý.",
+    "tips": [
+      "Với câu nhận diện đồ thị, thay $x = 0, x = 1, x = -1$ vào `TABLE` đối chiếu 3 điểm đặc biệt trên hình là loại được ngay 3 đáp án sai."
+    ],
+    "miniExample": "Kiểm tra tiệm cận ngang: nhập `CALC` tại $x = 10^9$ và $x = -10^9$."
+  },
+  "practice": [
+    {
+      "id": "casio2-q1",
+      "question": "Khi dùng `TABLE` trên Casio fx-580VN X (chế độ 1 hàm $f(x)$ tối đa 45 dòng) để quét đoạn $[a; b]$, công thức chia `Step` tối ưu nhất là:",
+      "options": ["$(b - a) / 29$", "$(b - a) / 44$", "$(b - a) / 45$", "$(b - a) / 100$"],
+      "correctIndex": 1,
+      "explanation": "45 dòng tương ứng 44 khoảng chia đều nên $\\text{Step} = (b - a)/44$."
+    },
+    {
+      "id": "casio2-q2",
+      "question": "Dùng `TABLE` quét hàm $f(x) = x^3 - 3x^2 - 9x + 5$ trên $[-2; 4]$. Giá trị lớn nhất của $f(x)$ trên đoạn này bằng:",
+      "options": ["$3$", "$5$", "$10$", "$15$"],
+      "correctIndex": 2,
+      "explanation": "Tại $x = -1$, $f(-1) = -1 - 3 + 9 + 5 = 10$."
+    }
+  ]
+}

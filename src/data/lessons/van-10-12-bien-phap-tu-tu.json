@@ -1,0 +1,102 @@
+{
+  "id": "van-10-12-bien-phap-tu-tu",
+  "title": "Biện pháp tu từ Từ vựng & Cú pháp (Chuẩn GDPT 2018)",
+  "subject": "ngu_van",
+  "grade": "10",
+  "scope": "BOTH",
+  "examScope": "BOTH",
+  "estimatedMinutes": 20,
+  "tags": [
+    "Ngữ văn 10-12",
+    "Biện pháp tu từ",
+    "GDPT 2018",
+    "Ẩn dụ - Hoán dụ"
+  ],
+  "essence3Min": "Biện pháp tu từ là cách người viết cố tình \"nói khác đi một chút\" để câu văn có hình ảnh hơn, nhạc điệu hơn hoặc chạm vào cảm xúc mạnh hơn. Chia toàn bộ thành **2 nhóm lớn**:\n\n- **Nhóm 1 (Tu từ từ vựng — Chơi với NGHĨA):** So sánh (*như, tựa, là*), Ẩn dụ (gọi A bằng B do *giống nhau*), Hoán dụ (gọi A bằng B do *đi liền với nhau trong thực tế*), Nhân hóa, Nói quá, Nói giảm nói tránh, **Nói mỉa** và **Nghịch ngữ**.\n- **Nhóm 2 (Tu từ cú pháp — Chơi với CẤU TRÚC):** Đảo ngữ, Câu hỏi tu từ, Điệp từ/ngữ/cấu trúc, Đối (tương phản) và **Chêm xen**.\n\n### Bảng dấu hiệu nhận diện 13 Biện pháp tu từ (Bổ sung chuẩn GDPT 2018)\n| Nhóm | Biện pháp tu từ | Cơ chế nhận diện cốt lõi | Tác dụng chung cần nhớ |\n| --- | --- | --- | --- |\n| Từ vựng | **So sánh** | Có 2 vế đối chiếu qua từ nối (*như, tựa, bằng, chẳng bằng*) | Làm nổi bật đặc điểm sự vật, tăng sức gợi hình, gợi cảm |\n| Từ vựng | **Ẩn dụ** | Gọi tên A bằng B dựa trên **nét tương đồng** (ẩn từ so sánh) | Tạo chiều sâu hàm súc, gợi liên tưởng đa tầng |\n| Từ vựng | **Hoán dụ** | Gọi tên A bằng B dựa trên **quan hệ tương cận** (bộ phận–toàn thể, vật chứa–bị chứa, dấu hiệu) | Diễn đạt cô đọng, nổi bật dấu hiệu đặc trưng |\n| Từ vựng | **Nhân hóa** | Gán hành động, tính cách, cảm xúc con người cho vật/thiên nhiên | Khiến cảnh vật sinh động, gần gũi, có hồn |\n| Từ vựng | **Nói quá** | Phóng đại quy mô, tính chất, mức độ vượt xa thực tế | Gây ấn tượng mạnh, nhấn mạnh bản chất vấn đề |\n| Từ vựng | **Nói giảm nói tránh** | Diễn đạt tế nhị, gián tiếp cho điều đau buồn, nhạy cảm | Giảm cảm giác nặng nề, giữ phép lịch sự, trang trọng |\n| Từ vựng | **Nói mỉa** *(GDPT 2018)* | Dùng lời khen/tích cực bề mặt nhưng hàm ý chê bai, giễu cợt ngầm | Tạo sắc thái châm biếm sâu cay, phê phán thói hư tật xấu |\n| Từ vựng | **Nghịch ngữ** *(GDPT 2018)* | Kết hợp hai từ/khái niệm tưởng như mâu thuẫn, loại trừ nhau (vd: *hạnh phúc của một tang gia*) | Gây bất ngờ nhận thức, phơi bày bản chất trớ trêu của sự thật |\n| Cú pháp | **Đảo ngữ** | Đưa vị ngữ, bổ ngữ hoặc tính từ lên trước chủ ngữ | Nhấn mạnh hình ảnh, trạng thái đưa lên đầu câu |\n| Cú pháp | **Câu hỏi tu từ** | Câu có dấu hỏi nhưng dùng để khẳng định, phủ định hoặc bộc lộ cảm xúc | Tăng tính biểu cảm, khơi gợi suy ngẫm nơi người đọc |\n| Cú pháp | **Điệp (từ/ngữ/cấu trúc)** | Lặp lại có chủ ý một từ, cụm từ hoặc khuôn câu nhiều lần | Tạo nhịp điệu âm thanh, nhấn mạnh cảm xúc/tư tưởng |\n| Cú pháp | **Đối (tương phản)** | Tổ chức các từ, cụm từ hoặc vế câu trái nghĩa, cân đối nhau | Tạo sự hài hòa cân đối và nổi bật đối lập thẩm mỹ |\n| Cú pháp | **Chêm xen** *(GDPT 2018)* | Xen cụm từ/mệnh đề giữa câu (thường đặt trong dấu phẩy, ngoặc đơn, gạch ngang) | Bổ sung thông tin giải thích hoặc bộc lộ thái độ, tình cảm bất ngờ |",
+  "coreFormulas": [
+    {
+      "label": "Mẹo vàng 5 giây phân biệt Ẩn dụ vs. Hoán dụ",
+      "latex": "\\text{Chèn chữ \"NHƯ\" vào giữa A và B: Hợp lý} \\Rightarrow \\text{Ẩn dụ} \\;|\\; \\text{Vô lý nhưng đi liền thực tế} \\Rightarrow \\text{Hoán dụ}",
+      "note": "*\"Thuyền về có nhớ bến chăng\"*: người đi xa **như** con thuyền $\\to$ **Ẩn dụ**. *\"Sen tàn cúc lại nở hoa\"*: mùa hạ không giống **như** hoa sen, mà hoa sen gắn với mùa hạ $\\to$ **Hoán dụ**."
+    }
+  ],
+  "hsaStream": {
+    "focus": "Trọng tâm HSA: Hỏi nhận diện tên biện pháp tu từ và nêu chính xác tác dụng trong đoạn thơ/văn xuôi.",
+    "tips": [
+      "Thí sinh hay mất điểm vì chọn đáp án nêu đúng tên biện pháp nhưng **sai thái độ/tác dụng** (vd: tác dụng thực là phê phán sự vô cảm nhưng đáp án nhiễu ghi là ca ngợi hiện đại).",
+      "Chú ý các biện pháp mới của GDPT 2018 như **Chêm xen, Nói mỉa, Nghịch ngữ**."
+    ],
+    "miniExample": "Cụm từ *\"xác ướp hóa\" di sản* đặt trong ngoặc kép mang tính châm biếm, phê phán cách trùng tu giả tạo làm mất sức sống tự nhiên."
+  },
+  "tsaStream": {
+    "focus": "Trọng tâm TSA: Giải mã **ý nghĩa biểu tượng và hiệu quả biểu đạt** của hình ảnh tu từ trong tản văn phê bình hoặc truyện ngắn.",
+    "tips": [
+      "TSA hiếm khi hỏi tên gọi thuần túy, mà hỏi *\"Tác dụng của phép so sánh/ẩn dụ đó trong Đoạn 1 là gì?\"*.",
+      "Luôn đặt hình ảnh vào mạch thái độ của cả đoạn văn."
+    ],
+    "miniExample": "Phép so sánh *\"ánh sáng chiều rơi xuống mềm như một dải lụa\"* gợi vẻ đẹp tĩnh lặng, chất thơ nuôi dưỡng tinh thần của không gian rỗng."
+  },
+  "practice": [
+    {
+      "id": "van-c2-q1",
+      "question": "[M1] Câu văn *\"ánh sáng chiều rơi xuống mềm như một dải lụa\"* sử dụng biện pháp tu từ nào?",
+      "options": [
+        "Hoán dụ",
+        "So sánh",
+        "Nói quá",
+        "Đảo ngữ"
+      ],
+      "correctIndex": 1,
+      "explanation": "Đáp án B (So sánh): Đối chiếu trực tiếp \"ánh sáng chiều rơi xuống mềm\" và \"một dải lụa\" qua từ so sánh \"như\"."
+    },
+    {
+      "id": "van-c2-q2",
+      "question": "[M1] Trong câu *\"Bảo vệ một không gian rỗng, bảo vệ một hàng cây hay một nếp nhà cổ chính là bảo vệ nguồn oxy tinh thần cho các thế hệ tương lai\"*, biện pháp tu từ cú pháp nổi bật nhất là:",
+      "options": [
+        "Câu hỏi tu từ",
+        "Đảo ngữ",
+        "Điệp ngữ (\"bảo vệ...\")",
+        "Nói giảm nói tránh"
+      ],
+      "correctIndex": 2,
+      "explanation": "Đáp án C: Cụm từ \"bảo vệ...\" được lặp lại 3 lần liên tiếp tạo nhịp điệu dứt khoát, nhấn mạnh trách nhiệm cấp thiết."
+    },
+    {
+      "id": "van-c2-q3",
+      "question": "[M2] Cụm từ *\"xác ướp hóa\" di sản* trong câu *\"Đó không phải là bảo tồn, đó là hành vi 'xác ướp hóa' di sản, biến di sản thành một mô hình sân khấu phục vụ cho khách du lịch\"* mang lại hiệu quả diễn đạt gì?",
+      "options": [
+        "Ca ngợi kỹ thuật bảo quản di tích lịch sử tiên tiến.",
+        "Phê phán gay gắt cách trùng tu làm mất đi sức sống tự nhiên và dấu ấn thời gian của di sản.",
+        "Miêu tả chính xác quy trình khảo cổ học cổ đại.",
+        "Giảm nhẹ mức độ nghiêm trọng của việc phá hủy công trình cũ."
+      ],
+      "correctIndex": 1,
+      "explanation": "Đáp án B: Đặt \"xác ướp hóa\" trong ngoặc kép là cách ví von châm biếm, phê phán lối trùng tu giả tạo biến di sản thành vật chết khô cứng."
+    },
+    {
+      "id": "van-c2-q4",
+      "question": "[M2] Câu văn *\"Đô thị sẽ đi về đâu nếu một ngày kia mọi mảnh ký ức đều bị san phẳng?\"* sử dụng biện pháp tu từ nào và nhằm mục đích gì?",
+      "options": [
+        "Câu hỏi tu từ — tìm kiếm thông tin địa lý về hướng mở rộng đô thị.",
+        "Câu hỏi tu từ — bộc lộ nỗi lo âu sâu sắc và khơi gợi ý thức bảo vệ ký ức đô thị.",
+        "Nói quá — phóng đại tốc độ xây dựng đường cao tốc.",
+        "Hoán dụ — dùng hình ảnh con đường để chỉ lịch sử kiến trúc."
+      ],
+      "correctIndex": 1,
+      "explanation": "Đáp án B: Câu hỏi không chờ câu trả lời thực tế mà nhấn mạnh nguy cơ đứt gãy văn hóa nếu đô thị bị san phẳng ký ức."
+    },
+    {
+      "id": "van-c2-q5",
+      "question": "[M3] Xét Câu (1): *\"Sen tàn cúc lại nở hoa / Sầu dài ngày ngắn đông đà sang xuân\"* và Câu (2): *\"Khi một nhà thơ viết về bóng chiếc lá rụng trên mái ngói rêu phong đã bị đập phá, anh ta đang đòi lại quyền được ký ức\"*. Nhận định nào đúng nhất về cơ chế chuyển nghĩa?",
+      "options": [
+        "Câu (1) dùng hoán dụ lấy dấu hiệu tự nhiên (*sen, cúc*) chỉ bước đi thời gian; Câu (2) nâng hình ảnh cụ thể (*bóng chiếc lá rụng*) thành biểu tượng cho ký ức và căn cước văn hóa.",
+        "Cả hai câu đều chỉ sử dụng biện pháp nói quá để nhấn mạnh nỗi buồn.",
+        "Câu (1) dùng so sánh ngầm giữa hoa sen và mùa đông; Câu (2) dùng đảo ngữ.",
+        "Câu (1) là ngôn ngữ khoa học; Câu (2) là ngôn ngữ hành chính."
+      ],
+      "correctIndex": 0,
+      "explanation": "Đáp án A: Ở Câu (1), *sen* gắn mùa hạ, *cúc* gắn mùa thu theo quan hệ tương cận (Hoán dụ). Ở Câu (2), hình ảnh chiếc lá rụng trên mái ngói mang ý nghĩa biểu tượng cho quyền được ký ức."
+    }
+  ],
+  "visualModelId": "lit-rhetoric-decoder"
+}

@@ -1,0 +1,84 @@
+{
+  "id": "toan-12-gtln-gtnn-va-tiem-can",
+  "title": "GTLN – GTNN, Đường tiệm cận và Tối ưu hóa",
+  "subject": "toan",
+  "grade": "12",
+  "scope": "BOTH",
+  "examScope": "BOTH",
+  "estimatedMinutes": 12,
+  "visualModelId": "math-graph-explorer",
+  "tags": [
+    "Toán 12",
+    "Giải tích",
+    "GTLN-GTNN",
+    "Tiệm cận",
+    "Tối ưu hóa",
+    "HSA",
+    "TSA"
+  ],
+  "essence3Min": "Tìm **Giá trị lớn nhất – nhỏ nhất (GTLN – GTNN)** trên một đoạn $[a; b]$ giống như tìm ngày nóng nhất và lạnh nhất trong một tuần: bạn phải kiểm tra cả ngày đầu tuần ($a$), ngày cuối tuần ($b$) lẫn các đỉnh/đáy giữa tuần (nơi $f'(x) = 0$ hoặc $f'(x)$ không xác định).\n\nCòn **đường tiệm cận** là những \"bức tường vô hình\" mà đồ thị áp sát dần nhưng không chạm tới (gồm tiệm cận đứng, tiệm cận ngang, và đặc sản trở lại của GDPT 2018 là **tiệm cận xiên** $y = ax + b$ của hàm phân thức bậc 2 trên bậc 1). Cuối cùng, bài toán **tối ưu thực tế** chuyển tình huống đời sống (kéo cáp qua sông, thiết kế bể chứa, tối đa hóa lợi nhuận) thành hàm 1 biến $Q(x)$ trên một miền xác định rồi tìm điểm làm $Q'(x) = 0$.",
+  "coreFormulas": [
+    {
+      "label": "Quy trình tìm GTLN – GTNN trên đoạn [a; b]",
+      "latex": "M = \\max_{[a;b]} f(x), \\quad m = \\min_{[a;b]} f(x) \\quad \\text{(so sánh } f(a), f(b) \\text{ và } f(x_i) \\text{ với } x_i \\in (a;b)\\text{)}",
+      "note": "Lỗi sai kinh điển: Quên tính hai đầu mút $f(a), f(b)$ hoặc lấy cả nghiệm $x_i$ nằm ngoài đoạn $[a; b]$."
+    },
+    {
+      "label": "Tiệm cận đứng (TCĐ) và Tiệm cận ngang (TCN)",
+      "latex": "\\lim_{x \\to x_0^\\pm} f(x) = \\pm\\infty \\Rightarrow \\text{TCĐ: } x = x_0; \\quad \\lim_{x \\to \\pm\\infty} f(x) = y_0 \\Rightarrow \\text{TCN: } y = y_0",
+      "note": "Với hàm phân thức $\\frac{P(x)}{Q(x)}$, nghiệm $x_0$ của mẫu chỉ tạo thành TCĐ khi không bị rút gọn hết bởi tử số."
+    },
+    {
+      "label": "Tiệm cận xiên (TCX) của hàm phân thức 2/1",
+      "latex": "y = \\frac{ax^2 + bx + c}{dx + e} = px + q + \\frac{r}{dx+e} \\Rightarrow \\text{TCĐ: } x = -\\frac{e}{d}; \\; \\text{TCX: } y = px + q",
+      "note": "Công thức nhanh: $y = \\frac{a}{d}x + \\frac{bd - ae}{d^2}$ (với $r \\ne 0$). Lỗi sai kinh điển: Quên kiểm tra xem nghiệm mẫu $x = -\\frac{e}{d}$ có làm tử bằng $0$ hay không (nếu tử chia hết cho mẫu thì đồ thị là đường thẳng khuyết điểm, không có TCĐ và TCX)."
+    },
+    {
+      "label": "Mô hình hóa bài toán tối ưu thực tế",
+      "latex": "\\text{Đặt biến } x \\in [a; b] \\Rightarrow \\text{Lập hàm } Q(x) \\Rightarrow \\text{Giải } Q'(x) = 0 \\text{ để tìm cực trị}",
+      "note": "Lỗi sai kinh điển: Đề bài hỏi giá trị tối ưu $Q(x_0)$ (chi phí, diện tích, lợi nhuận) nhưng thí sinh lại điền vị trí $x_0$."
+    }
+  ],
+  "hsaStream": {
+    "focus": "Trọng tâm HSA là bấm máy nhanh GTLN–GTNN trên $[a; b]$ và xác định số đường tiệm cận của hàm phân thức / hàm chứa căn.",
+    "tips": [
+      "Tìm GTLN–GTNN trên $[a; b]$ bằng Table trên Casio: nhập $f(x)$, `Start = a`, `End = b`, `Step = (b - a)/29` để khoanh vùng nhanh kết quả.",
+      "Kiểm tra tiệm cận bằng CALC: nhập $x = \\pm 10^6$ để đọc TCN (hoặc kiểm tra $f(x) - (ax+b) \\to 0$ cho TCX), và $x = x_0 \\pm 10^{-7}$ để kiểm tra TCĐ."
+    ],
+    "miniExample": "Tìm GTLN của $y = x^3 - 3x + 2$ trên $[0; 3]$: giải $y' = 3x^2 - 3 = 0 \\Rightarrow x = 1 \\in (0;3)$ (loại $x = -1$). So sánh $y(0)=2, y(1)=0, y(3)=20 \\Rightarrow M = 20$."
+  },
+  "tsaStream": {
+    "focus": "TSA cực kỳ ưa chuộng bài toán tối ưu hóa thực tế gắn với chi phí kéo cáp qua sông, thiết kế hộp tiết kiệm nguyên liệu, hoặc tối ưu thuế và lợi nhuận.",
+    "tips": [
+      "Vẽ hình phác thảo, đặt ẩn $x$ là độ dài đoạn biến thiên và xác định chặt chẽ điều kiện $x \\in [a; b]$.",
+      "Luôn kiểm tra lại câu hỏi cuối cùng của đề xem hỏi $x$ hay hỏi $Q(x)$ để tránh mất điểm oan."
+    ],
+    "miniExample": "Kéo cáp dưới nước chi phí $5$ tỉ/km và trên cạn $3$ tỉ/km: lập hàm $C(x) = 5\\sqrt{16 + x^2} + 3(8 - x)$ trên $[0; 8]$, giải $C'(x) = 0 \\Rightarrow x = 3 \\Rightarrow C_{\\min} = 40$ tỉ."
+  },
+  "practice": [
+    {
+      "id": "t12-cd17b-q1",
+      "question": "Gọi $M$ và $m$ lần lượt là giá trị lớn nhất và giá trị nhỏ nhất của hàm số $y = x^3 - 3x + 2$ trên đoạn $[0; 3]$. Giá trị của $M + m$ bằng:",
+      "options": [
+        "$20$",
+        "$22$",
+        "$18$",
+        "$24$"
+      ],
+      "correctIndex": 0,
+      "explanation": "Đáp án đúng là **A** ($20$). Giải $y' = 3x^2 - 3 = 0 \\Leftrightarrow x = 1 \\in (0; 3)$ hoặc $x = -1 \\notin [0; 3]$ (loại). Tính tại các điểm biên và điểm dừng: $y(0) = 2$, $y(1) = 0$, $y(3) = 20$. Suy ra $M = 20, m = 0 \\Rightarrow M + m = 20$. Bẫy hay gặp là lấy cả $x = -1$ ngoài đoạn (ra $y(-1) = 4$) hoặc quên kiểm tra đầu mút."
+    },
+    {
+      "id": "t12-cd17b-q2",
+      "question": "Một nhà máy điện đặt tại điểm $A$ trên bờ sông thẳng rộng $4$ km. Cần kéo dây cáp điện từ $A$ đến một trạm biến áp $B$ nằm trên bờ sông đối diện, cách hình chiếu vuông góc $H$ của $A$ trên bờ bên kia một khoảng $HB = 8$ km. Người ta chọn một điểm $M$ nằm trên đoạn $HB$ để kéo cáp thẳng dưới nước từ $A$ đến $M$ với chi phí $5$ tỉ đồng/km, rồi kéo cáp trên cạn từ $M$ đến $B$ với chi phí $3$ tỉ đồng/km. Tổng chi phí kéo dây cáp nhỏ nhất bằng bao nhiêu tỉ đồng?",
+      "options": [
+        "$40$ tỉ đồng",
+        "$44$ tỉ đồng",
+        "$36$ tỉ đồng",
+        "$42$ tỉ đồng"
+      ],
+      "correctIndex": 0,
+      "explanation": "Đáp án đúng là **A** ($40$ tỉ đồng). Đặt $HM = x$ (km) với $0 \\le x \\le 8$, khi đó $AM = \\sqrt{16 + x^2}$ và $MB = 8 - x$. Hàm chi phí là $C(x) = 5\\sqrt{16 + x^2} + 3(8 - x)$ trên $[0; 8]$. Tính $C'(x) = \\frac{5x}{\\sqrt{16 + x^2}} - 3 = 0 \\Leftrightarrow 5x = 3\\sqrt{16 + x^2} \\Leftrightarrow 16x^2 = 144 \\Leftrightarrow x = 3 \\in (0; 8)$. So sánh $C(0) = 44$, $C(3) = 5(5) + 3(5) = 40$, $C(8) = 5\\sqrt{80} \\approx 44{,}72$. Vậy chi phí nhỏ nhất là $40$ tỉ đồng."
+    }
+  ]
+}

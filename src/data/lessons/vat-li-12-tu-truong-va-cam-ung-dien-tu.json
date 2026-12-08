@@ -1,0 +1,87 @@
+{
+  "id": "vat-li-12-tu-truong-va-cam-ung-dien-tu",
+  "title": "Từ trường, Cảm ứng điện từ, Máy biến áp & Sóng điện từ",
+  "subject": "vat_li",
+  "grade": "12",
+  "scope": "BOTH",
+  "examScope": "BOTH",
+  "visualModelId": "phys-em-nuclear-lab",
+  "estimatedMinutes": 22,
+  "tags": ["Vật lí 12", "Từ trường", "Cảm ứng điện từ", "Bếp từ", "Đàn ghi-ta điện"],
+  "essence3Min": "Xung quanh nam châm và dây dẫn mang dòng điện luôn tồn tại **từ trường** $\\vec{B}$. Đặt dây dẫn mang dòng điện vào từ trường, dây chịu **lực từ** tuân theo quy tắc bàn tay trái (cơ chế động cơ điện).\n\nNền tảng phát điện toàn cầu là **cảm ứng điện từ**: hãy xem từ thông $\\Phi$ như lượng đường sức từ xuyên qua khung cửa sổ. Hễ $\\Phi$ thay đổi theo thời gian, trong khung lập tức xuất hiện suất điện động cảm ứng $e_c$ với chiều dòng điện tuân theo **Định luật Lenz** (chống lại sự thay đổi: tăng thì chống giảm, giảm thì bù thêm). Đây chính là nguyên lí của **bếp từ** (tạo dòng điện cảm ứng Foucault đốt nóng trực tiếp đáy nồi nhiễm từ), **đàn ghi-ta điện** và **sạc không dây**.",
+  "coreFormulas": [
+    {
+      "label": "Lực từ & Từ thông qua khung N vòng",
+      "latex": "F = B I L \\sin\\alpha, \\quad \\Phi = N B S \\cos\\alpha",
+      "note": "Trong $\\Phi = NBS\\cos\\alpha$, $\\alpha = (\\vec{n}, \\vec{B})$ là góc hợp với **pháp tuyến** (nếu đề cho góc với mặt khung $\\beta$ thì $\\alpha = 90^\\circ - \\beta$)."
+    },
+    {
+      "label": "Định luật Faraday – Lenz & Dòng điện xoay chiều",
+      "latex": "e_c = -\\frac{\\Delta\\Phi}{\\Delta t}, \\quad E_0 = \\omega N B S, \\quad I = \\frac{I_0}{\\sqrt{2}}, \\quad U = \\frac{U_0}{\\sqrt{2}}",
+      "note": "Giá trị hiệu dụng là số chỉ ampe kế/vôn kế xoay chiều và dùng tính nhiệt lượng $Q = RI^2 t$."
+    },
+    {
+      "label": "Máy biến áp lí tưởng & Sóng điện từ",
+      "latex": "\\frac{U_1}{U_2} = \\frac{N_1}{N_2} = \\frac{I_2}{I_1}, \\quad \\vec{E} \\perp \\vec{B} \\perp \\vec{v} \\text{ (cùng pha)}",
+      "note": "Máy biến áp chỉ hoạt động với dòng xoay chiều; đặt nguồn 1 chiều không đổi vào sơ cấp thì $U_2 = 0\\text{ V}$."
+    }
+  ],
+  "hsaStream": {
+    "focus": "Trọng tâm HSA Q02: Tính lực từ $F = BIL\\sin\\alpha$, suất điện động cảm ứng $|e_c| = N|\\frac{\\Delta\\Phi}{\\Delta t}|$, đọc giá trị hiệu dụng xoay chiều và giảm hao phí truyền tải $\\mathcal{P}_{hp} = \\frac{\\mathcal{P}^2}{U^2}R$.",
+    "tips": [
+      "Bẫy điền số: **quên nhân số vòng $N$** hoặc **quên đổi $S$** từ $\\text{cm}^2 \\to 10^{-4}\\text{ m}^2$.",
+      "Tăng điện áp truyền tải $k$ lần giúp giảm hao phí tỏa nhiệt trên dây $k^2$ lần."
+    ],
+    "miniExample": "Khung $N = 100$ vòng, $S = 200\\text{ cm}^2 = 0{,}02\\text{ m}^2$ có $B$ giảm đều từ $0{,}5\\text{ T}$ về $0$ trong $0{,}1\\text{ s}$ sinh $|e_c| = 100\\cdot 0{,}02\\cdot \\frac{0{,}5}{0{,}1} = 10\\text{ V}$."
+  },
+  "tsaStream": {
+    "focus": "Trọng tâm TSA: 3 bối cảnh công nghệ SGK KNTT (Bài 15, 17, 18): Thí nghiệm cân dòng điện đo $B$, Đàn ghi-ta điện, Bếp từ & Sạc không dây.",
+    "tips": [
+      "**Đàn ghi-ta điện:** dây đàn bắt buộc làm bằng vật liệu sắt từ (thép) để bị nam châm từ hóa; rung động làm biến thiên từ thông qua cuộn cảm ứng.",
+      "**Bếp từ:** sinh dòng Foucault đốt nóng **trực tiếp đáy nồi nhiễm từ** (khác bức xạ nhiệt của bếp hồng ngoại)."
+    ],
+    "miniExample": "Thí nghiệm cân dòng điện: khung $N = 50$ vòng, cạnh dưới $L = 8\\text{ cm}$ mang dòng $I = 0{,}5\\text{ A}$ cân bằng với quả cân $4\\text{ g}$ ($0{,}04\\text{ N}$) $\\Rightarrow B = \\frac{0{,}04}{50\\cdot 0{,}5\\cdot 0{,}08} = 20\\text{ mT}$."
+  },
+  "practice": [
+    {
+      "id": "vl12-c14-q1",
+      "question": "[M1] Đoạn dây dẫn dài $0{,}5\\text{ m}$ mang dòng $4\\text{ A}$ đặt trong từ trường đều $B = 0{,}2\\text{ T}$ hợp góc $30^\\circ$ với $\\vec{B}$. Độ lớn lực từ tác dụng lên dây là:",
+      "options": ["$0{,}1\\text{ N}$", "$0{,}2\\text{ N}$", "$0{,}35\\text{ N}$", "$0{,}4\\text{ N}$"],
+      "correctIndex": 1,
+      "explanation": "$F = 0{,}2\\cdot 4\\cdot 0{,}5\\cdot \\sin 30^\\circ = 0{,}2\\text{ N}$."
+    },
+    {
+      "id": "vl12-c14-q2",
+      "question": "[M1] Khung dây phẳng $N = 100$ vòng, diện tích $S = 200\\text{ cm}^2$, mặt phẳng khung vuông góc $\\vec{B}$. Trong $0{,}1\\text{ s}$, $B$ giảm đều từ $0{,}5\\text{ T}$ về $0$. Độ lớn suất điện động cảm ứng là:",
+      "options": ["$1\\text{ V}$", "$5\\text{ V}$", "$10\\text{ V}$", "$100\\text{ V}$"],
+      "correctIndex": 2,
+      "explanation": "$|e_c| = 100\\cdot 0{,}02\\cdot \\frac{0{,}5}{0{,}1} = 10\\text{ V}$."
+    },
+    {
+      "id": "vl12-c14-q3",
+      "question": "[M2] Máy biến áp lí tưởng có $N_1 = 2000$ vòng, $N_2 = 100$ vòng. Đặt điện áp xoay chiều $U_1 = 220\\text{ V}$ vào cuộn sơ cấp. Điện áp hiệu dụng thứ cấp khi để hở là:",
+      "options": ["$0\\text{ V}$", "$11\\text{ V}$", "$22\\text{ V}$", "$4400\\text{ V}$"],
+      "correctIndex": 1,
+      "explanation": "$U_2 = 220\\cdot \\frac{100}{2000} = 11\\text{ V}$."
+    },
+    {
+      "id": "vl12-c14-q4",
+      "question": "[M2 – Công nghệ KNTT] Xét các ứng dụng cảm ứng điện từ và sóng điện từ. Phát biểu nào sau đây **ĐÚNG**?",
+      "options": [
+        "Bếp từ làm nóng thức ăn theo cơ chế đốt nóng mặt kính rồi dẫn nhiệt lên đáy nồi.",
+        "Trong sóng điện từ, $\\vec{E}$ và $\\vec{B}$ vuông góc nhau và dao động ngược pha.",
+        "Dây đàn ghi-ta điện phải làm bằng vật liệu có tính từ (như thép) để bị nam châm từ hóa.",
+        "Máy biến áp có thể tăng áp cho nguồn điện một chiều không đổi từ pin."
+      ],
+      "correctIndex": 2,
+      "explanation": "Dây đàn ghi-ta điện làm bằng thép (sắt từ) để bị từ hóa và gây biến thiên từ thông khi rung; bếp từ đốt nóng trực tiếp đáy nồi; $\\vec{E}$ và $\\vec{B}$ đồng pha."
+    },
+    {
+      "id": "vl12-c14-q5",
+      "question": "[M3 – Thực hành KNTT] Cân dòng điện có khung $N = 50$ vòng, cạnh dưới $L = 8\\text{ cm}$ vuông góc $\\vec{B}$. Khi cho $I = 0{,}5\\text{ A}$ chạy qua, phải đặt thêm quả cân $m = 4\\text{ g}$ ($g = 10\\text{ m/s}^2$) bên đĩa cân kia để cân bằng. Cảm ứng từ $B$ bằng:",
+      "options": ["$2\\text{ mT}$", "$10\\text{ mT}$", "$20\\text{ mT}$", "$40\\text{ mT}$"],
+      "correctIndex": 2,
+      "explanation": "$B = \\frac{mg}{NIL} = \\frac{0{,}004\\cdot 10}{50\\cdot 0{,}5\\cdot 0{,}08} = 0{,}02\\text{ T} = 20\\text{ mT}$."
+    }
+  ]
+}

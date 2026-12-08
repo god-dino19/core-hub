@@ -1,0 +1,115 @@
+{
+  "id": "hoa-hoc-11-dan-xuat-halogen-alcohol-phenol",
+  "title": "Dẫn xuất Halogen – Alcohol – Phenol",
+  "subject": "hoa_hoc",
+  "grade": "11",
+  "scope": "BOTH",
+  "examScope": "BOTH",
+  "estimatedMinutes": 18,
+  "visualModelId": "chem-molecule-3d",
+  "tags": [
+    "Hóa học 11",
+    "Dẫn xuất halogen",
+    "Alcohol",
+    "Phenol",
+    "HSA",
+    "TSA",
+    "IUPAC"
+  ],
+  "essence3Min": "Cả ba họ hợp chất này vận hành theo sự phân cực của liên kết cộng hóa trị do nguyên tử halogen và oxygen hút electron mạnh.\n\nỞ **dẫn xuất halogen ($\\text{R}-\\text{X}$)**: đun với $\\text{NaOH}/\\text{H}_2\\text{O}$ xảy ra phản ứng thế tạo alcohol; đun với $\\text{NaOH}/\\text{C}_2\\text{H}_5\\text{OH}$ xảy ra phản ứng tách $\\text{HX}$ theo **quy tắc Zaitsev** (ưu tiên tách $\\text{H}$ ở carbon bên cạnh bậc cao hơn để tạo alkene nhiều nhánh bền nhất).\n\nỞ **alcohol ($\\text{R}-\\text{OH}$)**: liên kết hydrogen giúp alcohol sôi cao và mạch ngắn tan tốt trong nước; tác dụng được với $\\text{Na}$ giải phóng $\\text{H}_2$ nhưng không phản ứng với $\\text{NaOH}$. **Dấu hiệu nhận biết polyalcohol** có từ 2 nhóm $-\\text{OH}$ kề nhau (như glycerol): hòa tan kết tủa $\\text{Cu(OH)}_2$ tạo **dung dịch phức màu xanh lam đậm**.\n\nỞ **phenol ($\\text{C}_6\\text{H}_5\\text{OH}$)**: vòng benzene làm tăng tính acid yếu (tác dụng $\\text{NaOH}$, $\\text{Na}_2\\text{CO}_3$ làm **huyền phù trắng đục hóa trong suốt**, nhưng không đổi màu quỳ tím và không phản ứng $\\text{NaHCO}_3$); ngược lại nhóm $-\\text{OH}$ hoạt hóa vòng thơm giúp phenol tác dụng ngay với nước $\\text{Br}_2$ ở điều kiện thường tạo **kết tủa trắng 2,4,6-tribromophenol**.",
+  "coreFormulas": [
+    {
+      "label": "Thủy phân và tách HX của dẫn xuất halogen (Zaitsev)",
+      "latex": "\\text{R}-\\text{X} + \\text{NaOH} \\xrightarrow{t^\\circ,\\ \\text{H}_2\\text{O}} \\text{R}-\\text{OH} + \\text{NaX}; \\quad \\text{CH}_3-\\text{CHBr}-\\text{CH}_2-\\text{CH}_3 + \\text{NaOH} \\xrightarrow{\\text{C}_2\\text{H}_5\\text{OH},\\ t^\\circ} \\text{CH}_3-\\text{CH}=\\text{CH}-\\text{CH}_3 + \\text{NaBr} + \\text{H}_2\\text{O}",
+      "note": "Phân biệt điều kiện dung môi: $\\text{NaOH}$ trong nước $\\rightarrow$ thế tạo alcohol; $\\text{NaOH}$ trong ethanol $\\rightarrow$ tách tạo alkene."
+    },
+    {
+      "label": "Tách nước Alcohol (Mốc 140 °C và 180 °C chuẩn KNTT)",
+      "latex": "2\\text{C}_2\\text{H}_5\\text{OH} \\xrightarrow{\\text{H}_2\\text{SO}_4\\text{ đặc},\\ 140\\ ^\\circ\\text{C}} \\text{C}_2\\text{H}_5-\\text{O}-\\text{C}_2\\text{H}_5 + \\text{H}_2\\text{O}; \\quad \\text{C}_2\\text{H}_5\\text{OH} \\xrightarrow{\\text{H}_2\\text{SO}_4\\text{ đặc},\\ 180\\ ^\\circ\\text{C}} \\text{CH}_2=\\text{CH}_2 + \\text{H}_2\\text{O}",
+      "note": "Số ether tối đa từ $n$ alcohol đơn chức là $\\frac{n(n+1)}{2}$. Oxi hóa bằng $\\text{CuO}, t^\\circ$: alcohol bậc I tạo aldehyde, bậc II tạo ketone, bậc III không phản ứng."
+    },
+    {
+      "label": "Tính chất đặc trưng của Polyalcohol và Phenol",
+      "latex": "2\\text{C}_3\\text{H}_5(\\text{OH})_3 + \\text{Cu(OH)}_2 \\rightarrow [\\text{C}_3\\text{H}_5(\\text{OH})_2\\text{O}]_2\\text{Cu} + 2\\text{H}_2\\text{O}; \\quad \\text{C}_6\\text{H}_5\\text{OH} + 3\\text{Br}_2(\\text{aq}) \\rightarrow \\text{C}_6\\text{H}_2\\text{Br}_3\\text{OH}\\downarrow + 3\\text{HBr}",
+      "note": "Phenol điều chế công nghiệp từ cumene ($\\text{C}_6\\text{H}_5\\text{CH(CH}_3)_2$) qua oxi hóa bằng $\\text{O}_2$ rồi phân hủy trong $\\text{H}_2\\text{SO}_4$ thu đồng thời phenol và acetone."
+    }
+  ],
+  "hsaStream": {
+    "focus": "Trọng tâm HSA Q02: Câu lý thuyết đếm (số chất tác dụng $\\text{Na}, \\text{NaOH}, \\text{Br}_2$), bảo toàn khối lượng tách nước và bài toán độ cồn.",
+    "tips": [
+      "Phản ứng với $\\text{Na}$: $n_{-\\text{OH}} = 2n_{\\text{H}_2}$. Phản ứng tách nước: $m_{\\text{alcohol}} = m_{\\text{sp hữu cơ}} + m_{\\text{H}_2\\text{O}}$.",
+      "Ngữ liệu chùm thực tế: sản xuất phenol từ cumene ($M=120 \\rightarrow M_{\\text{phenol}}=94$ và acetone)."
+    ],
+    "miniExample": "Từ $120\\text{ kg}$ cumene ($1\\text{ kmol}$), hiệu suất 80% thu được $1 \\times 94 \\times 0,8 = 75,2\\text{ kg}$ phenol."
+  },
+  "tsaStream": {
+    "focus": "Trọng tâm TSA: Đọc phổ khối lượng MS (ethanol có $m/z$ lớn nhất $= 46$, peak cao nhất $= 31$ ứng với $[\\text{CH}_2\\text{OH}]^+$) và an toàn thí nghiệm hữu cơ.",
+    "tips": [
+      "Bỏng phenol: rửa nhiều lần bằng glycerol cho đến khi da bình thường, rồi rửa nước sạch và băng bằng bông tẩm glycerol.",
+      "Nitro hóa phenol tạo picric acid: làm trong tủ hút, làm lạnh trong nước đá trước khi nhỏ từ từ $\\text{HNO}_3$ đặc, nút bông tẩm $\\text{NaOH}$."
+    ],
+    "miniExample": "Đốt cháy ethanol chỉ lấy tối đa 1 mL cồn vào bát sứ, dùng que đóm dài châm lửa và tuyệt đối không rót thêm cồn khi đang có ngọn lửa."
+  },
+  "practice": [
+    {
+      "id": "hh11-c11-q1",
+      "question": "Đun nóng 2-bromobutane với dung dịch $\\text{NaOH}$ trong ethanol, sản phẩm hữu cơ chính thu được theo quy tắc Zaitsev là:",
+      "options": [
+        "but-1-ene.",
+        "but-2-ene.",
+        "butan-2-ol.",
+        "butan-1-ol."
+      ],
+      "correctIndex": 1,
+      "explanation": "Đun dẫn xuất halogen với $\\text{NaOH}$ trong ethanol xảy ra phản ứng tách $\\text{HBr}$. Trong phân tử $\\text{CH}_3-\\text{CHBr}-\\text{CH}_2-\\text{CH}_3$, nguyên tử $\\text{Br}$ ưu tiên tách cùng $\\text{H}$ ở $\\text{C}_3$ (bậc II) hơn $\\text{C}_1$ (bậc I), tạo sản phẩm chính $\\text{CH}_3-\\text{CH}=\\text{CH}-\\text{CH}_3$ (but-2-ene). Chọn B."
+    },
+    {
+      "id": "hh11-c11-q2",
+      "question": "Thuốc thử nào sau đây phân biệt được ba mẫu chất riêng biệt gồm ethanol, glycerol và dung dịch phenol ngay ở điều kiện thường?",
+      "options": [
+        "Dung dịch $\\text{NaOH}$.",
+        "Kim loại $\\text{Na}$.",
+        "$\\text{Cu(OH)}_2$ và nước $\\text{Br}_2$.",
+        "Quỳ tím."
+      ],
+      "correctIndex": 2,
+      "explanation": "Dùng $\\text{Cu(OH)}_2$ nhận biết glycerol (hòa tan tạo dung dịch màu xanh lam đậm); dùng nước $\\text{Br}_2$ nhận biết phenol (mất màu và xuất hiện kết tủa trắng 2,4,6-tribromophenol); ethanol không gây hiện tượng với cả hai thuốc thử này. Chọn C."
+    },
+    {
+      "id": "hh11-c11-q3",
+      "question": "Xét các phát biểu về tính chất hóa học và thí nghiệm của phenol ($\\text{C}_6\\text{H}_5\\text{OH}$):\n(a) Nhỏ dung dịch $\\text{Na}_2\\text{CO}_3$ vào ống nghiệm chứa huyền phù phenol trong nước thấy dung dịch trở nên trong suốt.\n(b) Dung dịch phenol làm quỳ tím chuyển sang màu hồng nhạt.\n(c) Phản ứng thế bromine vào vòng benzene của phenol xảy ra dễ dàng hơn so với benzene.\n(d) Khi sục khí $\\text{CO}_2$ dư vào dung dịch $\\text{C}_6\\text{H}_5\\text{ONa}$, dung dịch bị vẩn đục trở lại.\nSố phát biểu ĐÚNG là:",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "correctIndex": 2,
+      "explanation": "Phân tích từng phát biểu:\n- (a) Đúng: Phenol tác dụng với $\\text{Na}_2\\text{CO}_3$ tạo muối tan $\\text{C}_6\\text{H}_5\\text{ONa}$ và $\\text{NaHCO}_3$.\n- (b) Sai: Phenol có tính acid rất yếu nên không làm đổi màu quỳ tím.\n- (c) Đúng: Nhóm $-\\text{OH}$ đẩy electron hoạt hóa vòng benzene tại vị trí ortho, para nên phenol phản ứng ngay với nước $\\text{Br}_2$ ở điều kiện thường.\n- (d) Đúng: Nấc 1 của $\\text{H}_2\\text{CO}_3$ mạnh hơn phenol nên $\\text{C}_6\\text{H}_5\\text{ONa} + \\text{CO}_2 + \\text{H}_2\\text{O} \\rightarrow \\text{C}_6\\text{H}_5\\text{OH}\\downarrow + \\text{NaHCO}_3$.\nVậy có 3 phát biểu đúng (a, c, d). Chọn C."
+    },
+    {
+      "id": "hh11-c11-q4",
+      "question": "Đun nóng 23,0 g ethanol với $\\text{H}_2\\text{SO}_4$ đặc ở 140 °C thu được diethyl ether với hiệu suất 80%. Khối lượng diethyl ether thu được là:",
+      "options": [
+        "14,8 g",
+        "18,5 g",
+        "29,6 g",
+        "11,2 g"
+      ],
+      "correctIndex": 0,
+      "explanation": "Bước 1: $n_{\\text{C}_2\\text{H}_5\\text{OH}} = \\frac{23,0}{46} = 0,5\\text{ mol}$.\nBước 2: Phương trình tách nước: $2\\text{C}_2\\text{H}_5\\text{OH} \\xrightarrow{\\text{H}_2\\text{SO}_4\\text{ đặc},\\ 140\\ ^\\circ\\text{C}} \\text{C}_2\\text{H}_5\\text{OC}_2\\text{H}_5 + \\text{H}_2\\text{O}$.\nBước 3: $n_{\\text{ether}} = \\frac{0,5}{2} \\times 80\\% = 0,2\\text{ mol} \\Rightarrow m_{\\text{ether}} = 0,2 \\times 74 = 14,8\\text{ g}$. Chọn A."
+    },
+    {
+      "id": "hh11-c11-q5",
+      "question": "Hỗn hợp $X$ gồm ethanol và phenol có tổng khối lượng 14,0 g. Cho toàn bộ $X$ phản ứng với kim loại $\\text{Na}$ dư thu được 2,479 L khí $\\text{H}_2$ (ở đkc: 25 °C, 1 bar). Nếu cho toàn bộ 14,0 g hỗn hợp $X$ tác dụng với nước $\\text{Br}_2$ dư thì thu được khối lượng kết tủa trắng là:",
+      "options": [
+        "33,1 g",
+        "16,55 g",
+        "24,9 g",
+        "66,2 g"
+      ],
+      "correctIndex": 0,
+      "explanation": "Bước 1: $n_{\\text{H}_2} = \\frac{2,479}{24,79} = 0,1\\text{ mol}$. Cả ethanol và phenol đều có 1 nhóm $-\\text{OH}$ nên $n_{\\text{C}_2\\text{H}_5\\text{OH}} + n_{\\text{C}_6\\text{H}_5\\text{OH}} = 2n_{\\text{H}_2} = 0,2\\text{ mol}$.\nBước 2: Giải hệ $x + y = 0,2$ và $46x + 94y = 14,0 \\Rightarrow x = 0,1\\text{ mol}$ và $y = 0,1\\text{ mol}$.\nBước 3: Chỉ phenol phản ứng với nước $\\text{Br}_2$ tạo kết tủa trắng $\\text{C}_6\\text{H}_2\\text{Br}_3\\text{OH}$ ($M = 331$): $m_{\\text{kết tủa}} = 0,1 \\times 331 = 33,1\\text{ g}$. Chọn A."
+    }
+  ]
+}

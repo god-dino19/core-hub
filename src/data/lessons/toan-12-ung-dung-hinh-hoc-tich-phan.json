@@ -1,0 +1,96 @@
+{
+  "id": "toan-12-ung-dung-hinh-hoc-tich-phan",
+  "title": "Ứng dụng Hình học và Vật lí của Tích phân",
+  "subject": "toan",
+  "grade": "12",
+  "scope": "BOTH",
+  "examScope": "BOTH",
+  "estimatedMinutes": 15,
+  "visualModelId": "math-graph-explorer",
+  "tags": [
+    "Toán 12",
+    "Giải tích",
+    "Ứng dụng tích phân",
+    "Diện tích",
+    "Thể tích",
+    "HSA",
+    "TSA"
+  ],
+  "essence3Min": "Hãy tưởng tượng bạn thái một củ cà rốt thành hàng triệu lát cắt siêu mỏng dọc theo chiều dài rồi cộng tất cả lại — đó chính là bản chất hình học – vật lí của tích phân:\n\n• Cộng dồn các dải đứng cao $|f(x) - g(x)|$ từ $a$ đến $b$ cho **diện tích hình phẳng**.\n• Cộng dồn các lát cắt có diện tích $S(x)$ dọc trục $Ox$ cho **thể tích vật thể** ($V = \\int_a^b S(x)\\,dx$); riêng khi quay quanh $Ox$, mỗi lát là một hình tròn bán kính $|f(x)|$ nên có thêm $\\pi$: $V = \\pi\\int_a^b f^2(x)\\,dx$.\n• Cộng dồn độ lớn vận tốc $|v(t)|$ theo thời gian $dt$ cho **quãng đường đi được**.",
+  "coreFormulas": [
+    {
+      "label": "Diện tích hình phẳng",
+      "latex": "S = \\int_a^b |f(x) - g(x)|\\,dx",
+      "note": "Lỗi sai kinh điển: Quên dấu giá trị tuyệt đối $|\\cdot|$ khiến phần đồ thị nằm dưới trục hoành (hoặc nằm dưới đường kia) bị tính âm, làm sai lệch hoặc triệt tiêu diện tích."
+    },
+    {
+      "label": "Thể tích vật thể theo thiết diện S(x)",
+      "latex": "V = \\int_a^b S(x)\\,dx",
+      "note": "Lỗi sai kinh điển: Nhân thêm $\\pi$ một cách máy móc dù thiết diện $S(x)$ là hình vuông, tam giác hoặc hình chữ nhật (chỉ có $\\pi$ khi quay tròn quanh trục)."
+    },
+    {
+      "label": "Thể tích khối tròn xoay quanh trục Ox",
+      "latex": "V = \\pi \\int_a^b f^2(x)\\,dx",
+      "note": "Lỗi sai kinh điển: Quên hệ số $\\pi$ hoặc quên bình phương hàm $f(x)$."
+    },
+    {
+      "label": "Quãng đường trong chuyển động thẳng",
+      "latex": "s = \\int_{t_1}^{t_2} |v(t)|\\,dt",
+      "note": "Với bài toán hãm phanh, cần giải $v(t) = 0$ để tìm thời điểm xe dừng hẳn làm cận trên tích phân."
+    }
+  ],
+  "hsaStream": {
+    "focus": "Tính nhanh diện tích hình phẳng, thể tích khối tròn xoay và bài toán vận tốc – quãng đường bằng Casio.",
+    "tips": [
+      "Khi bấm Casio tính diện tích hình phẳng, nhớ thêm `Abs(...)` (`SHIFT + (`) bên trong dấu tích phân để không cần xét dấu phá trị tuyệt đối.",
+      "Khi tính thể tích khối tròn xoay, bấm $\\int_a^b (f(x))^2\\,dx$ rồi giữ nguyên $\\pi$ ở đáp án (hoặc nhân $\\pi$ nếu đáp án là số thập phân)."
+    ],
+    "miniExample": "Quay hình phẳng $y = x^2 - 2x, Ox, x = 0, x = 2$ quanh $Ox$: bấm $\\pi\\int_0^2 (x^2-2x)^2 dx$ cho ngay $\\frac{16\\pi}{15}$."
+  },
+  "tsaStream": {
+    "focus": "Rất chuộng bài toán thực tế thiết kế cổng hoa/mái vòm parabol, tính chi phí trang trí theo diện tích hình phẳng và bài toán chuyển động.",
+    "tips": [
+      "Với bài toán cổng parabol, hãy chủ động gắn hệ trục tọa độ $Oxy$ sao cho gốc $O$ tại trung điểm chân cổng để phương trình parabol có dạng đối xứng đơn giản nhất: $y = h - kx^2$.",
+      "Nếu chia mặt cổng bằng đường ngang $y = y_0$, nhớ trừ đường dưới $y_0$ khi tích phân phần phía trên: $S_{\\text{trên}} = \\int_{-x_0}^{x_0} [(h - kx^2) - y_0]\\,dx$."
+    ],
+    "miniExample": "Cổng parabol rộng $6$ m, cao $4{,}5$ m có phương trình $y = 4{,}5 - 0{,}5x^2$, diện tích toàn cổng là $\\int_{-3}^3 (4{,}5 - 0{,}5x^2)\\,dx = 18\\text{ m}^2$."
+  },
+  "practice": [
+    {
+      "id": "t12-cd20b-q1",
+      "question": "Xét hình phẳng $(H)$ giới hạn bởi đồ thị hàm số $y = x^2 - 2x$, trục hoành $Ox$ và hai đường thẳng $x = 0, x = 2$. Xét tính Đúng/Sai của 4 khẳng định sau:\n(a) Diện tích hình phẳng $(H)$ được tính bởi công thức $S = \\int_0^2 (x^2 - 2x)\\,dx$.\n(b) Diện tích hình phẳng $(H)$ bằng $\\frac{4}{3}$.\n(c) Thể tích khối tròn xoay tạo thành khi quay $(H)$ quanh trục $Ox$ bằng $\\frac{16\\pi}{15}$.\n(d) Một vật thể giới hạn bởi hai mặt phẳng $x = 0, x = 2$ có thiết diện vuông góc với trục $Ox$ tại điểm có hoành độ $x \\in [0; 2]$ là một hình vuông cạnh $x$. Thể tích vật thể đó bằng $\\frac{8}{3}$.\nTổ hợp Đúng – Sai lần lượt của (a), (b), (c), (d) là:",
+      "options": [
+        "Sai – Đúng – Đúng – Đúng",
+        "Đúng – Đúng – Đúng – Đúng",
+        "Sai – Đúng – Đúng – Sai",
+        "Sai – Sai – Đúng – Đúng"
+      ],
+      "correctIndex": 0,
+      "explanation": "Đáp án đúng là **A** (Sai – Đúng – Đúng – Đúng). Trên $[0; 2]$ ta có $x^2 - 2x \\le 0$ nên tích phân không có trị tuyệt đối ở (a) ra số âm $-\\frac{4}{3}$ (nên (a) **Sai**); công thức đúng là $S = \\int_0^2 |x^2 - 2x|\\,dx = \\frac{4}{3}$ (ý (b) **Đúng**). Ý (c) **Đúng** vì $V = \\pi \\int_0^2 (x^2 - 2x)^2\\,dx = \\frac{16\\pi}{15}$. Ý (d) **Đúng** vì $S(x) = x^2 \\Rightarrow V = \\int_0^2 x^2\\,dx = \\frac{8}{3}$ (không có $\\pi$)."
+    },
+    {
+      "id": "t12-cd20b-q2",
+      "question": "Một ô tô đang chạy với vận tốc $20$ m/s thì người lái đạp phanh. Từ thời điểm đó, ô tô chuyển động chậm dần đều với vận tốc $v(t) = 20 - 4t$ (m/s), trong đó $t$ là khoảng thời gian tính bằng giây kể từ lúc đạp phanh. Quãng đường ô tô di chuyển được từ lúc đạp phanh đến khi dừng hẳn bằng:",
+      "options": [
+        "$25$ m",
+        "$50$ m",
+        "$100$ m",
+        "$40$ m"
+      ],
+      "correctIndex": 1,
+      "explanation": "Đáp án đúng là **B** ($50$ m). Ô tô dừng hẳn khi $v(t) = 0 \\Leftrightarrow t = 5$ s. Quãng đường đi được là $s = \\int_0^5 (20 - 4t)\\,dt = \\left.(20t - 2t^2)\\right|_0^5 = 100 - 50 = 50$ m. Phương án A ($25$ m) sai do chia nhầm thêm $2$ hoặc lấy thời điểm $t = 2{,}5$ s; C ($100$ m) sai do lấy thẳng $20\\cdot 5$ như chuyển động đều; D ($40$ m) sai do tính nhầm thời điểm dừng."
+    },
+    {
+      "id": "t12-cd20b-q3",
+      "question": "Một cổng chào có hình dạng một parabol chiều rộng chân cổng là $6$ m và chiều cao là $4{,}5$ m. Người ta kẻ một đường ngang ở độ cao $2{,}5$ m so với mặt đất để chia toàn bộ mặt cổng thành hai phần: phần phía trên trang trí hoa tươi với chi phí $300$ nghìn đồng/$\\text{m}^2$, phần phía dưới gắn khung đèn với chi phí $150$ nghìn đồng/$\\text{m}^2$. Tổng chi phí trang trí toàn bộ mặt cổng bằng bao nhiêu nghìn đồng?",
+      "options": [
+        "$3500$ nghìn đồng",
+        "$3200$ nghìn đồng",
+        "$2700$ nghìn đồng",
+        "$4000$ nghìn đồng"
+      ],
+      "correctIndex": 0,
+      "explanation": "Đáp án đúng là **A** ($3500$ nghìn đồng). Gắn hệ trục $Oxy$ với gốc $O$ tại trung điểm chân cổng, parabol đỉnh $(0; 4{,}5)$ đi qua $(\\pm 3; 0)$ có phương trình $y = 4{,}5 - 0{,}5x^2$. Diện tích toàn cổng là $S_{\\text{tổng}} = \\int_{-3}^{3} (4{,}5 - 0{,}5x^2)\\,dx = 18\\text{ m}^2$. Đường ngang $y = 2{,}5$ cắt parabol tại $x = \\pm 2$, cho diện tích phần hoa phía trên là $S_{\\text{trên}} = \\int_{-2}^2 [(4{,}5 - 0{,}5x^2) - 2{,}5]\\,dx = \\frac{16}{3}\\text{ m}^2$, phần đèn phía dưới là $S_{\\text{dưới}} = 18 - \\frac{16}{3} = \\frac{38}{3}\\text{ m}^2$. Tổng chi phí là $300\\cdot\\frac{16}{3} + 150\\cdot\\frac{38}{3} = 1600 + 1900 = 3500$ nghìn đồng."
+    }
+  ]
+}

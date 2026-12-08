@@ -1,0 +1,87 @@
+{
+  "id": "hoa-hoc-11-tach-biet-tinh-che-va-pho-ir-ms",
+  "title": "Phương pháp tách biệt, tinh chế và Phổ hồng ngoại (IR), Phổ khối lượng (MS)",
+  "subject": "hoa_hoc",
+  "grade": "11",
+  "scope": "BOTH",
+  "examScope": "BOTH",
+  "estimatedMinutes": 15,
+  "visualModelId": "chem-glassware-lab",
+  "tags": [
+    "Hóa học 11",
+    "Tách biệt tinh chế",
+    "Phổ IR",
+    "Phổ MS",
+    "HSA",
+    "TSA",
+    "IUPAC"
+  ],
+  "essence3Min": "Chương trình GDPT 2018 dạy tư duy \"phá án\" cấu tạo một hợp chất hữu cơ lạ giống hệt phòng thí nghiệm thật qua ba chặng nối tiếp nhau:\n\nChặng 1 là **tách tinh khiết** chất cần tìm khỏi hỗn hợp thô bằng đúng 1 trong 4 kỹ thuật vật lí tùy tính chất: khác nhiệt độ sôi dùng **chưng cất**, khác độ tan trong 2 dung môi không trộn lẫn dùng **chiết**, chất rắn đổi độ tan theo nhiệt độ dùng **kết tinh**, còn hỗn hợp lượng nhỏ khó tách dựa vào tốc độ hấp phụ/chạy qua cột dùng **sắc kí cột**.\n\nChặng 2 là \"cân\" chính xác phân tử khối ($M$) bằng **Phổ khối lượng (MS)**: mảnh nặng nhất ngoài cùng bên phải (peak ion phân tử $[\\text{M}^+]$) cho ngay giá trị $M$. Chặng 3 là \"chụp X-quang\" soi nhóm chức bằng **Phổ hồng ngoại (IR)**: nhìn vị trí mũi hấp thụ (số sóng, $\\text{cm}^{-1}$) để gọi trúng tên nhóm chức (như mũi tù vùng $3500\\text{–}3200\\text{ cm}^{-1}$ của $-\\text{OH}$ alcohol, hay mũi mạnh vùng $1740\\text{–}1685\\text{ cm}^{-1}$ của $\\text{C}=\\text{O}$).",
+  "coreFormulas": [
+    {
+      "label": "4 phương pháp tách biệt và tinh chế hợp chất hữu cơ",
+      "latex": "\\text{Chưng cất } (t^\\circ_{\\text{sôi}}) \\mid \\text{Chiết (độ tan)} \\mid \\text{Kết tinh (độ tan theo } t^\\circ) \\mid \\text{Sắc kí cột (hấp phụ)}",
+      "note": "Chiết lỏng–lỏng dùng phễu chiết (tháo lớp nặng dưới trước); Kết tinh: hòa tan bão hòa ở $t^\\circ$ cao $\\rightarrow$ lọc nóng bỏ tạp $\\rightarrow$ làm lạnh kết tinh; Sắc kí cột: chất bị pha tĩnh hấp phụ yếu hơn chạy nhanh hơn, ra trước."
+    },
+    {
+      "label": "Xác định phân tử khối từ Phổ khối lượng (MS)",
+      "latex": "M = m/z\\text{ của peak ion phân tử } [\\text{M}^+]",
+      "note": "Lưu ý: Peak cao nhất (cường độ tương đối 100%) là mảnh ion bền nhất sau phân mảnh, KHÔNG nhất thiết là peak ion phân tử $[\\text{M}^+]$."
+    }
+  ],
+  "hsaStream": {
+    "focus": "Trọng tâm HSA Q02: Nhận diện nhanh phương pháp tách cho tình huống đời sống và đọc giá trị $M$ từ phổ MS.",
+    "tips": [
+      "Làm muối từ nước biển / tinh chế đường phèn $\\rightarrow$ Kết tinh.",
+      "Nấu rượu thủ công (tách ethanol $78,3\\ ^\\circ\\text{C}$ khỏi nước $100\\ ^\\circ\\text{C}$) / tách tinh dầu $\\rightarrow$ Chưng cất.",
+      "Ngâm rượu thuốc $\\rightarrow$ Chiết lỏng–rắn; tách nhũ tương dầu–nước $\\rightarrow$ Chiết lỏng–lỏng."
+    ],
+    "miniExample": "Tách ethanol ($t^\\circ_s = 78,3\\ ^\\circ\\text{C}$) khỏi nước ($100\\ ^\\circ\\text{C}$) dùng phương pháp chưng cất."
+  },
+  "tsaStream": {
+    "focus": "Trọng tâm TSA: Đọc đồ thị phổ MS/IR thật và đánh giá quy trình thí nghiệm tách biệt tinh chế (Đúng/Sai).",
+    "tips": [
+      "Trên phổ MS của ethane ($\\text{C}_2\\text{H}_6, M = 30$), peak $[\\text{M}^+]$ nằm ở $m/z = 30$, còn peak cao nhất 100% lại ở $m/z = 28$ ($[\\text{C}_2\\text{H}_4]^+$).",
+      "Trên phổ IR, trục hoành chạy ngược từ trái sang phải ($4000 \\rightarrow 400\\text{ cm}^{-1}$)."
+    ],
+    "miniExample": "Kết tinh đúng quy trình: hòa tan bão hòa ở nhiệt độ cao $\\rightarrow$ lọc nóng $\\rightarrow$ làm lạnh kết tinh (không hòa tan ở nhiệt độ thấp rồi đun cạn)."
+  },
+  "practice": [
+    {
+      "id": "hh11-c9a-q1",
+      "question": "Để tách lấy ethanol (nhiệt độ sôi 78,3 °C) từ hỗn hợp lỏng gồm ethanol và nước (nhiệt độ sôi 100 °C) sau quá trình lên men tinh bột, phương pháp tách biệt phù hợp nhất là:",
+      "options": [
+        "Kết tinh.",
+        "Chiết lỏng – lỏng.",
+        "Chưng cất.",
+        "Sắc kí cột."
+      ],
+      "correctIndex": 2,
+      "explanation": "Ethanol và nước tan lẫn hoàn toàn vào nhau nhưng có nhiệt độ sôi khác nhau rõ rệt nên sử dụng phương pháp chưng cất. Chọn C."
+    },
+    {
+      "id": "hh11-c9a-q2",
+      "question": "Trên phổ khối lượng (MS) của một hợp chất hữu cơ đơn giản $X$ chứa $\\text{C}, \\text{H}, \\text{O}$, peak ion phân tử $[\\text{M}^+]$ xuất hiện ở giá trị $m/z = 46$. Phân tử khối của $X$ bằng:",
+      "options": [
+        "30",
+        "46",
+        "60",
+        "92"
+      ],
+      "correctIndex": 1,
+      "explanation": "Với hợp chất hữu cơ đơn giản, giá trị $m/z$ của peak ion phân tử $[\\text{M}^+]$ bằng đúng phân tử khối của chất đó (ví dụ ethanol $\\text{C}_2\\text{H}_6\\text{O}$ có $m/z = 46$). Chọn B."
+    },
+    {
+      "id": "hh11-c9a-q3",
+      "question": "Xét các phương pháp tách biệt, tinh chế hợp chất hữu cơ và phân tích phổ MS/IR với các phát biểu sau:\n(a) Khi chiết lỏng – lỏng bằng phễu chiết để tách dầu thực vật lẫn trong nước, sau khi lắc và để yên phân lớp, chất lỏng có khối lượng riêng lớn hơn nằm ở lớp dưới và được tháo ra trước qua khóa phễu.\n(b) Trong phương pháp kết tinh tinh chế chất rắn, người ta hòa tan chất rắn ở nhiệt độ thấp, lọc bỏ cặn rồi đun sôi mạnh dung dịch để thu tinh thể.\n(c) Trong phương pháp sắc kí cột, chất bị pha tĩnh hấp phụ yếu hơn (và tan tốt hơn trong pha động) sẽ di chuyển nhanh hơn và ra khỏi cột trước.\n(d) Trên phổ khối lượng (MS) của mọi hợp chất hữu cơ, peak có cường độ tương đối lớn nhất (100%) luôn trùng với peak ion phân tử $[\\text{M}^+]$.\nSố phát biểu ĐÚNG là:",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "correctIndex": 1,
+      "explanation": "Phân tích từng phát biểu:\n- (a) Đúng: nguyên tắc tách 2 lớp lỏng không trộn lẫn bằng phễu chiết.\n- (b) Sai: ngược quy trình chuẩn (phải hòa tan bão hòa ở nhiệt độ cao, lọc nóng bỏ tạp không tan rồi để nguội/làm lạnh để chất rắn kết tinh).\n- (c) Đúng: chất ít bị pha tĩnh giữ lại sẽ đi theo pha động nhanh hơn.\n- (d) Sai: peak cao nhất 100% là mảnh ion bền nhất sau khi phân mảnh, không nhất thiết là $[\\text{M}^+]$ (ví dụ với ethane $\\text{C}_2\\text{H}_6$, peak cao nhất là $[\\text{C}_2\\text{H}_4]^+$ ở $m/z = 28$ chứ không phải $m/z = 30$).\nVậy có 2 phát biểu đúng (a, c). Chọn B."
+    }
+  ]
+}

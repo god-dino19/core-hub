@@ -1,0 +1,120 @@
+{
+  "id": "hoa-hoc-10-nguyen-to-nhom-halogen",
+  "title": "Nguyên tố nhóm Halogen",
+  "subject": "hoa_hoc",
+  "grade": "10",
+  "scope": "BOTH",
+  "examScope": "BOTH",
+  "estimatedMinutes": 15,
+  "tags": [
+    "Hóa học 10",
+    "HSA",
+    "TSA",
+    "IUPAC",
+    "Halogen",
+    "Halide"
+  ],
+  "essence3Min": "Các nguyên tố halogen (nhóm VIIA: $\\text{F}, \\text{Cl}, \\text{Br}, \\text{I}$) có 7 electron lớp ngoài cùng ($ns^2 np^5$), chỉ thiếu đúng 1 electron nữa là đạt cấu hình khí hiếm bền vững. Do đó, tính chất bao trùm của đơn chất halogen là **tính oxi hóa mạnh** (nhận $1e$ thành ion halide $\\text{X}^-$):\n- Từ $\\text{F}_2$ xuống $\\text{I}_2$, bán kính nguyên tử tăng dần nên khả năng hút electron yếu dần $\\Rightarrow$ **tính oxi hóa giảm dần** ($\\text{F}_2 > \\text{Cl}_2 > \\text{Br}_2 > \\text{I}_2$).\n- Ngược lại, ion $\\text{I}^-$ có bán kính lớn nhất nên giữ electron thừa lỏng lẻo nhất $\\Rightarrow$ **tính khử tăng ngược chiều** ($\\text{F}^- < \\text{Cl}^- < \\text{Br}^- < \\text{I}^-$).\n- Trong dãy hydrohalic acid ($\\text{HF}, \\text{HCl}, \\text{HBr}, \\text{HI}$), liên kết $\\text{H}-\\text{X}$ dài và yếu dần khi đi xuống $\\Rightarrow$ **tính acid tăng mạnh** từ $\\text{HF}$ (acid yếu, nhưng ăn mòn được thủy tinh $\\text{SiO}_2$) đến $\\text{HI}$ (rất mạnh).\n\n**Dấu hiệu nhận biết thực tế:** Ở $25\\ ^\\circ\\text{C}$, $\\text{F}_2$ là khí lục nhạt, $\\text{Cl}_2$ là **khí màu vàng lục mùi xốc**, $\\text{Br}_2$ là **chất lỏng màu nâu đỏ dễ bay hơi**, $\\text{I}_2$ là **chất rắn màu đen tím** (thăng hoa ra hơi tím và làm **hồ tinh bột chuyển xanh tím**). Khi nhỏ dung dịch $\\text{AgNO}_3$ vào 4 dung dịch muối halide, ta phân biệt được ngay nhờ màu kết tủa: $\\text{F}^-$ **không hiện tượng** ($\\text{AgF}$ tan), $\\text{Cl}^-$ cho **kết tủa trắng $\\text{AgCl}$**, $\\text{Br}^-$ cho **kết tủa vàng nhạt $\\text{AgBr}$**, $\\text{I}^-$ cho **kết tủa vàng đậm $\\text{AgI}$**.",
+  "coreFormulas": [
+    {
+      "label": "Phản ứng của chlorine với nước và dung dịch kiềm",
+      "latex": "\\text{Cl}_2 + \\text{H}_2\\text{O} \\rightleftharpoons \\text{HCl} + \\text{HClO} \\quad ; \\quad \\text{Cl}_2 + 2\\text{NaOH} \\xrightarrow{} \\text{NaCl} + \\text{NaClO} + \\text{H}_2\\text{O}",
+      "note": "Ở nhiệt độ thường tạo nước Javel ($\\text{NaCl} + \\text{NaClO}$); khi đun nóng ($3\\text{Cl}_2 + 6\\text{KOH} \\xrightarrow{t^\\circ} 5\\text{KCl} + \\text{KClO}_3 + 3\\text{H}_2\\text{O}$) tạo muối chlorate. Riêng $\\text{F}_2$ phá hủy nước: $2\\text{F}_2 + 2\\text{H}_2\\text{O} \\rightarrow 4\\text{HF} + \\text{O}_2\\uparrow$."
+    },
+    {
+      "label": "Điều chế khí chlorine trong phòng thí nghiệm",
+      "latex": "\\text{MnO}_2 + 4\\text{HCl (đặc)} \\xrightarrow{t^\\circ} \\text{MnCl}_2 + \\text{Cl}_2\\uparrow + 2\\text{H}_2\\text{O} \\quad ; \\quad 2\\text{KMnO}_4 + 16\\text{HCl (đặc)} \\xrightarrow{} 2\\text{KCl} + 2\\text{MnCl}_2 + 5\\text{Cl}_2\\uparrow + 8\\text{H}_2\\text{O}",
+      "note": "Bảo toàn e nhanh: $2n_{\\text{MnO}_2} = 2n_{\\text{Cl}_2}$ và $5n_{\\text{KMnO}_4} = 2n_{\\text{Cl}_2}$."
+    },
+    {
+      "label": "Điều chế chlorine công nghiệp & ăn mòn thủy tinh của HF",
+      "latex": "2\\text{NaCl} + 2\\text{H}_2\\text{O} \\xrightarrow{\\text{đpdd, có màng ngăn}} 2\\text{NaOH} + \\text{H}_2\\uparrow + \\text{Cl}_2\\uparrow \\quad ; \\quad \\text{SiO}_2 + 4\\text{HF} \\xrightarrow{} \\text{SiF}_4\\uparrow + 2\\text{H}_2\\text{O}",
+      "note": "Điện phân dung dịch $\\text{NaCl}$ bắt buộc **có màng ngăn** để thu riêng $\\text{Cl}_2$ và $\\text{NaOH}$ (nếu không màng ngăn sẽ tạo nước Javel)."
+    },
+    {
+      "label": "Phân biệt ion halide bằng AgNO3 và H2SO4 đặc",
+      "latex": "\\text{Ag}^+ + \\text{X}^- \\xrightarrow{} \\text{AgX}\\downarrow\\ (\\text{X} = \\text{Cl}, \\text{Br}, \\text{I})",
+      "note": "$\\text{NaF}, \\text{NaCl}$ rắn tác dụng $\\text{H}_2\\text{SO}_4$ đặc chỉ trao đổi tạo $\\text{HF}, \\text{HCl}$; còn $\\text{NaBr}$ khử $\\text{S}^{+6} \\rightarrow \\text{SO}_2$, $\\text{NaI}$ khử mạnh $\\text{S}^{+6} \\rightarrow \\text{H}_2\\text{S}$."
+    }
+  ],
+  "hsaStream": {
+    "focus": "Trọng tâm HSA Q02: Bảo toàn electron 3 bước cho phản ứng điều chế $\\text{Cl}_2$ từ $\\text{MnO}_2$ hoặc $\\text{KMnO}_4$; bài toán thực tế điều chế $\\text{Br}_2$ từ nước biển ($65\\text{ mg Br}^-/\\text{kg}$); và các bẫy lý thuyết đặc trưng.",
+    "tips": [
+      "Thuộc tỉ lệ bảo toàn e: $n_{\\text{Cl}_2} = n_{\\text{MnO}_2}$ và $n_{\\text{Cl}_2} = 2,5\\, n_{\\text{KMnO}_4}$.",
+      "3 bẫy kinh điển: $\\text{F}_2$ không đẩy được $\\text{Cl}_2$ khỏi dung dịch muối; $\\text{F}$ không có số oxi hóa dương; $\\text{AgF}$ tan nên không tạo kết tủa.",
+      "Nước biển chứa $65\\text{ g Br}^-/\\text{tấn}$: dùng bảo toàn nguyên tố Br kết hợp chia hiệu suất $H\\%$ để tính lượng nước biển."
+    ],
+    "miniExample": "Cho $15,8\\text{ g } \\text{KMnO}_4$ ($0,1\\text{ mol}$) tác dụng $\\text{HCl}$ đặc dư: $n_{\\text{Cl}_2} = 0,1 \\times \\frac{5}{2} = 0,25\\text{ mol} \\Rightarrow V = 0,25 \\times 24,79 \\approx 6,198\\text{ L}$ (đkc)."
+  },
+  "tsaStream": {
+    "focus": "Trọng tâm TSA: Bộ dụng cụ thí nghiệm điều chế và làm khô khí $\\text{Cl}_2$ sạch trong PTN; giải thích vì sao không dùng phương pháp sulfate để điều chế $\\text{HBr}, \\text{HI}$ tinh khiết; điện phân có/không màng ngăn.",
+    "tips": [
+      "Thứ tự bình rửa khí điều chế $\\text{Cl}_2$: Bình 1 chứa dung dịch **$\\text{NaCl}$ bão hòa** (giữ khí $\\text{HCl}$ lẫn theo) $\\rightarrow$ Bình 2 chứa **$\\text{H}_2\\text{SO}_4$ đặc** (hút hơi nước). Tuyệt đối không đảo ngược thứ tự!",
+      "Trên miệng bình thu khí $\\text{Cl}_2$ đặt bông tẩm dung dịch $\\text{NaOH}$ để hấp thụ khí $\\text{Cl}_2$ độc dư.",
+      "Không điều chế $\\text{HBr}, \\text{HI}$ bằng $\\text{NaX} + \\text{H}_2\\text{SO}_4$ đặc vì $\\text{Br}^-, \\text{I}^-$ khử mạnh $\\text{H}_2\\text{SO}_4$ đặc tạo tạp chất $\\text{SO}_2, \\text{H}_2\\text{S}$ và $\\text{Br}_2, \\text{I}_2$."
+    ],
+    "miniExample": "Trong sơ đồ điều chế $\\text{Cl}_2$ khô, nếu đưa $\\text{Cl}_2$ qua $\\text{H}_2\\text{SO}_4$ đặc trước rồi mới qua $\\text{NaCl}$ bão hòa thì khí thu được vẫn bị ẩm do đi qua dung dịch nước sau cùng."
+  },
+  "practice": [
+    {
+      "id": "hh10-c6-q1",
+      "question": "Trong các dung dịch hydrohalic acid sau, dãy nào được sắp xếp theo chiều tăng dần tính acid?",
+      "options": [
+        "$\\text{HI} < \\text{HBr} < \\text{HCl} < \\text{HF}$",
+        "$\\text{HF} < \\text{HCl} < \\text{HBr} < \\text{HI}$",
+        "$\\text{HCl} < \\text{HF} < \\text{HBr} < \\text{HI}$",
+        "$\\text{HF} < \\text{HI} < \\text{HBr} < \\text{HCl}$"
+      ],
+      "correctIndex": 1,
+      "explanation": "Bước 1: Từ $\\text{HF}$ đến $\\text{HI}$, bán kính halogen tăng dần làm độ dài liên kết $\\text{H}-\\text{X}$ tăng và năng lượng liên kết giảm.\nBước 2: Khả năng phân li ra $\\text{H}^+$ tăng dần nên tính acid tăng từ $\\text{HF}$ (yếu) đến $\\text{HI}$ (rất mạnh). Chốt từ khóa: $\\text{HF} < \\text{HCl} < \\text{HBr} < \\text{HI}$."
+    },
+    {
+      "id": "hh10-c6-q2",
+      "question": "Có 4 ống nghiệm mất nhãn đựng riêng biệt các dung dịch: $\\text{NaF}, \\text{NaCl}, \\text{NaBr}, \\text{NaI}$. Thuốc thử duy nhất để phân biệt cả 4 dung dịch trên là:",
+      "options": [
+        "Dung dịch $\\text{HCl}$",
+        "Dung dịch $\\text{BaCl}_2$",
+        "Dung dịch $\\text{AgNO}_3$",
+        "Dung dịch $\\text{NaOH}$"
+      ],
+      "correctIndex": 2,
+      "explanation": "Bước 1: Nhỏ dung dịch $\\text{AgNO}_3$ vào 4 ống nghiệm sẽ thu được 4 hiện tượng khác nhau rõ rệt.\nBước 2: $\\text{NaF}$ không hiện tượng ($\\text{AgF}$ tan), $\\text{NaCl}$ kết tủa trắng ($\\text{AgCl}$), $\\text{NaBr}$ kết tủa vàng nhạt ($\\text{AgBr}$), $\\text{NaI}$ kết tủa vàng đậm ($\\text{AgI}$). Chốt từ khóa: $\\text{AgNO}_3$ phân biệt 4 ion halide."
+    },
+    {
+      "id": "hh10-c6-q3",
+      "question": "Cho $15,8\\text{ gam}$ $\\text{KMnO}_4$ rắn tác dụng hoàn toàn với dung dịch $\\text{HCl}$ đặc, dư. Thể tích khí $\\text{Cl}_2$ thu được ở đkc ($25\\ ^\\circ\\text{C}, 1\\text{ bar}$) là:",
+      "options": [
+        "2,479 L",
+        "4,958 L",
+        "6,198 L",
+        "12,395 L"
+      ],
+      "correctIndex": 2,
+      "explanation": "Bước 1: Tính $n_{\\text{KMnO}_4} = \\frac{15,8}{158} = 0,1\\text{ mol}$.\nBước 2: Bảo toàn electron: $5n_{\\text{KMnO}_4} = 2n_{\\text{Cl}_2} \\Rightarrow n_{\\text{Cl}_2} = \\frac{0,1 \\times 5}{2} = 0,25\\text{ mol}$.\nBước 3: Thể tích khí ở đkc: $V_{\\text{Cl}_2} = 0,25 \\times 24,79 = 6,1975\\text{ L} \\approx 6,198\\text{ L}$. Chốt từ khóa: $5n_{\\text{KMnO}_4} = 2n_{\\text{Cl}_2}$."
+    },
+    {
+      "id": "hh10-c6-q4",
+      "question": "Xét các tính chất hóa học và ứng dụng thực tiễn của nhóm halogen qua 4 phát biểu sau:\n(a) Sục khí $\\text{F}_2$ vào dung dịch $\\text{NaCl}$ sẽ đẩy được khí $\\text{Cl}_2$ ra khỏi muối vì tính oxi hóa của $\\text{F}_2$ mạnh hơn $\\text{Cl}_2$.\n(b) Không thể dùng $\\text{H}_2\\text{SO}_4$ đặc tác dụng với $\\text{NaBr}$ hoặc $\\text{NaI}$ để điều chế $\\text{HBr}, \\text{HI}$ tinh khiết vì ion $\\text{Br}^-, \\text{I}^-$ khử mạnh $\\text{H}_2\\text{SO}_4$ đặc tạo ra sản phẩm phụ $\\text{SO}_2, \\text{H}_2\\text{S}$ và đơn chất halogen.\n(c) Dung dịch $\\text{HF}$ tuy là acid yếu nhưng ăn mòn được thủy tinh do phản ứng với $\\text{SiO}_2$.\n(d) Trong công nghiệp, điện phân dung dịch $\\text{NaCl}$ bão hòa không có màng ngăn là phương pháp chuẩn để thu riêng khí $\\text{Cl}_2$ và dung dịch $\\text{NaOH}$.\nTổ hợp đánh giá Đúng/Sai lần lượt cho (a), (b), (c), (d) là:",
+      "options": [
+        "Sai – Đúng – Đúng – Sai",
+        "Đúng – Đúng – Đúng – Sai",
+        "Sai – Đúng – Sai – Sai",
+        "Sai – Sai – Đúng – Đúng"
+      ],
+      "correctIndex": 0,
+      "explanation": "Bước 1: Ý (a) Sai vì $\\text{F}_2$ phản ứng mãnh liệt với nước tạo $\\text{HF}$ và $\\text{O}_2$, không đẩy được $\\text{Cl}_2$ trong dung dịch nước.\nBước 2: Ý (b) Đúng vì tính khử của $\\text{Br}^-, \\text{I}^-$ mạnh hơn $\\text{Cl}^-$ nên khử được $\\text{H}_2\\text{SO}_4$ đặc.\nBước 3: Ý (c) Đúng theo phương trình $\\text{SiO}_2 + 4\\text{HF} \\rightarrow \\text{SiF}_4\\uparrow + 2\\text{H}_2\\text{O}$.\nBước 4: Ý (d) Sai vì muốn thu riêng $\\text{Cl}_2$ và $\\text{NaOH}$ bắt buộc phải dùng màng ngăn (không màng ngăn sẽ tạo nước Javel). Chốt từ khóa: $\\text{F}_2$ phá nước; điện phân cần màng ngăn."
+    },
+    {
+      "id": "hh10-c6-q5",
+      "question": "Trong nước biển, nồng độ trung bình của ion $\\text{Br}^-$ là $65\\text{ mg/kg}$ nước biển (tức $65\\text{ g/tấn}$ nước biển). Người ta dùng khí $\\text{Cl}_2$ oxi hóa $\\text{Br}^-$ trong nước biển để sản xuất $\\text{Br}_2$ theo phương trình $\\text{Cl}_2 + 2\\text{Br}^- \\rightarrow 2\\text{Cl}^- + \\text{Br}_2$. Để thu được $1,04\\text{ kg } \\text{Br}_2$ với hiệu suất toàn quá trình đạt $80\\%$, cần xử lý tối thiểu bao nhiêu tấn nước biển?",
+      "options": [
+        "12 tấn",
+        "16 tấn",
+        "20 tấn",
+        "25 tấn"
+      ],
+      "correctIndex": 2,
+      "explanation": "Bước 1: Bảo toàn nguyên tố $\\text{Br}$: để tạo $1,04\\text{ kg}$ ($1040\\text{ g}$) $\\text{Br}_2$, khối lượng ion $\\text{Br}^-$ cần theo lý thuyết bằng đúng $1040\\text{ g}$.\nBước 2: Vì hiệu suất đạt $80\\%$, lượng $\\text{Br}^-$ thực tế cần có là $m_{\\text{Br}^-} = \\frac{1040}{0,80} = 1300\\text{ g}$.\nBước 3: Do mỗi tấn nước biển chứa $65\\text{ g } \\text{Br}^-$, khối lượng nước biển cần xử lý là $\\frac{1300}{65} = 20\\text{ tấn}$. Chốt từ khóa: bảo toàn $\\text{Br}$ + chia hiệu suất $0,80$."
+    }
+  ]
+}

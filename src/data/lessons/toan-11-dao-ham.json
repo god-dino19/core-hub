@@ -1,0 +1,118 @@
+{
+  "id": "toan-11-dao-ham",
+  "title": "Đạo hàm và Ứng dụng tiếp tuyến, Vận tốc tức thời",
+  "subject": "toan",
+  "grade": "11",
+  "scope": "BOTH",
+  "examScope": "BOTH",
+  "estimatedMinutes": 20,
+  "visualModelId": "math-graph-explorer",
+  "tags": [
+    "Toán 11",
+    "Đạo hàm",
+    "Tiếp tuyến",
+    "HSA",
+    "TSA"
+  ],
+  "essence3Min": "Khi chạy xe máy từ Hà Nội về Hải Phòng $100\\text{ km}$ hết $2$ giờ, vận tốc trung bình là $50\\text{ km/h}$ — nhưng con số nhảy liên tục trên công-tơ-mét tại đúng giây bạn vặn ga vượt xe tải mới là **vận tốc tức thời**. Trong Toán học, đạo hàm $f'(x_0)$ chính là **tốc độ biến thiên tức thời** của đại lượng $f(x)$.\n\nVề mặt Vật lí, đạo hàm cấp một của quãng đường $s(t)$ là vận tốc $v(t) = s'(t)$ và đạo hàm cấp hai $s''(t) = v'(t)$ là gia tốc $a(t)$. Về mặt Hình học, nếu phóng to đường cong quanh điểm $M$, nó trông như một đoạn thẳng tiếp xúc với đồ thị gọi là **tiếp tuyến**, và đạo hàm $f'(x_0)$ chính là **độ dốc (hệ số góc $k$)** của tiếp tuyến đó: $f'(x_0) > 0$ là đồ thị đang lên dốc, $f'(x_0) < 0$ là đang xuống dốc, $f'(x_0) = 0$ là nằm ngang.",
+  "coreFormulas": [
+    {
+      "label": "Đạo hàm đa thức, căn & quy tắc tính",
+      "latex": "(u^n)' = n u^{n-1} u';\\quad (\\sqrt{u})' = \\frac{u'}{2\\sqrt{u}};\\quad (uv)' = u'v + uv';\\quad \\left(\\frac{u}{v}\\right)' = \\frac{u'v - uv'}{v^2}",
+      "note": "**Lỗi số 1:** Đạo hàm hàm hợp mà quên nhân $u'$ (ví dụ viết sai $(\\sin 2x)' = \\cos 2x$, đúng phải là $2\\cos 2x$)."
+    },
+    {
+      "label": "Đạo hàm hàm lượng giác",
+      "latex": "(\\sin u)' = u'\\cos u;\\quad (\\cos u)' = -u'\\sin u;\\quad (\\tan u)' = \\frac{u'}{\\cos^2 u};\\quad (\\cot u)' = -\\frac{u'}{\\sin^2 u}",
+      "note": "Đạo hàm các hàm bắt đầu bằng chữ *c* ($\\cos, \\cot$) luôn mang dấu trừ. **Lỗi sai kinh điển:** Quên dấu trừ ở $(\\cos u)'$ hoặc lẫn sang nguyên hàm."
+    },
+    {
+      "label": "Đạo hàm hàm mũ – lôgarit & hàm nhất biến",
+      "latex": "(e^u)' = u' e^u;\\quad (a^u)' = u' a^u \\ln a;\\quad (\\ln u)' = \\frac{u'}{u};\\quad (\\log_a u)' = \\frac{u'}{u\\ln a};\\quad \\left(\\frac{ax+b}{cx+d}\\right)' = \\frac{ad-bc}{(cx+d)^2}",
+      "note": "**Lỗi sai kinh điển:** Lẫn vị trí $\\ln a$ (mũ thì nhân $\\ln a$, lôgarit thì chia $\\ln a$)."
+    },
+    {
+      "label": "Phương trình tiếp tuyến & Bẫy song song",
+      "latex": "y = f'(x_0)(x - x_0) + y_0",
+      "note": "Nếu tiếp tuyến song song đường $d: y = kx + b$ thì giải $f'(x_0) = k$. **Lỗi sai kinh điển:** Quên viết ra PT tiếp tuyến để loại trường hợp tiếp tuyến bị trùng với đường thẳng $d$."
+    }
+  ],
+  "hsaStream": {
+    "focus": "Tính đạo hàm hàm hợp, viết phương trình tiếp tuyến (tiếp tuyến song song / vuông góc) và bài toán vận tốc, gia tốc tức thời.",
+    "tips": [
+      "Phím đạo hàm tại một điểm `d/dx` trên Casio (`SHIFT` + phím tích phân ở fx-580VN X; `CATALOG -> Func Analysis -> Derivative` ở fx-880BTG) giúp kiểm tra mọi bài tính đạo hàm: chọn $x = 1,23$, tính $\\frac{d}{dx}f(x)|_{x=1,23}$ rồi trừ giá trị từng đáp án tại $x=1,23$, đáp án ra $\\approx 0$ là đúng.",
+      "Luôn thử lại phương trình tiếp tuyến song song bằng cách so sánh tung độ gốc với đường thẳng đề cho để tránh bẫy trùng nhau."
+    ],
+    "miniExample": "Với $y = \\frac{x+2}{x-1}$ song song $3x+y+2=0$, giải $y'=-3$ được $x_0=2$ (nhận) và $x_0=0$ (tiếp tuyến $y=-3x-2$ trùng đường $d$, loại!)."
+  },
+  "tsaStream": {
+    "focus": "Kết hợp định nghĩa đạo hàm với giới hạn hàm hợp và bài toán Vật lí dao động điều hòa bằng đạo hàm cấp 1, cấp 2.",
+    "tips": [
+      "Với dạng $\\lim_{x \\to 1} \\frac{f(g(x)) - f(g(1))}{x - 1}$, nhận diện ngay đó là đạo hàm hàm hợp $[f(g(x))]'|_{x=1} = f'(g(1)) \\cdot g'(1)$.",
+      "Nhớ $v(t) = s'(t)$ và $a(t) = v'(t) = s''(t)$; chất điểm dừng lại tức thời khi $v(t) = 0$."
+    ],
+    "miniExample": "Cho $f'(3) = 10$, tính $\\lim_{x\\to 1}\\frac{f(2x^2+1)-f(3)}{x-1} = f'(3)\\cdot (4x)|_{x=1} = 10 \\cdot 4 = 40$ (Câu 10 Cẩm nang TSA)."
+  },
+  "practice": [
+    {
+      "id": "t11-cd16-q1",
+      "question": "Đạo hàm của hàm số $y = \\ln(x^2 + 1) + e^{2x}$ là:",
+      "options": [
+        "$y' = \\frac{1}{x^2 + 1} + e^{2x}$",
+        "$y' = \\frac{2x}{x^2 + 1} + 2e^{2x}$",
+        "$y' = \\frac{2x}{x^2 + 1} + e^{2x}$",
+        "$y' = \\frac{2}{x^2 + 1} + 2e^{2x}$"
+      ],
+      "correctIndex": 1,
+      "explanation": "Áp dụng quy tắc hàm hợp $(\\ln u)' = \\frac{u'}{u}$ và $(e^v)' = v'e^v$ thu được $y' = \\frac{2x}{x^2+1} + 2e^{2x}$. Phương án A quên nhân $u'$ ở cả hai số hạng; C quên nhân $2$ ở $e^{2x}$; D tính sai $(x^2+1)' = 2$."
+    },
+    {
+      "id": "t11-cd16-q2",
+      "question": "Hệ số góc của tiếp tuyến với đồ thị hàm số $y = x^3 - 3x^2 + 2$ tại điểm có hoành độ $x_0 = 3$ bằng bao nhiêu?",
+      "options": [
+        "2",
+        "6",
+        "9",
+        "27"
+      ],
+      "correctIndex": 2,
+      "explanation": "Ta có $y' = 3x^2 - 6x$, nên hệ số góc tại $x_0 = 3$ là $k = y'(3) = 3(9) - 6(3) = 9$. Bẫy hay gặp là thay vào hàm gốc tính tung độ $y(3) = 2$ thay vì đạo hàm $y'(3)$."
+    },
+    {
+      "id": "t11-cd16-q3",
+      "question": "Một chất điểm chuyển động thẳng có phương trình quãng đường $s(t) = t^3 - 6t^2 + 9t + 2$ ($t$ tính bằng giây, $s$ tính bằng mét). Xét các khẳng định sau:\na) Vận tốc tức thời của chất điểm tại thời điểm $t = 2\\text{ s}$ là $-3\\text{ m/s}$.\nb) Gia tốc của chất điểm tại thời điểm $t = 3\\text{ s}$ là $6\\text{ m/s}^2$.\nc) Chất điểm dừng lại tức thời tại hai thời điểm $t = 1\\text{ s}$ và $t = 3\\text{ s}$.\nd) Gia tốc của chất điểm luôn dương với mọi $t > 0$.\nTổ hợp kết quả nào sau đây chính xác?",
+      "options": [
+        "a) Đúng, b) Đúng, c) Đúng, d) Sai",
+        "a) Đúng, b) Sai, c) Đúng, d) Sai",
+        "a) Đúng, b) Đúng, c) Sai, d) Sai",
+        "a) Đúng, b) Đúng, c) Đúng, d) Đúng"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ta có $v(t) = s'(t) = 3t^2 - 12t + 9$ và $a(t) = v'(t) = 6t - 12$. Ý (a) đúng vì $v(2) = 12 - 24 + 9 = -3\\text{ m/s}$. Ý (b) đúng vì $a(3) = 18 - 12 = 6\\text{ m/s}^2$. Ý (c) đúng vì $v(t) = 0 \\Leftrightarrow t = 1$ hoặc $t = 3$. Ý (d) sai vì trên $(0; 2)$ có $a(t) < 0$."
+    },
+    {
+      "id": "t11-cd16-q4",
+      "question": "Số tiếp tuyến của đồ thị hàm số $y = \\frac{x + 2}{x - 1}$ song song với đường thẳng $d: 3x + y + 2 = 0$ là:",
+      "options": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ],
+      "correctIndex": 1,
+      "explanation": "Đường thẳng $d: y = -3x - 2$ có hệ số góc $k = -3$. Ta có $y' = \\frac{-3}{(x-1)^2} = -3 \\Leftrightarrow (x - 1)^2 = 1 \\Leftrightarrow x_0 = 2$ hoặc $x_0 = 0$. Tại $x_0 = 2 \\Rightarrow y_0 = 4$, tiếp tuyến là $y = -3(x - 2) + 4 = -3x + 10$ (song song với $d$, nhận). Tại $x_0 = 0 \\Rightarrow y_0 = -2$, tiếp tuyến là $y = -3x - 2$ (trùng với $d$, loại). Vậy chỉ có đúng $1$ tiếp tuyến thỏa mãn."
+    },
+    {
+      "id": "t11-cd16-q5",
+      "question": "Cho hàm số $y = f(x)$ xác định và có đạo hàm trên $\\mathbb{R}$, thỏa mãn $\\lim_{x \\to 3} \\frac{f(x) - f(3)}{x - 3} = 10$. Giới hạn $L = \\lim_{x \\to 1} \\frac{f(2x^2 + 1) - f(3)}{x - 1}$ bằng:",
+      "options": [
+        "10",
+        "20",
+        "30",
+        "40"
+      ],
+      "correctIndex": 3,
+      "explanation": "Theo định nghĩa đạo hàm, giả thiết cho $f'(3) = 10$. Đặt $g(x) = f(2x^2 + 1)$, nhận thấy $g(1) = f(3)$, nên giới hạn cần tìm chính là đạo hàm của hàm hợp $g(x)$ tại $x = 1$: $L = g'(1) = f'(2\\cdot 1^2 + 1) \\cdot (4\\cdot 1) = f'(3) \\cdot 4 = 10 \\cdot 4 = 40$. Bẫy hay gặp là quên nhân đạo hàm bên trong $(2x^2+1)' = 4x$."
+    }
+  ]
+}

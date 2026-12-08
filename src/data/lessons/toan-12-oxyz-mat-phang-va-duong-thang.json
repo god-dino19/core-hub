@@ -1,0 +1,93 @@
+{
+  "id": "toan-12-oxyz-mat-phang-va-duong-thang",
+  "title": "Oxyz: Phương trình Mặt phẳng, Đường thẳng & Góc – Khoảng cách",
+  "subject": "toan",
+  "grade": "12",
+  "scope": "BOTH",
+  "examScope": "BOTH",
+  "estimatedMinutes": 15,
+  "visualModelId": "math-3d-geometry",
+  "tags": [
+    "Toán 12",
+    "Oxyz",
+    "HSA",
+    "TSA"
+  ],
+  "essence3Min": "Hãy hình dung bạn đang thiết lập tọa độ cho một **mái nhà phẳng** và một **tuyến cáp treo chạy thẳng** trong không gian 3D. Để cố định mái nhà, bạn chỉ cần 1 điểm neo và 1 cây cột chống cắm vuông góc vào mái (**vectơ pháp tuyến $\\vec{n}$**); còn để cố định đường cáp treo, bạn cần 1 trạm xuất phát và hướng chạy của dây cáp (**vectơ chỉ phương $\\vec{u}$**).\n\nChuyên đề này giúp bạn làm chủ 2 đối tượng nền tảng của hệ tọa độ $Oxyz$:\n- **Mặt phẳng $(P)$**: Xác định bởi 1 điểm đi qua và **vectơ pháp tuyến $\\vec{n}$** cắm vuông góc vào mặt phẳng. Khi biết 2 vectơ chỉ phương song song hoặc nằm trên mặt phẳng, chỉ cần lấy **tích có hướng** $[\\vec{u}_1, \\vec{u}_2]$ là ra ngay $\\vec{n}$.\n- **Đường thẳng $d$**: Xác định bởi 1 điểm và **vectơ chỉ phương $\\vec{u}$**. Dạng **phương trình tham số** cực mạnh cho bài tìm giao điểm và hình chiếu vuông góc vì mọi điểm thuộc $d$ chỉ phụ thuộc đúng 1 tham số $t$.\n- **Góc và Khoảng cách**: Giúp đo độ lệch và cự ly giữa điểm, đường và mặt trong không gian 3 chiều một cách chính xác tuyệt đối.",
+  "coreFormulas": [
+    {
+      "label": "Phương trình Mặt phẳng (P)",
+      "latex": "A(x-x_0)+B(y-y_0)+C(z-z_0)=0 \\Leftrightarrow Ax+By+Cz+D=0; \\quad \\frac{x}{a}+\\frac{y}{b}+\\frac{z}{c}=1",
+      "note": "Phương trình đoạn chắn đi qua $(a;0;0), (0;b;0), (0;0;c)$. **Lỗi sai kinh điển:** Quên kiểm tra điểm đi qua khi viết mặt phẳng song song với $(P)$ dẫn đến mặt phẳng mới bị trùng với $(P)$."
+    },
+    {
+      "label": "Phương trình Đường thẳng d",
+      "latex": "\\begin{cases} x=x_0+at \\\\ y=y_0+bt \\\\ z=z_0+ct \\end{cases} \\quad ; \\quad \\frac{x-x_0}{a}=\\frac{y-y_0}{b}=\\frac{z-z_0}{c}",
+      "note": "Dạng tham số (trái) và chính tắc (phải, với $abc \\ne 0$). **Lỗi sai kinh điển:** Đọc nhầm dấu điểm đi qua ở phương trình chính tắc (ví dụ $\\frac{x+1}{2}$ thì $x_0 = -1$, không phải $+1$)."
+    },
+    {
+      "label": "Khoảng cách từ điểm đến mặt phẳng & đường thẳng",
+      "latex": "d(M_0, (P)) = \\frac{|Ax_0+By_0+Cz_0+D|}{\\sqrt{A^2+B^2+C^2}}; \\quad d(M_0, d) = \\frac{|[\\overrightarrow{AM_0}, \\vec{u}_d]|}{|\\vec{u}_d|}",
+      "note": "Với $A \\in d$. **Lỗi sai kinh điển:** Quên trị tuyệt đối ở tử số hoặc quên chia cho độ dài mẫu số $\\sqrt{A^2+B^2+C^2}$ (hoặc $|\\vec{u}_d|$)."
+    },
+    {
+      "label": "Công thức Góc & Khoảng cách 2 đường chéo nhau",
+      "latex": "\\cos(d_1, d_2) = \\frac{|\\vec{u}_1\\cdot\\vec{u}_2|}{|\\vec{u}_1|\\cdot|\\vec{u}_2|}; \\quad \\sin(d, (P)) = \\frac{|\\vec{u}_d\\cdot\\vec{n}_P|}{|\\vec{u}_d|\\cdot|\\vec{n}_P|}; \\quad d(d_1, d_2) = \\frac{|[\\vec{u}_1, \\vec{u}_2]\\cdot\\overrightarrow{M_1M_2}|}{|[\\vec{u}_1, \\vec{u}_2]|}",
+      "note": "Góc giữa 2 mặt phẳng dùng $\\cos((P),(Q)) = \\frac{|\\vec{n}_P\\cdot\\vec{n}_Q|}{|\\vec{n}_P|\\cdot|\\vec{n}_Q|}$. **Lỗi sai kinh điển:** Nhầm $\\sin$ thành $\\cos$ khi tính góc giữa đường thẳng và mặt phẳng."
+    }
+  ],
+  "hsaStream": {
+    "focus": "Mảng xuất hiện dày đặc nhất ở Phần 1 HSA. Thành thạo chế độ Vector 3D trên Casio fx-580VN X và fx-880BTG để tính siêu tốc tích có hướng, khoảng cách và góc.",
+    "tips": [
+      "Dùng Casio (MENU 5 trên 580VN X hoặc Vector trên 880BTG) tính tích có hướng $[\\vec{u}, \\vec{v}]$ và $d(d_1, d_2)$ chỉ trong 15 giây, tránh nhầm dấu khi tính tay.",
+      "Mẹo chiếu đoạn thẳng siêu gọn: nếu $H, K$ là hình chiếu của $M, N$ lên đường thẳng $d$, không cần tìm tọa độ $H, K$ mà tính thẳng $HK = \\frac{|\\overrightarrow{MN}\\cdot\\vec{u}_d|}{|\\vec{u}_d|}$."
+    ],
+    "miniExample": "Cho $M(2;0;1)$, $N(0;1;-2)$ và $\\vec{u}_d=(2;1;-2)$. Độ dài hình chiếu $HK$ của $MN$ lên $d$ là $\\frac{|-4+1+6|}{\\sqrt{4+1+4}} = 1$."
+  },
+  "tsaStream": {
+    "focus": "Kiểm tra bản chất vị trí tương đối (cắt, song song, trùng), đọc nhanh vectơ từ phương trình và ứng dụng mẹo chiếu đoạn thẳng không cần tìm tọa độ hình chiếu.",
+    "tips": [
+      "Luôn kiểm tra điều kiện điểm đi qua không thuộc mặt phẳng gốc trước khi kết luận hai mặt phẳng song song.",
+      "Thử thay tọa độ điểm đặc biệt vào phương trình để loại nhanh phương án sai trong các câu Đúng/Sai nhiều mệnh đề."
+    ],
+    "miniExample": "Mặt phẳng $(Q)$ qua $M(1;0;1)$ có $\\vec{n}=(1;-2;2)$ và $(P): x-2y+2z-3=0$. Vì $1-0+2-3=0$ nên $M\\in(P)$, suy ra $(Q)$ trùng $(P)$ chứ không song song."
+  },
+  "practice": [
+    {
+      "id": "t12-cd21-1-q1",
+      "question": "Trong không gian $Oxyz$, khoảng cách từ điểm $M(1; -2; 3)$ đến mặt phẳng $(P): 2x - y + 2z + 5 = 0$ bằng bao nhiêu?",
+      "options": [
+        "5",
+        "15",
+        "3",
+        "11/3"
+      ],
+      "correctIndex": 0,
+      "explanation": "Áp dụng công thức khoảng cách: $d(M, (P)) = \\frac{|2(1) - (-2) + 2(3) + 5|}{\\sqrt{2^2 + (-1)^2 + 2^2}} = \\frac{|2 + 2 + 6 + 5|}{3} = \\frac{15}{3} = 5$. Bẫy hay gặp là quên đổi dấu $-(-2) = +2$ (ra $11/3$) hoặc quên chia cho mẫu số $3$ (ra $15$)."
+    },
+    {
+      "id": "t12-cd21-1-q2",
+      "question": "Trong không gian $Oxyz$, cho mặt phẳng $(P): x - 2y + 2z - 3 = 0$ và đường thẳng $d: \\frac{x - 1}{2} = \\frac{y + 1}{1} = \\frac{z}{2}$. Xét 4 khẳng định sau:\n(a) Điểm $A(1; -1; 0)$ thuộc cả đường thẳng $d$ và mặt phẳng $(P)$.\n(b) Giá trị $\\sin$ của góc giữa đường thẳng $d$ và mặt phẳng $(P)$ bằng $\\frac{4}{9}$.\n(c) Mặt phẳng $(Q)$ đi qua $M(1; 0; 1)$ và nhận $\\vec{n} = (1; -2; 2)$ làm vectơ pháp tuyến song song với mặt phẳng $(P)$.\n(d) Đường thẳng $d$ cắt mặt phẳng $(P)$ tại đúng một điểm.\nTổ hợp Đúng/Sai theo thứ tự (a)-(b)-(c)-(d) nào sau đây là chính xác?",
+      "options": [
+        "Đúng – Đúng – Sai – Đúng",
+        "Đúng – Sai – Sai – Đúng",
+        "Đúng – Đúng – Đúng – Đúng",
+        "Sai – Đúng – Sai – Đúng"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ý (a) đúng vì thay $A(1; -1; 0)$ thỏa cả phương trình $d$ lẫn $(P)$. Ý (b) đúng vì $\\vec{u}_d = (2; 1; 2)$ ($|\\vec{u}_d|=3$) và $\\vec{n}_P = (1; -2; 2)$ ($|\\vec{n}_P|=3$), nên $\\sin(d, (P)) = \\frac{|2 - 2 + 4|}{3\\cdot 3} = \\frac{4}{9}$. Ý (c) sai vì thay $M(1; 0; 1)$ vào $(P)$ được $1 - 0 + 2 - 3 = 0 \\Rightarrow M \\in (P)$, nên $(Q)$ trùng với $(P)$ chứ không song song. Ý (d) đúng vì $\\vec{u}_d \\cdot \\vec{n}_P = 4 \\ne 0$."
+    },
+    {
+      "id": "t12-cd21-1-q3",
+      "question": "Trong không gian $Oxyz$, cho hai điểm $M(2; 0; 1)$, $N(0; 1; -2)$ và đường thẳng $d: \\begin{cases} x = 3 + 2t \\\\ y = 1 + t \\\\ z = 2 - 2t \\end{cases}$. Gọi $H, K$ lần lượt là hình chiếu vuông góc của $M, N$ lên đường thẳng $d$. Độ dài đoạn thẳng $HK$ bằng bao nhiêu?",
+      "options": [
+        "1",
+        "3",
+        "1/3",
+        "9"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ta có $\\overrightarrow{MN} = (-2; 1; -3)$ và $\\vec{u}_d = (2; 1; -2)$ ($|\\vec{u}_d| = 3$). Vì $HK$ là độ dài hình chiếu của $\\overrightarrow{MN}$ lên phương $\\vec{u}_d$ nên $HK = \\frac{|\\overrightarrow{MN} \\cdot \\vec{u}_d|}{|\\vec{u}_d|} = \\frac{|(-2)(2) + 1(1) + (-3)(-2)|}{3} = \\frac{3}{3} = 1$. Bẫy hay gặp là đi tìm tọa độ từng hình chiếu $H, K$ mất nhiều thời gian dễ nhầm dấu, hoặc quên chia cho $|\\vec{u}_d| = 3$ (chọn nhầm 3)."
+    }
+  ]
+}

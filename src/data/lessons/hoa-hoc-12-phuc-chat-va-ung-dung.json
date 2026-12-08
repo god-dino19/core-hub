@@ -1,0 +1,73 @@
+{
+  "id": "hoa-hoc-12-phuc-chat-va-ung-dung",
+  "title": "Sơ lược về phức chất, phản ứng thế phối tử và ứng dụng",
+  "subject": "hoa_hoc",
+  "grade": "12",
+  "scope": "BOTH",
+  "examScope": "BOTH",
+  "estimatedMinutes": 15,
+  "visualModelId": "chem-molecule-3d",
+  "tags": [
+    "Hóa học 12",
+    "HSA",
+    "TSA",
+    "IUPAC",
+    "Phức chất",
+    "Thế phối tử"
+  ],
+  "essence3Min": "Nguyên tử hoặc ion kim loại chuyển tiếp có nhiều orbital trống đóng vai trò **nguyên tử trung tâm** (chất nhận cặp electron), còn các phân tử trung hòa ($\\text{H}_2\\text{O}, \\text{NH}_3, \\text{CO}$) hoặc anion ($\\text{Cl}^-, \\text{OH}^-, \\text{CN}^-$) có cặp electron hóa trị riêng đóng vai trò **phối tử** (chất cho cặp electron) liên kết cho – nhận tạo thành **phức chất**.\n\nKhi thay đổi phối tử bao quanh cùng một nguyên tử trung tâm $\\text{Cu}^{2+}$ (phản ứng thế phối tử), màu dung dịch biến đổi rất rõ rệt: dung dịch $\\text{CuSO}_4$ chứa phức aqua $[\\text{Cu(H}_2\\text{O)}_6]^{2+}$ **màu xanh nhạt**; nhỏ $\\text{NaOH}$ tạo **kết tủa xanh nhạt $[\\text{Cu(OH)}_2(\\text{H}_2\\text{O)}_4]$**, nhỏ tiếp $\\text{NH}_3$ dư thì kết tủa tan tạo dung dịch **màu xanh lam đậm** ($[\\text{Cu(NH}_3)_4(\\text{H}_2\\text{O)}_2]^{2+}$); còn khi nhỏ dư $\\text{HCl}$ đặc, dung dịch chuyển sang **màu vàng** ($[\\text{CuCl}_4]^{2-}$).",
+  "coreFormulas": [
+    {
+      "label": "Dạng hình học cơ bản của phức chất",
+      "latex": "[\\text{ML}_4]: \\text{tứ diện } ([\\text{CuCl}_4]^{2-})\\ /\\ \\text{vuông phẳng } ([\\text{PtCl}_4]^{2-},\\ [\\text{PtCl}_2(\\text{NH}_3)_2]); \\quad [\\text{ML}_6]: \\text{bát diện } ([\\text{Cu(H}_2\\text{O)}_6]^{2+})",
+      "note": "Cisplatin $[\\text{PtCl}_2(\\text{NH}_3)_2]$ có dạng vuông phẳng, được ứng dụng làm thuốc hóa trị ung thư; Hemoglobin (phức $\\text{Fe}^{2+}$) vận chuyển $\\text{O}_2$ trong máu; Chlorophyll (phức $\\text{Mg}^{2+}$) giúp quang hợp."
+    },
+    {
+      "label": "Chuỗi phản ứng thế phối tử đổi màu của phức aqua Cu2+",
+      "latex": "[\\text{Cu(H}_2\\text{O)}_6]^{2+} + 4\\text{Cl}^- \\rightleftharpoons [\\text{CuCl}_4]^{2-}\\ (\\text{vàng}) + 6\\text{H}_2\\text{O}",
+      "note": "Phản ứng tạo phức đồng-ammonia: $[\\text{Cu(OH)}_2(\\text{H}_2\\text{O)}_4] + 4\\text{NH}_3 \\rightarrow [\\text{Cu(NH}_3)_4(\\text{H}_2\\text{O)}_2]^{2+}\\ (\\text{xanh lam đậm}) + 2\\text{OH}^- + 2\\text{H}_2\\text{O}$."
+    }
+  ],
+  "hsaStream": {
+    "focus": "Trọng tâm HSA: Xác định nguyên tử trung tâm, số phối tử, điện tích phức chất, dạng hình học và giải thích hiện tượng đổi màu trong phản ứng thế phối tử.",
+    "tips": [
+      "Cách tính nhanh điện tích nguyên tử trung tâm: Tổng điện tích phức = (Số oxi hóa nguyên tử trung tâm) + (Tổng điện tích các phối tử).",
+      "Ví dụ: $[\\text{PtCl}_4]^{2-}$ có $4\\text{Cl}^-$ (tổng $-4$) mà ion phức là $-2$ nên nguyên tử trung tâm là $\\text{Pt}^{2+}$; $[\\text{Fe(CO)}_5]$ có phối tử $\\text{CO}$ trung hòa nên nguyên tử trung tâm là $\\text{Fe}$ (số oxi hóa $0$)."
+    ],
+    "miniExample": "Ba phức $[\\text{Cu(H}_2\\text{O)}_6]^{2+}$ (xanh), $[\\text{Cu(NH}_3)_4(\\text{H}_2\\text{O)}_2]^{2+}$ (xanh lam đậm) và $[\\text{CuCl}_4]^{2-}$ (vàng) đều có chung nguyên tử trung tâm $\\text{Cu}^{2+}$, màu sắc khác nhau là do khác nhau về phối tử."
+  },
+  "tsaStream": {
+    "focus": "Trọng tâm TSA: Thao tác thí nghiệm thế phối tử với $\\text{HCl}$ đặc, $\\text{NH}_3$ đặc và quy chuẩn an toàn tủ hút.",
+    "tips": [
+      "Khi làm thí nghiệm thế phối tử với dung dịch $\\text{HCl}$ đặc và $\\text{NH}_3$ đặc (bốc hơi độc, mùi khai xốc), bắt buộc thao tác trong tủ hút bằng ống nhỏ giọt cẩn thận.",
+      "Quan sát sự hòa tan kết tủa $[\\text{Cu(OH)}_2(\\text{H}_2\\text{O)}_4]$ khi thêm từng giọt $\\text{NH}_3$ dư để phân biệt phức trung hòa kết tủa với ion phức tan."
+    ],
+    "miniExample": "Nhỏ từng giọt dung dịch $\\text{HCl}$ đặc vào ống nghiệm chứa $2\\text{ mL}$ dung dịch $\\text{CuSO}_4\\ 5\\%$ trong tủ hút: màu dung dịch chuyển dần từ xanh nhạt sang xanh lục rồi vàng do cân bằng thế phối tử tạo $[\\text{CuCl}_4]^{2-}$."
+  },
+  "practice": [
+    {
+      "id": "hh12-c20b-q1",
+      "question": "Trong hai phức chất $[\\text{PtCl}_4]^{2-}$ và $[\\text{Fe(CO)}_5]$, nguyên tử trung tâm lần lượt là",
+      "options": [
+        "$\\text{Pt}^{4+}$ và $\\text{Fe}^{2+}$",
+        "$\\text{Pt}^{2+}$ và $\\text{Fe}^{2+}$",
+        "$\\text{Pt}^{2+}$ và $\\text{Fe}$",
+        "$\\text{Cl}^-$ và $\\text{CO}$"
+      ],
+      "correctIndex": 2,
+      "explanation": "Trong $[\\text{PtCl}_4]^{2-}$, $4\\text{Cl}^-$ có tổng điện tích $-4$ mà ion phức mang điện tích $-2$ nên nguyên tử trung tâm là $\\text{Pt}^{2+}$; trong $[\\text{Fe(CO)}_5]$, phối tử $\\text{CO}$ trung hòa và phức trung hòa nên nguyên tử trung tâm là $\\text{Fe}$ (số oxi hóa $0$). Chốt đáp án C."
+    },
+    {
+      "id": "hh12-c20b-q2",
+      "question": "Thực hiện chuỗi thí nghiệm với dung dịch $\\text{CuSO}_4\\ 5\\%$ (chứa phức aqua $[\\text{Cu(H}_2\\text{O)}_6]^{2+}$ màu xanh):\n(a) Phức chất $[\\text{Cu(H}_2\\text{O)}_6]^{2+}$ có dạng hình học bát diện.\n(b) Nhỏ vài giọt $\\text{NaOH}$ vào ống nghiệm thu được kết tủa xanh, nhỏ tiếp $\\text{NH}_3$ dư thì kết tủa tan tạo dung dịch màu xanh lam đậm chứa phức $[\\text{Cu(NH}_3)_4(\\text{H}_2\\text{O)}_2]^{2+}$.\n(c) Nhỏ dư dung dịch $\\text{HCl}$ đặc vào dung dịch $\\text{CuSO}_4$ thấy dung dịch chuyển sang màu vàng do tạo phức $[\\text{CuCl}_4]^{2-}$.\n(d) Ba phức $[\\text{Cu(H}_2\\text{O)}_6]^{2+}$, $[\\text{Cu(NH}_3)_4(\\text{H}_2\\text{O)}_2]^{2+}$ và $[\\text{CuCl}_4]^{2-}$ có màu sắc khác nhau là do khác nhau về điện tích của nguyên tử trung tâm đồng.\nCác nhận định đúng là:",
+      "options": [
+        "(a), (b), (c)",
+        "(a), (b), (d)",
+        "(b), (c), (d)",
+        "(a), (c), (d)"
+      ],
+      "correctIndex": 0,
+      "explanation": "(a) Đúng.\n(b) Đúng.\n(c) Đúng.\n(d) Sai: Cả ba phức đều có chung nguyên tử trung tâm là $\\text{Cu}^{2+}$; sự khác biệt màu sắc là do chúng khác nhau về phối tử.\nVậy các nhận định đúng là (a), (b), (c)."
+    }
+  ]
+}

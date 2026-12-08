@@ -1,0 +1,117 @@
+{
+  "id": "hoa-hoc-10-lien-ket-hoa-hoc",
+  "title": "Liên kết hóa học",
+  "subject": "hoa_hoc",
+  "grade": "10",
+  "scope": "BOTH",
+  "examScope": "BOTH",
+  "estimatedMinutes": 15,
+  "visualModelId": "chem-molecule-3d",
+  "tags": [
+    "Hóa học 10",
+    "HSA",
+    "TSA",
+    "IUPAC",
+    "Liên kết ion",
+    "Cộng hóa trị",
+    "Liên kết hydrogen"
+  ],
+  "essence3Min": "Mọi nguyên tử đứng một mình đều \"bất an\" về mặt năng lượng và luôn hướng tới lớp vỏ ngoài cùng bền vững gồm 8 electron giống khí hiếm (quy tắc octet, riêng hydrogen cần 2 electron). Để đạt trạng thái đó, các nguyên tử hợp tác theo hai cơ chế:\n- **Cho đứt – nhận hẳn (Liên kết ion):** Khi kim loại điển hình (độ âm điện nhỏ như $\\text{Na}$) gặp phi kim điển hình (độ âm điện lớn như $\\text{Cl}$), chênh lệch sức hút quá lớn khiến kim loại nhường hẳn electron cho phi kim thành cation ($\\text{Na}^+$) và anion ($\\text{Cl}^-$). Hai ion trái dấu hút tĩnh điện tạo mạng tinh thể cứng, nhiệt độ nóng chảy cao.\n- **Góp vốn chung (Liên kết cộng hóa trị):** Khi hai phi kim sức hút tương đương gặp nhau, chúng góp chung cặp electron. Cặp electron nằm giữa nếu hai bên ngang sức ($\\text{Cl}_2, \\text{N}_2$ — không phân cực) hoặc lệch về nguyên tử hút mạnh hơn ($\\text{H}-\\text{Cl}$ — phân cực).\n\nVì sao phân tử nước $\\text{H}_2\\text{O}$ ($M = 18$) sôi ở $100\\ ^\\circ\\text{C}$, trong khi $\\text{H}_2\\text{S}$ nặng gần gấp đôi ($M = 34$) lại sôi ở $-60,75\\ ^\\circ\\text{C}$? Đó là nhờ **liên kết hydrogen** giữa các phân tử: nguyên tử $\\text{H}$ gắn trực tiếp vào $\\text{F}, \\text{O}, \\text{N}$ mang một phần điện tích dương $\\delta^+$ sẽ móc vào cặp electron tự do của $\\text{F}, \\text{O}, \\text{N}$ ở phân tử bên cạnh. Các phân tử không có cầu hydrogen chỉ hút nhau yếu ớt bằng **tương tác Van der Waals**.\n\n**Dấu hiệu nhận biết thực tế:** Tinh thể ion (như muối ăn $\\text{NaCl}$) **rắn, cứng, dễ vỡ, nhiệt độ nóng chảy rất cao và dung dịch/nóng chảy dẫn điện tốt**; trong khi chất cộng hóa trị tạo được liên kết hydrogen với nước (như khí $\\text{NH}_3$, $\\text{HCl}$, ethanol $\\text{C}_2\\text{H}_5\\text{OH}$) **tan rất tốt trong nước** và có **nhiệt độ sôi cao bất thường** so với các chất cùng khối lượng phân tử.",
+  "coreFormulas": [
+    {
+      "label": "Phân loại liên kết theo hiệu độ âm điện",
+      "latex": "\\Delta\\chi = |\\chi_A - \\chi_B|: \\quad [0; 0{,}4) \\text{ (KPC)} \\quad ; \\quad [0{,}4; 1{,}7) \\text{ (PC)} \\quad ; \\quad \\ge 1{,}7 \\text{ (Ion)}",
+      "note": "KPC: Cộng hóa trị không phân cực; PC: Cộng hóa trị phân cực. **Ngoại lệ hay bẫy:** $\\text{HF}$ có $\\Delta\\chi = 3,98 - 2,20 = 1,78 \\ge 1,7$ nhưng vẫn là hợp chất cộng hóa trị phân cực mạnh."
+    },
+    {
+      "label": "Đếm liên kết sigma và pi trong công thức cấu tạo",
+      "latex": "\\text{Đơn } (-) = 1\\sigma \\quad ; \\quad \\text{Đôi } (=) = 1\\sigma + 1\\pi \\quad ; \\quad \\text{Ba } (\\equiv) = 1\\sigma + 2\\pi",
+      "note": "Mọi liên kết cộng hóa trị đều có $1\\sigma$ (xen phủ trục); liên kết bội mới có thêm $\\pi$ (xen phủ bên)."
+    },
+    {
+      "label": "Điều kiện hình thành liên kết hydrogen cùng loại",
+      "latex": "\\cdots \\text{H}^{\\delta+} - \\text{X}^{\\delta-} \\cdots \\text{X}^{\\delta-} - \\text{H}^{\\delta+} \\quad (\\text{X} \\in \\{\\text{F}, \\text{O}, \\text{N}\\})",
+      "note": "Điều kiện cần và đủ: phân tử phải có nguyên tử $\\text{H}$ liên kết trực tiếp với $\\text{F}, \\text{O}$ hoặc $\\text{N}$ (như $\\text{HF}, \\text{H}_2\\text{O}, \\text{NH}_3, \\text{C}_2\\text{H}_5\\text{OH}$). Loại ngay $\\text{CH}_4, \\text{HCl}, \\text{CH}_3\\text{OCH}_3$."
+    }
+  ],
+  "hsaStream": {
+    "focus": "Trọng tâm HSA Q02: Đếm số chất có liên kết ion / cộng hóa trị / liên kết hydrogen trong một dãy cho trước; đếm số liên kết $\\sigma$, $\\pi$ và tổng số cặp electron hóa trị chưa tham gia liên kết từ công thức Lewis.",
+    "tips": [
+      "Kiểm tra liên kết hydrogen cùng loại: chỉ giữ lại các chất có nhóm $-\\text{OH}$, $-\\text{NH}-$, hoặc $\\text{H}-\\text{F}$.",
+      "Khi đếm cặp electron chưa liên kết, vẽ nhanh công thức Lewis để không bỏ sót cặp electron tự do trên nguyên tử $\\text{O}$ (còn 2 cặp), $\\text{N}$ (còn 1 cặp), halogen (còn 3 cặp).",
+      "Trong ion $\\text{NH}_4^+$, cả 4 liên kết $\\text{N}-\\text{H}$ (gồm 3 liên kết cộng hóa trị thường và 1 liên kết cho – nhận) hoàn toàn tương đương nhau."
+    ],
+    "miniExample": "Xét $0,1\\text{ mol } \\text{CO}_2$ ($:\\ddot{\\text{O}}=\\text{C}=\\ddot{\\text{O}}:$ có 4 cặp e tự do/phân tử) và $0,2\\text{ mol } \\text{NH}_3$ ($\\text{H}_3\\text{N}:$ có 1 cặp e tự do/phân tử). Tổng số mol cặp e chưa liên kết $= 0,1\\times 4 + 0,2\\times 1 = 0,6\\text{ mol}$."
+  },
+  "tsaStream": {
+    "focus": "Trọng tâm TSA: Đọc và giải thích bảng số liệu nhiệt độ sôi của dãy hydride ($\\\\text{HF}$ vs $\\text{HCl}$–$\\text{HI}$; $\\text{H}_2\\text{O}$ vs $\\text{H}_2\\text{S}$), đồng phân alkane (pentane vs neopentane), độ tan của khí trong nước và các ngoại lệ quy tắc octet.",
+    "tips": [
+      "Nếu phân tử khối tăng mà nhiệt độ sôi tăng đều: giải thích bằng **tương tác Van der Waals** tăng theo khối lượng phân tử và diện tích tiếp xúc.",
+      "Nếu phân tử nhẹ nhất ($\\text{HF}, \\text{H}_2\\text{O}, \\text{NH}_3$) lại sôi cao vọt bất thường: giải thích bằng **liên kết hydrogen liên phân tử**.",
+      "Ngoại lệ quy tắc octet hay gặp trong đề Đúng/Sai: $\\text{BF}_3$ (quanh $\\text{B}$ chỉ có 6e) và $\\text{NO}$ (tổng 11e hóa trị lẻ, quanh $\\text{N}$ có 7e)."
+    ],
+    "miniExample": "Pentane ($\\text{CH}_3(\\text{CH}_2)_3\\text{CH}_3$, sôi $36\\ ^\\circ\\text{C}$) sôi cao hơn neopentane ($\\text{C(CH}_3)_4$, sôi $9,5\\ ^\\circ\\text{C}$) dù cùng $M = 72$, vì mạch thẳng trải dài có diện tích tiếp xúc lớn hơn, tăng tương tác Van der Waals."
+  },
+  "practice": [
+    {
+      "id": "hh10-c2-q1",
+      "question": "Cho giá trị độ âm điện Pauling của các nguyên tố: $\\text{Na} = 0,93$; $\\text{H} = 2,20$; $\\text{Cl} = 3,16$. Theo quy ước dựa trên hiệu độ âm điện, liên kết trong phân tử $\\text{HCl}$ và tinh thể $\\text{NaCl}$ lần lượt là:",
+      "options": [
+        "Cộng hóa trị không phân cực và cộng hóa trị phân cực",
+        "Cộng hóa trị phân cực và liên kết ion",
+        "Liên kết ion và cộng hóa trị phân cực",
+        "Đều là liên kết ion"
+      ],
+      "correctIndex": 1,
+      "explanation": "Bước 1: Tính $\\Delta\\chi(\\text{HCl}) = 3,16 - 2,20 = 0,96 \\in [0,4; 1,7) \\Rightarrow$ liên kết cộng hóa trị phân cực.\nBước 2: Tính $\\Delta\\chi(\\text{NaCl}) = 3,16 - 0,93 = 2,23 \\ge 1,7 \\Rightarrow$ liên kết ion. Chốt từ khóa: $0,4 \\le \\Delta\\chi < 1,7$ phân cực; $\\Delta\\chi \\ge 1,7$ ion."
+    },
+    {
+      "id": "hh10-c2-q2",
+      "question": "Nguyên nhân chính khiến hydrogen fluoride ($\\text{HF}$, nhiệt độ sôi $+19,5\\ ^\\circ\\text{C}$) có nhiệt độ sôi cao bất thường so với $\\text{HCl}$ ($-84,9\\ ^\\circ\\text{C}$), $\\text{HBr}$ ($-66,7\\ ^\\circ\\text{C}$) và $\\text{HI}$ ($-35,4\\ ^\\circ\\text{C}$) là:",
+      "options": [
+        "$\\text{HF}$ có phân tử khối lớn nhất trong dãy",
+        "$\\text{HF}$ là hợp chất ion có mạng tinh thể bền vững",
+        "Giữa các phân tử $\\text{HF}$ tồn tại liên kết hydrogen liên phân tử",
+        "Tương tác Van der Waals giữa các phân tử $\\text{HF}$ mạnh nhất"
+      ],
+      "correctIndex": 2,
+      "explanation": "Bước 1: $\\text{HF}$ có phân tử khối nhỏ nhất dãy ($M = 20$) nên tương tác Van der Waals yếu nhất.\nBước 2: Tuy nhiên nguyên tử $\\text{F}$ có độ âm điện cực lớn (3,98) và còn cặp electron tự do nên giữa các phân tử $\\text{HF}$ hình thành liên kết hydrogen liên phân tử ($\\cdots\\text{H}-\\text{F}\\cdots\\text{H}-\\text{F}\\cdots$), làm nhiệt độ sôi tăng vọt. Chốt từ khóa: liên kết hydrogen làm sôi cao bất thường."
+    },
+    {
+      "id": "hh10-c2-q3",
+      "question": "Cho dãy các chất sau: $\\text{NH}_3, \\text{H}_2\\text{O}, \\text{HF}, \\text{CH}_4, \\text{HCl}, \\text{C}_2\\text{H}_5\\text{OH}$. Có bao nhiêu chất trong dãy tạo được liên kết hydrogen giữa các phân tử cùng loại?",
+      "options": [
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "correctIndex": 1,
+      "explanation": "Bước 1: Điều kiện tạo liên kết hydrogen giữa các phân tử cùng loại là trong phân tử có nguyên tử $\\text{H}$ liên kết trực tiếp với nguyên tử có độ âm điện lớn ($\\text{F}, \\text{O}, \\text{N}$) còn cặp electron tự do.\nBước 2: Các chất thỏa mãn gồm $\\text{NH}_3$, $\\text{H}_2\\text{O}$, $\\text{HF}$, $\\text{C}_2\\text{H}_5\\text{OH}$ (4 chất). Loại $\\text{CH}_4$ và $\\text{HCl}$. Chốt từ khóa: $\\text{H}$ gắn trực tiếp $\\text{F}, \\text{O}, \\text{N}$."
+    },
+    {
+      "id": "hh10-c2-q4",
+      "question": "Xét cấu tạo phân tử và tính chất vật lí của các chất cộng hóa trị qua 4 phát biểu sau:\n(a) Phân tử $\\text{N}_2$ chứa 1 liên kết $\\sigma$ và 2 liên kết $\\pi$, còn phân tử $\\text{CO}_2$ chứa 2 liên kết $\\sigma$ và 2 liên kết $\\pi$.\n(b) Trong ion $\\text{NH}_4^+$, liên kết cho – nhận yếu hơn và dài hơn 3 liên kết cộng hóa trị $\\text{N}-\\text{H}$ còn lại.\n(c) Trong phân tử $\\text{NO}$, xung quanh nguyên tử nitrogen chỉ có 7 electron hóa trị nên đây là ngoại lệ của quy tắc octet.\n(d) Pentane ($\\text{CH}_3(\\text{CH}_2)_3\\text{CH}_3$, sôi ở $36\\ ^\\circ\\text{C}$) có nhiệt độ sôi cao hơn đồng phân neopentane ($\\text{C(CH}_3)_4$, sôi ở $9,5\\ ^\\circ\\text{C}$) vì phân tử mạch thẳng có diện tích tiếp xúc lớn hơn, làm tăng tương tác Van der Waals.\nTổ hợp đánh giá Đúng/Sai lần lượt cho (a), (b), (c), (d) là:",
+      "options": [
+        "Đúng – Sai – Đúng – Đúng",
+        "Đúng – Đúng – Đúng – Sai",
+        "Sai – Sai – Đúng – Đúng",
+        "Đúng – Sai – Sai – Đúng"
+      ],
+      "correctIndex": 0,
+      "explanation": "Bước 1: Ý (a) Đúng ($\\text{N}\\equiv\\text{N}$ gồm $1\\sigma + 2\\pi$; $\\text{O}=\\text{C}=\\text{O}$ gồm 2 nối đôi nên có $2\\sigma + 2\\pi$).\nBước 2: Ý (b) Sai (khi đã hình thành ion $\\text{NH}_4^+$, cả 4 liên kết $\\text{N}-\\text{H}$ hoàn toàn tương đương nhau).\nBước 3: Ý (c) Đúng (tổng electron hóa trị của $\\text{NO}$ là $5 + 6 = 11$ lẻ, quanh $\\text{N}$ chỉ có 7 electron).\nBước 4: Ý (d) Đúng (cùng công thức $\\text{C}_5\\text{H}_{12}$, mạch không phân nhánh trải dài có diện tích tiếp xúc lớn hơn nên tương tác Van der Waals mạnh hơn). Chốt từ khóa: $\\text{NH}_4^+$ có 4 liên kết tương đương."
+    },
+    {
+      "id": "hh10-c2-q5",
+      "question": "Trong một bình kín chứa $0,1\\text{ mol}$ khí $\\text{CO}_2$ và $0,2\\text{ mol}$ khí $\\text{NH}_3$. Biết mọi nguyên tử trong hai phân tử đều thỏa mãn quy tắc octet (hoặc đạt 2 electron với $\\text{H}$). Tổng số mol cặp electron hóa trị chưa tham gia liên kết có trong bình là bao nhiêu?",
+      "options": [
+        "0,4 mol",
+        "0,5 mol",
+        "0,6 mol",
+        "0,8 mol"
+      ],
+      "correctIndex": 2,
+      "explanation": "Bước 1: Công thức Lewis của $\\text{CO}_2$ là $:\\ddot{\\text{O}}=\\text{C}=\\ddot{\\text{O}}:$ (mỗi nguyên tử $\\text{O}$ có 6e hóa trị, góp 2e tạo nối đôi nên còn 2 cặp electron chưa liên kết $\\Rightarrow$ mỗi phân tử $\\text{CO}_2$ có 4 cặp electron chưa liên kết).\nBước 2: Công thức Lewis của $\\text{NH}_3$ là $\\text{H}_3\\text{N}:$ (nguyên tử $\\text{N}$ có 5e hóa trị, góp 3e liên kết với $\\text{H}$ nên còn 1 cặp electron chưa liên kết).\nBước 3: Tổng số mol cặp electron chưa liên kết $= 0,1 \\times 4 + 0,2 \\times 1 = 0,4 + 0,2 = 0,6\\text{ mol}$. Chốt từ khóa: mỗi $\\text{CO}_2$ có 4 cặp tự do, mỗi $\\text{NH}_3$ có 1 cặp."
+    }
+  ]
+}

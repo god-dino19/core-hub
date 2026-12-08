@@ -1,0 +1,127 @@
+{
+  "id": "toan-10-menh-de-va-tap-hop",
+  "title": "Mệnh đề và Tập hợp",
+  "subject": "toan",
+  "grade": "10",
+  "scope": "BOTH",
+  "examScope": "BOTH",
+  "estimatedMinutes": 15,
+  "tags": [
+    "Toán 10",
+    "HSA",
+    "TSA",
+    "Mệnh đề",
+    "Tập hợp"
+  ],
+  "essence3Min": "Hãy tưởng tượng bạn đang làm trọng tài chấm một trò chơi \"Đúng hay Sai\". **Mệnh đề** đơn giản là một câu khẳng định có thể dán nhãn dứt khoát là **Đúng** hoặc **Sai**, tuyệt đối không lấp lửng. Câu \"Hà Nội là thủ đô của Việt Nam\" là **mệnh đề đúng**, câu \"$2 + 3 = 6$\" là **mệnh đề sai**, còn câu hỏi \"Hôm nay trời có mưa không?\" hay câu cảm thán \"Đẹp quá!\" không thể dán nhãn đúng/sai nên không phải mệnh đề.\n\nKhi một câu khẳng định chứa ẩn số như \"$x > 3$\", bản thân nó chưa có tính đúng/sai (gọi là **mệnh đề chứa biến**), nhưng khi bạn thay $x = 5$ (Đúng) hoặc $x = 1$ (Sai), nó lập tức trở thành một mệnh đề hoàn chỉnh. Hai ký hiệu **$\\forall$** (\"với mọi\" — tức tất cả không chừa trường hợp nào) và **$\\exists$** (\"tồn tại\" — tức chỉ cần ít nhất một trường hợp) sinh ra để viết gọn các phát biểu tổng quát. Muốn phủ định câu \"Tất cả học sinh lớp này đều cận thị\", bạn chỉ cần chỉ ra ít nhất một bạn không cận thị — đó là lý do phủ định của $\\forall$ biến thành $\\exists$ và ngược lại.\n\nCòn **tập hợp** giống như một \"cái giỏ\" gom những đối tượng có chung tính chất lại với nhau. Khi bạn có hai giỏ $A$ (những bạn thích Toán) và $B$ (những bạn thích Vật lí), các phép toán tập hợp mô tả mọi cách đếm thực tế:\n- **Giao ($A \\cap B$)**: những bạn thuộc cả hai giỏ (thích cả Toán lẫn Lí).\n- **Hợp ($A \\cup B$)**: gom tất cả những bạn thích ít nhất một trong hai môn (nhưng không đếm đúp phần giao).\n- **Hiệu ($A \\setminus B$)**: những bạn chỉ thích Toán mà không thích Lí.\n\n**Biểu đồ Ven** thực chất là vẽ các vòng tròn giao nhau để mắt nhìn thấy ngay phần trùng lặp, biến bài toán đếm rắc rối thành cộng trừ cơ bản.",
+  "coreFormulas": [
+    {
+      "label": "Phủ định mệnh đề chứa lượng từ",
+      "latex": "\\overline{\\forall x \\in X, P(x)} \\equiv \\exists x \\in X, \\overline{P(x)} \\quad ; \\quad \\overline{\\exists x \\in X, P(x)} \\equiv \\forall x \\in X, \\overline{P(x)}",
+      "note": "Đổi $\\forall \\leftrightarrow \\exists$ và phủ định tính chất $P(x)$. **Lỗi sai kinh điển:** Đổi nhầm tập hợp $x \\in X$ thành $x \\notin X$; phủ định dấu $>$ thành $<$ mà quên dấu $=$ (phải là $\\le$)."
+    },
+    {
+      "label": "Mệnh đề kéo theo P => Q",
+      "latex": "P \\Rightarrow Q \\text{ chỉ Sai khi } P \\text{ Đúng và } Q \\text{ Sai}",
+      "note": "$P$ là **điều kiện đủ** để có $Q$; $Q$ là **điều kiện cần** để có $P$. **Lỗi sai kinh điển:** Nghĩ rằng $P$ Sai thì $P \\Rightarrow Q$ Sai (thực tế khi $P$ Sai thì $P \\Rightarrow Q$ luôn Đúng)."
+    },
+    {
+      "label": "Các phép toán tập hợp",
+      "latex": "A \\cap B = \\{x \\mid x \\in A \\text{ và } x \\in B\\}, \\quad A \\cup B = \\{x \\mid x \\in A \\text{ hoặc } x \\in B\\}, \\quad A \\setminus B = \\{x \\mid x \\in A \\text{ và } x \\notin B\\}",
+      "note": "Phần bù $C_E A = E \\setminus A$ chỉ dùng khi $A \\subset E$. **Lỗi sai kinh điển:** Nhầm giữa ngoặc tròn $($ (không lấy mút) và ngoặc vuông $[$ (có lấy mút) khi giao hoặc hợp khoảng số."
+    },
+    {
+      "label": "Số tập con của tập n phần tử",
+      "latex": "\\text{Số tập con} = 2^n",
+      "note": "Tính cả tập rỗng $\\emptyset$ và chính tập hợp đó. **Lỗi sai kinh điển:** Quên tính tập $\\emptyset$, hoặc quên trừ $1$ khi đề hỏi số tập con khác rỗng ($2^n - 1$)."
+    },
+    {
+      "label": "Công thức cộng Ven (2 & 3 tập)",
+      "latex": "|A \\cup B| = |A| + |B| - |A \\cap B| \\quad ; \\quad |A \\cup B \\cup C| = |A| + |B| + |C| - |A \\cap B| - |B \\cap C| - |C \\cap A| + |A \\cap B \\cap C|",
+      "note": "Dùng nguyên lý bù trừ để không đếm đúp phần giao. **Lỗi sai kinh điển:** Quên cộng lại phần giao 3 tập $+|A \\cap B \\cap C|$."
+    },
+    {
+      "label": "Điều kiện đoạn [a; b] và khoảng (a; b) khác rỗng",
+      "latex": "[a; b] \\ne \\emptyset \\Leftrightarrow a \\le b \\quad ; \\quad (a; b) \\ne \\emptyset \\Leftrightarrow a < b",
+      "note": "Mọi bài tập tham số $m$ trên khoảng/đoạn đều phải kiểm tra điều kiện này trước. **Lỗi sai kinh điển:** Quên đặt điều kiện tập hợp khác rỗng trước khi giải $A \\subset B$ hoặc $A \\cap B = \\emptyset$."
+    }
+  ],
+  "hsaStream": {
+    "focus": "Tập trung vào bài toán biểu đồ Ven (2 hoặc 3 tập hợp trong câu hỏi thực tế hay câu hỏi chùm xử lý số liệu) và tìm số giá trị nguyên của tham số $m$ để hai tập hợp giao nhau bằng rỗng hoặc là tập con của nhau.",
+    "tips": [
+      "Với bài liệt kê phần tử nguyên trên Casio fx-580VN X (MENU -> 8) hoặc fx-880BTG (HOME -> Table), nhập hàm điều kiện để quét nhanh các giá trị $x \\in \\mathbb{Z}$.",
+      "Khi gặp câu tìm số lượng giá trị nguyên $m$, luôn vẽ trục số ra giấy nháp và kiểm tra trực tiếp hai đầu mút $a = b$ xem dấu bằng có xảy ra không trước khi đếm."
+    ],
+    "miniExample": "Lớp 10A có 45 học sinh: 25 giỏi Toán, 20 giỏi Lí, 18 giỏi Hóa; 10 giỏi Toán-Lí, 8 giỏi Lí-Hóa, 9 giỏi Toán-Hóa; 5 giỏi cả 3 môn. Dùng công thức bù trừ tính ngay số học sinh giỏi ít nhất 1 môn là $25+20+18-10-8-9+5 = 41$, suy ra $45 - 41 = 4$ bạn không giỏi môn nào."
+  },
+  "tsaStream": {
+    "focus": "Rất hay khai thác bảng Đúng/Sai 4 ý kiểm tra tinh tế về phủ định, điều kiện cần – đủ, và quan hệ bao hàm trên tập bội số $n\\mathbb{Z}$ (như $4\\mathbb{Z} \\subset 2\\mathbb{Z}$ hay $4\\mathbb{Z} \\cap 6\\mathbb{Z} = 12\\mathbb{Z}$).",
+    "tips": [
+      "Do câu Đúng/Sai của TSA yêu cầu đúng toàn bộ các ý mới có điểm tối đa, chiến thuật hiệu quả nhất là luôn thử tìm một phản ví dụ nhỏ nhất (như thử $x = 0, \\pm 1, 2$) để bác bỏ ngay các mệnh đề chứa $\\forall$.",
+      "Nhớ quy tắc bội số: $a\\mathbb{Z} \\subset b\\mathbb{Z} \\Leftrightarrow a \\vdots b$, và $a\\mathbb{Z} \\cap b\\mathbb{Z} = \\text{BCNN}(a, b)\\mathbb{Z}$."
+    ],
+    "miniExample": "Kiểm tra nhanh mệnh đề $4\\mathbb{Z} \\cap 6\\mathbb{Z} = 24\\mathbb{Z}$: lấy ngay phản ví dụ $12 \\in 4\\mathbb{Z} \\cap 6\\mathbb{Z}$ nhưng $12 \\notin 24\\mathbb{Z} \\Rightarrow$ Sai (đúng phải là $12\\mathbb{Z}$)."
+  },
+  "practice": [
+    {
+      "id": "t10-cd01-q1",
+      "question": "Cho mệnh đề $P$: \"$\\forall n \\in \\mathbb{N}, n^2 + 1 > 2$\". Mệnh đề phủ định của $P$ là:",
+      "options": [
+        "\"$\\forall n \\in \\mathbb{N}, n^2 + 1 \\le 2$\"",
+        "\"$\\exists n \\in \\mathbb{N}, n^2 + 1 < 2$\"",
+        "\"$\\exists n \\in \\mathbb{N}, n^2 + 1 \\le 2$\"",
+        "\"$\\exists n \\notin \\mathbb{N}, n^2 + 1 \\le 2$\""
+      ],
+      "correctIndex": 2,
+      "explanation": "Đáp án đúng là C. Để lập $\\overline{P}$, ta đổi lượng từ $\\forall$ thành $\\exists$, giữ nguyên miền $n \\in \\mathbb{N}$ và phủ định dấu $>$ thành $\\le$. Phương án A sai vì quên đổi $\\forall$ thành $\\exists$; B sai vì phủ định của $>$ phải có dấu bằng ($\\le$); D sai vì tự ý đổi miền $n \\in \\mathbb{N}$ thành $n \\notin \\mathbb{N}$."
+    },
+    {
+      "id": "t10-cd01-q2",
+      "question": "Cho hai tập hợp $A = \\{x \\in \\mathbb{Z} \\mid -3 < x \\le 4\\}$ và $B = \\{x \\in \\mathbb{N} \\mid x \\le 5 \\text{ và } x^2 - 5x + 4 \\ge 0\\}$. Số phần tử của tập hợp $A \\cap B$ là bao nhiêu?",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "correctIndex": 1,
+      "explanation": "Đáp án đúng là 3. Liệt kê từng tập hợp: $A = \\{-2; -1; 0; 1; 2; 3; 4\\}$. Giải bất phương trình $x^2 - 5x + 4 \\ge 0 \\Leftrightarrow x \\le 1$ hoặc $x \\ge 4$; kết hợp với $x \\in \\mathbb{N}, x \\le 5$ ta được $B = \\{0; 1; 4; 5\\}$. Giao hai tập hợp: $A \\cap B = \\{0; 1; 4\\}$, gồm đúng 3 phần tử. Bẫy hay gặp là quên số $0 \\in \\mathbb{N}$ dẫn đến đếm thiếu thành 2, hoặc lấy nhầm $x = -3$ vào tập $A$."
+    },
+    {
+      "id": "t10-cd01-q3",
+      "question": "Với mỗi số nguyên dương $n$, ký hiệu $n\\mathbb{Z} = \\{nk \\mid k \\in \\mathbb{Z}\\}$ là tập hợp tất cả các số nguyên chia hết cho $n$. Xét tính Đúng/Sai của các phát biểu sau:\na) $2\\mathbb{Z}$ là tập hợp tất cả các số nguyên chẵn.\nb) $2\\mathbb{Z} \\subset 4\\mathbb{Z}$.\nc) $4\\mathbb{Z} \\cap 6\\mathbb{Z} = 24\\mathbb{Z}$.\nd) $6\\mathbb{Z} \\subset (2\\mathbb{Z} \\cap 3\\mathbb{Z})$.\nTổ hợp kết quả nào sau đây chính xác?",
+      "options": [
+        "a) Đúng; b) Sai; c) Sai; d) Đúng",
+        "a) Đúng; b) Đúng; c) Sai; d) Đúng",
+        "a) Đúng; b) Sai; c) Đúng; d) Sai",
+        "a) Sai; b) Sai; c) Sai; d) Đúng"
+      ],
+      "correctIndex": 0,
+      "explanation": "Đáp án đúng là: a) Đúng; b) Sai; c) Sai; d) Đúng. Ý (a) đúng vì mọi số nguyên chẵn đều có dạng $2k$ ($k \\in \\mathbb{Z}$). Ý (b) sai vì $2 \\in 2\\mathbb{Z}$ nhưng $2$ không chia hết cho 4 nên $2 \\notin 4\\mathbb{Z}$ (chiều đúng phải là $4\\mathbb{Z} \\subset 2\\mathbb{Z}$). Ý (c) sai vì một số vừa chia hết cho 4 vừa chia hết cho 6 khi và chỉ khi nó chia hết cho $\\text{BCNN}(4; 6) = 12$, nên $4\\mathbb{Z} \\cap 6\\mathbb{Z} = 12\\mathbb{Z}$ (chẳng hạn $12 \\in 4\\mathbb{Z} \\cap 6\\mathbb{Z}$ nhưng $12 \\notin 24\\mathbb{Z}$). Ý (d) đúng vì mọi số chia hết cho 6 đều đồng thời chia hết cho 2 và 3 (thực tế $6\\mathbb{Z} = 2\\mathbb{Z} \\cap 3\\mathbb{Z}$)."
+    },
+    {
+      "id": "t10-cd01-q4",
+      "question": "Lớp 10A có 45 học sinh. Khảo sát năng lực ba môn Toán, Lí, Hóa cho thấy: 25 bạn giỏi Toán, 20 bạn giỏi Lí, 18 bạn giỏi Hóa; 10 bạn giỏi cả Toán và Lí, 8 bạn giỏi cả Lí và Hóa, 9 bạn giỏi cả Toán và Hóa; 5 bạn giỏi cả ba môn. Hỏi lớp 10A có bao nhiêu học sinh không giỏi môn nào trong ba môn trên?",
+      "options": [
+        "2",
+        "4",
+        "9",
+        "14"
+      ],
+      "correctIndex": 1,
+      "explanation": "Đáp án đúng là 4. Gọi $T, L, H$ lần lượt là tập học sinh giỏi Toán, Lí, Hóa. Theo nguyên lý bù trừ cho 3 tập hợp: $|T \\cup L \\cup H| = 25 + 20 + 18 - 10 - 8 - 9 + 5 = 41$. Số học sinh không giỏi môn nào là $45 - 41 = 4$. Phương án 9 là bẫy quên cộng lại phần giao ba tập $+5$ ($45 - 36 = 9$); 14 là bẫy trừ nhầm $-5$ thay vì cộng $+5$ ($45 - 31 = 14$); 2 sai do cộng trừ nhầm các nhóm giao."
+    },
+    {
+      "id": "t10-cd01-q5",
+      "question": "Cho hai tập hợp khác rỗng $A = [m; 2m - 4]$ và $B = (-\\infty; 1) \\cup [8; +\\infty)$. Có bao nhiêu giá trị nguyên của tham số $m$ để $A \\cap B = \\emptyset$?",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "correctIndex": 0,
+      "explanation": "Đáp án đúng là 2. Trước hết, điều kiện để $A \\ne \\emptyset$ là $m \\le 2m - 4 \\Leftrightarrow m \\ge 4$. Tiếp theo, vì $B = (-\\infty; 1) \\cup [8; +\\infty)$ nên phần bù của $B$ trên $\\mathbb{R}$ là $C_{\\mathbb{R}}B = [1; 8)$. Để $A \\cap B = \\emptyset$, bắt buộc $A \\subset [1; 8)$, tương đương $m \\ge 1$ và $2m - 4 < 8 \\Leftrightarrow m < 6$, tức $1 \\le m < 6$. Lưu ý tại đầu mút $8$, do $8 \\in B$ nên đầu mút phải $2m - 4$ của $A$ phải nhỏ hơn hẳn $8$ (không lấy dấu bằng). Kết hợp với điều kiện $m \\ge 4$ ta được $4 \\le m < 6$. Do $m \\in \\mathbb{Z}$ nên $m \\in \\{4; 5\\}$, có đúng 2 giá trị. Bẫy thường gặp là quên điều kiện $A \\ne \\emptyset$ nên đếm thành 5 ($m \\in \\{1;2;3;4;5\\}$), hoặc lấy nhầm dấu $2m - 4 \\le 8$ dẫn đến nhận thêm $m = 6$ (ra sai 3)."
+    }
+  ]
+}

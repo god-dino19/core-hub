@@ -1,0 +1,116 @@
+{
+  "id": "vat-li-10-sai-so-thu-nguyen-cscn",
+  "title": "Sai số phép đo, Thứ nguyên và Chữ số có nghĩa",
+  "subject": "vat_li",
+  "grade": "10",
+  "scope": "BOTH",
+  "examScope": "BOTH",
+  "visualModelId": "physics-unit-graph",
+  "estimatedMinutes": 15,
+  "tags": [
+    "Vật lí 10",
+    "Thực nghiệm",
+    "Sai số",
+    "Thứ nguyên"
+  ],
+  "essence3Min": "Hãy tưởng tượng bạn dùng chiếc thước học sinh có độ chia nhỏ nhất $1\\text{ mm}$ đo chiều dài cây bút bi 5 lần liên tiếp. Dù đo cẩn thận đến đâu, các kết quả vẫn dao động nhẹ quanh $14{,}5\\text{ cm}$ do góc nhìn hơi lệch hoặc thao tác tay không đồng nhất — đó là **sai số ngẫu nhiên**, và cách giảm thiểu là lặp lại phép đo nhiều lần rồi lấy trung bình.\n\nNgược lại, nếu đầu thước bị sứt mất $1\\text{ mm}$ hoặc bản thân độ chia nhỏ nhất không cho phép đọc nhỏ hơn $1\\text{ mm}$, thì dù đo bao nhiêu lần kết quả vẫn lệch cố định — đó là **sai số hệ thống** (bao gồm sai số dụng cụ).\n\n- **Thứ nguyên** là \"bản chất gốc\" cho biết một đại lượng phụ thuộc vào những đại lượng cơ bản nào ($M, L, T, I, \\Theta, N, J$), hoạt động như bộ lọc kiểm tra nhanh công thức vật lí theo quy tắc *không thể cộng $\\text{m}$ với $\\text{s}$*.\n- **Chữ số có nghĩa (CSCN)** thể hiện độ chính xác trung thực của phép đo: cân hiện $2{,}500\\text{ g}$ có 4 CSCN, khẳng định kết quả tin cậy tới từng phần nghìn gam.",
+  "coreFormulas": [
+    {
+      "label": "Giá trị trung bình & Sai số ngẫu nhiên",
+      "latex": "\\overline{A} = \\frac{A_1 + A_2 + \\dots + A_n}{n}, \\quad \\overline{\\Delta A} = \\frac{|\\overline{A} - A_1| + \\dots + |\\overline{A} - A_n|}{n}",
+      "note": "Nhẩm độ lệch so với số giữa rồi chia $n$ để tránh cộng dồn sai."
+    },
+    {
+      "label": "Sai số tuyệt đối & Sai số tỉ đối",
+      "latex": "\\Delta A = \\overline{\\Delta A} + \\Delta A_{dc}, \\quad \\delta A = \\frac{\\Delta A}{\\overline{A}}\\cdot 100\\%",
+      "note": "Ghi $A = \\overline{A} \\pm \\Delta A$; $\\Delta A$ lấy tối đa 1–2 CSCN, $\\overline{A}$ làm tròn cùng hàng thập phân với $\\Delta A$."
+    },
+    {
+      "label": "Sai số phép đo gián tiếp",
+      "latex": "X = B \\pm C \\Rightarrow \\Delta X = \\Delta B + \\Delta C; \\quad X = \\frac{B^m}{C^n} \\Rightarrow \\delta X = m\\,\\delta B + n\\,\\delta C",
+      "note": "Luôn **cộng** sai số, tuyệt đối không trừ. Đại lượng có số mũ càng lớn đóng góp sai số càng mạnh."
+    }
+  ],
+  "hsaStream": {
+    "focus": "Trọng tâm HSA Q02: Bài tính nhanh 2–3 bước ($δv = δs + δt$ hoặc $\\delta g = \\delta s + 2\\delta t$) và câu lý thuyết đếm phân loại phép đo trực tiếp so với gián tiếp.",
+    "tips": [
+      "Bẫy phổ biến ở câu điền đáp án số HSA là **quên nhân số mũ $2$** trước $\\delta t$ khi tính sai số gia tốc $g = \\frac{2s}{t^2}$.",
+      "Tuyệt đối không gõ thêm ký hiệu $\\%$ hay đơn vị đo vào ô trả lời điền số."
+    ],
+    "miniExample": "Với $s = (1{,}25 \\pm 0{,}01)\\text{ m}$ ($\\delta s = 0{,}8\\%$) và $t = (0{,}50 \\pm 0{,}01)\\text{ s}$ ($\\delta t = 2{,}0\\%$), sai số của $g = \\frac{2s}{t^2}$ là $\\delta g = 0{,}8\\% + 2\\cdot 2{,}0\\% = 4{,}8\\%$."
+  },
+  "tsaStream": {
+    "focus": "Trọng tâm TSA: Xác định thứ nguyên của biểu thức vật lí lạ ngoài SGK và tính toán chuẩn theo chữ số có nghĩa (CSCN).",
+    "tips": [
+      "Cân bằng số mũ của $M, L, T$ hai vế để suy ra thứ nguyên hoặc đơn vị SI tương đương (ví dụ hệ số độ nhớt $\\eta$).",
+      "Phân biệt rạch ròi: phép **cộng/trừ** giữ theo số *chữ số thập phân ít nhất*; phép **nhân/chia** giữ theo *số CSCN ít nhất*."
+    ],
+    "miniExample": "Từ công thức Stokes $F = 6\\pi\\eta rv$, cân bằng thứ nguyên cho $[\\eta] = \\frac{MLT^{-2}}{L\\cdot LT^{-1}} = ML^{-1}T^{-1}$."
+  },
+  "practice": [
+    {
+      "id": "vl10-c1-q1",
+      "question": "[M1] Chiều dày một tấm phim mỏng đo được là $0{,}02050\\text{ mm}$. Số chữ số có nghĩa của giá trị đo này là:",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "correctIndex": 2,
+      "explanation": "Bắt đầu từ chữ số khác $0$ đầu tiên từ trái sang phải, các chữ số có nghĩa là $2, 0, 5, 0$ — gồm 4 chữ số."
+    },
+    {
+      "id": "vl10-c1-q2",
+      "question": "[M1] Nối tiếp hai thanh kim loại có chiều dài $L_1 = 12{,}45\\text{ cm}$ và $L_2 = 3{,}2\\text{ cm}$. Theo quy tắc CSCN trong phép cộng, tổng chiều dài $L = L_1 + L_2$ cần báo cáo là:",
+      "options": [
+        "$15{,}65\\text{ cm}$",
+        "$15{,}7\\text{ cm}$",
+        "$15{,}6\\text{ cm}$",
+        "$16\\text{ cm}$"
+      ],
+      "correctIndex": 1,
+      "explanation": "Tổng thô $15{,}65\\text{ cm}$; phép cộng làm tròn theo số hạng có ít chữ số thập phân nhất ($3{,}2$ có 1 chữ số thập phân) nên làm tròn thành $15{,}7\\text{ cm}$."
+    },
+    {
+      "id": "vl10-c1-q3",
+      "question": "[M2] Lực cản chất lỏng lên quả cầu bán kính $r$ chuyển động tốc độ $v$ là $F = 6\\pi\\eta r v$ ($6\\pi$ không thứ nguyên). Thứ nguyên của hệ số độ nhớt $\\eta$ là:",
+      "options": [
+        "$M L^{-1} T^{-1}$",
+        "$M L T^{-2}$",
+        "$M L^{-2} T^{-1}$",
+        "$M^{-1} L T^{-1}$"
+      ],
+      "correctIndex": 0,
+      "explanation": "$[\\eta] = \\frac{[F]}{[r]\\cdot [v]} = \\frac{M L T^{-2}}{L \\cdot L T^{-1}} = M L^{-1} T^{-1}$."
+    },
+    {
+      "id": "vl10-c1-q4",
+      "question": "[M2 – Thực nghiệm] Đo 5 lần thời gian rơi của một vật bằng đồng hồ bấm giây ($\\Delta t_{dc} = 0{,}005\\text{ s}$) thu được: $0{,}44\\text{ s}; 0{,}45\\text{ s}; 0{,}46\\text{ s}; 0{,}45\\text{ s}; 0{,}45\\text{ s}$. Phát biểu nào sau đây **SAI**?",
+      "options": [
+        "Giá trị trung bình $\\overline{t} = 0{,}45\\text{ s}$.",
+        "Sai số ngẫu nhiên $\\overline{\\Delta t} = 0{,}004\\text{ s}$.",
+        "Phép đo thời gian bằng đồng hồ bấm giây là phép đo gián tiếp.",
+        "Sai số tỉ đối của phép đo thời gian là $2{,}0\\%$."
+      ],
+      "correctIndex": 2,
+      "explanation": "Đọc trực tiếp trên đồng hồ đo là phép đo **trực tiếp**, không phải gián tiếp. Các ý còn lại đều đúng ($\\Delta t = 0{,}004 + 0{,}005 = 0{,}009\\text{ s} \\Rightarrow \\delta t = 2{,}0\\%$)."
+    },
+    {
+      "id": "vl10-c1-q5",
+      "question": "[M3] Trong bài thực hành đo gia tốc rơi tự do $g = \\frac{2s}{t^2}$, đo được $s = (1{,}25 \\pm 0{,}01)\\text{ m}$ và $t = (0{,}50 \\pm 0{,}01)\\text{ s}$. Sai số tỉ đối của phép đo $g$ bằng:",
+      "options": [
+        "$2{,}8\\%$",
+        "$3{,}6\\%$",
+        "$4{,}8\\%$",
+        "$5{,}2\\%$"
+      ],
+      "correctIndex": 2,
+      "explanation": "$\\delta s = \\frac{0{,}01}{1{,}25}\\cdot 100\\% = 0{,}8\\%$; $\\delta t = \\frac{0{,}01}{0{,}50}\\cdot 100\\% = 2{,}0\\%$. Do $g = 2s^1 t^{-2}$ nên $\\delta g = \\delta s + 2\\delta t = 0{,}8\\% + 2\\cdot 2{,}0\\% = 4{,}8\\%$."
+    }
+  ],
+  "visualModelIds": [
+    "physics-unit-graph",
+    "phys-instrument-reader"
+  ]
+}

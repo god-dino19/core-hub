@@ -1,0 +1,97 @@
+{
+  "id": "hoa-hoc-12-monosaccharide-glucose-fructose",
+  "title": "Carbohydrate: Monosaccharide (Glucose và Fructose)",
+  "subject": "hoa_hoc",
+  "grade": "12",
+  "scope": "BOTH",
+  "examScope": "BOTH",
+  "estimatedMinutes": 18,
+  "visualModelId": "chem-molecule-3d",
+  "tags": [
+    "Hóa học 12",
+    "Chương 14",
+    "Carbohydrate",
+    "Glucose",
+    "Fructose",
+    "HSA",
+    "TSA",
+    "IUPAC"
+  ],
+  "essence3Min": "Carbohydrate là các hợp chất hữu cơ tạp chức chứa nhiều nhóm $-\\text{OH}$ kề nhau (polyhydroxy). Nhờ cấu trúc polyhydroxy đó, cả glucose và fructose ($\\text{C}_6\\text{H}_{12}\\text{O}_6$) đều **hòa tan kết tủa $\\text{Cu(OH)}_2$ ở nhiệt độ thường tạo dung dịch phức màu xanh lam đậm**.\n\nTrọng tâm mới của Chương trình GDPT 2018 là **cấu tạo mạch vòng và nhóm $-\\text{OH}$ hemiacetal**. Trong dung dịch nước, glucose đóng vòng 6 cạnh xuất hiện nhóm $-\\text{OH}$ hemiacetal ở $\\text{C}_1$, còn fructose đóng vòng 5 cạnh xuất hiện nhóm $-\\text{OH}$ hemiketal ở $\\text{C}_2$. Phân tử nào còn nhóm $-\\text{OH}$ hemiacetal tự do thì có thể **mở vòng trở lại thành nhóm aldehyde ($-\\text{CHO}$)**.\n\nDo đó:\n- **Glucose** có nhóm $-\\text{OH}$ hemiacetal nên mở vòng thành $-\\text{CHO}$: cho **kết tủa bạc sáng bóng** với thuốc thử Tollens, tạo **kết tủa đỏ gạch $\\text{Cu}_2\\text{O}$** khi đun nóng với $\\text{Cu(OH)}_2/\\text{OH}^-$, **làm mất màu nước bromine** (tạo gluconic acid) và có phản ứng riêng của nhóm $-\\text{OH}$ hemiacetal với $\\text{CH}_3\\text{OH}/\\text{HCl}$ tạo methyl glucoside.\n- **Fructose** ở môi trường trung tính/acid không có nhóm $-\\text{CHO}$ nên **không làm mất màu nước $\\text{Br}_2$** (dùng để phân biệt trực tiếp với glucose). Tuy nhiên, trong môi trường kiềm (thuốc thử Tollens hoặc $\\text{Cu(OH)}_2/\\text{OH}^-$), fructose đồng phân hóa chuyển sang glucose nên **vẫn tráng bạc và tạo $\\text{Cu}_2\\text{O}$ đỏ gạch**.",
+  "coreFormulas": [
+    {
+      "label": "Oxi hóa glucose bằng nước bromine (phân biệt glucose và fructose)",
+      "latex": "\\text{CH}_2\\text{OH}[\\text{CHOH}]_4\\text{CHO} + \\text{Br}_2 + \\text{H}_2\\text{O} \\xrightarrow{} \\text{CH}_2\\text{OH}[\\text{CHOH}]_4\\text{COOH} + 2\\text{HBr}",
+      "note": "Glucose làm mất màu nước bromine (tạo gluconic acid), còn fructose không phản ứng."
+    },
+    {
+      "label": "Phản ứng tráng bạc với thuốc thử Tollens",
+      "latex": "\\text{C}_6\\text{H}_{12}\\text{O}_6 + 2[\\text{Ag(NH}_3)_2]\\text{OH} \\xrightarrow{t^\\circ} \\text{CH}_2\\text{OH}[\\text{CHOH}]_4\\text{COONH}_4 + 2\\text{Ag}\\downarrow + 3\\text{NH}_3 + \\text{H}_2\\text{O}",
+      "note": "Cả glucose và fructose đều cho tỉ lệ $1\\text{ đường} : 2\\text{ Ag}$ (do fructose chuyển sang glucose trong môi trường kiềm)."
+    },
+    {
+      "label": "Phản ứng riêng của nhóm -OH hemiacetal (dạng mạch vòng)",
+      "latex": "\\text{Glucose (mạch vòng)} + \\text{CH}_3\\text{OH} \\xrightarrow{\\text{HCl}} \\text{Methyl } \\alpha\\text{-glucoside} + \\text{Methyl } \\beta\\text{-glucoside} + \\text{H}_2\\text{O}",
+      "note": "Chỉ nhóm $-\\text{OH}$ hemiacetal ở $\\text{C}_1$ tham gia phản ứng thế với $\\text{CH}_3\\text{OH}$ khi có xúc tác $\\text{HCl}$ khan."
+    },
+    {
+      "label": "Lên men rượu và lên men lactic từ glucose",
+      "latex": "\\text{C}_6\\text{H}_{12}\\text{O}_6 \\xrightarrow{\\text{enzyme}} 2\\text{C}_2\\text{H}_5\\text{OH} + 2\\text{CO}_2\\uparrow \\quad ; \\quad \\text{C}_6\\text{H}_{12}\\text{O}_6 \\xrightarrow{\\text{enzyme}} 2\\text{CH}_3\\text{CH(OH)COOH}",
+      "note": "1 mol glucose lên men rượu sinh 2 mol ethanol và 2 mol khí $\\text{CO}_2$."
+    }
+  ],
+  "hsaStream": {
+    "focus": "Trọng tâm HSA Q02: Phân biệt tính chất glucose và fructose (nước bromine vs môi trường kiềm), tính lượng kết tủa $\\text{Ag}$ từ hỗn hợp đường nghịch chuyển (glucose + fructose), và bài toán lên men rượu.",
+    "tips": [
+      "Trong môi trường kiềm, glucose và fructose đều tạo $2\\text{ Ag}$ và $\\text{Cu}_2\\text{O}$ đỏ gạch; chỉ dùng nước $\\text{Br}_2$ mới phân biệt được hai chất này.",
+      "Đường nghịch chuyển là hỗn hợp đồng mol glucose và fructose thu được khi thủy phân saccharose ($M_{\\text{saccharose}} = 342 \\rightarrow 2 M_{\\text{monosaccharide}} = 360$)."
+    ],
+    "miniExample": "Thủy phân hoàn toàn $1000\\text{ g}$ saccharose thu được tổng khối lượng đường nghịch chuyển (glucose và fructose) là $1000 \\times \\frac{360}{342} \\approx 1053\\text{ g}$."
+  },
+  "tsaStream": {
+    "focus": "Trọng tâm TSA: Bẫy kỹ thuật thí nghiệm tráng bạc / $\\text{Cu(OH)}_2$ sau khi thủy phân bằng acid và phân tích bảng số liệu hiệu suất thủy phân sinh học.",
+    "tips": [
+      "Trước khi cho thuốc thử Tollens hoặc $\\text{Cu(OH)}_2$ vào dung dịch sau thủy phân có acid, bắt buộc phải trung hòa hết $\\text{H}^+$ dư bằng $\\text{NaHCO}_3$ hoặc $\\text{NaOH}$ nếu không sẽ không có kết tủa.",
+      "Quan sát nhiệt độ và $\\text{pH}$ tối ưu của enzyme khi đọc bảng số liệu thực nghiệm."
+    ],
+    "miniExample": "Khi nhỏ $\\text{CuSO}_4$ vào $\\text{NaOH}$ dư tạo kết tủa $\\text{Cu(OH)}_2$ xanh lam, thêm dung dịch glucose ở nhiệt độ thường thấy kết tủa tan tạo dung dịch xanh lam đậm; đun nóng tiếp xuất hiện kết tủa đỏ gạch $\\text{Cu}_2\\text{O}$."
+  },
+  "practice": [
+    {
+      "id": "hh12-c14-1-q1",
+      "question": "Hóa chất dùng để phân biệt dung dịch glucose và dung dịch fructose là",
+      "options": [
+        "thuốc thử Tollens.",
+        "$\\text{Cu(OH)}_2/\\text{NaOH}$, đun nóng.",
+        "nước bromine.",
+        "$\\text{Cu(OH)}_2$ ở nhiệt độ thường."
+      ],
+      "correctIndex": 2,
+      "explanation": "Cả glucose và fructose đều hòa tan $\\text{Cu(OH)}_2$ tạo dung dịch xanh lam ở nhiệt độ thường, đều tráng bạc với thuốc thử Tollens và đều tạo $\\text{Cu}_2\\text{O}$ đỏ gạch khi đun nóng trong kiềm (do fructose đồng phân hóa thành glucose trong $\\text{OH}^-$).\nChỉ glucose có nhóm $-\\text{CHO}$ mở vòng trong môi trường trung tính/acid nên làm mất màu nước bromine.\n**Chốt từ khóa**: Phân biệt glucose và fructose $\\rightarrow$ dùng **nước bromine**."
+    },
+    {
+      "id": "hh12-c14-1-q2",
+      "question": "Trong chế biến thực phẩm, siro \"đường nghịch chuyển\" (hỗn hợp đồng mol glucose và fructose) được điều chế bằng cách đun sôi nhẹ dung dịch saccharose với nước cốt chanh tươi (chứa citric acid) đến khoảng $114\\ ^\\circ\\text{C}$. Sau khi thủy phân một phần saccharose thành đường nghịch chuyển, dung dịch thu được có phản ứng với thuốc thử Tollens không và vì sao?",
+      "options": [
+        "Không, vì saccharose dư ức chế phản ứng tráng bạc.",
+        "Có, vì cả hai sản phẩm thủy phân là glucose và fructose đều tham gia phản ứng tráng bạc.",
+        "Có, nhưng chỉ có glucose tham gia phản ứng tráng bạc còn fructose thì không.",
+        "Không, vì môi trường acid của nước cốt chanh đã oxi hóa hết nhóm $-\\text{CHO}$."
+      ],
+      "correctIndex": 1,
+      "explanation": "Sản phẩm của phản ứng thủy phân saccharose là glucose và fructose. Trong môi trường kiềm của thuốc thử Tollens (sau khi trung hòa acid), cả glucose và fructose đều tham gia phản ứng tráng bạc tạo kết tủa $\\text{Ag}$.\n**Chốt từ khóa**: Đường nghịch chuyển = glucose + fructose $\\rightarrow$ cả hai đều tráng bạc."
+    },
+    {
+      "id": "hh12-c14-1-q3",
+      "question": "Thủy phân hoàn toàn $1\\text{ kg}$ saccharose ($M = 342$), tổng khối lượng đường nghịch chuyển (hỗn hợp glucose và fructose, $M = 180$) thu được theo lý thuyết là bao nhiêu gam (làm tròn đến hàng đơn vị)?",
+      "options": [
+        "950 g",
+        "1000 g",
+        "1053 g",
+        "1105 g"
+      ],
+      "correctIndex": 2,
+      "explanation": "Phương trình: $\\text{C}_{12}\\text{H}_{22}\\text{O}_{11} + \\text{H}_2\\text{O} \\xrightarrow{\\text{H}^+} \\text{C}_6\\text{H}_{12}\\text{O}_6\\text{ (glucose)} + \\text{C}_6\\text{H}_{12}\\text{O}_6\\text{ (fructose)}$.\nCứ $342\\text{ g}$ saccharose thủy phân thu được $180 + 180 = 360\\text{ g}$ đường nghịch chuyển.\nVậy từ $1\\text{ kg} = 1000\\text{ g}$ saccharose thu được: $m = 1000 \\times \\frac{360}{342} \\approx 1052,63 \\approx 1053\\text{ g}$.\n**Chốt từ khóa**: $1\\text{ saccharose }(342) \\rightarrow$ $2\\text{ monosaccharide }(360)$."
+    }
+  ]
+}
