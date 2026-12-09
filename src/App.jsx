@@ -46,6 +46,8 @@ export default function App() {
   const {
     progressMap,
     notesMap,
+    practiceMap,
+    mockHistory,
     mistakes,
     lastLessonId,
     studyFlowMode,
@@ -57,6 +59,8 @@ export default function App() {
     todayCount,
     setStatus,
     saveNote,
+    saveLessonPractice,
+    addMockResult,
     addMistake,
     markMistakeReviewed,
     deleteMistake,
@@ -85,11 +89,14 @@ export default function App() {
     (lessonId) => {
       if (!lessonId) return;
       setLastLessonId(lessonId);
+      if (!progressMap[lessonId] || progressMap[lessonId] === 'not_started') {
+        setStatus(lessonId, 'in_progress');
+      }
       setActiveLessonId(lessonId);
       setActiveTab('roadmap');
       window.scrollTo({ top: 0, behavior: 'smooth' });
     },
-    [setLastLessonId]
+    [progressMap, setLastLessonId, setStatus]
   );
 
   const nearest = getNearestCountdown(examDates);
@@ -228,6 +235,8 @@ export default function App() {
               onChangeStatus={(st) => setStatus(activeLessonId, st)}
               note={notesMap[activeLessonId] || ''}
               onSaveNote={(text) => saveNote(activeLessonId, text)}
+              savedPractice={practiceMap[activeLessonId]}
+              onSavePractice={(ans, chk) => saveLessonPractice(activeLessonId, ans, chk)}
               onAddMistake={addMistake}
             />
           ) : (
@@ -240,7 +249,13 @@ export default function App() {
 
         {activeTab === 'workshop' && <SubjectWorkshop />}
 
-        {activeTab === 'exam' && <MockExamRoom onAddMistake={addMistake} />}
+        {activeTab === 'exam' && (
+          <MockExamRoom
+            mockHistory={mockHistory}
+            onSaveMockResult={addMockResult}
+            onAddMistake={addMistake}
+          />
+        )}
 
         {activeTab === 'mistakes' && (
           <MistakeLog

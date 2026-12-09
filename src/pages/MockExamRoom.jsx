@@ -24,7 +24,7 @@ function formatClock(sec) {
   return `${String(h).padStart(2, '0')}:${String(m).padStart(2, '0')}:${String(s).padStart(2, '0')}`;
 }
 
-export default function MockExamRoom({ onAddMistake }) {
+export default function MockExamRoom({ mockHistory = [], onSaveMockResult, onAddMistake }) {
   const [selectedPreset, setSelectedPreset] = useState(null);
   const [sectionIdx, setSectionIdx] = useState(0);
   const [questionIdx, setQuestionIdx] = useState(0);
@@ -95,6 +95,34 @@ export default function MockExamRoom({ onAddMistake }) {
             </div>
           ))}
         </div>
+
+        {mockHistory.length > 0 && (
+          <div className="bento-card p-5 space-y-3">
+            <div className="text-xs font-mono font-bold uppercase tracking-wider text-violet-500 dark:text-violet-300">
+              Lịch sử thi thử đã lưu ({mockHistory.length})
+            </div>
+            <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-3">
+              {mockHistory.slice(0, 6).map((item) => (
+                <div
+                  key={item.id}
+                  className="rounded-xl border border-slate-200 dark:border-white/10 bg-slate-50/70 dark:bg-slate-950/60 p-3 flex items-center justify-between gap-2"
+                >
+                  <div className="min-w-0">
+                    <div className="text-xs font-bold text-slate-900 dark:text-white truncate">
+                      {item.title}
+                    </div>
+                    <div className="text-[11px] font-mono text-slate-500 dark:text-slate-400">
+                      {item.date}
+                    </div>
+                  </div>
+                  <span className="font-mono text-xs font-extrabold px-2.5 py-1 rounded-lg bg-emerald-500/15 text-emerald-600 dark:text-emerald-300 shrink-0">
+                    {item.score}/{item.total}
+                  </span>
+                </div>
+              ))}
+            </div>
+          </div>
+        )}
       </div>
     );
   }
@@ -173,6 +201,15 @@ export default function MockExamRoom({ onAddMistake }) {
 
   const handleNextSection = () => {
     if (isLastSection) {
+      const correctCount = allQuestionIds.filter((qId) =>
+        isQuestionCorrect(DEMO_QUESTIONS[qId], answers[qId])
+      ).length;
+      onSaveMockResult?.({
+        presetId: selectedPreset.id,
+        title: selectedPreset.title,
+        score: correctCount,
+        total: allQuestionIds.length,
+      });
       setSubmitted(true);
     } else {
       setSectionIdx((i) => i + 1);

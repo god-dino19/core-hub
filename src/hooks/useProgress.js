@@ -28,6 +28,8 @@ function isPlainObject(val) {
 const DEFAULT_STATE = {
   progressMap: {},
   notesMap: {},
+  practiceMap: {},
+  mockHistory: [],
   mistakes: [],
   studyDates: [],
   completedDatesMap: {},
@@ -67,6 +69,22 @@ function sanitizeState(raw) {
       }
     }
   }
+
+  const practiceMap = {};
+  if (isPlainObject(raw.practiceMap)) {
+    for (const [lessonId, entry] of Object.entries(raw.practiceMap)) {
+      if (typeof lessonId === 'string' && isPlainObject(entry)) {
+        practiceMap[lessonId] = {
+          answers: isPlainObject(entry.answers) ? entry.answers : {},
+          checkedMap: isPlainObject(entry.checkedMap) ? entry.checkedMap : {},
+        };
+      }
+    }
+  }
+
+  const mockHistory = Array.isArray(raw.mockHistory)
+    ? raw.mockHistory.filter((m) => isPlainObject(m) && typeof m.title === 'string').slice(0, 20)
+    : [];
 
   const today = getLocalDateString();
   const mistakes = Array.isArray(raw.mistakes)
@@ -175,6 +193,8 @@ function sanitizeState(raw) {
   return {
     progressMap,
     notesMap,
+    practiceMap,
+    mockHistory,
     mistakes,
     studyDates,
     completedDatesMap,
@@ -254,6 +274,41 @@ export function useProgress() {
         ...prev.notesMap,
         [lessonId]: typeof text === 'string' ? text : '',
       },
+    }));
+  }, []);
+
+  const saveLessonPractice = useCallback((lessonId, answers, checkedMap) => {
+    if (!lessonId) return;
+    const today = getLocalDateString();
+    setState((prev) => ({
+      ...prev,
+      practiceMap: {
+        ...prev.practiceMap,
+        [lessonId]: {
+          answers: answers || {},
+          checkedMap: checkedMap || {},
+        },
+      },
+      studyDates: Array.from(new Set([...prev.studyDates, today])).sort(),
+      lastLessonId: lessonId,
+    }));
+  }, []);
+
+  const addMockResult = useCallback((entry) => {
+    if (!entry) return;
+    const today = getLocalDateString();
+    const record = {
+      id: `mock_${Date.now()}`,
+      presetId: entry.presetId || 'demo',
+      title: entry.title || 'Đề thi thử',
+      date: today,
+      score: Number(entry.score || 0),
+      total: Number(entry.total || 0),
+    };
+    setState((prev) => ({
+      ...prev,
+      mockHistory: [record, ...(prev.mockHistory || [])].slice(0, 20),
+      studyDates: Array.from(new Set([...prev.studyDates, today])).sort(),
     }));
   }, []);
 
@@ -458,6 +513,8 @@ export function useProgress() {
     todayCount,
     setStatus,
     saveNote,
+    saveLessonPractice,
+    addMockResult,
     addMistake,
     markMistakeReviewed,
     deleteMistake,

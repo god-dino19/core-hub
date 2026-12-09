@@ -29,6 +29,8 @@ export default function LessonView({
   onChangeStatus,
   note = '',
   onSaveNote,
+  savedPractice,
+  onSavePractice,
   onAddMistake,
 }) {
   const lesson = LESSON_MAP[lessonId];
@@ -36,8 +38,8 @@ export default function LessonView({
   const hasTSA = Boolean(lesson?.tsaStream) && lesson?.scope !== 'HSA_ONLY';
 
   const [streamTab, setStreamTab] = useState(hasHSA ? 'HSA' : 'TSA');
-  const [answers, setAnswers] = useState({});
-  const [checkedMap, setCheckedMap] = useState({});
+  const [answers, setAnswers] = useState(() => savedPractice?.answers || {});
+  const [checkedMap, setCheckedMap] = useState(() => savedPractice?.checkedMap || {});
   const [noteDraft, setNoteDraft] = useState(note);
   const [noteSavedFlash, setNoteSavedFlash] = useState(false);
   const [pushedIds, setPushedIds] = useState({});
@@ -70,11 +72,29 @@ export default function LessonView({
   const VisualModelComponent = activeVisualPlugin?.component;
 
   const handleSelectOption = (qId, idx) => {
-    setAnswers((prev) => ({ ...prev, [qId]: idx }));
+    const nextAnswers = { ...answers, [qId]: idx };
+    setAnswers(nextAnswers);
+    onSavePractice?.(nextAnswers, checkedMap);
   };
 
   const handleCheckQuestion = (qId) => {
-    setCheckedMap((prev) => ({ ...prev, [qId]: true }));
+    const nextChecked = { ...checkedMap, [qId]: true };
+    setCheckedMap(nextChecked);
+    onSavePractice?.(answers, nextChecked);
+
+    const practiceList = lesson.practice || [];
+    const checkedCount = practiceList.filter((q) => nextChecked[q.id]).length;
+    if (practiceList.length > 0 && checkedCount === practiceList.length) {
+      if (status !== 'completed') onChangeStatus?.('completed');
+    } else if (status === 'not_started') {
+      onChangeStatus?.('in_progress');
+    }
+  };
+
+  const handleResetPractice = () => {
+    setAnswers({});
+    setCheckedMap({});
+    onSavePractice?.({}, {});
   };
 
   const handlePushMistake = (q) => {
@@ -339,7 +359,7 @@ export default function LessonView({
 
       {/* KHỐI 4: Luyện tập tại chỗ */}
       <section className="bento-card p-6 space-y-4">
-        <div className="flex items-center justify-between">
+        <div className="flex flex-wrap items-center justify-between gap-2">
           <div>
             <span className="text-[11px] font-mono uppercase tracking-wider text-pink-500 dark:text-pink-300 font-bold">
               Khối 4 / 4
@@ -348,6 +368,15 @@ export default function LessonView({
               Luyện tập tại chỗ
             </h2>
           </div>
+          {Object.keys(checkedMap).length > 0 && (
+            <button
+              type="button"
+              onClick={handleResetPractice}
+              className="px-3 py-1.5 rounded-xl border border-slate-200 dark:border-white/10 text-xs font-semibold text-slate-600 dark:text-slate-300 hover:border-violet-400 cursor-pointer"
+            >
+              Làm lại bài tập
+            </button>
+          )}
         </div>
 
         <div className="space-y-4">
