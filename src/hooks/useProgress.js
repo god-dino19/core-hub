@@ -35,8 +35,8 @@ const DEFAULT_STATE = {
   studyFlowMode: 'BOTH',
   theme: 'dark',
   examDates: {
-    tsaDate: '2028-01-16',
-    hsaDate: '2028-03-18',
+    tsaDate: '2027-03-20',
+    hsaDate: '2027-04-03',
   },
   targets: {
     hsaScore: 115,
@@ -138,15 +138,18 @@ function sanitizeState(raw) {
 
   const theme = raw.theme === 'light' ? 'light' : 'dark';
 
+  const rawTsa =
+    isPlainObject(raw.examDates) && DATE_REGEX.test(raw.examDates.tsaDate)
+      ? raw.examDates.tsaDate
+      : DEFAULT_STATE.examDates.tsaDate;
+  const rawHsa =
+    isPlainObject(raw.examDates) && DATE_REGEX.test(raw.examDates.hsaDate)
+      ? raw.examDates.hsaDate
+      : DEFAULT_STATE.examDates.hsaDate;
+
   const examDates = {
-    tsaDate:
-      isPlainObject(raw.examDates) && DATE_REGEX.test(raw.examDates.tsaDate)
-        ? raw.examDates.tsaDate
-        : DEFAULT_STATE.examDates.tsaDate,
-    hsaDate:
-      isPlainObject(raw.examDates) && DATE_REGEX.test(raw.examDates.hsaDate)
-        ? raw.examDates.hsaDate
-        : DEFAULT_STATE.examDates.hsaDate,
+    tsaDate: rawTsa === '2028-01-16' ? DEFAULT_STATE.examDates.tsaDate : rawTsa,
+    hsaDate: rawHsa === '2028-03-18' ? DEFAULT_STATE.examDates.hsaDate : rawHsa,
   };
 
   const targets = {

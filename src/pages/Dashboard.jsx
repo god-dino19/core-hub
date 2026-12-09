@@ -116,7 +116,7 @@ export default function Dashboard({
           <div className="lg:col-span-7 space-y-4">
             <div className="flex flex-wrap items-center gap-2">
               <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-white/10 border border-white/15 backdrop-blur">
-                <Sparkles className="w-3.5 h-3.5 text-pink-400" /> GDPT 2018 • Chiến dịch 2028
+                <Sparkles className="w-3.5 h-3.5 text-pink-400" /> GDPT 2018 • Chiến dịch 2027
               </span>
               <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-mono font-bold bg-amber-500/15 border border-amber-400/30 text-amber-300">
                 <Flame className="w-3.5 h-3.5" /> Chuỗi {streak} ngày • Hôm nay: {todayCount} bài
@@ -176,7 +176,7 @@ export default function Dashboard({
             <div className="rounded-2xl bg-slate-950/60 border border-rose-400/30 p-4 flex items-center justify-between gap-3 backdrop-blur">
               <div className="space-y-0.5">
                 <div className="text-[11px] font-mono uppercase tracking-wider text-rose-300 font-bold flex items-center gap-1.5">
-                  <CalendarClock className="w-3.5 h-3.5" /> TSA Đợt 1 (Dự kiến 01/2028)
+                  <CalendarClock className="w-3.5 h-3.5" /> TSA 2027 (ĐHBK Hà Nội)
                 </div>
                 <div className="text-xs text-slate-400 font-mono">{examDates?.tsaDate}</div>
               </div>
@@ -189,7 +189,7 @@ export default function Dashboard({
             <div className="rounded-2xl bg-slate-950/60 border border-cyan-400/30 p-4 flex items-center justify-between gap-3 backdrop-blur">
               <div className="space-y-0.5">
                 <div className="text-[11px] font-mono uppercase tracking-wider text-cyan-300 font-bold flex items-center gap-1.5">
-                  <CalendarClock className="w-3.5 h-3.5" /> HSA Lượt 1 (Dự kiến 03/2028)
+                  <CalendarClock className="w-3.5 h-3.5" /> HSA 2027 (ĐHQGHN)
                 </div>
                 <div className="text-xs text-slate-400 font-mono">{examDates?.hsaDate}</div>
               </div>
@@ -215,6 +215,9 @@ export default function Dashboard({
               </h2>
               <p className="text-xs text-slate-500 dark:text-slate-400">
                 Kéo thanh trượt hoặc nhập điểm mục tiêu để đối chiếu nhóm ngành/trường tương ứng.
+                <span className="block mt-0.5 text-[11px] text-slate-400">
+                  Lưu ý: HUST xét trực tiếp thang 100 TSA; còn FTU, NEU, UET-VNU thường quy đổi HSA về thang 30 (hoặc xét kết hợp IELTS/SAT), nên các mốc HSA dưới đây là ngưỡng tham chiếu mục tiêu.
+                </span>
               </p>
             </div>
           </div>

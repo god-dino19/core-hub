@@ -89,25 +89,65 @@ export default function Settings({
         <div className="grid sm:grid-cols-2 gap-4">
           <div>
             <label className="block text-xs text-slate-500 dark:text-slate-400 mb-1">
-              TSA Đợt 1 (ĐHBK Hà Nội)
+              TSA 2027 (ĐHBK Hà Nội — Chính thức)
             </label>
             <input
               type="date"
-              value={examDates?.tsaDate || '2028-01-16'}
+              value={examDates?.tsaDate || '2027-03-20'}
               onChange={(e) => onSetExamDates?.({ tsaDate: e.target.value })}
               className="w-full rounded-xl border border-slate-200 dark:border-white/15 bg-white dark:bg-slate-950/80 px-3 py-2 font-mono text-sm text-slate-900 dark:text-white"
             />
+            <div className="flex flex-wrap gap-1.5 mt-2">
+              {[
+                { label: 'Đợt 1 (16/01)', date: '2027-01-16' },
+                { label: 'Đợt 2 (20/03)', date: '2027-03-20' },
+                { label: 'Đợt 3 (22/05)', date: '2027-05-22' },
+              ].map((p) => (
+                <button
+                  key={p.date}
+                  type="button"
+                  onClick={() => onSetExamDates?.({ tsaDate: p.date })}
+                  className={`px-2 py-1 rounded-lg text-[11px] font-mono border transition cursor-pointer ${
+                    examDates?.tsaDate === p.date
+                      ? 'tsa-gradient text-white border-transparent'
+                      : 'border-slate-200 dark:border-white/10 text-slate-600 dark:text-slate-300'
+                  }`}
+                >
+                  {p.label}
+                </button>
+              ))}
+            </div>
           </div>
           <div>
             <label className="block text-xs text-slate-500 dark:text-slate-400 mb-1">
-              HSA Lượt 1 (ĐHQGHN)
+              HSA 2027 (ĐHQGHN — Dự kiến theo chu kỳ)
             </label>
             <input
               type="date"
-              value={examDates?.hsaDate || '2028-03-18'}
+              value={examDates?.hsaDate || '2027-04-03'}
               onChange={(e) => onSetExamDates?.({ hsaDate: e.target.value })}
               className="w-full rounded-xl border border-slate-200 dark:border-white/15 bg-white dark:bg-slate-950/80 px-3 py-2 font-mono text-sm text-slate-900 dark:text-white"
             />
+            <div className="flex flex-wrap gap-1.5 mt-2">
+              {[
+                { label: 'Đợt 1 (~06/03)', date: '2027-03-06' },
+                { label: 'Đợt 2 (~20/03)', date: '2027-03-20' },
+                { label: 'Đợt 3 (~03/04)', date: '2027-04-03' },
+              ].map((p) => (
+                <button
+                  key={p.date}
+                  type="button"
+                  onClick={() => onSetExamDates?.({ hsaDate: p.date })}
+                  className={`px-2 py-1 rounded-lg text-[11px] font-mono border transition cursor-pointer ${
+                    examDates?.hsaDate === p.date
+                      ? 'hsa-gradient text-white border-transparent'
+                      : 'border-slate-200 dark:border-white/10 text-slate-600 dark:text-slate-300'
+                  }`}
+                >
+                  {p.label}
+                </button>
+              ))}
+            </div>
           </div>
         </div>
       </section>

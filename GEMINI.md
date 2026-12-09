@@ -1,4 +1,4 @@
-# Quy chuẩn chung dự án Core-Hub (HSA × TSA • 2028)
+# Quy chuẩn chung dự án Core-Hub (HSA × TSA • 2027)
 
 Tài liệu này định nghĩa bộ quy tắc cố định về thiết kế, cấu trúc dữ liệu, kiến trúc Plug-in và quy trình kiểm định cho toàn bộ dự án **Core-Hub**. Mọi agent và lượt phát triển sau đều phải tuân thủ nghiêm ngặt.
 

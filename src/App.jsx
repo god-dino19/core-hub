@@ -33,8 +33,8 @@ const NAV_TABS = [
 function getNearestCountdown(examDates) {
   const now = new Date();
   const today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
-  const tsa = new Date(`${examDates?.tsaDate || '2028-01-16'}T00:00:00`);
-  const hsa = new Date(`${examDates?.hsaDate || '2028-03-18'}T00:00:00`);
+  const tsa = new Date(`${examDates?.tsaDate || '2027-03-20'}T00:00:00`);
+  const hsa = new Date(`${examDates?.hsaDate || '2027-04-03'}T00:00:00`);
   const tsaDays = Math.max(0, Math.ceil((tsa - today) / (1000 * 60 * 60 * 24)));
   const hsaDays = Math.max(0, Math.ceil((hsa - today) / (1000 * 60 * 60 * 24)));
   return tsaDays <= hsaDays
@@ -114,7 +114,7 @@ export default function App() {
                 <div className="text-base font-extrabold tracking-tight text-slate-900 dark:text-white flex items-center gap-2">
                   <span>Core-Hub</span>
                   <span className="font-mono text-[10px] font-bold px-2 py-0.5 rounded-full bg-violet-500/15 text-violet-600 dark:text-violet-300 border border-violet-500/30">
-                    HSA × TSA • 2028
+                    HSA × TSA • 2027
                   </span>
                 </div>
               </div>
