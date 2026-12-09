@@ -139,7 +139,7 @@ export default function App() {
             </button>
 
             {/* Center: 6 Floating Nav Tabs */}
-            <nav className="order-3 2xl:order-2 w-full 2xl:w-auto flex items-center justify-start sm:justify-center gap-1 p-1 rounded-2xl bg-slate-100/90 dark:bg-slate-900/80 border border-indigo-100/80 dark:border-white/10 overflow-x-auto">
+            <nav className="order-3 2xl:order-2 w-full 2xl:w-auto flex items-center justify-start sm:justify-between gap-1.5 p-1.5 rounded-2xl bg-slate-100/90 dark:bg-slate-900/80 border border-indigo-100/80 dark:border-white/10 overflow-x-auto">
               {NAV_TABS.map(({ id, label, Icon }) => {
                 const isActive = activeTab === id;
                 return (
@@ -147,13 +147,13 @@ export default function App() {
                     key={id}
                     type="button"
                     onClick={() => handleSelectTab(id)}
-                    className={`px-3 py-1.5 rounded-xl text-xs font-bold inline-flex items-center gap-1.5 whitespace-nowrap transition cursor-pointer ${
+                    className={`sm:flex-1 justify-center px-4 py-2.5 rounded-xl text-sm font-bold inline-flex items-center gap-2 whitespace-nowrap transition cursor-pointer ${
                       isActive
                         ? 'prism-gradient text-white shadow-md shadow-violet-600/25'
                         : 'text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white hover:bg-white dark:hover:bg-white/5'
                     }`}
                   >
-                    <Icon className="w-3.5 h-3.5" />
+                    <Icon className="w-4 h-4 shrink-0" />
                     <span>{label}</span>
                   </button>
                 );
