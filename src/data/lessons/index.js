@@ -8,7 +8,8 @@ const SUBJECT_ORDER = {
   hoa_hoc: 3,
   ngu_van: 4,
   lich_su: 5,
-  khtn_tsa: 6,
+  dia_li: 6,
+  khtn_tsa: 7,
 };
 
 function getLessonSortKey(lesson) {

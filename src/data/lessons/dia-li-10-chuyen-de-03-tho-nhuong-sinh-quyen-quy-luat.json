@@ -1,0 +1,118 @@
+{
+  "id": "dia-li-10-chuyen-de-03-tho-nhuong-sinh-quyen-quy-luat",
+  "subject": "dia_li",
+  "grade": "10",
+  "title": "Chuyên đề 3: Thổ nhưỡng, Sinh quyển và Các quy luật của Vỏ địa lí",
+  "scope": "HSA_ONLY",
+  "examScope": "HSA_ONLY",
+  "estimatedMinutes": 15,
+  "visualModelId": "geo-climate-wind-sim",
+  "tags": [
+    "Địa lí",
+    "Lớp 10",
+    "Chuyên đề 3",
+    "HSA Q03"
+  ],
+  "essence3Min": "### 1. Bản chất cơ chế trong 3 phút\nĐất (thổ nhưỡng) khác hẳn lớp đá vụn thông thường. Vỏ phong hóa là sản phẩm phong hóa của đá gốc, gồm cả đất và tầng đá mẹ; còn Đất là lớp vật chất mỏng trên cùng có độ phì (tổ hợp chất khoáng, chất hữu cơ/mùn, nước và không khí giúp thực vật sinh trưởng). Đất được hình thành dưới tác động đồng thời của 5 nhân tố tự nhiên: Đá mẹ là nguyên liệu đầu vào quyết định thành phần khoáng và tính chất lí – hóa; Khí hậu (nhiệt – ẩm) điều tốc quá trình phong hóa và rửa trôi; Sinh vật đóng vai trò chủ đạo cung cấp chất hữu cơ (mùn) và phá hủy đá; Địa hình phân phối lại nhiệt – ẩm và độ dày tầng đất (núi dốc xói mòn tầng mỏng, đồng bằng bồi tụ tầng dày); Thời gian là tuổi đất; bên cạnh đó Con người có thể cải tạo làm tăng độ phì hoặc gây thoái hóa đất.Sinh quyển là quyển chứa sự sống, trải rộng ở phần thấp của khí quyển (tầng đối lưu), toàn bộ thủy quyển và phần trên của thạch quyển. Năm quyển tự nhiên xâm nhập và tương tác mật thiết tạo nên Vỏ địa lí, vận hành theo ba quy luật nền tảng. Thứ nhất, Quy luật thống nhất và hoàn chỉnh hoạt động như hiệu ứng domino: thay đổi một thành phần sẽ kéo theo toàn bộ các thành phần khác biến đổi (ví dụ phá rừng đầu nguồn kéo theo lũ quét, xói mòn đất và suy giảm nước ngầm). Thứ hai, Quy luật địa đới tạo sự thay đổi tuần tự theo chiều vĩ độ từ Xích đạo về hai cực do dạng hình cầu của Trái Đất làm góc nhập xạ giảm dần. Thứ ba, Quy luật phi địa đới bắt nguồn từ năng lượng bên trong Trái Đất tạo ra lục địa, đại dương và núi cao, gồm hai nhánh là Quy luật đai cao (nhiệt độ giảm nhanh theo độ cao tạo các vành đai đất – thực vật chồng lên nhau trên sườn núi như bản sao thu nhỏ của quy luật địa đới) và Quy luật địa ô (sự thay đổi độ ẩm từ bờ biển vào sâu lục địa hoặc hai bên sườn núi hướng kinh tuyến làm thảm thực vật đổi theo chiều Đông – Tây).\n\n### 2. Tổng hợp & Đối chiếu trọng tâm\nBảng so sánh và Công thức chốtQuy luật vỏ địa líNguyên nhân gốc rễBiểu hiện đặc trưng nhấtVí dụ điển hình trong đề thiThống nhất & hoàn chỉnhCác thành phần tự nhiên luôn tác động qua lại, trao đổi vật chất và năng lượngMột thành phần thay đổi kéo theo toàn bộ các thành phần khác và cảnh quan thay đổiPhá rừng đầu nguồn gây lũ lụt, sạt lở, bạc màu đất; xây đập thủy điện làm biến đổi phù sa hạ lưuĐịa đớiDạng hình cầu của Trái Đất + bức xạ Mặt Trời thay đổi theo vĩ độ7 vòng đai nhiệt, 7 đai khí áp, 3 đới gió chính, 7 đới khí hậu, các nhóm đất và thảm thực vật đổi theo vĩ độNhiệt độ trung bình năm Việt Nam tăng dần từ Bắc vào Nam; thảm thực vật đổi từ rừng xích đạo về đài nguyênPhi địa đới — Đai caoNguồn năng lượng nội lực tạo núi cao → giảm nhanh nhiệt độ và đổi ẩm theo độ caoSự phân bố các vành đai đất và sinh vật theo độ cao địa hìnhĐỉnh Hoàng Liên Sơn có thực vật cận nhiệt và ôn đới (đỗ quyên, lãnh sam, thiết sam) giữa vùng nhiệt đớiPhi địa đới — Địa ôPhân bố đất liền – đại dương và các dãy núi chạy theo hướng kinh tuyếnSự thay đổi thảm thực vật theo kinh độ (từ ven biển ẩm vào nội địa khô hạn)Từ bờ Đại Tây Dương vào sâu nội địa Bắc Mỹ (hay lục địa Á – Âu): rừng → thảo nguyên → hoang mạcCông thức chốt Chuyên đề 3: Giảm nhiệt độ theo độ cao tiêu chuẩn $T_{\\text{cao}} = T_{\\text{thấp}} - \\frac{H_{\\text{cao}} - H_{\\text{thấp}}}{100} \\times 0,6^\\circ\\text{C}$; tỉ lệ che phủ rừng $\\text{Độ che phủ rừng (\\%)} = \\frac{\\text{Diện tích rừng}}{\\text{Tổng diện tích đất tự nhiên}} \\times 100$.\n\n### 3. Lưu ý chống bẫy Tốt nghiệp THPT\nLuồng bẫy Tốt nghiệp THPT: Ba quy luật này là nền tảng trực tiếp của chuyên đề phân hóa thiên nhiên Việt Nam ở lớp 12: phân hóa Bắc – Nam gắn với quy luật địa đới (và gió mùa Đông Bắc), phân hóa Đông – Tây gắn với quy luật địa ô, phân hóa theo độ cao (3 đai) gắn với quy luật đai cao. Bẫy thường gặp là gán nguyên nhân gốc rễ của quy luật phi địa đới cho bức xạ Mặt Trời — nhận định này sai vì nguồn gốc của phi địa đới là năng lượng bên trong Trái Đất tạo ra sự phân chia lục địa – đại dương và núi cao.",
+  "coreFormulas": [
+    {
+      "label": "Hai quy luật phân hóa không gian Vỏ địa lí",
+      "latex": "\\text{Địa đới (Vĩ độ)} \\leftrightarrow \\text{Phi địa đới (Đai cao \\& Địa ô)}",
+      "note": "Địa đới phụ thuộc góc nhập xạ theo vĩ độ; Phi địa đới do nội lực tạo núi và biển – lục địa."
+    }
+  ],
+  "hsaStream": {
+    "focus": "Luồng bẫy HSA: Đề HSA hay kiểm tra sự phân biệt tinh vi giữa Vỏ phong hóa (gồm đất và tầng đá mẹ) với Đất (chỉ gồm tầng mùn và tầng tích tụ), đồng thời gài bẫy về giới hạn Sinh quyển: khẳng định \"bao gồm toàn bộ khí quyển\" hoặc \"toàn bộ thạch quyển\" đều sai vì sinh vật chỉ tồn tại ở phần thấp khí quyển (tầng đối lưu) và phần trên cùng thạch quyển.",
+    "tips": [
+      "Luồng bẫy Tốt nghiệp THPT: Ba quy luật này là nền tảng trực tiếp của chuyên đề phân hóa thiên nhiên Việt Nam ở lớp 12: phân hóa Bắc – Nam gắn với quy luật địa đới (và gió mùa Đông Bắc), phân hóa Đông – Tây gắn với quy luật địa ô, phân hóa theo độ cao (3 đai) gắn với quy luật đai cao. Bẫy thường gặp là gán nguyên nhân gốc rễ của quy luật phi địa đới cho bức xạ Mặt Trời — nhận định này sai vì nguồn gốc của phi địa đới là năng lượng bên trong Trái Đất tạo ra sự phân chia lục địa – đại dương và núi cao.",
+      "Đọc kỹ đơn vị tính và đối chiếu chéo số liệu tuyệt đối với tỉ trọng (%) trước khi kết luận."
+    ],
+    "miniExample": "**Ngữ liệu HSA Chuyên đề 3:** Đi dọc vĩ tuyến 40°B từ bờ đông Bắc Mỹ (ven Đại Tây Dương) qua vùng Trung tâm vào đến Bồn địa Lớn ở phía tây, cảnh quan tự nhiên thay đổi rõ rệt: ven bờ đông là rừng lá rộng và rừng hỗn hợp ôn đới phát triển trên đất nâu; tiến sâu vào vùng Đồng bằng Trung tâm chuyển thành thảo nguyên ôn đới trên đất đen màu mỡ; khi vượt qua dãy núi cao Rốc-ki (Rocky) vào Bồn địa Lớn — nơi bị dãy núi ven biển Thái Bình Dương chắn gió ẩm — cảnh quan biến thành bán hoang mạc và hoang mạc trên đất xám."
+  },
+  "practice": [
+    {
+      "id": "dia-cd3-q1",
+      "question": "[Ngữ liệu] Đi dọc vĩ tuyến 40°B từ bờ đông Bắc Mỹ (ven Đại Tây Dương) qua vùng Trung tâm vào đến Bồn địa Lớn ở phía tây, cảnh quan tự nhiên thay đổi rõ rệt: ven bờ đông là rừng lá rộng và rừng hỗn hợp ôn đới phát triển trên đất nâu; tiến sâu vào vùng Đồng bằng Trung tâm chuyển thành thảo nguyên ôn đới trên đất đen màu mỡ; khi vượt qua dãy núi cao Rốc-ki (Rocky) vào Bồn địa Lớn — nơi bị dãy núi ven biển Thái Bình Dương chắn gió ẩm — cảnh quan biến thành bán hoang mạc và hoang mạc trên đất xám.\n\n**Câu hỏi:** Sự thay đổi tuần tự các kiểu thảm thực vật và nhóm đất dọc theo vĩ tuyến 40°B được mô tả trong đoạn tư liệu là biểu hiện trực tiếp của quy luật nào sau đây?",
+      "options": [
+        "Quy luật địa đới.",
+        "Quy luật đai cao.",
+        "Quy luật địa ô.",
+        "Quy luật tuần hoàn nước."
+      ],
+      "correctIndex": 2,
+      "explanation": "Câu 1 – C (biến đổi theo chiều Đông – Tây dọc cùng vĩ tuyến 40°B là quy luật địa ô)."
+    },
+    {
+      "id": "dia-cd3-q2",
+      "question": "[Ngữ liệu] Đi dọc vĩ tuyến 40°B từ bờ đông Bắc Mỹ (ven Đại Tây Dương) qua vùng Trung tâm vào đến Bồn địa Lớn ở phía tây, cảnh quan tự nhiên thay đổi rõ rệt: ven bờ đông là rừng lá rộng và rừng hỗn hợp ôn đới phát triển trên đất nâu; tiến sâu vào vùng Đồng bằng Trung tâm ...\n\n**Câu hỏi:** Hai nhân tố tự nhiên nào đóng vai trò quyết định tạo nên sự phân hóa cảnh quan nêu trên?",
+      "options": [
+        "Hình khối cầu của Trái Đất và góc nhập xạ thay đổi theo mùa.",
+        "Mức độ xa bờ đại dương và địa hình các dãy núi chạy theo hướng kinh tuyến chắn gió ẩm.",
+        "Sự giảm nhanh của nhiệt độ không khí theo độ cao địa hình trên các đỉnh núi.",
+        "Hoạt động của dòng biển nóng ở bờ tây Bắc Mỹ và gió Đông cực."
+      ],
+      "correctIndex": 1,
+      "explanation": "Câu 2 – B (tính lục địa tăng dần vào trung tâm kết hợp dãy núi hướng kinh tuyến chắn gió)."
+    },
+    {
+      "id": "dia-cd3-q3",
+      "question": "[Ngữ liệu] Đi dọc vĩ tuyến 40°B từ bờ đông Bắc Mỹ (ven Đại Tây Dương) qua vùng Trung tâm vào đến Bồn địa Lớn ở phía tây, cảnh quan tự nhiên thay đổi rõ rệt: ven bờ đông là rừng lá rộng và rừng hỗn hợp ôn đới phát triển trên đất nâu; tiến sâu vào vùng Đồng bằng Trung tâm ...\n\n**Câu hỏi:** Tại vùng Đồng bằng Trung tâm Bắc Mỹ, sự tồn tại song song của thảm thực vật thảo nguyên ôn đới và loại đất đen giàu mùn phản ánh rõ nhất quy luật nào?",
+      "options": [
+        "Quy luật thống nhất và hoàn chỉnh của vỏ địa lí (khí hậu, sinh vật và đất tác động qua lại).",
+        "Quy luật phân bố bức xạ Mặt Trời cực đại ở vùng ôn đới.",
+        "Quy luật phi địa đới chỉ do tác động đơn lẻ của đá mẹ.",
+        "Quy luật chuyển động biểu kiến của Mặt Trời."
+      ],
+      "correctIndex": 0,
+      "explanation": "Câu 3 – A (tương tác hữu cơ giữa khí hậu, thảm cỏ thảo nguyên và đất đen giàu mùn).Đúng/Sai"
+    },
+    {
+      "id": "dia-cd3-q4",
+      "question": "[Đúng / Sai] Cho thông tin về đất và các nhân tố hình thành đất trên Trái Đất:\n- **a)** Lớp vỏ phong hóa có phạm vi rộng hơn đất, bao gồm cả các tầng đất (tầng mùn, tầng tích tụ) và tầng đá mẹ.\n- **b)** Trong các nhân tố hình thành đất, đá mẹ là nguồn cung cấp chất hữu cơ chủ yếu quyết định hàm lượng mùn trong đất.\n- **c)** Khu vực miền núi có độ dốc lớn thường chịu quá trình xói mòn, rửa trôi mạnh nên tầng đất mỏng hơn so với vùng đồng bằng trũng thấp.\n- **d)** Nhiệt độ và lượng mưa là hai yếu tố của khí hậu tác động trực tiếp đến tốc độ phong hóa đá và hình thành đất.",
+      "options": [
+        "a) Đúng – b) Sai – c) Đúng – d) Đúng",
+        "a) Sai – b) Sai – c) Đúng – d) Đúng",
+        "a) Đúng – b) Đúng – c) Đúng – d) Đúng",
+        "a) Đúng – b) Sai – c) Sai – d) Đúng"
+      ],
+      "correctIndex": 0,
+      "explanation": "Câu 4: a) Đúng; b) Sai (đá mẹ cung cấp chất khoáng, còn sinh vật mới cung cấp chất hữu cơ/mùn); c) Đúng; d) Đúng.Đúng/Sai"
+    },
+    {
+      "id": "dia-cd3-q5",
+      "question": "[Đúng / Sai] Cho thông tin về Sinh quyển và các quy luật của vỏ địa lí:\n- **a)** Sinh quyển bao gồm toàn bộ khí quyển, toàn bộ thủy quyển và toàn bộ thạch quyển của Trái Đất.\n- **b)** Khối lượng của sinh quyển nhỏ hơn rất nhiều so với khối lượng vật chất của các quyển khác nhưng có khả năng tích lũy năng lượng nhờ quang hợp.\n- **c)** Quy luật địa đới và quy luật phi địa đới diễn ra đồng thời, tương hỗ nhau, trong đó quy luật phi địa đới hoàn toàn xóa bỏ quy luật địa đới.\n- **d)** Việc rừng nhiệt đới trên đỉnh Hoàng Liên Sơn (Việt Nam) chuyển dần sang rừng cận nhiệt và các loài ôn đới (đỗ quyên, lãnh sam) là biểu hiện của quy luật đai cao.",
+      "options": [
+        "a) Sai – b) Đúng – c) Đúng – d) Đúng",
+        "a) Sai – b) Đúng – c) Sai – d) Đúng",
+        "a) Đúng – b) Đúng – c) Sai – d) Đúng",
+        "a) Sai – b) Sai – c) Sai – d) Đúng"
+      ],
+      "correctIndex": 1,
+      "explanation": "Câu 5: a) Sai (chỉ gồm phần thấp khí quyển, toàn bộ thủy quyển và phần trên thạch quyển); b) Đúng; c) Sai (hai quy luật diễn ra đồng thời, phi địa đới làm đa dạng chứ không xóa bỏ địa đới); d) Đúng.Trả lời ngắn"
+    },
+    {
+      "id": "dia-cd3-q6",
+      "question": "[Tính toán số liệu] Tại thị xã Sa Pa (độ cao 1.570 m) đo được nhiệt độ không khí là 15,2°C. Giả sử không khí ẩm giảm trung bình 0,6°C khi lên cao 100 m theo quy luật đai cao, hãy tính nhiệt độ không khí tại đỉnh Phan-xi-păng (độ cao 3.143 m) vào cùng thời điểm. (Đơn vị: °C, làm tròn đến một chữ số thập phân).",
+      "options": [
+        "6,9",
+        "5,8",
+        "5,4",
+        "6,3"
+      ],
+      "correctIndex": 1,
+      "explanation": "Câu 6: Chênh lệch độ cao = $3.143 - 1.570 = 1.573$ m; độ giảm nhiệt = $(1.573 / 100) \\times 0,6 = 9,438^\\circ\\text{C}$ → Nhiệt độ đỉnh = $15,2 - 9,438 = 5,762 \\approx \\mathbf{5,8}$ (tô 3 ký tự 5,8).Trả lời ngắn"
+    },
+    {
+      "id": "dia-cd3-q7",
+      "question": "[Tính toán số liệu] Tổng diện tích đất liền thế giới là 130,0 triệu km², trong đó tổng diện tích rừng đạt khoảng 40,6 triệu km². Tính tỉ lệ che phủ rừng của thế giới. (Đơn vị: %, làm tròn đến một chữ số thập phân).",
+      "options": [
+        "33,0",
+        "34,4",
+        "31,2",
+        "29,7"
+      ],
+      "correctIndex": 2,
+      "explanation": "Câu 7: Độ che phủ rừng = $(40,6 / 130,0) \\times 100 = 31,23\\% \\approx \\mathbf{31,2}$ (tô 4 ký tự 31,2)."
+    }
+  ]
+}

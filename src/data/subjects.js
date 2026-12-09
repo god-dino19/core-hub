@@ -40,6 +40,17 @@ export const SUBJECTS = [
     iconName: 'Landmark',
   },
   {
+    id: 'dia_li',
+    name: 'Địa lí',
+    shortName: 'Địa lí',
+    scope: 'HSA_ONLY',
+    examScope: 'HSA_ONLY',
+    badge: 'Chỉ HSA',
+    description: 'Địa lí đại cương 10, Thế giới 11 & Địa lí Việt Nam 12 (cập nhật 34 tỉnh/TP).',
+    accent: 'cyan',
+    iconName: 'Globe2',
+  },
+  {
     id: 'ngu_van',
     name: 'Ngữ văn & Đọc hiểu',
     shortName: 'Đọc hiểu',

@@ -23,6 +23,8 @@ import HistoryTimelineTool from './HistoryTimelineTool';
 import HistoryTrapComparatorTool from './HistoryTrapComparatorTool';
 import HistSourceAnalyzer from './HistSourceAnalyzer';
 import HistCampaignMap from './HistCampaignMap';
+import GeoChartAdvisor from './GeoChartAdvisor';
+import GeoClimateWindSim from './GeoClimateWindSim';
 import LiteratureSkimmingTool from './LiteratureSkimmingTool';
 import LitSentenceXrayTool from './LitSentenceXrayTool';
 import LitTextHighlighterTool from './LitTextHighlighterTool';
@@ -397,6 +399,30 @@ export const WORKSHOP_PLUGINS = [
     description:
       'Mô phỏng dạng câu hỏi chùm từ đoạn trích Hiệp định Paris, Văn kiện Đổi mới kèm tính năng soi từ khóa bẫy.',
     component: HistSourceAnalyzer,
+  },
+
+  // === ĐỊA LÍ ===
+  {
+    id: 'geo-climate-wind-sim',
+    subjectId: 'dia_li',
+    subjectLabel: 'Địa lí',
+    category: 'lab',
+    badge: 'Lab 2D • Gió mùa & Đai cao',
+    title: 'Mô Phỏng 2D Hoàn Lưu Gió Mùa & Phân Hóa Đai Cao Việt Nam',
+    description:
+      'Chuyển đổi Mùa Đông / Đầu Hạ / Cuối Hạ xem gió Đông Bắc, Tây Nam, Phơn Trường Sơn, dải hội tụ nhiệt đới và kéo thanh trượt độ cao 0–3.000m.',
+    component: GeoClimateWindSim,
+  },
+  {
+    id: 'geo-chart-advisor',
+    subjectId: 'dia_li',
+    subjectLabel: 'Địa lí',
+    category: 'tool',
+    badge: 'Biểu đồ & 10 Công thức',
+    title: 'Trạm Chọn Nhanh Biểu Đồ & Máy Tính Chỉ Số Địa Lí',
+    description:
+      'Nhận diện nhanh 5 loại biểu đồ (Tròn, Miền, Cột, Đường, Kết hợp) theo từ khóa + số năm và máy tính 10 công thức Địa lí chuẩn làm tròn 4 ký tự.',
+    component: GeoChartAdvisor,
   },
 
   // === KHOA HỌC THỰC NGHIỆM TSA ===

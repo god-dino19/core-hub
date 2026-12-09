@@ -1,0 +1,118 @@
+{
+  "id": "dia-li-10-chuyen-de-01-trai-dat-thach-quyen",
+  "subject": "dia_li",
+  "grade": "10",
+  "title": "Chuyên đề 1: Hệ quả chuyển động của Trái Đất và Cấu trúc Thạch quyển",
+  "scope": "HSA_ONLY",
+  "examScope": "HSA_ONLY",
+  "estimatedMinutes": 15,
+  "visualModelId": "geo-climate-wind-sim",
+  "tags": [
+    "Địa lí",
+    "Lớp 10",
+    "Chuyên đề 1",
+    "HSA Q03"
+  ],
+  "essence3Min": "### 1. Bản chất cơ chế trong 3 phút\nHãy hình dung Trái Đất như một con quay khổng lồ nghiêng trục một góc không đổi 66°33' so với mặt phẳng quỹ đạo (nghiêng 23°27' so với pháp tuyến) đang đồng thời tự quay quanh trục từ Tây sang Đông và quay quanh Mặt Trời. Chuyển động tự quay kết hợp hình khối cầu sinh ra 3 hệ quả trực tiếp: luân phiên ngày đêm, giờ trên Trái Đất (phía Đông đón Mặt Trời sớm hơn nên giờ sớm hơn phía Tây) và lực Cô-ri-ô-lít (vận tốc dài lớn nhất ở Xích đạo và giảm dần về cực khiến mọi vật chuyển động lệch về bên phải ở Bán cầu Bắc và bên trái ở Bán cầu Nam theo hướng chuyển động). Chuyển động quanh Mặt Trời với độ nghiêng trục không đổi khiến tia sáng Mặt Trời chiếu vuông góc không cố định ở Xích đạo mà \"dao động biểu kiến\" giữa hai chí tuyến (23°27'B và 23°27'N), tạo nên bốn mùa trái ngược nhau giữa hai bán cầu và sự biến thiên độ dài ngày đêm theo mùa, theo vĩ độ (càng xa Xích đạo chênh lệch càng lớn; từ vòng cực về cực có ngày hoặc đêm địa cực dài 24 giờ đến 6 tháng).Về cấu trúc vỏ rắn, cần tách bạch Vỏ Trái Đất (chỉ gồm lớp vỏ lục địa dày ~35–70 km và vỏ đại dương mỏng ~5–10 km) với Thạch quyển (gồm toàn bộ vỏ Trái Đất cộng thêm phần cứng mỏng phía trên lớp Manti, dày khoảng 100 km). Theo Thuyết kiến tạo mảng, thạch quyển gồm 7 mảng lớn và nhiều mảng nhỏ trôi chậm trên tầng quánh dẻo của Manti. Nơi hai mảng tách xa nhau (tách dãn), macma trào lên tạo sống núi ngầm giữa đại dương; nơi hai mảng xô vào nhau (hội tụ), mảng đại dương nặng hơn bị hút chìm dưới mảng lục địa tạo vực biển sâu cùng dãy núi uốn nếp trẻ (như An-đét), hoặc hai mảng lục địa ép nhau đẩy cao dãy núi đồ sộ (như Hi-ma-lay-a). Bề mặt địa hình hiện tại là kết quả tương tác liên tục giữa Nội lực (người dựng khung gồ ghề quy mô lớn từ năng lượng lòng đất) và Ngoại lực (người điêu khắc bào mòn, san bằng nhờ năng lượng bức xạ Mặt Trời).\n\n### 2. Tổng hợp & Đối chiếu trọng tâm\nBảng so sánh và Công thức chốtTiêu chí so sánhNội lực (Tạo khung địa hình lớn)Ngoại lực (San bằng, điêu khắc bề mặt)Nguồn năng lượngPhân hủy chất phóng xạ, phản ứng hóa học tỏa nhiệt, sắp xếp vật chất theo tỉ trọng, chuyển động tự quayChủ yếu từ nguồn năng lượng bức xạ Mặt Trời (thông qua gió, mưa, nước chảy, sóng biển, băng hà, sinh vật)Cơ chế tác động chínhVận động thẳng đứng (nâng lên/hạ xuống chậm → biển tiến, biển thoái) và vận động nằm ngang (nén ép → uốn nếp; tách dãn/đứt vỡ ở đá cứng → đứt gãy, địa lũy, địa hào)3 quá trình liên hoàn: Phong hóa (vật lí, hóa học, sinh học tạo vỏ phong hóa) → Bóc mòn (xâm thực do nước, mài mòn do sóng/băng, thổi mòn do gió) → Vận chuyển & Bồi tụXu hướng & Địa hình tiêu biểuTăng độ gồ ghề, chênh lệch độ cao; tạo châu lục, dãy núi uốn nếp, thung lũng địa hào, núi lửaPhá hủy, san bằng độ cao; tạo đồng bằng châu thổ, bãi bồi, hang động các-xtơ, vách biển hàm ếch, cồn cátCông thức chốt Chuyên đề 1: Giờ múi $T_m(B) = T_m(A) + (m_B - m_A)$ (quy đổi về UTC khi vượt kinh tuyến 180°); góc nhập xạ 12 giờ trưa $h_0 = 90^\\circ - |\\varphi - \\alpha|$; số ngày Mặt Trời chuyển động biểu kiến từ Xích đạo đến vĩ độ $\\varphi$ là $n = |\\varphi|('') / v$ ($v \\approx 908''/\\text{ngày}$ ở Bán cầu Bắc).\n\n### 3. Lưu ý chống bẫy Tốt nghiệp THPT\nLuồng bẫy Tốt nghiệp THPT: Kiến thức chuyên đề này thường lồng ghép vào địa lí tự nhiên Việt Nam, dễ gây nhầm lẫn rằng vì nước ta nằm trong vùng nội chí tuyến (có 2 lần Mặt Trời lên thiên đỉnh và góc nhập xạ lớn quanh năm) nên cả nước không có mùa đông lạnh — bỏ qua tác động của gió mùa Đông Bắc ở miền Bắc. Ngoài ra, thí sinh dễ đánh tráo ba cơ chế bóc mòn: xâm thực (do nước chảy), mài mòn (do sóng biển, băng hà) và thổi mòn (do gió).",
+  "coreFormulas": [
+    {
+      "label": "Góc nhập xạ 12h trưa & Giờ múi quốc tế",
+      "latex": "h_0 = 90^\\circ - |\\varphi - \\alpha| \\qquad T_m(B) = T_m(A) + (m_B - m_A)",
+      "note": "Cộng nếu phía Đông, trừ nếu phía Tây; vượt kinh tuyến 180° quy đổi qua UTC+0."
+    }
+  ],
+  "hsaStream": {
+    "focus": "Luồng bẫy HSA: Đề HSA hay thử thách tư duy không gian qua bài toán lực Cô-ri-ô-lít khi vật chuyển động từ Bắc xuống Nam (thí sinh thường nhìn lệch theo góc nhìn người đọc bản đồ thay vì đứng quay mặt theo chiều mũi tên chuyển động), phân biệt phong hóa vật lí (mạnh nhất ở hoang mạc khô hạn và miền cực, không đổi thành phần hóa học) với phong hóa hóa học (mạnh nhất ở miền khí hậu nóng ẩm, tạo hang động các-xtơ), và đọc sơ đồ ranh giới mảng kiến tạo để phân biệt vùng tiếp xúc hội tụ (Vành đai lửa Thái Bình Dương, An-đét, Hi-ma-lay-a) với ranh giới tách dãn (sống núi giữa Đại Tây Dương).",
+    "tips": [
+      "Luồng bẫy Tốt nghiệp THPT: Kiến thức chuyên đề này thường lồng ghép vào địa lí tự nhiên Việt Nam, dễ gây nhầm lẫn rằng vì nước ta nằm trong vùng nội chí tuyến (có 2 lần Mặt Trời lên thiên đỉnh và góc nhập xạ lớn quanh năm) nên cả nước không có mùa đông lạnh — bỏ qua tác động của gió mùa Đông Bắc ở miền Bắc. Ngoài ra, thí sinh dễ đánh tráo ba cơ chế bóc mòn: xâm thực (do nước chảy), mài mòn (do sóng biển, băng hà) và thổi mòn (do gió).",
+      "Đọc kỹ đơn vị tính và đối chiếu chéo số liệu tuyệt đối với tỉ trọng (%) trước khi kết luận."
+    ],
+    "miniExample": "**Ngữ liệu HSA Chuyên đề 1:** Vành đai lửa Thái Bình Dương dài khoảng 40.000 km hình móng ngựa bao quanh lưu vực Thái Bình Dương là nơi tập trung khoảng 75% số núi lửa đang hoạt động và 90% số trận động đất trên toàn thế giới. Dọc bờ tây Nam Mỹ, mảng đại dương Na-xca (Nazca) có tỉ trọng lớn di chuyển về phía đông và hút chìm xuống dưới mảng lục địa Nam Mỹ với tốc độ khoảng 6–8 cm/năm. Quá trình này không chỉ kích hoạt chuỗi động đất tâm sâu, núi lửa phun trào mà còn kiến tạo nên dãy núi trẻ An-đét cao gần 7.000 m chạy dọc bờ tây và vực biển sâu Pê-ru – Chi-lê ngoài khơi."
+  },
+  "practice": [
+    {
+      "id": "dia-cd1-q1",
+      "question": "[Ngữ liệu] Vành đai lửa Thái Bình Dương dài khoảng 40.000 km hình móng ngựa bao quanh lưu vực Thái Bình Dương là nơi tập trung khoảng 75% số núi lửa đang hoạt động và 90% số trận động đất trên toàn thế giới. Dọc bờ tây Nam Mỹ, mảng đại dương Na-xca (Nazca) có tỉ trọng lớn di chuyển về phía đông và hút chìm xuống dưới mảng lục địa Nam Mỹ với tốc độ khoảng 6–8 cm/năm. Quá trình này không chỉ kích hoạt chuỗi động đất tâm sâu, núi lửa phun trào mà còn kiến tạo nên dãy núi trẻ An-đét cao gần 7.000 m chạy dọc bờ tây và vực biển sâu Pê-ru – Chi-lê ngoài khơi.\n\n**Câu hỏi:** Nguyên nhân địa chất trực tiếp nhất tạo nên dãy núi An-đét và vực biển sâu Pê-ru – Chi-lê là do hai mảng kiến tạo Na-xca và Nam Mỹ:",
+      "options": [
+        "Trượt ngang ngược chiều nhau dọc theo đứt gãy lớn.",
+        "Tách xa nhau làm macma trào lên đáy đại dương.",
+        "Xô vào nhau (hội tụ), mảng đại dương nặng hơn bị hút chìm dưới mảng lục địa.",
+        "Nâng lên đồng thời theo phương thẳng đứng tạo hiện tượng biển thoái."
+      ],
+      "correctIndex": 2,
+      "explanation": "Câu 1 – C (mảng đại dương Na-xca nặng hơn hút chìm dưới mảng lục địa Nam Mỹ là ranh giới hội tụ)."
+    },
+    {
+      "id": "dia-cd1-q2",
+      "question": "[Ngữ liệu] Vành đai lửa Thái Bình Dương dài khoảng 40.000 km hình móng ngựa bao quanh lưu vực Thái Bình Dương là nơi tập trung khoảng 75% số núi lửa đang hoạt động và 90% số trận động đất trên toàn thế giới. Dọc bờ tây Nam Mỹ, mảng đại dương Na-xca (Nazca) có tỉ trọng lớ...\n\n**Câu hỏi:** Yếu tố nào sau đây chứng minh nội lực đóng vai trò chủ đạo trong giai đoạn đầu hình thành địa hình dãy An-đét?",
+      "options": [
+        "Tạo ra cấu trúc núi cao đồ sộ, chênh lệch độ cao lớn và kèm theo hoạt động núi lửa.",
+        "Tạo ra các đồng bằng phù sa ven biển màu mỡ ở phía đông dãy núi.",
+        "San bằng các đỉnh núi cao thành những bề mặt cao nguyên bằng phẳng.",
+        "Bào mòn mạnh sườn núi phía tây do tác động của dòng chảy thường xuyên."
+      ],
+      "correctIndex": 0,
+      "explanation": "Câu 2 – A (nội lực tạo cấu trúc gồ ghề, chênh lệch độ cao lớn)."
+    },
+    {
+      "id": "dia-cd1-q3",
+      "question": "[Ngữ liệu] Vành đai lửa Thái Bình Dương dài khoảng 40.000 km hình móng ngựa bao quanh lưu vực Thái Bình Dương là nơi tập trung khoảng 75% số núi lửa đang hoạt động và 90% số trận động đất trên toàn thế giới. Dọc bờ tây Nam Mỹ, mảng đại dương Na-xca (Nazca) có tỉ trọng lớ...\n\n**Câu hỏi:** Trong các vùng tiếp xúc mảng kiến tạo sau đây trên Trái Đất, vùng nào có cơ chế kiến tạo khác với vùng tiếp xúc giữa mảng Na-xca và mảng Nam Mỹ?",
+      "options": [
+        "Vùng tiếp xúc giữa mảng Thái Bình Dương và mảng Á – Âu (khu vực Nhật Bản).",
+        "Vùng tiếp xúc giữa mảng Ấn Độ – Ô-xtrây-li-a và mảng Á – Âu (dãy Hi-ma-lay-a).",
+        "Sống núi ngầm giữa Đại Tây Dương (giữa mảng Bắc Mỹ/Nam Mỹ với mảng Á – Âu/Phi).",
+        "Vùng tiếp xúc giữa mảng Phi-líp-pin và mảng Á – Âu."
+      ],
+      "correctIndex": 2,
+      "explanation": "Câu 3 – C (sống núi giữa Đại Tây Dương là ranh giới tách dãn, ba vùng còn lại đều là hội tụ).Đúng/Sai"
+    },
+    {
+      "id": "dia-cd1-q4",
+      "question": "[Đúng / Sai] Cho thông tin về hệ quả chuyển động của Trái Đất quanh Mặt Trời:\n- **a)** Do trục Trái Đất nghiêng và không đổi phương trong không gian nên trong năm có hai ngày (21/3 và 23/9) mọi địa điểm trên Trái Đất đều có thời gian ngày dài bằng đêm.\n- **b)** Vào ngày 22/6, khu vực từ Vòng cực Bắc (66°33'B) đến Cực Bắc có hiện tượng ngày kéo dài suốt 24 giờ.\n- **c)** Càng di chuyển từ Xích đạo về phía hai cực, chênh lệch độ dài giữa ngày và đêm trong các mùa càng giảm dần.\n- **d)** Mọi địa điểm nằm ở khu vực ngoại chí tuyến (vĩ độ > 23°27') trong một năm đều có đúng 1 lần Mặt Trời lên thiên đỉnh.",
+      "options": [
+        "a) Đúng – b) Đúng – c) Sai – d) Sai",
+        "a) Sai – b) Đúng – c) Sai – d) Sai",
+        "a) Đúng – b) Sai – c) Sai – d) Sai",
+        "a) Đúng – b) Đúng – c) Đúng – d) Sai"
+      ],
+      "correctIndex": 0,
+      "explanation": "Câu 4: a) Đúng (Xuân phân và Thu phân, đường phân chia sáng tối đi qua hai cực); b) Đúng (ngày Hạ chí, vùng từ Vòng cực Bắc đến Cực Bắc nằm hoàn toàn trong nửa chiếu sáng); c) Sai (càng về hai cực chênh lệch ngày đêm càng tăng); d) Sai (ngoại chí tuyến không bao giờ có Mặt Trời lên thiên đỉnh; chỉ đúng hai chí tuyến 23°27' mới có 1 lần/năm).Đúng/Sai"
+    },
+    {
+      "id": "dia-cd1-q5",
+      "question": "[Đúng / Sai] Cho thông tin về tác động của ngoại lực đến địa hình bề mặt Trái Đất:\n- **a)** Nguồn năng lượng chủ yếu sinh ra các quá trình ngoại lực là bức xạ Mặt Trời.\n- **b)** Quá trình phong hóa vật lí làm thay đổi mạnh mẽ cả kích thước lẫn thành phần hóa học của đá gốc.\n- **c)** Quá trình bóc mòn do sóng biển và băng hà được gọi chung là quá trình mài mòn, tạo nên các dạng địa hình như vách biển hàm ếch hay vịnh hẹp băng hà.\n- **d)** Đồng bằng sông Hồng và Đồng bằng sông Cửu Long ở nước ta được hình thành chủ yếu do quá trình vận chuyển và bồi tụ phù sa của dòng chảy.",
+      "options": [
+        "a) Đúng – b) Sai – c) Sai – d) Đúng",
+        "a) Đúng – b) Sai – c) Đúng – d) Đúng",
+        "a) Sai – b) Sai – c) Đúng – d) Đúng",
+        "a) Đúng – b) Đúng – c) Đúng – d) Đúng"
+      ],
+      "correctIndex": 1,
+      "explanation": "Câu 5: a) Đúng; b) Sai (phong hóa vật lí chỉ phá vỡ kích thước, không làm đổi thành phần hóa học); c) Đúng; d) Đúng.Trả lời ngắn"
+    },
+    {
+      "id": "dia-cd1-q6",
+      "question": "[Tính toán số liệu] Tính góc nhập xạ lúc 12 giờ trưa ngày 22/6 (Mặt Trời lên thiên đỉnh tại 23°27'B) ở thành phố Hà Nội (vĩ độ 21°02'B). (Đơn vị: độ, làm tròn kết quả đến một chữ số thập phân).",
+      "options": [
+        "86,1",
+        "89,4",
+        "90,8",
+        "87,6"
+      ],
+      "correctIndex": 3,
+      "explanation": "Câu 6: $h_0 = 90^\\circ - |21^\\circ02' - 23^\\circ27'| = 87^\\circ35' = 87 + 35/60 = 87,583^\\circ \\approx \\mathbf{87,6}$ (tô 4 ký tự 87,6).Trả lời ngắn"
+    },
+    {
+      "id": "dia-cd1-q7",
+      "question": "[Tính toán số liệu] Một chuyến bay khởi hành từ Tokyo (múi giờ UTC+9) lúc 18 giờ ngày 15/5, bay thẳng sang Los Angeles (múi giờ UTC-8) hết 11 giờ. Hỏi khi máy bay hạ cánh tại Los Angeles là mấy giờ cùng ngày 15/5 theo giờ địa phương? (Đơn vị: giờ, ghi số nguyên).",
+      "options": [
+        "12",
+        "11",
+        "14",
+        "15"
+      ],
+      "correctIndex": 0,
+      "explanation": "Câu 7: Quy đổi UTC: khởi hành $18 - 9 = 9$ giờ UTC (15/5) → hạ cánh $9 + 11 = 20$ giờ UTC (15/5) → giờ Los Angeles (UTC-8) = $20 - 8 = \\mathbf{12}$ giờ ngày 15/5 (tô 2 ký tự 12)."
+    }
+  ]
+}

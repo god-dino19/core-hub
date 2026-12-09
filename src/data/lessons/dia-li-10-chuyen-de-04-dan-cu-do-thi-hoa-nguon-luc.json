@@ -1,0 +1,118 @@
+{
+  "id": "dia-li-10-chuyen-de-04-dan-cu-do-thi-hoa-nguon-luc",
+  "subject": "dia_li",
+  "grade": "10",
+  "title": "Chuyên đề 4: Địa lí Dân cư, Đô thị hóa và Các nguồn lực phát triển kinh tế – xã hội",
+  "scope": "HSA_ONLY",
+  "examScope": "HSA_ONLY",
+  "estimatedMinutes": 15,
+  "visualModelId": "geo-chart-advisor",
+  "tags": [
+    "Địa lí",
+    "Lớp 10",
+    "Chuyên đề 4",
+    "HSA Q03"
+  ],
+  "essence3Min": "### 1. Bản chất cơ chế trong 3 phút\nQuy mô dân số thế giới đạt khoảng 8,2 tỉ người năm 2025 và theo dự báo của Liên hợp quốc (UN DESA WPP 2024) sẽ vượt 8,3 tỉ người vào giữa năm 2026, trong đó Ấn Độ (~1,48 tỉ) dẫn đầu, tiếp theo là Trung Quốc (~1,41 tỉ). Biến động dân số do hai động cơ chi phối: Gia tăng tự nhiên (hiệu số sinh – tử, là động lực phát triển dân số toàn cầu và đang giảm tốc) và Gia tăng cơ học (hiệu số nhập cư – xuất cư, không làm đổi tổng dân số thế giới nhưng tác động sâu sắc tới nguồn lao động từng khu vực). Dân số thế giới phân bố rất không đều, trong đó trình độ phát triển của lực lượng sản xuất và tính chất nền kinh tế đóng vai trò quyết định bức tranh phân bố.Đô thị hóa là xu thế tất yếu gắn với công nghiệp hóa: theo Ngân hàng Thế giới và Liên hợp quốc (WUP 2025), tỉ lệ dân số sống tại khu vực đô thị (theo định nghĩa quốc gia) đạt khoảng 57,8%–58% năm 2025 (~4,75 tỉ người), với 33 siêu đô thị (≥ 10 triệu dân, trong đó 19 siêu đô thị ở Châu Á). Sự đối lập rõ nét giữa hai nhóm nước nằm ở nhịp độ: các nước phát triển có tỉ lệ dân thành thị rất cao nhưng tốc độ đô thị hóa chậm lại, trong khi các nước đang phát triển có tốc độ tăng dân đô thị bùng nổ nhanh hơn năng lực hạ tầng, kéo theo khoảng 23,2% dân đô thị toàn cầu vẫn sống trong các khu ổ chuột.Để phát triển kinh tế – xã hội, các quốc gia cần huy động tổng hợp Các nguồn lực (phân theo nguồn gốc gồm vị trí địa lí, nguồn lực tự nhiên, nguồn lực kinh tế – xã hội; phân theo phạm vi gồm nguồn lực bên trong và nguồn lực bên ngoài như FDI, công nghệ, thị trường thế giới). Trong đó, nguồn lực bên trong giữ vai trò quyết định, còn nguồn lực bên ngoài giữ vai trò quan trọng; riêng trong nhóm kinh tế – xã hội, con người (nguồn lao động, tri thức) là nhân tố quyết định trực tiếp nhất. Hai chỉ tiêu đo lường thành quả kinh tế then chốt trong GDPT 2018 là GDP (Tổng sản phẩm trong nước — tính mọi giá trị tạo ra trong lãnh thổ quốc gia) và GNI (Tổng thu nhập quốc gia — tính thu nhập thuộc về công dân và pháp nhân nước đó cả trong lẫn ngoài nước).\n\n### 2. Tổng hợp & Đối chiếu trọng tâm\nBảng so sánh và Công thức chốtTiêu chí so sánhNhóm nước phát triểnNhóm nước đang phát triểnGia tăng dân số & Cơ cấu tuổiTỉ suất sinh thấp, $T_g$ rất thấp hoặc âm; cơ cấu dân số già (tỉ lệ ≥ 65 tuổi cao); thường có nhập cư > xuất cưTỉ suất sinh giảm nhưng vẫn cao hơn nhóm phát triển; cơ cấu dân số trẻ hoặc đang già hóa; nhiều nước có xuất cư > nhập cưQuá trình đô thị hóaDiễn ra sớm, tỉ lệ dân thành thị rất cao (~75%–85%+), tốc độ đô thị hóa hiện chậm lại, hạ tầng đồng bộDiễn ra muộn, tỉ lệ dân thành thị thấp hơn nhưng tốc độ tăng rất nhanh, áp lực lớn về hạ tầng, nhà ở và việc làmCơ cấu GDP theo ngànhDịch vụ chiếm tỉ trọng áp đảo (~70% trở lên); nông nghiệp rất nhỏ (1%–3%)Tỉ trọng nông nghiệp còn đáng kể ở nhiều nước, đang chuyển dịch mạnh sang công nghiệp – xây dựng và dịch vụQuan hệ GDP và GNIThường có GNI > GDP (nhờ đầu tư ra nước ngoài lớn, thu nhập sở hữu ròng từ nước ngoài dương)Thường có GNI < GDP (do nhận vốn FDI lớn, một phần lợi nhuận chuyển về nước chủ đầu tư)Công thức chốt Chuyên đề 4: Gia tăng dân số thực tế $T_{\\text{thực tế}}\\text{ (\\%)} = \\frac{(T_s - T_t) + (\\text{Nhập cư} - \\text{Xuất cư})}{10}$; tỉ lệ dân thành thị $\\text{Tỉ lệ dân thành thị (\\%)} = \\frac{\\text{Dân số thành thị}}{\\text{Tổng số dân}} \\times 100$.\n\n### 3. Lưu ý chống bẫy Tốt nghiệp THPT\nLuồng bẫy Tốt nghiệp THPT: Đề thi thường kiểm tra sự tách bạch ba loại cơ cấu kinh tế (theo ngành, theo thành phần kinh tế, theo lãnh thổ) và hay gài bẫy vai trò nguồn lực — khẳng định \"nguồn lực tự nhiên quyết định tốc độ phát triển kinh tế\" là sai, bởi tự nhiên chỉ là điều kiện cần/cơ sở vật chất, còn nguồn lực kinh tế – xã hội (lao động, vốn, khoa học – công nghệ, chính sách) mới quyết định tốc độ và trình độ phát triển.",
+  "coreFormulas": [
+    {
+      "label": "Gia tăng tự nhiên & Mật độ dân số",
+      "latex": "T_g(\\%) = \\frac{T_s(\\text{‰}) - T_t(\\text{‰})}{10} \\qquad \\text{MĐDS} = \\frac{\\text{Dân số}}{\\text{Diện tích}}",
+      "note": "Tỉ suất sinh/tử cho theo ‰, nhớ chia 10 khi đề hỏi đơn vị %."
+    }
+  ],
+  "hsaStream": {
+    "focus": "Luồng bẫy HSA: Thường khai thác bảng số liệu đối chiếu GDP và GNI của hai quốc gia để suy luận dòng vốn FDI (ví dụ nước thu hút FDI lớn thường có GDP > GNI), phân tích hệ quả kinh tế – xã hội từ 3 dạng tháp dân số (mở rộng, thu hẹp, ổn định), và gài bẫy phân biệt gia tăng tự nhiên (động lực quyết định quy mô dân số toàn cầu) với gia tăng cơ học (chỉ làm phân bố lại dân cư theo không gian).",
+    "tips": [
+      "Luồng bẫy Tốt nghiệp THPT: Đề thi thường kiểm tra sự tách bạch ba loại cơ cấu kinh tế (theo ngành, theo thành phần kinh tế, theo lãnh thổ) và hay gài bẫy vai trò nguồn lực — khẳng định \"nguồn lực tự nhiên quyết định tốc độ phát triển kinh tế\" là sai, bởi tự nhiên chỉ là điều kiện cần/cơ sở vật chất, còn nguồn lực kinh tế – xã hội (lao động, vốn, khoa học – công nghệ, chính sách) mới quyết định tốc độ và trình độ phát triển.",
+      "Đọc kỹ đơn vị tính và đối chiếu chéo số liệu tuyệt đối với tỉ trọng (%) trước khi kết luận."
+    ],
+    "miniExample": "**Ngữ liệu HSA Chuyên đề 4:** Năm 2025, dân số thế giới đạt khoảng 8,2 tỉ người, trong đó khoảng 57,8% sống tại các khu vực đô thị theo định nghĩa quốc gia (tăng mạnh từ mức 34,2% năm 1960). Số lượng siêu đô thị (từ 10 triệu dân trở lên) đã tăng gấp 4 lần từ 8 siêu đô thị năm 1975 lên 33 siêu đô thị năm 2025, trong đó Châu Á chiếm tới 19 siêu đô thị. Dự báo giai đoạn 2025–2050, hai phần ba mức tăng dân số toàn cầu sẽ diễn ra tại các thành phố, tập trung áp đảo ở 7 quốc gia đang phát triển là Ấn Độ, Ni-giê-ri-a, Pa-ki-xtan, CHDC Công-gô, Ai Cập, Băng-la-đét và Ê-ti-ô-pi-a (đóng góp hơn 500 triệu cư dân thành phố mới trong tổng mức tăng 986 triệu toàn cầu). Tuy nhiên, hiện vẫn có khoảng 23,2% dân đô thị thế giới sống trong các khu ổ chuột."
+  },
+  "practice": [
+    {
+      "id": "dia-cd4-q1",
+      "question": "[Ngữ liệu] Năm 2025, dân số thế giới đạt khoảng 8,2 tỉ người, trong đó khoảng 57,8% sống tại các khu vực đô thị theo định nghĩa quốc gia (tăng mạnh từ mức 34,2% năm 1960). Số lượng siêu đô thị (từ 10 triệu dân trở lên) đã tăng gấp 4 lần từ 8 siêu đô thị năm 1975 lên 33 siêu đô thị năm 2025, trong đó Châu Á chiếm tới 19 siêu đô thị. Dự báo giai đoạn 2025–2050, hai phần ba mức tăng dân số toàn cầu sẽ diễn ra tại các thành phố, tập trung áp đảo ở 7 quốc gia đang phát triển là Ấn Độ, Ni-giê-ri-a, Pa-ki-xtan, CHDC Công-gô, Ai Cập, Băng-la-đét và Ê-ti-ô-pi-a (đóng góp hơn 500 triệu cư dân thành phố mới trong tổng mức tăng 986 triệu toàn cầu). Tuy nhiên, hiện vẫn có khoảng 23,2% dân đô thị thế giới sống trong các khu ổ chuột.\n\n**Câu hỏi:** Dựa vào tư liệu trên, nhận định nào sau đây phản ánh đúng nhất xu hướng đô thị hóa thế giới giai đoạn 2025–2050?",
+      "options": [
+        "Quá trình tăng trưởng dân số đô thị toàn cầu tập trung chủ yếu ở các nước phát triển tại Châu Âu và Bắc Mỹ.",
+        "Tâm điểm tăng trưởng dân số đô thị chuyển dịch mạnh sang các nước đang phát triển đông dân ở Châu Á và Châu Phi.",
+        "Tỉ lệ dân đô thị toàn cầu đang có xu hướng giảm dần do dân số nông thôn tăng nhanh hơn.",
+        "Toàn bộ các siêu đô thị mới đến năm 2050 đều nằm tại khu vực Mỹ La-tinh."
+      ],
+      "correctIndex": 1,
+      "explanation": "Câu 1 – B (7 nước đóng góp hơn nửa mức tăng cư dân thành phố đều là nước đang phát triển ở Châu Á và Châu Phi)."
+    },
+    {
+      "id": "dia-cd4-q2",
+      "question": "[Ngữ liệu] Năm 2025, dân số thế giới đạt khoảng 8,2 tỉ người, trong đó khoảng 57,8% sống tại các khu vực đô thị theo định nghĩa quốc gia (tăng mạnh từ mức 34,2% năm 1960). Số lượng siêu đô thị (từ 10 triệu dân trở lên) đã tăng gấp 4 lần từ 8 siêu đô thị năm 1975 lên 33 s...\n\n**Câu hỏi:** Con số 23,2% dân đô thị thế giới vẫn sống trong các khu ổ chuột phản ánh hệ quả tiêu cực nào của quá trình đô thị hóa không bền vững?",
+      "options": [
+        "Đô thị hóa diễn ra tự phát, tốc độ tăng dân đô thị vượt quá khả năng đáp ứng của hạ tầng và công nghiệp hóa.",
+        "Tỉ lệ sinh ở các thành phố lớn quá thấp khiến quỹ nhà ở bị bỏ hoang.",
+        "Quá trình chuyển dịch cơ cấu kinh tế từ công nghiệp sang nông nghiệp diễn ra quá nhanh.",
+        "Thiếu hụt nghiêm trọng lực lượng lao động phổ thông nhập cư từ nông thôn."
+      ],
+      "correctIndex": 0,
+      "explanation": "Câu 2 – A (đô thị hóa tự phát vượt khả năng đáp ứng của hạ tầng tạo khu ổ chuột)."
+    },
+    {
+      "id": "dia-cd4-q3",
+      "question": "[Ngữ liệu] Năm 2025, dân số thế giới đạt khoảng 8,2 tỉ người, trong đó khoảng 57,8% sống tại các khu vực đô thị theo định nghĩa quốc gia (tăng mạnh từ mức 34,2% năm 1960). Số lượng siêu đô thị (từ 10 triệu dân trở lên) đã tăng gấp 4 lần từ 8 siêu đô thị năm 1975 lên 33 s...\n\n**Câu hỏi:** Trong giai đoạn 2025–2050, 7 quốc gia đang phát triển nêu trong tư liệu dự kiến đóng góp khoảng bao nhiêu phần trăm tổng mức tăng cư dân thành phố toàn cầu?",
+      "options": [
+        "Dưới 25%.",
+        "Khoảng 30%–35%.",
+        "Trên 50%.",
+        "Gần 95%."
+      ],
+      "correctIndex": 2,
+      "explanation": "Câu 3 – C (hơn 500 triệu / 986 triệu > 50,7%).Đúng/Sai"
+    },
+    {
+      "id": "dia-cd4-q4",
+      "question": "[Đúng / Sai] Cho thông tin về dân số và cơ cấu dân số thế giới:\n- **a)** Gia tăng dân số tự nhiên là động lực phát triển dân số của toàn thế giới, còn gia tăng cơ học không làm thay đổi tổng số dân toàn cầu.\n- **b)** Hiện nay, các nước phát triển thường có tỉ suất nhập cư lớn hơn tỉ suất xuất cư, giúp bù đắp phần nào tình trạng thiếu hụt lao động do già hóa dân số.\n- **c)** Điều kiện tự nhiên thuận lợi (đất phù sa, khí hậu ôn hòa) là nhân tố duy nhất quyết định sự phân bố dân cư trên thế giới hiện nay.\n- **d)** Nếu tỉ suất sinh thô giảm xuống thấp hơn tỉ suất tử thô thì tỉ suất gia tăng dân số tự nhiên sẽ mang giá trị âm.",
+      "options": [
+        "a) Đúng – b) Đúng – c) Sai – d) Đúng",
+        "a) Sai – b) Đúng – c) Sai – d) Đúng",
+        "a) Đúng – b) Sai – c) Sai – d) Đúng",
+        "a) Đúng – b) Đúng – c) Đúng – d) Đúng"
+      ],
+      "correctIndex": 0,
+      "explanation": "Câu 4: a) Đúng; b) Đúng; c) Sai (bẫy từ tuyệt đối hóa \"duy nhất\" — trình độ lực lượng sản xuất và tính chất nền kinh tế mới quyết định); d) Đúng.Đúng/Sai"
+    },
+    {
+      "id": "dia-cd4-q5",
+      "question": "[Đúng / Sai] Cho thông tin về các nguồn lực và tiêu chí đánh giá phát triển kinh tế:\n- **a)** Vốn đầu tư trực tiếp nước ngoài (FDI) và công nghệ nhập khẩu thuộc nhóm nguồn lực bên ngoài lãnh thổ.\n- **b)** Đối với sự phát triển kinh tế của một quốc gia, nguồn lực bên ngoài luôn giữ vai trò quyết định, còn nguồn lực bên trong chỉ giữ vai trò hỗ trợ.\n- **c)** Tổng sản phẩm trong nước (GDP) phản ánh tổng giá trị sản phẩm vật chất và dịch vụ cuối cùng được tạo ra bên trong lãnh thổ một quốc gia trong một năm.\n- **d)** Những quốc gia thu hút vốn đầu tư trực tiếp nước ngoài rất lớn trong khi đầu tư ra nước ngoài còn hạn chế thường có chỉ tiêu GDP lớn hơn GNI.",
+      "options": [
+        "a) Đúng – b) Sai – c) Sai – d) Đúng",
+        "a) Đúng – b) Sai – c) Đúng – d) Đúng",
+        "a) Sai – b) Sai – c) Đúng – d) Đúng",
+        "a) Đúng – b) Đúng – c) Đúng – d) Đúng"
+      ],
+      "correctIndex": 1,
+      "explanation": "Câu 5: a) Đúng; b) Sai (bị đảo ngược: nội lực quyết định, ngoại lực quan trọng); c) Đúng; d) Đúng (lợi nhuận doanh nghiệp FDI chuyển ra nước ngoài làm thu nhập sở hữu ròng âm nên GNI < GDP).Trả lời ngắn"
+    },
+    {
+      "id": "dia-cd4-q6",
+      "question": "[Tính toán số liệu] Một quốc gia X có tỉ suất sinh thô là 14,2‰, tỉ suất tử thô là 6,8‰, tỉ suất nhập cư là 2,4‰ và tỉ suất xuất cư là 1,2‰. Tính tỉ lệ gia tăng dân số thực tế của quốc gia X. (Đơn vị: %, làm tròn kết quả đến hai chữ số thập phân).",
+      "options": [
+        "1,36",
+        "1,96",
+        "0,86",
+        "0,46"
+      ],
+      "correctIndex": 2,
+      "explanation": "Câu 6: $T_{\\text{thực tế}} = [(14,2 - 6,8) + (2,4 - 1,2)] / 10 = (7,4 + 1,2) / 10 = \\mathbf{0,86}$ (tô 4 ký tự 0,86).Trả lời ngắn"
+    },
+    {
+      "id": "dia-cd4-q7",
+      "question": "[Tính toán số liệu] Theo số liệu năm 2025 của Liên hợp quốc và Ngân hàng Thế giới, dân số thế giới đạt 8,20 tỉ người, trong đó dân số khu vực đô thị là 4,75 tỉ người. Tính tỉ lệ dân thành thị của thế giới năm 2025. (Đơn vị: %, làm tròn đến một chữ số thập phân).",
+      "options": [
+        "56,4",
+        "59,7",
+        "61,1",
+        "57,9"
+      ],
+      "correctIndex": 3,
+      "explanation": "Câu 7: Tỉ lệ dân thành thị = $(4,75 / 8,20) \\times 100 = 57,926\\% \\approx \\mathbf{57,9}$ (tô 4 ký tự 57,9).Phần 4: Chuyên đề Địa lí Thế giới và Khu vực — Lớp 11 (2 Chuyên đề)"
+    }
+  ]
+}

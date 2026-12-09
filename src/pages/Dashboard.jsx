@@ -8,6 +8,7 @@ import {
   Atom,
   FlaskConical,
   Landmark,
+  Globe2,
   BookOpenText,
   Microscope,
   CheckSquare,
@@ -25,6 +26,7 @@ const ICON_MAP = {
   Atom,
   FlaskConical,
   Landmark,
+  Globe2,
   BookOpenText,
   Microscope,
 };
@@ -321,7 +323,7 @@ export default function Dashboard({
       <section className="space-y-3">
         <div className="flex items-center justify-between">
           <h2 className="text-lg font-extrabold text-slate-900 dark:text-white">
-            6 Môn Học & Mảng Năng Lực (Tính động từ dữ liệu)
+            {SUBJECTS.length} Môn Học & Mảng Năng Lực (Tính động từ dữ liệu)
           </h2>
           <button
             type="button"
@@ -333,7 +335,7 @@ export default function Dashboard({
         </div>
 
         <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
-          {SUBJECTS.map((subj) => {
+          {SUBJECTS.filter((subj) => matchesFlowMode(subj.scope, studyFlowMode)).map((subj) => {
             const Icon = ICON_MAP[subj.iconName] || Sigma;
             const subjectLessons = flowLessons.filter((l) => l.subject === subj.id);
             const total = subjectLessons.length;

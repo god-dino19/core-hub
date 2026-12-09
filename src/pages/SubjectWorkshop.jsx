@@ -9,6 +9,7 @@ const SUBJECT_FILTERS = [
   { id: 'hoa_hoc', label: 'Hóa học' },
   { id: 'ngu_van', label: 'Ngữ văn & Đọc hiểu' },
   { id: 'lich_su', label: 'Lịch sử' },
+  { id: 'dia_li', label: 'Địa lí' },
   { id: 'science_casio', label: 'Khoa học & Casio' },
 ];
 

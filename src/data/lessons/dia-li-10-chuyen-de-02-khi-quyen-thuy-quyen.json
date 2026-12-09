@@ -1,0 +1,118 @@
+{
+  "id": "dia-li-10-chuyen-de-02-khi-quyen-thuy-quyen",
+  "subject": "dia_li",
+  "grade": "10",
+  "title": "Chuyên đề 2: Khí quyển và Thủy quyển",
+  "scope": "HSA_ONLY",
+  "examScope": "HSA_ONLY",
+  "estimatedMinutes": 15,
+  "visualModelId": "geo-climate-wind-sim",
+  "tags": [
+    "Địa lí",
+    "Lớp 10",
+    "Chuyên đề 2",
+    "HSA Q03"
+  ],
+  "essence3Min": "### 1. Bản chất cơ chế trong 3 phút\nKhí quyển không được Mặt Trời sưởi ấm trực tiếp từ trên xuống mà chủ yếu được làm nóng từ dưới lên nhờ nhiệt bức xạ của mặt đất. Vì thế, càng lên cao không khí càng loãng và xa nguồn phát nhiệt mặt đất nên nhiệt độ giảm (trung bình giảm 0,6°C mỗi 100 m ở tầng đối lưu). Nhiệt độ giảm dần từ Xích đạo về cực, còn biên độ nhiệt năm tăng mạnh khi đi sâu vào lục địa vì đất liền hấp thụ và tỏa nhiệt nhanh hơn đại dương. Khi không khí nóng lên sẽ giãn nở, nhẹ đi và bốc lên cao tạo áp thấp (dễ ngưng tụ mây, gây mưa); không khí lạnh co lại, nặng đi và giáng xuống tạo áp cao (trời quang, khô ráo). Gió là dòng không khí thổi từ áp cao về áp thấp rồi bị lực Cô-ri-ô-lít làm lệch hướng tạo 3 đới gió hành tinh chính (Mậu dịch, Tây ôn đới, Đông cực) cùng gió mùa và gió địa phương. Khi một khối khí ẩm gặp núi chắn gió, nó buộc phải leo cao theo sườn đón gió, lạnh dần (−0,6°C/100 m) và ngưng tụ gây mưa địa hình; khi vượt đỉnh sang sườn khuất gió, khối khí đã khô rơi xuống bị nén đoạn nhiệt nên nóng lên nhanh (+1,0°C/100 m), tạo ra hiệu ứng phơn khô nóng.Với Thủy quyển, nước ngọt chỉ chiếm 2,5% tổng thể tích nước trên Trái Đất; trong đó 68,7% đóng băng, 30,1% là nước ngầm và chỉ 1,2% là nước mặt sông hồ dễ khai thác. Chế độ nước sông (mùa lũ – mùa cạn) phụ thuộc vào nguồn cấp nước (mưa, băng tuyết tan, nước ngầm) và đặc điểm bề mặt lưu vực (độ dốc địa hình, hồ đầm, lớp phủ thực vật, hình thái phụ lưu – chi lưu). Trên biển và đại dương, ba chuyển động có nguyên nhân hoàn toàn khác nhau: Sóng biển là dao động thẳng đứng tại chỗ của nước chủ yếu do gió (riêng sóng thần do động đất hoặc núi lửa ngầm); Thủy triều là hiện tượng dâng hạ theo chu kỳ do lực hấp dẫn Mặt Trăng – Mặt Trời và lực li tâm Trái Đất (triều cường đạt cực đại vào ngày không trăng và trăng tròn khi 3 thiên thể thẳng hàng; triều kém khi vuông góc vào ngày trăng khuyết); còn Dòng biển là dòng chảy dịch chuyển nước theo phương ngang chủ yếu do các đới gió thường xuyên tạo nên (dòng nóng chảy từ vĩ độ thấp lên cao, dòng lạnh từ vĩ độ cao về thấp).\n\n### 2. Tổng hợp & Đối chiếu trọng tâm\nBảng so sánh và Công thức chốtLoại gió hành tinhPhạm vi thổi (đai áp → đai áp)Hướng ở Bán cầu Bắc / NamTính chất & Hệ quả khí hậuGió Mậu dịch (Tín phong)Áp cao cận chí tuyến (~30°) → Áp thấp Xích đạo (0°)Đông Bắc (BCB) / Đông Nam (BCN)Thổi quanh năm, đều đặn; bản chất khô (chỉ gây mưa khi qua biển rộng gặp địa hình chắn gió)Gió Tây ôn đớiÁp cao cận chí tuyến (~30°) → Áp thấp ôn đới (~60°)Tây Nam (BCB) / Tây Bắc (BCN)Thổi quanh năm, độ ẩm cao, gây mưa nhiều và mưa phùn (tiêu biểu ở Tây Âu)Gió Đông cựcÁp cao cực (90°) → Áp thấp ôn đới (~60°)Đông Bắc (BCB) / Đông Nam (BCN)Thổi quanh năm, rất lạnh và khô, gây sóng lạnh mùa đông ở vùng ôn đớiCông thức chốt Chuyên đề 2:Hiệu ứng phơn (vượt đỉnh cao $H_{\\text{đỉnh}}$ từ độ cao sườn đón $H_1$ sang độ cao sườn khuất $H_2$):$$T_{\\text{đỉnh}} = T_1 - \\frac{H_{\\text{đỉnh}} - H_1}{100} \\times 0,6^\\circ\\text{C} \\qquad \\Longrightarrow \\qquad T_2 = T_{\\text{đỉnh}} + \\frac{H_{\\text{đỉnh}} - H_2}{100} \\times 1,0^\\circ\\text{C}$$Độ muối trung bình đại dương thế giới là 35‰: cao nhất ở vùng chí tuyến (36,8‰), tiếp đến ôn đới (35‰), Xích đạo (34,5‰) và thấp nhất ở vùng gần cực (34‰). Tháng mùa lũ của sông là các tháng có lưu lượng vượt lưu lượng trung bình năm ($Q_{\\text{tháng}} > \\bar{Q}_{\\text{năm}}$).\n\n### 3. Lưu ý chống bẫy Tốt nghiệp THPT\nLuồng bẫy Tốt nghiệp THPT: Dạng bài tính nhiệt độ sườn đón gió và sườn khuất gió ở Phần III (đã xuất hiện theo ghi nhận từ đề thi năm 2026) thường gài bẫy ở độ cao chân núi $H_1, H_2$ khác 0 m. Ở câu hỏi chế độ nước sông, thí sinh hay nhầm lẫn giữa sông nhiều phụ lưu tập trung trên đoạn ngắn (gây lũ lên nhanh, lũ chồng lũ như sông Hồng) với sông nhiều chi lưu ở hạ lưu (giúp thoát lũ nhanh, chế độ nước điều hòa hơn như sông Mê Công).",
+  "coreFormulas": [
+    {
+      "label": "Biến thiên nhiệt độ theo hiệu ứng Phơn",
+      "latex": "\\Delta T_{\\text{đón gió}} = -0,6^\\circ\\text{C}/100\\text{m} \\qquad \\Delta T_{\\text{khuất gió}} = +1,0^\\circ\\text{C}/100\\text{m}",
+      "note": "Sườn đón gió lên 100m giảm 0,6°C; sườn khuất gió xuống 100m tăng 1,0°C."
+    }
+  ],
+  "hsaStream": {
+    "focus": "Luồng bẫy HSA: Ba bẫy kinh điển xuất hiện lặp lại là: (a) vùng có độ muối nước biển cao nhất không phải Xích đạo mà là vùng chí tuyến (36,8‰) do bốc hơi mạnh và mưa ít; (b) phân loại hồ theo nguồn gốc hình thành (hồ Tây là hồ móng ngựa do sông đổi dòng, hồ Bai-can là hồ kiến tạo, Ngũ Hồ là hồ băng hà, hồ Hòa Bình là hồ nhân tạo); và (c) bản chất chuyển động sóng biển là dao động thẳng đứng tại chỗ của phần tử nước chứ không phải di chuyển khối nước theo phương ngang.",
+    "tips": [
+      "Luồng bẫy Tốt nghiệp THPT: Dạng bài tính nhiệt độ sườn đón gió và sườn khuất gió ở Phần III (đã xuất hiện theo ghi nhận từ đề thi năm 2026) thường gài bẫy ở độ cao chân núi $H_1, H_2$ khác 0 m. Ở câu hỏi chế độ nước sông, thí sinh hay nhầm lẫn giữa sông nhiều phụ lưu tập trung trên đoạn ngắn (gây lũ lên nhanh, lũ chồng lũ như sông Hồng) với sông nhiều chi lưu ở hạ lưu (giúp thoát lũ nhanh, chế độ nước điều hòa hơn như sông Mê Công).",
+      "Đọc kỹ đơn vị tính và đối chiếu chéo số liệu tuyệt đối với tỉ trọng (%) trước khi kết luận."
+    ],
+    "miniExample": "**Ngữ liệu HSA Chuyên đề 2:** Dọc bờ tây Nam Mỹ (từ khoảng 5°N đến 30°N), dòng biển lạnh Pê-ru chảy từ vùng vĩ độ cao ở phía nam lên gần Xích đạo làm nhiệt độ nước biển ven bờ thấp hơn hẳn mức trung bình theo vĩ độ. Hệ quả là trên dải ven biển Chi-lê và Pê-ru hình thành hoang mạc A-ta-ca-ma (Atacama) khô hạn bậc nhất Trái Đất, có nơi nhiều năm liền gần như không có mưa. Trái lại, ở bờ đông lục địa Nam Mỹ cùng vĩ độ, dòng biển nóng Bra-xin chảy ven bờ kết hợp với gió Mậu dịch Đông Nam thổi từ Đại Tây Dương vào lại tạo nên dải rừng ẩm xanh tốt với lượng mưa năm đạt 1.500–2.000 mm."
+  },
+  "practice": [
+    {
+      "id": "dia-cd2-q1",
+      "question": "[Ngữ liệu] Dọc bờ tây Nam Mỹ (từ khoảng 5°N đến 30°N), dòng biển lạnh Pê-ru chảy từ vùng vĩ độ cao ở phía nam lên gần Xích đạo làm nhiệt độ nước biển ven bờ thấp hơn hẳn mức trung bình theo vĩ độ. Hệ quả là trên dải ven biển Chi-lê và Pê-ru hình thành hoang mạc A-ta-ca-ma (Atacama) khô hạn bậc nhất Trái Đất, có nơi nhiều năm liền gần như không có mưa. Trái lại, ở bờ đông lục địa Nam Mỹ cùng vĩ độ, dòng biển nóng Bra-xin chảy ven bờ kết hợp với gió Mậu dịch Đông Nam thổi từ Đại Tây Dương vào lại tạo nên dải rừng ẩm xanh tốt với lượng mưa năm đạt 1.500–2.000 mm.\n\n**Câu hỏi:** Cơ chế vật lí chủ yếu khiến dòng biển lạnh Pê-ru gây khô hạn nghiêm trọng ở bờ tây Nam Mỹ là:",
+      "options": [
+        "Đẩy mạnh quá trình bốc hơi nước biển làm hơi nước trôi hết vào sâu nội địa.",
+        "Làm lạnh lớp không khí sát mặt biển, hạn chế bốc hơi và cản trở đối lưu đi lên tạo mây mưa.",
+        "Triệt tiêu hoàn toàn hoạt động của gió Tây ôn đới ở vĩ độ 30°N–60°N.",
+        "Làm tăng độ muối nước biển vượt quá 40‰ nên nước không thể bốc hơi."
+      ],
+      "correctIndex": 1,
+      "explanation": "Câu 1 – B (nước biển lạnh làm mát không khí tầng thấp, hạn chế bốc hơi và tạo nghịch nhiệt ngăn đối lưu)."
+    },
+    {
+      "id": "dia-cd2-q2",
+      "question": "[Ngữ liệu] Dọc bờ tây Nam Mỹ (từ khoảng 5°N đến 30°N), dòng biển lạnh Pê-ru chảy từ vùng vĩ độ cao ở phía nam lên gần Xích đạo làm nhiệt độ nước biển ven bờ thấp hơn hẳn mức trung bình theo vĩ độ. Hệ quả là trên dải ven biển Chi-lê và Pê-ru hình thành hoang mạc A-ta-ca-m...\n\n**Câu hỏi:** Cặp dòng biển lạnh – hoang mạc ven biển nào sau đây trên thế giới có cơ chế hình thành tương tự cặp dòng biển Pê-ru – hoang mạc A-ta-ca-ma?",
+      "options": [
+        "Dòng biển nóng Gơn-xtơ-rim – Tây Bắc Châu Âu.",
+        "Dòng biển lạnh Ben-ghê-la – hoang mạc Na-mip (tây nam Châu Phi).",
+        "Dòng biển nóng Cư-rô-si-ô – quần đảo Nhật Bản.",
+        "Dòng biển nóng Đông Ô-xtrây-li-a – dãy Trường Sơn Ô-xtrây-li-a."
+      ],
+      "correctIndex": 1,
+      "explanation": "Câu 2 – B (dòng biển lạnh Ben-ghê-la chảy ven bờ tây nam Châu Phi tạo hoang mạc Na-mip)."
+    },
+    {
+      "id": "dia-cd2-q3",
+      "question": "[Ngữ liệu] Dọc bờ tây Nam Mỹ (từ khoảng 5°N đến 30°N), dòng biển lạnh Pê-ru chảy từ vùng vĩ độ cao ở phía nam lên gần Xích đạo làm nhiệt độ nước biển ven bờ thấp hơn hẳn mức trung bình theo vĩ độ. Hệ quả là trên dải ven biển Chi-lê và Pê-ru hình thành hoang mạc A-ta-ca-m...\n\n**Câu hỏi:** Hiện tượng nào sau đây giải thích vì sao bờ đông Nam Mỹ cùng vĩ độ lại có lượng mưa lớn dù chịu ảnh hưởng của gió Mậu dịch Đông Nam?",
+      "options": [
+        "Gió Mậu dịch đi qua dòng biển nóng Bra-xin mang nhiều ẩm và gặp địa hình chắn gió ven bờ.",
+        "Bờ đông Nam Mỹ hoàn toàn không chịu ảnh hưởng của áp cao cận chí tuyến.",
+        "Dòng biển nóng Bra-xin chảy từ vùng vĩ độ cao về vùng vĩ độ thấp làm tăng đối lưu.",
+        "Bờ đông Nam Mỹ nằm trọn trong đới gió Tây ôn đới thổi quanh năm."
+      ],
+      "correctIndex": 0,
+      "explanation": "Câu 3 – A (gió Mậu dịch qua dòng biển nóng mang ẩm lớn, gặp địa hình ven bờ gây mưa).Đúng/Sai"
+    },
+    {
+      "id": "dia-cd2-q4",
+      "question": "[Đúng / Sai] Cho nhận định về khí áp, gió và mưa trên Trái Đất:\n- **a)** Trên Trái Đất có 7 đai khí áp phân bố xen kẽ và đối xứng nhau qua đai áp thấp Xích đạo.\n- **b)** Vùng áp thấp Xích đạo có mưa lớn nhất trên Trái Đất chủ yếu do nhiệt độ cao, không khí bốc lên mạnh và có diện tích đại dương rộng lớn.\n- **c)** Vào ban ngày ở vùng ven biển, đất liền nóng nhanh hơn tạo áp thấp, biển mát hơn tạo áp cao nên gió thổi từ biển vào đất liền (gió biển).\n- **d)** Gió Mậu dịch ở Bán cầu Bắc thổi theo hướng Tây Nam, còn gió Tây ôn đới ở Bán cầu Bắc thổi theo hướng Đông Bắc.",
+      "options": [
+        "a) Đúng – b) Đúng – c) Đúng – d) Sai",
+        "a) Sai – b) Đúng – c) Đúng – d) Sai",
+        "a) Đúng – b) Sai – c) Đúng – d) Sai",
+        "a) Đúng – b) Đúng – c) Sai – d) Sai"
+      ],
+      "correctIndex": 0,
+      "explanation": "Câu 4: a) Đúng; b) Đúng; c) Đúng; d) Sai (bị đảo ngược: ở BCB, gió Mậu dịch hướng Đông Bắc, gió Tây ôn đới hướng Tây Nam).Đúng/Sai"
+    },
+    {
+      "id": "dia-cd2-q5",
+      "question": "[Đúng / Sai] Cho nhận định về chế độ nước sông và nước biển, đại dương:\n- **a)** Trong tổng thể tích nước ngọt trên Trái Đất, nước mặt (sông, hồ) chiếm tỉ trọng lớn nhất nên rất dễ khai thác.\n- **b)** Rừng và hồ đầm trong lưu vực có vai trò điều tiết dòng chảy, giúp làm giảm đỉnh lũ vào mùa mưa và bổ sung nước cho sông vào mùa cạn.\n- **c)** Dao động thủy triều đạt biên độ lớn nhất (triều cường) vào các ngày Mặt Trăng, Trái Đất và Mặt Trời nằm thẳng hàng (ngày không trăng và trăng tròn).\n- **d)** Độ muối trung bình của nước biển ở vùng Xích đạo cao hơn vùng chí tuyến do Xích đạo có góc nhập xạ lớn hơn.",
+      "options": [
+        "a) Sai – b) Đúng – c) Sai – d) Sai",
+        "a) Sai – b) Đúng – c) Đúng – d) Sai",
+        "a) Đúng – b) Đúng – c) Đúng – d) Sai",
+        "a) Sai – b) Sai – c) Đúng – d) Sai"
+      ],
+      "correctIndex": 1,
+      "explanation": "Câu 5: a) Sai (nước mặt chỉ chiếm 1,2% nước ngọt; 68,7% là băng tuyết và 30,1% là nước ngầm); b) Đúng; c) Đúng; d) Sai (vùng chí tuyến 36,8‰ cao hơn Xích đạo 34,5‰ do Xích đạo mưa nhiều pha loãng độ muối).Trả lời ngắn"
+    },
+    {
+      "id": "dia-cd2-q6",
+      "question": "[Tính toán số liệu] Một khối khí ẩm thổi đến sườn đón gió của một dãy núi có đỉnh cao 2.400 m. Tại độ cao 200 m ở sườn đón gió, nhiệt độ không khí đo được là 25,4°C. Biết khối khí vượt đỉnh núi sang sườn khuất gió gây hiệu ứng phơn (sườn đón gió lên 100 m giảm 0,6°C; sườn khuất gió xuống 100 m tăng 1,0°C). Tính nhiệt độ không khí tại độ cao 100 m ở sườn khuất gió. (Đơn vị: °C, làm tròn đến một chữ số thập phân).",
+      "options": [
+        "35,2",
+        "33,7",
+        "37,0",
+        "38,4"
+      ],
+      "correctIndex": 0,
+      "explanation": "Câu 6: Nhiệt độ tại đỉnh 2.400 m: $25,4 - [(2400 - 200)/100] \\times 0,6 = 12,2^\\circ\\text{C}$. Nhiệt độ tại độ cao 100 m sườn khuất gió: $12,2 + [(2400 - 100)/100] \\times 1,0 = \\mathbf{35,2}$ (tô 4 ký tự 35,2).Trả lời ngắn"
+    },
+    {
+      "id": "dia-cd2-q7",
+      "question": "[Tính toán số liệu] Lưu lượng nước trung bình 12 tháng (từ tháng 1 đến tháng 12) tại một trạm thủy văn ở miền Bắc nước ta lần lượt là (đơn vị: m³/s): 1080; 950; 890; 1020; 1650; 3420; 5680; 6240; 4850; 3150; 2120; 1390. Biết mùa lũ gồm các tháng có lưu lượng vượt lưu lượng trung bình năm. Tính tỉ trọng tổng lưu lượng các tháng mùa lũ so với tổng lưu lượng cả năm. (Đơn vị: %, làm tròn đến một chữ số thập phân).",
+      "options": [
+        "75,1",
+        "71,9",
+        "70,4",
+        "73,7"
+      ],
+      "correctIndex": 1,
+      "explanation": "Câu 7: Tổng lưu lượng 12 tháng = 32.440 m³/s → trung bình năm = 2.703,3 m³/s. Các tháng mùa lũ (> 2.703,3) gồm 5 tháng (tháng 6–10) có tổng = 23.340 m³/s. Tỉ trọng = $(23.340 / 32.440) \\times 100 = 71,948\\% \\approx \\mathbf{71,9}$ (tô 4 ký tự 71,9)."
+    }
+  ]
+}

@@ -143,7 +143,7 @@ export default function Roadmap({
             >
               Tất cả ({flowLessons.length})
             </button>
-            {SUBJECTS.map((subj) => {
+            {SUBJECTS.filter((subj) => matchesFlowMode(subj.scope, studyFlowMode)).map((subj) => {
               const count = flowLessons.filter((l) => l.subject === subj.id).length;
               return (
                 <button
