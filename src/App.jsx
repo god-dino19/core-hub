@@ -78,10 +78,21 @@ export default function App() {
 
   const [activeTab, setActiveTab] = useState('dashboard');
   const [activeLessonId, setActiveLessonId] = useState(null);
+  const [roadmapSubject, setRoadmapSubject] = useState('ALL');
 
   const handleSelectTab = useCallback((tabId) => {
     setActiveTab(tabId);
     setActiveLessonId(null);
+    if (tabId === 'roadmap') {
+      setRoadmapSubject('ALL');
+    }
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }, []);
+
+  const handleOpenSubject = useCallback((subjectId) => {
+    setRoadmapSubject(subjectId || 'ALL');
+    setActiveLessonId(null);
+    setActiveTab('roadmap');
     window.scrollTo({ top: 0, behavior: 'smooth' });
   }, []);
 
@@ -221,6 +232,7 @@ export default function App() {
             onToggleRoadmapTask={toggleRoadmapTask}
             onAddRoadmapTask={addRoadmapTask}
             onOpenLesson={handleOpenLesson}
+            onOpenSubject={handleOpenSubject}
             onNavigate={handleSelectTab}
           />
         )}
@@ -231,6 +243,7 @@ export default function App() {
               key={activeLessonId}
               lessonId={activeLessonId}
               onBack={() => setActiveLessonId(null)}
+              onSelectLesson={handleOpenLesson}
               status={progressMap[activeLessonId] || 'not_started'}
               onChangeStatus={(st) => setStatus(activeLessonId, st)}
               note={notesMap[activeLessonId] || ''}
@@ -243,6 +256,8 @@ export default function App() {
             <Roadmap
               progressMap={progressMap}
               studyFlowMode={studyFlowMode}
+              selectedSubject={roadmapSubject}
+              onSelectSubject={setRoadmapSubject}
               onOpenLesson={handleOpenLesson}
             />
           ))}

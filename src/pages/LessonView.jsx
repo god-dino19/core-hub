@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import {
   ArrowLeft,
+  ArrowRight,
   Sparkles,
   Sigma,
   GitBranch,
@@ -12,7 +13,7 @@ import {
   Save,
 } from 'lucide-react';
 import MathMarkdown from '../components/MathMarkdown';
-import { LESSON_MAP } from '../data/lessons';
+import { LESSONS, LESSON_MAP, LESSON_ORDER_MAP } from '../data/lessons';
 import { SUBJECT_MAP } from '../data/subjects';
 import { WORKSHOP_PLUGIN_MAP } from '../features/workshop/registry';
 
@@ -25,6 +26,7 @@ const STATUS_OPTIONS = [
 export default function LessonView({
   lessonId,
   onBack,
+  onSelectLesson,
   status = 'not_started',
   onChangeStatus,
   note = '',
@@ -61,6 +63,14 @@ export default function LessonView({
   }
 
   const subject = SUBJECT_MAP[lesson.subject];
+  const orderMeta = LESSON_ORDER_MAP[lesson.id];
+  const subjectLessons = LESSONS.filter((l) => l.subject === lesson.subject);
+  const currentSubjIdx = subjectLessons.findIndex((l) => l.id === lesson.id);
+  const prevLesson = currentSubjIdx > 0 ? subjectLessons[currentSubjIdx - 1] : null;
+  const nextLesson =
+    currentSubjIdx >= 0 && currentSubjIdx < subjectLessons.length - 1
+      ? subjectLessons[currentSubjIdx + 1]
+      : null;
   const rawVisualIds = [
     ...(Array.isArray(lesson.visualModelIds) ? lesson.visualModelIds : []),
     ...(lesson.visualModelId ? [lesson.visualModelId] : []),
@@ -126,6 +136,11 @@ export default function LessonView({
             <ArrowLeft className="w-4 h-4" /> Quay lại Lộ trình & Bài học
           </button>
           <div className="flex flex-wrap items-center gap-2">
+            {orderMeta && (
+              <span className="px-2.5 py-0.5 rounded-lg text-xs font-mono font-extrabold prism-gradient text-white">
+                Bài {String(orderMeta.subjectIndex).padStart(2, '0')}/{orderMeta.totalInSubject}
+              </span>
+            )}
             <span className="px-2.5 py-0.5 rounded-full text-xs font-semibold bg-violet-500/15 text-violet-600 dark:text-violet-300 border border-violet-500/30">
               {subject?.name || lesson.subject} • Lớp {lesson.grade}
             </span>
@@ -500,6 +515,49 @@ export default function LessonView({
           className="w-full rounded-xl border border-slate-200 dark:border-white/10 bg-slate-50 dark:bg-slate-950/60 p-3 text-sm text-slate-800 dark:text-slate-100 focus:outline-none focus:border-violet-500"
         />
       </section>
+
+      {/* Điều hướng Bài trước / Bài tiếp theo trong lộ trình môn */}
+      {(prevLesson || nextLesson) && (
+        <div className="flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-3 pt-1">
+          {prevLesson ? (
+            <button
+              type="button"
+              onClick={() => onSelectLesson?.(prevLesson.id)}
+              className="bento-card bento-card-hover px-4 py-3 text-left flex items-center gap-2.5 cursor-pointer"
+            >
+              <ArrowLeft className="w-4 h-4 text-violet-500 shrink-0" />
+              <div className="min-w-0">
+                <div className="text-[11px] font-mono text-slate-500 dark:text-slate-400">
+                  Bài trước (Bài {String(currentSubjIdx).padStart(2, '0')})
+                </div>
+                <div className="text-xs sm:text-sm font-bold text-slate-900 dark:text-white truncate">
+                  {prevLesson.title}
+                </div>
+              </div>
+            </button>
+          ) : (
+            <div />
+          )}
+
+          {nextLesson && (
+            <button
+              type="button"
+              onClick={() => onSelectLesson?.(nextLesson.id)}
+              className="bento-card bento-card-hover px-4 py-3 text-right flex items-center justify-end gap-2.5 cursor-pointer"
+            >
+              <div className="min-w-0">
+                <div className="text-[11px] font-mono text-cyan-600 dark:text-cyan-300 font-bold">
+                  Bài tiếp theo (Bài {String(currentSubjIdx + 2).padStart(2, '0')})
+                </div>
+                <div className="text-xs sm:text-sm font-bold text-slate-900 dark:text-white truncate">
+                  {nextLesson.title}
+                </div>
+              </div>
+              <ArrowRight className="w-4 h-4 text-cyan-500 shrink-0" />
+            </button>
+          )}
+        </div>
+      )}
     </div>
   );
 }

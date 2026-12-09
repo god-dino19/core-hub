@@ -51,6 +51,7 @@ export default function Dashboard({
   onToggleRoadmapTask,
   onAddRoadmapTask,
   onOpenLesson,
+  onOpenSubject,
   onNavigate,
 }) {
   const [newTaskInputs, setNewTaskInputs] = useState({});
@@ -344,7 +345,7 @@ export default function Dashboard({
               <button
                 key={subj.id}
                 type="button"
-                onClick={() => onNavigate?.('roadmap')}
+                onClick={() => (onOpenSubject ? onOpenSubject(subj.id) : onNavigate?.('roadmap'))}
                 className={`bento-card p-5 text-left flex flex-col justify-between gap-4 cursor-pointer ${
                   subj.scope === 'HSA_ONLY'
                     ? 'bento-hsa'
