@@ -106,43 +106,43 @@ export default function Dashboard({
   return (
     <div className="space-y-6">
       {/* 1. HERO BANNER */}
-      <section className="relative overflow-hidden rounded-[22px] border border-white/15 bg-gradient-to-br from-[#130F2E] via-[#0F172A] to-[#082032] p-6 sm:p-8 text-white shadow-2xl">
+      <section className="relative overflow-hidden rounded-[22px] border border-violet-200/80 dark:border-white/15 bg-gradient-to-br from-white via-violet-50/85 to-cyan-50/85 dark:from-[#130F2E] dark:via-[#0F172A] dark:to-[#082032] p-6 sm:p-8 text-slate-900 dark:text-white shadow-xl shadow-indigo-500/10 dark:shadow-2xl">
         {/* Ambient glows */}
-        <div className="pointer-events-none absolute -top-24 -left-16 h-64 w-64 rounded-full bg-violet-600/30 blur-3xl" />
-        <div className="pointer-events-none absolute -bottom-24 right-10 h-64 w-64 rounded-full bg-cyan-500/25 blur-3xl" />
-        <div className="pointer-events-none absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 h-48 w-96 rounded-full bg-pink-500/15 blur-3xl" />
+        <div className="pointer-events-none absolute -top-24 -left-16 h-64 w-64 rounded-full bg-violet-400/20 dark:bg-violet-600/30 blur-3xl" />
+        <div className="pointer-events-none absolute -bottom-24 right-10 h-64 w-64 rounded-full bg-cyan-400/20 dark:bg-cyan-500/25 blur-3xl" />
+        <div className="pointer-events-none absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 h-48 w-96 rounded-full bg-pink-400/15 dark:bg-pink-500/15 blur-3xl" />
 
         <div className="relative z-10 grid lg:grid-cols-12 gap-6 items-center">
           <div className="lg:col-span-7 space-y-4">
             <div className="flex flex-wrap items-center gap-2">
-              <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-white/10 border border-white/15 backdrop-blur">
-                <Sparkles className="w-3.5 h-3.5 text-pink-400" /> GDPT 2018 • Chiến dịch 2027
+              <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-violet-500/10 dark:bg-white/10 border border-violet-300/60 dark:border-white/15 text-violet-700 dark:text-white backdrop-blur">
+                <Sparkles className="w-3.5 h-3.5 text-pink-500 dark:text-pink-400" /> GDPT 2018 • Chiến dịch 2027
               </span>
-              <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-mono font-bold bg-amber-500/15 border border-amber-400/30 text-amber-300">
+              <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-mono font-bold bg-amber-500/10 dark:bg-amber-500/15 border border-amber-300/70 dark:border-amber-400/30 text-amber-700 dark:text-amber-300">
                 <Flame className="w-3.5 h-3.5" /> Chuỗi {streak} ngày • Hôm nay: {todayCount} bài
               </span>
             </div>
 
-            <h1 className="text-2xl sm:text-3xl font-extrabold tracking-tight leading-tight">
+            <h1 className="text-2xl sm:text-3xl font-extrabold tracking-tight leading-tight text-slate-900 dark:text-white">
               Trung tâm Điều khiển{' '}
-              <span className="bg-gradient-to-r from-violet-400 via-pink-400 to-cyan-300 bg-clip-text text-transparent">
+              <span className="bg-gradient-to-r from-violet-600 via-fuchsia-600 to-cyan-600 dark:from-violet-400 dark:via-pink-400 dark:to-cyan-300 bg-clip-text text-transparent">
                 HSA × TSA × Đại học
               </span>
             </h1>
 
-            <p className="text-sm sm:text-base text-slate-300 max-w-2xl leading-relaxed">
+            <p className="text-sm sm:text-base text-slate-600 dark:text-slate-300 max-w-2xl leading-relaxed">
               Học 1 lần, dùng cho 2 kỳ thi Đánh giá Năng lực (ĐHQGHN) & Đánh giá Tư duy (ĐHBK Hà Nội).
-              Kho dữ liệu theo luồng hiện có <span className="font-mono font-bold text-white">{totalLessons}</span> chuyên đề
+              Kho dữ liệu theo luồng hiện có <span className="font-mono font-bold text-slate-900 dark:text-white">{totalLessons}</span> chuyên đề
               ({totalCompleted}/{totalLessons} đã hoàn thành).
             </p>
 
             {/* Thanh tiến độ tổng đồng bộ theo luồng */}
             <div className="max-w-md space-y-1.5">
-              <div className="flex items-center justify-between text-xs font-mono text-slate-300">
+              <div className="flex items-center justify-between text-xs font-mono text-slate-600 dark:text-slate-300">
                 <span>Tiến độ hoàn thành ({studyFlowMode === 'BOTH' ? 'HSA × TSA' : studyFlowMode === 'HSA_ONLY' ? 'Chỉ HSA' : 'Chỉ TSA'})</span>
-                <span className="font-bold text-cyan-300">{totalPct}%</span>
+                <span className="font-bold text-cyan-700 dark:text-cyan-300">{totalPct}%</span>
               </div>
-              <div className="h-2 rounded-full bg-white/10 overflow-hidden">
+              <div className="h-2 rounded-full bg-slate-200/80 dark:bg-white/10 overflow-hidden">
                 <div
                   className="h-full prism-gradient transition-all duration-300"
                   style={{ width: `${totalPct}%` }}
@@ -156,7 +156,7 @@ export default function Dashboard({
                 onClick={() =>
                   resumeLesson ? onOpenLesson?.(resumeLesson.id) : onNavigate?.('roadmap')
                 }
-                className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl prism-gradient text-white text-sm font-bold shadow-lg shadow-violet-600/30 hover:opacity-95 transition cursor-pointer"
+                className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl prism-gradient text-white text-sm font-bold shadow-lg shadow-violet-600/25 dark:shadow-violet-600/30 hover:opacity-95 transition cursor-pointer"
               >
                 <Play className="w-4 h-4 fill-current" />
                 {resumeLesson ? 'Tiếp tục học gần nhất' : 'Mở Kho chuyên đề'}
@@ -164,7 +164,7 @@ export default function Dashboard({
               <button
                 type="button"
                 onClick={() => onNavigate?.('exam')}
-                className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-white/10 hover:bg-white/15 border border-white/15 text-sm font-semibold text-white transition cursor-pointer"
+                className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-white/90 hover:bg-white dark:bg-white/10 dark:hover:bg-white/15 border border-slate-200/90 dark:border-white/15 text-sm font-semibold text-slate-700 dark:text-white shadow-xs dark:shadow-none transition cursor-pointer"
               >
                 Vào Phòng Thi Thử <ArrowUpRight className="w-4 h-4" />
               </button>
@@ -173,29 +173,29 @@ export default function Dashboard({
 
           {/* 2 Cột mốc đếm ngược */}
           <div className="lg:col-span-5 grid sm:grid-cols-2 lg:grid-cols-1 gap-3">
-            <div className="rounded-2xl bg-slate-950/60 border border-rose-400/30 p-4 flex items-center justify-between gap-3 backdrop-blur">
+            <div className="rounded-2xl bg-white/85 dark:bg-slate-950/60 border border-rose-200/90 dark:border-rose-400/30 p-4 flex items-center justify-between gap-3 backdrop-blur shadow-sm dark:shadow-none">
               <div className="space-y-0.5">
-                <div className="text-[11px] font-mono uppercase tracking-wider text-rose-300 font-bold flex items-center gap-1.5">
+                <div className="text-[11px] font-mono uppercase tracking-wider text-rose-600 dark:text-rose-300 font-bold flex items-center gap-1.5">
                   <CalendarClock className="w-3.5 h-3.5" /> TSA 2027 (ĐHBK Hà Nội)
                 </div>
-                <div className="text-xs text-slate-400 font-mono">{examDates?.tsaDate}</div>
+                <div className="text-xs text-slate-500 dark:text-slate-400 font-mono">{examDates?.tsaDate}</div>
               </div>
               <div className="text-right">
-                <div className="text-2xl font-mono font-extrabold text-rose-300">{tsaDaysLeft}</div>
-                <div className="text-[11px] text-slate-400">ngày nữa</div>
+                <div className="text-2xl font-mono font-extrabold text-rose-600 dark:text-rose-300">{tsaDaysLeft}</div>
+                <div className="text-[11px] text-slate-500 dark:text-slate-400">ngày nữa</div>
               </div>
             </div>
 
-            <div className="rounded-2xl bg-slate-950/60 border border-cyan-400/30 p-4 flex items-center justify-between gap-3 backdrop-blur">
+            <div className="rounded-2xl bg-white/85 dark:bg-slate-950/60 border border-cyan-200/90 dark:border-cyan-400/30 p-4 flex items-center justify-between gap-3 backdrop-blur shadow-sm dark:shadow-none">
               <div className="space-y-0.5">
-                <div className="text-[11px] font-mono uppercase tracking-wider text-cyan-300 font-bold flex items-center gap-1.5">
+                <div className="text-[11px] font-mono uppercase tracking-wider text-cyan-600 dark:text-cyan-300 font-bold flex items-center gap-1.5">
                   <CalendarClock className="w-3.5 h-3.5" /> HSA 2027 (ĐHQGHN)
                 </div>
-                <div className="text-xs text-slate-400 font-mono">{examDates?.hsaDate}</div>
+                <div className="text-xs text-slate-500 dark:text-slate-400 font-mono">{examDates?.hsaDate}</div>
               </div>
               <div className="text-right">
-                <div className="text-2xl font-mono font-extrabold text-cyan-300">{hsaDaysLeft}</div>
-                <div className="text-[11px] text-slate-400">ngày nữa</div>
+                <div className="text-2xl font-mono font-extrabold text-cyan-600 dark:text-cyan-300">{hsaDaysLeft}</div>
+                <div className="text-[11px] text-slate-500 dark:text-slate-400">ngày nữa</div>
               </div>
             </div>
           </div>
@@ -225,7 +225,7 @@ export default function Dashboard({
 
         <div className="grid lg:grid-cols-2 gap-5">
           {/* HSA Slider */}
-          <div className="rounded-2xl border border-cyan-500/30 bg-cyan-500/5 p-5 space-y-4">
+          <div className="rounded-2xl border border-cyan-200/90 dark:border-cyan-500/30 bg-cyan-50/70 dark:bg-cyan-500/5 p-5 space-y-4">
             <div className="flex items-center justify-between gap-3">
               <div>
                 <span className="text-xs font-mono font-bold uppercase tracking-wider text-cyan-600 dark:text-cyan-300">
@@ -270,7 +270,7 @@ export default function Dashboard({
           </div>
 
           {/* TSA Slider */}
-          <div className="rounded-2xl border border-rose-500/30 bg-rose-500/5 p-5 space-y-4">
+          <div className="rounded-2xl border border-rose-200/90 dark:border-rose-500/30 bg-rose-50/70 dark:bg-rose-500/5 p-5 space-y-4">
             <div className="flex items-center justify-between gap-3">
               <div>
                 <span className="text-xs font-mono font-bold uppercase tracking-wider text-rose-600 dark:text-rose-300">

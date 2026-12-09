@@ -80,7 +80,7 @@ export const HSA_TARGETS = [
     min: 125,
     max: 150,
     tier: 'Top 0.5% — Đỉnh cao',
-    color: 'text-cyan-300',
+    color: 'text-cyan-700 dark:text-cyan-300',
     programs: [
       'ĐH Ngoại thương (FTU) — Kinh tế đối ngoại / Logistics (dư điểm chuẩn)',
       'ĐH Kinh tế Quốc dân (NEU) — Khoa học Dữ liệu / Kiểm toán chất lượng cao',
@@ -91,7 +91,7 @@ export const HSA_TARGETS = [
     min: 111,
     max: 124,
     tier: 'Top 2% — Cạnh tranh cao',
-    color: 'text-sky-300',
+    color: 'text-sky-700 dark:text-sky-300',
     programs: [
       'NEU — Marketing, Kinh tế Quốc tế, Kiểm toán',
       'FTU — Quản trị Kinh doanh, Tài chính Quốc tế',
@@ -102,7 +102,7 @@ export const HSA_TARGETS = [
     min: 100,
     max: 110,
     tier: 'Top 10% — Ngưỡng an toàn Top',
-    color: 'text-violet-300',
+    color: 'text-violet-700 dark:text-violet-300',
     programs: [
       'Sàn xét tuyển ĐH Ngoại thương (FTU ≥ 100)',
       'Học viện Tài chính (AOF), Học viện Ngân hàng (BA) — Ngành hot',
@@ -113,7 +113,7 @@ export const HSA_TARGETS = [
     min: 85,
     max: 99,
     tier: 'Khá — Nhóm trường trọng điểm',
-    color: 'text-slate-200',
+    color: 'text-slate-700 dark:text-slate-200',
     programs: [
       'ĐH Hà Nội (HANU), Học viện Báo chí & Tuyên truyền',
       'Các ngành Kỹ thuật / Kinh tế ĐH Công nghiệp, ĐH Giao thông Vận tải',
@@ -123,7 +123,7 @@ export const HSA_TARGETS = [
     min: 0,
     max: 84,
     tier: 'Nền tảng — Cần tăng tốc vá gốc',
-    color: 'text-amber-300',
+    color: 'text-amber-700 dark:text-amber-300',
     programs: [
       'Tập trung vá gốc Lớp 10–11, luyện cú pháp điền số Toán & 25 câu đơn Tiếng Việt để bứt phá mốc 100+.',
     ],
@@ -135,7 +135,7 @@ export const TSA_TARGETS = [
     min: 83,
     max: 100,
     tier: 'Top 0.5% — Xuất sắc Bách Khoa',
-    color: 'text-rose-300',
+    color: 'text-rose-700 dark:text-rose-300',
     programs: [
       'HUST — Khoa học Máy tính (IT1), Kỹ thuật Điều khiển & Tự động hóa (EE2)',
       'HUST — Khoa học Dữ liệu & Trí tuệ Nhân tạo (IT-E10)',
@@ -145,7 +145,7 @@ export const TSA_TARGETS = [
     min: 74,
     max: 82,
     tier: 'Top 2% — Nhóm ngành mũi nhọn HUST',
-    color: 'text-orange-300',
+    color: 'text-orange-700 dark:text-orange-300',
     programs: [
       'HUST — ICT (Công nghệ Thông tin Việt–Nhật / Global ICT)',
       'HUST — Kỹ thuật Máy tính (IT2), An toàn Không gian số',
@@ -156,7 +156,7 @@ export const TSA_TARGETS = [
     min: 62,
     max: 73,
     tier: 'Top 10% — Khối Kỹ thuật & Kinh tế Bách Khoa',
-    color: 'text-amber-300',
+    color: 'text-amber-700 dark:text-amber-300',
     programs: [
       'HUST — Kỹ thuật Cơ khí, Kỹ thuật Hóa học, Quản trị Kinh doanh / Phân tích Kinh doanh',
       'ĐH Xây dựng Hà Nội (HUCE), ĐH Giao thông Vận tải (UTC), PTIT',
@@ -166,7 +166,7 @@ export const TSA_TARGETS = [
     min: 0,
     max: 61,
     tier: 'Nền tảng — Rèn Tư duy Toán & Đọc Thực nghiệm',
-    color: 'text-slate-200',
+    color: 'text-slate-700 dark:text-slate-200',
     programs: [
       'Ưu tiên luyện kỹ năng đọc đồ thị, bảng số liệu Thực nghiệm và làm chắc 30 câu đầu Tư duy Toán học.',
     ],
