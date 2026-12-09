@@ -13,10 +13,11 @@ const SUBJECT_ORDER = {
 
 function getLessonSortKey(lesson) {
   const id = String(lesson.id || '');
-  // Put Casio modules after core Grade 12 Math lessons, ordered 01..08
   const isCasio = id.startsWith('toan-casio-');
+  const isTsaMath = id.startsWith('toan-tsa-');
   const gradeNum = Number(lesson.grade || 12);
-  const effectiveGrade = isCasio ? 13 : gradeNum;
+  // Order inside Toán: Grade 10 -> 11 -> 12 -> Casio (13) -> TSA Math (14)
+  const effectiveGrade = isTsaMath ? 14 : isCasio ? 13 : gradeNum;
   return {
     subjOrder: SUBJECT_ORDER[lesson.subject] || 99,
     effectiveGrade,

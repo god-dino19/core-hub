@@ -1,0 +1,93 @@
+{
+  "id": "toan-tsa-02-mo-hinh-hoa-ham-so-va-toi-uu",
+  "subject": "toan",
+  "grade": "12",
+  "title": "Tư duy TSA: Mô hình hóa Thực tế & Tối ưu hóa Hàm số",
+  "scope": "TSA_ONLY",
+  "estimatedMinutes": 15,
+  "visualModelId": "math-optimization-sim",
+  "tags": ["Toán TSA", "Mô hình hóa", "Tối ưu hóa", "GTLN-GTNN"],
+  "essence3Min": "Đề **Tư duy Toán học TSA** rất chuộng các bài toán mô hình hóa thực tế: cắt bìa làm hộp, rào đất, tối ưu chi phí vận tải, tăng giá vé để tối đa doanh thu, hoặc đặt trạm phát sóng/đường ống.\n\nQuy trình 4 bước giải mọi bài toán tối ưu TSA trong 90 giây:\n1. **Chọn biến độc lập $x$** hợp lý (thường là kích thước cắt, số lần tăng giá, hoặc vị trí điểm $M$).\n2. **Chặn miền xác định chặt của $x$** (kích thước hình học $> 0$, lượng hàng $\\ge 0$).\n3. **Lập hàm mục tiêu $f(x)$** (thể tích, diện tích, doanh thu, chi phí, thời gian).\n4. **Tìm cực trị bằng đạo hàm $f'(x) = 0$** (hoặc dùng `TABLE` / đồ thị Parabol đỉnh $x = -\\frac{b}{2a}$ nếu $f(x)$ bậc 2).",
+  "coreFormulas": [
+    {
+      "label": "Đỉnh Parabol cho bài toán Doanh thu / Diện tích bậc 2",
+      "latex": "f(x) = ax^2 + bx + c \\;(a < 0) \\Rightarrow \\max f(x) \\text{ tại } x = -\\frac{b}{2a}",
+      "note": "Rất nhanh cho bài toán giá vé – số khách hoặc rào vườn chữ nhật chu vi cố định."
+    },
+    {
+      "label": "Cắt 4 góc vuông cạnh x từ bìa chữ nhật W × H",
+      "latex": "V(x) = x(W - 2x)(H - 2x), \\qquad 0 < x < \\frac{\\min(W, H)}{2}",
+      "note": "Giải $V'(x) = 12x^2 - 4(W + H)x + WH = 0$ rồi chọn nghiệm nằm trong khoảng xác định."
+    }
+  ],
+  "tsaStream": {
+    "focus": "Mô hình hóa nhanh tình huống thực tế thành hàm 1 biến, thử mô phỏng trực quan ở Phòng Lab Cắt hộp & Rào vườn ngay phía trên.",
+    "tips": [
+      "Nếu bài toán có hai ẩn $x, y$ liên hệ bởi ràng buộc (ví dụ $xy = 100$ hoặc $2x + y = 120$), hãy rút ngay $y$ theo $x$ để đưa về hàm 1 biến.",
+      "Với câu điền đáp án TSA, kiểm tra kỹ đề hỏi giá trị của $x$ tối ưu hay giá trị $f(x)_{\\max}/f(x)_{\\min}$!"
+    ],
+    "miniExample": "Một rạp chiếu phim bán vé $100\\text{ nghìn}$ được $200\\text{ khách}$. Cứ giảm $5\\text{ nghìn}$ thì thêm $20\\text{ khách}$. Gọi số lần giảm là $x$: $R(x) = (100 - 5x)(200 + 20x) = -100x^2 + 1000x + 20000$, đạt max tại $x = 5$ (giá vé $75\\text{ nghìn}$)."
+  },
+  "practice": [
+    {
+      "id": "tsa-m02-q1",
+      "question": "[M1] Một bác nông dân dùng $120\\text{ m}$ lưới rào thành một khu vườn hình chữ nhật dọc theo bờ sông thẳng (bờ sông làm một cạnh nên không cần rào). Diện tích lớn nhất của khu vườn có thể rào được là:",
+      "options": [
+        "$1800\\text{ m}^2$",
+        "$900\\text{ m}^2$",
+        "$1600\\text{ m}^2$",
+        "$3600\\text{ m}^2$"
+      ],
+      "correctIndex": 0,
+      "explanation": "Gọi 2 cạnh vuông góc bờ sông là $x$, cạnh song song bờ sông là $y = 120 - 2x$. Diện tích $S(x) = x(120 - 2x) = -2x^2 + 120x$, đạt cực đại tại $x = 30\\text{ m}, y = 60\\text{ m} \\Rightarrow S_{\\max} = 1800\\text{ m}^2$."
+    },
+    {
+      "id": "tsa-m02-q2",
+      "question": "[M2] Từ một tấm tôn hình vuông cạnh $12\\text{ cm}$, người ta cắt bỏ ở bốn góc bốn hình vuông bằng nhau cạnh $x$ (cm) rồi gập lại thành một chiếc hộp không nắp. Giá trị $x$ để thể tích hộp lớn nhất là:",
+      "options": [
+        "$x = 2\\text{ cm}$",
+        "$x = 3\\text{ cm}$",
+        "$x = 1{,}5\\text{ cm}$",
+        "$x = 4\\text{ cm}$"
+      ],
+      "correctIndex": 0,
+      "explanation": "Thể tích $V(x) = x(12 - 2x)^2$ với $0 < x < 6$. Đạo hàm $V'(x) = (12 - 2x)^2 - 4x(12 - 2x) = (12 - 2x)(12 - 6x) = 0 \\Rightarrow x = 2$ (vì $x = 6$ loại). Vậy $x = 2\\text{ cm}$ cho $V_{\\max} = 128\\text{ cm}^3$."
+    },
+    {
+      "id": "tsa-m02-q3",
+      "question": "[M2] Một xưởng sản xuất bán mỗi sản phẩm với giá $80$ nghìn đồng thì bán được $300$ sản phẩm/tháng. Nếu tăng giá thêm mỗi $4$ nghìn đồng thì số lượng bán giảm đi $10$ sản phẩm. Để **doanh thu** đạt lớn nhất, giá bán mỗi sản phẩm nên là:",
+      "options": [
+        "$100$ nghìn đồng",
+        "$96$ nghìn đồng",
+        "$104$ nghìn đồng",
+        "$120$ nghìn đồng"
+      ],
+      "correctIndex": 0,
+      "explanation": "Đặt số lần tăng giá là $x$: giá bán $80 + 4x$, số lượng $300 - 10x$. Doanh thu $R(x) = (80 + 4x)(300 - 10x) = -40x^2 + 400x + 24000$. Đỉnh Parabol tại $x = -\\frac{400}{2(-40)} = 5$. Giá bán tối ưu là $80 + 4(5) = 100$ nghìn đồng."
+    },
+    {
+      "id": "tsa-m02-q4",
+      "question": "[M3] Cần làm một lon nước ngọt hình trụ bằng nhôm có thể tích $V = 16\\pi\\text{ cm}^3$. Để tiết kiệm vật liệu nhôm làm vỏ lon nhất (diện tích toàn phần nhỏ nhất), bán kính đáy $r$ của lon phải bằng:",
+      "options": [
+        "$r = 2\\text{ cm}$",
+        "$r = 4\\text{ cm}$",
+        "$r = \\sqrt{2}\\text{ cm}$",
+        "$r = 2\\sqrt{2}\\text{ cm}$"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ta có $\\pi r^2 h = 16\\pi \\Rightarrow h = \\frac{16}{r^2}$. Diện tích toàn phần $S(r) = 2\\pi r^2 + 2\\pi r h = 2\\pi\\left(r^2 + \\frac{16}{r}\\right)$. Theo BĐT AM-GM: $r^2 + \\frac{8}{r} + \\frac{8}{r} \\ge 3\\sqrt[3]{64} = 12$, dấu bằng khi $r^2 = \\frac{8}{r} \\Leftrightarrow r = 2\\text{ cm}$."
+    },
+    {
+      "id": "tsa-m02-q5",
+      "question": "[M3] Một người chèo thuyền từ điểm $A$ trên bờ sông thẳng đến điểm $B$ ở bờ đối diện. Khoảng cách vuông góc từ $A$ đến bờ đối diện là $3\\text{ km}$, hình chiếu của $A$ lên bờ đối diện cách $B$ một đoạn $8\\text{ km}$. Tốc độ chèo thuyền là $4\\text{ km/h}$, tốc độ chạy bộ trên bờ là $5\\text{ km/h}$. Thời gian ngắn nhất để đi từ $A$ tới $B$ (chèo thẳng tới một điểm $M$ trên bờ đối diện rồi chạy bộ tới $B$) là:",
+      "options": [
+        "$2{,}05\\text{ giờ}$",
+        "$2{,}20\\text{ giờ}$",
+        "$1{,}85\\text{ giờ}$",
+        "$2{,}50\\text{ giờ}$"
+      ],
+      "correctIndex": 0,
+      "explanation": "Đặt khoảng cách từ hình chiếu $H$ đến $M$ là $x$ ($0 \\le x \\le 8$). Thời gian $T(x) = \\frac{\\sqrt{x^2 + 9}}{4} + \\frac{8 - x}{5}$. Đạo hàm $T'(x) = \\frac{x}{4\\sqrt{x^2 + 9}} - \\frac{1}{5} = 0 \\Leftrightarrow 5x = 4\\sqrt{x^2 + 9} \\Leftrightarrow 9x^2 = 144 \\Rightarrow x = 4\\text{ km}$. Khi đó $T_{\\min} = \\frac{5}{4} + \\frac{4}{5} = 1{,}25 + 0{,}80 = 2{,}05\\text{ giờ}$."
+    }
+  ]
+}

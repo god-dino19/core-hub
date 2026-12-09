@@ -61,13 +61,17 @@ export default function Roadmap({
         { key: '11', label: 'Phần 2 · Lớp 11 (Trọng tâm sớm)' },
         { key: '12', label: 'Phần 3 · Lớp 12 (Chuyên sâu)' },
         { key: 'casio', label: 'Phần 4 · Học viện Casio 580/880' },
+        { key: 'tsa_math', label: 'Phần 5 · Chuyên đề Tư duy Toán TSA' },
       ];
 
       for (const bucket of bucketOrder) {
         const items = subjLessons.filter((l) => {
-          const isCasio = String(l.id).startsWith('toan-casio-');
+          const idStr = String(l.id);
+          const isCasio = idStr.startsWith('toan-casio-');
+          const isTsaMath = idStr.startsWith('toan-tsa-');
+          if (bucket.key === 'tsa_math') return isTsaMath;
           if (bucket.key === 'casio') return isCasio;
-          if (isCasio) return false;
+          if (isCasio || isTsaMath) return false;
           return String(l.grade) === bucket.key;
         });
         if (items.length > 0) {

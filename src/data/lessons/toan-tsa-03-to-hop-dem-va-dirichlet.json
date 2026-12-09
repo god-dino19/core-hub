@@ -1,0 +1,92 @@
+{
+  "id": "toan-tsa-03-to-hop-dem-va-dirichlet",
+  "subject": "toan",
+  "grade": "10",
+  "title": "Tư duy TSA: Đếm nâng cao, Bao hàm–Loại trừ & Nguyên lý Dirichlet",
+  "scope": "TSA_ONLY",
+  "estimatedMinutes": 15,
+  "tags": ["Toán TSA", "Tổ hợp", "Dirichlet", "Bao hàm loại trừ"],
+  "essence3Min": "Khác với bài tổ hợp tính $C_n^k$ thuần túy, **Toán TSA** thường hỏi các bài đếm thực tế không dùng công thức đơn lẻ mà đòi hỏi tư duy phân hoạch:\n\n1. **Nguyên lý Bao hàm – Loại trừ:** Khi đếm hợp của nhiều tập có giao nhau, phải cộng từng tập rồi trừ giao đôi, cộng lại giao ba.\n2. **Bài toán Chia kẹo Euler (Nghiệm nguyên không âm):** Số nghiệm nguyên không âm của $x_1 + x_2 + \\dots + x_k = n$ là $C_{n+k-1}^{k-1}$; nếu mỗi biến $\\ge 1$ thì là $C_{n-1}^{k-1}$.\n3. **Nguyên lý Dirichlet (Chuồng bồ câu):** Nếu nhốt $n$ chú thỏ vào $k$ chuồng thì tồn tại ít nhất một chuồng chứa tối thiểu $\\lceil n/k \\rceil$ chú thỏ.\n\n| Bài toán đếm TSA | Công thức lõi | Điều kiện nhớ nhanh |\n| --- | --- | --- |\n| Chia $n$ vật giống nhau vào $k$ hộp (có thể rỗng) | $C_{n+k-1}^{k-1}$ | Dùng kỹ thuật vách ngăn *\"sao và gạch\"* |\n| Chia $n$ vật giống nhau vào $k$ hộp (mỗi hộp $\\ge 1$) | $C_{n-1}^{k-1}$ | Đặt trước 1 vật vào mỗi hộp rồi chia phần dư |\n| Ít nhất $m$ vật cùng nhóm trong $k$ nhóm | Cần tối thiểu $k(m-1) + 1$ vật | Trường hợp xấu nhất mỗi nhóm lấy $m-1$ vật |",
+  "coreFormulas": [
+    {
+      "label": "Công thức Bao hàm – Loại trừ 3 tập",
+      "latex": "|A \\cup B \\cup C| = |A| + |B| + |C| - |A \\cap B| - |B \\cap C| - |C \\cap A| + |A \\cap B \\cap C|",
+      "note": "Thường dùng để đếm số nguyên chia hết cho ít nhất một số trong $\\{2, 3, 5\\}$ hoặc thống kê học sinh thi nhiều môn."
+    },
+    {
+      "label": "Chia kẹo Euler (Nghiệm nguyên không âm)",
+      "latex": "x_1 + x_2 + \\dots + x_k = n \\;(x_i \\ge 0) \\Longrightarrow \\binom{n + k - 1}{k - 1}",
+      "note": "Nếu có điều kiện $x_i \\ge a_i$, đổi biến $y_i = x_i - a_i \\ge 0$ rồi áp dụng công thức."
+    }
+  ],
+  "tsaStream": {
+    "focus": "Nhận diện đúng mô hình đếm (vật giống nhau vs khác nhau, lặp vs không lặp) và tìm giá trị tối thiểu theo Dirichlet trong 60 giây.",
+    "tips": [
+      "Với bài Dirichlet 'Lấy ra ít nhất bao nhiêu viên bi để chắc chắn có $m$ viên cùng màu', luôn xét tình huống xui xẻo nhất (lấy tối đa mỗi màu $m-1$ viên, cộng hết bi của các màu có ít hơn $m$ viên) rồi cộng thêm $1$.",
+      "Khi đếm số lượng số không chia hết cho $2, 3, 5$, hãy lấy tổng trừ đi $|A \\cup B \\cup C|$ bằng Bao hàm – Loại trừ."
+    ],
+    "miniExample": "Trong hộp có 5 bi đỏ, 4 bi xanh, 3 bi vàng. Để chắc chắn lấy được ít nhất 3 bi cùng màu, trường hợp xui nhất là lấy 2 đỏ + 2 xanh + 2 vàng = 6 bi; lấy thêm 1 bi nữa là 7 bi chắc chắn thỏa mãn."
+  },
+  "practice": [
+    {
+      "id": "tsa-m03-q1",
+      "question": "[M1] Một hộp đựng 7 viên bi đỏ, 5 viên bi xanh và 4 viên bi vàng. Cần bốc ngẫu nhiên ít nhất bao nhiêu viên bi (không nhìn) để **chắc chắn** có ít nhất 3 viên bi cùng màu?",
+      "options": [
+        "7 viên",
+        "6 viên",
+        "8 viên",
+        "9 viên"
+      ],
+      "correctIndex": 0,
+      "explanation": "Trường hợp xấu nhất: bốc được tối đa 2 bi đỏ + 2 bi xanh + 2 bi vàng = 6 viên mà chưa có màu nào đủ 3 viên. Bốc thêm 1 viên nữa (tổng 7 viên) chắc chắn có ít nhất 3 viên cùng màu."
+    },
+    {
+      "id": "tsa-m03-q2",
+      "question": "[M2] Có bao nhiêu số nguyên dương từ $1$ đến $100$ **không** chia hết cho cả $2$ và $5$?",
+      "options": [
+        "40",
+        "30",
+        "50",
+        "60"
+      ],
+      "correctIndex": 0,
+      "explanation": "Từ 1 đến 100 có $50$ số chia hết cho 2, $20$ số chia hết cho 5, và $10$ số chia hết cho cả 2 và 5 (chia hết cho 10). Số lượng chia hết cho ít nhất một trong hai số là $50 + 20 - 10 = 60$. Vậy có $100 - 60 = 40$ số không chia hết cho cả 2 và 5."
+    },
+    {
+      "id": "tsa-m03-q3",
+      "question": "[M2] Có bao nhiêu bộ nghiệm nguyên không âm $(x; y; z)$ thỏa mãn phương trình $x + y + z = 10$?",
+      "options": [
+        "66",
+        "55",
+        "36",
+        "120"
+      ],
+      "correctIndex": 0,
+      "explanation": "Áp dụng công thức chia kẹo Euler với $n = 10, k = 3$: $C_{10 + 3 - 1}^{3 - 1} = C_{12}^2 = \\frac{12 \\cdot 11}{2} = 66$."
+    },
+    {
+      "id": "tsa-m03-q4",
+      "question": "[M3] Có bao nhiêu bộ nghiệm nguyên dương $(x; y; z)$ thỏa mãn $x + y + z = 12$ và $x \\ge 3$?",
+      "options": [
+        "36",
+        "45",
+        "55",
+        "28"
+      ],
+      "correctIndex": 0,
+      "explanation": "Điều kiện nguyên dương nên $y \\ge 1, z \\ge 1$, và đề thêm $x \\ge 3$. Đặt $x' = x - 3 \\ge 0,\\; y' = y - 1 \\ge 0,\\; z' = z - 1 \\ge 0$. Phương trình trở thành $x' + y' + z' = 12 - 3 - 1 - 1 = 7$. Số nghiệm là $C_{7 + 3 - 1}^{3 - 1} = C_9^2 = 36$."
+    },
+    {
+      "id": "tsa-m03-q5",
+      "question": "[M3] Trong một lớp có 45 học sinh, biết mỗi học sinh đều thích ít nhất một trong 3 môn Toán, Lý, Hóa. Có 25 em thích Toán, 20 em thích Lý, 18 em thích Hóa; 8 em thích cả Toán và Lý, 6 em thích cả Lý và Hóa, 7 em thích cả Toán và Hóa. Số học sinh thích **cả 3 môn** là:",
+      "options": [
+        "3 học sinh",
+        "2 học sinh",
+        "4 học sinh",
+        "5 học sinh"
+      ],
+      "correctIndex": 0,
+      "explanation": "Theo Bao hàm – Loại trừ: $45 = 25 + 20 + 18 - (8 + 6 + 7) + |T \\cap L \\cap H| = 63 - 21 + |T \\cap L \\cap H| \\Rightarrow |T \\cap L \\cap H| = 45 - 42 = 3$ học sinh."
+    }
+  ]
+}

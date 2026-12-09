@@ -1,0 +1,93 @@
+{
+  "id": "khtn-tsa-10-sinh-hoc-thuc-nghiem-enzyme-di-truyen",
+  "subject": "khtn_tsa",
+  "grade": "12",
+  "title": "TSA Phần 3: Sinh học Thực nghiệm (Động học Enzyme, Quang hợp & Di truyền)",
+  "scope": "TSA_ONLY",
+  "estimatedMinutes": 15,
+  "visualModelId": "science-chart-blitz",
+  "tags": ["TSA Khoa học", "Sinh học", "Enzyme", "Di truyền"],
+  "essence3Min": "Khoảng **1/3 số câu hỏi của TSA Phần 3 (Tư duy Khoa học)** thuộc mảng **Sinh học thực nghiệm**. Đề không bắt học thuộc lý thuyết suông mà đưa **bảng số liệu tốc độ enzyme, thí nghiệm quang hợp/hô hấp hoặc sơ đồ phả hệ/tần số alen**:\n\n1. **Động học Enzyme:**\n   - Tăng nhiệt độ ban đầu làm tăng động năng va chạm nên tốc độ phản ứng tăng; nhưng vượt quá **nhiệt độ tối ưu ($T_{\\text{opt}}$)**, enzyme (bản chất protein) bị **biến tính** làm tốc độ tụt nhanh về $0$.\n   - Tương tự với **pH tối ưu** (Pepsin dạ dày tối ưu ở $\\text{pH } \\sim 2$, Amylase nước bọt ở $\\text{pH } \\sim 7$, Trypsin ruột non ở $\\text{pH } \\sim 8$).\n   - Khi cố định lượng enzyme và tăng dần nồng độ cơ chất $[S]$, tốc độ tăng rồi **bão hòa ($V_{\\max}$)** do toàn bộ trung tâm hoạt động của enzyme đã bão hòa.\n2. **Quang hợp & Hô hấp thực nghiệm:** Điểm bù ánh sáng (cường độ quang hợp = hô hấp, $\\text{CO}_2$ trao đổi ròng $= 0$) và điểm bão hòa ánh sáng.",
+  "coreFormulas": [
+    {
+      "label": "Phương trình tổng quát Quang hợp & Hô hấp hiếu khí",
+      "latex": "6\\text{CO}_2 + 6\\text{H}_2\\text{O} \\underset{\\text{Hô hấp}}{\\overset{\\text{Quang hợp (Ánh sáng)}}{\\rightleftharpoons}} \\text{C}_6\\text{H}_{12}\\text{O}_6 + 6\\text{O}_2",
+      "note": "Trong thí nghiệm đo bọt khí $\\text{O}_2$ của rong đuôi chó, tốc độ giải phóng $\\text{O}_2$ phản ánh cường độ quang hợp ròng."
+    },
+    {
+      "label": "Cân bằng Hardy–Weinberg (Di truyền quần thể)",
+      "latex": "p + q = 1 \\Longrightarrow p^2\\;(\\text{AA}) + 2pq\\;(\\text{Aa}) + q^2\\;(\\text{aa}) = 1",
+      "note": "Từ tỉ lệ kiểu hình lặn $q^2$ suy ra $q = \\sqrt{q^2}$, rồi tính $p = 1 - q$ và tỉ lệ dị hợp $2pq$."
+    }
+  ],
+  "tsaStream": {
+    "focus": "Đọc nhanh bảng số liệu đa biến Enzyme & thang $\\log_{10}$ bằng công cụ Blitz 45s phía trên và suy luận chuẩn xác thí nghiệm Sinh học.",
+    "tips": [
+      "Khi thấy đồ thị tốc độ phản ứng nằm ngang khi tăng tiếp nồng độ cơ chất $[S]$, nguyên nhân là **enzyme đã bão hòa**, muốn tăng tiếp tốc độ phải **bổ sung thêm enzyme**!",
+      "Trong bài phả hệ TSA: bố mẹ bình thường sinh con bị bệnh → bệnh do **alen lặn** quy định; nếu bố bình thường mà con gái bị bệnh → **chắc chắn nằm trên NST thường** (không thể lặn trên X)."
+    ],
+    "miniExample": "Quần thể cân bằng di truyền có $4\\%$ người bị bệnh bạch tạng (do alen lặn $a$ quy định). Suy ra $q^2 = 0{,}04 \\Rightarrow q = 0{,}2 \\Rightarrow p = 0{,}8$. Tỉ lệ người mang gen dị hợp ($Aa$) là $2pq = 2(0{,}8)(0{,}2) = 0{,}32 = 32\\%$."
+  },
+  "practice": [
+    {
+      "id": "khtn10-q1",
+      "question": "[M1] Trong thí nghiệm khảo sát ảnh hưởng của nhiệt độ lên hoạt tính enzyme Amylase (giữ nguyên pH = 7,0 và dư thừa tinh bột), tốc độ thủy phân tinh bột tăng từ $20^\\circ\\text{C}$ đến $37^\\circ\\text{C}$, nhưng giảm về $0$ ở $70^\\circ\\text{C}$. Nguyên nhân chính gây mất hoạt tính ở $70^\\circ\\text{C}$ là:",
+      "options": [
+        "Cấu trúc không gian bậc ba của protein enzyme bị phá vỡ (biến tính không thuận nghịch).",
+        "Tinh bột bị bay hơi hết ở $70^\\circ\\text{C}$.",
+        "Độ pH của dung dịch tự động giảm xuống 0 ở $70^\\circ\\text{C}$.",
+        "Nồng độ enzyme tăng quá cao gây ức chế."
+      ],
+      "correctIndex": 0,
+      "explanation": "Enzyme có bản chất là protein; nhiệt độ cao ($70^\\circ\\text{C}$) phá vỡ các liên kết hydrogen/tương tác yếu duy trì cấu trúc không gian của trung tâm hoạt động, làm enzyme bị biến tính mất chức năng xúc tác."
+    },
+    {
+      "id": "khtn10-q2",
+      "question": "[M2] Một thí nghiệm giữ cố định lượng enzyme và nhiệt độ tối ưu, chỉ tăng dần nồng độ cơ chất $[S]$ từ $1\\text{ mM}$ lên $20\\text{ mM}$. Quan sát thấy tốc độ phản ứng tăng nhanh ở đoạn $1–8\\text{ mM}$, nhưng từ $12–20\\text{ mM}$ tốc độ giữ nguyên không đổi. Biện pháp nào giúp tăng tiếp tốc độ phản ứng tại $[S] = 20\\text{ mM}$?",
+      "options": [
+        "Bổ sung thêm lượng enzyme vào ống nghiệm.",
+        "Tiếp tục tăng nồng độ cơ chất lên $50\\text{ mM}$.",
+        "Hạ nhiệt độ xuống $5^\\circ\\text{C}$.",
+        "Thêm chất ức chế cạnh tranh."
+      ],
+      "correctIndex": 0,
+      "explanation": "Từ $12–20\\text{ mM}$, toàn bộ trung tâm hoạt động của lượng enzyme hiện có đã bão hòa ($V_{\\max}$). Cách duy nhất tăng thêm tốc độ khi đang dư cơ chất là bổ sung thêm enzyme."
+    },
+    {
+      "id": "khtn10-q3",
+      "question": "[M2] Đặt một cành rong đuôi chó trong bình kín chiếu sáng và đo lượng $\\text{O}_2$ trao đổi. Tại cường độ ánh sáng $I_0$, lượng $\\text{O}_2$ trong bình không thay đổi theo thời gian (độ biến thiên $\\Delta \\text{O}_2 = 0$). Kết luận nào đúng tại cường độ $I_0$?",
+      "options": [
+        "Cường độ quang hợp bằng cường độ hô hấp (điểm bù ánh sáng).",
+        "Cây ngừng cả quang hợp lẫn hô hấp.",
+        "Cây chỉ hô hấp mà không quang hợp.",
+        "Cây đang đạt điểm bão hòa ánh sáng tối đa."
+      ],
+      "correctIndex": 0,
+      "explanation": "Lượng $\\text{O}_2$ sinh ra từ quang hợp vừa bằng lượng $\\text{O}_2$ tiêu thụ cho hô hấp nên trao đổi khí ròng bằng $0$ — đây chính là định nghĩa điểm bù ánh sáng."
+    },
+    {
+      "id": "khtn10-q4",
+      "question": "[M3] Trong một gia đình, bố và mẹ đều có kiểu hình bình thường nhưng sinh ra một người con gái bị bệnh di truyền X. Kết luận chắc chắn đúng về quy luật di truyền của bệnh X là:",
+      "options": [
+        "Do alen lặn nằm trên nhiễm sắc thể thường quy định.",
+        "Do alen trội nằm trên nhiễm sắc thể thường quy định.",
+        "Do alen lặn nằm trên vùng không tương đồng của nhiễm sắc thể giới tính X.",
+        "Do alen trên nhiễm sắc thể Y quy định."
+      ],
+      "correctIndex": 0,
+      "explanation": "Bố mẹ bình thường sinh con bị bệnh $\\Rightarrow$ bệnh do alen lặn quy định. Nếu alen lặn nằm trên X thì con gái bị bệnh ($X^a X^a$) bắt buộc phải nhận một $X^a$ từ bố, suy ra bố phải bị bệnh — mâu thuẫn với giả thiết bố bình thường! Vậy gen chắc chắn nằm trên NST thường."
+    },
+    {
+      "id": "khtn10-q5",
+      "question": "[M3] Một quần thể thực vật đang ở trạng thái cân bằng di truyền Hardy–Weinberg có $9\\%$ cây hoa trắng (kiểu gen $aa$), còn lại là cây hoa đỏ ($AA$ và $Aa$). Lấy ngẫu nhiên một cây hoa đỏ trong quần thể, xác suất thu được cây có kiểu gen dị hợp ($Aa$) là:",
+      "options": [
+        "$\\frac{42}{91} \\approx 46{,}2\\%$",
+        "$42\\%$",
+        "$49\\%$",
+        "$\\frac{49}{91} \\approx 53{,}8\\%$"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ta có $q^2 = 0{,}09 \\Rightarrow q = 0{,}3,\\; p = 0{,}7$. Cấu trúc quần thể: $0{,}49\\,AA : 0{,}42\\,Aa : 0{,}09\\,aa$. Do đề đã chọn **cây hoa đỏ** (tổng $0{,}49 + 0{,}42 = 0{,}91$), xác suất có điều kiện là $\\frac{0{,}42}{0{,}91} = \\frac{42}{91} \\approx 46{,}2\\%$. Bẫy kinh điển: quên chia cho $0{,}91$ mà chọn ngay $42\\%$!"
+    }
+  ]
+}

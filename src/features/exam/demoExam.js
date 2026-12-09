@@ -1,4 +1,5 @@
 import { TSA_SCIENCE_QUESTIONS, TSA_SCIENCE_IDS } from './tsaScienceExam';
+import { TSA_MATH_QUESTIONS, TSA_MATH_IDS } from './tsaMathExam';
 import {
   READING_COMPREHENSION_QUESTIONS,
   DOC_HIEU_HSA_IDS,
@@ -7,6 +8,18 @@ import {
 import { HSA_VIETNAMESE_QUESTIONS, HSA_VIETNAMESE_IDS } from './hsaVietnameseExam';
 
 export const EXAM_PRESETS = [
+  {
+    id: 'TSA_MATH_12',
+    title: 'Đề Thực chiến Tư duy Toán học TSA (12 câu • 5 định dạng)',
+    badge: 'ĐHBK HN • TSA Toán',
+    totalMinutes: 20,
+    description:
+      'Chuyên biệt Tư duy Toán TSA: Logic, Dirichlet, Box-Plot, Lãi kép, Tối ưu hóa, Quy hoạch tuyến tính, Oxyz & Bayes — đủ 5 dạng câu hỏi máy tính.',
+    sections: [
+      { id: 'sec-tm-1', title: 'Phần 1: Logic, Số học & Thống kê (Câu 1–6)', questionIds: TSA_MATH_IDS.slice(0, 6) },
+      { id: 'sec-tm-2', title: 'Phần 2: Tối ưu, Hình học & Xác suất (Câu 7–12)', questionIds: TSA_MATH_IDS.slice(6, 12) },
+    ],
+  },
   {
     id: 'TSA_SCIENCE_15',
     title: 'Đề Thực chiến Tư duy Khoa học TSA (15 câu)',
@@ -80,7 +93,7 @@ export const EXAM_PRESETS = [
     totalMinutes: 150,
     description: 'Khóa chuyển phần 1 chiều: Phần 1 (Tư duy Toán học) → Phần 2 (Đọc hiểu) → Phần 3 (Khoa học thực nghiệm).',
     sections: [
-      { id: 'sec-1', title: 'Phần 1: Tư duy Toán học', questionIds: ['q-single', 'q-fill'] },
+      { id: 'sec-1', title: 'Phần 1: Tư duy Toán học', questionIds: TSA_MATH_IDS },
       { id: 'sec-2', title: 'Phần 2: Tư duy Đọc hiểu (Split-Screen)', questionIds: ['q-drag', ...DOC_HIEU_TSA_IDS] },
       { id: 'sec-3', title: 'Phần 3: Tư duy Khoa học / Thực nghiệm', questionIds: ['q-multi', 'q-tf', ...TSA_SCIENCE_IDS] },
     ],
@@ -168,6 +181,7 @@ export const DEMO_QUESTIONS = {
     ],
     explanation: 'Tại $t = 0$, $x = 5\\cos(0) = +5\\text{ cm}$ (biên dương, không phải VTCB). $T = 2\\pi/2\\pi = 1\\text{ s}$; $v_{\\max} = 10\\pi\\text{ cm/s}$; $a_{\\max} = (2\\pi)^2 \\cdot 5 = 20\\pi^2\\text{ cm/s}^2$.',
   },
+  ...TSA_MATH_QUESTIONS,
   ...TSA_SCIENCE_QUESTIONS,
   ...READING_COMPREHENSION_QUESTIONS,
   ...HSA_VIETNAMESE_QUESTIONS,

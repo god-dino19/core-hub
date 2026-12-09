@@ -1,0 +1,101 @@
+{
+  "id": "khtn-tsa-08-thuc-nghiem-chuan-do-va-pin-dien",
+  "subject": "khtn_tsa",
+  "grade": "12",
+  "title": "TSA Phần 3: Tình huống Thực nghiệm Hóa học (Chuẩn độ pH & Pin điện)",
+  "scope": "TSA_ONLY",
+  "estimatedMinutes": 15,
+  "visualModelIds": [
+    "chem-titration-lab",
+    "chem-electrochem-lab"
+  ],
+  "tags": [
+    "TSA Khoa học",
+    "Thực nghiệm Hóa",
+    "Chuẩn độ pH",
+    "Pin điện"
+  ],
+  "essence3Min": "Trong **TSA Phần 3**, các ngữ liệu Hóa học thường mô phỏng **quy trình chuẩn độ dung dịch trong phòng thí nghiệm** hoặc **pin điện hóa / điện phân** kèm bảng đo pH và điện cực:\n\n1. **Đường cong chuẩn độ Acid – Base:**\n   - Khi nhỏ từ từ $\\text{NaOH}$ vào $\\text{HCl}$, pH ban đầu tăng rất chậm, nhưng ngay quanh **điểm tương đương ($n_{\\text{OH}^-} = n_{\\text{H}^+}$)**, pH dựng đứng đột ngột (**bước nhảy pH** từ $\\sim 3$ lên $\\sim 11$).\n   - Chọn chất chỉ thị dựa vào khoảng đổi màu nằm trong bước nhảy pH (Phenolphthalein đổi từ không màu sang **hồng nhạt** ở $\\text{pH } 8{,}2 - 10{,}0$).\n2. **Pin điện Galvani & Điện phân thực tế:**\n   - Ở Pin Galvani: **Anode (–)** là cực âm xảy ra oxi hóa (kim loại mạnh hơn bị tan), electron chạy qua dây dẫn sang **Cathode (+)**.\n   - Cầu muối giúp trung hòa điện tích hai bình dung dịch để dòng điện duy trì liên tục.",
+  "coreFormulas": [
+    {
+      "label": "Công thức Chuẩn độ trung hòa",
+      "latex": "C_{\\text{A}} \\cdot V_{\\text{A}} \\cdot a = C_{\\text{B}} \\cdot V_{\\text{B}} \\cdot b",
+      "note": "Trong đó $a, b$ là số $\\text{H}^+$ của acid và số $\\text{OH}^-$ của base (ví dụ $\\text{H}_2\\text{SO}_4$ có $a=2$, $\\text{NaOH}$ có $b=1$)."
+    },
+    {
+      "label": "Sức điện động chuẩn của Pin Galvani",
+      "latex": "E^\\circ_{\\text{pin}} = E^\\circ_{\\text{cathode (+)}} - E^\\circ_{\\text{anode (-)}} > 0",
+      "note": "Cực nào có thế điện cực chuẩn $E^\\circ$ lớn hơn đóng vai trò Cathode (+)."
+    }
+  ],
+  "tsaStream": {
+    "focus": "Thao tác trực tiếp với Burette chuẩn độ pH và mô hình Pin Galvani ở 2 Phòng Lab phía trên để hiểu bản chất biến thiên pH và chiều dòng electron.",
+    "tips": [
+      "Khi đọc thể tích trên Burette, đọc từ trên xuống dưới (vạch $0$ ở trên cùng) và nhìn ngang đáy mặt khum lõm.",
+      "Nếu đề cho chuẩn độ acid yếu (như $\\text{CH}_3\\text{COOH}$) bằng $\\text{NaOH}$, tại điểm tương đương dung dịch có muối $\\text{CH}_3\\text{COONa}$ thủy phân nên $\\text{pH} > 7$ (khoảng $8{,}7$)."
+    ],
+    "miniExample": "Chuẩn độ $25{,}0\\text{ mL}$ dung dịch $\\text{HCl}$ chưa biết nồng độ cần vừa đủ $20{,}0\\text{ mL}$ $\\text{NaOH}\\;0{,}10\\text{ M}$ để phenolphthalein chuyển hồng nhạt $\\Rightarrow C_{\\text{HCl}} = \\frac{20 \\times 0{,}10}{25} = 0{,}08\\text{ M}$."
+  },
+  "practice": [
+    {
+      "id": "khtn8-q1",
+      "question": "[M1] Trong thí nghiệm chuẩn độ dung dịch $\\text{HCl}$ bằng dung dịch chuẩn $\\text{NaOH}$ với chất chỉ thị phenolphthalein (nhỏ vào bình tam giác chứa $\\text{HCl}$), dấu hiệu dừng chuẩn độ chuẩn xác là:",
+      "options": [
+        "Dung dịch chuyển từ không màu sang hồng nhạt bền trong khoảng 30 giây.",
+        "Dung dịch chuyển sang màu đỏ thẫm ngay lập tức.",
+        "Dung dịch chuyển từ màu hồng sang không màu.",
+        "Xuất hiện kết tủa trắng ở đáy bình tam giác."
+      ],
+      "correctIndex": 0,
+      "explanation": "Phenolphthalein không màu trong môi trường acid ($\\\\text{pH} < 8{,}2$) và chuyển sang hồng nhạt khi vừa qua điểm tương đương (bước nhảy pH của $\\text{HCl} + \\text{NaOH}$). Nếu chuyển đỏ thẫm là đã nhỏ dư quá nhiều $\\text{NaOH}$."
+    },
+    {
+      "id": "khtn8-q2",
+      "question": "[M2] Lấy $20{,}0\\text{ mL}$ dung dịch $\\text{H}_2\\text{SO}_4$ chưa biết nồng độ đem chuẩn độ bằng dung dịch $\\text{NaOH}\\;0{,}10\\text{ M}$. Thể tích $\\text{NaOH}$ tiêu tốn trung bình sau 3 lần đo là $24{,}0\\text{ mL}$. Nồng độ mol của dung dịch $\\text{H}_2\\text{SO}_4$ là:",
+      "options": [
+        "$0{,}06\\text{ M}$",
+        "$0{,}12\\text{ M}$",
+        "$0{,}08\\text{ M}$",
+        "$0{,}24\\text{ M}$"
+      ],
+      "correctIndex": 0,
+      "explanation": "$\\\\text{H}_2\\text{SO}_4$ phân li $2\\text{ H}^+$, nên $2 \\cdot C_{\\text{A}} \\cdot V_{\\text{A}} = C_{\\text{B}} \\cdot V_{\\text{B}} \\Rightarrow C_{\\text{A}} = \\frac{0{,}10 \\times 24{,}0}{2 \\times 20{,}0} = 0{,}06\\text{ M}$."
+    },
+    {
+      "id": "khtn8-q3",
+      "question": "[M2] Cho pin điện Galvani $\\text{Zn} - \\text{Cu}$ với $E^\\circ_{\\text{Zn}^{2+}/\\text{Zn}} = -0{,}76\\text{ V}$ và $E^\\circ_{\\text{Cu}^{2+}/\\text{Cu}} = +0{,}34\\text{ V}$. Phát biểu nào sau đây **SAI**?",
+      "options": [
+        "Electron chạy qua dây dẫn ngoài từ cực Cu sang cực Zn.",
+        "Sức điện động chuẩn của pin là $E^\\circ_{\\text{pin}} = 1{,}10\\text{ V}$.",
+        "Thanh Zn đóng vai trò là Anode (–) và bị oxi hóa dần theo thời gian.",
+        "Nếu rút bỏ cầu muối khỏi hai bình dung dịch, dòng điện lập tức ngắt."
+      ],
+      "correctIndex": 0,
+      "explanation": "Electron luôn đi từ Anode (cực âm Zn, nơi giải phóng $2e$) qua dây dẫn ngoài sang Cathode (cực dương Cu, nơi nhận $2e$). Vì vậy A sai!"
+    },
+    {
+      "id": "khtn8-q4",
+      "question": "[M3] Chuẩn độ $25{,}0\\text{ mL}$ dung dịch acid yếu $\\text{CH}_3\\text{COOH}\\;0{,}10\\text{ M}$ bằng dung dịch $\\text{NaOH}\\;0{,}10\\text{ M}$. Tại thời điểm đã nhỏ đúng $25{,}0\\text{ mL}$ $\\text{NaOH}$ (điểm tương đương), giá trị pH của dung dịch thu được là:",
+      "options": [
+        "$\\text{pH} > 7$",
+        "$\\text{pH} = 7$",
+        "$\\text{pH} < 7$",
+        "$\\text{pH} = 1$"
+      ],
+      "correctIndex": 0,
+      "explanation": "Tại điểm tương đương chỉ còn muối $\\text{CH}_3\\text{COONa}$ trong nước. Gốc $\\text{CH}_3\\text{COO}^-$ bị thủy phân tạo $\\text{OH}^-$ ($\\text{CH}_3\\text{COO}^- + \\text{H}_2\\text{O} \\rightleftharpoons \\text{CH}_3\\text{COOH} + \\text{OH}^-$), làm dung dịch có môi trường kiềm nhẹ ($\\text{pH} > 7$)."
+    },
+    {
+      "id": "khtn8-q5",
+      "question": "[M3] Trong thí nghiệm điện phân dung dịch $\\text{CuSO}_4$ với điện cực trơ (graphite), khi tăng thời gian điện phân (chưa hết $\\text{Cu}^{2+}$), pH của dung dịch trong bình thay đổi như thế nào?",
+      "options": [
+        "Giảm dần do sinh ra $\\text{H}^+$ ($\\text{H}_2\\text{SO}_4$) ở cực dương Anode.",
+        "Tăng dần do sinh ra $\\text{OH}^-$ ở cực âm Cathode.",
+        "Không đổi suốt quá trình điện phân.",
+        "Giảm rồi tăng vọt lên 14."
+      ],
+      "correctIndex": 0,
+      "explanation": "Ở Cathode: $\\text{Cu}^{2+} + 2e \\to \\text{Cu}$. Ở Anode: $2\\text{H}_2\\text{O} \\to \\text{O}_2 + 4\\text{H}^+ + 4e$. Do liên tục sinh thêm $\\text{H}^+$ nên nồng độ $\\text{H}^+$ tăng và pH dung dịch giảm dần."
+    }
+  ]
+}

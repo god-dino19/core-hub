@@ -1,0 +1,93 @@
+{
+  "id": "khtn-tsa-09-phan-tich-pho-ir-ms-va-tach-chiet",
+  "subject": "khtn_tsa",
+  "grade": "12",
+  "title": "TSA Phần 3: Phân tích Phổ IR – MS & Quy trình Tách chiết Hữu cơ",
+  "scope": "TSA_ONLY",
+  "estimatedMinutes": 15,
+  "visualModelId": "chem-glassware-lab",
+  "tags": ["TSA Khoa học", "Phổ IR", "Phổ MS", "Tách chiết"],
+  "essence3Min": "Chương trình GDPT 2018 đưa **Phổ hồng ngoại (IR)**, **Phổ khối lượng (MS)** và **Kỹ thuật tách biệt – tinh chế** vào trọng tâm, và **TSA Phần 3** khai thác mảng này rất mạnh dưới dạng bài tập đọc phổ & sơ đồ quy trình:\n\n1. **Phổ khối lượng (MS):** Peak có giá trị $m/z$ lớn nhất (ion phân tử $[M]^+$) chính là **phân tử khối $M$** của chất hữu cơ.\n2. **Phổ hồng ngoại (IR) — 3 vùng số sóng hay thi nhất:**\n   - **$3200 - 3600\\text{ cm}^{-1}$ (tù, rộng):** Nhóm $-\\text{OH}$ (alcohol, phenol) hoặc $2500 - 3300\\text{ cm}^{-1}$ rất rộng của carboxylic acid.\n   - **$1690 - 1750\\text{ cm}^{-1}$ (mạnh, nhọn):** Nhóm $\\text{C=O}$ (aldehyde, ketone, carboxylic acid, ester).\n3. **Tách biệt & Tinh chế:** Chưng cất (khác nhiệt độ sôi), Chiết (lỏng–lỏng không tan hoặc lỏng–rắn), Kết tinh (độ tan khác nhau theo nhiệt độ), Sắc kí cột (độ hấp phụ khác nhau).",
+  "coreFormulas": [
+    {
+      "label": "Xác định Phân tử khối từ Phổ MS",
+      "latex": "M = (m/z)_{\\text{max (ion phân tử)}}",
+      "note": "Kết hợp phần trăm khối lượng nguyên tố hoặc tỉ lệ $M$ để chốt ngay công thức phân tử."
+    },
+    {
+      "label": "Dấu hiệu nhận nhanh nhóm chức trên Phổ IR",
+      "latex": "\\nu(\\text{O-H}) \\approx 3300\\text{ cm}^{-1}, \\qquad \\nu(\\text{C=O}) \\approx 1715\\text{ cm}^{-1}",
+      "note": "Ester có $\\text{C=O}$ ($\\sim 1735\\text{ cm}^{-1}$) nhưng **không có** peak tù của $-\\text{OH}$ ở $3300\\text{ cm}^{-1}$!"
+    }
+  ],
+  "tsaStream": {
+    "focus": "Khám phá nguyên lý bộ chưng cất, phễu chiết và sắc kí cột trong Phòng Lab dụng cụ phía trên, kết hợp đọc nhanh số sóng phổ IR.",
+    "tips": [
+      "Thấy peak mạnh ở $\\sim 1735\\text{ cm}^{-1}$ và KHÔNG có dải rộng ở $3200–3500\\text{ cm}^{-1}$ → loại ngay Alcohol và Carboxylic Acid, khoanh vùng Ester/Ketone/Aldehyde!",
+      "Trong bộ chưng cất dùng ống sinh hàn thẳng, nước làm mát luôn **vào từ đầu thấp – ra ở đầu cao** để nước điền đầy ống và giải nhiệt tối ưu."
+    ],
+    "miniExample": "Hợp chất $X$ có peak ion phân tử trên phổ MS ở $m/z = 88$. Trên phổ IR có hấp thụ mạnh ở $1740\\text{ cm}^{-1}$ và không có hấp thụ vùng $3200–3600\\text{ cm}^{-1} \\Rightarrow X$ là ester no đơn chức $\\text{C}_4\\text{H}_8\\text{O}_2$ ($M = 88$)."
+  },
+  "practice": [
+    {
+      "id": "khtn9-q1",
+      "question": "[M1] Trên phổ khối lượng (MS) của hợp chất hữu cơ $X$, peak ion phân tử $[M]^+$ xuất hiện ở $m/z = 60$. Phổ IR của $X$ có tín hiệu rất rộng ở $2500 - 3300\\text{ cm}^{-1}$ và peak mạnh ở $1715\\text{ cm}^{-1}$. Chất $X$ là:",
+      "options": [
+        "$\\text{CH}_3\\text{COOH}$ (Acetic acid)",
+        "$\\text{HCOOCH}_3$ (Methyl formate)",
+        "$\\text{CH}_3\\text{CH}_2\\text{CH}_2\\text{OH}$ (Propan-1-ol)",
+        "$\\text{CH}_3\\text{COCH}_3$ (Acetone)"
+      ],
+      "correctIndex": 0,
+      "explanation": "Dải hấp thụ rất rộng $2500-3300\\text{ cm}^{-1}$ (O–H của acid) kết hợp peak $\\text{C=O}$ ở $1715\\text{ cm}^{-1}$ và $M = 60$ khớp hoàn toàn với $\\text{CH}_3\\text{COOH}$ ($M = 60$)."
+    },
+    {
+      "id": "khtn9-q2",
+      "question": "[M2] Để tách lấy tinh dầu sả từ hỗn hợp nước và tinh dầu không tan vào nhau sau quá trình chưng cất lôi cuốn hơi nước (tinh dầu nhẹ hơn nước), dụng cụ phù hợp nhất là:",
+      "options": [
+        "Phễu chiết (tách hai lớp chất lỏng không trộn lẫn)",
+        "Ống sinh hàn hồi lưu",
+        "Bình định mức",
+        "Burette chuẩn độ"
+      ],
+      "correctIndex": 0,
+      "explanation": "Hai chất lỏng không hòa tan vào nhau (nước và tinh dầu) tách thành 2 lớp phân biệt nên dùng **phễu chiết** để xả lớp nước nặng hơn ở dưới ra trước, giữ lại lớp tinh dầu ở trên."
+    },
+    {
+      "id": "khtn9-q3",
+      "question": "[M2] Trong phòng thí nghiệm lắp bộ dụng cụ chưng cất thường để tách ethanol (nhiệt độ sôi $78{,}3^\\circ\\text{C}$) khỏi nước ($100^\\circ\\text{C}$). Cách lắp nước làm mát vào ống sinh hàn nào sau đây đúng kỹ thuật?",
+      "options": [
+        "Nước vào ở đầu thấp (gần bình hứng) và ra ở đầu cao (gần nhánh bình cầu).",
+        "Nước vào ở đầu cao và ra ở đầu thấp.",
+        "Bịt kín đầu ra của ống sinh hàn để giữ nước.",
+        "Đặt bầu nhiệt kế ngập sâu xuống đáy chất lỏng trong bình cầu."
+      ],
+      "correctIndex": 0,
+      "explanation": "Nước vào từ dưới lên trên giúp ống sinh hàn luôn đầy nước và tạo dòng đối lưu nhiệt hiệu quả. Bầu nhiệt kế phải đặt ngang nhánh ống dẫn hơi để đo nhiệt độ hơi bay sang, không nhúng xuống đáy bình."
+    },
+    {
+      "id": "khtn9-q4",
+      "question": "[M3] Thực hiện phản ứng ester hóa giữa $\\text{CH}_3\\text{COOH}$ và $\\text{C}_2\\text{H}_5\\text{OH}$ (xúc tác $\\text{H}_2\\text{SO}_4$ đặc). Sau phản ứng, để tách lớp ester ethyl acetate ra khỏi hỗn hợp còn dư acid và alcohol, người ta thêm dung dịch $\\text{NaCl}$ bão hòa rồi chiết. Vai trò chính của dung dịch $\\text{NaCl}$ bão hòa là:",
+      "options": [
+        "Làm tăng khối lượng riêng và độ phân cực của lớp nước, giúp ester tách lớp rõ rệt và giảm độ tan của ester trong nước.",
+        "Trung hòa hoàn toàn $\\text{H}_2\\text{SO}_4$ đặc để tạo kết tủa.",
+        "Làm xúc tác tiếp tục đẩy phản ứng tạo thêm ester.",
+        "Hòa tan hoàn toàn ester vào lớp nước."
+      ],
+      "correctIndex": 0,
+      "explanation": "Hiệu ứng 'salt-out' (muối kết): thêm $\\text{NaCl}$ bão hòa làm tăng tỉ trọng lớp nước và giảm độ tan của ester hữu cơ trong nước, giúp phân tách 2 lớp nhanh và thu được nhiều ester hơn."
+    },
+    {
+      "id": "khtn9-q5",
+      "question": "[M3] Khi đo phổ IR của sản phẩm sau phản ứng khử $\\text{CH}_3\\text{CHO}$ bằng $\\text{NaBH}_4$ (thu được $\\text{C}_2\\text{H}_5\\text{OH}$), dấu hiệu khẳng định phản ứng đã xảy ra hoàn toàn là:",
+      "options": [
+        "Biến mất hoàn toàn peak nhọn $\\text{C=O}$ quanh $1725\\text{ cm}^{-1}$ và xuất hiện dải tù rộng $-\\text{OH}$ quanh $3350\\text{ cm}^{-1}$.",
+        "Xuất hiện peak $\\text{C=O}$ mạnh hơn ở $1750\\text{ cm}^{-1}$.",
+        "Biến mất hoàn toàn mọi tín hiệu phổ ở vùng $2800 - 3000\\text{ cm}^{-1}$.",
+        "Xuất hiện peak $m/z = 44$ trên phổ MS."
+      ],
+      "correctIndex": 0,
+      "explanation": "Aldehyde ($\\text{CH}_3\\text{CHO}$) có nhóm $\\text{C=O}$ ($\\sim 1725\\text{ cm}^{-1}$) nhưng không có $-\\text{OH}$. Khi bị khử hoàn toàn thành alcohol ($\\text{C}_2\\text{H}_5\\text{OH}$), peak $\\text{C=O}$ biến mất và thay bằng dải tù rộng $-\\text{OH}$ quanh $3350\\text{ cm}^{-1}$."
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "id": "toan-tsa-01-suy-luan-logic-va-menh-de",
+  "subject": "toan",
+  "grade": "10",
+  "title": "Tư duy TSA: Suy luận Logic, Mệnh đề Điều kiện & Bài toán Xếp lịch",
+  "scope": "TSA_ONLY",
+  "estimatedMinutes": 15,
+  "tags": ["Toán TSA", "Logic", "Mệnh đề", "Xếp lịch"],
+  "essence3Min": "Trong phần **Tư duy Toán học TSA**, nhiều câu hỏi không yêu cầu tính tích phân hay giải phương trình dài mà kiểm tra trực tiếp khả năng **suy luận logic chặt chẽ**:\n\n- **Mệnh đề kéo theo $P \\Rightarrow Q$** chỉ sai khi $P$ đúng và $Q$ sai. Phép biến đổi tương đương quan trọng nhất là **mệnh đề phản đảo**: $(P \\Rightarrow Q) \\Leftrightarrow (\\overline{Q} \\Rightarrow \\overline{P})$.\n- **Phủ định mệnh đề có lượng từ:** $\\overline{\\forall x, P(x)} \\equiv \\exists x, \\overline{P(x)}$ và $\\overline{\\exists x, P(x)} \\equiv \\forall x, \\overline{P(x)}$.\n- **Bài toán xếp lịch & nói thật/nói dối:** Dùng **bảng chân trị** hoặc **phản chứng giả sử** (giả sử một người nói thật/giả rồi kiểm tra xem có mâu thuẫn điều kiện đề bài hay không).\n\n| Dạng câu logic TSA | Chiến thuật xử lý nhanh | Bẫy hay gặp |\n| --- | --- | --- |\n| Điều kiện cần / đủ | Nhớ: $P \\Rightarrow Q$ thì $P$ là đủ, $Q$ là cần | Đảo ngược chiều kéo theo khi thấy từ *\"chỉ khi\"* |\n| Nói thật / nói dối | Tìm cặp phát biểu mâu thuẫn nhau để khoanh vùng | Quên xét trường hợp cả hai cùng sai (nếu không đối lập hoàn toàn) |\n| Xếp thứ tự / lịch | Kẻ bảng ô, điền ràng buộc cố định trước | Bỏ sót điều kiện *\"kề nhau\"* hoặc *\"không ở đầu/cuối\"* |",
+  "coreFormulas": [
+    {
+      "label": "Mệnh đề phản đảo (Tương đương logic)",
+      "latex": "(P \\Rightarrow Q) \\Leftrightarrow (\\overline{Q} \\Rightarrow \\overline{P})",
+      "note": "Nếu câu văn là 'Nếu A thì B', suy luận chắc chắn đúng luôn là 'Nếu không B thì không A'. Không được suy ra 'Nếu không A thì không B'!"
+    },
+    {
+      "label": "Định luật De Morgan cho mệnh đề",
+      "latex": "\\overline{P \\land Q} \\equiv \\overline{P} \\lor \\overline{Q}, \\qquad \\overline{P \\lor Q} \\equiv \\overline{P} \\land \\overline{Q}",
+      "note": "Phủ định của 'VÀ' là 'HOẶC', phủ định của 'HOẶC' là 'VÀ'."
+    }
+  ],
+  "tsaStream": {
+    "focus": "Xử lý nhanh câu Đúng/Sai nhiều ý và câu Kéo thả xếp lịch trình trong 60 giây bằng bảng loại trừ và mệnh đề phản đảo.",
+    "tips": [
+      "Gặp cụm 'A chỉ khi B' phải dịch thành $A \\Rightarrow B$ (A là điều kiện đủ, B là điều kiện cần).",
+      "Khi gặp bài toán có đúng 1 người nói thật, hãy tìm 2 câu khẳng định mâu thuẫn trực tiếp (một đúng, một sai) — tất cả các câu còn lại chắc chắn đều sai!"
+    ],
+    "miniExample": "Phát biểu: 'Nếu trời mưa ($P$) thì đường ướt ($Q$)'. Kết luận tương đương chắc chắn đúng là: 'Nếu đường không ướt ($\\overline{Q}$) thì trời không mưa ($\\overline{P}$)'."
+  },
+  "practice": [
+    {
+      "id": "tsa-m01-q1",
+      "question": "[M1] Cho mệnh đề: *\"Nếu An học bài đầy đủ thì An qua môn Giải tích.\"* Mệnh đề nào sau đây tương đương logic với mệnh đề đã cho?",
+      "options": [
+        "Nếu An không qua môn Giải tích thì An chưa học bài đầy đủ.",
+        "Nếu An không học bài đầy đủ thì An trượt môn Giải tích.",
+        "Nếu An qua môn Giải tích thì An đã học bài đầy đủ.",
+        "An học bài đầy đủ hoặc An qua môn Giải tích."
+      ],
+      "correctIndex": 0,
+      "explanation": "Áp dụng mệnh đề phản đảo $(P \\Rightarrow Q) \\Leftrightarrow (\\overline{Q} \\Rightarrow \\overline{P})$: 'Nếu không qua môn ($\\overline{Q}$) thì chưa học bài đầy đủ ($\\overline{P}$)'. Phương án B là mệnh đề nghịch, C là mệnh đề đảo — đều không tương đương!"
+    },
+    {
+      "id": "tsa-m01-q2",
+      "question": "[M2] Phủ định của mệnh đề $\\forall x \\in \\mathbb{R},\\; x^2 + 2x + 5 > 0$ là:",
+      "options": [
+        "$\\exists x \\in \\mathbb{R},\\; x^2 + 2x + 5 \\le 0$",
+        "$\\exists x \\in \\mathbb{R},\\; x^2 + 2x + 5 < 0$",
+        "$\\forall x \\in \\mathbb{R},\\; x^2 + 2x + 5 \\le 0$",
+        "$\\forall x \\in \\mathbb{R},\\; x^2 + 2x + 5 < 0$"
+      ],
+      "correctIndex": 0,
+      "explanation": "Phủ định của $\\forall$ là $\\exists$, và phủ định của $> 0$ là $\\le 0$ (chú ý lấy cả dấu bằng!)."
+    },
+    {
+      "id": "tsa-m01-q3",
+      "question": "[M2] Có 3 hộp kín: Đỏ, Xanh, Vàng, trong đó chỉ có đúng 1 hộp chứa quà. Trên mỗi hộp dán 1 câu:\n- Hộp Đỏ: *\"Quà không nằm trong hộp này.\"*\n- Hộp Xanh: *\"Quà nằm trong hộp Đỏ.\"*\n- Hộp Vàng: *\"Quà không nằm trong hộp Vàng.\"*\nBiết có **đúng 1** câu nói thật và 2 câu nói dối. Quà nằm ở hộp nào?",
+      "options": [
+        "Hộp Đỏ",
+        "Hộp Xanh",
+        "Hộp Vàng",
+        "Không xác định được"
+      ],
+      "correctIndex": 2,
+      "explanation": "Thử từng hộp: Nếu quà ở hộp Vàng → Đỏ đúng, Xanh sai, Vàng sai (đúng 1 câu thật: thỏa mãn!). Nếu quà ở Đỏ → Đỏ sai, Xanh đúng, Vàng đúng (2 câu thật: loại). Nếu quà ở Xanh → Đỏ đúng, Xanh sai, Vàng đúng (2 câu thật: loại). Vậy quà ở hộp Vàng."
+    },
+    {
+      "id": "tsa-m01-q4",
+      "question": "[M3] Bốn bạn A, B, C, D ngồi thành một hàng ngang 4 ghế (đánh số 1, 2, 3, 4 từ trái sang phải). Biết:\n1) A ngồi cạnh B.\n2) C không ngồi ở ghế cuối cùng (ghế 4).\n3) D ngồi ngay bên phải B.\nVị trí từ ghế 1 đến ghế 4 chắc chắn là:",
+      "options": [
+        "A, B, D, C",
+        "C, A, B, D",
+        "B, D, A, C",
+        "A, C, B, D"
+      ],
+      "correctIndex": 1,
+      "explanation": "Từ (3) ta có khối liền kề `[B, D]`. Từ (1) A ngồi cạnh B nên A phải đứng ngay bên trái B → khối liền `[A, B, D]`. Ghế còn lại dành cho C: hoặc `[C, A, B, D]` hoặc `[A, B, D, C]`. Kết hợp (2) C không ngồi ở ghế 4 nên loại `[A, B, D, C]`, suy ra thứ tự duy nhất là `C, A, B, D`."
+    },
+    {
+      "id": "tsa-m01-q5",
+      "question": "[M3] Trong một giải đấu có 4 đội bóng thi đấu vòng tròn 1 lượt (mỗi cặp gặp nhau đúng 1 lần; thắng 3 điểm, hòa 1 điểm, thua 0 điểm). Kết thúc giải, tổng điểm của cả 4 đội là 16 điểm. Có tất cả bao nhiêu trận hòa trong giải?",
+      "options": [
+        "2 trận hòa",
+        "1 trận hòa",
+        "3 trận hòa",
+        "4 trận hòa"
+      ],
+      "correctIndex": 0,
+      "explanation": "Tổng số trận đấu là $\\binom{4}{2} = 6$ trận. Mỗi trận có kết quả thắng–thua đóng góp $3 + 0 = 3$ điểm; mỗi trận hòa đóng góp $1 + 1 = 2$ điểm. Gọi số trận thắng–thua là $x$ và số trận hòa là $y$: $x + y = 6$ và $3x + 2y = 16 \\Rightarrow x = 4, y = 2$ trận hòa."
+    }
+  ]
+}

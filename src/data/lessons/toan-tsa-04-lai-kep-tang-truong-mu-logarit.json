@@ -1,0 +1,92 @@
+{
+  "id": "toan-tsa-04-lai-kep-tang-truong-mu-logarit",
+  "subject": "toan",
+  "grade": "11",
+  "title": "Tư duy TSA: Lãi kép, Trả góp Ngân hàng & Mô hình Tăng trưởng Mũ",
+  "scope": "TSA_ONLY",
+  "estimatedMinutes": 15,
+  "tags": ["Toán TSA", "Lãi kép", "Mũ-Logarit", "Tài chính"],
+  "essence3Min": "Bài toán **Lãi kép, Trả góp, Khấu hao tài sản, Tăng trưởng dân số/vi khuẩn** xuất hiện với tần suất cực cao trong **Tư duy Toán học TSA** vì gắn trực tiếp với đời sống tài chính & khoa học.\n\nĐiểm cốt lõi cần phân biệt rạch ròi:\n1. **Gửi 1 lần (Lãi kép cơ bản):** Sau $n$ kì hạn, $T_n = A(1 + r)^n$.\n2. **Gửi đều đặn hằng kì (Tiết kiệm định kì):** Đầu mỗi kì gửi $A$, lãi suất $r$/kì: $T_n = \\frac{A(1+r)}{r}\\left[(1+r)^n - 1\\right]$.\n3. **Vay trả góp (Niên kim cố định):** Vay $A$, mỗi kì trả $X$: $X = \\frac{A \\cdot r(1+r)^n}{(1+r)^n - 1}$.\n4. **Tăng trưởng / Phân rã liên tục:** $N(t) = N_0 \\cdot e^{kt}$ hoặc $N_0 \\cdot 2^{-t/T}$.\n\n| Tình huống thực tế | Lỗi sai hay mất điểm oan |\n| --- | --- |\n| Lãi suất $6\\%/\\text{năm}$ ghép lãi **theo tháng** | Quên chia $r_{\\text{tháng}} = \\frac{6\\%}{12} = 0{,}5\\%$, và quên đổi $n$ sang **số tháng** |\n| \"Sau ít nhất bao nhiêu năm số tiền **vượt quá** $M$\" | Giải ra $n = 8{,}2$ rồi làm tròn xuống $8$ (đúng phải làm tròn lên $9$!) |\n| Gửi tiền **đầu tháng** vs **cuối tháng** | Gửi đầu tháng có thêm 1 lần nhân $(1+r)$ ở tử số |",
+  "coreFormulas": [
+    {
+      "label": "Lãi kép gửi một lần & Tìm thời gian bằng Logarit",
+      "latex": "T_n = A(1 + r)^n \\Longrightarrow n = \\log_{1+r}\\left(\\frac{T_n}{A}\\right)",
+      "note": "Nếu đề hỏi 'ít nhất bao nhiêu kì để đạt tối thiểu M', lấy phần nguyên trên $\\lceil n \\rceil$."
+    },
+    {
+      "label": "Công thức Vay trả góp (Trả cuối mỗi kì)",
+      "latex": "A(1+r)^n - X\\cdot\\frac{(1+r)^n - 1}{r} = 0 \\Longrightarrow X = \\frac{A \\cdot r(1+r)^n}{(1+r)^n - 1}",
+      "note": "Có thể nhớ nhanh quy tắc: Dư nợ mới = (Dư nợ cũ)(1+r) − X."
+    }
+  ],
+  "tsaStream": {
+    "focus": "Đọc chính xác đơn vị kì hạn (tháng/quý/năm), phân biệt gửi 1 lần vs gửi định kì vs trả góp, bấm máy Casio nhanh trong 30 giây.",
+    "tips": [
+      "Luôn quy đổi **lãi suất $r$** và **số kì $n$** về cùng một đơn vị thời gian (thường là tháng hoặc quý) trước khi thay vào công thức.",
+      "Với câu trả góp, dùng công thức nghiệm $X = \\frac{A \\cdot r(1+r)^n}{(1+r)^n - 1}$ bấm thẳng trên Casio để tránh sai sót."
+    ],
+    "miniExample": "Gửi $100$ triệu lãi suất $0{,}5\\%/\\text{tháng}$. Sau 1 năm (12 tháng) thu được $100(1{,}005)^{12} \\approx 106{,}17$ triệu đồng."
+  },
+  "practice": [
+    {
+      "id": "tsa-m04-q1",
+      "question": "[M1] Một người gửi $50$ triệu đồng vào ngân hàng theo thể thức lãi kép kì hạn $1$ năm với lãi suất $6\\%/\\text{năm}$. Hỏi sau ít nhất bao nhiêu năm người đó nhận được số tiền (cả gốc lẫn lãi) **vượt quá** $80$ triệu đồng?",
+      "options": [
+        "9 năm",
+        "8 năm",
+        "7 năm",
+        "10 năm"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ta có $50(1{,}06)^n > 80 \\Leftrightarrow (1{,}06)^n > 1{,}6 \\Leftrightarrow n > \\log_{1{,}06}(1{,}6) \\approx 8{,}066$. Do số năm nguyên và cần vượt quá $80$ triệu nên phải chọn ít nhất $n = 9$ năm."
+    },
+    {
+      "id": "tsa-m04-q2",
+      "question": "[M2] Một chiếc máy CNC có giá mua mới là $500$ triệu đồng. Sau mỗi năm sử dụng, giá trị của máy giảm đi $12\\%$ so với giá trị năm trước đó. Sau $5$ năm sử dụng, giá trị còn lại của máy gần nhất với giá trị nào?",
+      "options": [
+        "$263{,}87$ triệu đồng",
+        "$200{,}00$ triệu đồng",
+        "$299{,}85$ triệu đồng",
+        "$232{,}15$ triệu đồng"
+      ],
+      "correctIndex": 0,
+      "explanation": "Khấu hao mỗi năm $12\\%$ nên còn lại $88\\% = 0{,}88$. Sau $5$ năm: $T_5 = 500 \\cdot (0{,}88)^5 \\approx 263{,}87$ triệu đồng. Bẫy hay gặp: lấy $500 \\cdot (1 - 5\\cdot 0{,}12) = 200$ triệu (tính theo lãi đơn)."
+    },
+    {
+      "id": "tsa-m04-q3",
+      "question": "[M2] Số lượng vi khuẩn trong môi trường nuôi cấy tăng theo công thức $N(t) = N_0 \\cdot e^{kt}$. Biết lúc đầu có $1000$ con và sau $2$ giờ tăng lên $4000$ con. Sau $5$ giờ kể từ lúc đầu, số lượng vi khuẩn là:",
+      "options": [
+        "$32\\,000$ con",
+        "$16\\,000$ con",
+        "$64\\,000$ con",
+        "$10\\,000$ con"
+      ],
+      "correctIndex": 0,
+      "explanation": "Sau $2$ giờ, số vi khuẩn tăng gấp $4 = 2^2$ lần, tức cứ mỗi $1$ giờ lại tăng gấp $2$ lần! Do đó sau $5$ giờ: $N(5) = 1000 \\cdot 2^5 = 32\\,000$ con (không cần bấm $k = \\frac{\\ln 4}{2}$ dài dòng!)."
+    },
+    {
+      "id": "tsa-m04-q4",
+      "question": "[M3] Một sinh viên vay $60$ triệu đồng mua laptop trả góp trong $12$ tháng với lãi suất $1\\%/\\text{tháng}$. Mỗi tháng trả một số tiền cố định $X$ vào cuối tháng. Giá trị của $X$ gần nhất với số nào (triệu đồng)?",
+      "options": [
+        "$5{,}33$ triệu",
+        "$5{,}00$ triệu",
+        "$5{,}60$ triệu",
+        "$6{,}00$ triệu"
+      ],
+      "correctIndex": 0,
+      "explanation": "Áp dụng công thức trả góp: $X = \\frac{60 \\cdot 0{,}01 \\cdot (1{,}01)^{12}}{(1{,}01)^{12} - 1} \\approx \\frac{0{,}6 \\cdot 1{,}126825}{0{,}126825} \\approx 5{,}33$ triệu đồng/tháng."
+    },
+    {
+      "id": "tsa-m04-q5",
+      "question": "[M3] Dân số một thành phố năm 2025 là $2$ triệu người, tỉ lệ tăng dân số tự nhiên hằng năm là $1{,}5\\%$. Giả sử tỉ lệ này không đổi, vào năm nào dân số thành phố lần đầu tiên chạm mốc $2{,}5$ triệu người?",
+      "options": [
+        "Năm 2040",
+        "Năm 2039",
+        "Năm 2041",
+        "Năm 2038"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ta có $2(1{,}015)^n \\ge 2{,}5 \\Leftrightarrow (1{,}015)^n \\ge 1{,}25 \\Leftrightarrow n \\ge \\log_{1{,}015}(1{,}25) \\approx 14{,}99$. Vậy cần $n = 15$ năm sau năm 2025, tức năm $2025 + 15 = 2040$."
+    }
+  ]
+}
