@@ -124,6 +124,30 @@
       ],
       "correctIndex": 0,
       "explanation": "Bài học vận dụng xuyên suốt là xây dựng nền quốc phòng toàn dân vững mạnh, phát huy sức mạnh đại đoàn kết dân tộc kết hợp với sức mạnh thời đại. Chốt từ khóa: bài học vận dụng -> quốc phòng toàn dân + sức mạnh dân tộc và sức mạnh thời đại."
+    },
+    {
+      "id": "ls12-cd16-q8",
+      "question": "Cuộc chiến đấu bảo vệ biên giới Tây Nam (1975–1979) và biên giới phía Bắc (1979–1989) của quân dân Việt Nam mang tính chất gì?",
+      "options": [
+        "Chiến tranh xâm lược nhằm mở rộng lãnh thổ sang các nước láng giềng.",
+        "Cuộc chiến tranh chính nghĩa, tự vệ nhằm bảo vệ độc lập, chủ quyền, thống nhất và toàn vẹn lãnh thổ của Tổ quốc.",
+        "Cuộc xung đột nội bộ giữa các địa phương vùng biên giới.",
+        "Hoạt động quân sự theo sự ủy nhiệm của Liên Hợp Quốc."
+      ],
+      "correctIndex": 1,
+      "explanation": "Cả hai cuộc chiến đấu bảo vệ biên giới Tây Nam và phía Bắc đều là chiến tranh tự vệ chính nghĩa bảo vệ chủ quyền và toàn vẹn lãnh thổ Việt Nam."
+    },
+    {
+      "id": "ls12-cd16-q9",
+      "question": "Văn bản pháp lý quốc tế nào là cơ sở quan trọng hàng đầu để Việt Nam khẳng định chủ quyền, quyền chủ quyền và quyền tài phán đối với vùng biển và hai quần đảo Hoàng Sa, Trường Sa?",
+      "options": [
+        "Công ước Liên Hợp Quốc về Luật Biển năm 1982 (UNCLOS 1982) và Luật Biển Việt Nam năm 2012.",
+        "Hiệp ước Pa-tơ-nốt năm 1884.",
+        "Hiệp định Sơ bộ ngày 6/3/1946.",
+        "Hiến chương Liên minh châu Âu."
+      ],
+      "correctIndex": 0,
+      "explanation": "Việt Nam giải quyết tranh chấp Biển Đông bằng biện pháp hòa bình trên cơ sở luật pháp quốc tế, đặc biệt là Công ước Liên Hợp Quốc về Luật Biển (UNCLOS 1982) và Luật Biển Việt Nam (2012)."
     }
   ],
   "visualModelId": "hist-timeline-builder"

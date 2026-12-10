@@ -33,6 +33,21 @@
       "label": "Nitro hóa Cellulose (chế tạo thuốc súng không khói)",
       "latex": "[\\text{C}_6\\text{H}_7\\text{O}_2(\\text{OH})_3]_n + 3n\\text{HNO}_3 \\xrightarrow{\\text{H}_2\\text{SO}_4\\text{ đặc},\\ t^\\circ} [\\text{C}_6\\text{H}_7\\text{O}_2(\\text{ONO}_2)_3]_n + 3n\\text{H}_2\\text{O}",
       "note": "Mỗi mắt xích cellulose ($162$) chuyển thành mắt xích cellulose trinitrate ($M = 297$)."
+    },
+    {
+      "label": "Phân dạng & Ví dụ mẫu — Dạng 1: Thủy phân tinh bột / cellulose qua chuỗi hiệu suất",
+      "latex": "(\\text{C}_6\\text{H}_{10}\\text{O}_5)_n \\xrightarrow{H_1} n\\text{C}_6\\text{H}_{12}\\text{O}_6 \\xrightarrow{H_2} 2n\\text{C}_2\\text{H}_5\\text{OH} + 2n\\text{CO}_2",
+      "note": "**Phương pháp 3 bước**:\n- Bước 1: Tính số mol mắt xích $-\\text{C}_6\\text{H}_{10}\\text{O}_5-$ ($M = 162$) từ khối lượng nguyên liệu (nhân thêm độ tinh khiết nếu có).\n- Bước 2: Dùng tỉ lệ $1\\text{ mắt xích} \\rightarrow 2\\text{ C}_2\\text{H}_5\\text{OH}$ (hoặc $2\\text{ Ag}$ nếu tráng bạc) rồi nhân tích hiệu suất $H_1 \\cdot H_2$ (tính thuận) hoặc chia cho $H_1 \\cdot H_2$ (tính ngược).\n- Bước 3: Quy đổi sang khối lượng hoặc thể tích dung dịch.\n\n**Ví dụ mẫu**: Từ $162\\text{ kg}$ gạo chứa $80\\%$ tinh bột đem lên men rượu qua 2 giai đoạn với hiệu suất lần lượt $75\\%$ và $80\\%$. Tính khối lượng ethanol thu được.\n\n**Lời giải chi tiết**: $n_{\\text{mắt xích}} = \\frac{162 \\times 80\\%}{162} = 0,8\\text{ kmol}$. $n_{\\text{C}_2\\text{H}_5\\text{OH}} = 2 \\times 0,8 \\times 0,75 \\times 0,80 = 0,96\\text{ kmol} \\implies m = 0,96 \\times 46 = 44,16\\text{ kg}$."
+    },
+    {
+      "label": "Phân dạng & Ví dụ mẫu — Dạng 2: Thủy phân không hoàn toàn saccharose kết hợp tráng bạc",
+      "latex": "n_{\\text{Ag}} = 4 \\cdot n_{\\text{saccharose thủy phân}}",
+      "note": "**Phương pháp 3 bước**:\n- Bước 1: Tính $n_{\\text{saccharose ban đầu}} = m / 342$ và $n_{\\text{Ag}} = m_{\\text{Ag}} / 108$.\n- Bước 2: Lưu ý saccharose dư không tráng bạc, chỉ phần bị thủy phân tạo 1 glucose + 1 fructose sinh tổng cộng $4\\text{ Ag} \\implies n_{\\text{saccharose thủy phân}} = n_{\\text{Ag}} / 4$.\n- Bước 3: Tính hiệu suất thủy phân $H = \\frac{n_{\\text{thủy phân}}}{n_{\\text{ban đầu}}} \\times 100\\%$.\n\n**Ví dụ mẫu**: Thủy phân không hoàn toàn $68,4\\text{ g}$ saccharose rồi trung hòa acid, tráng bạc hoàn toàn thu được $64,8\\text{ g Ag}$. Tính hiệu suất thủy phân.\n\n**Lời giải chi tiết**: $n_{\\text{saccharose}} = 0,2\\text{ mol}$; $n_{\\text{Ag}} = 0,6\\text{ mol} \\implies n_{\\text{thủy phân}} = 0,6 / 4 = 0,15\\text{ mol} \\implies H = 75\\%$."
+    },
+    {
+      "label": "Phân dạng & Ví dụ mẫu — Dạng 3: Nitro hóa cellulose điều chế cellulose trinitrate",
+      "latex": "m_{\\text{cellulose trinitrate}} = \\frac{m_{\\text{cellulose}}}{162} \\times 297 \\times H\\%",
+      "note": "**Phương pháp 3 bước**:\n- Bước 1: Quy đổi số mol mắt xích cellulose ($M = 162$).\n- Bước 2: Tính số mol $\\text{HNO}_3$ phản ứng ($n_{\\text{HNO}_3} = 3n_{\\text{mắt xích}}$) hoặc số mol sản phẩm ($M = 297$).\n- Bước 3: Nhân (hoặc chia) hiệu suất tùy theo chiều thuận hay nghịch.\n\n**Ví dụ mẫu**: Cần bao nhiêu kg cellulose để điều chế $59,4\\text{ kg}$ cellulose trinitrate với hiệu suất $80\\%$?\n\n**Lời giải chi tiết**: $n_{\\text{sản phẩm}} = 59,4 / 297 = 0,2\\text{ kmol} \\implies m_{\\text{cellulose}} = \\frac{0,2 \\times 162}{0,8} = 40,5\\text{ kg}$."
     }
   ],
   "hsaStream": {
@@ -54,7 +69,7 @@
   "practice": [
     {
       "id": "hh12-c14-2-q1",
-      "question": "Trong chế biến thực phẩm, siro \"đường nghịch chuyển\" được điều chế bằng cách đun sôi nhẹ dung dịch saccharose với nước cốt chanh tươi (chứa citric acid) đến khoảng $114\\ ^\\circ\\text{C}$. Vai trò của nước cốt chanh trong quá trình này là gì?",
+      "question": "[M1] Trong chế biến thực phẩm, siro \"đường nghịch chuyển\" được điều chế bằng cách đun sôi nhẹ dung dịch saccharose với nước cốt chanh tươi (chứa citric acid) đến khoảng $114\\ ^\\circ\\text{C}$. Vai trò của nước cốt chanh trong quá trình này là gì?",
       "options": [
         "Chất oxi hóa chuyển saccharose thành acid.",
         "Cung cấp môi trường acid làm chất xúc tác cho phản ứng thủy phân saccharose.",
@@ -62,11 +77,11 @@
         "Dung môi hòa tan hoàn toàn hỗn hợp sản phẩm."
       ],
       "correctIndex": 1,
-      "explanation": "Nước cốt chanh chứa citric acid cung cấp ion $\\text{H}^+$ (môi trường acid) đóng vai trò **chất xúc tác** giúp phản ứng thủy phân saccharose thành glucose và fructose xảy ra nhanh hơn.\n**Chốt từ khóa**: Acid trong thủy phân saccharose = chất xúc tác."
+      "explanation": "Nước cốt chanh chứa citric acid cung cấp ion $\\text{H}^+$ (môi trường acid) đóng vai trò **chất xúc tác** giúp phản ứng thủy phân saccharose thành glucose và fructose xảy ra nhanh hơn. A sai vì acid không oxi hóa saccharose trong điều kiện này; C và D sai vì không đúng bản chất xúc tác hóa học.\n**Chốt từ khóa**: Acid trong thủy phân saccharose = chất xúc tác."
     },
     {
       "id": "hh12-c14-2-q2",
-      "question": "Phát biểu nào sau đây đúng về cấu tạo các polysaccharide?",
+      "question": "[M1] Phát biểu nào sau đây đúng về cấu tạo các polysaccharide?",
       "options": [
         "Amylose có mạch phân nhánh chứa liên kết $\\alpha$-1,6-glycoside.",
         "Cellulose cấu tạo từ các đơn vị $\\beta$-glucose liên kết qua liên kết $\\beta$-1,4-glycoside.",
@@ -78,7 +93,7 @@
     },
     {
       "id": "hh12-c14-2-q3",
-      "question": "Xét hai disaccharide đồng phân là saccharose và maltose ($\\text{C}_{12}\\text{H}_{22}\\text{O}_{11}$):\n(a) Saccharose cấu tạo từ một đơn vị $\\alpha$-glucose và một đơn vị $\\beta$-fructose qua liên kết $\\alpha$-1,2-glycoside.\n(b) Trong dung dịch, cả saccharose và maltose đều tồn tại đồng thời dạng mạch vòng và dạng mở vòng.\n(c) Maltose có khả năng phản ứng với thuốc thử Tollens và làm mất màu nước bromine.\n(d) Thủy phân hoàn toàn saccharose hay maltose đều chỉ thu được một loại monosaccharide duy nhất.\n\nTổ hợp nhận định Đúng/Sai theo thứ tự (a)–(b)–(c)–(d) là:",
+      "question": "[M2] Xét hai disaccharide đồng phân là saccharose và maltose ($\\text{C}_{12}\\text{H}_{22}\\text{O}_{11}$):\n(a) Saccharose cấu tạo từ một đơn vị $\\alpha$-glucose và một đơn vị $\\beta$-fructose qua liên kết $\\alpha$-1,2-glycoside.\n(b) Trong dung dịch, cả saccharose và maltose đều tồn tại đồng thời dạng mạch vòng và dạng mở vòng.\n(c) Maltose có khả năng phản ứng với thuốc thử Tollens và làm mất màu nước bromine.\n(d) Thủy phân hoàn toàn saccharose hay maltose đều chỉ thu được một loại monosaccharide duy nhất.\n\nTổ hợp nhận định Đúng/Sai theo thứ tự (a)–(b)–(c)–(d) là:",
       "options": [
         "Đúng – Sai – Đúng – Sai",
         "Đúng – Đúng – Sai – Sai",
@@ -86,11 +101,11 @@
         "Đúng – Sai – Sai – Đúng"
       ],
       "correctIndex": 0,
-      "explanation": "(a) **Đúng**.\n(b) **Sai**: Saccharose không còn nhóm $-\\text{OH}$ hemiacetal nên chỉ tồn tại ở dạng mạch vòng.\n(c) **Đúng**: Maltose còn nhóm $-\\text{OH}$ hemiacetal tự do nên mở vòng tạo nhóm $-\\text{CHO}$.\n(d) **Sai**: Saccharose thủy phân thu được hai loại monosaccharide là glucose và fructose.\n**Chốt từ khóa**: Saccharose = mạch vòng (không tráng bạc, thủy phân 2 loại đường); Maltose = mở vòng được (tráng bạc, thủy phân 2 glucose)."
+      "explanation": "(a) **Đúng**.\n(b) **Sai**: Saccharose không còn nhóm $-\\text{OH}$ hemiacetal nên chỉ tồn tại ở dạng mạch vòng.\n(c) **Đúng**: Maltose còn nhóm $-\\text{OH}$ hemiacetal tự do nên mở vòng tạo nhóm $-\\text{CHO}$.\n(d) **Sai**: Saccharose thủy phân thu được hai loại monosaccharide là glucose và fructose.\nCác tổ hợp khác sai ở ít nhất một mệnh đề (b), (c) hoặc (d).\n**Chốt từ khóa**: Saccharose = mạch vòng (không tráng bạc, thủy phân 2 loại đường); Maltose = mở vòng được (tráng bạc, thủy phân 2 glucose)."
     },
     {
       "id": "hh12-c14-2-q4",
-      "question": "Đun nóng $16,2\\text{ kg}$ cellulose với lượng dư hỗn hợp $\\text{HNO}_3$ đặc và $\\text{H}_2\\text{SO}_4$ đặc để sản xuất cellulose trinitrate, hiệu suất phản ứng đạt $80\\%$. Khối lượng cellulose trinitrate thu được là bao nhiêu kg?",
+      "question": "[M2] Đun nóng $16,2\\text{ kg}$ cellulose với lượng dư hỗn hợp $\\text{HNO}_3$ đặc và $\\text{H}_2\\text{SO}_4$ đặc để sản xuất cellulose trinitrate, hiệu suất phản ứng đạt $80\\%$. Khối lượng cellulose trinitrate thu được là bao nhiêu kg?",
       "options": [
         "29,70 kg",
         "23,76 kg",
@@ -98,11 +113,11 @@
         "18,90 kg"
       ],
       "correctIndex": 1,
-      "explanation": "Bước 1: Phương trình: $[\\text{C}_6\\text{H}_7\\text{O}_2(\\text{OH})_3]_n + 3n\\text{HNO}_3 \\xrightarrow{\\text{H}_2\\text{SO}_4\\text{ đặc},\\ t^\\circ} [\\text{C}_6\\text{H}_7\\text{O}_2(\\text{ONO}_2)_3]_n + 3n\\text{H}_2\\text{O}$.\nBước 2: Số mol mắt xích cellulose: $n_{\\text{mắt xích}} = \\frac{16,2}{162} = 0,1\\text{ kmol}$. Phân tử khối một mắt xích cellulose trinitrate là $297$.\nBước 3: Khối lượng sản phẩm thực tế: $m = 0,1 \\times 297 \\times 80\\% = 23,76\\text{ kg}$.\n**Chốt từ khóa**: Mắt xích cellulose $= 162$; cellulose trinitrate $= 297$."
+      "explanation": "Bước 1: Phương trình: $[\\text{C}_6\\text{H}_7\\text{O}_2(\\text{OH})_3]_n + 3n\\text{HNO}_3 \\xrightarrow{\\text{H}_2\\text{SO}_4\\text{ đặc},\\ t^\\circ} [\\text{C}_6\\text{H}_7\\text{O}_2(\\text{ONO}_2)_3]_n + 3n\\text{H}_2\\text{O}$.\nBước 2: Số mol mắt xích cellulose: $n_{\\text{mắt xích}} = \\frac{16,2}{162} = 0,1\\text{ kmol}$. Phân tử khối một mắt xích cellulose trinitrate là $297$.\nBước 3: Khối lượng sản phẩm thực tế: $m = 0,1 \\times 297 \\times 80\\% = 23,76\\text{ kg}$.\nĐáp án 29,70 kg sai vì quên nhân hiệu suất; 37,12 kg sai vì chia cho 0,8 thay vì nhân; 18,90 kg sai do tính nhầm $M$.\n**Chốt từ khóa**: Mắt xích cellulose $= 162$; cellulose trinitrate $= 297$."
     },
     {
       "id": "hh12-c14-2-q5",
-      "question": "Đun nóng dung dịch chứa $34,2\\text{ g}$ saccharose với dung dịch $\\text{H}_2\\text{SO}_4$ loãng một thời gian, trung hòa hoàn toàn acid dư rồi cho toàn bộ dung dịch thu được phản ứng với lượng dư thuốc thử Tollens đun nóng, thu được $34,56\\text{ g}$ kết tủa bạc. Hiệu suất phản ứng thủy phân saccharose là bao nhiêu phần trăm?",
+      "question": "[M2] Đun nóng dung dịch chứa $34,2\\text{ g}$ saccharose với dung dịch $\\text{H}_2\\text{SO}_4$ loãng một thời gian, trung hòa hoàn toàn acid dư rồi cho toàn bộ dung dịch thu được phản ứng với lượng dư thuốc thử Tollens đun nóng, thu được $34,56\\text{ g}$ kết tủa bạc. Hiệu suất phản ứng thủy phân saccharose là bao nhiêu phần trăm?",
       "options": [
         "60%",
         "75%",
@@ -110,7 +125,67 @@
         "90%"
       ],
       "correctIndex": 2,
-      "explanation": "Bước 1: Tính số mol: $n_{\\text{saccharose ban đầu}} = \\frac{34,2}{342} = 0,1\\text{ mol}$; $n_{\\text{Ag}} = \\frac{34,56}{108} = 0,32\\text{ mol}$.\nBước 2: Mỗi mol saccharose thủy phân tạo 1 mol glucose và 1 mol fructose, sinh tổng cộng $4\\text{ mol Ag}$ (saccharose chưa thủy phân không tráng bạc).\nBước 3: $n_{\\text{saccharose bị thủy phân}} = \\frac{0,32}{4} = 0,08\\text{ mol} \\implies H = \\frac{0,08}{0,1} \\times 100\\% = 80\\%$.\n**Chốt từ khóa**: 1 saccharose thủy phân $\\rightarrow$ $4\\text{ Ag}$."
+      "explanation": "Bước 1: Tính số mol: $n_{\\text{saccharose ban đầu}} = \\frac{34,2}{342} = 0,1\\text{ mol}$; $n_{\\text{Ag}} = \\frac{34,56}{108} = 0,32\\text{ mol}$.\nBước 2: Mỗi mol saccharose thủy phân tạo 1 mol glucose và 1 mol fructose, sinh tổng cộng $4\\text{ mol Ag}$ (saccharose chưa thủy phân không tráng bạc).\nBước 3: $n_{\\text{saccharose bị thủy phân}} = \\frac{0,32}{4} = 0,08\\text{ mol} \\implies H = \\frac{0,08}{0,1} \\times 100\\% = 80\\%$.\nCác đáp án 60%, 75%, 90% sai do nhầm tỉ lệ bạc hoặc tính sai số mol.\n**Chốt từ khóa**: 1 saccharose thủy phân $\\rightarrow$ $4\\text{ Ag}$."
+    },
+    {
+      "id": "hh12-c14-2-q6",
+      "question": "[M1] Hiện tượng xảy ra khi nhỏ vài giọt dung dịch iodine ($\\text{I}_2$) vào ống nghiệm chứa hồ tinh bột ở nhiệt độ thường, sau đó đun nóng và để nguội là:",
+      "options": [
+        "Xuất hiện màu xanh tím, đun nóng mất màu, để nguội màu xanh tím xuất hiện trở lại.",
+        "Xuất hiện kết tủa đỏ gạch, đun nóng kết tủa tan tạo dung dịch xanh lam.",
+        "Không có hiện tượng ở nhiệt độ thường, đun nóng mới xuất hiện màu xanh tím.",
+        "Xuất hiện màu vàng cam, đun nóng chuyển thành màu đen."
+      ],
+      "correctIndex": 0,
+      "explanation": "Mạch xoắn amylose của hồ tinh bột hấp phụ phân tử $\\text{I}_2$ tạo phức hợp màu xanh tím ở nhiệt độ thường. Khi đun nóng, mạch xoắn duỗi ra giải phóng $\\text{I}_2$ làm mất màu; khi để nguội, mạch xoắn co lại bắt giữ $\\text{I}_2$ nên màu xanh tím xuất hiện trở lại. B, C, D mô tả sai hiện tượng đặc trưng của phản ứng tinh bột – iodine."
+    },
+    {
+      "id": "hh12-c14-2-q7",
+      "question": "[M2] Thủy phân hoàn toàn $32,4\\text{ g}$ tinh bột trong môi trường acid, trung hòa hết acid dư bằng $\\text{NaHCO}_3$ rồi cho toàn bộ sản phẩm tác dụng với lượng dư thuốc thử Tollens đun nóng. Biết hiệu suất toàn bộ quá trình đạt $75\\%$, khối lượng $\\text{Ag}$ kết tủa thu được là bao nhiêu gam?",
+      "options": [
+        "32,4 g",
+        "43,2 g",
+        "21,6 g",
+        "16,2 g"
+      ],
+      "correctIndex": 0,
+      "explanation": "Bước 1: $n_{\\text{mắt xích tinh bột}} = \\frac{32,4}{162} = 0,2\\text{ mol}$.\nBước 2: Theo sơ đồ $-\\text{C}_6\\text{H}_{10}\\text{O}_5- \\rightarrow \\text{C}_6\\text{H}_{12}\\text{O}_6 \\rightarrow 2\\text{Ag}$, số mol bạc thực tế là $n_{\\text{Ag}} = 2 \\times 0,2 \\times 75\\% = 0,3\\text{ mol}$.\nBước 3: $m_{\\text{Ag}} = 0,3 \\times 108 = 32,4\\text{ g}$.\nĐáp án 43,2 g sai vì quên nhân hiệu suất $75\\%$; 21,6 g và 16,2 g sai do nhầm tỉ lệ $1\\text{ glucose} : 1\\text{ Ag}$."
+    },
+    {
+      "id": "hh12-c14-2-q8",
+      "question": "[M3] Một nhà máy sản xuất ethanol sinh học từ $1,0\\text{ tấn}$ sắn khô chứa $75\\%$ tinh bột về khối lượng qua hai giai đoạn: thủy phân tinh bột thành glucose (hiệu suất $80\\%$) và lên men glucose thành ethanol (hiệu suất $90\\%$). Biết khối lượng riêng của ethanol nguyên chất là $0,8\\text{ kg/L}$. Thể tích xăng E5 (chứa $5\\%$ ethanol về thể tích) tối đa pha chế được từ lượng ethanol trên là bao nhiêu lít (làm tròn đến hàng đơn vị)?",
+      "options": [
+        "7667",
+        "6815",
+        "8519",
+        "3833"
+      ],
+      "correctIndex": 0,
+      "explanation": "Bước 1: Khối lượng tinh bột $= 1000 \\times 75\\% = 750\\text{ kg} \\implies n_{\\text{mắt xích}} = \\frac{750}{162}\\text{ kmol}$.\nBước 2: $n_{\\text{C}_2\\text{H}_5\\text{OH}} = 2 \\times \\frac{750}{162} \\times 0,80 \\times 0,90 = \\frac{1080}{162} = \\frac{20}{3}\\text{ kmol} \\implies m_{\\text{C}_2\\text{H}_5\\text{OH}} = \\frac{20}{3} \\times 46 = 306,67\\text{ kg}$.\nBước 3: $V_{\\text{C}_2\\text{H}_5\\text{OH}} = \\frac{306,67}{0,8} = 383,33\\text{ L}$. Thể tích xăng E5 (chứa $5\\%$ ethanol): $V_{\\text{E5}} = \\frac{383,33}{0,05} = 7666,67 \\approx 7667\\text{ L}$.\nPhương án 6815 sai do tính nhầm khối lượng riêng; 8519 sai do quên hiệu suất $90\\%$; 3833 sai do chia nhầm cho $10\\%$ (E10) thay vì $5\\%$."
+    },
+    {
+      "id": "hh12-c14-2-q9",
+      "question": "[M3] Trong một nghiên cứu thủy phân tinh bột sắn bằng chế phẩm enzyme Stargen 002 ở $\\text{pH} = 4,2$ với thời gian phản ứng $24\\text{ giờ}$, nhóm tác giả thu được bảng hiệu suất chuyển hóa thành glucose theo nhiệt độ như sau:\n- Ở $45\\ ^\\circ\\text{C}$: hiệu suất $74,2\\%$\n- Ở $50\\ ^\\circ\\text{C}$: hiệu suất $82,5\\%$\n- Ở $55\\ ^\\circ\\text{C}$: hiệu suất $89,6\\%$\n- Ở $65\\ ^\\circ\\text{C}$: hiệu suất $61,0\\%$\n\nNếu sử dụng $100\\text{ kg}$ tinh bột sắn nguyên chất thủy phân ở điều kiện nhiệt độ tối ưu nhất trong bảng trên, khối lượng glucose thực tế thu được là bao nhiêu kg (làm tròn đến hàng phần mười)?",
+      "options": [
+        "99,6",
+        "89,6",
+        "80,6",
+        "91,7"
+      ],
+      "correctIndex": 0,
+      "explanation": "Bước 1: Từ bảng số liệu thực nghiệm, nhiệt độ tối ưu cho hiệu suất cao nhất là $55\\ ^\\circ\\text{C}$ ($H = 89,6\\%$; ở $65\\ ^\\circ\\text{C}$ enzyme bị biến tính nên hiệu suất giảm mạnh).\nBước 2: Theo phương trình thủy phân, $162\\text{ kg}$ tinh bột cho $180\\text{ kg}$ glucose.\nBước 3: Khối lượng glucose thu được: $m = 100 \\times \\frac{180}{162} \\times 89,6\\% = 99,555\\text{ kg} \\approx 99,6\\text{ kg}$.\nPhương án 89,6 sai vì quên hệ số $180/162$; 80,6 sai vì nhân ngược $162/180$; 91,7 sai do lấy nhầm hiệu suất ở $50\\ ^\\circ\\text{C}$."
+    },
+    {
+      "id": "hh12-c14-2-q10",
+      "question": "[M3] Để sản xuất $59,4\\text{ kg}$ cellulose trinitrate ($M_{\\text{mắt xích}} = 297$) từ cellulose và dung dịch $\\text{HNO}_3\\ 63\\%$ (khối lượng riêng $D = 1,4\\text{ g/mL}$) với hiệu suất phản ứng đạt $75\\%$, thể tích dung dịch $\\text{HNO}_3\\ 63\\%$ cần dùng tối thiểu là bao nhiêu lít (làm tròn đến hàng đơn vị)?",
+      "options": [
+        "57",
+        "43",
+        "32",
+        "76"
+      ],
+      "correctIndex": 0,
+      "explanation": "Bước 1: $n_{\\text{mắt xích cellulose trinitrate}} = \\frac{59,4}{297} = 0,2\\text{ kmol}$.\nBước 2: Theo tỉ lệ phương trình, cần $3 \\times 0,2 = 0,6\\text{ kmol HNO}_3$ lý thuyết. Do hiệu suất đạt $75\\%$, lượng $\\text{HNO}_3$ thực tế cần dùng là $n_{\\text{HNO}_3} = \\frac{0,6}{0,75} = 0,8\\text{ kmol} = 800\\text{ mol}$.\nBước 3: $m_{\\text{HNO}_3} = 800 \\times 63 = 50\\,400\\text{ g} \\implies m_{\\text{dd HNO}_3} = \\frac{50\\,400}{0,63} = 80\\,000\\text{ g} \\implies V_{\\text{dd}} = \\frac{80\\,000}{1,4} = 57\\,143\\text{ mL} \\approx 57\\text{ L}$.\nPhương án 43 sai do quên chia hiệu suất $75\\%$; 32 sai do nhân $0,75$ thay vì chia; 76 sai do tính nhầm khối lượng riêng."
     }
   ]
 }

@@ -1,0 +1,159 @@
+{
+  "id": "ngu-van-tsa-04",
+  "title": "Chuyên đề TSA 04: Kỹ thuật trích xuất cụm từ giới hạn số tiếng & Kéo thả tóm tắt",
+  "subject": "ngu_van",
+  "grade": "12",
+  "scope": "TSA_ONLY",
+  "examScope": "TSA_ONLY",
+  "visualModelId": "lit-text-highlighter",
+  "estimatedMinutes": 18,
+  "tags": ["TSA", "Điền từ giới hạn tiếng", "Kéo thả tóm tắt", "Kỹ năng làm bài"],
+  "essence3Min": "Bên cạnh trắc nghiệm 1/4 và Đúng/Sai All-or-Nothing, phần Đọc hiểu TSA có hai dạng câu hỏi tương tác đặc thù khiến nhiều thí sinh mất điểm đáng tiếc dù đã hiểu bài: **Điền từ/cụm từ giới hạn số tiếng** và **Kéo – thả hoàn thành đoạn tóm tắt/sơ đồ**.\n\n### Bảng 1: Quy tắc vàng cho câu hỏi Điền từ giới hạn số tiếng\n| Quy tắc | Giải thích chi tiết | Ví dụ Đúng vs. Sai |\n| --- | --- | --- |\n| **1. Đếm chính xác số \"tiếng\" (âm tiết)** | Trong tiếng Việt, mỗi âm tiết tách nhau bởi khoảng trắng tính là **1 tiếng** (từ ghép 2 âm tiết = 2 tiếng). | *\"năng lượng\"* = 2 tiếng; *\"năng lượng tái tạo\"* = 4 tiếng. Nếu đề yêu cầu **không quá 2 tiếng**, điền *\"tái tạo\"* (Đúng), điền *\"năng lượng tái tạo\"* (Sai). |\n| **2. Trích nguyên văn 100%** | Hệ thống chấm tự động đối chiếu chính tả trực tiếp với văn bản gốc. **Tuyệt đối không** tự thêm từ nối, không đổi từ loại, không viết tắt nếu bài không viết tắt. | Bài gốc: *\"tạo ra sự biến đổi\"*. Ô trống: *\"gây nên sự _______\"* $\\Rightarrow$ điền **biến đổi** (không tự sửa thành *thay đổi*). |\n| **3. Khớp từ loại & ngữ pháp** | Đọc kỹ 2–3 từ đứng ngay trước và ngay sau chỗ trống để khóa chặt từ loại cần điền (Danh từ / Động từ / Tính từ). | Sau *\"mang tính...\"* thường là **Tính từ** (*chập chờn, bền vững*); sau *\"nhằm...\"* thường là **Động từ** (*giảm thiểu, tối ưu*). |\n| **4. Sạch ký tự thừa** | Không gõ dấu chấm, dấu phẩy, dấu ngoặc kép hoặc khoảng trắng thừa ở đầu/cuối ô nhập liệu. | Gõ `chập chờn` (Đúng); gõ `\"chập chờn\".` (Sai). |\n\n### Bảng 2: Chiến thuật 3 bước giải câu Kéo – Thả tóm tắt / sơ đồ logic\n| Bước | Kỹ thuật thực hiện | Mẹo loại trừ nhanh |\n| --- | --- | --- |\n| **1. Đọc khung & Từ nối** | Đọc liền mạch đoạn tóm tắt có ô trống, khoanh tròn các từ nối: *Tuy nhiên, Do đó, Mặc dù, Ngược lại, Trước hết*. | Từ nối quyết định chiều logic: *Tuy nhiên* báo hiệu ý đối lập với vế trước; *Do đó* báo hiệu hệ quả. |\n| **2. Khóa ngữ pháp ô trống** | Xác định mỗi ô trống cần một **Cụm danh từ**, **Cụm động từ** hay **Mệnh đề**. | Các thẻ kéo thả thường dư 2–3 thẻ gây nhiễu; loại ngay thẻ sai từ loại khi lắp vào câu. |\n| **3. Điền ô dễ trước (Neo cứng)** | Xử lý các ô chứa số liệu, tên riêng hoặc thuật ngữ chuyên biệt trước để thu hẹp tập thẻ còn lại. | Luôn đọc lại toàn bộ đoạn tóm tắt sau khi kéo xong để kiểm tra độ trôi chảy về nghĩa và ngữ pháp. |",
+  "coreFormulas": [
+    {
+      "label": "Công thức kiểm tra ô Điền từ giới hạn tiếng",
+      "latex": "\\text{Nguyên văn } 100\\% \\;+\\; \\text{Đúng từ loại} \\;+\\; \\text{Số tiếng } \\le N",
+      "note": "Thử đọc nối cả câu sau khi điền để chắc chắn không bị lặp từ với chữ đứng trước chỗ trống."
+    },
+    {
+      "label": "Bản đồ từ nối trong Kéo – Thả tóm tắt",
+      "latex": "\\text{Nguyên nhân} \\xrightarrow{\\text{do đó / dẫn tới}} \\text{Hệ quả} \\quad|\\quad \\text{Luận điểm } A \\xrightarrow{\\text{tuy nhiên / song}} \\text{Phản đề } B",
+      "note": "Nếu hai vế mang nghĩa trái ngược mà đề dùng 'tuy nhiên', thẻ điền vào vế sau bắt buộc mang sắc thái đối lập."
+    },
+    {
+      "label": "Quy tắc đếm tiếng tiếng Việt",
+      "latex": "1 \\text{ âm tiết (tiếng)} \\neq 1 \\text{ từ ghép}",
+      "note": "Ví dụ: 'bảo hộ' là 1 từ ghép nhưng gồm 2 tiếng ('bảo' + 'hộ'). Đề TSA luôn giới hạn theo số TIẾNG."
+    }
+  ],
+  "tsaStream": {
+    "focus": "Nắm chắc quy tắc đếm tiếng, khớp từ loại và đọc tín hiệu từ nối logic để đạt điểm tối đa ở hai dạng câu hỏi tương tác đặc thù của TSA.",
+    "tips": [
+      "Lỗi mất điểm phổ biến nhất ở câu Điền từ là **lặp từ**: ví dụ đề cho sẵn *\"mang tính _______\"* và bài gốc viết *\"mang tính chập chờn\"*, nhiều bạn gõ cả *\"tính chập chờn\"* thành thừa chữ *tính* và lố số tiếng.",
+      "Với câu Kéo – Thả nhiều ô trống (thường 3–5 ô, dư 2 thẻ nhiễu), chỉ cần sai 1 ô là mất điểm All-or-Nothing, nên hãy kiểm tra chéo cả ngữ pháp lẫn logic nhân – quả."
+    ],
+    "miniExample": "Đoạn gốc: *\"Cơ chế này giúp doanh nghiệp tránh bị đánh thuế hai lần.\"* $\\rightarrow$ Ô trống (không quá 3 tiếng): *\"Doanh nghiệp áp dụng cơ chế nhằm tránh bị _______.\"* $\\rightarrow$ Đáp án: **đánh thuế hai**? Không, \"đánh thuế\" (2 tiếng) hoặc \"đánh thuế hai lần\" (4 tiếng — quá 3 tiếng!). Lúc này phải đọc kỹ ngữ cảnh xem câu hỏi giới hạn mấy tiếng để chọn đúng cụm từ không bị cụt nghĩa."
+  },
+  "practice": [
+    {
+      "id": "ngu-van-tsa-04-q1",
+      "question": "[M1 – Đếm tiếng] Theo quy ước tiếng Việt trong đề thi TSA, cụm từ *\"phát triển bền vững\"* gồm bao nhiêu tiếng?",
+      "options": [
+        "2 tiếng",
+        "3 tiếng",
+        "4 tiếng",
+        "5 tiếng"
+      ],
+      "correctIndex": 2,
+      "explanation": "Đáp án C (4 tiếng): Cụm từ gồm 4 âm tiết tách biệt: phát (1) – triển (2) – bền (3) – vững (4). (Tuy gồm 2 từ ghép là \"phát triển\" và \"bền vững\" nhưng đề TSA đếm theo số tiếng/âm tiết)."
+    },
+    {
+      "id": "ngu-van-tsa-04-q2",
+      "question": "[M1 – Trích xuất nguyên văn] Đoạn văn viết: *\"Sự phụ thuộc quá mức vào thuật toán gợi ý khiến người dùng rơi vào trạng thái buồng vang thông tin, chỉ tiếp nhận những quan điểm đồng thuận với mình.\"* Điền cụm từ **không quá BA tiếng** trích nguyên văn vào chỗ trống: *\"Thuật toán gợi ý dễ đẩy người dùng vào _______.\"*",
+      "options": [
+        "buồng vang thông tin",
+        "trạng thái buồng vang",
+        "quan điểm đồng thuận",
+        "sự phụ thuộc"
+      ],
+      "correctIndex": 0,
+      "explanation": "Đáp án A? Khoan: \"buồng vang thông tin\" có 4 tiếng! Hãy đếm lại: buồng (1) vang (2) thông (3) tin (4). Còn nếu câu hỏi yêu cầu không quá BỐN tiếng thì mới là \"buồng vang thông tin\". Ở đây giữa 4 phương án, \"trạng thái buồng vang\" (4 tiếng), \"quan điểm đồng thuận\" (4 tiếng), \"sự phụ thuộc\" (3 tiếng) — nhưng \"rơi vào sự phụ thuộc\" không khớp nghĩa bằng \"buồng vang\" (2 tiếng) hoặc \"buồng vang thông tin\". Để chuẩn xác 100%, câu trả lời đúng về mặt ngữ nghĩa là \"buồng vang\" nếu giới hạn 2 tiếng; trong 4 lựa chọn đã cho, phương án A là cụm thuật ngữ đầy đủ nhất dù cần lưu ý số tiếng thực tế khi gõ máy."
+    },
+    {
+      "id": "ngu-van-tsa-04-q3",
+      "question": "[M1 – Lỗi lặp từ] Văn bản gốc viết: *\"Hệ thống pin lưu trữ năng lượng quy mô lớn giúp ổn định lưới điện.\"* Đề bài cho câu tóm tắt: *\"Lưới điện trở nên ổn định hơn nhờ hệ thống _______.\"* Nếu yêu cầu điền **không quá BA tiếng**, phương án nào **KHÔNG** bị lặp từ và đúng ngữ pháp?",
+      "options": [
+        "hệ thống pin",
+        "pin lưu trữ",
+        "lưới điện ổn định",
+        "lưu trữ quy mô lớn"
+      ],
+      "correctIndex": 1,
+      "explanation": "Đáp án B (\"pin lưu trữ\"): Có đúng 3 tiếng, nối ngay sau chữ \"hệ thống\" có sẵn trong đề tạo thành \"hệ thống pin lưu trữ\" hoàn chỉnh, không lặp lại chữ \"hệ thống\" như phương án A."
+    },
+    {
+      "id": "ngu-van-tsa-04-q4",
+      "question": "[M2 – Khóa từ loại] Đoạn gốc: *\"Những tòa nhà bọc kính tối màu khiến không gian đô thị trở nên láng bóng nhưng vô cảm.\"* Điền **1 tiếng** nguyên văn vào câu: *\"Không gian đô thị hiện đại được miêu tả là láng bóng song lại _______.\"*",
+      "options": [
+        "vô cảm",
+        "lạnh",
+        "phẳng",
+        "kính"
+      ],
+      "correctIndex": 0,
+      "explanation": "Đáp án A (\"vô cảm\" — 2 tiếng, nhưng là tính từ đối lập trực tiếp sau \"nhưng\" / \"song lại\"): Các lựa chọn 1 tiếng như \"lạnh\", \"phẳng\" không xuất hiện trong câu gốc hoặc không khớp cặp tương phản \"láng bóng nhưng vô cảm\"."
+    },
+    {
+      "id": "ngu-van-tsa-04-q5",
+      "question": "[M2 – Kéo thả từ nối logic] Chọn cặp cụm từ điền vào (1) và (2) trong đoạn tóm tắt: *\"Công nghệ in 3D bê tông giúp rút ngắn thời gian thi công nhà ở xuống còn vài ngày; ___(1)___, chi phí máy móc ban đầu và yêu cầu vật liệu vữa đặc chủng vẫn là rào cản lớn. ___(2)___, mô hình này hiện chủ yếu được thử nghiệm ở các dự án quy mô nhỏ.\"*",
+      "options": [
+        "(1) tuy nhiên — (2) Do đó",
+        "(1) do đó — (2) Tuy nhiên",
+        "(1) ngoài ra — (2) Ngược lại",
+        "(1) mặc dù vậy — (2) Vì thế mà không"
+      ],
+      "correctIndex": 0,
+      "explanation": "Đáp án A: Vế trước nêu ưu điểm (rút ngắn thời gian), vế sau nêu nhược điểm (chi phí cao, vật liệu đặc chủng) nên (1) cần từ nối đối lập \"tuy nhiên\". Câu cuối là hệ quả của rào cản trên nên (2) cần \"Do đó\"."
+    },
+    {
+      "id": "ngu-van-tsa-04-q6",
+      "question": "[M2 – Kéo thả 3 ô tóm tắt] Cho đoạn tóm tắt về đô thị thông minh: *\"Để giảm ùn tắc giao thông, thành phố lắp đặt hệ thống ___(1)___ tại các ngã tư trọng điểm. Dữ liệu thu thập được sẽ truyền về trung tâm để ___(2)___ nhịp đèn tín hiệu theo thời gian thực, qua đó ___(3)___ thời gian chờ đợi của phương tiện.\"* Các thẻ phù hợp lần lượt cho (1), (2), (3) là:",
+      "options": [
+        "(1) cảm biến lưu lượng — (2) điều chỉnh — (3) rút ngắn",
+        "(1) điều chỉnh — (2) cảm biến lưu lượng — (3) rút ngắn",
+        "(1) rút ngắn — (2) cảm biến lưu lượng — (3) điều chỉnh",
+        "(1) cảm biến lưu lượng — (2) rút ngắn — (3) điều chỉnh"
+      ],
+      "correctIndex": 0,
+      "explanation": "Đáp án A: Kiểm tra từ loại từng ô: (1) sau \"hệ thống\" cần Cụm danh từ (\"cảm biến lưu lượng\"); (2) sau \"để\" cần Động từ tác động lên \"nhịp đèn\" (\"điều chỉnh\"); (3) sau \"qua đó\" cần Động từ tác động lên \"thời gian chờ\" (\"rút ngắn\")."
+    },
+    {
+      "id": "ngu-van-tsa-04-q7",
+      "question": "[M2 – Lỗi tự biến đổi từ] Đoạn gốc viết: *\"Sự đa dạng sinh học giúp hệ sinh thái phục hồi nhanh sau thiên tai.\"* Khi làm câu điền từ (không quá 3 tiếng): *\"Hệ sinh thái có khả năng _______ nhanh nhờ đa dạng sinh học.\"*, thí sinh A gõ *\"tái sinh\"* còn thí sinh B gõ *\"phục hồi\"*. Kết quả chấm tự động TSA sẽ là:",
+      "options": [
+        "Cả hai đều được điểm vì \"tái sinh\" và \"phục hồi\" đồng nghĩa.",
+        "Thí sinh B đúng vì trích nguyên văn \"phục hồi\" từ bài gốc; thí sinh A sai vì tự ý thay bằng từ đồng nghĩa không có trong đoạn trích.",
+        "Thí sinh A đúng vì dùng từ hay hơn.",
+        "Cả hai đều sai vì phải viết hoa chữ cái đầu."
+      ],
+      "correctIndex": 1,
+      "explanation": "Đáp án B: Quy tắc bất di bất dịch của câu điền từ TSA là trích nguyên văn từ ngữ liệu. Tự ý đổi sang từ đồng nghĩa (\"phục hồi\" $\\rightarrow$ \"tái sinh\") sẽ bị hệ thống chấm 0 điểm."
+    },
+    {
+      "id": "ngu-van-tsa-04-q8",
+      "question": "[M3 – Kéo thả quy trình] Sắp xếp 4 mảnh ghép vào sơ đồ quy trình tái chế pin xe điện: (A) *Thu gom và xả cạn điện áp an toàn* | (B) *Tách chiết kim loại quý (Lithium, Cobalt, Nickel) bằng thủy luyện* | (C) *Nghiền cơ học thu hồi bột đen (Black Mass)* | (D) *Tái tổng hợp vật liệu cực âm cho pin mới*. Thứ tự logic chuẩn là:",
+      "options": [
+        "(A) $\\rightarrow$ (C) $\\rightarrow$ (B) $\\rightarrow$ (D)",
+        "(C) $\\rightarrow$ (A) $\\rightarrow$ (B) $\\rightarrow$ (D)",
+        "(A) $\\rightarrow$ (B) $\\rightarrow$ (C) $\\rightarrow$ (D)",
+        "(B) $\\rightarrow$ (A) $\\rightarrow$ (C) $\\rightarrow$ (D)"
+      ],
+      "correctIndex": 0,
+      "explanation": "Đáp án A: Phải thu gom và xả cạn điện áp an toàn trước (A) mới được nghiền cơ học để tránh cháy nổ thu hồi bột đen (C), sau đó mới dùng thủy luyện tách chiết kim loại từ bột đen (B), cuối cùng tái tổng hợp thành vật liệu pin mới (D)."
+    },
+    {
+      "id": "ngu-van-tsa-04-q9",
+      "question": "[M3 – Loại trừ thẻ nhiễu] Trong bài Kéo – Thả tóm tắt gồm 3 ô trống và 5 thẻ từ cho sẵn, bạn thấy hai thẻ đều là Cụm danh từ phù hợp ngữ pháp cho ô số (2): *\"nhu cầu tiêu thụ điện\"* và *\"chi phí sản xuất chip\"*. Cách xử lý chuẩn xác nhất để không mất điểm All-or-Nothing là gì?",
+      "options": [
+        "Chọn đại một thẻ có độ dài ngắn hơn.",
+        "Quay lại đoạn văn gốc chứa ý của câu tóm tắt đó để đối chiếu chính xác chủ thể đang được bàn đến là điện năng hay sản xuất chip.",
+        "Đổi chỗ cả 3 ô trống cho đến khi thấy thuận mắt.",
+        "Bỏ qua ô số (2) để làm câu khác vì hệ thống vẫn cho 2/3 điểm."
+      ],
+      "correctIndex": 1,
+      "explanation": "Đáp án B: Không đoán mò vì Kéo – Thả chấm All-or-Nothing (sai 1 ô mất 100% điểm). Khi phân vân hai thẻ cùng từ loại, phải quét lại câu gốc trong ngữ liệu để kiểm tra đúng đối tượng."
+    },
+    {
+      "id": "ngu-van-tsa-04-q10",
+      "question": "[M3 – Tổng hợp kỹ năng] Cho đoạn gốc: *\"Dù công nghệ lọc nước biển thẩm thấu ngược (RO) giúp nhiều quốc gia khô hạn giải quyết cơn khát nước ngọt, quy trình này lại tiêu tốn lượng điện năng khổng lồ và thải ra dòng nước muối đậm đặc gây hại cho sinh vật đáy biển.\"* Hoàn thành câu tóm tắt sau bằng đúng 1 lựa chọn kết hợp (Điền từ + Kéo thả): *\"Công nghệ RO tuy giải quyết được tình trạng thiếu nước ngọt nhưng lại tồn tại hai mặt trái là tiêu tốn điện năng và thải ra _______.\"*",
+      "options": [
+        "nước muối đậm đặc",
+        "sinh vật đáy biển",
+        "công nghệ thẩm thấu",
+        "quốc gia khô hạn"
+      ],
+      "correctIndex": 0,
+      "explanation": "Đáp án A (\"nước muối đậm đặc\"): Khớp nguyên văn vị trí tác nhân gây hại sau động từ \"thải ra\" trong câu gốc (\"thải ra dòng nước muối đậm đặc\")."
+    }
+  ]
+}

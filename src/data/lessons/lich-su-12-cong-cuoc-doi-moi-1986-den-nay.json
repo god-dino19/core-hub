@@ -124,6 +124,30 @@
       ],
       "correctIndex": 0,
       "explanation": "Kiên trì mục tiêu độc lập dân tộc và CNXH, kết hợp chặt chẽ nội lực với ngoại lực, sức mạnh dân tộc với sức mạnh thời đại giúp Việt Nam hội nhập mà không hòa tan. Chốt từ khóa: hội nhập nhưng giữ độc lập tự chủ -> kiên trì mục tiêu + kết hợp sức mạnh dân tộc với thời đại."
+    },
+    {
+      "id": "ls12-cd17-q8",
+      "question": "Đại hội đại biểu toàn quốc lần thứ VI của Đảng Cộng sản Việt Nam (12/1986) xác định trọng tâm của công cuộc Đổi mới là lĩnh vực nào?",
+      "options": [
+        "Đổi mới về chính trị là trọng tâm, thay đổi ngay hệ thống chính trị.",
+        "Đổi mới về kinh tế là trọng tâm, đồng thời từng bước đổi mới về chính trị.",
+        "Chỉ đổi mới về văn hóa – giáo dục, giữ nguyên cơ chế bao cấp kinh tế.",
+        "Đổi mới về đối ngoại trước, sau đó mới cải cách kinh tế."
+      ],
+      "correctIndex": 1,
+      "explanation": "Đại hội VI (12/1986) xác định đổi mới toàn diện, đồng bộ, trong đó đổi mới kinh tế là trọng tâm, từng bước đổi mới chính trị một cách vững chắc."
+    },
+    {
+      "id": "ls12-cd17-q9",
+      "question": "Một trong những thành tựu kinh tế – xã hội nổi bật của Việt Nam ngay trong giai đoạn đầu thực hiện công cuộc Đổi mới (1986–1995) là gì?",
+      "options": [
+        "Trở thành nước công nghiệp phát triển có thu nhập cao.",
+        "Kiềm chế được lạm phát phi mã, từ nước thiếu lương thực vươn lên trở thành một trong những nước xuất khẩu gạo hàng đầu thế giới.",
+        "Gia nhập Tổ chức Thương mại Thế giới (WTO) ngay năm 1990.",
+        "Hoàn thành xây dựng hệ thống đường sắt cao tốc Bắc – Nam."
+      ],
+      "correctIndex": 1,
+      "explanation": "Trong giai đoạn đầu Đổi mới (1986–1995), Việt Nam đã đẩy lùi lạm phát phi mã, giải quyết vững chắc an ninh lương thực và từ 1989 bắt đầu xuất khẩu gạo."
     }
   ],
   "visualModelId": "hist-timeline-builder"

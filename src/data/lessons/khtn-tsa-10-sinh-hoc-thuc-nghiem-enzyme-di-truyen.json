@@ -88,6 +88,54 @@
       ],
       "correctIndex": 0,
       "explanation": "Ta có $q^2 = 0{,}09 \\Rightarrow q = 0{,}3,\\; p = 0{,}7$. Cấu trúc quần thể: $0{,}49\\,AA : 0{,}42\\,Aa : 0{,}09\\,aa$. Do đề đã chọn **cây hoa đỏ** (tổng $0{,}49 + 0{,}42 = 0{,}91$), xác suất có điều kiện là $\\frac{0{,}42}{0{,}91} = \\frac{42}{91} \\approx 46{,}2\\%$. Bẫy kinh điển: quên chia cho $0{,}91$ mà chọn ngay $42\\%$!"
+    },
+    {
+      "id": "khtn10-q6",
+      "question": "[Chùm thực nghiệm - Câu 1] Nhóm nghiên cứu khảo sát tốc độ phản ứng thủy phân tinh bột của enzyme amylase ở nồng độ enzyme cố định, $\\text{pH} = 7{,}0$, theo nồng độ cơ chất $[S]$ trong hai điều kiện: không có chất ức chế và có mặt chất ức chế $Z$ ($10\\ \\mu\\text{M}$):\n| $[S]\\ (\\text{mM})$ | $2$ | $5$ | $10$ | $25$ | $50$ | $100$ |\n| --- | --- | --- | --- | --- | --- | --- |\n| $v$ (không có $Z$, $\\mu\\text{mol/phút}$) | $20$ | $36$ | $50$ | $67$ | $75$ | $79$ |\n| $v$ (có chất ức chế $Z$, $\\mu\\text{mol/phút}$) | $8$ | $17$ | $29$ | $50$ | $67$ | $76$ |\nKhi không có chất $Z$, tại $[S] = 10\\text{ mM}$ thì $v = 50\\ \\mu\\text{mol/phút}$, và khi $[S]$ rất lớn tốc độ tiệm cận $V_{\\max} = 83\\ \\mu\\text{mol/phút}$. Khi có mặt chất $Z$, nhận xét nào về tốc độ cực đại $V_{\\max}$ và $K_m$ biểu kiến là **ĐÚNG**?",
+      "options": [
+        "Ở nồng độ cơ chất cao ($[S] = 100\\text{ mM}$), tốc độ phản ứng có $Z$ ($76$) tiến gần tới mức không có $Z$ ($79$), chứng tỏ $V_{\\max}$ không đổi còn $K_m$ biểu kiến tăng.",
+        "$V_{\\max}$ giảm đi một nửa và $K_m$ không đổi.",
+        "Cả $V_{\\max}$ lẫn $K_m$ đều giảm mạnh.",
+        "Chất $Z$ làm tăng tốc độ phản ứng ở mọi nồng độ cơ chất."
+      ],
+      "correctIndex": 0,
+      "explanation": "Khi $[S]$ tăng rất cao ($100\\text{ mM}$), lượng cơ chất dư áp đảo chất ức chế $Z$, đẩy tốc độ lên $76$ (tiệm cận $V_{\\max}$ ban đầu), trong khi $K_m$ biểu kiến tăng từ $\\sim 7\\text{ mM}$ lên $\\sim 17\\text{ mM}$."
+    },
+    {
+      "id": "khtn10-q7",
+      "question": "[Chùm thực nghiệm - Câu 2] Từ đặc điểm động học ở Câu 1 ($V_{\\max}$ không đổi, tăng nồng độ cơ chất $[S]$ khắc phục được sự ức chế), chất $Z$ thuộc loại chất ức chế nào?",
+      "options": [
+        "Chất ức chế cạnh tranh (gắn thuận nghịch vào trung tâm hoạt động của enzyme).",
+        "Chất ức chế không cạnh tranh (gắn vào vị trí dị lập thể làm biến dạng enzyme).",
+        "Chất ức chế không thuận nghịch (phá hủy vĩnh viễn liên kết cộng hóa trị của enzyme).",
+        "Coenzyme hoạt hóa enzyme."
+      ],
+      "correctIndex": 0,
+      "explanation": "Ức chế cạnh tranh cạnh tranh trực tiếp vị trí gắn cơ chất ở trung tâm hoạt động nên khi tăng $[S]$ đủ lớn sẽ đẩy bật chất ức chế ra và vẫn đạt được $V_{\\max}$ cũ."
+    },
+    {
+      "id": "khtn10-q8",
+      "question": "[Chùm thực nghiệm - Câu 3] Nếu trong thí nghiệm trên không dùng chất ức chế $Z$ mà đun nóng ống nghiệm chứa enzyme amylase lên $90\\ ^\\circ\\text{C}$ trong $10\\text{ phút}$ rồi làm nguội về $37\\ ^\\circ\\text{C}$ và cho tinh bột vào, kết quả đo tốc độ phản ứng sẽ là:",
+      "options": [
+        "Tốc độ phản ứng tăng gấp đôi do enzyme được hoạt hóa nhiệt.",
+        "Tốc độ phản ứng bằng $0$ (hoặc gần $0$) vì cấu trúc không gian bậc ba của enzyme đã bị biến tính không thuận nghịch ở $90\\ ^\\circ\\text{C}$.",
+        "Enzyme hoạt động bình thường trở lại ngay khi hạ về $37\\ ^\\circ\\text{C}$.",
+        "Tinh bột tự thủy phân hoàn toàn không cần enzyme."
+      ],
+      "correctIndex": 1,
+      "explanation": "Amylase có bản chất protein; nhiệt độ cao $90\\ ^\\circ\\text{C}$ phá vỡ các liên kết yếu giữ cấu trúc không gian (biến tính không thuận nghịch), làm mất vĩnh viễn trung tâm hoạt động."
+    },
+    {
+      "id": "khtn10-q9",
+      "question": "Trong phép lai hai cặp tính trạng phân li độc lập ($AaBb \\times AaBb$, trội hoàn toàn), tỉ lệ cá thể ở đời con $F_1$ có kiểu hình mang **đúng 1 tính trạng trội và 1 tính trạng lặn** là:",
+      "options": [
+        "$\\frac{9}{16}$",
+        "$\\frac{6}{16} = \\frac{3}{8}$",
+        "$\\frac{3}{16}$",
+        "$\\frac{1}{16}$"
+      ],
+      "correctIndex": 1,
+      "explanation": "Đời con gồm $9\\,A\\_B\\_ : 3\\,A\\_bb : 3\\,aaB\\_ : 1\\,aabb$. Nhóm mang 1 tính trạng trội và 1 tính trạng lặn là $A\\_bb + aaB\\_ = \\frac{3}{16} + \\frac{3}{16} = \\frac{6}{16} = \\frac{3}{8}$."
     }
   ]
 }

@@ -1,0 +1,88 @@
+{
+  "id": "dia-li-12-chuyen-de-07-vi-tri-34-tinh-va-thien-nhien-am-gio-mua-phan-2",
+  "subject": "dia_li",
+  "grade": "12",
+  "title": "Chuyên đề 7: Vị trí địa lí, Phạm vi lãnh thổ và Thiên nhiên nhiệt đới ẩm gió mùa (Phần 2: Cơ chế Gió mùa & 4 Thành phần Tự nhiên)",
+  "scope": "HSA_ONLY",
+  "examScope": "HSA_ONLY",
+  "estimatedMinutes": 15,
+  "visualModelId": "geo-climate-wind-sim",
+  "tags": [
+    "Địa lí",
+    "Lớp 12",
+    "Chuyên đề 7",
+    "Gió mùa",
+    "HSA Q03"
+  ],
+  "essence3Min": "### 1. Cơ chế khí hậu nhiệt đới ẩm gió mùa\n\nKhí hậu Việt Nam vận hành theo quy luật đối lập giữa hai mùa gió chính lấn át Tín phong bán cầu Bắc:\n- **Gió mùa Đông Bắc (tháng 11 – tháng 4):** Xuất phát từ áp cao Xibia, tạo hai sắc thái đối lập ở miền Bắc:\n  - *Nửa đầu mùa đông (tháng 11–1):* Khối khí cực đới lục địa đi qua lục địa Trung Hoa rộng lớn nên gây thời tiết **lạnh khô**.\n  - *Nửa cuối mùa đông (tháng 2–4):* Khối khí dịch chuyển lệch đông qua biển Hoàng Hải và Vịnh Bắc Bộ, được bổ sung hơi ẩm nên gây thời tiết **lạnh ẩm, có mưa phùn** ở vùng ven biển và đồng bằng Bắc Bộ.\n  - Do bị dãy Bạch Mã chắn lại và suy yếu dần về phía nam, gió mùa Đông Bắc hầu như kết thúc ở vĩ tuyến 16°B; từ Đà Nẵng trở vào, **Tín phong bán cầu Bắc** (hướng Đông Bắc) chiếm ưu thế, gây mưa cho vùng ven biển Trung Bộ khi vượt dãy Trường Sơn và tạo mùa khô sâu sắc cho Tây Nguyên và Nam Bộ.\n- **Gió mùa Tây Nam (tháng 5 – tháng 10):** Chi phối toàn quốc với hai giai đoạn khác hẳn về nguồn gốc:\n  - *Đầu mùa hạ (tháng 5–7):* Khối khí nhiệt đới ẩm Bắc Ấn Độ Dương (từ vịnh Ben-gan) thổi theo hướng Tây Nam gây mưa lớn cho Nam Bộ và Tây Nguyên; khi vượt qua dãy Trường Sơn và các dãy núi dọc biên giới Việt – Lào sang sườn khuất gió, không khí bị nén đoạn nhiệt, nhiệt độ tăng nhanh tạo ra **hiệu ứng Phơn khô nóng** (gió Tây khô nóng) đặc trưng ở Bắc Trung Bộ, Trung Trung Bộ và phần nam vùng Tây Bắc.\n  - *Giữa và cuối mùa hạ (tháng 7–10):* Gió mùa Tây Nam xuất phát từ áp cao cận chí tuyến bán cầu Nam vượt xích đạo đổi hướng kết hợp với dải hội tụ nhiệt đới gây mưa lớn kéo dài trên cả nước (mưa mùa hạ ở Bắc Bộ, Nam Bộ, Tây Nguyên và **mưa lệch về thu – đông** ở Trung Bộ).\n\n### 2. Bảng đối chiếu 4 thành phần tự nhiên nhiệt đới ẩm gió mùa\n\n| Thành phần tự nhiên | Biểu hiện đặc trưng tại Việt Nam | Nguyên nhân cốt lõi |\n| --- | --- | --- |\n| **Địa hình** | Xâm thực mạnh ở vùng đồi núi (địa hình cacxtơ, khe rãnh xói mòn, trượt lở đất); bồi tụ nhanh ở đồng bằng hạ lưu sông (mở rộng ra biển hằng năm ở ĐBSH, ĐBSCL) | Mưa lớn tập trung theo mùa kết hợp độ dốc địa hình lớn, lớp phủ phong hóa dày và nền đá dễ hòa tan |\n| **Sông ngòi** | Mạng lưới dày đặc (2.360 sông dài >10 km), phần lớn nhỏ và dốc; tổng lượng nước lớn (~839 tỉ m³/năm, 60% từ ngoài lãnh thổ); giàu phù sa (~200 triệu tấn/năm); chế độ nước hai mùa lũ – cạn (lũ chiếm 70–80% lượng nước năm) | Mưa nhiều trên địa hình đồi núi cắt xẻ; nhịp điệu dòng chảy bám sát nhịp điệu mưa gió mùa |\n| **Đất đai** | Đất feralit đỏ vàng là nhóm đất chính ở vùng đồi núi thấp; tầng đất dày, chua, nghèo mùn và bazơ, giàu oxit sắt ($\\text{Fe}_2\\text{O}_3$) và nhôm ($\\text{Al}_2\\text{O}_3$), dễ kết von thành đá ong khi mất rừng | Nhiệt ẩm cao thúc đẩy phong hóa mạnh; mưa lớn gây rửa trôi các chất bazơ dễ tan ($\\text{Ca}^{2+}$, $\\text{Mg}^{2+}$, $\\text{K}^+$) |\n| **Sinh vật** | Hệ sinh thái rừng nhiệt đới ẩm lá rộng thường xanh chiếm ưu thế; thực vật họ Dầu, Vang, Đậu, Dâu tằm; động vật phong phú loài nhiệt đới (công, trĩ, gà lôi, khỉ, vượn, bò sát) | Nền nhiệt ẩm dồi dào, vị trí giao thoa của nhiều luồng di cư sinh vật (Hoa Nam, Himalaya, Ấn Độ – Miến Điện, Mã Lai – Inđônêxia) |\n\n### 3. Lưu ý chống bẫy Tốt nghiệp THPT & HSA\n\n- **Bẫy mưa phùn nửa cuối mùa đông:** Nguyên nhân là áp cao Xibia dịch chuyển lệch đông đẩy gió mùa Đông Bắc qua biển tăng cường ẩm, **không phải** do Tín phong bán cầu Bắc.\n- **Bẫy hai giai đoạn gió mùa Tây Nam:** Gió từ Bắc Ấn Độ Dương (đầu mùa hạ) gây hiệu ứng Phơn ở Bắc Trung Bộ; gió từ áp cao cận chí tuyến bán cầu Nam (giữa – cuối mùa hạ) mới gây mưa lớn diện rộng.\n- **Bẫy chùm tư liệu HSA (đỉnh mưa thu – đông ở Huế):** Gắn với sự hội tụ của 4 nhân tố: gió mùa Đông Bắc gặp bức chắn Trường Sơn, Tín phong Đông Bắc, dải hội tụ nhiệt đới và bão. Khi tính cân bằng ẩm: $\\text{Cân bằng ẩm} = \\text{Lượng mưa} - \\text{Lượng bốc hơi}$ (mm).",
+  "coreFormulas": [
+    {
+      "label": "Cân bằng ẩm",
+      "latex": "\\text{Cân bằng ẩm (mm)} = \\text{Lượng mưa (mm)} - \\text{Lượng bốc hơi (mm)}",
+      "note": "Giữ nguyên đơn vị mm; cân bằng ẩm dương lớn chứng tỏ khí hậu rất ẩm."
+    },
+    {
+      "label": "Cơ chế 2 giai đoạn gió mùa Tây Nam",
+      "latex": "\\text{Đầu hạ (Bắc Ấn Độ Dương)} \\rightarrow \\text{Phơn} \\qquad \\text{Giữa–cuối hạ (BC Nam)} \\rightarrow \\text{Mưa diện rộng}",
+      "note": "Đỉnh mưa thu–đông Trung Bộ do hội tụ gió mùa ĐB, Tín phong ĐB, dải hội tụ nhiệt đới và bão."
+    }
+  ],
+  "hsaStream": {
+    "focus": "Phân biệt chính xác nguồn gốc và hệ quả thời tiết của hai nửa mùa gió mùa Đông Bắc, hai giai đoạn gió mùa Tây Nam và đỉnh mưa lệch thu – đông ở Trung Bộ.",
+    "tips": [
+      "Mưa phùn cuối đông ở đồng bằng và ven biển Bắc Bộ: do gió mùa Đông Bắc đi lệch đông qua biển, không phải Tín phong.",
+      "Đất feralit có màu đỏ vàng do tích tụ oxit sắt (Fe2O3) và nhôm (Al2O3) khi các bazơ dễ tan bị rửa trôi."
+    ],
+    "miniExample": "Cân bằng ẩm của Huế = 2.868 − 1.000 = +1.868 mm; Hà Nội = 1.676 − 989 = +687 mm → Huế cao hơn Hà Nội 1.181 mm."
+  },
+  "practice": [
+    {
+      "id": "dia-cd7-p2-q1",
+      "question": "[Đúng / Sai] Cho thông tin về đặc điểm khí hậu gió mùa ở nước ta: Hoạt động của gió mùa làm cho khí hậu nước ta có sự phân hóa sâu sắc theo mùa và giữa các vùng miền, đồng thời chịu tác động trực tiếp của địa hình núi chạy theo hướng tây bắc – đông nam và vòng cung. Hãy xác định mỗi nhận định sau là Đúng hay Sai:\n- **a)** Nửa đầu mùa đông, miền Bắc chịu tác động của khối khí lạnh phương Bắc đi qua lục địa nên có thời tiết lạnh khô, ít mưa.\n- **b)** Mưa phùn vào nửa cuối mùa đông ở đồng bằng và ven biển Bắc Bộ chủ yếu do gió mùa Tây Nam thổi sớm mang hơi ẩm từ Biển Đông vào.\n- **c)** Hiệu ứng Phơn khô nóng xuất hiện rõ rệt nhất ở Bắc Trung Bộ vào đầu mùa hạ do gió Tây Nam từ Bắc Ấn Độ Dương vượt qua dãy Trường Sơn Bắc.\n- **d)** Ở Nam Bộ và Tây Nguyên, mùa khô kéo dài và sâu sắc chủ yếu do chịu tác động thống trị của gió mùa Đông Bắc thổi trực tiếp từ áp cao Xibia xuống.",
+      "options": [
+        "a) Đúng – b) Sai – c) Đúng – d) Sai",
+        "a) Sai – b) Sai – c) Đúng – d) Sai",
+        "a) Đúng – b) Đúng – c) Đúng – d) Sai",
+        "a) Đúng – b) Sai – c) Sai – d) Sai"
+      ],
+      "correctIndex": 0,
+      "explanation": "a) Đúng; b) Sai (mưa phùn nửa cuối mùa đông do gió mùa Đông Bắc dịch chuyển lệch đông qua biển Hoàng Hải và Vịnh Bắc Bộ mang ẩm); c) Đúng; d) Sai (mùa khô ở Nam Bộ và Tây Nguyên do Tín phong bán cầu Bắc thống trị)."
+    },
+    {
+      "id": "dia-cd7-p2-q2",
+      "question": "[Tính toán số liệu] Theo dữ liệu khí hậu chuẩn chương trình Địa lí 12, lượng mưa trung bình năm và lượng bốc hơi trung bình năm của hai trạm khí tượng như sau: Hà Nội có lượng mưa 1.676 mm và lượng bốc hơi 989 mm; Huế có lượng mưa 2.868 mm và lượng bốc hơi 1.000 mm. Hãy tính cân bằng ẩm của Huế cao hơn cân bằng ẩm của Hà Nội bao nhiêu mm (làm tròn kết quả đến hàng đơn vị).",
+      "options": [
+        "1196",
+        "1209",
+        "1181",
+        "1169"
+      ],
+      "correctIndex": 2,
+      "explanation": "Cân bằng ẩm = Lượng mưa − Lượng bốc hơi. Huế = 2.868 − 1.000 = +1.868 mm; Hà Nội = 1.676 − 989 = +687 mm. Chênh lệch = 1.868 − 687 = 1181 mm."
+    },
+    {
+      "id": "dia-cd7-p2-q3",
+      "question": "Đỉnh mưa ở Trung Bộ (như trạm Huế) bị đẩy lùi sang thời kỳ thu – đông (tháng IX–XII) chủ yếu do sự kết hợp của các nhân tố nào sau đây?",
+      "options": [
+        "Gió mùa Tây Nam đầu mùa hạ vượt Trường Sơn và áp cao Xibia lục địa.",
+        "Bão, dải hội tụ nhiệt đới kết hợp với gió mùa Đông Bắc và Tín phong Đông Bắc gặp bức chắn địa hình dãy Trường Sơn.",
+        "Chỉ do Tín phong bán cầu Nam thổi liên tục quanh năm.",
+        "Do ảnh hưởng của hiệu ứng Phơn kết hợp với dòng biển lạnh ven bờ."
+      ],
+      "correctIndex": 1,
+      "explanation": "Mùa mưa thu – đông ở Trung Bộ là kết quả hội tụ của 4 nhân tố: gió mùa Đông Bắc gặp bức chắn Trường Sơn, Tín phong Đông Bắc, dải hội tụ nhiệt đới và bão."
+    },
+    {
+      "id": "dia-cd7-p2-q4",
+      "question": "Quá trình feralit hình thành đất đỏ vàng ở vùng đồi núi thấp nước ta diễn ra mạnh mẽ nhất dưới tác động của cơ chế nào?",
+      "options": [
+        "Khí hậu lạnh khô quanh năm làm đóng băng chất hữu cơ.",
+        "Nhiệt ẩm cao thúc đẩy phong hóa mạnh; mưa lớn rửa trôi các chất bazơ dễ tan (Ca²⁺, Mg²⁺, K⁺) và tích tụ oxit sắt, nhôm.",
+        "Quá trình bồi tụ phù sa sông kết hợp thủy triều vùng cửa sông.",
+        "Gió mùa Đông Bắc thổi mạnh làm tích tụ muối và phèn trên bề mặt."
+      ],
+      "correctIndex": 1,
+      "explanation": "Nền nhiệt ẩm cao làm phong hóa đá mẹ mạnh, mưa nhiều theo mùa rửa trôi các chất bazơ dễ tan, để lại các oxit sắt (Fe₂O₃) và nhôm (Al₂O₃) tạo màu đỏ vàng và tính chua."
+    }
+  ]
+}

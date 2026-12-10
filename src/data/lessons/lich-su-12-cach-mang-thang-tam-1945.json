@@ -119,6 +119,30 @@
       ],
       "correctIndex": 1,
       "explanation": "Chốt từ khóa: Chọc thủng khâu yếu nhất của hệ thống thuộc địa -> cổ vũ phong trào giải phóng dân tộc."
+    },
+    {
+      "id": "ls12-cd13-q8",
+      "question": "Sự kiện nào ngày 9/3/1945 đã làm thay đổi căn bản kẻ thù trực tiếp của cách mạng Việt Nam trước Tổng khởi nghĩa tháng Tám?",
+      "options": [
+        "Quân Đồng minh đổ bộ vào Đông Dương.",
+        "Phát xít Nhật đảo chính lật đổ thực dân Pháp trên toàn cõi Đông Dương.",
+        "Chính phủ Trần Trọng Kim tuyên bố giải tán.",
+        "Liên Xô tuyên chiến với phát xít Nhật."
+      ],
+      "correctIndex": 1,
+      "explanation": "Đêm 9/3/1945, Nhật đảo chính Pháp; ngay sau đó Ban Thường vụ Trung ương Đảng ra Chỉ thị \"Nhật – Pháp bắn nhau và hành động của chúng ta\" (12/3/1945), xác định kẻ thù chính trước mắt là phát xít Nhật."
+    },
+    {
+      "id": "ls12-cd13-q9",
+      "question": "Đại hội Quốc dân họp tại Tân Trào (Tuyên Quang) ngày 16–17/8/1945 đã thông qua quyết định lịch sử nào?",
+      "options": [
+        "Quyết định thành lập Mặt trận Việt Minh.",
+        "Tán thành chủ trương Tổng khởi nghĩa của Đảng, thông qua 10 chính sách của Việt Minh và cử ra Ủy ban Dân tộc giải phóng Việt Nam do Hồ Chí Minh làm Chủ tịch.",
+        "Thông qua Hiến pháp đầu tiên của nước Việt Nam Dân chủ Cộng hòa.",
+        "Quyết định ký Hiệp định Sơ bộ với đại diện chính phủ Pháp."
+      ],
+      "correctIndex": 1,
+      "explanation": "Đại hội Quốc dân Tân Trào (16–17/8/1945) tán thành Tổng khởi nghĩa, thông qua 10 chính sách lớn của Việt Minh, quy định Quốc kỳ (cờ đỏ sao vàng), Quốc ca (Tiến quân ca) và lập Ủy ban Dân tộc giải phóng Việt Nam."
     }
   ],
   "visualModelId": "hist-timeline-builder"

@@ -36,6 +36,21 @@
       "label": "Điện phân dung dịch NaCl bão hòa (có màng ngăn & không màng ngăn)",
       "latex": "2\\text{NaCl} + 2\\text{H}_2\\text{O} \\xrightarrow{\\text{đpdd, cmn}} 2\\text{NaOH} + \\text{H}_2\\uparrow + \\text{Cl}_2\\uparrow",
       "note": "Nếu không có màng ngăn: $\\text{NaCl} + \\text{H}_2\\text{O} \\xrightarrow{\\text{đpdd, kmn}} \\text{NaClO} + \\text{H}_2\\uparrow$ (điều chế nước Javel có tính tẩy màu)."
+    },
+    {
+      "label": "Phân dạng & Ví dụ mẫu — Dạng 1: Tính lượng chất điện phân theo định luật Faraday",
+      "latex": "n_e = \\frac{I \\cdot t}{F} = z_{\\text{M}} \\cdot n_{\\text{M}} = 4 \\cdot n_{\\text{O}_2} = 2 \\cdot n_{\\text{Cl}_2} = 2 \\cdot n_{\\text{H}_2}",
+      "note": "**Phương pháp 3 bước**:\n- Bước 1: Đổi thời gian $t$ ra giây và tính $n_e = \\frac{I \\cdot t}{96\\,500}$ (nhân thêm hiệu suất dòng điện nếu có).\n- Bước 2: Xác định quá trình khử ở cathode ($-$) và quá trình oxi hóa ở anode ($+$) theo thứ tự ưu tiên.\n- Bước 3: Bảo toàn electron để tính khối lượng kim loại bám hoặc thể tích khí thoát ra.\n\n**Ví dụ mẫu**: Điện phân dung dịch $\\text{AgNO}_3$ dư với điện cực trơ, $I = 2\\text{ A}$ trong $965\\text{ giây}$. Tính khối lượng $\\text{Ag}$ bám trên cathode.\n\n**Lời giải chi tiết**: $n_e = \\frac{2 \\times 965}{96\\,500} = 0,02\\text{ mol} \\implies n_{\\text{Ag}} = 0,02\\text{ mol} \\implies m_{\\text{Ag}} = 0,02 \\times 108 = 2,16\\text{ g}$."
+    },
+    {
+      "label": "Phân dạng & Ví dụ mẫu — Dạng 2: Điện phân hỗn hợp ion / nước tham gia ở giai đoạn sau",
+      "latex": "n_e = 2n_{\\text{Cu}} + 2n_{\\text{H}_2} \\quad \\text{(Cathode)}; \\quad n_e = 2n_{\\text{Cl}_2} + 4n_{\\text{O}_2} \\quad \\text{(Anode)}",
+      "note": "**Phương pháp 3 bước**:\n- Bước 1: Tính $n_e = \\frac{I \\cdot t}{96\\,500}$ và số mol các ion ban đầu ($\\text{Cu}^{2+}, \\text{Cl}^-\\dots$).\n- Bước 2: So sánh $n_e$ với lượng electron cần để điện phân hết ion ưu tiên thứ nhất; phần electron dư chuyển sang điện phân $\\text{H}_2\\text{O}$.\n- Bước 3: Tính tổng thể tích khí ở cả hai điện cực và $\\text{pH}$ dung dịch sau điện phân.\n\n**Ví dụ mẫu**: Điện phân $200\\text{ mL}$ dung dịch $\\text{CuSO}_4\\ 0,5\\text{ M}$ với $I = 5\\text{ A}$ trong $5790\\text{ s}$. Tính tổng số mol khí thoát ra ở hai điện cực.\n\n**Lời giải chi tiết**: $n_e = \\frac{5 \\times 5790}{96\\,500} = 0,3\\text{ mol}$; $n_{\\text{Cu}^{2+}} = 0,1\\text{ mol}$ nhận $0,2\\text{ mol e} \\implies$ cathode dư $0,1\\text{ mol e}$ tạo $0,05\\text{ mol H}_2$. Ở anode luôn tạo $\\text{O}_2$: $n_{\\text{O}_2} = 0,3 / 4 = 0,075\\text{ mol}$. Tổng khí $= 0,125\\text{ mol}$."
+    },
+    {
+      "label": "Phân dạng & Ví dụ mẫu — Dạng 3: Sản xuất nhôm (điện phân nóng chảy Al2O3) và tiêu hao anode",
+      "latex": "n_e = 3n_{\\text{Al}} = 4n_{\\text{CO}_2} + 2n_{\\text{CO}}",
+      "note": "**Phương pháp 3 bước**:\n- Bước 1: Tính số mol $\\text{Al}$ và khối lượng quặng bauxite cần dùng theo hiệu suất và hàm lượng $\\text{Al}_2\\text{O}_3$.\n- Bước 2: Tính $n_e = 3n_{\\text{Al}}$ (hoặc số mol $\\text{O}_2 = 0,75 n_{\\text{Al}}$).\n- Bước 3: Bảo toàn electron (hoặc bảo toàn O) khi khí $\\text{O}_2$ đốt cháy anode than chì tạo hỗn hợp khí $\\text{CO}_2, \\text{CO}$ để suy ra $m_{\\text{C tiêu hao}}$.\n\n**Ví dụ mẫu**: Sản xuất $2,7\\text{ tấn}$ $\\text{Al}$ bằng điện phân nóng chảy $\\text{Al}_2\\text{O}_3$, giả sử khí anode chỉ gồm $\\text{CO}_2$. Tính khối lượng than chì tiêu hao.\n\n**Lời giải chi tiết**: $n_{\\text{Al}} = 0,1\\text{ Mmol} \\implies n_e = 0,3\\text{ Mmol} \\implies n_{\\text{CO}_2} = 0,3 / 4 = 0,075\\text{ Mmol} \\implies m_{\\text{C}} = 0,075 \\times 12 = 0,9\\text{ tấn}$."
     }
   ],
   "hsaStream": {
@@ -57,7 +72,7 @@
   "practice": [
     {
       "id": "hh12-c17b-q1",
-      "question": "Điện phân dung dịch $\\text{CuSO}_4$ với hai điện cực trơ bằng than chì. Sản phẩm thu được lần lượt ở cathode và anode ngay giai đoạn đầu là",
+      "question": "[M1] Điện phân dung dịch $\\text{CuSO}_4$ với hai điện cực trơ bằng than chì. Sản phẩm thu được lần lượt ở cathode và anode ngay giai đoạn đầu là",
       "options": [
         "$\\text{Cu}$ và $\\text{O}_2$",
         "$\\text{H}_2$ và $\\text{O}_2$",
@@ -65,11 +80,11 @@
         "$\\text{O}_2$ và $\\text{Cu}$"
       ],
       "correctIndex": 0,
-      "explanation": "Tại cathode ($-$), $\\text{Cu}^{2+}$ dễ bị khử hơn $\\text{H}_2\\text{O}$ nên tạo kim loại $\\text{Cu}$; tại anode ($+$), $\\text{H}_2\\text{O}$ dễ bị oxi hóa hơn $\\text{SO}_4^{2-}$ nên giải phóng khí $\\text{O}_2$. Chốt đáp án A."
+      "explanation": "Tại cathode ($-$), $\\text{Cu}^{2+}$ dễ bị khử hơn $\\text{H}_2\\text{O}$ nên tạo kim loại $\\text{Cu}$; tại anode ($+$), $\\text{H}_2\\text{O}$ dễ bị oxi hóa hơn $\\text{SO}_4^{2-}$ nên giải phóng khí $\\text{O}_2$. B sai vì $\\text{H}_2$ chỉ sinh ra khi hết $\\text{Cu}^{2+}$; C sai vì $\\text{SO}_4^{2-}$ không bị điện phân; D đảo ngược hai cực."
     },
     {
       "id": "hh12-c17b-q2",
-      "question": "Điện phân dung dịch $\\text{CuSO}_4$ dư với điện cực trơ, cường độ dòng điện không đổi $I = 5\\text{ A}$ trong thời gian $1930\\text{ giây}$ (hiệu suất dòng điện $100\\%$, $F = 96\\,500\\text{ C/mol}$). Khối lượng kim loại đồng bám trên cathode là bao nhiêu gam?",
+      "question": "[M2] Điện phân dung dịch $\\text{CuSO}_4$ dư với điện cực trơ, cường độ dòng điện không đổi $I = 5\\text{ A}$ trong thời gian $1930\\text{ giây}$ (hiệu suất dòng điện $100\\%$, $F = 96\\,500\\text{ C/mol}$). Khối lượng kim loại đồng bám trên cathode là bao nhiêu gam?",
       "options": [
         "$1,6\\text{ g}$",
         "$3,2\\text{ g}$",
@@ -77,11 +92,11 @@
         "$0,8\\text{ g}$"
       ],
       "correctIndex": 1,
-      "explanation": "Bước 1: Tính số mol electron trao đổi: $n_e = \\frac{I \\cdot t}{F} = \\frac{5 \\times 1930}{96\\,500} = 0,1\\text{ mol}$.\nBước 2: Tại cathode: $\\text{Cu}^{2+} + 2\\text{e} \\rightarrow \\text{Cu} \\implies n_{\\text{Cu}} = \\frac{0,1}{2} = 0,05\\text{ mol}$.\nBước 3: Khối lượng đồng thu được: $m_{\\text{Cu}} = 0,05 \\times 64 = 3,2\\text{ g}$. Chốt đáp án 3,2 g."
+      "explanation": "Bước 1: Tính số mol electron trao đổi: $n_e = \\frac{I \\cdot t}{F} = \\frac{5 \\times 1930}{96\\,500} = 0,1\\text{ mol}$.\nBước 2: Tại cathode: $\\text{Cu}^{2+} + 2\\text{e} \\rightarrow \\text{Cu} \\implies n_{\\text{Cu}} = \\frac{0,1}{2} = 0,05\\text{ mol}$.\nBước 3: Khối lượng đồng thu được: $m_{\\text{Cu}} = 0,05 \\times 64 = 3,2\\text{ g}$.\nĐáp án 6,4 g sai vì quên chia $2$ (hóa trị $\\text{Cu}$); 1,6 g và 0,8 g sai do tính nhầm $n_e$."
     },
     {
       "id": "hh12-c17b-q3",
-      "question": "Để sản xuất $5,4\\text{ tấn}$ nhôm bằng điện phân nóng chảy $\\text{Al}_2\\text{O}_3$ với anode than chì (hiệu suất điện phân $100\\%$), giả sử toàn bộ khí $\\text{O}_2$ sinh ra ở anode đốt cháy than chì tạo hỗn hợp khí gồm $80\\%$ $\\text{CO}_2$ và $20\\%$ $\\text{CO}$ theo thể tích. Khối lượng carbon (than chì) bị tiêu hao ở anode là bao nhiêu tấn?",
+      "question": "[M3] Để sản xuất $5,4\\text{ tấn}$ nhôm bằng điện phân nóng chảy $\\text{Al}_2\\text{O}_3$ với anode than chì (hiệu suất điện phân $100\\%$), giả sử toàn bộ khí $\\text{O}_2$ sinh ra ở anode đốt cháy than chì tạo hỗn hợp khí gồm $80\\%$ $\\text{CO}_2$ và $20\\%$ $\\text{CO}$ theo thể tích. Khối lượng carbon (than chì) bị tiêu hao ở anode là bao nhiêu tấn?",
       "options": [
         "$1,8\\text{ tấn}$",
         "$2,0\\text{ tấn}$",
@@ -89,7 +104,91 @@
         "$3,6\\text{ tấn}$"
       ],
       "correctIndex": 1,
-      "explanation": "Bước 1: Tính số mol nhôm và số mol electron (theo tấn-mol): $n_{\\text{Al}} = \\frac{5,4}{27} = 0,2 \\implies n_e = 3 \\times 0,2 = 0,6$.\nBước 2: Tỉ lệ thể tích $\\text{CO}_2 : \\text{CO} = 80\\% : 20\\% = 4 : 1$. Đặt $n_{\\text{CO}} = x$ và $n_{\\text{CO}_2} = 4x$. Tại anode, $\\text{C} \\rightarrow \\text{CO}_2$ nhường $4\\text{e}$ và $\\text{C} \\rightarrow \\text{CO}$ nhường $2\\text{e}$.\nBước 3: Bảo toàn electron: $4(4x) + 2x = 0,6 \\implies 18x = 0,6 \\implies x = \\frac{1}{30}$. Tổng $n_{\\text{C}} = 5x = \\frac{1}{6} \\implies m_{\\text{C}} = \\frac{1}{6} \\times 12 = 2,0\\text{ tấn}$. Chốt đáp án 2,0 tấn."
+      "explanation": "Bước 1: Tính số mol nhôm và số mol electron (theo tấn-mol): $n_{\\text{Al}} = \\frac{5,4}{27} = 0,2 \\implies n_e = 3 \\times 0,2 = 0,6$.\nBước 2: Tỉ lệ thể tích $\\text{CO}_2 : \\text{CO} = 80\\% : 20\\% = 4 : 1$. Đặt $n_{\\text{CO}} = x$ và $n_{\\text{CO}_2} = 4x$. Tại anode, $\\text{C} \\rightarrow \\text{CO}_2$ nhường $4\\text{e}$ và $\\text{C} \\rightarrow \\text{CO}$ nhường $2\\text{e}$.\nBước 3: Bảo toàn electron: $4(4x) + 2x = 0,6 \\implies 18x = 0,6 \\implies x = \\frac{1}{30}$. Tổng $n_{\\text{C}} = 5x = \\frac{1}{6} \\implies m_{\\text{C}} = \\frac{1}{6} \\times 12 = 2,0\\text{ tấn}$.\nĐáp án 1,8 tấn ứng với trường hợp chỉ sinh $\\text{CO}_2$; 3,6 tấn ứng với trường hợp chỉ sinh $\\text{CO}$."
+    },
+    {
+      "id": "hh12-c17b-q4",
+      "question": "[M1] Trong công nghiệp sản xuất nhôm bằng phương pháp điện phân nóng chảy $\\text{Al}_2\\text{O}_3$, người ta trộn thêm cryolite ($\\text{Na}_3\\text{AlF}_6$) không nhằm mục đích nào sau đây?",
+      "options": [
+        "Hạ nhiệt độ nóng chảy của hỗn hợp điện phân từ $2072\\ ^\\circ\\text{C}$ xuống khoảng $1000\\ ^\\circ\\text{C}$.",
+        "Tăng độ dẫn điện của hỗn hợp nóng chảy.",
+        "Tạo lớp chất lỏng nhẹ nổi lên trên ngăn $\\text{Al}$ lỏng bị oxi hóa bởi $\\text{O}_2$ không khí.",
+        "Cung cấp thêm nguồn nguyên liệu chính thay thế hoàn toàn $\\text{Al}_2\\text{O}_3$."
+      ],
+      "correctIndex": 3,
+      "explanation": "Cryolite đóng 3 vai trò (A, B, C): hạ nhiệt độ nóng chảy, tăng độ dẫn điện và tạo lớp bảo vệ ngăn $\\text{Al}$ lỏng tái oxi hóa. Nguồn nguyên liệu chính sản xuất nhôm vẫn là $\\text{Al}_2\\text{O}_3$ từ quặng bauxite chứ không phải cryolite."
+    },
+    {
+      "id": "hh12-c17b-q5",
+      "question": "[M1] Khi điện phân dung dịch $\\text{NaCl}$ bão hòa không có màng ngăn với điện cực trơ, sản phẩm chính thu được trong dung dịch sau điện phân là chất nào sau đây?",
+      "options": [
+        "Nước Javel (chứa $\\text{NaClO}$ và $\\text{NaCl}$).",
+        "Dung dịch $\\text{NaOH}$ tinh khiết.",
+        "Dung dịch $\\text{NaClO}_3$ và $\\text{HCl}$.",
+        "Kim loại $\\text{Na}$ bám trên cathode."
+      ],
+      "correctIndex": 0,
+      "explanation": "Khi không có màng ngăn, khí $\\text{Cl}_2$ sinh ra ở anode khuếch tán sang phản ứng ngay với $\\text{NaOH}$ sinh ra ở cathode tạo nước Javel ($\\text{NaCl} + \\text{NaClO}$). B chỉ đúng khi có màng ngăn; D sai vì $\\text{Na}^+$ không bị khử trong dung dịch nước."
+    },
+    {
+      "id": "hh12-c17b-q6",
+      "question": "[M2] Xét thí nghiệm điện phân dung dịch $\\text{NaCl}$ bão hòa (có nhỏ vài giọt phenolphthalein) với điện cực than chì trong điều kiện có màng ngăn xốp:\n(a) Ở cathode xảy ra quá trình khử nước sinh ra khí $\\text{H}_2$ không màu và ion $\\text{OH}^-$ làm dung dịch hóa hồng.\n(b) Ở anode xảy ra quá trình oxi hóa ion $\\text{Cl}^-$ giải phóng khí $\\text{Cl}_2$ màu vàng lục, mùi xốc.\n(c) Trong bình điện phân, cathode được nối với cực dương ($+$) của nguồn điện một chiều.\n(d) Nếu dừng điện phân và nhúng mẩu giấy màu vào phần dung dịch thu được ở thí nghiệm có màng ngăn, giấy màu bị tẩy trắng ngay do $\\text{NaOH}$ tạo thành.\n\nTổ hợp nhận định Đúng/Sai theo thứ tự (a)–(b)–(c)–(d) là:",
+      "options": [
+        "Đúng – Đúng – Sai – Sai",
+        "Đúng – Sai – Sai – Đúng",
+        "Đúng – Đúng – Đúng – Sai",
+        "Sai – Đúng – Sai – Sai"
+      ],
+      "correctIndex": 0,
+      "explanation": "(a) **Đúng**.\n(b) **Đúng**.\n(c) **Sai**: Trong bình điện phân, cathode nối với cực **âm ($-$)** và anode nối với cực **dương ($+$)** của nguồn điện.\n(d) **Sai**: Khi có màng ngăn, dung dịch chứa $\\text{NaOH}$ (không có $\\text{NaClO}$) nên không có tính tẩy màu như nước Javel."
+    },
+    {
+      "id": "hh12-c17b-q7",
+      "question": "[M2] Để mạ một lớp bạc ($\\text{Ag}$, $M = 108$) lên một chiếc thìa bằng đồng bằng phương pháp điện phân dung dịch $\\text{AgNO}_3$, cần bố trí các điện cực và điều kiện nào sau đây?",
+      "options": [
+        "Chiếc thìa đồng nối với cathode ($-$), thanh bạc nguyên chất nối với anode ($+$).",
+        "Chiếc thìa đồng nối với anode ($+$), thanh bạc nguyên chất nối với cathode ($-$).",
+        "Cả chiếc thìa đồng và thanh bạc đều nối với cathode ($-$).",
+        "Dùng nguồn điện xoay chiều tần số cao."
+      ],
+      "correctIndex": 0,
+      "explanation": "Trong mạ điện (anode tan), vật cần mạ (chiếc thìa đồng) phải nối với **cathode ($-$)** để ion $\\text{Ag}^+$ nhận electron bám lên bề mặt thìa; thanh kim loại dùng để mạ (bạc nguyên chất) nối với **anode ($+$)** để tan dần bù ion $\\text{Ag}^+$ vào dung dịch. B đảo ngược cực sẽ làm thìa đồng bị hòa tan; D sai vì điện phân phải dùng dòng một chiều."
+    },
+    {
+      "id": "hh12-c17b-q8",
+      "question": "[M2] Từ $40,0\\text{ tấn}$ quặng bauxite chứa $60\\%$ $\\text{Al}_2\\text{O}_3$ về khối lượng, người ta tinh chế rồi điện phân nóng chảy $\\text{Al}_2\\text{O}_3$ (với cryolite) để sản xuất nhôm kim loại. Biết hiệu suất toàn bộ quá trình đạt $85\\%$. Khối lượng nhôm thu được là bao nhiêu tấn?",
+      "options": [
+        "10,80 tấn",
+        "12,71 tấn",
+        "21,60 tấn",
+        "9,18 tấn"
+      ],
+      "correctIndex": 0,
+      "explanation": "Bước 1: Khối lượng $\\text{Al}_2\\text{O}_3$ nguyên chất: $40,0 \\times 60\\% = 24,0\\text{ tấn} \\implies n_{\\text{Al}_2\\text{O}_3} = \\frac{24,0}{102}\\text{ Mmol}$.\nBước 2: Theo bảo toàn $\\text{Al}$: $n_{\\text{Al thực tế}} = 2 \\times \\frac{24,0}{102} \\times 85\\% = \\frac{40,8}{102} = 0,40\\text{ Mmol}$.\nBước 3: $m_{\\text{Al}} = 0,40 \\times 27 = 10,80\\text{ tấn}$.\nĐáp án 12,71 tấn sai vì quên nhân hiệu suất $85\\%$; 21,60 tấn sai do tính nhầm hệ số; 9,18 tấn sai do tính nhầm độ tinh khiết."
+    },
+    {
+      "id": "hh12-c17b-q9",
+      "question": "[M3] Điện phân $200\\text{ mL}$ dung dịch $\\text{CuSO}_4\\ 0,5\\text{ M}$ với hai điện cực trơ, cường độ dòng điện $I = 5\\text{ A}$ trong thời gian $5790\\text{ giây}$ ($F = 96\\,500\\text{ C/mol}$, hiệu suất dòng điện $100\\%$). Tổng thể tích khí thoát ra ở cả hai điện cực (đo ở điều kiện chuẩn $25\\ ^\\circ\\text{C}, 1\\text{ bar}$) bằng bao nhiêu lít (làm tròn đến hàng phần mười)?",
+      "options": [
+        "3,1",
+        "1,9",
+        "1,2",
+        "4,3"
+      ],
+      "correctIndex": 0,
+      "explanation": "Bước 1: $n_e = \\frac{5 \\times 5790}{96\\,500} = 0,30\\text{ mol}$; $n_{\\text{Cu}^{2+}} = 0,2 \\times 0,5 = 0,10\\text{ mol}$.\nBước 2: Tại cathode ($-$): $\\text{Cu}^{2+}$ nhận $2 \\times 0,10 = 0,20\\text{ mol e}$ để tạo hết $\\text{Cu}$; lượng electron dư ($0,30 - 0,20 = 0,10\\text{ mol}$) khử $\\text{H}_2\\text{O}$ tạo $n_{\\text{H}_2} = \\frac{0,10}{2} = 0,05\\text{ mol}$.\nBước 3: Tại anode ($+$): chỉ có $\\text{H}_2\\text{O}$ bị oxi hóa tạo $n_{\\text{O}_2} = \\frac{0,30}{4} = 0,075\\text{ mol}$.\nBước 4: Tổng $n_{\\text{khí}} = 0,05 + 0,075 = 0,125\\text{ mol} \\implies V = 0,125 \\times 24,79 = 3,09875\\text{ L} \\approx 3,1\\text{ L}$.\nĐáp án 1,9 sai vì quên khí $\\text{H}_2$ ở cathode; 1,2 sai vì chỉ tính khí $\\text{H}_2$."
+    },
+    {
+      "id": "hh12-c17b-q10",
+      "question": "[M3] Điện phân $200\\text{ mL}$ dung dịch chứa hỗn hợp $\\text{CuSO}_4\\ 0,4\\text{ M}$ và $\\text{NaCl}\\ 0,6\\text{ M}$ với hai điện cực trơ, màng ngăn xốp, cường độ dòng điện $I = 2,5\\text{ A}$ trong thời gian $7720\\text{ giây}$. Coi thể tích dung dịch không đổi và bỏ qua sự bay hơi của nước. Giá trị $\\text{pH}$ của dung dịch thu được sau điện phân bằng bao nhiêu (làm tròn đến hàng phần mười)?",
+      "options": [
+        "1,0",
+        "0,7",
+        "13,0",
+        "2,0"
+      ],
+      "correctIndex": 1,
+      "explanation": "Bước 1: $n_e = \\frac{2,5 \\times 7720}{96\\,500} = 0,20\\text{ mol}$. Số mol ion ban đầu: $n_{\\text{Cu}^{2+}} = 0,08\\text{ mol}$; $n_{\\text{Cl}^-} = 0,12\\text{ mol}$.\nBước 2: Tại cathode ($-$): $\\text{Cu}^{2+}$ nhận $0,16\\text{ mol e} < 0,20\\text{ mol} \\implies$ lượng electron dư ($0,04\\text{ mol}$) khử $\\text{H}_2\\text{O}$ tạo $0,04\\text{ mol OH}^-$.\nBước 3: Tại anode ($+$): $\\text{Cl}^-$ nhường $0,12\\text{ mol e} < 0,20\\text{ mol} \\implies$ lượng electron dư ($0,08\\text{ mol}$) oxi hóa $\\text{H}_2\\text{O}$ sinh ra $0,08\\text{ mol H}^+$.\nBước 4: Sau trung hòa $\\text{H}^+$ và $\\text{OH}^-$, $n_{\\text{H}^+\\text{ dư}} = 0,08 - 0,04 = 0,04\\text{ mol} \\implies [\\text{H}^+] = \\frac{0,04}{0,2} = 0,2\\text{ M} \\implies \\text{pH} = -\\log(0,2) \\approx 0,7$.\nĐáp án 1,0 và 2,0 sai do tính nhầm nồng độ $\\text{H}^+$ dư; 13,0 sai do nhầm môi trường kiềm."
     }
   ]
 }

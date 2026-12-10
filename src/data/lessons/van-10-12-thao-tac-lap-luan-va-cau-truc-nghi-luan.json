@@ -82,6 +82,66 @@
       ],
       "correctIndex": 2,
       "explanation": "Đáp án C: Điện than phát thải cao (3) $\\to$ bị áp thuế làm tăng chi phí tuân thủ (1) $\\to$ mất lợi thế cạnh tranh về giá tại EU (2)."
+    },
+    {
+      "id": "van-c3-q6",
+      "question": "[M1 – Nhận diện thao tác] Đoạn văn sau sử dụng thao tác lập luận chính nào? *\"Nếu một truy vấn tìm kiếm truyền thống trên Google chỉ tiêu tốn khoảng 0,3 Wh điện năng, thì một truy vấn tích hợp AI tạo sinh tiêu thụ tới 2,9 Wh — tức gấp gần 10 lần.\"*",
+      "options": [
+        "Bác bỏ",
+        "So sánh",
+        "Bình luận",
+        "Giải thích"
+      ],
+      "correctIndex": 1,
+      "explanation": "Đáp án B (So sánh): Đặt hai đối tượng (truy vấn truyền thống 0,3 Wh vs truy vấn AI 2,9 Wh) cạnh nhau bằng từ đối chiếu \"Nếu... thì...\", \"gấp gần 10 lần\" để làm nổi bật mức chênh lệch."
+    },
+    {
+      "id": "van-c3-q7",
+      "question": "[M1 – Phân biệt thành phần] Trong mô hình 4 tầng của văn bản nghị luận (*Luận đề – Luận điểm – Lý lẽ – Bằng chứng*), thành phần nào đóng vai trò là **câu hỏi hoặc vấn đề lớn nhất bao trùm toàn bộ văn bản**?",
+      "options": [
+        "Bằng chứng",
+        "Lý lẽ",
+        "Luận đề",
+        "Thao tác phân tích"
+      ],
+      "correctIndex": 2,
+      "explanation": "Đáp án C (Luận đề): Luận đề là vấn đề trung tâm bao trùm cả bài viết; các luận điểm chỉ triển khai từng khía cạnh cụ thể của luận đề đó."
+    },
+    {
+      "id": "van-c3-q8",
+      "question": "[M2 – Phân biệt Giải thích vs Chứng minh] Đoạn trích: *\"Sở dĩ các thành phố lớn phải ưu tiên phát triển đường sắt đô thị là vì mỗi đoàn tàu metro có thể chuyên chở lượng hành khách tương đương hàng trăm xe ô tô cá nhân trên cùng một diện tích hành lang giao thông, giúp giải tỏa áp lực ùn tắc mặt đường.\"* Đoạn trích chủ yếu dùng thao tác nào?",
+      "options": [
+        "Giải thích (cắt nghĩa nguyên nhân bằng lý lẽ logic)",
+        "Bác bỏ (phủ nhận vai trò của giao thông công cộng)",
+        "Miêu tả (tả hình dáng đoàn tàu metro)",
+        "Tự sự (kể lại lịch sử ngành đường sắt)"
+      ],
+      "correctIndex": 0,
+      "explanation": "Đáp án A (Giải thích): Dùng cấu trúc \"Sở dĩ... là vì...\" để giải thích nguyên nhân tại sao phải ưu tiên đường sắt đô thị bằng chuỗi lý lẽ logic."
+    },
+    {
+      "id": "van-c3-q9",
+      "question": "[M2 – Vai trò dẫn chứng] Trong một bài viết nghị luận về an ninh năng lượng, tác giả trích dẫn dự báo của Cơ quan Năng lượng Quốc tế (IEA) rằng điện năng trung tâm dữ liệu tăng từ 460 TWh lên hơn 1.000 TWh nhằm mục đích gì?",
+      "options": [
+        "Thể hiện thái độ phản đối mọi tiến bộ của trí tuệ nhân tạo.",
+        "Cung cấp bằng chứng định lượng đáng tin cậy để chứng minh áp lực phụ tải điện đang tăng rất nhanh.",
+        "Thay thế hoàn toàn phần kết luận và giải pháp của bài viết.",
+        "Chuyển văn bản sang phong cách ngôn ngữ sinh hoạt."
+      ],
+      "correctIndex": 1,
+      "explanation": "Đáp án B: Số liệu từ tổ chức uy tín (IEA) đóng vai trò Bằng chứng thực tế củng cố độ tin cậy cho luận điểm về áp lực tiêu thụ điện của hạ tầng AI."
+    },
+    {
+      "id": "van-c3-q10",
+      "question": "[M3 – Đúng/Sai TSA All-or-Nothing] Xét 4 mệnh đề về cấu trúc lập luận: (a) *Luận điểm là vấn đề lớn nhất bao trùm toàn bài, còn luận đề là ý nhỏ của từng đoạn*; (b) *Thao tác bình luận thường đi kèm đánh giá đúng–sai, tốt–xấu và đề xuất giải pháp hành động*; (c) *Thao tác bác bỏ dùng để chỉ ra chỗ sai lầm hoặc phiến diện của một quan điểm đối lập*; (d) *Văn bản thông tin thường sắp xếp dữ liệu theo trình tự thời gian, nhân–quả hoặc phân loại kèm phương tiện phi ngôn ngữ*. Tổ hợp đúng là:",
+      "options": [
+        "(a) Sai, (b) Đúng, (c) Đúng, (d) Đúng",
+        "(a) Đúng, (b) Đúng, (c) Đúng, (d) Đúng",
+        "(a) Sai, (b) Sai, (c) Đúng, (d) Đúng",
+        "(a) Sai, (b) Đúng, (c) Sai, (d) Sai"
+      ],
+      "correctIndex": 0,
+      "explanation": "Đáp án A: (a) Sai (bị đảo ngược khái niệm: Luận đề mới bao trùm toàn bài, Luận điểm đại diện cho từng phần/đoạn); (b) Đúng; (c) Đúng; (d) Đúng."
     }
   ]
 }

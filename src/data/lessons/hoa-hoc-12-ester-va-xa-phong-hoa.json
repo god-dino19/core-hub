@@ -42,6 +42,21 @@
       "label": "Bẫy 2 — Ester gốc vinyl (tạo aldehyde)",
       "latex": "\\text{CH}_3\\text{COOCH}=\\text{CH}_2 + \\text{NaOH} \\xrightarrow{t^\\circ} \\text{CH}_3\\text{COONa} + \\text{CH}_3\\text{CHO}",
       "note": "Vinyl alcohol ($\\text{CH}_2=\\text{CH}-\\text{OH}$) kém bền tự chuyển vị ngay thành aldehyde $\\text{CH}_3\\text{CHO}$ (có khả năng tham gia phản ứng tráng bạc với thuốc thử Tollens)."
+    },
+    {
+      "label": "Phân dạng & Ví dụ mẫu — Dạng 1: Xà phòng hóa ester thường bằng bảo toàn khối lượng",
+      "latex": "m_{\\text{ester}} + m_{\\text{NaOH ban đầu}} = m_{\\text{rắn khan}} + m_{\\text{alcohol}}",
+      "note": "**Phương pháp 3 bước**:\n- Bước 1: So sánh $n_{\\text{NaOH}}$ và $n_{\\text{ester}}$ để xác định chất hết, chất dư (chú ý $\\text{NaOH}$ dư nằm lại trong rắn khan).\n- Bước 2: Viết biểu thức bảo toàn khối lượng tính $m_{\\text{alcohol}}$ hoặc $m_{\\text{muối}}$.\n- Bước 3: Tính $M_{\\text{alcohol}} = m_{\\text{alcohol}} / n_{\\text{ester}}$ hoặc $M_{\\text{muối}}$ để suy ra công thức ester.\n\n**Ví dụ mẫu**: Đun nóng $8,8\\text{ g}$ ethyl acetate với $150\\text{ mL}$ dung dịch $\\text{NaOH } 1\\text{ M}$, cô cạn sau phản ứng hoàn toàn thu được bao nhiêu gam chất rắn khan?\n\n**Lời giải chi tiết**: $n_{\\text{ester}} = 8,8 / 88 = 0,1\\text{ mol}$; $n_{\\text{NaOH}} = 0,15\\text{ mol}$ (dư $0,05\\text{ mol}$). Bảo toàn khối lượng: $m_{\\text{rắn}} = 8,8 + 0,15 \\times 40 - 0,1 \\times 46 = 10,2\\text{ g}$."
+    },
+    {
+      "label": "Phân dạng & Ví dụ mẫu — Dạng 2: Ester của phenol (tỉ lệ 1 : 2 NaOH)",
+      "latex": "\\text{RCOOC}_6\\text{H}_4\\text{R}' + 2\\text{NaOH} \\xrightarrow{t^\\circ} \\text{RCOONa} + \\text{R}'\\text{C}_6\\text{H}_4\\text{ONa} + \\text{H}_2\\text{O}",
+      "note": "**Phương pháp 3 bước**:\n- Bước 1: Kiểm tra tỉ lệ $n_{\\text{NaOH pứ}} / n_{\\text{ester}}$; nếu bằng $2$ (hoặc giữa $1$ và $2$ với hỗn hợp) thì kết luận có ester của phenol.\n- Bước 2: Lập hệ phương trình số mol ester thường ($x$) và ester của phenol ($y$) từ $n_{\\text{hh}}$ và $n_{\\text{NaOH}}$.\n- Bước 3: Tính $m_{\\text{rắn}} = m_{\\text{ester}} + m_{\\text{NaOH}} - m_{\\text{alcohol}} - m_{\\text{H}_2\\text{O}}$ (với $n_{\\text{H}_2\\text{O}} = y$).\n\n**Ví dụ mẫu**: Cho $0,1\\text{ mol}$ phenyl acetate ($\\text{CH}_3\\text{COOC}_6\\text{H}_5$) tác dụng vừa đủ với dung dịch $\\text{NaOH}$, cô cạn thu được bao nhiêu gam muối khan?\n\n**Lời giải chi tiết**: $n_{\\text{NaOH}} = 2 \\times 0,1 = 0,2\\text{ mol}$; $n_{\\text{H}_2\\text{O}} = 0,1\\text{ mol}$. Bảo toàn khối lượng: $m_{\\text{muối}} = 0,1 \\times 136 + 0,2 \\times 40 - 0,1 \\times 18 = 19,8\\text{ g}$."
+    },
+    {
+      "label": "Phân dạng & Ví dụ mẫu — Dạng 3: Phản ứng ester hóa có hiệu suất",
+      "latex": "\\text{RCOOH} + \\text{R}'\\text{OH} \\xrightleftharpoons{\\text{H}_2\\text{SO}_4\\text{ đặc},\\ t^\\circ} \\text{RCOOR}' + \\text{H}_2\\text{O} \\quad ; \\quad H = \\frac{n_{\\text{thực tế}}}{n_{\\text{lý thuyết}}} \\times 100\\%",
+      "note": "**Phương pháp 3 bước**:\n- Bước 1: Tính số mol carboxylic acid và alcohol ban đầu, xác định chất tính hiệu suất (chất ít mol hơn theo tỉ lệ phương trình).\n- Bước 2: Tính số mol ester lý thuyết theo chất hết.\n- Bước 3: Tính $m_{\\text{ester thực tế}} = n_{\\text{lý thuyết}} \\times M_{\\text{ester}} \\times H\\%$ (nếu tính ngược tìm lượng chất đầu thì chia cho $H\\%$) .\n\n**Ví dụ mẫu**: Đun nóng $12\\text{ g}$ acetic acid với $13,8\\text{ g}$ ethanol (xúc tác $\\text{H}_2\\text{SO}_4$ đặc), hiệu suất $60\\%$. Tính khối lượng ethyl acetate thu được.\n\n**Lời giải chi tiết**: $n_{\\text{CH}_3\\text{COOH}} = 0,2\\text{ mol}$; $n_{\\text{C}_2\\text{H}_5\\text{OH}} = 0,3\\text{ mol} \\implies$ tính theo acid ($0,2\\text{ mol}$). $m_{\\text{ester}} = 0,2 \\times 88 \\times 60\\% = 10,56\\text{ g}$."
     }
   ],
   "hsaStream": {
@@ -64,7 +79,7 @@
   "practice": [
     {
       "id": "hh12-c13-1-q1",
-      "question": "Hợp chất hữu cơ đơn chức $X$ (chứa $\\text{C}, \\text{H}, \\text{O}$) có phổ MS cho peak ion phân tử tại $m/z = 88$ và phổ IR có đỉnh hấp thụ mạnh ở $1740\\text{ cm}^{-1}$ nhưng không có tín hiệu hấp thụ ở vùng $3600\\text{–}2500\\text{ cm}^{-1}$. Cho $0,1\\text{ mol}$ $X$ tác dụng hoàn toàn với $150\\text{ mL}$ dung dịch $\\text{NaOH } 1,0\\text{ M}$, cô cạn dung dịch sau phản ứng thu được $10,2\\text{ g}$ chất rắn khan. Phân tử khối của alcohol sinh ra trong phản ứng là bao nhiêu?",
+      "question": "[M2] Hợp chất hữu cơ đơn chức $X$ (chứa $\\text{C}, \\text{H}, \\text{O}$) có phổ MS cho peak ion phân tử tại $m/z = 88$ và phổ IR có đỉnh hấp thụ mạnh ở $1740\\text{ cm}^{-1}$ nhưng không có tín hiệu hấp thụ ở vùng $3600\\text{–}2500\\text{ cm}^{-1}$. Cho $0,1\\text{ mol}$ $X$ tác dụng hoàn toàn với $150\\text{ mL}$ dung dịch $\\text{NaOH } 1,0\\text{ M}$, cô cạn dung dịch sau phản ứng thu được $10,2\\text{ g}$ chất rắn khan. Phân tử khối của alcohol sinh ra trong phản ứng là bao nhiêu?",
       "options": [
         "32",
         "46",
@@ -72,11 +87,11 @@
         "74"
       ],
       "correctIndex": 1,
-      "explanation": "Bước 1: Từ phổ IR (có peak $\\text{C}=\\text{O}$ ở $1740\\text{ cm}^{-1}$, không có $\\text{O}-\\text{H}$) và $M_X = 88 \\implies X$ là ester no, đơn chức, mạch hở $\\text{C}_4\\text{H}_8\\text{O}_2$.\nBước 2: Ta có $n_{\\text{NaOH ban đầu}} = 0,15 \\times 1,0 = 0,15\\text{ mol} > n_X = 0,1\\text{ mol} \\implies \\text{NaOH}$ dư.\nBước 3: Áp dụng bảo toàn khối lượng: $m_X + m_{\\text{NaOH ban đầu}} = m_{\\text{rắn khan}} + m_{\\text{alcohol}}$.\nThay số: $0,1 \\times 88 + 0,15 \\times 40 = 10,2 + m_{\\text{alcohol}} \\implies m_{\\text{alcohol}} = 14,8 - 10,2 = 4,6\\text{ g}$.\nBước 4: $M_{\\text{alcohol}} = \\frac{4,6}{0,1} = 46$ ($\\text{C}_2\\text{H}_5\\text{OH}$).\n**Chốt từ khóa**: Bảo toàn khối lượng tính luôn cả lượng $\\text{NaOH}$ dư trong rắn khan."
+      "explanation": "Bước 1: Từ phổ IR (có peak $\\text{C}=\\text{O}$ ở $1740\\text{ cm}^{-1}$, không có $\\text{O}-\\text{H}$) và $M_X = 88 \\implies X$ là ester no, đơn chức, mạch hở $\\text{C}_4\\text{H}_8\\text{O}_2$.\nBước 2: Ta có $n_{\\text{NaOH ban đầu}} = 0,15 \\times 1,0 = 0,15\\text{ mol} > n_X = 0,1\\text{ mol} \\implies \\text{NaOH}$ dư.\nBước 3: Áp dụng bảo toàn khối lượng: $m_X + m_{\\text{NaOH ban đầu}} = m_{\\text{rắn khan}} + m_{\\text{alcohol}}$.\nThay số: $0,1 \\times 88 + 0,15 \\times 40 = 10,2 + m_{\\text{alcohol}} \\implies m_{\\text{alcohol}} = 14,8 - 10,2 = 4,6\\text{ g}$.\nBước 4: $M_{\\text{alcohol}} = \\frac{4,6}{0,1} = 46$ ($\\text{C}_2\\text{H}_5\\text{OH}$).\nCác phương án nhiễu 32 ($\\text{CH}_3\\text{OH}$), 60 ($\\text{C}_3\\text{H}_7\\text{OH}$), 74 ($\\text{C}_4\\text{H}_9\\text{OH}$) sai do tính nhầm lượng $\\text{NaOH}$ dư hoặc quên cộng $\\text{NaOH}$ dư vào rắn khan.\n**Chốt từ khóa**: Bảo toàn khối lượng tính luôn cả lượng $\\text{NaOH}$ dư trong rắn khan."
     },
     {
       "id": "hh12-c13-1-q2",
-      "question": "Aspirin (acetylsalicylic acid, $\\text{CH}_3\\text{COO}-\\text{C}_6\\text{H}_4-\\text{COOH}$, $M = 180$) là thuốc giảm đau, hạ sốt phổ biến. Phân tử aspirin chứa đồng thời một nhóm $-\\text{COOH}$ và một nhóm ester gắn trực tiếp vào vòng thơm ở vị trí ortho. Phát biểu nào sau đây đúng về aspirin?",
+      "question": "[M1] Aspirin (acetylsalicylic acid, $\\text{CH}_3\\text{COO}-\\text{C}_6\\text{H}_4-\\text{COOH}$, $M = 180$) là thuốc giảm đau, hạ sốt phổ biến. Phân tử aspirin chứa đồng thời một nhóm $-\\text{COOH}$ và một nhóm ester gắn trực tiếp vào vòng thơm ở vị trí ortho. Phát biểu nào sau đây đúng về aspirin?",
       "options": [
         "Aspirin là hợp chất hữu cơ đa chức và tham gia phản ứng tráng bạc với thuốc thử Tollens.",
         "Aspirin là hợp chất hữu cơ tạp chức và không phản ứng với thuốc thử Tollens.",
@@ -84,11 +99,11 @@
         "Aspirin là hợp chất hữu cơ tạp chức và làm mất màu nước bromine ở điều kiện thường."
       ],
       "correctIndex": 1,
-      "explanation": "Phân tử aspirin chứa hai loại nhóm chức khác nhau là carboxylic acid ($-\\text{COOH}$) và ester ($-\\text{COO}-$) nên thuộc loại **hợp chất hữu cơ tạp chức**.\nAspirin không có nhóm aldehyde ($-\\text{CHO}$) nên **không phản ứng với thuốc thử Tollens**.\n**Chốt từ khóa**: Nhiều nhóm chức khác loại = tạp chức; không có $-\\text{CHO}$ = không tráng bạc."
+      "explanation": "Phân tử aspirin chứa hai loại nhóm chức khác nhau là carboxylic acid ($-\\text{COOH}$) và ester ($-\\text{COO}-$) nên thuộc loại **hợp chất hữu cơ tạp chức**. Aspirin không có nhóm aldehyde ($-\\text{CHO}$) nên **không phản ứng với thuốc thử Tollens**.\nPhương án A, C sai vì gọi sai loại chức và nhầm là tráng bạc được; phương án D sai vì aspirin không có nối đôi $\\text{C}=\\text{C}$ mạch hở hay nhóm $-\\text{OH}$ phenol tự do để làm mất màu nước $\\text{Br}_2$ ở điều kiện thường.\n**Chốt từ khóa**: Nhiều nhóm chức khác loại = tạp chức; không có $-\\text{CHO}$ = không tráng bạc."
     },
     {
       "id": "hh12-c13-1-q3",
-      "question": "Khi đun nóng $1\\text{ mol}$ aspirin ($\\text{CH}_3\\text{COO}-\\text{C}_6\\text{H}_4-\\text{COOH}$) với dung dịch $\\text{NaOH}$ dư, số mol $\\text{NaOH}$ phản ứng tối đa là bao nhiêu?",
+      "question": "[M2] Khi đun nóng $1\\text{ mol}$ aspirin ($\\text{CH}_3\\text{COO}-\\text{C}_6\\text{H}_4-\\text{COOH}$) với dung dịch $\\text{NaOH}$ dư, số mol $\\text{NaOH}$ phản ứng tối đa là bao nhiêu?",
       "options": [
         "1 mol",
         "2 mol",
@@ -96,11 +111,11 @@
         "4 mol"
       ],
       "correctIndex": 2,
-      "explanation": "Aspirin có 1 nhóm $-\\text{COOH}$ (tác dụng với $1\\text{ mol NaOH}$) và 1 nhóm ester của phenol $\\text{CH}_3\\text{COO}-\\text{C}_6\\text{H}_4-$ (tác dụng với $2\\text{ mol NaOH}$).\nPhương trình: $\\text{CH}_3\\text{COO}-\\text{C}_6\\text{H}_4-\\text{COOH} + 3\\text{NaOH} \\xrightarrow{t^\\circ} \\text{CH}_3\\text{COONa} + \\text{NaO}-\\text{C}_6\\text{H}_4-\\text{COONa} + 2\\text{H}_2\\text{O}$.\nTổng số mol $\\text{NaOH}$ phản ứng tối đa là **3 mol**.\n**Chốt từ khóa**: Ester của phenol tỉ lệ $1 : 2\\text{ NaOH}$, cộng thêm $1\\text{ NaOH}$ cho $-\\text{COOH}$."
+      "explanation": "Aspirin có 1 nhóm $-\\text{COOH}$ (tác dụng với $1\\text{ mol NaOH}$) và 1 nhóm ester của phenol $\\text{CH}_3\\text{COO}-\\text{C}_6\\text{H}_4-$ (tác dụng với $2\\text{ mol NaOH}$).\nPhương trình: $\\text{CH}_3\\text{COO}-\\text{C}_6\\text{H}_4-\\text{COOH} + 3\\text{NaOH} \\xrightarrow{t^\\circ} \\text{CH}_3\\text{COONa} + \\text{NaO}-\\text{C}_6\\text{H}_4-\\text{COONa} + 2\\text{H}_2\\text{O}$.\nTổng số mol $\\text{NaOH}$ phản ứng tối đa là **3 mol**. Các đáp án 1 mol, 2 mol (quên tính nhóm $-\\text{COOH}$ hoặc quên thủy phân ester phenol tỉ lệ 1:2) và 4 mol đều sai.\n**Chốt từ khóa**: Ester của phenol tỉ lệ $1 : 2\\text{ NaOH}$, cộng thêm $1\\text{ NaOH}$ cho $-\\text{COOH}$."
     },
     {
       "id": "hh12-c13-1-q4",
-      "question": "Từ $13,8\\text{ g}$ salicylic acid ($\\text{HO}-\\text{C}_6\\text{H}_4-\\text{COOH}$, $M = 138$) phản ứng với lượng dư acetic anhydride để tổng hợp aspirin ($M = 180$), hiệu suất phản ứng đạt $80\\%$. Khối lượng aspirin thu được là bao nhiêu gam?",
+      "question": "[M2] Từ $13,8\\text{ g}$ salicylic acid ($\\text{HO}-\\text{C}_6\\text{H}_4-\\text{COOH}$, $M = 138$) phản ứng với lượng dư acetic anhydride để tổng hợp aspirin ($M = 180$), hiệu suất phản ứng đạt $80\\%$. Khối lượng aspirin thu được là bao nhiêu gam?",
       "options": [
         "14,4 g",
         "18,0 g",
@@ -108,7 +123,79 @@
         "22,5 g"
       ],
       "correctIndex": 0,
-      "explanation": "Bước 1: Tính số mol salicylic acid: $n_{\\text{salicylic acid}} = \\frac{13,8}{138} = 0,1\\text{ mol}$.\nBước 2: Theo tỉ lệ phương trình $1 : 1$, số mol aspirin lý thuyết là $0,1\\text{ mol}$.\nBước 3: Do hiệu suất đạt $80\\%$, khối lượng aspirin thực tế thu được là: $m = 0,1 \\times 180 \\times 0,8 = 14,4\\text{ g}$.\n**Chốt từ khóa**: Tính thuận (tìm khối lượng sản phẩm) $\\implies$ nhân hiệu suất $H\\%$."
+      "explanation": "Bước 1: Tính số mol salicylic acid: $n_{\\text{salicylic acid}} = \\frac{13,8}{138} = 0,1\\text{ mol}$.\nBước 2: Theo tỉ lệ phương trình $1 : 1$, số mol aspirin lý thuyết là $0,1\\text{ mol}$.\nBước 3: Do hiệu suất đạt $80\\%$, khối lượng aspirin thực tế thu được là: $m = 0,1 \\times 180 \\times 0,8 = 14,4\\text{ g}$.\nĐáp án 18,0 g sai vì quên nhân hiệu suất; 22,5 g sai vì chia cho 0,8 thay vì nhân; 11,52 g sai do tính nhầm hệ số.\n**Chốt từ khóa**: Tính thuận (tìm khối lượng sản phẩm) $\\implies$ nhân hiệu suất $H\\%$."
+    },
+    {
+      "id": "hh12-c13-1-q5",
+      "question": "[M1] Ester có công thức cấu tạo $\\text{HCOOC}_2\\text{H}_5$ có tên gọi theo danh pháp thay thế là gì?",
+      "options": [
+        "Methyl acetate",
+        "Ethyl formate",
+        "Ethyl methanoate",
+        "Methyl ethanoate"
+      ],
+      "correctIndex": 2,
+      "explanation": "Gốc alcohol $-\\text{C}_2\\text{H}_5$ là **ethyl**, phần acid $\\text{HCOO}-$ (1 nguyên tử C, từ methanoic acid) đổi đuôi thành **methanoate**. Tên thay thế chuẩn IUPAC là **ethyl methanoate** (tên gốc-chức thông thường là ethyl formate). Methyl acetate / methyl ethanoate ứng với $\\text{CH}_3\\text{COOCH}_3$ nên sai.\n**Chốt từ khóa**: Đọc tên gốc $\\text{R}'$ trước + tên gốc acid đổi đuôi `-ic` thành `-ate`."
+    },
+    {
+      "id": "hh12-c13-1-q6",
+      "question": "[M1] Xét các phát biểu về tính chất vật lí và phản ứng thủy phân của ester:\n(a) Các ester hầu như không tan trong nước và có nhiệt độ sôi thấp hơn carboxylic acid có cùng phân tử khối.\n(b) Isoamyl acetate là ester có mùi thơm đặc trưng của chuối chín.\n(c) Phản ứng thủy phân ester trong môi trường acid xảy ra một chiều và hoàn toàn.\n(d) Thủy phân vinyl acetate ($\\text{CH}_3\\text{COOCH}=\\text{CH}_2$) bằng dung dịch $\\text{NaOH}$ đun nóng thu được muối và aldehyde.\n\nTổ hợp nhận định Đúng/Sai theo thứ tự (a)–(b)–(c)–(d) là:",
+      "options": [
+        "Đúng – Đúng – Sai – Đúng",
+        "Đúng – Sai – Sai – Đúng",
+        "Sai – Đúng – Đúng – Sai",
+        "Đúng – Đúng – Đúng – Sai"
+      ],
+      "correctIndex": 0,
+      "explanation": "(a) **Đúng**: Ester không tạo được liên kết hydrogen giữa các phân tử nên nhiệt độ sôi thấp hơn acid/alcohol tương ứng và ít tan trong nước.\n(b) **Đúng**: Isoamyl acetate có mùi chuối chín.\n(c) **Sai**: Thủy phân ester trong môi trường acid là phản ứng **thuận nghịch**, không hoàn toàn.\n(d) **Đúng**: Vinyl alcohol kém bền tự chuyển vị thành $\\text{CH}_3\\text{CHO}$.\nCác tổ hợp khác sai ở nhận định (c) hoặc (b), (d)."
+    },
+    {
+      "id": "hh12-c13-1-q7",
+      "question": "[M2] Chất hữu cơ $X$ có công thức phân tử $\\text{C}_4\\text{H}_6\\text{O}_2$. Khi đun nóng $X$ với dung dịch $\\text{NaOH}$, thu được dung dịch chứa muối sodium và một hợp chất hữu cơ $Y$ có khả năng tham gia phản ứng tráng bạc với thuốc thử Tollens. Công thức cấu tạo phù hợp của $X$ là:",
+      "options": [
+        "$\\text{CH}_2=\\text{CH}-\\text{COOCH}_3$",
+        "$\\text{CH}_3\\text{COOCH}=\\text{CH}_2$",
+        "$\\text{HCOOCH}=\\text{CH}-\\text{CH}_3$",
+        "Cả B và C đều đúng"
+      ],
+      "correctIndex": 3,
+      "explanation": "Cả $\\text{CH}_3\\text{COOCH}=\\text{CH}_2$ (tạo $\\text{CH}_3\\text{CHO}$) và $\\text{HCOOCH}=\\text{CH}-\\text{CH}_3$ (tạo muối $\\text{HCOONa}$ và $\\text{CH}_3\\text{CH}_2\\text{CHO}$, cả hai đều tráng bạc) đều thỏa mãn. Phương án A ($\\text{CH}_2=\\text{CH}-\\text{COOCH}_3$) tạo muối sodium acrylate và $\\text{CH}_3\\text{OH}$ đều không tráng bạc nên loại."
+    },
+    {
+      "id": "hh12-c13-1-q8",
+      "question": "[M3] Cho $19,68\\text{ g}$ hỗn hợp $E$ gồm ethyl acetate ($\\text{C}_4\\text{H}_8\\text{O}_2$, $M = 88$) và phenyl acetate ($\\text{C}_8\\text{H}_8\\text{O}_2$, $M = 136$) tác dụng hoàn toàn với $300\\text{ mL}$ dung dịch $\\text{NaOH } 1,0\\text{ M}$. Cô cạn dung dịch sau phản ứng thu được $25,64\\text{ g}$ chất rắn khan. Tính phần trăm khối lượng của phenyl acetate trong hỗn hợp $E$ (làm tròn kết quả đến hàng phần mười).",
+      "options": [
+        "55,3",
+        "44,7",
+        "67,2",
+        "32,8"
+      ],
+      "correctIndex": 0,
+      "explanation": "Bước 1: Đặt $n_{\\text{ethyl acetate}} = x\\text{ mol}$, $n_{\\text{phenyl acetate}} = y\\text{ mol}$. Ta có: $88x + 136y = 19,68$ (1).\nBước 2: Số mol $\\text{NaOH}$ ban đầu $= 0,3\\text{ mol}$. Bảo toàn khối lượng: $m_E + m_{\\text{NaOH}} = m_{\\text{rắn}} + m_{\\text{C}_2\\text{H}_5\\text{OH}} + m_{\\text{H}_2\\text{O}} \\implies 19,68 + 0,3 \\times 40 = 25,64 + 46x + 18y \\implies 46x + 18y = 6,04$ (2).\nBước 3: Giải hệ (1) và (2) được $x = 0,10\\text{ mol}$ và $y = 0,08\\text{ mol}$ (kiểm tra $\\text{NaOH}$ phản ứng $= 0,10 + 2 \\times 0,08 = 0,26 < 0,30$, $\\text{NaOH}$ dư nên hai ester phản ứng hết).\nBước 4: $\\%m_{\\text{phenyl acetate}} = \\frac{0,08 \\times 136}{19,68} \\times 100\\% = 55,28\\% \\approx 55,3\\%$.\nPhương án 44,7 là phần trăm của ethyl acetate; 67,2 và 32,8 sai do tính thiếu $\\text{H}_2\\text{O}$ hoặc $\\text{NaOH}$ dư."
+    },
+    {
+      "id": "hh12-c13-1-q9",
+      "question": "[M3] Hợp chất hữu cơ $Z$ mạch hở, không phân nhánh, có công thức phân tử $\\text{C}_5\\text{H}_8\\text{O}_4$. Phổ IR của $Z$ có đỉnh hấp thụ mạnh ở $1735\\text{ cm}^{-1}$, không có tín hiệu ở vùng $3600\\text{–}2500\\text{ cm}^{-1}$. Thủy phân hoàn toàn $0,1\\text{ mol}$ $Z$ bằng lượng vừa đủ dung dịch $\\text{NaOH}$ thu được $14,8\\text{ g}$ một muối duy nhất và một alcohol $T$. Cho $T$ tác dụng với $\\text{Na}$ dư thu được $2,479\\text{ L}$ khí $\\text{H}_2$ (đkc). Tên gọi của $Z$ là:",
+      "options": [
+        "Dimethyl malonate",
+        "Diethyl oxalate",
+        "Ethyl methyl oxalate",
+        "Ethylene diacetate"
+      ],
+      "correctIndex": 0,
+      "explanation": "Bước 1: $Z$ ($\text{C}_5\\text{H}_8\\text{O}_4$) có đỉnh $\\text{C}=\\text{O}$ ở $1735\\text{ cm}^{-1}$ và không có $\\text{O}-\\text{H}$ $\\implies Z$ là diester no, mạch hở.\nBước 2: Thủy phân $0,1\\text{ mol}$ $Z$ tạo $14,8\\text{ g}$ muối duy nhất $\\implies M_{\\text{muối}} = 148$ (nếu muối 2 chức $\\text{R(COONa)}_2$ thì $\\text{R} = 148 - 2 \\times 67 = 14$, tức $-\\text{CH}_2-$, muối là $\\text{CH}_2(\\text{COONa})_2$, sodium malonate). $n_{\\text{H}_2} = 0,1\\text{ mol} = n_Z \\implies T$ là alcohol đơn chức ($0,2\\text{ mol}$ $T$ sinh $0,1\\text{ mol H}_2$), tức $T$ là $\\text{CH}_3\\text{OH}$.\nBước 3: Vậy $Z$ là $\\text{CH}_3\\text{OOC}-\\text{CH}_2-\\text{COOCH}_3$ (**dimethyl malonate**). Diethyl oxalate ($\text{C}_6\\text{H}_{10}\\text{O}_4$) và ethylene diacetate ($\text{C}_6\\text{H}_{10}\\text{O}_4$) sai công thức phân tử; ethyl methyl oxalate tạo hỗn hợp 2 alcohol nên loại."
+    },
+    {
+      "id": "hh12-c13-1-q10",
+      "question": "[M3] Trong phòng thí nghiệm, một học sinh điều chế hương liệu mùi chuối chín (isoamyl acetate, $M = 130$) bằng cách đun hồi lưu $12,0\\text{ g}$ acetic acid với $13,2\\text{ g}$ isoamyl alcohol ($\\text{C}_5\\text{H}_{11}\\text{OH}$, $M = 88$) có xúc tác $\\text{H}_2\\text{SO}_4$ đặc. Sau khi tách rửa và làm khan, học sinh thu được $12,6\\text{ mL}$ isoamyl acetate tinh khiết (khối lượng riêng $D = 0,876\\text{ g/mL}$). Hiệu suất của phản ứng ester hóa đạt được là bao nhiêu phần trăm (làm tròn đến hàng phần mười)?",
+      "options": [
+        "56,6",
+        "42,4",
+        "68,0",
+        "73,5"
+      ],
+      "correctIndex": 0,
+      "explanation": "Bước 1: Tính số mol các chất đầu: $n_{\\text{CH}_3\\text{COOH}} = \\frac{12,0}{60} = 0,20\\text{ mol}$; $n_{\\text{isoamyl alcohol}} = \\frac{13,2}{88} = 0,15\\text{ mol}$. Vì $0,15 < 0,20$ nên hiệu suất tính theo isoamyl alcohol ($0,15\\text{ mol}$).\nBước 2: Khối lượng isoamyl acetate thực tế thu được: $m_{\\text{tt}} = V \\cdot D = 12,6 \\times 0,876 = 11,0376\\text{ g} \\implies n_{\\text{tt}} = \\frac{11,0376}{130} = 0,0849\\text{ mol}$.\nBước 3: Hiệu suất $H = \\frac{0,0849}{0,15} \\times 100\\% \\approx 56,6\\%$.\nPhương án 42,4 sai do tính hiệu suất theo acid; 68,0 và 73,5 sai do quên nhân khối lượng riêng $D$."
     }
   ]
 }

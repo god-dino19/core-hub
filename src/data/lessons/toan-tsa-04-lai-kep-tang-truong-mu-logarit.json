@@ -17,6 +17,21 @@
       "label": "Công thức Vay trả góp (Trả cuối mỗi kì)",
       "latex": "A(1+r)^n - X\\cdot\\frac{(1+r)^n - 1}{r} = 0 \\Longrightarrow X = \\frac{A \\cdot r(1+r)^n}{(1+r)^n - 1}",
       "note": "Có thể nhớ nhanh quy tắc: Dư nợ mới = (Dư nợ cũ)(1+r) − X."
+    },
+    {
+      "label": "Phân dạng & Ví dụ mẫu — Dạng 1: Lãi kép gửi một lần & Khấu hao tài sản",
+      "latex": "T_n = A(1 + r)^n \\;(\\text{tăng}) \\qquad | \\qquad T_n = A(1 - r)^n \\;(\\text{khấu hao giảm})",
+      "note": "**Phương pháp 3 bước:** Bước 1: Quy đổi lãi suất $r$ và tổng số kì hạn $n$ về **cùng một đơn vị thời gian** (tháng, quý hoặc năm). Bước 2: Thay vào $T_n = A(1 \\pm r)^n$ (dấu $+$ cho gửi tiết kiệm/tăng trưởng; dấu $-$ cho khấu hao/giảm giá). Bước 3: Nếu tìm $n$, dùng $\\log_{1\\pm r}(T_n / A)$ rồi làm tròn lên $\\lceil n \\rceil$ khi đề yêu cầu *\"ít nhất / vượt quá\"*.\\n\\n**Ví dụ mẫu:** Gửi $200$ triệu đồng kì hạn $1$ tháng với lãi suất $6\\%/\\text{năm}$ (ghép lãi hằng tháng). Sau $2$ năm thu được bao nhiêu tiền?\\n\\n**Lời giải chi tiết:** Quy đổi về đơn vị tháng: $r = \\frac{6\\%}{12} = 0{,}5\\% = 0{,}005$/tháng, $n = 2 \\times 12 = 24$ tháng. Số tiền thu được: $T_{24} = 200(1{,}005)^{24} \\approx 225{,}43$ triệu đồng."
+    },
+    {
+      "label": "Phân dạng & Ví dụ mẫu — Dạng 2: Gửi tiết kiệm định kì & Vay trả góp ngân hàng",
+      "latex": "\\text{Gửi đầu kì: } T_n = \\frac{A(1+r)}{r}\\left[(1+r)^n - 1\\right] \\qquad | \\qquad \\text{Trả góp: } X = \\frac{A\\cdot r(1+r)^n}{(1+r)^n - 1}",
+      "note": "**Phương pháp 3 bước:** Bước 1: Phân biệt rõ **gửi đều đặn đầu mỗi kì** (tích lũy tăng dần) hay **vay một cục rồi trả góp cuối mỗi kì** (dư nợ giảm về $0$). Bước 2: Quy đổi $r$ và $n$ về cùng đơn vị kì hạn (thường là tháng). Bước 3: Nhập nguyên biểu thức phân số vào Casio (nếu tìm $n$ hoặc $r$, dùng `SOLVE`).\\n\\n**Ví dụ mẫu:** Đầu mỗi tháng gửi $5$ triệu đồng vào ngân hàng với lãi suất $0{,}5\\%/\\text{tháng}$. Sau $12$ tháng (ngay trước lần gửi thứ 13) có bao nhiêu tiền?\\n\\n**Lời giải chi tiết:** Áp dụng công thức gửi đầu kì: $T_{12} = \\frac{5(1{,}005)}{0{,}005}\\left[(1{,}005)^{12} - 1\\right] \\approx 1005 \\times 0{,}0616778 \\approx 61{,}99$ triệu đồng."
+    },
+    {
+      "label": "Phân dạng & Ví dụ mẫu — Dạng 3: Mô hình Tăng trưởng mũ & Phân rã phóng xạ liên tục",
+      "latex": "N(t) = N_0 \\cdot e^{kt} \\qquad | \\qquad m(t) = m_0 \\cdot 2^{-t/T}",
+      "note": "**Phương pháp 3 bước:** Bước 1: Xác định đại lượng ban đầu $N_0$ (tại $t = 0$) và dữ kiện tại thời điểm mốc $t_1$ để tìm hằng số tăng trưởng $k$ (hoặc chu kỳ bán rã $T$). Bước 2: Nếu nhận ra tỉ lệ lũy thừa đẹp (ví dụ sau $t_1$ tăng gấp $2$ hoặc giảm một nửa), viết thẳng dưới dạng $N_0 \\cdot 2^{\\pm t/t_1}$ để không phải tính $k$ lẻ. Bước 3: Thay $t$ cần tìm vào bấm máy hoặc lấy $\\ln$ để giải $t$.\\n\\n**Ví dụ mẫu:** Một mẫu chất phóng xạ có chu kỳ bán rã $T = 8$ giờ, khối lượng ban đầu $m_0 = 640\\text{ g}$. Sau $20$ giờ khối lượng còn lại là bao nhiêu?\\n\\n**Lời giải chi tiết:** Thay $t = 20, T = 8$ vào $m(20) = 640 \\cdot 2^{-20/8} = 640 \\cdot 2^{-2{,}5} \\approx 113{,}14\\text{ g}$."
     }
   ],
   "tsaStream": {
@@ -38,10 +53,24 @@
         "10 năm"
       ],
       "correctIndex": 0,
-      "explanation": "Ta có $50(1{,}06)^n > 80 \\Leftrightarrow (1{,}06)^n > 1{,}6 \\Leftrightarrow n > \\log_{1{,}06}(1{,}6) \\approx 8{,}066$. Do số năm nguyên và cần vượt quá $80$ triệu nên phải chọn ít nhất $n = 9$ năm."
+      "explanation": "Ta có $50(1{,}06)^n > 80 \\Leftrightarrow (1{,}06)^n > 1{,}6 \\Leftrightarrow n > \\log_{1{,}06}(1{,}6) \\approx 8{,}066$. Do số năm nguyên và cần vượt quá $80$ triệu nên phải chọn ít nhất $n = 9$ năm. Sau $8$ năm chỉ được $50(1{,}06)^8 \\approx 79{,}69 < 80$ triệu; $7$ năm càng thiếu; $10$ năm không phải ít nhất."
     },
     {
       "id": "tsa-m04-q2",
+      "question": "[M1] Một người gửi $100$ triệu đồng vào ngân hàng theo thể thức lãi kép với lãi suất $0{,}5\\%/\\text{tháng}$. Sau đúng $1$ năm ($12$ tháng), tổng số tiền người đó nhận được gần nhất với:",
+      "options": ["$106{,}17$ triệu đồng", "$106{,}00$ triệu đồng", "$160{,}00$ triệu đồng", "$105{,}12$ triệu đồng"],
+      "correctIndex": 0,
+      "explanation": "Áp dụng công thức lãi kép $T_{12} = 100(1 + 0{,}005)^{12} \\approx 106{,}16778 \\approx 106{,}17$ triệu đồng. $106{,}00$ là lỗi tính lãi đơn ($100 + 100\\cdot 0{,}5\\% \\cdot 12$); $160{,}00$ là lỗi nhập nhầm $r = 5\\%$; $105{,}12$ sai."
+    },
+    {
+      "id": "tsa-m04-q3",
+      "question": "[M1] Một đồng vị phóng xạ có chu kỳ bán rã $T = 10$ ngày. Ban đầu có $80\\text{ g}$ đồng vị này. Sau $30$ ngày, khối lượng đồng vị còn lại là:",
+      "options": ["$10\\text{ g}$", "$20\\text{ g}$", "$40\\text{ g}$", "$5\\text{ g}$"],
+      "correctIndex": 0,
+      "explanation": "Sau $t = 30$ ngày $= 3$ chu kỳ bán rã ($30/10 = 3$), khối lượng còn lại là $m = 80 \\cdot 2^{-3} = \\frac{80}{8} = 10\\text{ g}$. $40\\text{ g}$ và $20\\text{ g}$ ứng với $1$ và $2$ chu kỳ; $5\\text{ g}$ ứng với $4$ chu kỳ."
+    },
+    {
+      "id": "tsa-m04-q4",
       "question": "[M2] Một chiếc máy CNC có giá mua mới là $500$ triệu đồng. Sau mỗi năm sử dụng, giá trị của máy giảm đi $12\\%$ so với giá trị năm trước đó. Sau $5$ năm sử dụng, giá trị còn lại của máy gần nhất với giá trị nào?",
       "options": [
         "$263{,}87$ triệu đồng",
@@ -50,10 +79,10 @@
         "$232{,}15$ triệu đồng"
       ],
       "correctIndex": 0,
-      "explanation": "Khấu hao mỗi năm $12\\%$ nên còn lại $88\\% = 0{,}88$. Sau $5$ năm: $T_5 = 500 \\cdot (0{,}88)^5 \\approx 263{,}87$ triệu đồng. Bẫy hay gặp: lấy $500 \\cdot (1 - 5\\cdot 0{,}12) = 200$ triệu (tính theo lãi đơn)."
+      "explanation": "Khấu hao mỗi năm $12\\%$ nên còn lại $88\\% = 0{,}88$. Sau $5$ năm: $T_5 = 500 \\cdot (0{,}88)^5 \\approx 263{,}87$ triệu đồng. Bẫy hay gặp: $200{,}00$ triệu là lỗi tính theo khấu hao đơn $500(1 - 5\\cdot 0{,}12)$; $299{,}85$ là giá trị sau $4$ năm; $232{,}15$ là sau $6$ năm."
     },
     {
-      "id": "tsa-m04-q3",
+      "id": "tsa-m04-q5",
       "question": "[M2] Số lượng vi khuẩn trong môi trường nuôi cấy tăng theo công thức $N(t) = N_0 \\cdot e^{kt}$. Biết lúc đầu có $1000$ con và sau $2$ giờ tăng lên $4000$ con. Sau $5$ giờ kể từ lúc đầu, số lượng vi khuẩn là:",
       "options": [
         "$32\\,000$ con",
@@ -62,10 +91,29 @@
         "$10\\,000$ con"
       ],
       "correctIndex": 0,
-      "explanation": "Sau $2$ giờ, số vi khuẩn tăng gấp $4 = 2^2$ lần, tức cứ mỗi $1$ giờ lại tăng gấp $2$ lần! Do đó sau $5$ giờ: $N(5) = 1000 \\cdot 2^5 = 32\\,000$ con (không cần bấm $k = \\frac{\\ln 4}{2}$ dài dòng!)."
+      "explanation": "Sau $2$ giờ, số vi khuẩn tăng gấp $4 = 2^2$ lần, tức cứ mỗi $1$ giờ lại tăng gấp $2$ lần! Do đó sau $5$ giờ: $N(5) = 1000 \\cdot 2^5 = 32\\,000$ con. $16\\,000$ là tại $t=4$; $64\\,000$ là tại $t=6$; $10\\,000$ là tăng tuyến tính sai."
     },
     {
-      "id": "tsa-m04-q4",
+      "id": "tsa-m04-q6",
+      "question": "[M2] Điền đáp án số: Một người gửi tiết kiệm đầu mỗi tháng $5$ triệu đồng vào ngân hàng với lãi suất $0{,}5\\%/\\text{tháng}$. Hỏi ngay sau $12$ tháng (trước lần gửi thứ 13), tổng số tiền người đó có được là bao nhiêu triệu đồng (làm tròn đến hàng phần trăm)?",
+      "options": ["$61{,}99$", "$60{,}00$", "$61{,}68$", "$63{,}41$"],
+      "correctIndex": 0,
+      "explanation": "Áp dụng công thức gửi định kì đầu mỗi tháng: $T_{12} = \\frac{5(1{,}005)}{0{,}005}\\left[(1{,}005)^{12} - 1\\right] \\approx 61{,}986... \\approx 61{,}99$ triệu đồng. $60{,}00$ là tiền gốc không lãi ($5\\times 12$); $61{,}68$ là công thức gửi **cuối** tháng (thiếu nhân $1{,}005$); $63{,}41$ sai."
+    },
+    {
+      "id": "tsa-m04-q7",
+      "question": "[M2] Đánh giá tính đúng/sai của 4 mệnh đề sau về bài toán tài chính và tăng trưởng mũ:\n(a) Nếu lãi suất là $8\\%/\\text{năm}$ ghép lãi theo quý, thì lãi suất mỗi quý là $2\\%$.\n(b) Nếu dân số tăng trưởng theo công thức $P(t) = P_0 e^{0{,}02t}$ ($t$ tính bằng năm), thì thời gian dân số tăng gấp đôi là $\\frac{\\ln 2}{0{,}02} \\approx 34{,}66$ năm.\n(c) Gửi tiết kiệm $100$ triệu lãi suất $6\\%/\\text{năm}$ ghép lãi hằng tháng luôn cho tiền lãi ít hơn ghép lãi hằng năm.\n(d) Nếu số tiền sau $n$ kì thỏa $100(1{,}01)^n > 150$ cho $n > 40{,}75$, thì cần ít nhất $41$ kì hạn.",
+      "options": [
+        "(a) Đúng, (b) Đúng, (c) Sai, (d) Đúng",
+        "(a) Đúng, (b) Đúng, (c) Đúng, (d) Đúng",
+        "(a) Sai, (b) Đúng, (c) Sai, (d) Đúng",
+        "(a) Đúng, (b) Sai, (c) Sai, (d) Đúng"
+      ],
+      "correctIndex": 0,
+      "explanation": "(a) Đúng: một năm có $4$ quý nên $r_{\\text{quý}} = 8\\% / 4 = 2\\%$. (b) Đúng: $e^{0{,}02t} = 2 \\iff t = \\frac{\\ln 2}{0{,}02} \\approx 34{,}66$ năm. (c) Sai: ghép lãi hằng tháng cho lãi mẹ đẻ lãi con nhiều kì hơn nên lãi thực nhận $(1 + 0{,}06/12)^{12} - 1 \\approx 6{,}17\\% > 6\\%$ (nhiều hơn ghép lãi hằng năm). (d) Đúng: làm tròn lên $\\lceil 40{,}75 \\rceil = 41$."
+    },
+    {
+      "id": "tsa-m04-q8",
       "question": "[M3] Một sinh viên vay $60$ triệu đồng mua laptop trả góp trong $12$ tháng với lãi suất $1\\%/\\text{tháng}$. Mỗi tháng trả một số tiền cố định $X$ vào cuối tháng. Giá trị của $X$ gần nhất với số nào (triệu đồng)?",
       "options": [
         "$5{,}33$ triệu",
@@ -74,19 +122,31 @@
         "$6{,}00$ triệu"
       ],
       "correctIndex": 0,
-      "explanation": "Áp dụng công thức trả góp: $X = \\frac{60 \\cdot 0{,}01 \\cdot (1{,}01)^{12}}{(1{,}01)^{12} - 1} \\approx \\frac{0{,}6 \\cdot 1{,}126825}{0{,}126825} \\approx 5{,}33$ triệu đồng/tháng."
+      "explanation": "Áp dụng công thức trả góp: $X = \\frac{60 \\cdot 0{,}01 \\cdot (1{,}01)^{12}}{(1{,}01)^{12} - 1} \\approx \\frac{0{,}6 \\cdot 1{,}126825}{0{,}126825} \\approx 5{,}33$ triệu đồng/tháng. $5{,}00$ triệu là lỗi chia đều $60/12$ mà quên tính lãi; $5{,}60$ là lỗi cộng thẳng $1\\%$ của $60$ ($5+0{,}6$); $6{,}00$ sai."
     },
     {
-      "id": "tsa-m04-q5",
-      "question": "[M3] Dân số một thành phố năm 2025 là $2$ triệu người, tỉ lệ tăng dân số tự nhiên hằng năm là $1{,}5\\%$. Giả sử tỉ lệ này không đổi, vào năm nào dân số thành phố lần đầu tiên chạm mốc $2{,}5$ triệu người?",
+      "id": "tsa-m04-q9",
+      "question": "[M3] Điền đáp án số: Dân số một thành phố năm 2025 là $2$ triệu người, tỉ lệ tăng dân số tự nhiên hằng năm là $1{,}5\\%$. Giả sử tỉ lệ này không đổi, vào năm nào dân số thành phố lần đầu tiên chạm mốc $2{,}5$ triệu người (nhập số năm dạng 4 chữ số)?",
       "options": [
-        "Năm 2040",
-        "Năm 2039",
-        "Năm 2041",
-        "Năm 2038"
+        "$2040$",
+        "$2039$",
+        "$2041$",
+        "$2038$"
       ],
       "correctIndex": 0,
-      "explanation": "Ta có $2(1{,}015)^n \\ge 2{,}5 \\Leftrightarrow (1{,}015)^n \\ge 1{,}25 \\Leftrightarrow n \\ge \\log_{1{,}015}(1{,}25) \\approx 14{,}99$. Vậy cần $n = 15$ năm sau năm 2025, tức năm $2025 + 15 = 2040$."
+      "explanation": "Ta có $2(1{,}015)^n \\ge 2{,}5 \\Leftrightarrow (1{,}015)^n \\ge 1{,}25 \\Leftrightarrow n \\ge \\log_{1{,}015}(1{,}25) \\approx 14{,}99$. Vậy cần $n = 15$ năm sau năm 2025, tức năm $2025 + 15 = 2040$. Năm $2039$ ($n=14$) mới đạt $2{,}463$ triệu $< 2{,}5$; $2041$ không phải lần đầu."
+    },
+    {
+      "id": "tsa-m04-q10",
+      "question": "[M3] Đánh giá tính đúng/sai của 4 mệnh đề sau về một bài toán Hóa – Sinh thực tế: Dung dịch chứa chất kháng sinh có nồng độ ban đầu $C_0 = 80\\text{ mg/lít}$ bị phân hủy trong cơ thể theo quy luật $C(t) = C_0 \\cdot e^{-kt}$. Biết sau $4$ giờ nồng độ giảm còn $40\\text{ mg/lít}$.\n(a) Chu kỳ bán hủy (thời gian giảm một nửa nồng độ) của thuốc là $T = 4$ giờ.\n(b) Hệ số phân hủy $k = \\frac{\\ln 2}{4} \\approx 0{,}1733\\text{ giờ}^{-1}$.\n(c) Sau $12$ giờ, nồng độ thuốc còn lại trong máu là $10\\text{ mg/lít}$.\n(d) Để nồng độ thuốc giảm xuống dưới $5\\text{ mg/lít}$, cần thời gian ít nhất là $15$ giờ.",
+      "options": [
+        "(a) Đúng, (b) Đúng, (c) Đúng, (d) Sai",
+        "(a) Đúng, (b) Đúng, (c) Đúng, (d) Đúng",
+        "(a) Đúng, (b) Sai, (c) Đúng, (d) Sai",
+        "(a) Sai, (b) Đúng, (c) Đúng, (d) Sai"
+      ],
+      "correctIndex": 0,
+      "explanation": "(a) Đúng: từ $80$ giảm còn $40$ (một nửa) sau $4$ giờ nên $T = 4$ giờ. (b) Đúng: $e^{-4k} = 0{,}5 \\iff k = \\frac{\\ln 2}{4} \\approx 0{,}1733$. (c) Đúng: $t = 12 = 3T \\implies C(12) = 80 \\cdot 2^{-3} = 10\\text{ mg/lít}$. (d) Sai: $80 \\cdot 2^{-t/4} < 5 \\iff 2^{t/4} > 16 = 2^4 \\iff t > 16$ giờ, không phải $15$ giờ."
     }
   ]
 }

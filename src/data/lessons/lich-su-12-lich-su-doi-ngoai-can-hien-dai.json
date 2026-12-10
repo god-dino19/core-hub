@@ -125,6 +125,30 @@
       ],
       "correctIndex": 0,
       "explanation": "Hiệp định Pa-ri (1973) buộc Mỹ và quân đồng minh phải rút hết quân về nước, trong khi quân giải phóng miền Nam vẫn ở lại giữ vững địa bàn, làm thay đổi căn bản so sánh lực lượng có lợi cho cách mạng. Chốt từ khóa: bước tiến Hiệp định Pa-ri so với Giơ-ne-vơ -> Mỹ rút hết quân, lực lượng cách mạng ở lại."
+    },
+    {
+      "id": "ls12-cd18-q8",
+      "question": "Trong giai đoạn 1945–1946, hoạt động đối ngoại nào của Chính phủ Việt Nam Dân chủ Cộng hòa thể hiện rõ sách lược \"dĩ bất biến, ứng vạn biến\"?",
+      "options": [
+        "Ký Hiệp định Sơ bộ (6/3/1946) và Tạm ước (14/9/1946) với Pháp để đẩy quân Trung Hoa Dân quốc về nước, tranh thủ thời gian chuẩn bị lực lượng.",
+        "Gia nhập khối ASEAN ngay sau khi giành độc lập.",
+        "Thiết lập quan hệ ngoại giao chính thức với Hoa Kỳ vào cuối năm 1946.",
+        "Từ chối mọi cuộc đàm phán với thực dân Pháp ngay từ tháng 9/1945."
+      ],
+      "correctIndex": 0,
+      "explanation": "Hiệp định Sơ bộ (6/3/1946) và Tạm ước (14/9/1946) thể hiện bản lĩnh ngoại giao linh hoạt: giữ vững nguyên tắc độc lập (\"bất biến\") nhưng nhân nhượng có giới hạn về sách lược (\"vạn biến\") để tránh cùng lúc đối đầu nhiều kẻ thù."
+    },
+    {
+      "id": "ls12-cd18-q9",
+      "question": "Sự kiện nào tháng 1/1950 đánh dấu thắng lợi ngoại giao to lớn, đưa nước Việt Nam Dân chủ Cộng hòa thoát khỏi thế bị bao vây cô lập từ bên ngoài?",
+      "options": [
+        "Việt Nam chính thức gia nhập Liên Hợp Quốc.",
+        "Trung Quốc, Liên Xô và các nước dân chủ nhân dân lần lượt công nhận và thiết lập quan hệ ngoại giao với Việt Nam.",
+        "Hoa Kỳ và Anh đồng loạt công nhận Chính phủ Việt Nam Dân chủ Cộng hòa.",
+        "Pháp ký Hiệp định Giơ-ne-vơ công nhận độc lập của Việt Nam."
+      ],
+      "correctIndex": 1,
+      "explanation": "Tháng 1/1950, Trung Quốc (18/1), Liên Xô (30/1) và các nước XHCN Đông Âu lần lượt công nhận và đặt quan hệ ngoại giao với Việt Nam, nối liền cách mạng Việt Nam với hậu phương XHCN."
     }
   ],
   "visualModelId": "hist-timeline-builder"

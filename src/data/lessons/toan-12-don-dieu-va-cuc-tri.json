@@ -36,6 +36,21 @@
       "label": "Đơn điệu hàm phân thức bậc 1 trên bậc 1",
       "latex": "y = \\frac{ax+b}{cx+d} \\Rightarrow y' = \\frac{ad - bc}{(cx+d)^2}",
       "note": "Lỗi sai kinh điển: Đặt $ad - bc \\ge 0$ khi tìm $m$ để hàm đồng biến trên từng khoảng xác định. Tại $ad - bc = 0$ hàm suy biến thành hàm hằng, nên **bắt buộc dùng dấu $>$ hoặc $<$ hẳn**."
+    },
+    {
+      "label": "Phân dạng & Ví dụ mẫu — Dạng 1: Tìm khoảng đơn điệu & cực trị hàm tường minh",
+      "latex": "f'(x) = 0 \\Rightarrow \\text{Bảng xét dấu } f'(x) \\Rightarrow \\text{Đơn điệu & Cực trị}",
+      "note": "**Phương pháp 3 bước:**\n- **Bước 1:** Tìm tập xác định $D$, tính đạo hàm $f'(x)$ và giải $f'(x) = 0$ (cùng các điểm $f'(x)$ không xác định thuộc $D$).\n- **Bước 2:** Lập bảng xét dấu $f'(x)$ trên $D$ (lưu ý nghiệm bội chẵn không làm đổi dấu $f'(x)$).\n- **Bước 3:** Kết luận khoảng đồng biến/nghịch biến (dùng từ \"và\", không dùng $\\cup$) và phân biệt rõ $x_{CĐ}, y_{CĐ}, M(x_{CĐ}; y_{CĐ})$.\n\n**Ví dụ mẫu:** Tìm các khoảng nghịch biến của hàm số $y = \\frac{x^2 + 3}{x + 1}$.\n\n**Lời giải chi tiết:** TXĐ: $D = \\mathbb{R}\\setminus\\{-1\\}$. Đạo hàm $y' = \\frac{2x(x+1) - (x^2+3)}{(x+1)^2} = \\frac{x^2 + 2x - 3}{(x+1)^2} = 0 \\Leftrightarrow x = 1$ hoặc $x = -3$. Lập bảng xét dấu trên $D$: $y' < 0$ trên $(-3; -1)$ và $(-1; 1)$. Vậy hàm số nghịch biến trên các khoảng $(-3; -1)$ và $(-1; 1)$."
+    },
+    {
+      "label": "Phân dạng & Ví dụ mẫu — Dạng 2: Tìm tham số m để hàm số đơn điệu",
+      "latex": "\\Delta_{y'} \\le 0 \\; (\\text{bậc 3 trên } \\mathbb{R}); \\quad ad - bc > 0 \\;\\text{và } -\\frac{d}{c} \\notin (p; q)",
+      "note": "**Phương pháp 3 bước:**\n- **Bước 1:** Tính $y'$ và xác định loại hàm (bậc 3 trên $\\mathbb{R}$, phân thức $1/1$ trên khoảng $(p;q)$, hay cô lập $m$).\n- **Bước 2:** Đặt điều kiện tương ứng: hàm bậc 3 cần $a\\cdot y' \\ge 0$ (xét riêng $a=0$ nếu có $m$); hàm phân thức $1/1$ trên $(p;q)$ cần $ad - bc > 0$ (hoặc $<0$) **và** nghiệm mẫu $-\\frac{d}{c} \\notin (p;q)$.\n- **Bước 3:** Giải bất phương trình tìm $m$ và đếm số giá trị nguyên theo yêu cầu.\n\n**Ví dụ mẫu:** Tìm $m$ để hàm số $y = \\frac{x + 2}{x + m}$ đồng biến trên khoảng $(-\\infty; -3)$.\n\n**Lời giải chi tiết:** $y' = \\frac{m - 2}{(x+m)^2}$. Để hàm đồng biến trên $(-\\infty; -3)$ cần: (1) $m - 2 > 0 \\Leftrightarrow m > 2$ và (2) $-m \\notin (-\\infty; -3) \\Leftrightarrow -m \\ge -3 \\Leftrightarrow m \\le 3$. Kết hợp lại được $2 < m \\le 3$."
+    },
+    {
+      "label": "Phân dạng & Ví dụ mẫu — Dạng 3: Đơn điệu & cực trị hàm hợp g(x) = f(u(x))",
+      "latex": "g'(x) = u'(x)\\cdot f'(u(x))",
+      "note": "**Phương pháp 3 bước:**\n- **Bước 1:** Tính $g'(x) = u'(x)\\cdot f'(u(x))$ và phân tích $f'(t)$ thành tích các nhân tử bậc nhất hoặc đọc các điểm đổi dấu $t_i$ từ đồ thị/bảng xét dấu.\n- **Bước 2:** Giải $g'(x) = 0 \\Leftrightarrow u'(x) = 0$ hoặc $u(x) = t_i$, loại bỏ nghiệm bội chẵn.\n- **Bước 3:** Chọn 1 điểm thử $x_0$ bất kỳ để xác định dấu $g'(x_0)$, rồi đan dấu qua các nghiệm đơn để kết luận.\n\n**Ví dụ mẫu:** Cho $f'(x) = (x - 1)(x + 2)$. Tìm khoảng đồng biến của $g(x) = f(x^2 - 2)$.\n\n**Lời giải chi tiết:** $g'(x) = 2x\\cdot f'(x^2 - 2) = 2x(x^2 - 3)(x^2) = 2x^3(x - \\sqrt{3})(x + \\sqrt{3})$. Nghiệm bội lẻ: $x \\in \\{-\\sqrt{3}; 0; \\sqrt{3}\\}$. Thử $x = 2 \\Rightarrow g'(2) > 0$, đan dấu suy ra $g(x)$ đồng biến trên $(-\\sqrt{3}; 0)$ và $(\\sqrt{3}; +\\infty)$."
     }
   ],
   "hsaStream": {
@@ -57,7 +72,7 @@
   "practice": [
     {
       "id": "t12-cd17a-q1",
-      "question": "Cho hàm số $y = x^3 - 3x^2 - 9x + 5$. Giá trị cực đại và điểm cực tiểu của hàm số lần lượt là:",
+      "question": "[M1] Cho hàm số $y = x^3 - 3x^2 - 9x + 5$. Giá trị cực đại và điểm cực tiểu của hàm số lần lượt là:",
       "options": [
         "$-1$ và $3$",
         "$10$ và $3$",
@@ -69,7 +84,7 @@
     },
     {
       "id": "t12-cd17a-q2",
-      "question": "Có bao nhiêu giá trị nguyên của tham số $m$ để hàm số $y = \\frac{mx - 4}{x - m}$ đồng biến trên từng khoảng xác định của nó?",
+      "question": "[M2] Có bao nhiêu giá trị nguyên của tham số $m$ để hàm số $y = \\frac{mx - 4}{x - m}$ đồng biến trên từng khoảng xác định của nó?",
       "options": [
         "$3$",
         "$5$",
@@ -78,6 +93,102 @@
       ],
       "correctIndex": 0,
       "explanation": "Đáp án đúng là **A** ($3$). Đạo hàm $y' = \\frac{-m^2 + 4}{(x-m)^2}$. Hàm số đồng biến trên từng khoảng xác định khi và chỉ khi tử số dương hẳn: $-m^2 + 4 > 0 \\Leftrightarrow -2 < m < 2$. Các số nguyên thỏa mãn là $m \\in \\{-1; 0; 1\\}$, gồm $3$ giá trị. Bẫy sai: phương án B ($5$) do đặt nhầm $-m^2 + 4 \\ge 0$ (tại $m = \\pm 2$ hàm suy biến thành hàm hằng); C và D do đếm sót $m = 0$ hoặc lấy nhầm đầu mút."
+    },
+    {
+      "id": "t12-cd17a-q3",
+      "question": "[M1] Hàm số $y = -x^3 + 3x + 1$ đồng biến trên khoảng nào dưới đây?",
+      "options": [
+        "$(-1; 1)$",
+        "$(-\\infty; -1)$",
+        "$(1; +\\infty)$",
+        "$(0; 2)$"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ta có $y' = -3x^2 + 3$. Giải $y' > 0 \\Leftrightarrow -3x^2 + 3 > 0 \\Leftrightarrow -1 < x < 1$. Vậy hàm số đồng biến trên $(-1; 1)$. Các khoảng $(-\\infty; -1)$ và $(1; +\\infty)$ có $y' < 0$ (nghịch biến); khoảng $(0; 2)$ vừa đồng biến vừa nghịch biến."
+    },
+    {
+      "id": "t12-cd17a-q4",
+      "question": "[M1] (Điền đáp án số) Hàm số $y = x^4 - 2x^2 + 3$ có tất cả bao nhiêu điểm cực trị?",
+      "options": [
+        "3",
+        "1",
+        "2",
+        "0"
+      ],
+      "correctIndex": 0,
+      "explanation": "Đạo hàm $y' = 4x^3 - 4x = 4x(x^2 - 1) = 0 \\Leftrightarrow x \\in \\{-1; 0; 1\\}$. Vì cả $3$ nghiệm đều là nghiệm đơn nên $y'$ đổi dấu qua cả $3$ điểm, suy ra hàm số có $3$ điểm cực trị. Các phương án $1, 2, 0$ sai do giải sót nghiệm $x=0$ hoặc nhầm số điểm cực tiểu."
+    },
+    {
+      "id": "t12-cd17a-q5",
+      "question": "[M2] Tất cả các giá trị thực của tham số $m$ để hàm số $y = \\frac{1}{3}x^3 - mx^2 + (m+2)x - 1$ đồng biến trên $\\mathbb{R}$ là:",
+      "options": [
+        "$-1 \\le m \\le 2$",
+        "$-1 < m < 2$",
+        "$m \\le -1$ hoặc $m \\ge 2$",
+        "$-2 \\le m \\le 1$"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ta có $y' = x^2 - 2mx + m + 2$. Vì hệ số $a = 1 > 0$, hàm số đồng biến trên $\\mathbb{R} \\Leftrightarrow y' \\ge 0 \\; \\forall x \\in \\mathbb{R} \\Leftrightarrow \\Delta' = m^2 - (m+2) \\le 0 \\Leftrightarrow -1 \\le m \\le 2$. Phương án B quên dấu bằng tại $\\Delta' = 0$; C đảo ngược dấu bất phương trình; D giải sai nghiệm tam thức bậc hai."
+    },
+    {
+      "id": "t12-cd17a-q6",
+      "question": "[M2] Cho hàm số $y = \\frac{x^2 - 2x + 2}{x - 1}$. Xét 4 khẳng định sau:\n(a) Tập xác định của hàm số là $D = \\mathbb{R}\\setminus\\{1\\}$.\n(b) Hàm số đồng biến trên các khoảng $(-\\infty; 0)$ và $(2; +\\infty)$.\n(c) Hàm số đạt cực tiểu tại $x = 0$ và cực đại tại $x = 2$.\n(d) Hàm số nghịch biến trên khoảng $(0; 2)$.\nTổ hợp Đúng/Sai theo thứ tự (a)-(b)-(c)-(d) là:",
+      "options": [
+        "Đúng – Đúng – Sai – Sai",
+        "Đúng – Đúng – Đúng – Sai",
+        "Đúng – Đúng – Sai – Đúng",
+        "Đúng – Sai – Sai – Sai"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ta có $y' = \\frac{x^2 - 2x}{(x-1)^2} = 0 \\Leftrightarrow x = 0$ hoặc $x = 2$. (a) Đúng. (b) Đúng vì $y' > 0$ khi $x < 0$ hoặc $x > 2$. (c) Sai vì $y'$ đổi dấu $+$ sang $-$ qua $x = 0$ (cực đại) và $-$ sang $+$ qua $x = 2$ (cực tiểu). (d) Sai vì hàm số không xác định tại $x = 1 \\in (0; 2)$ nên chỉ nghịch biến trên $(0; 1)$ và $(1; 2)$."
+    },
+    {
+      "id": "t12-cd17a-q7",
+      "question": "[M2] (Điền đáp án số) Có bao nhiêu giá trị nguyên của tham số $m \\in [-10; 10]$ để hàm số $y = \\frac{x - m}{x + 2}$ nghịch biến trên khoảng $(1; +\\infty)$?",
+      "options": [
+        "8",
+        "7",
+        "9",
+        "10"
+      ],
+      "correctIndex": 0,
+      "explanation": "Đạo hàm $y' = \\frac{2 + m}{(x+2)^2}$. Hàm số nghịch biến trên $(1; +\\infty)$ khi và chỉ khi $2 + m < 0$ và nghiệm mẫu $x = -2 \\notin (1; +\\infty)$ (luôn đúng). Suy ra $m < -2$. Vì $m \\in \\mathbb{Z} \\cap [-10; 10]$ nên $m \\in \\{-10; -9; \\dots; -3\\}$, có $(-3) - (-10) + 1 = 8$ giá trị. Các phương án $7, 9, 10$ sai do lấy nhầm dấu $\\le$ tại $m = -2$ hoặc đếm thiếu đầu mút."
+    },
+    {
+      "id": "t12-cd17a-q8",
+      "question": "[M3] Cho hàm số $f(x)$ có đạo hàm $f'(x) = (x - 1)(x^2 - 4)$ với mọi $x \\in \\mathbb{R}$. Hàm số $g(x) = f(2x - 1)$ có bao nhiêu điểm cực đại?",
+      "options": [
+        "$1$",
+        "$2$",
+        "$3$",
+        "$0$"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ta có $f'(t) = (t + 2)(t - 1)(t - 2)$ đổi dấu qua $t = -2$ ($-$ sang $+$, cực tiểu), $t = 1$ ($+$ sang $-$, cực đại), $t = 2$ ($-$ sang $+$, cực tiểu). Do $g'(x) = 2f'(2x - 1)$ và hệ số của $x$ dương ($2 > 0$), phép biến đổi $t = 2x - 1$ bảo toàn thứ tự và chiều đổi dấu, nên $g(x)$ đạt cực đại duy nhất tại $2x - 1 = 1 \\Leftrightarrow x = 1$. Phương án $2$ nhầm số cực tiểu; $3$ là tổng số cực trị."
+    },
+    {
+      "id": "t12-cd17a-q9",
+      "question": "[M3] Cho hàm số $f(x)$ có đạo hàm $f'(x) = x^2(x - 1)(x - 3)$. Xét hàm số $g(x) = f(x^2 - 2x)$ và 4 khẳng định sau:\n(a) Phương trình $g'(x) = 0$ có đúng $7$ nghiệm thực phân biệt.\n(b) Hàm số $g(x)$ có đúng $5$ điểm cực trị.\n(c) Hàm số $g(x)$ đồng biến trên khoảng $(3; +\\infty)$.\n(d) Hàm số $g(x)$ đạt cực đại tại $x = 1$.\nTổ hợp Đúng/Sai theo thứ tự (a)-(b)-(c)-(d) đúng là:",
+      "options": [
+        "Đúng – Đúng – Đúng – Sai",
+        "Đúng – Sai – Đúng – Sai",
+        "Đúng – Đúng – Sai – Sai",
+        "Sai – Đúng – Đúng – Sai"
+      ],
+      "correctIndex": 0,
+      "explanation": "$g'(x) = 2(x - 1)(x^2 - 2x)^2(x^2 - 2x - 1)(x^2 - 2x - 3)$. Các nghiệm của $g'(x)=0$ gồm $x = 0, 2$ (bội chẵn) và $x \\in \\{-1; 1-\\sqrt{2}; 1; 1+\\sqrt{2}; 3\\}$ (bội lẻ). (a) Đúng ($7$ nghiệm phân biệt). (b) Đúng ($5$ nghiệm bội lẻ). (c) Đúng vì khi $x > 3$, tất cả các nhân tử đều dương nên $g'(x) > 0$. (d) Sai vì quanh $x = 1$, $(x^2 - 2x - 1) < 0$ và $(x^2 - 2x - 3) < 0$ nên tích của chúng dương, suy ra $g'(x)$ đổi dấu từ $-$ sang $+$ qua $x = 1$ (cực tiểu)."
+    },
+    {
+      "id": "t12-cd17a-q10",
+      "question": "[M3] (Điền đáp án số) Một chất điểm chuyển động thẳng theo quy luật quãng đường $s(t) = -t^3 + 9t^2 + 21t$ (mét), với $t \\ge 0$ (giây). Vận tốc lớn nhất của chất điểm đạt được trong quá trình chuyển động bằng bao nhiêu m/s?",
+      "options": [
+        "48",
+        "27",
+        "54",
+        "21"
+      ],
+      "correctIndex": 0,
+      "explanation": "Vận tốc tức thời là $v(t) = s'(t) = -3t^2 + 18t + 21$. Đạo hàm $v'(t) = -6t + 18 = 0 \\Leftrightarrow t = 3$ (giây). Bảng biến thiên cho thấy $v(t)$ đạt cực đại (cũng là GTLN trên $[0; +\\infty)$) tại $t = 3$, với $v_{\\max} = v(3) = -3(3)^2 + 18(3) + 21 = 48$ m/s. Các phương án nhiễu $27, 54, 21$ do tính sai hoặc lấy $v(0)$."
     }
   ]
 }

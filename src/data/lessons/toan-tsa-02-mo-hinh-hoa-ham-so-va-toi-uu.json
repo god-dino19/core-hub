@@ -18,6 +18,21 @@
       "label": "Cắt 4 góc vuông cạnh x từ bìa chữ nhật W × H",
       "latex": "V(x) = x(W - 2x)(H - 2x), \\qquad 0 < x < \\frac{\\min(W, H)}{2}",
       "note": "Giải $V'(x) = 12x^2 - 4(W + H)x + WH = 0$ rồi chọn nghiệm nằm trong khoảng xác định."
+    },
+    {
+      "label": "Phân dạng & Ví dụ mẫu — Dạng 1: Tối ưu Doanh thu / Lợi nhuận (Hàm bậc 2)",
+      "latex": "R(x) = (p_0 + \\Delta p \\cdot x)(q_0 - \\Delta q \\cdot x) = ax^2 + bx + c \\implies x_{\\text{opt}} = -\\frac{b}{2a}",
+      "note": "**Phương pháp 3 bước:** Bước 1: Gọi $x$ là số lần tăng (hoặc giảm) giá bán; biểu diễn giá bán mới $p(x)$ và sản lượng mới $q(x)$ theo $x$. Bước 2: Lập hàm mục tiêu Doanh thu $R(x) = p(x)\\cdot q(x)$ (hoặc Lợi nhuận $L(x) = [p(x) - c_0]\\cdot q(x)$ với $c_0$ là giá vốn). Bước 3: Tìm hoành độ đỉnh $x = -\\frac{b}{2a}$ (nếu $x$ cần nguyên thì kiểm tra 2 số nguyên gần nhất) và tính giá trị mà đề hỏi ($x$, giá bán, hay $R_{\\max}$).\\n\\n**Ví dụ mẫu:** Giá vé $100\\text{ nghìn}$ bán được $200\\text{ vé}$. Cứ giảm $5\\text{ nghìn}$ thì bán thêm $20\\text{ vé}$. Tìm giá vé để doanh thu lớn nhất.\\n\\n**Lời giải chi tiết:** Gọi $x$ là số lần giảm giá $5\\text{ nghìn}$. Ta có $R(x) = (100 - 5x)(200 + 20x) = -100x^2 + 1000x + 20000$. Đỉnh parabol tại $x = -\\frac{1000}{2(-100)} = 5$. Giá vé tối ưu là $100 - 5(5) = 75\\text{ nghìn đồng}$ (doanh thu tối đa $22{,}5\\text{ triệu}$)."
+    },
+    {
+      "label": "Phân dạng & Ví dụ mẫu — Dạng 2: Tối ưu Thể tích / Diện tích vật liệu (Bậc 3 & Phân thức)",
+      "latex": "V(x) = x(W - 2x)(H - 2x) \\quad | \\quad S_{\\text{tp}}(r) = 2\\pi r^2 + \\frac{2V}{r}",
+      "note": "**Phương pháp 3 bước:** Bước 1: Đặt biến kích thước $x$ (cạnh cắt, bán kính đáy) và tìm điều kiện chặn $0 < x < x_{\\max}$. Bước 2: Dùng ràng buộc hình học (chu vi, thể tích cố định) khử biến còn lại để đưa hàm mục tiêu về 1 biến $f(x)$. Bước 3: Tính đạo hàm $f'(x) = 0$ (hoặc dùng BĐT AM-GM cho dạng $ar^2 + \\frac{b}{r}$, hoặc quét `TABLE` trên Casio) để chốt giá trị tối ưu.\\n\\n**Ví dụ mẫu:** Một bể hình hộp đáy vuông không nắp có thể tích $32\\text{ m}^3$. Tìm cạnh đáy $x$ để diện tích vật liệu làm bể nhỏ nhất.\\n\\n**Lời giải chi tiết:** Gọi cạnh đáy là $x > 0$, chiều cao $h = \\frac{32}{x^2}$. Diện tích vật liệu $S(x) = x^2 + 4xh = x^2 + \\frac{128}{x}$. Đạo hàm $S'(x) = 2x - \\frac{128}{x^2} = 0 \\iff x^3 = 64 \\iff x = 4\\text{ m}$."
+    },
+    {
+      "label": "Phân dạng & Ví dụ mẫu — Dạng 3: Tối ưu Thời gian / Chi phí di chuyển đường gấp khúc",
+      "latex": "T(x) = \\frac{\\sqrt{x^2 + d^2}}{v_1} + \\frac{L - x}{v_2}, \\qquad 0 \\le x \\le L",
+      "note": "**Phương pháp 3 bước:** Bước 1: Chọn điểm trung gian $M$ cách hình chiếu $H$ một đoạn $x \\in [0; L]$; dùng định lý Pythagore tính đoạn đường chéo $\\sqrt{x^2 + d^2}$. Bước 2: Lập hàm tổng thời gian $T(x) = \\frac{s_1}{v_1} + \\frac{s_2}{v_2}$ (hoặc tổng chi phí $C(x) = c_1 s_1 + c_2 s_2$). Bước 3: Giải $T'(x) = \\frac{x}{v_1\\sqrt{x^2 + d^2}} - \\frac{1}{v_2} = 0$ (bình phương giải $x$, kiểm tra $x \\in [0; L]$) rồi tính $T_{\\min}$.\\n\\n**Ví dụ mẫu:** Trạm A cách đường thẳng $d$ một đoạn $d_0 = 6\\text{ km}$, điểm B trên $d$ cách hình chiếu $H$ của A là $10\\text{ km}$. Chi phí lắp cáp trên ruộng là $5\\text{ triệu/km}$, dọc đường $d$ là $3\\text{ triệu/km}$. Tìm $x = HM$ để tổng chi phí nhỏ nhất.\\n\\n**Lời giải chi tiết:** $C(x) = 5\\sqrt{x^2 + 36} + 3(10 - x)$. Giải $C'(x) = \\frac{5x}{\\sqrt{x^2 + 36}} - 3 = 0 \\iff 25x^2 = 9(x^2 + 36) \\iff 16x^2 = 324 \\iff x = 4{,}5\\text{ km}$ (thỏa $0 \\le 4{,}5 \\le 10$)."
     }
   ],
   "tsaStream": {
@@ -39,10 +54,24 @@
         "$3600\\text{ m}^2$"
       ],
       "correctIndex": 0,
-      "explanation": "Gọi 2 cạnh vuông góc bờ sông là $x$, cạnh song song bờ sông là $y = 120 - 2x$. Diện tích $S(x) = x(120 - 2x) = -2x^2 + 120x$, đạt cực đại tại $x = 30\\text{ m}, y = 60\\text{ m} \\Rightarrow S_{\\max} = 1800\\text{ m}^2$."
+      "explanation": "Gọi 2 cạnh vuông góc bờ sông là $x$, cạnh song song bờ sông là $y = 120 - 2x$. Diện tích $S(x) = x(120 - 2x) = -2x^2 + 120x$, đạt cực đại tại $x = 30\\text{ m}, y = 60\\text{ m} \\Rightarrow S_{\\max} = 1800\\text{ m}^2$. $900\\text{ m}^2$ là lỗi rào cả 4 cạnh ($30\\times 30$); $1600$ và $3600$ đều sai."
     },
     {
       "id": "tsa-m02-q2",
+      "question": "[M1] Một vật được ném thẳng đứng lên cao với độ cao $h(t) = -5t^2 + 20t + 1{,}5$ (mét, $t \\ge 0$ tính bằng giây). Độ cao lớn nhất vật đạt được là:",
+      "options": ["$21{,}5\\text{ m}$", "$20{,}0\\text{ m}$", "$16{,}5\\text{ m}$", "$25{,}0\\text{ m}$"],
+      "correctIndex": 0,
+      "explanation": "Hàm bậc 2 có $a = -5 < 0$, đạt cực đại tại $t = -\\frac{20}{2(-5)} = 2\\text{ s}$. Khi đó $h_{\\max} = h(2) = -5(4) + 20(2) + 1{,}5 = 21{,}5\\text{ m}$. $20{,}0\\text{ m}$ là lỗi quên cộng $1{,}5$; $16{,}5$ và $25{,}0$ đều sai."
+    },
+    {
+      "id": "tsa-m02-q3",
+      "question": "[M1] Một hình chữ nhật có chu vi không đổi bằng $40\\text{ cm}$. Diện tích lớn nhất của hình chữ nhật đó bằng:",
+      "options": ["$100\\text{ cm}^2$", "$80\\text{ cm}^2$", "$400\\text{ cm}^2$", "$96\\text{ cm}^2$"],
+      "correctIndex": 0,
+      "explanation": "Nửa chu vi $x + y = 20 \\implies S(x) = x(20 - x) = -x^2 + 20x$, đạt cực đại tại $x = 10\\text{ cm}$ (hình vuông), cho $S_{\\max} = 10\\cdot 10 = 100\\text{ cm}^2$. $400$ là $20^2$; $80$ và $96$ là diện tích khi hai cạnh không bằng nhau."
+    },
+    {
+      "id": "tsa-m02-q4",
       "question": "[M2] Từ một tấm tôn hình vuông cạnh $12\\text{ cm}$, người ta cắt bỏ ở bốn góc bốn hình vuông bằng nhau cạnh $x$ (cm) rồi gập lại thành một chiếc hộp không nắp. Giá trị $x$ để thể tích hộp lớn nhất là:",
       "options": [
         "$x = 2\\text{ cm}$",
@@ -51,10 +80,10 @@
         "$x = 4\\text{ cm}$"
       ],
       "correctIndex": 0,
-      "explanation": "Thể tích $V(x) = x(12 - 2x)^2$ với $0 < x < 6$. Đạo hàm $V'(x) = (12 - 2x)^2 - 4x(12 - 2x) = (12 - 2x)(12 - 6x) = 0 \\Rightarrow x = 2$ (vì $x = 6$ loại). Vậy $x = 2\\text{ cm}$ cho $V_{\\max} = 128\\text{ cm}^3$."
+      "explanation": "Thể tích $V(x) = x(12 - 2x)^2$ với $0 < x < 6$. Đạo hàm $V'(x) = (12 - 2x)^2 - 4x(12 - 2x) = (12 - 2x)(12 - 6x) = 0 \\Rightarrow x = 2$ (vì $x = 6$ loại). Vậy $x = 2\\text{ cm}$ cho $V_{\\max} = 128\\text{ cm}^3$. Tại $x = 3, 1{,}5, 4$, thể tích lần lượt là $108, 121{,}5, 64$ đều nhỏ hơn $128$."
     },
     {
-      "id": "tsa-m02-q3",
+      "id": "tsa-m02-q5",
       "question": "[M2] Một xưởng sản xuất bán mỗi sản phẩm với giá $80$ nghìn đồng thì bán được $300$ sản phẩm/tháng. Nếu tăng giá thêm mỗi $4$ nghìn đồng thì số lượng bán giảm đi $10$ sản phẩm. Để **doanh thu** đạt lớn nhất, giá bán mỗi sản phẩm nên là:",
       "options": [
         "$100$ nghìn đồng",
@@ -63,10 +92,29 @@
         "$120$ nghìn đồng"
       ],
       "correctIndex": 0,
-      "explanation": "Đặt số lần tăng giá là $x$: giá bán $80 + 4x$, số lượng $300 - 10x$. Doanh thu $R(x) = (80 + 4x)(300 - 10x) = -40x^2 + 400x + 24000$. Đỉnh Parabol tại $x = -\\frac{400}{2(-40)} = 5$. Giá bán tối ưu là $80 + 4(5) = 100$ nghìn đồng."
+      "explanation": "Đặt số lần tăng giá là $x$: giá bán $80 + 4x$, số lượng $300 - 10x$. Doanh thu $R(x) = (80 + 4x)(300 - 10x) = -40x^2 + 400x + 24000$. Đỉnh Parabol tại $x = -\\frac{400}{2(-40)} = 5$. Giá bán tối ưu là $80 + 4(5) = 100$ nghìn đồng. Các giá trị $96, 104, 120$ đều không cho doanh thu cực đại."
     },
     {
-      "id": "tsa-m02-q4",
+      "id": "tsa-m02-q6",
+      "question": "[M2] Điền đáp án số: Một bể nước hình hộp chữ nhật có đáy là hình vuông cạnh $x$ (m), không có nắp, thể tích chứa đúng $32\\text{ m}^3$. Tổng diện tích các mặt trong của bể đạt giá trị nhỏ nhất bằng bao nhiêu $\\text{m}^2$ (làm tròn đến hàng đơn vị)?",
+      "options": ["$48$", "$32$", "$64$", "$40$"],
+      "correctIndex": 0,
+      "explanation": "Chiều cao $h = \\frac{32}{x^2}$. Diện tích toàn phần không nắp: $S(x) = x^2 + 4xh = x^2 + \\frac{128}{x}$. Đạo hàm $S'(x) = 2x - \\frac{128}{x^2} = 0 \\iff x^3 = 64 \\iff x = 4\\text{ m}$. Khi đó $S_{\\min} = 4^2 + \\frac{128}{4} = 16 + 32 = 48\\text{ m}^2$. Các số $32, 64, 40$ đều sai."
+    },
+    {
+      "id": "tsa-m02-q7",
+      "question": "[M2] Đánh giá tính đúng/sai của 4 mệnh đề sau về bài toán cắt 4 góc vuông cạnh $x$ từ tấm bìa chữ nhật $16\\text{ cm} \\times 10\\text{ cm}$ để gập thành hộp không nắp:\n(a) Điều kiện xác định của $x$ là $0 < x < 5$.\n(b) Hàm thể tích của hộp là $V(x) = x(16 - 2x)(10 - 2x)$.\n(c) Đạo hàm $V'(x) = 12x^2 - 104x + 160$.\n(d) Thể tích hộp đạt cực đại tại $x = \\frac{20}{3}\\text{ cm}$.",
+      "options": [
+        "(a) Đúng, (b) Đúng, (c) Đúng, (d) Sai",
+        "(a) Đúng, (b) Đúng, (c) Đúng, (d) Đúng",
+        "(a) Sai, (b) Đúng, (c) Đúng, (d) Sai",
+        "(a) Đúng, (b) Sai, (c) Đúng, (d) Sai"
+      ],
+      "correctIndex": 0,
+      "explanation": "(a) Đúng: cạnh nhỏ là $10\\text{ cm}$ nên $10 - 2x > 0 \\iff x < 5$. (b) Đúng. (c) Đúng: $V(x) = 4x^3 - 52x^2 + 160x \\implies V'(x) = 12x^2 - 104x + 160$. (d) Sai: $V'(x) = 0$ có 2 nghiệm $x = 2$ và $x = \\frac{20}{3} \\approx 6{,}67$ (loại vì $> 5$); cực đại đạt tại $x = 2\\text{ cm}$."
+    },
+    {
+      "id": "tsa-m02-q8",
       "question": "[M3] Cần làm một lon nước ngọt hình trụ bằng nhôm có thể tích $V = 16\\pi\\text{ cm}^3$. Để tiết kiệm vật liệu nhôm làm vỏ lon nhất (diện tích toàn phần nhỏ nhất), bán kính đáy $r$ của lon phải bằng:",
       "options": [
         "$r = 2\\text{ cm}$",
@@ -75,19 +123,31 @@
         "$r = 2\\sqrt{2}\\text{ cm}$"
       ],
       "correctIndex": 0,
-      "explanation": "Ta có $\\pi r^2 h = 16\\pi \\Rightarrow h = \\frac{16}{r^2}$. Diện tích toàn phần $S(r) = 2\\pi r^2 + 2\\pi r h = 2\\pi\\left(r^2 + \\frac{16}{r}\\right)$. Theo BĐT AM-GM: $r^2 + \\frac{8}{r} + \\frac{8}{r} \\ge 3\\sqrt[3]{64} = 12$, dấu bằng khi $r^2 = \\frac{8}{r} \\Leftrightarrow r = 2\\text{ cm}$."
+      "explanation": "Ta có $\\pi r^2 h = 16\\pi \\Rightarrow h = \\frac{16}{r^2}$. Diện tích toàn phần $S(r) = 2\\pi r^2 + 2\\pi r h = 2\\pi\\left(r^2 + \\frac{16}{r}\\right)$. Theo BĐT AM-GM: $r^2 + \\frac{8}{r} + \\frac{8}{r} \\ge 3\\sqrt[3]{64} = 12$, dấu bằng khi $r^2 = \\frac{8}{r} \\Leftrightarrow r = 2\\text{ cm}$. Các đáp án còn lại không thỏa $S'(r) = 0$."
     },
     {
-      "id": "tsa-m02-q5",
-      "question": "[M3] Một người chèo thuyền từ điểm $A$ trên bờ sông thẳng đến điểm $B$ ở bờ đối diện. Khoảng cách vuông góc từ $A$ đến bờ đối diện là $3\\text{ km}$, hình chiếu của $A$ lên bờ đối diện cách $B$ một đoạn $8\\text{ km}$. Tốc độ chèo thuyền là $4\\text{ km/h}$, tốc độ chạy bộ trên bờ là $5\\text{ km/h}$. Thời gian ngắn nhất để đi từ $A$ tới $B$ (chèo thẳng tới một điểm $M$ trên bờ đối diện rồi chạy bộ tới $B$) là:",
+      "id": "tsa-m02-q9",
+      "question": "[M3] Điền đáp án số: Một người chèo thuyền từ điểm $A$ trên bờ sông thẳng đến điểm $B$ ở bờ đối diện. Khoảng cách vuông góc từ $A$ đến bờ đối diện là $3\\text{ km}$, hình chiếu của $A$ lên bờ đối diện cách $B$ một đoạn $8\\text{ km}$. Tốc độ chèo thuyền là $4\\text{ km/h}$, tốc độ chạy bộ trên bờ là $5\\text{ km/h}$. Thời gian ngắn nhất để đi từ $A$ tới $B$ (làm tròn đến hàng phần trăm giờ) là:",
       "options": [
-        "$2{,}05\\text{ giờ}$",
-        "$2{,}20\\text{ giờ}$",
-        "$1{,}85\\text{ giờ}$",
-        "$2{,}50\\text{ giờ}$"
+        "$2{,}05$",
+        "$2{,}20$",
+        "$1{,}85$",
+        "$2{,}50$"
       ],
       "correctIndex": 0,
-      "explanation": "Đặt khoảng cách từ hình chiếu $H$ đến $M$ là $x$ ($0 \\le x \\le 8$). Thời gian $T(x) = \\frac{\\sqrt{x^2 + 9}}{4} + \\frac{8 - x}{5}$. Đạo hàm $T'(x) = \\frac{x}{4\\sqrt{x^2 + 9}} - \\frac{1}{5} = 0 \\Leftrightarrow 5x = 4\\sqrt{x^2 + 9} \\Leftrightarrow 9x^2 = 144 \\Rightarrow x = 4\\text{ km}$. Khi đó $T_{\\min} = \\frac{5}{4} + \\frac{4}{5} = 1{,}25 + 0{,}80 = 2{,}05\\text{ giờ}$."
+      "explanation": "Đặt khoảng cách từ hình chiếu $H$ đến $M$ là $x$ ($0 \\le x \\le 8$). Thời gian $T(x) = \\frac{\\sqrt{x^2 + 9}}{4} + \\frac{8 - x}{5}$. Đạo hàm $T'(x) = \\frac{x}{4\\sqrt{x^2 + 9}} - \\frac{1}{5} = 0 \\Leftrightarrow 5x = 4\\sqrt{x^2 + 9} \\Leftrightarrow 9x^2 = 144 \\Rightarrow x = 4\\text{ km}$. Khi đó $T_{\\min} = \\frac{5}{4} + \\frac{4}{5} = 1{,}25 + 0{,}80 = 2{,}05\\text{ giờ}$. Các số $2{,}20; 1{,}85; 2{,}50$ đều sai."
+    },
+    {
+      "id": "tsa-m02-q10",
+      "question": "[M3] Đánh giá tính đúng/sai của 4 mệnh đề sau về bài toán tối ưu chi phí vận tải: Một đội xe cần vận chuyển hàng với tổng chi phí mỗi giờ chạy trên cao tốc phụ thuộc vào vận tốc $v$ (km/h, $40 \\le v \\le 100$) theo công thức $C_{\\text{giờ}}(v) = 100 + 0{,}04v^2$ (nghìn đồng/giờ). Xe chạy quãng đường $S = 200\\text{ km}$.\n(a) Thời gian xe chạy hết quãng đường là $t = \\frac{200}{v}$ (giờ).\n(b) Tổng chi phí cả chuyến đi là $C(v) = \\frac{20000}{v} + 8v$ (nghìn đồng).\n(c) Chi phí cả chuyến đạt giá trị nhỏ nhất khi $v = 50\\text{ km/h}$.\n(d) Chi phí nhỏ nhất của cả chuyến đi là $900$ nghìn đồng.",
+      "options": [
+        "(a) Đúng, (b) Đúng, (c) Đúng, (d) Sai",
+        "(a) Đúng, (b) Đúng, (c) Đúng, (d) Đúng",
+        "(a) Đúng, (b) Sai, (c) Đúng, (d) Sai",
+        "(a) Sai, (b) Đúng, (c) Sai, (d) Sai"
+      ],
+      "correctIndex": 0,
+      "explanation": "(a) Đúng: $t = \\frac{S}{v} = \\frac{200}{v}$. (b) Đúng: $C(v) = t\\cdot C_{\\text{giờ}}(v) = \\frac{200}{v}(100 + 0{,}04v^2) = \\frac{20000}{v} + 8v$. (c) Đúng: theo AM-GM, $\\frac{20000}{v} + 8v \\ge 2\\sqrt{160000} = 800$, dấu bằng khi $\\frac{20000}{v} = 8v \\iff v^2 = 2500 \\iff v = 50\\text{ km/h}$ (thỏa mãn $[40; 100]$). (d) Sai: chi phí nhỏ nhất là **$800$ nghìn đồng**, không phải $900$ nghìn đồng."
     }
   ]
 }

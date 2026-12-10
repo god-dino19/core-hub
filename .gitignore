@@ -22,3 +22,6 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Local curriculum audit export
+CORE_HUB_FULL_CURRICULUM.md

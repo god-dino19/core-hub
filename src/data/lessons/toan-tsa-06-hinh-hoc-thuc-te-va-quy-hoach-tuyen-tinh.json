@@ -17,6 +17,21 @@
       "label": "Quy đổi thể tích thực tế",
       "latex": "1\\text{ m}^3 = 1000\\text{ lít}, \\qquad 1\\text{ dm}^3 = 1\\text{ lít} = 1000\\text{ cm}^3",
       "note": "Rất hay gài bẫy đổi đơn vị từ $\\text{cm}$ sang $\\text{lít}$ hoặc $\\text{m}^3$ ở câu điền đáp án."
+    },
+    {
+      "label": "Phân dạng & Ví dụ mẫu — Dạng 1: Quy hoạch Tuyến tính (Tìm max/min F = ax + by trên miền đa giác)",
+      "latex": "\\text{Hệ BPT} \\xrightarrow{\\text{Giao đường biên}} \\text{Đỉnh } V_k(x_k; y_k) \\in \\Omega \\implies \\max/\\min F(V_k)",
+      "note": "**Phương pháp 3 bước:** Bước 1: Lập hệ bất phương trình ràng buộc từ đề bài (đừng quên $x \\ge 0, y \\ge 0$) và hàm mục tiêu $F(x; y) = ax + by$. Bước 2: Tìm tọa độ tất cả các đỉnh của miền đa giác nghiệm $\\Omega$ bằng cách giải hệ giao của từng cặp đường thẳng biên (dùng `Simul Equation` trên Casio), loại các giao điểm không thỏa mãn các BPT còn lại. Bước 3: Thay từng đỉnh hợp lệ vào $F(x; y)$ để chọn $\\max$ hoặc $\\min$ (nếu $x, y$ phải nguyên mà đỉnh tối ưu lẻ, xét các điểm nguyên lân cận trong $\\Omega$).\\n\\n**Ví dụ mẫu:** Tìm $\\max F = 3x + 2y$ với $x \\ge 0, y \\ge 0, x + y \\le 5, 2x + y \\le 8$.\\n\\n**Lời giải chi tiết:** Các đỉnh của $\\Omega$ là $O(0;0), A(0;5), B(3;2)$ (giao của $x+y=5$ và $2x+y=8$), và $C(4;0)$. Tính $F(0;0)=0$, $F(0;5)=10$, $F(3;2)=13$, $F(4;0)=12$. Vậy $\\max F = 13$ tại $(3; 2)$."
+    },
+    {
+      "label": "Phân dạng & Ví dụ mẫu — Dạng 2: Đo đạc góc nâng – góc hạ gián tiếp (Tam giác vuông & Định lý Sin)",
+      "latex": "h = AB \\cdot \\frac{\\sin\\alpha \\cdot \\sin\\beta}{\\sin(\\beta - \\alpha)} \\qquad (\\text{tiến lại gần } AB, \\text{ góc tăng } \\alpha \\to \\beta)",
+      "note": "**Phương pháp 3 bước:** Bước 1: Vẽ hình chiếu vuông góc $CD$ (chiều cao tháp/núi) và hai điểm quan sát $A, B$ thẳng hàng với chân $D$. Bước 2: Dùng tính chất góc ngoài tam giác tính góc đỉnh $\\widehat{ACB} = \\beta - \\alpha$, rồi áp dụng định lý Sin trong $\\triangle ABC$ để tìm cạnh chéo $BC$. Bước 3: Trong tam giác vuông $BCD$, tính chiều cao $CD = BC\\cdot \\sin\\beta$ (nếu mắt người cao $h_0$ thì cộng thêm $h_0$).\\n\\n**Ví dụ mẫu:** Từ $A$ ngắm đỉnh tháp góc $30^\\circ$, tiến lại gần $50\\text{ m}$ đến $B$ ngắm góc $45^\\circ$ (bỏ qua chiều cao mắt). Tính chiều cao tháp.\\n\\n**Lời giải chi tiết:** Có $\\alpha = 30^\\circ, \\beta = 45^\\circ$. Gọi $CD = h$: $DA = h\\cot 30^\\circ = h\\sqrt{3}$, $DB = h\\cot 45^\\circ = h$. Suy ra $AB = h(\\sqrt{3} - 1) = 50 \\implies h = \\frac{50}{\\sqrt{3} - 1} = 25(\\sqrt{3} + 1) \\approx 68{,}3\\text{ m}$."
+    },
+    {
+      "label": "Phân dạng & Ví dụ mẫu — Dạng 3: Thể tích khối ghép thực tế & Quy đổi đơn vị (Trụ + Nón / Lăng trụ)",
+      "latex": "V_{\\text{ghép}} = \\sum V_{\\text{thành phần}}, \\qquad V_{\\text{trụ}} = \\pi R^2 h, \\qquad V_{\\text{nón}} = \\frac{1}{3}\\pi R^2 h_{\\text{nón}}",
+      "note": "**Phương pháp 3 bước:** Bước 1: Đưa mọi kích thước về **cùng một đơn vị** trước khi tính (nếu đề hỏi **lít**, nên đổi hết về $\\text{dm}$ vì $1\\text{ dm}^3 = 1$ lít; nếu hỏi $\\text{m}^3$, đổi về $\\text{m}$). Bước 2: Tách vật thể thành tổng (hoặc hiệu) các khối cơ bản: hình trụ, hình nón, hình chỏm cầu, lăng trụ đứng đáy thang. Bước 3: Tính thể tích từng khối rồi cộng lại và làm tròn theo đúng yêu cầu.\\n\\n**Ví dụ mẫu:** Một bồn chứa gồm thân hình trụ bán kính $R = 3\\text{ dm}$, cao $8\\text{ dm}$ và đáy dưới hình nón cùng bán kính $R = 3\\text{ dm}$, cao $4\\text{ dm}$. Tính dung tích bồn theo lít.\\n\\n**Lời giải chi tiết:** $V = \\pi R^2 h_{\\text{trụ}} + \\frac{1}{3}\\pi R^2 h_{\\text{nón}} = \\pi \\cdot 9 \\cdot 8 + \\frac{1}{3}\\pi \\cdot 9 \\cdot 4 = 72\\pi + 12\\pi = 84\\pi \\approx 263{,}89\\text{ lít}$."
     }
   ],
   "tsaStream": {
@@ -38,10 +53,24 @@
         "$42$ triệu đồng"
       ],
       "correctIndex": 0,
-      "explanation": "Các đỉnh của miền đa giác nghiệm là $O(0;0)$, $A(0;10)$, $B(4;6)$ (giao của $x+y=10$ và $2x+y=14$), và $C(7;0)$. Tính $F$: $F(0;0)=0$, $F(0;10)=30$, $F(4;6)=20+18=38$, $F(7;0)=35$. Vậy $\\max F = 38$."
+      "explanation": "Các đỉnh của miền đa giác nghiệm là $O(0;0)$, $A(0;10)$, $B(4;6)$ (giao của $x+y=10$ và $2x+y=14$), và $C(7;0)$. Tính $F$: $F(0;0)=0$, $F(0;10)=30$, $F(4;6)=20+18=38$, $F(7;0)=35$. Vậy $\\max F = 38$. $35$ là giá trị tại $C(7;0)$; $30$ tại $A(0;10)$; $42$ vượt ngoài miền nghiệm."
     },
     {
       "id": "tsa-m06-q2",
+      "question": "[M1] Một bồn chứa nước hình hộp chữ nhật có kích thước lòng bể là $2\\text{ m} \\times 1{,}5\\text{ m} \\times 1\\text{ m}$. Dung tích tối đa của bồn chứa là bao nhiêu lít?",
+      "options": ["$3000$ lít", "$300$ lít", "$30$ lít", "$4500$ lít"],
+      "correctIndex": 0,
+      "explanation": "Thể tích bồn là $V = 2 \\times 1{,}5 \\times 1 = 3\\text{ m}^3$. Vì $1\\text{ m}^3 = 1000$ lít nên $V = 3000$ lít. $300$ và $30$ lít là sai quy đổi đơn vị; $4500$ sai phép nhân."
+    },
+    {
+      "id": "tsa-m06-q3",
+      "question": "[M1] Trong bài toán quy hoạch tuyến tính hai biến với miền nghiệm $\\Omega$ là một tứ giác lồi có $4$ đỉnh $O(0;0), A(0;4), B(3;2), C(4;0)$, giá trị nhỏ nhất của hàm $F(x; y) = 2x + 5y + 10$ trên $\\Omega$ là:",
+      "options": ["$10$", "$18$", "$26$", "$30$"],
+      "correctIndex": 0,
+      "explanation": "Tính $F$ tại $4$ đỉnh: $F(0;0) = 10$, $F(0;4) = 30$, $F(3;2) = 26$, $F(4;0) = 18$. Do đó $\\min F = 10$ đạt tại $O(0; 0)$. Các giá trị $18, 26, 30$ là giá trị tại các đỉnh còn lại."
+    },
+    {
+      "id": "tsa-m06-q4",
       "question": "[M2] Một thùng chứa nước hình trụ có bán kính đáy $R = 50\\text{ cm}$ và chiều cao $h = 1{,}2\\text{ m}$. Dung tích tối đa của thùng chứa được bao nhiêu lít nước (lấy $\\pi \\approx 3{,}14$)?",
       "options": [
         "$942$ lít",
@@ -50,10 +79,10 @@
         "$376{,}8$ lít"
       ],
       "correctIndex": 0,
-      "explanation": "Đổi về $\\text{dm}$ để ra thẳng lít: $R = 50\\text{ cm} = 5\\text{ dm}$, $h = 1{,}2\\text{ m} = 12\\text{ dm}$. Thể tích $V = \\pi R^2 h = 3{,}14 \\times 5^2 \\times 12 = 942\\text{ dm}^3 = 942$ lít."
+      "explanation": "Đổi về $\\text{dm}$ để ra thẳng lít: $R = 50\\text{ cm} = 5\\text{ dm}$, $h = 1{,}2\\text{ m} = 12\\text{ dm}$. Thể tích $V = \\pi R^2 h = 3{,}14 \\times 5^2 \\times 12 = 942\\text{ dm}^3 = 942$ lít. $94{,}2$ và $9420$ là sai bậc 10 khi đổi đơn vị; $376{,}8$ là diện tích xung quanh $2\\pi R h$."
     },
     {
-      "id": "tsa-m06-q3",
+      "id": "tsa-m06-q5",
       "question": "[M2] Để đo chiều cao một tòa tháp $CD$, người ta đứng tại điểm $A$ ngắm đỉnh tháp dưới góc nâng $30^\\circ$, sau đó tiến thẳng lại gần tháp $40\\text{ m}$ đến điểm $B$ và ngắm đỉnh tháp dưới góc nâng $60^\\circ$ (bỏ qua chiều cao mắt người). Chiều cao tòa tháp bằng:",
       "options": [
         "$20\\sqrt{3}\\text{ m}$",
@@ -62,22 +91,41 @@
         "$40\\text{ m}$"
       ],
       "correctIndex": 0,
-      "explanation": "Trong $\\triangle ABC$, $\\widehat{CAB} = 30^\\circ$ và góc ngoài tại $B$ là $60^\\circ \\Rightarrow \\widehat{ACB} = 60^\\circ - 30^\\circ = 30^\\circ$. Do đó $\\triangle ABC$ cân tại $B \\Rightarrow BC = AB = 40\\text{ m}$. Chiều cao $CD = BC \\cdot \\sin 60^\\circ = 40 \\cdot \\frac{\\sqrt{3}}{2} = 20\\sqrt{3}\\text{ m}$."
+      "explanation": "Trong $\\triangle ABC$, $\\widehat{CAB} = 30^\\circ$ và góc ngoài tại $B$ là $60^\\circ \\Rightarrow \\widehat{ACB} = 60^\\circ - 30^\\circ = 30^\\circ$. Do đó $\\triangle ABC$ cân tại $B \\Rightarrow BC = AB = 40\\text{ m}$. Chiều cao $CD = BC \\cdot \\sin 60^\\circ = 40 \\cdot \\frac{\\sqrt{3}}{2} = 20\\sqrt{3}\\text{ m}$. Các đáp án còn lại sai tỉ số lượng giác."
     },
     {
-      "id": "tsa-m06-q4",
-      "question": "[M3] Một bể bơi có mặt cắt dọc là hình thang vuông với chiều dài $25\\text{ m}$, chiều rộng $10\\text{ m}$, đầu nông sâu $1{,}2\\text{ m}$ và đầu sâu dốc đều xuống $2{,}2\\text{ m}$. Thể tích nước khi bơm đầy bể là:",
+      "id": "tsa-m06-q6",
+      "question": "[M2] Điền đáp án số: Một phễu chứa hạt hình gồm phần thân trên là hình trụ có bán kính đáy $R = 3\\text{ dm}$, chiều cao $h_1 = 8\\text{ dm}$ và phần đáy dưới là hình nón có cùng bán kính $R = 3\\text{ dm}$, chiều cao $h_2 = 4\\text{ dm}$. Tổng dung tích của phễu bằng bao nhiêu lít (làm tròn kết quả đến hàng phần trăm)?",
+      "options": ["$263{,}89$", "$226{,}19$", "$339{,}29$", "$84{,}00$"],
+      "correctIndex": 0,
+      "explanation": "Thể tích phần trụ: $V_1 = \\pi R^2 h_1 = \\pi \\cdot 9 \\cdot 8 = 72\\pi\\text{ dm}^3$. Thể tích phần nón: $V_2 = \\frac{1}{3}\\pi R^2 h_2 = \\frac{1}{3}\\pi \\cdot 9 \\cdot 4 = 12\\pi\\text{ dm}^3$. Tổng dung tích $V = 84\\pi \\approx 263{,}8937... \\approx 263{,}89$ lít. $226{,}19$ chỉ là phần trụ ($72\\pi$); $339{,}29$ là quên nhân $\\frac{1}{3}$ cho nón ($108\\pi$); $84{,}00$ quên nhân $\\pi$."
+    },
+    {
+      "id": "tsa-m06-q7",
+      "question": "[M2] Đánh giá tính đúng/sai của 4 mệnh đề sau về Quy hoạch tuyến tính và Hình học thực tế:\n(a) Hàm mục tiêu $F(x; y) = ax + by$ trên miền đa giác lồi đóng luôn đạt GTLN và GTNN tại đỉnh của đa giác.\n(b) Nếu một cặp tọa độ $(x_0; y_0)$ là giao điểm của hai đường biên nhưng vi phạm một bất phương trình khác trong hệ, thì $(x_0; y_0)$ vẫn được giữ lại để xét $\\max/\\min$.\n(c) Một hình nón và một hình trụ có cùng bán kính đáy và cùng chiều cao thì thể tích hình trụ gấp $3$ lần thể tích hình nón.\n(d) Đổi đơn vị: $1\\text{ m}^3 = 1000\\text{ dm}^3 = 10^6\\text{ cm}^3$.",
       "options": [
-        "$425\\text{ m}^3$",
-        "$550\\text{ m}^3$",
-        "$300\\text{ m}^3$",
-        "$850\\text{ m}^3$"
+        "(a) Đúng, (b) Sai, (c) Đúng, (d) Đúng",
+        "(a) Đúng, (b) Đúng, (c) Đúng, (d) Đúng",
+        "(a) Sai, (b) Sai, (c) Đúng, (d) Đúng",
+        "(a) Đúng, (b) Sai, (c) Sai, (d) Đúng"
       ],
       "correctIndex": 0,
-      "explanation": "Bể bơi là hình lăng trụ đứng có đáy là hình thang vuông (đáy nhỏ $1{,}2\\text{ m}$, đáy lớn $2{,}2\\text{ m}$, chiều cao hình thang $25\\text{ m}$) và chiều cao lăng trụ là chiều rộng bể $10\\text{ m}$. $V = \\frac{1{,}2 + 2{,}2}{2} \\times 25 \\times 10 = 1{,}7 \\times 250 = 425\\text{ m}^3$."
+      "explanation": "(a) Đúng: đây là định lý cơ bản của quy hoạch tuyến tính. (b) Sai: điểm vi phạm bất phương trình ràng buộc nằm **ngoài** miền nghiệm $\\Omega$, không phải đỉnh hợp lệ nên phải loại bỏ. (c) Đúng: $V_{\\text{trụ}} = \\pi R^2 h = 3\\cdot \\left(\\frac{1}{3}\\pi R^2 h\\right) = 3V_{\\text{nón}}$. (d) Đúng."
     },
     {
-      "id": "tsa-m06-q5",
+      "id": "tsa-m06-q8",
+      "question": "[M3] Điền đáp án số: Một bể bơi có mặt cắt dọc là hình thang vuông với chiều dài $25\\text{ m}$, chiều rộng $10\\text{ m}$, đầu nông sâu $1{,}2\\text{ m}$ và đầu sâu dốc đều xuống $2{,}2\\text{ m}$. Thể tích nước khi bơm đầy bể bằng bao nhiêu $\\text{m}^3$?",
+      "options": [
+        "$425$",
+        "$550$",
+        "$300$",
+        "$850$"
+      ],
+      "correctIndex": 0,
+      "explanation": "Bể bơi là hình lăng trụ đứng có đáy là hình thang vuông (đáy nhỏ $1{,}2\\text{ m}$, đáy lớn $2{,}2\\text{ m}$, chiều cao hình thang $25\\text{ m}$) và chiều cao lăng trụ là chiều rộng bể $10\\text{ m}$. $V = \\frac{1{,}2 + 2{,}2}{2} \\times 25 \\times 10 = 1{,}7 \\times 250 = 425\\text{ m}^3$. $550$ là tính theo độ sâu $2{,}2\\text{ m}$; $300$ là tính theo độ sâu $1{,}2\\text{ m}$; $850$ là lỗi quên chia $2$."
+    },
+    {
+      "id": "tsa-m06-q9",
       "question": "[M3] Một trang trại cần pha trộn ít nhất $20\\text{ kg}$ đạm và $12\\text{ kg}$ lân từ hai loại phân A ($3\\text{ kg}$ đạm + $1\\text{ kg}$ lân mỗi bao, giá $200$ nghìn) và B ($2\\text{ kg}$ đạm + $2\\text{ kg}$ lân mỗi bao, giá $250$ nghìn). Chi phí thấp nhất để mua đủ dinh dưỡng là:",
       "options": [
         "$1\\,800$ nghìn đồng",
@@ -86,7 +134,19 @@
         "$2\\,400$ nghìn đồng"
       ],
       "correctIndex": 0,
-      "explanation": "Hệ ràng buộc: $3x + 2y \\ge 20$, $x + 2y \\ge 12$, $x \\ge 0, y \\ge 0$. Các đỉnh biên dưới: $(0; 10)$ cho $C = 2\\,500$; giao điểm $3x+2y=20$ và $x+2y=12$ là $(4; 4)$ cho $C = 4(200) + 4(250) = 1\\,800$ nghìn đồng; $(12; 0)$ cho $C = 2\\,400$. Vậy chi phí thấp nhất là $1\\,800$ nghìn đồng."
+      "explanation": "Hệ ràng buộc: $3x + 2y \\ge 20$, $x + 2y \\ge 12$, $x \\ge 0, y \\ge 0$. Các đỉnh biên dưới: $(0; 10)$ cho $C = 2\\,500$; giao điểm $3x+2y=20$ và $x+2y=12$ là $(4; 4)$ cho $C = 4(200) + 4(250) = 1\\,800$ nghìn đồng; $(12; 0)$ cho $C = 2\\,400$. Vậy chi phí thấp nhất là $1\\,800$ nghìn đồng. $1\\,500$ không đủ dinh dưỡng; $2\\,250$ và $2\\,400$ không tối ưu."
+    },
+    {
+      "id": "tsa-m06-q10",
+      "question": "[M3] Đánh giá tính đúng/sai của 4 mệnh đề sau về bài toán tối ưu sản xuất: Một công ty sản xuất sản phẩm I ($x$ tấn) và II ($y$ tấn) với thời gian máy A tối đa $12$ giờ ($2x + y \\le 12$), máy B tối đa $10$ giờ ($x + 2y \\le 10$), với $x, y \\ge 0$. Lợi nhuận mỗi tấn sản phẩm I là $40$ triệu, sản phẩm II là $30$ triệu.\n(a) Hàm mục tiêu lợi nhuận là $F(x; y) = 40x + 30y$ (triệu đồng).\n(b) Giao điểm của hai đường thẳng biên $2x + y = 12$ và $x + 2y = 10$ là $B(4; 4)$.\n(c) Miền nghiệm $\\Omega$ là tứ giác có các đỉnh $O(0;0), A(0;5), B\\left(\\frac{14}{3}; \\frac{8}{3}\\right), C(6;0)$.\n(d) Lợi nhuận lớn nhất đạt được là $\\frac{800}{3} \\approx 266{,}67$ triệu đồng tại đỉnh $B$.",
+      "options": [
+        "(a) Đúng, (b) Sai, (c) Đúng, (d) Đúng",
+        "(a) Đúng, (b) Đúng, (c) Đúng, (d) Đúng",
+        "(a) Đúng, (b) Sai, (c) Sai, (d) Đúng",
+        "(a) Sai, (b) Sai, (c) Đúng, (d) Đúng"
+      ],
+      "correctIndex": 0,
+      "explanation": "(a) Đúng. (b) Sai: giải hệ $2x + y = 12$ và $x + 2y = 10$ bằng Casio `Simul Equation` thu được $x = \\frac{14}{3}, y = \\frac{8}{3}$ (không phải $(4;4)$ vì $2(4)+4=12$ nhưng $4+2(4)=12 > 10$). (c) Đúng: các đỉnh là $O(0;0), A(0;5), B\\left(\\frac{14}{3};\\frac{8}{3}\\right), C(6;0)$. (d) Đúng: $F(0;5)=150$, $F(6;0)=240$, $F\\left(\\frac{14}{3};\\frac{8}{3}\\right) = 40\\cdot\\frac{14}{3} + 30\\cdot\\frac{8}{3} = \\frac{560+240}{3} = \\frac{800}{3} \\approx 266{,}67$ triệu đồng."
     }
   ]
 }

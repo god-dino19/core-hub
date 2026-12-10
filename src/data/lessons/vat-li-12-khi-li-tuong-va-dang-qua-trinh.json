@@ -24,6 +24,26 @@
       "label": "Áp suất ĐHPT, Động năng & Tốc độ căn quân phương",
       "latex": "p = \\frac{1}{3}\\mu m \\overline{v^2} = \\mu k T, \\quad \\overline{E_đ} = \\frac{3}{2}kT, \\quad v_{rms} = \\sqrt{\\frac{3RT}{M}}",
       "note": "$k \\approx 1{,}38\\cdot 10^{-23}\\text{ J/K}$. Tính $v_{rms}$ bắt buộc đổi $M$ sang $\\text{kg/mol}$."
+    },
+    {
+      "label": "Phân dạng & Ví dụ mẫu — Dạng 1: Áp dụng 3 đẳng quá trình & Phương trình trạng thái",
+      "latex": "\\frac{p_1 V_1}{T_1} = \\frac{p_2 V_2}{T_2} \\quad (T(\\text{K}) = t(^\\circ\\text{C}) + 273)",
+      "note": "**Phương pháp 3 bước:**\n- **Bước 1:** Tóm tắt trạng thái $(1)$ và $(2)$ gồm $(p, V, T)$, bắt buộc đổi $T(\\text{K}) = t(^\\circ\\text{C}) + 273$.\n- **Bước 2:** Xác định đại lượng không đổi (đẳng nhiệt $T_1 = T_2$, đẳng áp $p_1 = p_2$, đẳng tích $V_1 = V_2$) hoặc giữ nguyên cả 3 thông số nếu cả 3 cùng biến đổi.\n- **Bước 3:** Thay số (cùng đơn vị cho $p_1, p_2$ và cùng đơn vị cho $V_1, V_2$) để giải ẩn số.\n\n**Ví dụ mẫu:** Một bọt khí có thể tích $1{,}5\\text{ cm}^3$ nổi lên từ đáy hồ sâu $10\\text{ m}$ lên mặt nước. Biết áp suất khí quyển $p_0 = 10^5\\text{ Pa}$, khối lượng riêng của nước $\\rho = 1000\\text{ kg/m}^3$, $g = 10\\text{ m/s}^2$, nhiệt độ đáy hồ là $7^\\circ\\text{C}$ và mặt nước là $27^\\circ\\text{C}$. Tính thể tích bọt khí khi sát mặt nước.\n\n**Lời giải chi tiết:** Đổi $T_1 = 280\\text{ K}$, $T_2 = 300\\text{ K}$. Áp suất đáy hồ: $p_1 = p_0 + \\rho g h = 10^5 + 1000\\cdot 10\\cdot 10 = 2\\cdot 10^5\\text{ Pa}$; ở mặt nước $p_2 = 10^5\\text{ Pa}$. Áp dụng $\\frac{p_1 V_1}{T_1} = \\frac{p_2 V_2}{T_2} \\Rightarrow V_2 = 1{,}5 \\cdot \\frac{2\\cdot 10^5}{10^5} \\cdot \\frac{300}{280} \\approx 3{,}21\\text{ cm}^3$."
+    },
+    {
+      "label": "Phân dạng & Ví dụ mẫu — Dạng 2: Phương trình Clapeyron & Bài toán thay đổi lượng khí (rò rỉ / bơm khí)",
+      "latex": "pV = nRT = \\frac{m}{M}RT, \\quad \\Delta m = m_1 - m_2 = \\frac{M}{R}\\left(\\frac{p_1 V_1}{T_1} - \\frac{p_2 V_2}{T_2}\\right)",
+      "note": "**Phương pháp 3 bước:**\n- **Bước 1:** Khi khối lượng khí thay đổi (xì van, rò rỉ, bơm thêm), không dùng $\\frac{p_1 V_1}{T_1} = \\frac{p_2 V_2}{T_2}$ mà viết riêng phương trình Clapeyron cho từng trạng thái.\n- **Bước 2:** Đổi chuẩn hệ SI ($p$ sang $\\text{Pa}$, $V$ sang $\\text{m}^3$, $T$ sang $\\text{K}$) khi dùng $R = 8{,}31\\text{ J/(mol}\\cdot\\text{K)}$.\n- **Bước 3:** Tính số mol $n_1, n_2$ rồi lấy hiệu $\\Delta n = |n_2 - n_1|$ và nhân $M$ để tìm khối lượng khí thoát ra hoặc bơm vào.\n\n**Ví dụ mẫu:** Một bình khí $\\text{N}_2$ ($M = 28\\text{ g/mol}$) dung tích $20\\text{ L}$ ở áp suất $5\\cdot 10^5\\text{ Pa}$ và nhiệt độ $27^\\circ\\text{C}$. Sau khi sử dụng một phần khí, áp suất trong bình còn $2{,}9\\cdot 10^5\\text{ Pa}$ ở $17^\\circ\\text{C}$. Tính khối lượng khí $\\text{N}_2$ đã sử dụng.\n\n**Lời giải chi tiết:** Đổi $V = 0{,}02\\text{ m}^3$, $T_1 = 300\\text{ K}$, $T_2 = 290\\text{ K}$. Số mol ban đầu: $n_1 = \\frac{5\\cdot 10^5 \\cdot 0{,}02}{8{,}31 \\cdot 300} \\approx 4{,}011\\text{ mol}$. Số mol còn lại: $n_2 = \\frac{2{,}9\\cdot 10^5 \\cdot 0{,}02}{8{,}31 \\cdot 290} \\approx 2{,}407\\text{ mol}$. Khối lượng khí đã dùng: $\\Delta m = (4{,}011 - 2{,}407)\\cdot 28 \\approx 44{,}9\\text{ g}$."
+    },
+    {
+      "label": "Phân dạng & Ví dụ mẫu — Dạng 3: Chuyển đổi đồ thị các đẳng quá trình (p-V, p-T, V-T)",
+      "latex": "pV = \\text{const (hyperbol } p-V\\text{)}; \\quad \\frac{V}{T} = \\text{const (đường qua gốc } O \\text{ trên } V-T\\text{)}",
+      "note": "**Phương pháp 3 bước:**\n- **Bước 1:** Nhận diện tên từng đoạn quá trình trên đồ thị đề bài (đường vuông góc với trục nào thì đại lượng trục đó không đổi; đường thẳng kéo dài qua gốc $O$ trên $p-T$ là đẳng tích, trên $V-T$ là đẳng áp).\n- **Bước 2:** Xác định chiều tăng/giảm của $(p, V, T)$ tại các đỉnh chu trình.\n- **Bước 3:** Phác họa lại sang hệ trục mới theo đúng tính chất hình học và tính độ lớn công $|A|$ bằng diện tích dưới đường quá trình trên đồ thị $p-V$.\n\n**Ví dụ mẫu:** Một lượng khí lí tưởng thực hiện quá trình đẳng áp từ $(V_1 = 2\\text{ L}, T_1 = 300\\text{ K})$ sang $(V_2 = 5\\text{ L}, T_2)$ ở áp suất không đổi $p = 10^5\\text{ Pa}$. Tính nhiệt độ $T_2$ và độ lớn công khối khí thực hiện.\n\n**Lời giải chi tiết:** Đường đẳng áp trên $V-T$ là đoạn thẳng hướng qua gốc tọa độ: $T_2 = T_1 \\frac{V_2}{V_1} = 300 \\cdot \\frac{5}{2} = 750\\text{ K}$. Trên đồ thị $p-V$, diện tích hình chữ nhật dưới đoạn đẳng áp là $|A| = p\\Delta V = 10^5 \\cdot (5 - 2)\\cdot 10^{-3} = 300\\text{ J}$."
+    },
+    {
+      "label": "Phân dạng & Ví dụ mẫu — Dạng 4: Động học phân tử, Tốc độ căn quân phương & Mật độ phân tử",
+      "latex": "p = \\mu k T, \\quad \\overline{E_đ} = \\frac{3}{2} k T, \\quad v_{rms} = \\sqrt{\\frac{3RT}{M}}",
+      "note": "**Phương pháp 3 bước:**\n- **Bước 1:** Xác định đại lượng cần tìm: động năng trung bình $\\overline{E_đ}$ (chỉ phụ thuộc $T$), mật độ phân tử $\\mu = \\frac{N}{V} = \\frac{p}{kT}$, hay tốc độ căn quân phương $v_{rms}$.\n- **Bước 2:** Quy đổi chuẩn SI: $T$ sang $\\text{K}$, $M$ sang $\\text{kg/mol}$ (chia $1000$ từ $\\text{g/mol}$).\n- **Bước 3:** Thay hằng số $k = 1{,}38\\cdot 10^{-23}\\text{ J/K}$, $R = 8{,}31\\text{ J/(mol}\\cdot\\text{K)}$ để tính kết quả.\n\n**Ví dụ mẫu:** Tính tốc độ căn quân phương của phân tử khí $\\text{He}$ ($M = 4\\text{ g/mol}$) ở nhiệt độ $27^\\circ\\text{C}$.\n\n**Lời giải chi tiết:** Đổi $T = 300\\text{ K}$, $M = 4\\cdot 10^{-3}\\text{ kg/mol}$. Ta có $v_{rms} = \\sqrt{\\frac{3 \\cdot 8{,}31 \\cdot 300}{4\\cdot 10^{-3}}} = \\sqrt{1\\,869\\,750} \\approx 1367\\text{ m/s}$."
     }
   ],
   "hsaStream": {
@@ -48,21 +68,21 @@
       "question": "[M1] Nén đẳng nhiệt một lượng khí lí tưởng từ thể tích $6\\text{ L}$ ở áp suất $1\\text{ atm}$ xuống thể tích $2\\text{ L}$. Áp suất khí sau khi nén là:",
       "options": ["$0{,}33\\text{ atm}$", "$2\\text{ atm}$", "$3\\text{ atm}$", "$12\\text{ atm}$"],
       "correctIndex": 2,
-      "explanation": "$p_2 = \\frac{1\\cdot 6}{2} = 3\\text{ atm}$."
+      "explanation": "Áp dụng định luật Boyle ($p_1 V_1 = p_2 V_2$): $p_2 = \\frac{1\\cdot 6}{2} = 3\\text{ atm}$. Các phương án $0{,}33\\text{ atm}$ nhầm tỉ lệ nghịch thành thuận; $2\\text{ atm}$ và $12\\text{ atm}$ tính sai phép chia."
     },
     {
       "id": "vl12-c13-q2",
       "question": "[M1] Động năng tịnh tiến trung bình của phân tử khí lí tưởng ở $27^\\circ\\text{C}$ ($k = 1{,}38\\cdot 10^{-23}\\text{ J/K}$) là:",
       "options": ["$4{,}14\\cdot 10^{-21}\\text{ J}$", "$6{,}21\\cdot 10^{-21}\\text{ J}$", "$8{,}28\\cdot 10^{-21}\\text{ J}$", "$5{,}59\\cdot 10^{-22}\\text{ J}$"],
       "correctIndex": 1,
-      "explanation": "$T = 300\\text{ K} \\Rightarrow \\overline{E_đ} = 1{,}5\\cdot 1{,}38\\cdot 10^{-23}\\cdot 300 = 6{,}21\\cdot 10^{-21}\\text{ J}$."
+      "explanation": "Đổi $T = 27 + 273 = 300\\text{ K} \\Rightarrow \\overline{E_đ} = \\frac{3}{2}kT = 1{,}5\\cdot 1{,}38\\cdot 10^{-23}\\cdot 300 = 6{,}21\\cdot 10^{-21}\\text{ J}$. Phương án $4{,}14\\cdot 10^{-21}$ quên hệ số $3/2$; $8{,}28\\cdot 10^{-21}$ nhầm hệ số thành $2$; $5{,}59\\cdot 10^{-22}$ quên đổi sang Kelvin."
     },
     {
       "id": "vl12-c13-q3",
       "question": "[M2] Một lượng khí lí tưởng ở $27^\\circ\\text{C}$ có thể tích $3\\text{ L}$. Đun nóng đẳng áp đến khi thể tích tăng lên $4\\text{ L}$ thì nhiệt độ lúc sau theo thang Celsius là:",
       "options": ["$36^\\circ\\text{C}$", "$100^\\circ\\text{C}$", "$127^\\circ\\text{C}$", "$400^\\circ\\text{C}$"],
       "correctIndex": 2,
-      "explanation": "$T_2 = 300\\cdot \\frac{4}{3} = 400\\text{ K} \\Rightarrow t_2 = 400 - 273 = 127^\\circ\\text{C}$."
+      "explanation": "Áp dụng định luật Charles: $T_2 = T_1 \\frac{V_2}{V_1} = 300\\cdot \\frac{4}{3} = 400\\text{ K} \\Rightarrow t_2 = 400 - 273 = 127^\\circ\\text{C}$. Phương án $400^\\circ\\text{C}$ quên trừ $273$; $36^\\circ\\text{C}$ quên đổi $27^\\circ\\text{C}$ sang Kelvin; $100^\\circ\\text{C}$ sai phép trừ."
     },
     {
       "id": "vl12-c13-q4",
@@ -74,14 +94,59 @@
         "Trong quá trình $(1) \\to (2)$, tốc độ căn quân phương tăng $\\sqrt{2}$ lần."
       ],
       "correctIndex": 2,
-      "explanation": "Quá trình đẳng tích trong bình kín có $V$ và $N$ không đổi nên mật độ $\\mu = N/V$ **không đổi**."
+      "explanation": "Quá trình đẳng tích trong bình kín có thể tích $V$ và số phân tử $N$ đều không đổi nên mật độ $\\mu = N/V$ **không đổi** (nên C sai). Các phát biểu A, B, D đều đúng: $p_2 = 2p_1 = 2\\cdot 10^5\\text{ Pa}$, $T_3 = 2T_2 = 1200\\text{ K}$, $v_{rms} \\propto \\sqrt{T}$."
     },
     {
       "id": "vl12-c13-q5",
       "question": "[M3] Bình thép kín $V = 8{,}31\\text{ L}$ chứa khí $\\text{O}_2$ ($M = 32\\text{ g/mol}$) ở $27^\\circ\\text{C}$, $p_1 = 3{,}00\\cdot 10^5\\text{ Pa}$. Lấy bớt khí ra thì bình còn $p_2 = 2{,}28\\cdot 10^5\\text{ Pa}$ ở $12^\\circ\\text{C}$ ($R = 8{,}31$). Khối lượng khí $\\text{O}_2$ đã thoát ra là:",
       "options": ["$3{,}2\\text{ g}$", "$6{,}4\\text{ g}$", "$9{,}6\\text{ g}$", "$12{,}8\\text{ g}$"],
       "correctIndex": 1,
-      "explanation": "$n_1 = 1{,}0\\text{ mol}$, $n_2 = 0{,}8\\text{ mol} \\Rightarrow \\Delta m = 0{,}2\\cdot 32 = 6{,}4\\text{ g}$."
+      "explanation": "Áp dụng $pV = nRT$: $n_1 = \\frac{3{,}00\\cdot 10^5 \\cdot 8{,}31\\cdot 10^{-3}}{8{,}31 \\cdot 300} = 1{,}0\\text{ mol}$, $n_2 = \\frac{2{,}28\\cdot 10^5 \\cdot 8{,}31\\cdot 10^{-3}}{8{,}31 \\cdot 285} = 0{,}8\\text{ mol} \\Rightarrow \\Delta m = 0{,}2\\cdot 32 = 6{,}4\\text{ g}$. Các đáp án $3{,}2\\text{ g}$, $9{,}6\\text{ g}$, $12{,}8\\text{ g}$ sai do tính nhầm số mol hoặc nhầm $M = 16$."
+    },
+    {
+      "id": "vl12-c13-q6",
+      "question": "[M1 – Điền đáp án số] Nung nóng đẳng tích một lượng khí lí tưởng trong bình kín từ nhiệt độ $27^\\circ\\text{C}$ lên $177^\\circ\\text{C}$. Áp suất khí lúc sau tăng lên gấp bao nhiêu lần so với ban đầu? (Nhập kết quả là số thập phân có 1 chữ số sau dấu phẩy).",
+      "options": ["1,2", "1,5", "2,0", "6,6"],
+      "correctIndex": 1,
+      "explanation": "Đổi $T_1 = 300\\text{ K}$, $T_2 = 177 + 273 = 450\\text{ K}$. Quá trình đẳng tích cho $\\frac{p_2}{p_1} = \\frac{T_2}{T_1} = \\frac{450}{300} = 1{,}5$. Phương án 6,6 sai do quên đổi sang thang Kelvin ($177/27 \\approx 6{,}6$)."
+    },
+    {
+      "id": "vl12-c13-q7",
+      "question": "[M2] Một xilanh chứa khí lí tưởng ở áp suất $10^5\\text{ Pa}$, thể tích $4\\text{ L}$, nhiệt độ $27^\\circ\\text{C}$. Nén khí đến thể tích $2\\text{ L}$ thì nhiệt độ tăng lên $127^\\circ\\text{C}$. Áp suất của khí sau khi nén là:",
+      "options": ["$1{,}50\\cdot 10^5\\text{ Pa}$", "$2{,}00\\cdot 10^5\\text{ Pa}$", "$2{,}67\\cdot 10^5\\text{ Pa}$", "$8{,}47\\cdot 10^5\\text{ Pa}$"],
+      "correctIndex": 2,
+      "explanation": "Đổi $T_1 = 300\\text{ K}$, $T_2 = 400\\text{ K}$. Từ phương trình trạng thái: $p_2 = p_1 \\frac{V_1}{V_2} \\frac{T_2}{T_1} = 10^5 \\cdot \\frac{4}{2} \\cdot \\frac{400}{300} \\approx 2{,}67\\cdot 10^5\\text{ Pa}$. Phương án $2{,}00\\cdot 10^5$ bỏ qua sự tăng nhiệt độ; $1{,}50\\cdot 10^5$ nghịch đảo tỉ số $T$; $8{,}47\\cdot 10^5$ quên đổi sang Kelvin."
+    },
+    {
+      "id": "vl12-c13-q8",
+      "question": "[M2 – Đúng/Sai 4 mệnh đề] Xét $2\\text{ mol}$ khí lí tưởng ở trạng thái $(1)$ có $p_1 = 10^5\\text{ Pa}, T_1 = 300\\text{ K}$ (lấy $R = 8{,}31\\text{ J/(mol}\\cdot\\text{K)}$). Cho khối khí dãn đẳng áp sang trạng thái $(2)$ có thể tích tăng gấp đôi, sau đó làm lạnh đẳng tích sang trạng thái $(3)$ có $T_3 = 300\\text{ K}$. Xét các mệnh đề sau:\n(a) Thể tích khí ở trạng thái $(1)$ xấp xỉ $49{,}86\\text{ lít}$.\n(b) Nhiệt độ tuyệt đối ở trạng thái $(2)$ bằng $600\\text{ K}$.\n(c) Áp suất khí ở trạng thái $(3)$ bằng $0{,}5\\cdot 10^5\\text{ Pa}$.\n(d) Động năng trung bình của phân tử khí ở trạng thái $(3)$ nhỏ hơn ở trạng thái $(1)$.",
+      "options": [
+        "a) Đúng, b) Đúng, c) Đúng, d) Sai",
+        "a) Đúng, b) Sai, c) Đúng, d) Sai",
+        "a) Sai, b) Đúng, c) Đúng, d) Đúng",
+        "a) Đúng, b) Đúng, c) Sai, d) Đúng"
+      ],
+      "correctIndex": 0,
+      "explanation": "(a) Đúng: $V_1 = \\frac{nRT_1}{p_1} = \\frac{2\\cdot 8{,}31\\cdot 300}{10^5} = 0{,}04986\\text{ m}^3 = 49{,}86\\text{ L}$. (b) Đúng: đẳng áp nên $T_2 = 2T_1 = 600\\text{ K}$. (c) Đúng: đẳng tích nên $p_3 = p_2 \\frac{T_3}{T_2} = 10^5 \\cdot \\frac{300}{600} = 0{,}5\\cdot 10^5\\text{ Pa}$. (d) Sai: vì $T_3 = T_1 = 300\\text{ K}$ nên động năng trung bình $\\overline{E_đ} = \\frac{3}{2}kT$ ở $(3)$ bằng với $(1)$."
+    },
+    {
+      "id": "vl12-c13-q9",
+      "question": "[M3 – Điền đáp án số] Một bọt khí nổi từ đáy một hồ nước sâu $15\\text{ m}$ lên sát mặt nước. Coi nhiệt độ nước ở đáy hồ là $7^\\circ\\text{C}$, ở mặt nước là $27^\\circ\\text{C}$; $p_0 = 10^5\\text{ Pa}$, $\\rho = 1000\\text{ kg/m}^3$, $g = 10\\text{ m/s}^2$. Tỉ số giữa bán kính bọt khí khi sát mặt nước và bán kính bọt khí ở đáy hồ bằng bao nhiêu? (Làm tròn kết quả đến 2 chữ số thập phân).",
+      "options": ["1,25", "1,39", "1,64", "2,68"],
+      "correctIndex": 1,
+      "explanation": "Áp suất đáy hồ: $p_1 = 10^5 + 1000\\cdot 10\\cdot 15 = 2{,}5\\cdot 10^5\\text{ Pa}$, mặt nước $p_2 = 10^5\\text{ Pa}$. $T_1 = 280\\text{ K}, T_2 = 300\\text{ K} \\Rightarrow \\frac{V_2}{V_1} = \\frac{p_1}{p_2}\\frac{T_2}{T_1} = 2{,}5\\cdot \\frac{300}{280} \\approx 2{,}68$. Vì $V \\propto R^3$, tỉ số bán kính $\\frac{R_2}{R_1} = \\sqrt[3]{2{,}68} \\approx 1{,}39$. Phương án 2,68 là tỉ số thể tích; 1,64 là $\\sqrt{2{,}68}$ (nhầm diện tích)."
+    },
+    {
+      "id": "vl12-c13-q10",
+      "question": "[M3 – Đúng/Sai 4 mệnh đề] Một khinh khí cầu có vỏ nhẹ không dãn thể tích cố định $V = 400\\text{ m}^3$ mở lỗ thông khí ở đáy để áp suất khí bên trong luôn bằng áp suất khí quyển bên ngoài $p_0 = 10^5\\text{ Pa}$. Không khí xung quanh có nhiệt độ $27^\\circ\\text{C}$ và khối lượng mol $M = 29\\text{ g/mol}$. Khối lượng tổng cộng của vỏ và giỏ chở là $m_{\\text{vỏ}} = 100\\text{ kg}$ ($R = 8{,}31$). Xét các mệnh đề sau:\n(a) Khối lượng riêng của không khí bên ngoài ở $27^\\circ\\text{C}$ xấp xỉ $1{,}16\\text{ kg/m}^3$.\n(b) Khi đốt nóng không khí bên trong, khối lượng khí trong khinh khí cầu giảm đi do một phần khí thoát ra qua lỗ đáy.\n(c) Để khinh khí cầu bắt đầu bay lên, khối lượng riêng khí nóng bên trong phải nhỏ hơn $0{,}91\\text{ kg/m}^3$.\n(d) Nhiệt độ tối thiểu của không khí bên trong để khinh khí cầu bắt đầu cất cánh xấp xỉ $85^\\circ\\text{C}$.",
+      "options": [
+        "a) Đúng, b) Đúng, c) Đúng, d) Sai",
+        "a) Đúng, b) Sai, c) Đúng, d) Đúng",
+        "a) Sai, b) Đúng, c) Đúng, d) Sai",
+        "a) Đúng, b) Đúng, c) Sai, d) Đúng"
+      ],
+      "correctIndex": 0,
+      "explanation": "(a) Đúng: $\\rho_1 = \\frac{p_0 M}{R T_1} = \\frac{10^5\\cdot 0{,}029}{8{,}31\\cdot 300} \\approx 1{,}163\\text{ kg/m}^3$. (b) Đúng: khí dãn nở tràn ra ngoài qua lỗ hở ở đáy. (c) Đúng: $\\rho_1 V > m_{\\text{vỏ}} + \\rho_2 V \\Rightarrow \\rho_2 < 1{,}163 - \\frac{100}{400} = 0{,}913\\text{ kg/m}^3$. (d) Sai: $\\rho_2 T_2 = \\rho_1 T_1 \\Rightarrow T_2 > \\frac{1{,}163\\cdot 300}{0{,}913} \\approx 382{,}1\\text{ K} \\Rightarrow t_2 \\approx 109{,}1^\\circ\\text{C}$ (chứ không phải $85^\\circ\\text{C}$)."
     }
   ]
 }

@@ -1,0 +1,87 @@
+{
+  "id": "dia-li-10-ma-tran-va-6-bay-de-thi-phan-1",
+  "subject": "dia_li",
+  "grade": "10",
+  "title": "Giải mã Ma trận Đề thi Địa lí (THPT & HSA) và 6 Bẫy Từ Khóa (Phần 1: Cấu trúc Đề thi & Chiến thuật Làm bài)",
+  "scope": "HSA_ONLY",
+  "examScope": "HSA_ONLY",
+  "estimatedMinutes": 15,
+  "visualModelId": "geo-chart-advisor",
+  "tags": [
+    "Địa lí",
+    "Ma trận đề thi",
+    "HSA Q03",
+    "Chiến thuật thi"
+  ],
+  "essence3Min": "### 1. Đối chiếu cấu trúc, phân bổ kiến thức và cơ chế tính điểm\n\nSự khác biệt lớn nhất giữa Kỳ thi Tốt nghiệp THPT và Kỳ thi HSA không chỉ nằm ở hình thức làm bài (trên giấy so với trên máy tính) mà còn ở **cấu trúc rủi ro điểm số**. Trong khi bài thi HSA chấm điểm tuyến tính (1 điểm/câu đúng, thang 150 điểm toàn bài với Phần 3 Khoa học chiếm 50 điểm), đề thi Tốt nghiệp THPT áp dụng cơ chế chấm điểm lũy tiến phi tuyến ở Phần II (Đúng/Sai), tạo nên độ phân hóa rất mạnh giữa nhóm thí sinh hiểu hời hợt và nhóm nắm chắc bản chất.\n\n| Tiêu chí so sánh | Kỳ thi Tốt nghiệp THPT (Bộ GDĐT, từ 2025–2026) | Kỳ thi ĐGNL ĐHQGHN — HSA (Chủ đề Địa lí, Phần 3) |\n| --- | --- | --- |\n| **Hình thức & Thời lượng** | Trắc nghiệm trên giấy; 50 phút (28 câu / 40 lệnh hỏi) | Trắc nghiệm trên máy tính; 60 phút cho cả 3 chủ đề Khoa học (~20 phút cho Địa lí, bình quân 1,2 phút/câu) |\n| **Cơ cấu dạng câu hỏi** | Phần I: 18 câu trắc nghiệm 4 lựa chọn. Phần II: 4 câu Đúng/Sai (mỗi câu 4 ý = 16 lệnh hỏi). Phần III: 6 câu trả lời ngắn (tô tối đa 4 ký tự) | 16–17 câu tính điểm (trong 3 chủ đề Khoa học có 2 chủ đề 17 câu chính thức và 1 chủ đề 16 câu chính thức + 1 câu thử nghiệm không tính điểm), gồm câu đơn 4 lựa chọn và 1–3 chùm câu hỏi (mỗi chùm 1 ngữ liệu + 3 câu) |\n| **Câu hỏi điền đáp án** | Bắt buộc có 6 câu Trả lời ngắn ở Phần III | Các chủ đề Vật lí, Hóa học, Sinh học có tối thiểu 1 câu điền đáp án/chủ đề; riêng chủ đề Địa lí tập trung dạng chọn 1 trong 4 phương án (câu đơn và chùm ngữ liệu) |\n| **Cơ chế tính điểm** | Phần I: 0,25 đ/câu (tối đa 4,5đ). Phần II: 1 ý đúng = 0,1đ; 2 ý = 0,25đ; 3 ý = 0,5đ; 4 ý = 1,0đ (tối đa 4,0đ). Phần III: 0,25 đ/câu (tối đa 1,5đ). Tổng: 10,0 điểm | Mỗi câu đúng được 1 điểm, không trừ điểm câu sai. Tổng điểm chủ đề Địa lí: 16–17 điểm trong tổng 50 điểm Phần Khoa học (150 điểm toàn bài) |\n| **Phạm vi khối lớp** | Chủ yếu lớp 12; thực tế đề thi chính thức 2026 có lồng ghép một số câu hỏi kiến thức lớp 10 và lớp 11 | Lớp 10: ~10% (1–2 câu); Lớp 11: ~30% (5 câu); Lớp 12: ~60% (10 câu) |\n| **Phân bổ độ khó / tư duy** | Nhận biết & Thông hiểu chiếm ~70% số lệnh hỏi nhưng chỉ tạo khoảng 6/10 điểm; câu hỏi Vận dụng quyết định dải điểm 8–10 | Mức 1 (Nhận biết): 20%; Mức 2 (Thông hiểu/Vận dụng): 60%; Mức 3 (Vận dụng cao): 20% |\n| **Atlat & Ngữ liệu ngoài SGK** | Không sử dụng Atlat Địa lí Việt Nam; tăng trọng số kỹ năng đọc biểu đồ, tính toán số liệu và tư duy không gian (nhóm câu thực hành chiếm hơn 1/5 đề thi) | Không dùng Atlat; câu hỏi chùm thường khai thác ngữ liệu mới ngoài SGK (báo cáo khí hậu, số liệu kinh tế – thương mại cập nhật, bản đồ/bảng chuyên đề) đòi hỏi đọc hiểu nhanh và suy luận tổng hợp |\n| **Quy chuẩn làm tròn & tô phiếu** | Phần III tô từ trái sang phải, tối đa 4 ký tự (tính cả dấu trừ `-` và dấu phẩy `,`); ví dụ `-1,5` chiếm trọn 4 ô; làm tròn đúng yêu cầu lệnh hỏi | Câu tính toán có sẵn 4 phương án A, B, C, D giúp thí sinh đối chiếu ngay đơn vị tính và biên độ sai số trên màn hình |\n\n### 2. Chiến thuật phân bổ thời gian & tối ưu điểm số\n\n- **Với 50 phút thi Tốt nghiệp THPT:** Hoàn thành Phần I (18 câu) trong tối đa **15 phút** (dưới 50 giây/câu) để dành ít nhất **18–20 phút** kiểm chứng từng vế của 16 lệnh hỏi Phần II và **12 phút** tính toán, đổi đơn vị, rà soát làm tròn cho 6 câu Phần III.\n- **Trọng số rủi ro Phần II:** Đánh mất chỉ 1 ý trong câu Đúng/Sai làm hụt ngay **0,50 điểm** (từ 1,0đ xuống 0,5đ) — ngang bằng 2 câu Phần I hoặc 2 câu Phần III. Đồng thời, cần tránh \"hội chứng quay xe\" ở phút cuối (sửa đáp án theo cảm tính khi không có chứng cứ logic rõ ràng).\n- **Với 20 phút Địa lí trong bài thi HSA:** Kỹ thuật tối ưu khi gặp chùm câu hỏi tư liệu dài là **đọc lướt 3 câu hỏi trước** rồi mới quét ngược vào đoạn văn hoặc bảng số liệu để khoanh vùng từ khóa, giúp tiết kiệm thời gian và giữ nhịp độ bình quân khoảng 1 phút/câu đơn.",
+  "coreFormulas": [
+    {
+      "label": "Cơ cấu điểm Tốt nghiệp THPT (10,0 điểm)",
+      "latex": "\\text{Tổng} = 18 \\times 0,25\\text{ (P.I)} + 4 \\times 1,0\\text{ (P.II)} + 6 \\times 0,25\\text{ (P.III)} = 10,0\\text{đ}",
+      "note": "Phần II chấm lũy tiến: 1 ý = 0,1đ; 2 ý = 0,25đ; 3 ý = 0,5đ; 4 ý = 1,0đ."
+    },
+    {
+      "label": "Phân bổ khối lớp trong HSA Địa lí",
+      "latex": "\\text{Lớp 10 (10\\%)} + \\text{Lớp 11 (30\\%)} + \\text{Lớp 12 (60\\%)} = 16\\text{–}17\\text{ câu}",
+      "note": "40% dung lượng HSA Địa lí nằm ở kiến thức lớp 10–11, không được bỏ qua."
+    }
+  ],
+  "hsaStream": {
+    "focus": "Bài thi HSA chấm tuyến tính 1 điểm/câu; 40% dung lượng nằm ở lớp 10–11 và sử dụng chùm ngữ liệu mới ngoài SGK.",
+    "tips": [
+      "Với chùm câu hỏi dài trong HSA: đọc lướt 3 câu hỏi trước rồi mới quét ngược vào đoạn văn/bảng số liệu để khoanh vùng từ khóa.",
+      "Trong đề THPT, dành 18–20 phút cho 4 câu Đúng/Sai vì sai 1 ý mất ngay 0,50 điểm."
+    ],
+    "miniExample": "Thí sinh làm đúng 3/4 ý của một câu Phần II chỉ được 0,50 điểm, mất 0,50 điểm — bằng đúng 2 câu Phần I hoặc 2 câu Phần III."
+  },
+  "practice": [
+    {
+      "id": "dia-m1-p1-q1",
+      "question": "Trong kỳ thi Tốt nghiệp THPT (từ 2025–2026), nếu một thí sinh trả lời đúng 3/4 ý trong một câu hỏi Đúng/Sai (Phần II), số điểm thí sinh đó nhận được cho câu hỏi này là bao nhiêu?",
+      "options": [
+        "0,75 điểm",
+        "0,50 điểm",
+        "0,25 điểm",
+        "0,80 điểm"
+      ],
+      "correctIndex": 1,
+      "explanation": "Phần II áp dụng thang điểm lũy tiến phi tuyến: 1 ý đúng = 0,1đ; 2 ý đúng = 0,25đ; 3 ý đúng = 0,50đ; 4 ý đúng = 1,00đ."
+    },
+    {
+      "id": "dia-m1-p1-q2",
+      "question": "Trong cấu trúc chủ đề Địa lí của bài thi HSA (Phần Khoa học), tỉ trọng kiến thức thuộc chương trình lớp 10 và lớp 11 chiếm tổng cộng khoảng bao nhiêu?",
+      "options": [
+        "10%",
+        "20%",
+        "40%",
+        "60%"
+      ],
+      "correctIndex": 2,
+      "explanation": "Phân bổ khối lớp trong HSA Địa lí gồm Lớp 10 (~10%), Lớp 11 (~30%) và Lớp 12 (~60%). Do đó lớp 10 và 11 chiếm tới ~40%."
+    },
+    {
+      "id": "dia-m1-p1-q3",
+      "question": "Khi làm bài thi HSA gặp chùm câu hỏi có ngữ liệu dài (báo cáo khí hậu hoặc số liệu thương mại mới ngoài SGK), thao tác nào giúp tối ưu thời gian nhất?",
+      "options": [
+        "Đọc thuộc lòng toàn bộ đoạn văn trước khi xem câu hỏi.",
+        "Đọc lướt 3 câu hỏi trước rồi quét ngược vào ngữ liệu để khoanh vùng từ khóa.",
+        "Bỏ qua ngữ liệu và suy đoán hoàn toàn theo kiến thức SGK.",
+        "Làm hết câu chùm ngay từ đầu rồi mới quay lại câu đơn."
+      ],
+      "correctIndex": 1,
+      "explanation": "Đọc lướt câu hỏi trước giúp xác định mục tiêu cần tìm, sau đó quét ngược vào ngữ liệu để khoanh vùng từ khóa sẽ tiết kiệm thời gian và tránh nhiễu."
+    },
+    {
+      "id": "dia-m1-p1-q4",
+      "question": "Theo quy chuẩn tô phiếu Phần III (Trả lời ngắn) kỳ thi Tốt nghiệp THPT, nếu đáp số là `-1,5`, thí sinh phải tô như thế nào?",
+      "options": [
+        "Tô 3 ô `1,5` và bỏ qua dấu trừ.",
+        "Tô đủ 4 ô từ trái sang phải gồm `-`, `1`, `,`, `5`.",
+        "Tô 4 ô từ phải sang trái.",
+        "Làm tròn thành `-2` để tô 2 ô."
+      ],
+      "correctIndex": 1,
+      "explanation": "Phần III tô tối đa 4 ký tự từ trái sang phải; dấu trừ (-) và dấu phẩy thập phân (,) mỗi dấu tính 1 ký tự nên `-1,5` chiếm trọn 4 ô."
+    }
+  ]
+}

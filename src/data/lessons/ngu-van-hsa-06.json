@@ -1,0 +1,158 @@
+{
+  "id": "ngu-van-hsa-06",
+  "subject": "ngu_van",
+  "grade": "12",
+  "scope": "HSA_ONLY",
+  "examScope": "HSA_ONLY",
+  "title": "Chuyên đề HSA 06: Đọc hiểu Truyện ngắn & Kí văn học ngoài SGK",
+  "estimatedMinutes": 15,
+  "tags": ["Ngữ văn 12", "HSA", "Đọc hiểu truyện ngắn", "Kí văn học", "Ngoài SGK"],
+  "essence3Min": "Ngữ liệu văn xuôi nghệ thuật trong đề HSA thường là một **đoạn trích truyện ngắn hiện đại** hoặc **tản văn, bút kí, hồi kí văn học ngoài SGK** (khoảng 350–600 chữ). Do không được học trước nội dung toàn tác phẩm, thí sinh dễ bị mất điểm ở các câu hỏi về **ngôi kể, điểm nhìn trần thuật, tâm lý nhân vật** và **ý nghĩa chi tiết nghệ thuật**.\n\nĐể đọc hiểu nhanh và chính xác văn bản tự sự – kí, hãy bám sát **4 trục phân tích cốt lõi**:\n\n1. **Ngôi kể & Điểm nhìn trần thuật:** Phân biệt **ngôi thứ nhất** (*tôi, chúng tôi* — tạo độ chân thực, trực tiếp bộc lộ nội tâm nhưng giới hạn hiểu biết) và **ngôi thứ ba** (người kể giấu mặt). Đặc biệt theo chuẩn GDPT 2018, đề HSA rất hay hỏi về **sự dịch chuyển điểm nhìn** (từ điểm nhìn bên ngoài quan sát hành động sang điểm nhìn bên trong thấu thị tâm lý nhân vật).\n2. **Tình huống & Xung đột:** Tìm xem đoạn trích xoay quanh *tình huống nhận thức*, *tình huống hành động* hay *tình huống tâm lý* nào. Xung đột có thể diễn ra giữa người với người, hoặc ngay trong nội tâm một nhân vật.\n3. **Chi tiết nghệ thuật đắt giá (Điểm sáng):** Trong truyện ngắn và kí, một chi tiết nhỏ (ánh mắt, đồ vật kỷ niệm, câu nói bỏ lửng, tiếng động trong đêm) thường mang sức nặng khái quát tính cách hoặc chủ đề. Cần đọc kỹ câu văn ngay trước và sau chi tiết đó.\n4. **Phân biệt Truyện ngắn vs. Kí văn học:** Truyện ngắn dựa trên **hư cấu nghệ thuật**, có cốt truyện và nhân vật; Kí văn học (bút kí, tùy bút, tản văn) dựa trên **người thật, việc thật** kết hợp cảm xúc, suy ngẫm trực tiếp của cái tôi tác giả.\n\n### Bảng đối chiếu kỹ năng xử lý câu hỏi Truyện ngắn & Kí HSA\n| Khía cạnh hỏi | Dấu hiệu nhận diện trong đoạn trích | Cách xác định đáp án chính xác | Bẫy thường gặp |\n| --- | --- | --- | --- |\n| **Ngôi kể & Điểm nhìn** | Đại từ xưng hô (*tôi* vs tên riêng); động từ tâm lý (*nghĩ thầm, cảm thấy*) | Xác định ai đang quan sát và suy nghĩ ở đoạn văn được hỏi | Nhầm lời độc thoại nội tâm của nhân vật thành lời người kể chuyện |\n| **Tính cách / Tâm lý nhân vật** | Lời thoại, cử chỉ, hành động lặp lại, phản ứng trước biến cố | Kết hợp hành động bề ngoài với suy nghĩ bên trong (nếu có) | Đánh giá phiến diện theo một câu nói mỉa mai hoặc lúc nóng giận |\n| **Ý nghĩa chi tiết** | Chi tiết được miêu tả kỹ, đặt ở đầu/cuối đoạn hoặc gây bước ngoặt | Xem chi tiết đó làm thay đổi nhận thức/cảm xúc nhân vật thế nào | Chỉ giải thích nghĩa đen vật lý của đồ vật/hành động |\n| **Đặc trưng thể loại Kí** | Ghi chép sự việc thực, có địa danh/thời gian, xen bình luận trữ tình | Chú ý sự kết hợp giữa **tính xác thực** và **cái tôi trữ tình** | Nhầm tản văn giàu cảm xúc với truyện ngắn có cốt truyện hư cấu |",
+  "coreFormulas": [
+    {
+      "label": "Phân biệt Ngôi kể và Điểm nhìn trần thuật",
+      "latex": "\\text{Ngôi kể} = \\text{Hình thức xưng hô (Ngôi 1 / Ngôi 3)}; \\quad \\text{Điểm nhìn} = \\text{Vị trí quan sát \\& cảm nhận sự việc}",
+      "note": "Truyện kể ở ngôi thứ ba vẫn có thể đặt điểm nhìn vào nội tâm của một nhân vật cụ thể."
+    },
+    {
+      "label": "Công thức giải mã Chi tiết nghệ thuật",
+      "latex": "\\text{Giá trị chi tiết} = \\text{Vai trò thúc đẩy cốt truyện} + \\text{Khắc họa tâm lý/chủ đề}",
+      "note": "Một chi tiết đắt giá luôn vừa hợp lý ở tầng sự việc, vừa mở ra chiều sâu nhân sinh."
+    },
+    {
+      "label": "Đặc trưng cốt lõi của Kí văn học",
+      "latex": "\\text{Kí văn học} = \\text{Sự thật đời sống (Phi hư cấu)} + \\text{Cái tôi trữ tình \\& Ngôn ngữ nghệ thuật}",
+      "note": "Nếu thiếu tính nghệ thuật và cảm xúc cá nhân, văn bản chỉ là bài báo thông tin thuần túy."
+    }
+  ],
+  "hsaStream": {
+    "focus": "Xác định ngôi kể, điểm nhìn, tâm lý nhân vật, ý nghĩa chi tiết và đặc trưng thể loại trong đoạn trích truyện ngắn hoặc kí ngoài SGK.",
+    "tips": [
+      "Khi câu hỏi hỏi về *\"lời nửa trực tiếp\"* hoặc *\"độc thoại nội tâm\"*, hãy tìm các câu không có dấu ngoặc kép nhưng mang giọng điệu, suy nghĩ riêng của nhân vật.",
+      "Với đoạn trích tản văn/bút kí, luôn tìm câu văn chốt lại suy ngẫm triết lý của tác giả ở cuối đoạn."
+    ],
+    "miniExample": "Trong đoạn truyện ngắn ngôi thứ ba: *\"Bà cụ lặng lẽ nhìn theo bóng chiếc xe khuất dần cuối ngõ. Trong lồng ngực, một khoảng trống quen thuộc lại ùa về\"*, người kể chuyện ngôi thứ ba đã **dịch chuyển từ điểm nhìn bên ngoài (nhìn theo) vào điểm nhìn bên trong (cảm nhận khoảng trống trong lồng ngực)**."
+  },
+  "practice": [
+    {
+      "id": "ngu-van-hsa-06-q1",
+      "question": "[M1] Đọc đoạn trích: *\"Tôi vẫn nhớ như in buổi sáng hôm ấy, khi sương còn giăng trắng mặt sông, ông lái đò đã đợi sẵn bên bến vắng. Ông không nói nhiều, chỉ lặng lẽ đẩy mái chèo đưa tôi sang bờ bên kia.\"* Đoạn trích được kể theo ngôi thứ mấy?",
+      "options": [
+        "Ngôi thứ nhất (người kể xưng \"tôi\" trực tiếp tham gia câu chuyện)",
+        "Ngôi thứ hai",
+        "Ngôi thứ ba toàn tri",
+        "Ngôi thứ ba hạn tri"
+      ],
+      "correctIndex": 0,
+      "explanation": "Đáp án A: Người kể chuyện trực tiếp xuất hiện và xưng *\"tôi\"* khi kể lại kỷ niệm với ông lái đò, đây là dấu hiệu rõ ràng của ngôi kể thứ nhất."
+    },
+    {
+      "id": "ngu-van-hsa-06-q2",
+      "question": "[M1] Đặc điểm nào sau đây giúp phân biệt **bút kí / tản văn** với **truyện ngắn**?",
+      "options": [
+        "Bút kí/tản văn không sử dụng bất kỳ biện pháp tu từ nào.",
+        "Bút kí/tản văn dựa trên sự thật đời sống và bộc lộ trực tiếp cái tôi trữ tình, suy ngẫm của tác giả, không nặng về cốt truyện hư cấu.",
+        "Truyện ngắn luôn phải viết bằng văn vần.",
+        "Bút kí/tản văn không bao giờ có hình ảnh thiên nhiên."
+      ],
+      "correctIndex": 1,
+      "explanation": "Đáp án B: Tính phi hư cấu (dựa trên người thật, việc thật, địa danh thật) kết hợp với dòng cảm xúc, suy tư trực tiếp của cái tôi tác giả là ranh giới quan trọng giữa kí và truyện ngắn."
+    },
+    {
+      "id": "ngu-van-hsa-06-q3",
+      "question": "[M1] Đọc đoạn trích: *\"Mỗi lần nhận được thư con từ phương xa, ông Hai lại lau kính thật kỹ, đọc đi đọc lại từng dòng chữ nghiêng nghiêng rồi cẩn thận xếp vào chiếc hộp thiếc cũ.\"* Hành động của nhân vật ông Hai thể hiện phẩm chất/tình cảm gì?",
+      "options": [
+        "Sự khó tính, cầu toàn thái quá.",
+        "Tình yêu thương con sâu sắc và sự nâng niu những kỷ niệm gia đình.",
+        "Thói quen tiết kiệm vật chất.",
+        "Sự hoài nghi đối với nội dung bức thư."
+      ],
+      "correctIndex": 1,
+      "explanation": "Đáp án B: Chuỗi hành động *\"lau kính thật kỹ\"*, *\"đọc đi đọc lại\"*, *\"cẩn thận xếp vào hộp thiếc cũ\"* khắc họa tình phụ tử ấm áp, trân trọng từng kỷ vật của con."
+    },
+    {
+      "id": "ngu-van-hsa-06-q4",
+      "question": "[M2] Đọc đoạn văn: *\"Minh đứng lặng trước cổng trường đại học mới sơn lại. Sao bức tường vàng hôm nay bỗng có vẻ xa lạ thế? Có lẽ không phải ngôi trường đổi thay, mà chính lòng cậu đã mang theo quá nhiều dự định chưa kịp nói.\"* Đoạn văn sử dụng hình thức trần thuật nào?",
+      "options": [
+        "Ngôi thứ nhất tự sự hoàn toàn.",
+        "Ngôi thứ ba kết hợp lời nửa trực tiếp (điểm nhìn và giọng suy tư của nhân vật Minh).",
+        "Đối thoại kịch tính giữa hai nhân vật.",
+        "Thuyết minh khách quan về kiến trúc."
+      ],
+      "correctIndex": 1,
+      "explanation": "Đáp án B: Người kể ở ngôi thứ ba (*Minh, cậu*), nhưng câu hỏi *\"Sao bức tường vàng hôm nay bỗng có vẻ xa lạ thế?\"* là dòng suy nghĩ nội tâm trực tiếp của Minh (lời nửa trực tiếp)."
+    },
+    {
+      "id": "ngu-van-hsa-06-q5",
+      "question": "[M2] Trong một truyện ngắn, chi tiết người con trai phát hiện *\"cuốn sổ tay chi chít những dòng ghi chú về sở thích ăn uống của mình nằm dưới gối người cha đã khuất\"* có vai trò gì?",
+      "options": [
+        "Gây bất ngờ nhận thức, đánh thức sự thấu hiểu muộn màng và làm nổi bật tình yêu thương thầm lặng của người cha.",
+        "Giới thiệu nghề nghiệp kế toán của người cha.",
+        "Làm chậm nhịp độ câu chuyện một cách không cần thiết.",
+        "Phê phán thói quen ghi chép thiếu khoa học."
+      ],
+      "correctIndex": 0,
+      "explanation": "Đáp án A: Chi tiết cuốn sổ tay đóng vai trò bước ngoặt nhận thức (điểm sáng nghệ thuật), giúp người con nhận ra sự quan tâm âm thầm mà người cha chưa từng nói thành lời."
+    },
+    {
+      "id": "ngu-van-hsa-06-q6",
+      "question": "[M2] Đọc đoạn tản văn: *\"Hà Nội không chỉ sống trong những đại lộ thênh thang, mà còn thở bằng nhịp chậm của những con ngõ nhỏ rêu phong, nơi tiếng chổi tre quét lá lúc mờ sáng vẫn giữ nguyên âm sắc của mấy chục năm trước.\"* Biện pháp tu từ và hiệu quả biểu đạt nổi bật là:",
+      "options": [
+        "Nhân hóa (*Hà Nội sống, thở*) tạo cảm giác đô thị như một cơ thể có linh hồn, giàu ký ức.",
+        "Nói quá để phóng đại diện tích các con ngõ.",
+        "Nghịch ngữ để phê phán sự chật chội của phố cổ.",
+        "Câu hỏi tu từ bày tỏ sự hoài nghi."
+      ],
+      "correctIndex": 0,
+      "explanation": "Đáp án A: Động từ *sống, thở* nhân hóa Hà Nội thành một sinh thể sống động, qua đó tác giả thể hiện tình yêu và sự trân trọng đối với chiều sâu ký ức đô thị."
+    },
+    {
+      "id": "ngu-van-hsa-06-q7",
+      "question": "[M2] Đọc đoạn trích: *\"Suốt buổi họp, anh kỹ sư trẻ chỉ ngồi ghi chép, không tranh luận câu nào. Nhưng khi mọi người bế tắc trước bản vẽ cũ, anh lặng lẽ đặt lên bàn phương án tối ưu đã thức trắng ba đêm để hoàn thiện.\"* Nhận xét nào đúng về nghệ thuật xây dựng nhân vật?",
+      "options": [
+        "Xây dựng nhân vật thông qua sự tương phản giữa vẻ ngoài trầm lặng và năng lực, trách nhiệm trong hành động.",
+        "Xây dựng nhân vật theo lối trào phúng, phóng đại.",
+        "Miêu tả nhân vật hoàn toàn qua lời nhận xét của người khác.",
+        "Tập trung vào ngoại hình kỳ dị của nhân vật."
+      ],
+      "correctIndex": 0,
+      "explanation": "Đáp án A: Sự đối lập giữa thái độ *\"ngồi ghi chép, không tranh luận\"* với hành động *\"đặt lên bàn phương án tối ưu đã thức trắng ba đêm\"* làm nổi bật tính cách khiêm tốn, thực chất."
+    },
+    {
+      "id": "ngu-van-hsa-06-q8",
+      "question": "[M3] Đọc đoạn trích: *\"Chiếc đồng hồ quả lắc trong phòng khách đã ngừng chạy từ năm ông nội mất, nhưng chẳng ai trong nhà nỡ tháo xuống. Mỗi lần đi ngang qua, mẹ tôi vẫn lấy khăn lau sạch lớp bụi trên mặt kính.\"* Ý nghĩa biểu tượng của chiếc đồng hồ ngừng chạy là gì?",
+      "options": [
+        "Biểu thị sự thiếu thốn kinh tế không đủ tiền sửa chữa.",
+        "Biểu tượng cho sự ngưng đọng của một miền ký ức thiêng liêng và lòng hiếu thảo, thủy chung với người đã khuất.",
+        "Phê phán lối sống bảo thủ, ngại thay đổi của gia đình.",
+        "Nhấn mạnh tốc độ trôi qua nhanh chóng của thời gian."
+      ],
+      "correctIndex": 1,
+      "explanation": "Đáp án B: Chi tiết *\"chẳng ai nỡ tháo xuống\"* và *\"lau sạch lớp bụi\"* cho thấy chiếc đồng hồ không còn là vật đo thời gian vật lý mà trở thành kỷ vật lưu giữ ký ức và tình cảm gia đình."
+    },
+    {
+      "id": "ngu-van-hsa-06-q9",
+      "question": "[M3] Trong đoạn truyện: *\"Cầm tờ quyết định chuyển công tác trên tay, Lan bỗng thấy nhẹ bẫng, khác hẳn nỗi lo âu suốt một tuần qua. Ngoài cửa sổ, những tán bàng non vừa bật ra sắc xanh dịu mát.\"* Chi tiết thiên nhiên ở câu cuối có tác dụng gì?",
+      "options": [
+        "Cung cấp thông tin dự báo thời tiết mùa xuân.",
+        "Tả cảnh ngụ tình: ngoại cảnh tươi mới, dịu mát cộng hưởng với trạng thái tâm lý nhẹ nhõm, sẵn sàng khởi đầu mới của nhân vật.",
+        "Tạo sự đối lập gay gắt giữa thiên nhiên và tâm trạng nhân vật.",
+        "Đánh dấu sự kết thúc bi kịch của nhân vật."
+      ],
+      "correctIndex": 1,
+      "explanation": "Đáp án B: Kỹ thuật tả cảnh ngụ tình (tương đồng): sắc xanh non của lá bàng phản chiếu sự thư thái và niềm hi vọng mới trong tâm hồn nhân vật Lan."
+    },
+    {
+      "id": "ngu-van-hsa-06-q10",
+      "question": "[M3] Xác định thông điệp bao quát nhất của đoạn bút kí: *\"Đi dọc miền Trung mùa gió Lào, ta mới hiểu vì sao giọng nói người dân nơi đây lại rắn rỏi đến thế. Khắc nghiệt không làm họ gục ngã; trái lại, chính cát trắng và nắng lửa đã rèn nên một thứ bản lĩnh lặng thầm mà bền bỉ.\"*",
+      "options": [
+        "Khí hậu miền Trung rất bất lợi cho phát triển du lịch.",
+        "Thiên nhiên khắc nghiệt đã tôi luyện nên tính cách kiên cường, bền bỉ cho con người nơi đây.",
+        "Người dân miền Trung thường có giọng nói khó nghe do ảnh hưởng của gió Lào.",
+        "Cần di dời dân cư khỏi các vùng có khí hậu nắng nóng."
+      ],
+      "correctIndex": 1,
+      "explanation": "Đáp án B: Câu cuối đoạn văn khẳng định trực tiếp luận điểm trữ tình: chính hoàn cảnh khắc nghiệt (*cát trắng và nắng lửa*) đã rèn giũa nên bản lĩnh kiên cường, bền bỉ của con người miền Trung."
+    }
+  ]
+}

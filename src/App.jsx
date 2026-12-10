@@ -49,6 +49,7 @@ export default function App() {
     practiceMap,
     mockHistory,
     mistakes,
+    errorLog,
     lastLessonId,
     studyFlowMode,
     theme,
@@ -64,6 +65,9 @@ export default function App() {
     addMistake,
     markMistakeReviewed,
     deleteMistake,
+    recordError,
+    attemptErrorReview,
+    deleteErrorLogItem,
     setStudyFlowMode,
     toggleTheme,
     setExamDates,
@@ -228,6 +232,7 @@ export default function App() {
             examDates={examDates}
             targets={targets}
             roadmapStages={roadmapStages}
+            errorLog={errorLog}
             onSetTargets={setTargets}
             onToggleRoadmapTask={toggleRoadmapTask}
             onAddRoadmapTask={addRoadmapTask}
@@ -251,6 +256,7 @@ export default function App() {
               savedPractice={practiceMap[activeLessonId]}
               onSavePractice={(ans, chk) => saveLessonPractice(activeLessonId, ans, chk)}
               onAddMistake={addMistake}
+              onRecordError={recordError}
             />
           ) : (
             <Roadmap
@@ -259,6 +265,8 @@ export default function App() {
               selectedSubject={roadmapSubject}
               onSelectSubject={setRoadmapSubject}
               onOpenLesson={handleOpenLesson}
+              errorLog={errorLog}
+              onOpenErrorStation={() => handleSelectTab('mistakes')}
             />
           ))}
 
@@ -269,15 +277,20 @@ export default function App() {
             mockHistory={mockHistory}
             onSaveMockResult={addMockResult}
             onAddMistake={addMistake}
+            onRecordError={recordError}
           />
         )}
 
         {activeTab === 'mistakes' && (
           <MistakeLog
             mistakes={mistakes}
+            errorLog={errorLog}
             onAddMistake={addMistake}
             onMarkReviewed={markMistakeReviewed}
             onDeleteMistake={deleteMistake}
+            onAttemptErrorReview={attemptErrorReview}
+            onDeleteErrorLogItem={deleteErrorLogItem}
+            onOpenLesson={handleOpenLesson}
           />
         )}
 

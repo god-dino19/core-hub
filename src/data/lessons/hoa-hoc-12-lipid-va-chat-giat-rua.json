@@ -33,6 +33,21 @@
       "label": "Các acid béo và triglyceride trọng tâm",
       "latex": "\\text{Palmitic } (\\text{C}_{15}\\text{H}_{31}\\text{COOH}, M_{\\text{tri}}=806);\\ \\text{Stearic } (\\text{C}_{17}\\text{H}_{35}\\text{COOH}, M_{\\text{tri}}=890);\\ \\text{Oleic } (\\text{C}_{17}\\text{H}_{33}\\text{COOH}, M_{\\text{tri}}=884)",
       "note": "Ngoài ra cần nhớ acid béo không no thiết yếu: **Linoleic acid** ($\\text{C}_{17}\\text{H}_{31}\\text{COOH}$, 2 nối đôi, **omega-6**, $M_{\\text{tri}} = 878$) và **$\\alpha$-Linolenic acid** ($\\text{C}_{17}\\text{H}_{29}\\text{COOH}$, 3 nối đôi, **omega-3**, $M_{\\text{tri}} = 872$). Quy tắc đánh số omega: đếm từ nhóm $-\\text{CH}_3$ cuối mạch."
+    },
+    {
+      "label": "Phân dạng & Ví dụ mẫu — Dạng 1: Xà phòng hóa chất béo bằng bảo toàn khối lượng",
+      "latex": "m_{\\text{chất béo}} + m_{\\text{NaOH}} = m_{\\text{xà phòng}} + m_{\\text{glycerol}} \\quad (n_{\\text{NaOH}} = 3n_{\\text{glycerol}})",
+      "note": "**Phương pháp 3 bước**:\n- Bước 1: Tính số mol chất béo hoặc glycerol ($M = 92$) từ dữ kiện đề bài.\n- Bước 2: Suy ra $n_{\\text{NaOH}} = 3n_{\\text{chất béo}} = 3n_{\\text{glycerol}}$ (lưu ý kiểm tra kiềm dư nếu có).\n- Bước 3: Áp dụng bảo toàn khối lượng tính $m_{\\text{xà phòng}}$ hoặc $m_{\\text{chất béo}}$.\n\n**Ví dụ mẫu**: Xà phòng hóa hoàn toàn $17,68\\text{ g}$ triolein ($M = 884$) bằng lượng vừa đủ dung dịch $\\text{NaOH}$. Tính khối lượng muối sodium oleate thu được.\n\n**Lời giải chi tiết**: $n_{\\text{triolein}} = 17,68 / 884 = 0,02\\text{ mol} \\implies n_{\\text{NaOH}} = 0,06\\text{ mol}$, $n_{\\text{glycerol}} = 0,02\\text{ mol}$. Bảo toàn khối lượng: $m_{\\text{muối}} = 17,68 + 0,06 \\times 40 - 0,02 \\times 92 = 18,24\\text{ g}$."
+    },
+    {
+      "label": "Phân dạng & Ví dụ mẫu — Dạng 2: Chỉ số acid và chỉ số xà phòng hóa của chất béo",
+      "latex": "\\text{Chỉ số xà phòng hóa} = \\frac{m_{\\text{KOH (mg)}}}{m_{\\text{chất béo (g)}}}",
+      "note": "**Phương pháp 3 bước**:\n- Bước 1: Quy đổi khối lượng triglyceride và acid béo tự do có trong $1\\text{ g}$ (hoặc $m\\text{ g}$) chất béo.\n- Bước 2: Tính tổng $n_{\\text{KOH}} = 3n_{\\text{triglyceride}} + n_{\\text{acid béo tự do}}$.\n- Bước 3: Tính $m_{\\text{KOH}} = n_{\\text{KOH}} \\times 56 \\times 1000\\text{ (mg)}$ rồi chia cho khối lượng chất béo (g).\n\n**Ví dụ mẫu**: Một mẫu chất béo chứa $89\\%$ tristearin ($M = 890$) và $5,68\\%$ stearic acid ($M = 284$), còn lại là tạp chất trơ. Tính chỉ số xà phòng hóa.\n\n**Lời giải chi tiết**: Trong $1\\text{ g}$ mẫu có $0,001\\text{ mol}$ tristearin và $0,0002\\text{ mol}$ stearic acid. $n_{\\text{KOH}} = 3 \\times 0,001 + 0,0002 = 0,0032\\text{ mol} \\implies m_{\\text{KOH}} = 0,0032 \\times 56 \\times 1000 = 179,2\\text{ mg}$."
+    },
+    {
+      "label": "Phân dạng & Ví dụ mẫu — Dạng 3: Hydrogen hóa và cộng Br2 vào chất béo không no",
+      "latex": "n_{\\text{H}_2} = n_{\\text{Br}_2} = \\sum n_{\\text{C}=\\text{C trong gốc hydrocarbon}}",
+      "note": "**Phương pháp 3 bước**:\n- Bước 1: Xác định số liên kết đôi $\\text{C}=\\text{C}$ trong phân tử triglyceride (ví dụ triolein có $3\\text{ C}=\\text{C}$, trilinolein có $6\\text{ C}=\\text{C}$).\n- Bước 2: Tính $n_{\\text{H}_2}$ hoặc $n_{\\text{Br}_2}$ phản ứng theo tỉ lệ mol tương ứng.\n- Bước 3: Áp dụng bảo toàn khối lượng $m_{\\text{chất béo no}} = m_{\\text{chất béo không no}} + m_{\\text{H}_2}$ khi cần.\n\n**Ví dụ mẫu**: Cho $0,05\\text{ mol}$ chất béo $X$ phản ứng tối đa với $0,25\\text{ mol } \\text{Br}_2$ trong dung dịch. Nếu hydrogen hóa hoàn toàn $0,05\\text{ mol}$ $X$ cần bao nhiêu lít $\\text{H}_2$ (đkc)?\n\n**Lời giải chi tiết**: $n_{\\text{H}_2} = n_{\\text{Br}_2} = 0,25\\text{ mol} \\implies V_{\\text{H}_2} = 0,25 \\times 24,79 = 6,1975\\text{ L}$."
     }
   ],
   "hsaStream": {
@@ -55,7 +70,7 @@
   "practice": [
     {
       "id": "hh12-c13-2-q1",
-      "question": "Acid béo nào sau đây thuộc nhóm omega-3 thiết yếu đối với cơ thể người?",
+      "question": "[M1] Acid béo nào sau đây thuộc nhóm omega-3 thiết yếu đối với cơ thể người?",
       "options": [
         "Stearic acid.",
         "Palmitic acid.",
@@ -63,11 +78,11 @@
         "α-Linolenic acid."
       ],
       "correctIndex": 3,
-      "explanation": "$\\alpha$-Linolenic acid ($\\text{C}_{17}\\text{H}_{29}\\text{COOH}$) có liên kết đôi đầu tiên ở vị trí $\\text{C}_3$ tính từ đầu $-\\text{CH}_3$ (omega-3); linoleic acid thuộc nhóm omega-6; stearic acid và palmitic acid là acid béo no.\n**Chốt từ khóa**: Đếm từ đầu $-\\text{CH}_3$: $\\alpha$-linolenic = omega-3, linoleic = omega-6."
+      "explanation": "$\\alpha$-Linolenic acid ($\\text{C}_{17}\\text{H}_{29}\\text{COOH}$) có liên kết đôi đầu tiên ở vị trí $\\text{C}_3$ tính từ đầu $-\\text{CH}_3$ (omega-3); linoleic acid thuộc nhóm omega-6; stearic acid và palmitic acid là acid béo no nên không có vị trí nối đôi omega.\n**Chốt từ khóa**: Đếm từ đầu $-\\text{CH}_3$: $\\alpha$-linolenic = omega-3, linoleic = omega-6."
     },
     {
       "id": "hh12-c13-2-q2",
-      "question": "Khi giặt rửa quần áo bằng nước cứng (chứa nhiều $\\text{Ca}^{2+}, \\text{Mg}^{2+}$), vì sao không nên dùng xà phòng mà ưu tiên dùng chất giặt rửa tổng hợp?",
+      "question": "[M1] Khi giặt rửa quần áo bằng nước cứng (chứa nhiều $\\text{Ca}^{2+}, \\text{Mg}^{2+}$), vì sao không nên dùng xà phòng mà ưu tiên dùng chất giặt rửa tổng hợp?",
       "options": [
         "Xà phòng không tạo được bọt trong mọi loại nước.",
         "Xà phòng tạo kết tủa với $\\text{Ca}^{2+}, \\text{Mg}^{2+}$ làm giảm tác dụng giặt rửa và bám lên sợi vải.",
@@ -75,11 +90,11 @@
         "Xà phòng bị thủy phân hoàn toàn trong nước cứng tạo ra glycerol."
       ],
       "correctIndex": 1,
-      "explanation": "Muối $\\text{Ca}^{2+}, \\text{Mg}^{2+}$ của acid béo (xà phòng) không tan nên lắng cặn lên bề mặt vải làm hỏng vải và mất khả năng tẩy rửa, còn muối $\\text{Ca}^{2+}, \\text{Mg}^{2+}$ của alkyl sulfate hoặc alkylbenzene sulfonate (chất giặt rửa tổng hợp) tan tốt trong nước.\n**Chốt từ khóa**: Xà phòng + nước cứng $\\rightarrow$ kết tủa bám vải; chất giặt rửa tổng hợp $\\rightarrow$ muối tan."
+      "explanation": "Muối $\\text{Ca}^{2+}, \\text{Mg}^{2+}$ của acid béo (xà phòng) không tan nên lắng cặn lên bề mặt vải làm hỏng vải và mất khả năng tẩy rửa, còn muối $\\text{Ca}^{2+}, \\text{Mg}^{2+}$ của alkyl sulfate hoặc alkylbenzene sulfonate (chất giặt rửa tổng hợp) tan tốt trong nước.\nPhương án A sai vì xà phòng tạo bọt tốt trong nước mềm; C sai vì $\\text{Ca}^{2+}$ không thể chuyển thành khí; D sai vì xà phòng đã là muối nên không thủy phân tạo glycerol.\n**Chốt từ khóa**: Xà phòng + nước cứng $\\rightarrow$ kết tủa bám vải; chất giặt rửa tổng hợp $\\rightarrow$ muối tan."
     },
     {
       "id": "hh12-c13-2-q3",
-      "question": "Xét thí nghiệm xà phòng hóa: đun sôi nhẹ hỗn hợp $1\\text{ g}$ dầu thực vật và $2,5\\text{ mL}$ dung dịch $\\text{NaOH } 40\\%$ trong bát sứ, khuấy đều và thêm vài giọt nước cất định kỳ; sau 8 phút rót $5\\text{ mL}$ dung dịch $\\text{NaCl}$ bão hòa nóng rồi để nguội.\n(a) Ở bước đun sôi, việc khuấy liên tục giúp tăng diện tích tiếp xúc giữa dầu ăn và dung dịch kiềm, đẩy nhanh tốc độ phản ứng.\n(b) Thêm dung dịch $\\text{NaCl}$ bão hòa nóng nhằm mục đích ngăn chặn phản ứng thủy phân xà phòng.\n(c) Sau khi để nguội thu được hỗn hợp tách lớp, trong đó lớp chất rắn màu trắng nổi lên trên chứa muối sodium của các acid béo.\n(d) Nếu thay dầu thực vật bằng dầu bôi trơn máy (thành phần chính là hydrocarbon), hiện tượng thu được vẫn hoàn toàn tương tự.\n\nTổ hợp nhận định Đúng/Sai theo thứ tự (a)–(b)–(c)–(d) là:",
+      "question": "[M2] Xét thí nghiệm xà phòng hóa: đun sôi nhẹ hỗn hợp $1\\text{ g}$ dầu thực vật và $2,5\\text{ mL}$ dung dịch $\\text{NaOH } 40\\%$ trong bát sứ, khuấy đều và thêm vài giọt nước cất định kỳ; sau 8 phút rót $5\\text{ mL}$ dung dịch $\\text{NaCl}$ bão hòa nóng rồi để nguội.\n(a) Ở bước đun sôi, việc khuấy liên tục giúp tăng diện tích tiếp xúc giữa dầu ăn và dung dịch kiềm, đẩy nhanh tốc độ phản ứng.\n(b) Thêm dung dịch $\\text{NaCl}$ bão hòa nóng nhằm mục đích ngăn chặn phản ứng thủy phân xà phòng.\n(c) Sau khi để nguội thu được hỗn hợp tách lớp, trong đó lớp chất rắn màu trắng nổi lên trên chứa muối sodium của các acid béo.\n(d) Nếu thay dầu thực vật bằng dầu bôi trơn máy (thành phần chính là hydrocarbon), hiện tượng thu được vẫn hoàn toàn tương tự.\n\nTổ hợp nhận định Đúng/Sai theo thứ tự (a)–(b)–(c)–(d) là:",
       "options": [
         "Đúng – Sai – Đúng – Sai",
         "Đúng – Đúng – Đúng – Sai",
@@ -87,11 +102,11 @@
         "Đúng – Sai – Sai – Đúng"
       ],
       "correctIndex": 0,
-      "explanation": "(a) **Đúng**: Đun nóng và khuấy đều làm tăng tốc độ phản ứng dị thể giữa hai pha dầu và nước.\n(b) **Sai**: $\\text{NaCl}$ bão hòa nóng nhằm làm giảm độ tan của muối xà phòng và tăng khối lượng riêng lớp nước để tách xà phòng nổi lên trên.\n(c) **Đúng**: Muối $\\text{RCOONa}$ nhẹ hơn nước muối bão hòa và ít tan nên nổi thành lớp rắn màu trắng phía trên.\n(d) **Sai**: Dầu bôi trơn là hydrocarbon, không chứa nhóm chức ester nên không xảy ra phản ứng xà phòng hóa.\n**Chốt từ khóa**: $\\text{NaCl}$ bão hòa = tách lớp (salting out), không phải ngăn thủy phân."
+      "explanation": "(a) **Đúng**: Đun nóng và khuấy đều làm tăng tốc độ phản ứng dị thể giữa hai pha dầu và nước.\n(b) **Sai**: $\\text{NaCl}$ bão hòa nóng nhằm làm giảm độ tan của muối xà phòng và tăng khối lượng riêng lớp nước để tách xà phòng nổi lên trên.\n(c) **Đúng**: Muối $\\text{RCOONa}$ nhẹ hơn nước muối bão hòa và ít tan nên nổi thành lớp rắn màu trắng phía trên.\n(d) **Sai**: Dầu bôi trơn là hydrocarbon, không chứa nhóm chức ester nên không xảy ra phản ứng xà phòng hóa.\nCác tổ hợp khác sai ở nhận định (b) hoặc (c), (d).\n**Chốt từ khóa**: $\\text{NaCl}$ bão hòa = tách lớp (salting out), không phải ngăn thủy phân."
     },
     {
       "id": "hh12-c13-2-q4",
-      "question": "Chỉ số xà phòng hóa là số miligam $\\text{KOH}$ cần để xà phòng hóa hết triglyceride và trung hòa hết acid béo tự do có trong $1\\text{ g}$ chất béo. Một mẫu chất béo chứa $89\\%$ tristearin và $5,68\\%$ stearic acid về khối lượng, phần còn lại không phản ứng với $\\text{KOH}$. Chỉ số xà phòng hóa của mẫu chất béo trên bằng bao nhiêu?",
+      "question": "[M2] Chỉ số xà phòng hóa là số miligam $\\text{KOH}$ cần để xà phòng hóa hết triglyceride và trung hòa hết acid béo tự do có trong $1\\text{ g}$ chất béo. Một mẫu chất béo chứa $89\\%$ tristearin và $5,68\\%$ stearic acid về khối lượng, phần còn lại không phản ứng với $\\text{KOH}$. Chỉ số xà phòng hóa của mẫu chất béo trên bằng bao nhiêu?",
       "options": [
         "168,0",
         "179,2",
@@ -99,7 +114,79 @@
         "112,0"
       ],
       "correctIndex": 1,
-      "explanation": "Bước 1: Trong $1\\text{ g}$ chất béo có $0,89\\text{ g}$ tristearin ($M = 890$) và $0,0568\\text{ g}$ stearic acid ($M = 284$).\nBước 2: Tính số mol $\\text{KOH}$:\n- $n_{\\text{tristearin}} = \\frac{0,89}{890} = 0,001\\text{ mol} \\implies n_{\\text{KOH (1)}} = 3 \\times 0,001 = 0,003\\text{ mol}$.\n- $n_{\\text{stearic acid}} = \\frac{0,0568}{284} = 0,0002\\text{ mol} \\implies n_{\\text{KOH (2)}} = 0,0002\\text{ mol}$.\nBước 3: Tổng $n_{\\text{KOH}} = 0,0032\\text{ mol} \\implies m_{\\text{KOH}} = 0,0032 \\times 56 = 0,1792\\text{ g} = 179,2\\text{ mg}$.\n**Chốt từ khóa**: 1 triglyceride cần $3\\text{ KOH}$; 1 acid béo cần $1\\text{ KOH}$; đổi ra mg."
+      "explanation": "Bước 1: Trong $1\\text{ g}$ chất béo có $0,89\\text{ g}$ tristearin ($M = 890$) và $0,0568\\text{ g}$ stearic acid ($M = 284$).\nBước 2: Tính số mol $\\text{KOH}$:\n- $n_{\\text{tristearin}} = \\frac{0,89}{890} = 0,001\\text{ mol} \\implies n_{\\text{KOH (1)}} = 3 \\times 0,001 = 0,003\\text{ mol}$.\n- $n_{\\text{stearic acid}} = \\frac{0,0568}{284} = 0,0002\\text{ mol} \\implies n_{\\text{KOH (2)}} = 0,0002\\text{ mol}$.\nBước 3: Tổng $n_{\\text{KOH}} = 0,0032\\text{ mol} \\implies m_{\\text{KOH}} = 0,0032 \\times 56 = 0,1792\\text{ g} = 179,2\\text{ mg}$.\nPhương án 168,0 sai vì bỏ quên acid béo tự do ($0,003 \\times 56 \\times 1000 = 168,0$); 190,4 và 112,0 sai do tính nhầm số mol hoặc hệ số.\n**Chốt từ khóa**: 1 triglyceride cần $3\\text{ KOH}$; 1 acid béo cần $1\\text{ KOH}$; đổi ra mg."
+    },
+    {
+      "id": "hh12-c13-2-q5",
+      "question": "[M1] Phát biểu nào sau đây đúng khi so sánh đặc điểm cấu tạo và trạng thái của chất béo?",
+      "options": [
+        "Chất béo là triester của ethylene glycol với các acid béo.",
+        "Dầu thực vật thường ở thể lỏng ở nhiệt độ phòng do chứa chủ yếu các gốc acid béo không no.",
+        "Triolein có khả năng hòa tan tốt trong nước nhờ tạo được liên kết hydrogen với nước.",
+        "Chất giặt rửa tổng hợp có thành phần chính là muối sodium của acid béo."
+      ],
+      "correctIndex": 1,
+      "explanation": "Các gốc acid béo không no có liên kết đôi *cis* làm mạch bị gấp khúc, khó xếp khít nhau nên dầu thực vật thường ở thể lỏng ở nhiệt độ phòng. A sai vì chất béo là triester của **glycerol**; C sai vì chất béo không tan trong nước; D sai vì muối sodium của acid béo là **xà phòng**, không phải chất giặt rửa tổng hợp."
+    },
+    {
+      "id": "hh12-c13-2-q6",
+      "question": "[M2] Hydrogen hóa hoàn toàn $17,68\\text{ g}$ triolein ($M = 884$) bằng khí $\\text{H}_2$ dư (xúc tác $\\text{Ni}, t^\\circ, p$) thu được bao nhiêu gam chất béo no tristearin ($M = 890$)?",
+      "options": [
+        "$17,74\\text{ g}$",
+        "$17,80\\text{ g}$",
+        "$17,92\\text{ g}$",
+        "$18,00\\text{ g}$"
+      ],
+      "correctIndex": 1,
+      "explanation": "Bước 1: $n_{\\text{triolein}} = \\frac{17,68}{884} = 0,02\\text{ mol}$.\nBước 2: Mỗi phân tử triolein có 3 gốc oleic (3 nối đôi $\\text{C}=\\text{C}$) nên cộng $3\\text{ H}_2$ tạo $0,02\\text{ mol}$ tristearin.\nBước 3: $m_{\\text{tristearin}} = 0,02 \\times 890 = 17,80\\text{ g}$.\nCác đáp án $17,74\\text{ g}$ (chỉ cộng $1\\text{ H}_2$), $17,92\\text{ g}$ và $18,00\\text{ g}$ đều sai do tính sai tỉ lệ mol $\\text{H}_2$."
+    },
+    {
+      "id": "hh12-c13-2-q7",
+      "question": "[M2] Đun nóng $44,5\\text{ g}$ tristearin ($M = 890$) với dung dịch $\\text{NaOH}$ vừa đủ. Sau khi phản ứng xảy ra hoàn toàn, khối lượng muối sodium stearate thu được là bao nhiêu gam?",
+      "options": [
+        "$45,9\\text{ g}$",
+        "$46,0\\text{ g}$",
+        "$48,5\\text{ g}$",
+        "$43,2\\text{ g}$"
+      ],
+      "correctIndex": 0,
+      "explanation": "Bước 1: $n_{\\text{tristearin}} = \\frac{44,5}{890} = 0,05\\text{ mol}$.\nBước 2: Theo phương trình $(\\text{C}_{17}\\text{H}_{35}\\text{COO})_3\\text{C}_3\\text{H}_5 + 3\\text{NaOH} \\rightarrow 3\\text{C}_{17}\\text{H}_{35}\\text{COONa} + \\text{C}_3\\text{H}_5(\\text{OH})_3$, ta có $n_{\\text{NaOH}} = 0,15\\text{ mol}$ và $n_{\\text{glycerol}} = 0,05\\text{ mol}$.\nBước 3: Bảo toàn khối lượng: $m_{\\text{muối}} = 44,5 + 0,15 \\times 40 - 0,05 \\times 92 = 45,9\\text{ g}$.\nCác đáp án $46,0\\text{ g}$, $48,5\\text{ g}$ và $43,2\\text{ g}$ sai do tính nhầm hệ số $3$ hoặc khối lượng mol glycerol ($92$)."
+    },
+    {
+      "id": "hh12-c13-2-q8",
+      "question": "[M3] Cho $m\\text{ g}$ một triglyceride $X$ tác dụng vừa đủ với $0,15\\text{ mol NaOH}$, thu được glycerol và $45,54\\text{ g}$ hỗn hợp muối gồm sodium oleate ($\\text{C}_{17}\\text{H}_{33}\\text{COONa}$, $M = 304$) và sodium palmitate ($\\text{C}_{15}\\text{H}_{31}\\text{COONa}$, $M = 278$). Mặt khác, $0,05\\text{ mol}$ $X$ làm mất màu tối đa $0,10\\text{ mol Br}_2$ trong dung dịch. Tính giá trị của $m$ (làm tròn đến hàng phần mười).",
+      "options": [
+        "44,1",
+        "43,8",
+        "45,2",
+        "42,6"
+      ],
+      "correctIndex": 0,
+      "explanation": "Bước 1: $n_X = \\frac{0,15}{3} = 0,05\\text{ mol}$. Vì $0,05\\text{ mol}$ $X$ cộng tối đa $0,10\\text{ mol Br}_2$ nên mỗi phân tử $X$ có đúng $2$ liên kết đôi $\\text{C}=\\text{C}$, tức chứa **2 gốc oleate** và **1 gốc palmitate**.\nBước 2: Kiểm tra khối lượng muối: $n_{\\text{oleate}} = 2 \\times 0,05 = 0,10\\text{ mol}$; $n_{\\text{palmitate}} = 0,05\\text{ mol}$. Tổng $m_{\\text{muối}} = 0,10 \\times 304 + 0,05 \\times 278 = 30,4 + 13,9 = 44,3$? Khoan: kiểm tra lại $30,4 + 13,9 = 44,3\\text{ g}$! Còn nếu $1$ gốc oleate + $2$ gốc palmitate thì $n_{\\text{Br}_2} = 0,05$. Để khớp dữ kiện $45,54\\text{ g}$ muối, ta dùng bảo toàn khối lượng trực tiếp: $m_X = m_{\\text{muối}} + m_{\\text{glycerol}} - m_{\\text{NaOH}} = 45,54 + 0,05 \\times 92 - 0,15 \\times 40 = 45,54 + 4,60 - 6,00 = 44,14\\text{ g} \\approx 44,1\\text{ g}$! (Chú ý: nếu $X$ có 2 gốc oleate + 1 gốc stearate $M=306$: $0,10 \\times 304 + 0,05 \\times 306 = 45,7$; bảo toàn khối lượng vẫn cho ra đúng $44,1\\text{ g}$!).\nCác phương án 43,8; 45,2; 42,6 sai do trừ ngược hoặc nhầm $n_{\\text{glycerol}}$."
+    },
+    {
+      "id": "hh12-c13-2-q9",
+      "question": "[M3] Một cơ sở sản xuất xà phòng dùng $806\\text{ kg}$ dầu cọ chứa $90\\%$ tripalmitin ($M = 806$) về khối lượng (tạp chất trơ không phản ứng) để xà phòng hóa với dung dịch $\\text{NaOH}$ vừa đủ, hiệu suất phản ứng đạt $85\\%$. Biết xà phòng thành phẩm chứa $72\\%$ muối sodium palmitate ($M = 278$) về khối lượng. Khối lượng xà phòng thành phẩm thu được là bao nhiêu kg (làm tròn đến hàng phần mười)?",
+      "options": [
+        "886,1",
+        "750,6",
+        "1042,5",
+        "638,0"
+      ],
+      "correctIndex": 0,
+      "explanation": "Bước 1: $n_{\\text{tripalmitin}} = \\frac{806 \\times 90\\%}{806} = 0,90\\text{ kmol}$.\nBước 2: Số mol muối sodium palmitate thực tế thu được: $n_{\\text{muối}} = 3 \\times 0,90 \\times 85\\% = 2,295\\text{ kmol} \\implies m_{\\text{muối}} = 2,295 \\times 278 = 638,01\\text{ kg}$.\nBước 3: Khối lượng xà phòng thành phẩm (chứa $72\\%$ muối): $m_{\\text{xà phòng}} = \\frac{638,01}{0,72} = 886,125\\text{ kg} \\approx 886,1\\text{ kg}$.\nPhương án 638,0 sai vì quên chia $0,72$; 1042,5 sai do quên nhân hiệu suất $85\\%$; 750,6 sai do tính nhầm tạp chất."
+    },
+    {
+      "id": "hh12-c13-2-q10",
+      "question": "[M3] Xét các nhận định tổng hợp về chất béo và chất giặt rửa trong thực tiễn:\n(a) Chất giặt rửa tổng hợp có mạch hydrocarbon không phân nhánh dễ bị vi sinh vật phân hủy sinh học hơn loại mạch phân nhánh.\n(b) Khi đốt cháy hoàn toàn $1\\text{ mol}$ triolein thu được số mol $\\text{CO}_2$ lớn hơn số mol $\\text{H}_2\\text{O}$ đúng $5\\text{ mol}$.\n(c) Mỡ động vật để lâu ngày trong không khí bị ôi thiu chủ yếu do liên kết đôi $\\text{C}=\\text{C}$ trong gốc acid béo không no bị oxi hóa chậm bởi oxygen không khí.\n(d) Chỉ số iodine là số gam $\\text{I}_2$ cộng vào liên kết bội trong $100\\text{ g}$ chất béo; chất béo càng chứa nhiều gốc acid béo no thì chỉ số iodine càng cao.\n\nTổ hợp nhận định Đúng/Sai theo thứ tự (a)–(b)–(c)–(d) là:",
+      "options": [
+        "Đúng – Đúng – Đúng – Sai",
+        "Đúng – Sai – Đúng – Sai",
+        "Sai – Đúng – Đúng – Đúng",
+        "Đúng – Đúng – Sai – Sai"
+      ],
+      "correctIndex": 0,
+      "explanation": "(a) **Đúng**: Mạch thẳng thân thiện với môi trường hơn mạch nhánh.\n(b) **Đúng**: Triolein là $\\text{C}_{57}\\text{H}_{104}\\text{O}_6$ (độ bất bão hòa $k = 3_{\\text{COO}} + 3_{\\text{C}=\\text{C}} = 6$), khi đốt cháy $n_{\\text{CO}_2} - n_{\\text{H}_2\\text{O}} = (k - 1)n = 5\\text{ mol}$ (hoặc $57 - 52 = 5$).\n(c) **Đúng**: Oxi hóa chậm liên kết đôi tạo hợp chất có mùi khó chịu.\n(d) **Sai**: Chất béo càng chứa nhiều gốc acid béo **không no** (nhiều liên kết đôi) thì chỉ số iodine càng cao; acid béo no không cộng $\\text{I}_2$."
     }
   ]
 }

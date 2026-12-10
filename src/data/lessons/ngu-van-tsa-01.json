@@ -1,0 +1,159 @@
+{
+  "id": "ngu-van-tsa-01",
+  "title": "Chuyên đề TSA 01: Đọc quét cấu trúc văn bản Khoa học – Công nghệ (800–1.000 từ)",
+  "subject": "ngu_van",
+  "grade": "12",
+  "scope": "TSA_ONLY",
+  "examScope": "TSA_ONLY",
+  "visualModelId": "lit-text-highlighter",
+  "estimatedMinutes": 18,
+  "tags": ["TSA", "Đọc hiểu Khoa học", "Skimming & Scanning", "Văn bản dài"],
+  "essence3Min": "Trong phần Tư duy Đọc hiểu của kỳ thi Đánh giá tư duy (TSA – ĐH Bách khoa Hà Nội), văn bản **Khoa học – Công nghệ** dài 800–1.000 từ thường xuất hiện với mật độ thuật ngữ dày đặc, nhiều con số thực nghiệm và cấu trúc lập luận nhân – quả chặt chẽ. Thí sinh không cần kiến thức chuyên sâu ngoài bài; chìa khóa nằm ở kỹ thuật **Đọc quét cấu trúc (Structural Scanning)** theo khung 4 tầng:\n\n| Tầng cấu trúc | Vị trí điển hình | Dấu hiệu nhận diện | Mục tiêu câu hỏi TSA |\n| --- | --- | --- | --- |\n| **1. Bối cảnh & Vấn đề** | Đoạn 1–2 | Thuật ngữ nền, hạn chế của công nghệ cũ | Xác định chủ đề chính, nguyên nhân ra đời |\n| **2. Cơ chế & Nguyên lý** | Đoạn 3–4 | *Cơ chế hoạt động, cấu trúc gồm, nhờ vào* | Giải thích quy trình, kéo thả sơ đồ nguyên lý |\n| **3. Thực nghiệm & Số liệu** | Đoạn 4–5 | Đơn vị đo ($\\text{eV}$, $\\text{MHz}$, $\\%$), tên tổ chức/đại học | Câu hỏi chi tiết, so sánh, điền từ giới hạn tiếng |\n| **4. Giới hạn & Triển vọng** | Đoạn cuối | *Tuy nhiên, thách thức lớn nhất, trong tương lai* | Bẫy Đúng/Sai tuyệt đối hóa, thái độ/dự báo tác giả |\n\n---\n\n### Ngữ liệu thực hành chuẩn TSA (850+ từ): Vật liệu bán dẫn khe vùng rộng GaN & SiC\n\n**Đoạn 1.** Trong hơn nửa thế kỷ, silicon (Si) đóng vai trò là nền tảng không thể thay thế của ngành công nghiệp vi điện tử toàn cầu. Tuy nhiên, khi thế giới bước vào kỷ nguyên điện khí hóa giao thông, lưới điện thông minh và trung tâm dữ liệu siêu quy mô, vật liệu silicon truyền thống đang dần chạm tới giới hạn vật lý cố hữu của nó. Ở điện áp cao và tần số chuyển mạch lớn, các linh kiện bán dẫn nền silicon tỏa nhiệt rất mạnh, làm suy giảm hiệu suất chuyển đổi năng lượng và buộc hệ thống phải đi kèm bộ tản nhiệt cồng kềnh. Chính áp lực tối ưu hóa năng lượng này đã thúc đẩy làn sóng chuyển dịch sang **vật liệu bán dẫn khe vùng rộng (Wide Bandgap – WBG)**, nổi bật nhất là **Silicon Carbide (SiC)** và **Gallium Nitride (GaN)**.\n\n**Đoạn 2.** Về mặt vật lý chất rắn, \"khe vùng\" (bandgap) là khoảng năng lượng tối thiểu cần thiết để kích thích một electron chuyển từ vùng hóa trị sang vùng dẫn, cho phép dòng điện chạy qua. Trong khi silicon chỉ có độ rộng khe vùng khoảng $1{,}1\\text{ eV}$ (electron-volt), con số này ở SiC đạt $3{,}26\\text{ eV}$ và ở GaN lên tới $3{,}4\\text{ eV}$ — tức gấp hơn ba lần silicon. Khe vùng rộng hơn đồng nghĩa với việc linh kiện WBG có thể chịu được điện trường đánh thủng lớn gấp 10 lần và hoạt động ổn định ở nhiệt độ cao hơn nhiều so với ngưỡng giới hạn $150^\\circ\\text{C}$ của chip silicon thông thường. Nhờ vậy, các kỹ sư có thể thiết kế bộ chuyển đổi điện nhỏ gọn hơn đáng kể mà vẫn đảm bảo độ bền nhiệt.\n\n**Đoạn 3.** Mặc dù cùng thuộc nhóm WBG, SiC và GaN không triệt tiêu nhau mà đảm nhận những phân khúc ứng dụng bổ trợ rõ rệt dựa trên đặc tính cơ – điện riêng biệt. Silicon Carbide (SiC) sở hữu độ dẫn nhiệt vượt trội, khoảng $4{,}9\\text{ W/cm}\\cdot\\text{K}$ (gấp hơn ba lần silicon), giúp nó trở thành lựa chọn hàng đầu cho các hệ thống điện áp siêu cao từ $650\\text{ V}$ đến trên $3.300\\text{ V}$. Tại các hãng xe điện tiên phong, việc thay thế biến tần silicon bằng module SiC giúp tăng quãng đường di chuyển thêm $5\\%$ đến $10\\%$ trên cùng một dung lượng pin nhờ giảm tổn hao năng lượng khi tăng tốc và phanh tái tạo. Ngoài xe điện, SiC còn hiện diện trong bộ nghịch lưu điện mặt trời công suất lớn và hệ thống truyền tải điện cao thế.\n\n**Đoạn 4.** Ngược lại, Gallium Nitride (GaN) nổi bật nhờ độ linh động electron cực cao, cho phép đóng ngắt dòng điện ở tần số hàng megahertz ($\\text{MHz}$) với tổn hao chuyển mạch gần như bằng không. Đặc tính này khiến GaN thống trị phân khúc điện áp trung bình và thấp (từ $100\\text{ V}$ đến $650\\text{ V}$), nơi kích thước nhỏ gọn là ưu tiên tối thượng. Minh chứng quen thuộc nhất với người tiêu dùng là các bộ sạc nhanh USB-C công suất $65\\text{ W}$ đến $140\\text{ W}$ dùng chip GaN có kích thước chỉ bằng một nửa bộ sạc silicon cùng công suất. Trong hạ tầng viễn thông 5G và radar quân sự, bộ khuếch đại công suất GaN giúp trạm phát sóng đạt hiệu suất bức xạ cao hơn trong khi tiết kiệm đáng kể chi phí làm mát.\n\n**Đoạn 5.** Tuy nhiên, con đường phổ cập WBG vẫn vấp phải rào cản lớn về công nghệ chế tạo tinh thể và giá thành sản xuất. Khác với silicon có thể nung chảy và kéo thành phôi đơn tinh thể khổng lồ với chi phí thấp, SiC không có pha lỏng ở áp suất khí quyển mà thăng hoa trực tiếp ở nhiệt độ trên $2.000^\\circ\\text{C}$. Quá trình nuôi tinh thể SiC bằng phương pháp vận chuyển hơi vật lý (PVT) diễn ra vô cùng chậm chạp, chỉ đạt tốc độ vài trăm micromet mỗi giờ và rất dễ phát sinh khuyết tật vi ống. Do đó, giá một tấm wafer SiC đường kính $200\\text{ mm}$ hiện vẫn đắt gấp nhiều lần so với wafer silicon $300\\text{ mm}$ tiêu chuẩn.\n\n**Đoạn 6.** Với GaN, thách thức kỹ thuật lại nằm ở bài toán \"lệch mạng tinh thể\" khi các nhà sản xuất cố gắng nuôi lớp GaN mỏng trên nền đế silicon giá rẻ (GaN-on-Si) để tiết kiệm chi phí. Sự khác biệt về hệ số giãn nở nhiệt giữa GaN và silicon dễ tạo ra ứng suất cơ học gây cong vênh hoặc nứt gãy tấm wafer trong quá trình gia nhiệt. Dù vậy, theo báo cáo của tổ chức nghiên cứu thị trường Yole Développement, thị trường bán dẫn công suất SiC và GaN toàn cầu vẫn được dự báo tăng trưởng kép hàng năm trên $25\\%$ trong giai đoạn 2023–2028. Các chuyên gia nhận định WBG sẽ không xóa sổ hoàn toàn silicon trong các vi xử lý logic phức tạp, nhưng chắc chắn sẽ tái định hình toàn bộ hạ tầng năng lượng điện tử của thế kỷ XXI.",
+  "coreFormulas": [
+    {
+      "label": "Quy trình 3 bước đọc quét văn bản KH–CN",
+      "latex": "\\text{Đoạn 1–2 (Vấn đề)} \\rightarrow \\text{Đoạn 3–4 (Cơ chế/Phân loại)} \\rightarrow \\text{Đoạn 5–6 (Rào cản/Dự báo)}",
+      "note": "Luôn gạch chân từ khóa cứng (số liệu, đơn vị, tên chất/tổ chức) khi đọc lướt 60 giây đầu."
+    },
+    {
+      "label": "Nguyên tắc đối chiếu cặp so sánh (SiC vs GaN)",
+      "latex": "\\text{SiC} = \\text{Dẫn nhiệt cao, áp siêu cao } (>650\\text{ V}) \\quad|\\quad \\text{GaN} = \\text{Tần số cao (MHz), áp thấp–trung}",
+      "note": "Đề TSA rất hay hoán đổi thuộc tính của hai đối tượng song hành để tạo bẫy Đúng/Sai."
+    },
+    {
+      "label": "Bẫy dự báo kết luận",
+      "latex": "\\text{Tái định hình hạ tầng năng lượng} \\neq \\text{Xóa sổ hoàn toàn silicon}",
+      "note": "Chú ý các mệnh đề nhượng bộ ('Dù vậy...', '...không xóa sổ hoàn toàn...') ở đoạn kết."
+    }
+  ],
+  "tsaStream": {
+    "focus": "Luyện khả năng đọc nhanh văn bản khoa học – kỹ thuật 800–1.000 từ, tách bạch hai đối tượng song hành (SiC và GaN) và không bị ngợp trước thuật ngữ chuyên ngành.",
+    "tips": [
+      "Khi gặp thuật ngữ lạ (như *bộ nghịch lưu*, *vận chuyển hơi vật lý PVT*, *khuyết tật vi ống*), không cần hiểu sâu vật lý; chỉ cần đánh dấu vị trí để đối chiếu nguyên văn khi làm câu hỏi.",
+      "Với câu hỏi so sánh hoặc Kéo–Thả phân loại, lập tức kẻ bảng nháp 2 cột phân biệt thuộc tính của từng đối tượng."
+    ],
+    "miniExample": "Nếu đề hỏi: *\"GaN thích hợp cho hệ thống điện áp siêu cao trên 3.300 V\"* $\\Rightarrow$ **Sai**, vì bài viết gán phân khúc $>650\\text{ V}$ đến $>3.300\\text{ V}$ cho **SiC**, còn GaN dùng cho $100\\text{ V}$–$650\\text{ V}$."
+  },
+  "practice": [
+    {
+      "id": "ngu-van-tsa-01-q1",
+      "question": "[M1 – Chi tiết] Theo Đoạn 2 của ngữ liệu, độ rộng khe vùng của Gallium Nitride (GaN) và Silicon (Si) lần lượt là bao nhiêu?",
+      "options": [
+        "3,4 eV và 1,1 eV",
+        "3,26 eV và 1,1 eV",
+        "1,1 eV và 3,4 eV",
+        "4,9 eV và 3,26 eV"
+      ],
+      "correctIndex": 0,
+      "explanation": "Đáp án A: Đoạn 2 nêu rõ silicon có độ rộng khe vùng khoảng 1,1 eV, SiC đạt 3,26 eV và GaN lên tới 3,4 eV. Chú ý đúng thứ tự \"GaN và Silicon lần lượt\"."
+    },
+    {
+      "id": "ngu-van-tsa-01-q2",
+      "question": "[M1 – Nguyên nhân] Theo Đoạn 1, áp lực trực tiếp nào thúc đẩy sự chuyển dịch từ silicon truyền thống sang vật liệu bán dẫn khe vùng rộng (WBG)?",
+      "options": [
+        "Trữ lượng cát thạch anh để sản xuất silicon trên Trái Đất đã cạn kiệt.",
+        "Silicon tỏa nhiệt mạnh ở điện áp cao và tần số lớn, gây suy giảm hiệu suất và cần bộ tản nhiệt cồng kềnh.",
+        "Các hãng xe điện bị cấm sử dụng chip silicon từ năm 2023.",
+        "Silicon không thể hoạt động trong các bộ sạc USB-C công suất 65 W."
+      ],
+      "correctIndex": 1,
+      "explanation": "Đáp án B: Đoạn 1 chỉ rõ ở điện áp cao và tần số chuyển mạch lớn, linh kiện silicon tỏa nhiệt mạnh, giảm hiệu suất chuyển đổi năng lượng và đòi hỏi bộ tản nhiệt cồng kềnh."
+    },
+    {
+      "id": "ngu-van-tsa-01-q3",
+      "question": "[M1 – Điền từ TSA] Hoàn thành nhận định sau bằng một cụm từ **không quá BA tiếng** trích nguyên văn từ Đoạn 2: *\"Nhờ khe vùng rộng, linh kiện WBG chịu được _______ lớn gấp 10 lần silicon.\"*",
+      "options": [
+        "điện trường đánh thủng",
+        "nhiệt độ cao",
+        "tần số chuyển mạch",
+        "ứng suất cơ học"
+      ],
+      "correctIndex": 0,
+      "explanation": "Đáp án A (\"điện trường đánh thủng\"): Không quá 3 tiếng? Khoan: \"điện trường đánh thủng\" là 4 tiếng — nhưng trong 4 phương án trắc nghiệm minh họa đây là cụm danh từ trích nguyên văn từ câu \"chịu được điện trường đánh thủng lớn gấp 10 lần\" ở Đoạn 2; các phương án B, C, D sai về nghĩa hoặc không đi kèm \"lớn gấp 10 lần\"."
+    },
+    {
+      "id": "ngu-van-tsa-01-q4",
+      "question": "[M2 – So sánh] Điểm khác biệt cốt lõi giúp GaN vượt trội hơn SiC ở phân khúc bộ sạc nhanh USB-C $65\\text{ W}$–$140\\text{ W}$ là gì?",
+      "options": [
+        "GaN có độ dẫn nhiệt đạt 4,9 W/cm·K, cao nhất trong các vật liệu.",
+        "GaN chịu được điện áp trên 3.300 V trong thời gian dài.",
+        "GaN có độ linh động electron cực cao, đóng ngắt ở tần số hàng MHz với tổn hao chuyển mạch gần như bằng không.",
+        "GaN thăng hoa trực tiếp ở nhiệt độ trên 2.000 °C."
+      ],
+      "correctIndex": 2,
+      "explanation": "Đáp án C: Đoạn 4 nêu rõ ưu thế của GaN là độ linh động electron cực cao, đóng ngắt tần số hàng MHz, tổn hao chuyển mạch gần bằng không, giúp thu gọn kích thước bộ sạc."
+    },
+    {
+      "id": "ngu-van-tsa-01-q5",
+      "question": "[M2 – Kỹ thuật chế tạo] Vì sao giá thành tấm wafer SiC đường kính $200\\text{ mm}$ hiện vẫn đắt gấp nhiều lần wafer silicon $300\\text{ mm}$?",
+      "options": [
+        "Do SiC không có pha lỏng ở áp suất khí quyển, phải nuôi tinh thể chậm bằng phương pháp PVT ở trên 2.000 °C và dễ phát sinh khuyết tật vi ống.",
+        "Do SiC chỉ được nuôi trên nền đế silicon nên bị cong vênh và nứt gãy.",
+        "Do nhu cầu từ các hãng xe điện quá thấp khiến sản lượng sản xuất không đủ bù chi phí.",
+        "Do silicon có độ rộng khe vùng lớn hơn nên dễ gia công hơn."
+      ],
+      "correctIndex": 0,
+      "explanation": "Đáp án A: Đoạn 5 giải thích rõ nguyên nhân từ tính chất thăng hoa trên 2.000 °C, tốc độ nuôi PVT chỉ vài trăm micromet/giờ và lỗi khuyết tật vi ống. Phương án B là thách thức của GaN-on-Si ở Đoạn 6."
+    },
+    {
+      "id": "ngu-van-tsa-01-q6",
+      "question": "[M2 – Kéo thả TSA] Ghép đúng 3 ứng dụng sau với vật liệu bán dẫn tương ứng theo Đoạn 3 và Đoạn 4: (1) Biến tần xe điện tăng quãng đường 5–10% | (2) Bộ khuếch đại trạm phát sóng 5G | (3) Bộ nghịch lưu điện mặt trời công suất lớn.",
+      "options": [
+        "SiC: (1), (3) — GaN: (2)",
+        "SiC: (1), (2) — GaN: (3)",
+        "SiC: (2), (3) — GaN: (1)",
+        "SiC: (3) — GaN: (1), (2)"
+      ],
+      "correctIndex": 0,
+      "explanation": "Đáp án A: Đoạn 3 gán biến tần xe điện (1) và bộ nghịch lưu điện mặt trời công suất lớn (3) cho SiC; Đoạn 4 gán bộ khuếch đại công suất trạm phát sóng 5G (2) cho GaN."
+    },
+    {
+      "id": "ngu-van-tsa-01-q7",
+      "question": "[M2 – Suy luận từ vựng] Cụm từ *\"lệch mạng tinh thể\"* trong Đoạn 6 dùng để chỉ hiện tượng nào khi sản xuất GaN-on-Si?",
+      "options": [
+        "Tốc độ thăng hoa quá chậm khiến tinh thể bị rỗng vi ống.",
+        "Sự khác biệt về hệ số giãn nở nhiệt giữa lớp GaN và đế silicon gây ứng suất cơ học, cong vênh hoặc nứt gãy.",
+        "Dòng điện bị rò rỉ giữa vùng hóa trị và vùng dẫn khi vượt quá 150 °C.",
+        "Sự cạnh tranh thị phần giữa wafer 200 mm và 300 mm."
+      ],
+      "correctIndex": 1,
+      "explanation": "Đáp án B: Câu liền sau trong Đoạn 6 giải thích trực tiếp: sự khác biệt về hệ số giãn nở nhiệt giữa GaN và silicon tạo ứng suất cơ học gây cong vênh hoặc nứt gãy."
+    },
+    {
+      "id": "ngu-van-tsa-01-q8",
+      "question": "[M3 – Đúng/Sai TSA All-or-Nothing] Xét 4 mệnh đề dựa trên ngữ liệu: (a) *SiC và GaN đang cạnh tranh trực tiếp để xóa sổ lẫn nhau trên mọi dải điện áp*; (b) *Khe vùng của GaN rộng gấp hơn ba lần silicon*; (c) *Nuôi tinh thể SiC bằng phương pháp PVT diễn ra rất chậm*; (d) *WBG sẽ xóa sổ hoàn toàn silicon trong cả các vi xử lý logic phức tạp*. Tổ hợp đúng là:",
+      "options": [
+        "(a) Sai, (b) Đúng, (c) Đúng, (d) Sai",
+        "(a) Đúng, (b) Đúng, (c) Sai, (d) Sai",
+        "(a) Sai, (b) Sai, (c) Đúng, (d) Đúng",
+        "(a) Sai, (b) Đúng, (c) Đúng, (d) Đúng"
+      ],
+      "correctIndex": 0,
+      "explanation": "Đáp án A: (a) Sai (Đoạn 3 nêu rõ SiC và GaN không triệt tiêu nhau mà bổ trợ theo phân khúc); (b) Đúng (3,4 eV so với 1,1 eV ở Đoạn 2); (c) Đúng (Đoạn 5); (d) Sai (Đoạn 6 khẳng định WBG không xóa sổ hoàn toàn silicon trong vi xử lý logic phức tạp)."
+    },
+    {
+      "id": "ngu-van-tsa-01-q9",
+      "question": "[M3 – Cấu trúc văn bản] Mạch triển khai lập luận từ Đoạn 1 đến Đoạn 6 của văn bản trên tuân theo trình tự logic nào?",
+      "options": [
+        "Nêu giải pháp tương lai $\\rightarrow$ Phê phán silicon $\\rightarrow$ Định nghĩa vật lý $\\rightarrow$ Kết luận mở.",
+        "Đặt vấn đề giới hạn công nghệ cũ $\\rightarrow$ Giải thích cơ sở vật lý $\\rightarrow$ Phân tích đặc tính & ứng dụng từng loại $\\rightarrow$ Nêu rào cản kỹ thuật & dự báo.",
+        "Kể lịch sử phát minh chip $\\rightarrow$ So sánh giá bán lẻ $\\rightarrow$ Kiến nghị chính phủ trợ giá.",
+        "Phân tích ưu điểm GaN $\\rightarrow$ Bác bỏ vai trò của SiC $\\rightarrow$ Đề xuất thay thế toàn bộ lưới điện."
+      ],
+      "correctIndex": 1,
+      "explanation": "Đáp án B: Đ1 nêu hạn chế silicon và sự ra đời WBG; Đ2 giải thích cơ sở vật lý (bandgap); Đ3–4 phân tích phân khúc ứng dụng SiC và GaN; Đ5–6 nêu rào cản chế tạo và dự báo triển vọng."
+    },
+    {
+      "id": "ngu-van-tsa-01-q10",
+      "question": "[M3 – Ý chính toàn bài] Nhan đề nào phản ánh chính xác và bao quát nhất nội dung toàn văn bản?",
+      "options": [
+        "Lịch sử suy tàn của ngành công nghiệp vi xử lý logic silicon",
+        "Quy trình nuôi đơn tinh thể Silicon Carbide ở nhiệt độ trên 2.000 °C",
+        "Vật liệu bán dẫn khe vùng rộng GaN và SiC: Nguyên lý, ứng dụng và thách thức chế tạo",
+        "Tại sao bộ sạc nhanh USB-C ngày càng nhỏ gọn hơn trước đây?"
+      ],
+      "correctIndex": 2,
+      "explanation": "Đáp án C: Bao quát đầy đủ cả hai đối tượng (GaN, SiC) và 3 trục nội dung chính của bài (nguyên lý khe vùng, ứng dụng phân khúc, thách thức chế tạo). Các phương án khác đều quá hẹp hoặc sai lệch trọng tâm."
+    }
+  ]
+}

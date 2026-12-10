@@ -35,6 +35,21 @@
       "label": "Tích vô hướng và Tích có hướng",
       "latex": "\\vec{u}\\cdot\\vec{v} = x_1x_2 + y_1y_2 + z_1z_2; \\quad |[\\vec{u}, \\vec{v}]| = |\\vec{u}||\\vec{v}|\\sin(\\vec{u}, \\vec{v})",
       "note": "Tích vô hướng bằng $0 \\Leftrightarrow \\vec{u} \\perp \\vec{v}$. Tích có hướng $[\\vec{u}, \\vec{v}]$ tạo ra một vectơ vuông góc với cả $\\vec{u}$ và $\\vec{v}$, độ dài bằng diện tích hình bình hành dựng trên hai vectơ đó."
+    },
+    {
+      "label": "Phân dạng & Ví dụ mẫu — Dạng 1: Tọa độ điểm, vectơ, trung điểm, trọng tâm & hình bình hành",
+      "latex": "\\overrightarrow{AB} = B - A; \\qquad G_{\\triangle ABC} = \\frac{A+B+C}{3}; \\qquad D = A + C - B",
+      "note": "**Phương pháp 3 bước:**\n- **Bước 1:** Xác định đúng thứ tự điểm đầu – điểm cuối khi lập $\\overrightarrow{AB} = (x_B - x_A; y_B - y_A; z_B - z_A)$.\n- **Bước 2:** Kiểm tra đúng thứ tự $4$ đỉnh hình bình hành $ABCD$ (đặt $\\overrightarrow{AB} = \\overrightarrow{DC} \\Rightarrow D = A + C - B$).\n- **Bước 3:** Thay tọa độ tính nhanh trung điểm, trọng tâm hoặc độ dài đoạn thẳng.\n\n**Ví dụ mẫu:** Cho $A(1; 2; -1)$, $B(3; 0; 2)$, $C(0; 4; 1)$. Tìm tọa độ đỉnh $D$ để $ABCD$ là hình bình hành.\n\n**Lời giải chi tiết:** Áp dụng quy tắc hình bình hành $ABCD$: $D = A + C - B = (1 + 0 - 3;\\; 2 + 4 - 0;\\; -1 + 1 - 2) = (-2; 6; -2)$."
+    },
+    {
+      "label": "Phân dạng & Ví dụ mẫu — Dạng 2: Hình chiếu, đối xứng lên trục/mặt tọa độ & cực trị MA + MB",
+      "latex": "A \\xrightarrow{\\text{đối xứng }(Oxy)} A'(x_A; y_A; -z_A); \\qquad \\min_{M\\in(Oxy)}(MA + MB) = A'B",
+      "note": "**Phương pháp 3 bước:**\n- **Bước 1:** Áp dụng quy tắc **\"Chiếu giữ tên, xóa thiếu; Đối xứng giữ tên, đổi dấu thiếu\"**.\n- **Bước 2:** Với bài cực trị $MA + MB$ khi $M \\in (Oxy)$, kiểm tra dấu tích $z_A\\cdot z_B$: nếu $> 0$ ($A, B$ cùng phía), lấy $A'$ đối xứng $A$ qua $(Oxy)$; nếu $< 0$ (khác phía), tính thẳng $AB$.\n- **Bước 3:** Tính độ dài $A'B$ (hoặc $AB$) để kết luận giá trị nhỏ nhất.\n\n**Ví dụ mẫu:** Tìm điểm $M$ thuộc $(Oxy)$ sao cho $MA + MB$ nhỏ nhất với $A(1; 1; 2)$ và $B(4; 5; 10)$.\n\n**Lời giải chi tiết:** Vì $z_A z_B = 2\\cdot 10 > 0$ nên $A, B$ cùng phía. Lấy $A'(1; 1; -2)$ đối xứng $A$ qua $(Oxy)$. Khi đó $\\min(MA + MB) = A'B = \\sqrt{(4-1)^2 + (5-1)^2 + (10+2)^2} = \\sqrt{9 + 16 + 144} = 13$."
+    },
+    {
+      "label": "Phân dạng & Ví dụ mẫu — Dạng 3: Tích vô hướng, tích có hướng & bài toán tổng hợp lực – drone",
+      "latex": "\\vec{F} = \\sum \\vec{F}_i; \\qquad S_{\\triangle ABC} = \\frac{1}{2}|[\\overrightarrow{AB}, \\overrightarrow{AC}]|; \\qquad \\vec{v} = \\frac{\\overrightarrow{AB}}{\\Delta t}",
+      "note": "**Phương pháp 3 bước:**\n- **Bước 1:** Biểu diễn các đại lượng vật lí (lực $\\vec{F}_i$, vận tốc $\\vec{v}$) dưới dạng vectơ tọa độ 3 chiều.\n- **Bước 2:** Cộng tọa độ tương ứng để tìm hợp lực, hoặc dùng Casio Vector 3D tính tích có hướng $[\\overrightarrow{AB}, \\overrightarrow{AC}]$.\n- **Bước 3:** Tính độ lớn $|\\vec{F}| = \\sqrt{x^2+y^2+z^2}$ hoặc diện tích $S_{\\triangle} = \\frac{1}{2}|[\\overrightarrow{AB}, \\overrightarrow{AC}]|$.\n\n**Ví dụ mẫu:** Cho $\\overrightarrow{AB} = (2; 2; 0)$ và $\\overrightarrow{AC} = (0; 4; 2)$. Tính diện tích $\\triangle ABC$.\n\n**Lời giải chi tiết:** Tích có hướng $[\\overrightarrow{AB}, \\overrightarrow{AC}] = (4; -4; 8)$. Suy ra $S_{\\triangle ABC} = \\frac{1}{2}\\sqrt{4^2 + (-4)^2 + 8^2} = \\frac{1}{2}\\sqrt{96} = 2\\sqrt{6}$."
     }
   ],
   "hsaStream": {
@@ -56,7 +71,7 @@
   "practice": [
     {
       "id": "t12-cd18-q1",
-      "question": "Trong không gian $Oxyz$, cho $A(1; -2; 3)$ và $B(3; 2; -1)$. Tọa độ vectơ $\\overrightarrow{AB}$ và trung điểm $I$ của đoạn thẳng $AB$ lần lượt là:",
+      "question": "[M1] Trong không gian $Oxyz$, cho $A(1; -2; 3)$ và $B(3; 2; -1)$. Tọa độ vectơ $\\overrightarrow{AB}$ và trung điểm $I$ của đoạn thẳng $AB$ lần lượt là:",
       "options": [
         "$(2; 4; -4)$ và $(2; 0; 1)$",
         "$(-2; -4; 4)$ và $(2; 0; 1)$",
@@ -68,7 +83,7 @@
     },
     {
       "id": "t12-cd18-q2",
-      "question": "Trong không gian $Oxyz$, cho $\\vec{u} = (2; -1; 2)$ và $\\vec{v} = (1; 2; -2)$. Tích vô hướng $\\vec{u} \\cdot \\vec{v}$ bằng:",
+      "question": "[M1] Trong không gian $Oxyz$, cho $\\vec{u} = (2; -1; 2)$ và $\\vec{v} = (1; 2; -2)$. Tích vô hướng $\\vec{u} \\cdot \\vec{v}$ bằng:",
       "options": [
         "$-4$",
         "$4$",
@@ -80,7 +95,7 @@
     },
     {
       "id": "t12-cd18-q3",
-      "question": "Trong không gian $Oxyz$, cho ba điểm $A(2; 0; 1)$, $B(0; 4; -1)$, $C(1; 2; 3)$. Xét tính Đúng/Sai của 4 khẳng định sau:\n(a) Trọng tâm tam giác $ABC$ là điểm $G(1; 2; 1)$.\n(b) Điểm $D(3; -2; 5)$ thỏa mãn $ABCD$ là hình bình hành.\n(c) Tích vô hướng $\\overrightarrow{AB} \\cdot \\overrightarrow{AC} = 6$.\n(d) Tam giác $ABC$ là tam giác vuông tại $A$.\nTổ hợp Đúng – Sai lần lượt của (a), (b), (c), (d) là:",
+      "question": "[M2] Trong không gian $Oxyz$, cho ba điểm $A(2; 0; 1)$, $B(0; 4; -1)$, $C(1; 2; 3)$. Xét tính Đúng/Sai của 4 khẳng định sau:\n(a) Trọng tâm tam giác $ABC$ là điểm $G(1; 2; 1)$.\n(b) Điểm $D(3; -2; 5)$ thỏa mãn $ABCD$ là hình bình hành.\n(c) Tích vô hướng $\\overrightarrow{AB} \\cdot \\overrightarrow{AC} = 6$.\n(d) Tam giác $ABC$ là tam giác vuông tại $A$.\nTổ hợp Đúng – Sai lần lượt của (a), (b), (c), (d) là:",
       "options": [
         "Đúng – Đúng – Đúng – Sai",
         "Đúng – Đúng – Đúng – Đúng",
@@ -92,7 +107,7 @@
     },
     {
       "id": "t12-cd18-q4",
-      "question": "Một vật chịu tác động đồng thời của ba lực $\\vec{F}_1 = (2; -3; 4)$, $\\vec{F}_2 = (-5; 1; 2)$, $\\vec{F}_3 = (6; 6; 6)$ (đơn vị: N) trong hệ tọa độ $Oxyz$. Độ lớn hợp lực tác dụng lên vật bằng:",
+      "question": "[M2] Một vật chịu tác động đồng thời của ba lực $\\vec{F}_1 = (2; -3; 4)$, $\\vec{F}_2 = (-5; 1; 2)$, $\\vec{F}_3 = (6; 6; 6)$ (đơn vị: N) trong hệ tọa độ $Oxyz$. Độ lớn hợp lực tác dụng lên vật bằng:",
       "options": [
         "$11$ N",
         "$13$ N",
@@ -104,7 +119,7 @@
     },
     {
       "id": "t12-cd18-q5",
-      "question": "Trong không gian $Oxyz$, cho hai điểm $A(1; 2; 4)$ và $B(5; 5; 8)$. Xét điểm $M$ di động trên mặt phẳng $(Oxy)$. Giá trị nhỏ nhất của tổng độ dài $MA + MB$ bằng:",
+      "question": "[M3] Trong không gian $Oxyz$, cho hai điểm $A(1; 2; 4)$ và $B(5; 5; 8)$. Xét điểm $M$ di động trên mặt phẳng $(Oxy)$. Giá trị nhỏ nhất của tổng độ dài $MA + MB$ bằng:",
       "options": [
         "$13$",
         "$\\sqrt{41}$",
@@ -113,6 +128,66 @@
       ],
       "correctIndex": 0,
       "explanation": "Đáp án đúng là **A** ($13$). Vì $z_A \\cdot z_B = 4 \\cdot 8 = 32 > 0$ nên $A$ và $B$ nằm cùng phía đối với $(Oxy)$ ($z = 0$). Lấy $A'(1; 2; -4)$ đối xứng với $A$ qua $(Oxy)$, khi đó $MA = MA'$ nên $MA + MB = MA' + MB \\ge A'B = \\sqrt{(5-1)^2 + (5-2)^2 + (8 - (-4))^2} = \\sqrt{4^2 + 3^2 + 12^2} = 13$. Bẫy hay gặp là quên lấy đối xứng nên tính thẳng $AB = \\sqrt{41}$."
+    },
+    {
+      "id": "t12-cd18-q6",
+      "question": "[M1] (Điền đáp án số) Trong không gian $Oxyz$, gọi $M'(a; b; c)$ là hình chiếu vuông góc của điểm $M(3; -5; 7)$ lên mặt phẳng tọa độ $(Oxz)$. Giá trị của $a + b + c$ bằng bao nhiêu?",
+      "options": [
+        "10",
+        "5",
+        "-2",
+        "0"
+      ],
+      "correctIndex": 0,
+      "explanation": "Chiếu điểm $M(3; -5; 7)$ lên mặt phẳng $(Oxz)$ ($y = 0$), ta giữ nguyên $x, z$ và cho $y = 0$, được $M'(3; 0; 7)$. Suy ra $a + b + c = 3 + 0 + 7 = 10$. Phương án $5$ lấy tổng của $M$; $-2$ chiếu nhầm lên $(Oxy)$."
+    },
+    {
+      "id": "t12-cd18-q7",
+      "question": "[M2] Trong không gian $Oxyz$, cho hai vectơ $\\vec{u} = (1; 2; -2)$ và $\\vec{v} = (2; -2; 1)$. Tọa độ tích có hướng $[\\vec{u}, \\vec{v}]$ là:",
+      "options": [
+        "$(-2; -5; -6)$",
+        "$(2; 5; 6)$",
+        "$(-2; 5; -6)$",
+        "$(-6; -5; -2)$"
+      ],
+      "correctIndex": 0,
+      "explanation": "Tính từng thành phần của tích có hướng $[\\vec{u}, \\vec{v}]$: hoành độ $2(1) - (-2)(-2) = -2$; tung độ $(-2)(2) - 1(1) = -5$; cao độ $1(-2) - 2(2) = -6$. Vậy $[\\vec{u}, \\vec{v}] = (-2; -5; -6)$. Phương án B tính ngược $[\\vec{v}, \\vec{u}]$; C quên đổi dấu thành phần thứ hai."
+    },
+    {
+      "id": "t12-cd18-q8",
+      "question": "[M2] (Điền đáp án số) Trong không gian $Oxyz$, cho tam giác $ABC$ có $A(1; 0; 1)$, $B(3; 2; 1)$ và $C(1; 4; 3)$. Diện tích tam giác $ABC$ bằng bao nhiêu (làm tròn đến hàng phần trăm)?",
+      "options": [
+        "4,90",
+        "9,80",
+        "2,45",
+        "6,00"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ta có $\\overrightarrow{AB} = (2; 2; 0)$ và $\\overrightarrow{AC} = (0; 4; 2)$. Tích có hướng $[\\overrightarrow{AB}, \\overrightarrow{AC}] = (4; -4; 8)$ có độ dài $\\sqrt{16 + 16 + 64} = \\sqrt{96} = 4\\sqrt{6}$. Diện tích tam giác $ABC$ là $S = \\frac{1}{2}|[\\overrightarrow{AB}, \\overrightarrow{AC}]| = 2\\sqrt{6} \\approx 4{,}90$. Phương án $9{,}80$ quên nhân $\\frac{1}{2}$."
+    },
+    {
+      "id": "t12-cd18-q9",
+      "question": "[M3] Trong không gian $Oxyz$ (đơn vị mét), một thiết bị bay không người lái (drone) bay thẳng đều từ vị trí $A(1; 2; 10)$ đến vị trí $B(7; 10; 10)$ mất $2$ giây, sau đó tiếp tục bay thẳng đều với cùng vectơ vận tốc thêm $3$ giây nữa để đến vị trí $C$. Xét 4 khẳng định sau:\n(a) Tốc độ bay của drone là $5\\text{ m/s}$.\n(b) Vectơ vận tốc của drone là $\\vec{v} = (3; 4; 0)$.\n(c) Tọa độ vị trí $C$ là $(16; 22; 10)$.\n(d) Tổng quãng đường drone bay từ $A$ đến $C$ bằng $20\\text{ m}$.\nTổ hợp Đúng/Sai theo thứ tự (a)-(b)-(c)-(d) đúng là:",
+      "options": [
+        "Đúng – Đúng – Đúng – Sai",
+        "Đúng – Đúng – Đúng – Đúng",
+        "Đúng – Sai – Đúng – Sai",
+        "Đúng – Đúng – Sai – Sai"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ta có $\\overrightarrow{AB} = (6; 8; 0) \\Rightarrow AB = \\sqrt{6^2 + 8^2} = 10\\text{ m}$. (a) Đúng vì tốc độ $v = \\frac{10}{2} = 5\\text{ m/s}$. (b) Đúng vì $\\vec{v} = \\frac{\\overrightarrow{AB}}{2} = (3; 4; 0)$. (c) Đúng vì sau $3$ giây tiếp theo, $C = B + 3\\vec{v} = (7 + 9;\\; 10 + 12;\\; 10 + 0) = (16; 22; 10)$. (d) Sai vì tổng thời gian bay là $2 + 3 = 5$ giây nên tổng quãng đường là $5\\cdot 5 = 25\\text{ m}$."
+    },
+    {
+      "id": "t12-cd18-q10",
+      "question": "[M3] (Điền đáp án số) Trong không gian $Oxyz$, cho ba điểm $A(1; 1; 2)$, $B(2; -1; 3)$, $C(0; 3; 1)$ và điểm $M$ di động trên trục $Oz$. Giá trị nhỏ nhất của biểu thức $T = |\\overrightarrow{MA} + \\overrightarrow{MB} + \\overrightarrow{MC}|^2$ bằng bao nhiêu?",
+      "options": [
+        "18",
+        "6",
+        "2",
+        "9"
+      ],
+      "correctIndex": 0,
+      "explanation": "Gọi $G$ là trọng tâm tam giác $ABC$, ta có $G = \\frac{A+B+C}{3} = (1; 1; 2)$. Khi đó $\\overrightarrow{MA} + \\overrightarrow{MB} + \\overrightarrow{MC} = 3\\overrightarrow{MG}$, nên $T = 9MG^2$. Để $T$ nhỏ nhất thì $M$ phải là hình chiếu vuông góc của $G$ lên trục $Oz$, tức $M(0; 0; 2)$. Khi đó $MG^2 = 1^2 + 1^2 + 0^2 = 2$, suy ra $T_{\\min} = 9\\cdot 2 = 18$. Phương án $6$ nhầm hệ số $3MG^2$; $2$ quên nhân $9$."
     }
   ]
 }

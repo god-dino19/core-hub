@@ -82,6 +82,66 @@
       ],
       "correctIndex": 1,
       "explanation": "Đáp án B: (a) Sai (suy luận mới tốn dài hạn); (b) Sai (bẫy tuyệt đối hóa \"Tất cả\", \"không cần\"); (c) Đúng; (d) Sai (tốn ở cả hai giai đoạn)."
+    },
+    {
+      "id": "van-c5-q6",
+      "question": "[M1 – Skimming vĩ mô] Trong quy trình 3 bước Đọc Tốc Độ cho văn bản 800–1.000 từ, bước **Skimming vĩ mô** (60–90 giây đầu) tập trung đọc những vị trí nào?",
+      "options": [
+        "Đọc kỹ từng từ từ chữ đầu tiên đến chữ cuối cùng của bài.",
+        "Chỉ đọc tiêu đề, sa-pô, câu đầu và câu cuối mỗi đoạn để vẽ bản đồ vị trí.",
+        "Chỉ đọc các con số và bỏ qua hoàn toàn tiêu đề.",
+        "Đọc ngược từ đoạn kết lên đoạn mở bài."
+      ],
+      "correctIndex": 1,
+      "explanation": "Đáp án B: Skimming vĩ mô giúp nắm mạch ý chính và vị trí thông tin của từng đoạn trong 60–90 giây bằng cách đọc tiêu đề, sa-pô, câu chủ đề đầu đoạn và câu chốt cuối đoạn."
+    },
+    {
+      "id": "van-c5-q7",
+      "question": "[M2 – Phân loại từ khóa] Khi gặp câu hỏi: *\"Những giải pháp nào được đề xuất nhằm giảm thiểu lượng điện tiêu thụ của trung tâm dữ liệu tại bang Virginia?\"*, đâu là **Từ khóa cứng** giúp định vị nhanh trên mặt chữ?",
+      "options": [
+        "giải pháp, giảm thiểu",
+        "đề xuất, tiêu thụ",
+        "Virginia, trung tâm dữ liệu",
+        "những, nhằm"
+      ],
+      "correctIndex": 2,
+      "explanation": "Đáp án C: Tên riêng (Virginia) và thuật ngữ định danh cụ thể (trung tâm dữ liệu) là từ khóa cứng rất khó bị thay thế bằng từ đồng nghĩa, giúp mắt quét (Scanning) bắt trúng đoạn văn trong vài giây."
+    },
+    {
+      "id": "van-c5-q8",
+      "question": "[M2 – Bẫy câu Ý chính] Khi làm câu hỏi *\"Ý chính của toàn bài viết trên là gì?\"*, một phương án nêu rất đúng một số liệu chi tiết ở Đoạn 3 nhưng không bao quát được Đoạn 1, 2 và Đoạn kết. Phương án này mắc bẫy gì?",
+      "options": [
+        "Bẫy quá rộng",
+        "Bẫy quá hẹp (lấy chi tiết bộ phận làm ý chính toàn bài)",
+        "Bẫy phủ định kép",
+        "Bẫy sai ngữ pháp"
+      ],
+      "correctIndex": 1,
+      "explanation": "Đáp án B: Đây là bẫy quá hẹp kinh điển trong câu hỏi ý chính 1/4: chi tiết đúng với văn bản nhưng chỉ đại diện cho 1 đoạn nhỏ, không bao trùm toàn bài."
+    },
+    {
+      "id": "van-c5-q9",
+      "question": "[M3 – Điền từ TSA] Đoạn văn viết: *\"Việc áp dụng thuật toán Lượng tử hóa giúp thu gọn kích thước mô hình AI mà vẫn giữ nguyên độ chính xác.\"* Để điền cụm từ **không quá HAI tiếng** trích nguyên văn vào chỗ trống *\"Thuật toán Lượng tử hóa giúp _______ kích thước mô hình AI.\"*, đáp án đúng là:",
+      "options": [
+        "thu gọn",
+        "giảm bớt",
+        "giúp thu gọn",
+        "kích thước mô hình"
+      ],
+      "correctIndex": 0,
+      "explanation": "Đáp án A (\"thu gọn\"): Gồm đúng 2 tiếng, trích nguyên văn từ bài gốc và khớp vị trí động từ sau \"giúp\"; phương án B tự đổi sang từ đồng nghĩa nên sai quy tắc TSA, phương án C bị lặp chữ \"giúp\"."
+    },
+    {
+      "id": "van-c5-q10",
+      "question": "[M3 – Đúng/Sai TSA All-or-Nothing] Xét 4 mệnh đề về chiến thuật làm bài đọc hiểu TSA: (a) *Trong dạng Đúng/Sai 4 ý, đúng 3/4 ý vẫn được 75% số điểm*; (b) *Từ khóa cứng thường là tên riêng, năm mốc và số liệu định lượng*; (c) *Khi điền từ giới hạn số tiếng, thí sinh có thể tự đổi danh từ thành động từ cho mượt câu*; (d) *Với câu Kéo–Thả tóm tắt, cần đọc kỹ từ nối logic và xác định từ loại ô trống trước khi ghép*. Tổ hợp đúng là:",
+      "options": [
+        "(a) Sai, (b) Đúng, (c) Sai, (d) Đúng",
+        "(a) Đúng, (b) Đúng, (c) Sai, (d) Đúng",
+        "(a) Sai, (b) Sai, (c) Sai, (d) Đúng",
+        "(a) Sai, (b) Đúng, (c) Đúng, (d) Sai"
+      ],
+      "correctIndex": 0,
+      "explanation": "Đáp án A: (a) Sai (luật All-or-Nothing: sai 1/4 ý tính 0 điểm); (b) Đúng; (c) Sai (phải trích nguyên văn 100%, không tự biến đổi từ loại); (d) Đúng."
     }
   ]
 }

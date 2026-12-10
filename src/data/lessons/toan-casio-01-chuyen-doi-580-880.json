@@ -14,6 +14,21 @@
       "label": "Bản đồ chuyển đổi nhanh 580VN X → 880BTG",
       "latex": "\\text{MENU} \\to \\text{HOME} \\quad | \\quad \\text{S}\\Leftrightarrow\\text{D} \\to \\text{FORMAT} \\quad | \\quad \\text{OPTN} \\to \\text{CATALOG/TOOLS} \\quad | \\quad \\text{STO} \\to \\text{VARIABLE}",
       "note": "Luôn kiểm tra ký hiệu `D` hoặc `R` trên thanh trạng thái trước khi bấm Lượng giác, Đạo hàm, Tích phân."
+    },
+    {
+      "label": "Phân dạng & Ví dụ mẫu — Dạng 1: Chuyển đổi đơn vị góc Deg ↔ Rad và tính biểu thức lượng giác",
+      "latex": "\\text{580: } [\\text{SHIFT}][\\text{MENU}][2][2] \\quad | \\quad \\text{880: } [\\text{SETTINGS}] \\to \\text{Calc Settings} \\to \\text{Angle Unit} \\to \\text{Radian}",
+      "note": "**Phương pháp 3 bước:** Bước 1: Kiểm tra chữ `D` hoặc `R` trên thanh trạng thái đầu màn hình. Bước 2: Chuyển về `R` (Radian) nếu biểu thức chứa $\\pi$, đạo hàm hoặc tích phân lượng giác; chuyển về `D` (Degree) nếu đề bài cho góc theo độ ($30^\\circ, 45^\\circ$). Bước 3: Nhập biểu thức và bấm `=` (580) hoặc `EXE` (880), dùng `[SHIFT] + [EXE]` trên 880 nếu cần số thập phân.\\n\\n**Ví dụ mẫu:** Tính giá trị $P = \\sin\\left(\\frac{\\pi}{6}\\right) + \\cos\\left(\\frac{\\pi}{3}\\right) + \\tan\\left(\\frac{\\pi}{4}\\right)$.\\n\\n**Lời giải chi tiết:** Chuyển máy sang chế độ Radian (`R`). Bấm `sin(π÷6) + cos(π÷3) + tan(π÷4)`. Kết quả máy trả về $0{,}5 + 0{,}5 + 1 = 2$. Nếu quên chuyển từ `D` sang `R`, máy sẽ hiểu là $\\sin(0{,}5236^\\circ)$ và ra kết quả sai $\\approx 1{,}018$."
+    },
+    {
+      "label": "Phân dạng & Ví dụ mẫu — Dạng 2: Lưu biến nhớ trung gian chống sai số làm tròn (STO / VARIABLE)",
+      "latex": "\\text{580: } [\\text{STO}] [A..F] \\quad | \\quad \\text{880: } [\\text{VARIABLE}] \\to \\text{chọn } A..F \\to \\text{Store}",
+      "note": "**Phương pháp 3 bước:** Bước 1: Tính giá trị trung gian dài (căn thức, logarit, nghiệm phương trình). Bước 2: Lưu kết quả vào biến nhớ `A` (`STO + A` trên 580; `VARIABLE → A → Store` trên 880). Bước 3: Gọi lại biến `A` (`ALPHA + A` trên 580 hoặc chọn `A` trong `VARIABLE` trên 880) để tính biểu thức cuối cùng.\\n\\n**Ví dụ mẫu:** Cho $a = \\ln(5) + \\sqrt{7}$. Tính giá trị $K = a^2 - 2a + 1$ làm tròn đến 2 chữ số thập phân.\\n\\n**Lời giải chi tiết:** Bấm `ln(5) + √7 =`, lưu vào `A` (giá trị $\\approx 4{,}255189...$). Sau đó nhập `A^2 - 2A + 1`, bấm `=` (hoặc `SHIFT + EXE` trên 880) được $10{,}59625... \\approx 10{,}60$. Nếu tự làm tròn $a \\approx 4{,}26$ rồi tính $(4{,}26-1)^2 = 10{,}6276 \\approx 10{,}63$ sẽ bị lệch đáp án điền số."
+    },
+    {
+      "label": "Phân dạng & Ví dụ mẫu — Dạng 3: Xuất số thập phân nhanh và gọi hàm nâng cao (S⇔D / FORMAT & CATALOG)",
+      "latex": "\\text{580: } [\\text{S}\\Leftrightarrow\\text{D}],\\; [\\text{OPTN}] \\quad | \\quad \\text{880: } [\\text{SHIFT}]+[\\text{EXE}],\\; [\\text{CATALOG}]",
+      "note": "**Phương pháp 3 bước:** Bước 1: Thực hiện phép tính có phân số hoặc căn thức. Bước 2: Trên 580 bấm `[S⇔D]` để đổi qua lại phân số ↔ thập phân; trên 880 bấm `[SHIFT] + [EXE]` để ép xuất ngay thập phân (hoặc dùng `[FORMAT]`). Bước 3: Khi cần hàm đặc biệt (tích có hướng, ma trận, hằng số vật lí), bấm `[OPTN]` trên 580 hoặc `[CATALOG]` trên 880.\\n\\n**Ví dụ mẫu:** Tính $M = \\frac{\\sqrt{15} + \\sqrt{3}}{2}$ dưới dạng số thập phân làm tròn đến hàng phần trăm.\\n\\n**Lời giải chi tiết:** Nhập `(√15 + √3) ÷ 2`. Trên 580 bấm `=` rồi bấm `[S⇔D]`; trên 880 bấm thẳng `[SHIFT] + [EXE]`. Máy hiển thị `2.802517075...`. Làm tròn đến hàng phần trăm được `2,80`."
     }
   ],
   "hsaStream": {
@@ -33,17 +48,93 @@
   "practice": [
     {
       "id": "casio1-q1",
-      "question": "Trên máy tính Casio fx-880BTG, tổ hợp phím nào cho phép xuất ngay kết quả dạng số thập phân thay cho phân số/căn thức?",
+      "question": "[M1] Trên máy tính Casio fx-880BTG, tổ hợp phím nào cho phép xuất ngay kết quả dạng số thập phân thay cho phân số/căn thức?",
       "options": ["`[SHIFT]` + `[EXE]`", "`[ALPHA]` + `[EXE]`", "`[MENU]` + `[1]`", "`[STO]` + `[A]`"],
       "correctIndex": 0,
-      "explanation": "Trên fx-880BTG, `[SHIFT] + [EXE]` tương đương thao tác xấp xỉ thập phân nhanh (thay cho `[S⇔D]` trên 580VN X)."
+      "explanation": "Trên fx-880BTG, `[SHIFT] + [EXE]` tương đương thao tác xấp xỉ thập phân nhanh (thay cho `[S⇔D]` trên 580VN X). Các phương án còn lại sai vì: `[ALPHA] + [EXE]` không có chức năng ép thập phân; `[MENU]` và `[STO]` là phím của dòng 580VN X, không dùng để xuất thập phân trên 880BTG."
     },
     {
       "id": "casio1-q2",
-      "question": "Khi bấm đạo hàm hoặc tích phân chứa hàm lượng giác $\\sin x, \\cos x$, màn hình máy tính BẮT BUỘC phải hiển thị ký hiệu đơn vị góc nào?",
+      "question": "[M1] Khi bấm đạo hàm hoặc tích phân chứa hàm lượng giác $\\sin x, \\cos x$, màn hình máy tính BẮT BUỘC phải hiển thị ký hiệu đơn vị góc nào?",
       "options": ["`D` (Degree)", "`R` (Radian)", "`G` (Gradian)", "Không ảnh hưởng"],
       "correctIndex": 1,
-      "explanation": "Công thức $\\frac{d}{dx}(\\sin x) = \\cos x$ chỉ đúng khi $x$ đo bằng Radian (`R`)."
+      "explanation": "Công thức $\\frac{d}{dx}(\\sin x) = \\cos x$ và $\\int \\sin x\\,dx = -\\cos x + C$ chỉ đúng khi $x$ đo bằng Radian (`R`). Nếu để `D` hoặc `G`, kết quả bị sai lệch theo hệ số $\\frac{\\pi}{180}$ hoặc $\\frac{\\pi}{200}$; do đó phương án không ảnh hưởng cũng sai."
+    },
+    {
+      "id": "casio1-q3",
+      "question": "[M1] Trên Casio fx-880BTG, để mở danh sách các ứng dụng (Calculate, Table, Equation, Vector, Spreadsheet...), người dùng bấm phím nào?",
+      "options": ["`[HOME]`", "`[CATALOG]`", "`[TOOLS]`", "`[FORMAT]`"],
+      "correctIndex": 0,
+      "explanation": "Trên fx-880BTG, `[HOME]` mở màn hình chính chứa toàn bộ các App (tương đương `[MENU]` trên 580VN X). `[CATALOG]` dùng chèn hàm/hằng số, `[TOOLS]` cấu hình trong App hiện tại, còn `[FORMAT]` dùng đổi định dạng hiển thị kết quả."
+    },
+    {
+      "id": "casio1-q4",
+      "question": "[M2] Để lưu giá trị đang hiển thị trên màn hình vào biến nhớ `A` trên fx-880BTG rồi dùng lại cho phép tính sau, trình tự thao tác đúng là:",
+      "options": [
+        "Bấm `[STO]` → `[A]`",
+        "Bấm `[VARIABLE]` → chọn `A` → chọn `Store` → `[EXE]`",
+        "Bấm `[CATALOG]` → chọn `A` → `[EXE]`",
+        "Bấm `[SETTINGS]` → `Memory` → `A`"
+      ],
+      "correctIndex": 1,
+      "explanation": "fx-880BTG bỏ phím `[STO]` vật lý và gộp quản lý biến `A..F, x, y, z` vào phím `[VARIABLE]`. Phương án A là thao tác của fx-580VN X; phương án C (`[CATALOG]`) không chứa thao tác gán biến nhớ; phương án D (`[SETTINGS]`) chỉ chỉnh cài đặt hệ thống."
+    },
+    {
+      "id": "casio1-q5",
+      "question": "[M2] Khi tính giá trị biểu thức $T = \\int_0^{\\pi/2} \\sin x\\,dx$ nhưng quên chuyển máy từ chế độ `D` (Degree) sang `R` (Radian), kết quả máy tính hiển thị xấp xỉ bao nhiêu (làm tròn đến 4 chữ số thập phân)?",
+      "options": ["$1{,}0000$", "$0{,}0215$", "$0{,}5000$", "$1{,}5708$"],
+      "correctIndex": 1,
+      "explanation": "Ở chế độ `D`, máy tính hiểu $\\sin(x^\\circ) = \\sin\\left(\\frac{\\pi x}{180}\\right)$, nên $\\int_0^{\\pi/2} \\sin(x^\\circ)\\,dx = \\frac{180}{\\pi}\\left[1 - \\cos\\left(\\frac{\\pi^2}{360}\\right)\\right] \\approx 0{,}0215$. Giá trị $1{,}0000$ là kết quả đúng khi để chế độ `R`; $0{,}5000$ và $1{,}5708$ ($\\pi/2$) là các giá trị gây nhiễu."
+    },
+    {
+      "id": "casio1-q6",
+      "question": "[M2] Điền đáp án số: Cho $a = \\frac{\\sqrt{5} + 1}{2}$ và $b = \\ln(3)$. Lưu $a$ vào biến `A`, $b$ vào biến `B` rồi tính giá trị của $P = A^3 - B^2$ (làm tròn kết quả đến hàng phần trăm).",
+      "options": ["$3{,}03$", "$4{,}24$", "$1{,}21$", "$2{,}85$"],
+      "correctIndex": 0,
+      "explanation": "Ta có $A = \\frac{\\sqrt{5}+1}{2} \\approx 1{,}618033989$, suy ra $A^3 \\approx 4{,}236067977$. Với $B = \\ln(3) \\approx 1{,}098612289$, ta có $B^2 \\approx 1{,}206948961$. Vậy $P = A^3 - B^2 \\approx 3{,}029119... \\approx 3{,}03$. Các phương án $4{,}24$ ($\\approx A^3$), $1{,}21$ ($\\approx B^2$) và $2{,}85$ là các kết quả sai do tính thiếu hạng tử hoặc làm tròn thô."
+    },
+    {
+      "id": "casio1-q7",
+      "question": "[M2] Đánh giá tính đúng/sai của 4 mệnh đề sau khi chuyển đổi thao tác từ Casio fx-580VN X sang fx-880BTG:\n(a) Phím `[MENU]` trên 580VN X được thay thế bằng `[HOME]` trên 880BTG.\n(b) Trên 880BTG, tổ hợp `[SHIFT] + [MENU]` vẫn dùng để vào cài đặt đơn vị góc.\n(c) Trên 880BTG, phím `[TOOLS]` dùng để cấu hình tùy chọn riêng của App đang mở.\n(d) Phím `[S⇔D]` trên 580VN X tương ứng với `[FORMAT]` (hoặc `[SHIFT] + [EXE]`) trên 880BTG.",
+      "options": [
+        "(a) Đúng, (b) Sai, (c) Đúng, (d) Đúng",
+        "(a) Đúng, (b) Đúng, (c) Đúng, (d) Sai",
+        "(a) Sai, (b) Sai, (c) Đúng, (d) Đúng",
+        "(a) Đúng, (b) Sai, (c) Sai, (d) Đúng"
+      ],
+      "correctIndex": 0,
+      "explanation": "(a) Đúng: `[HOME]` mở danh sách App trên 880BTG. (b) Sai: trên 880BTG có phím `[SETTINGS]` riêng để chỉnh `Calc Settings → Angle Unit`, không dùng `[SHIFT] + [MENU]`. (c) Đúng: `[TOOLS]` chứa cấu hình theo ngữ cảnh của từng App (ví dụ chỉnh `Table Range`). (d) Đúng: `[FORMAT]` hoặc `[SHIFT] + [EXE]` dùng đổi định dạng kết quả sang thập phân."
+    },
+    {
+      "id": "casio1-q8",
+      "question": "[M3] Một thí sinh làm bài thi HSA cần tính $\\int_0^1 \\frac{x}{x^2+1}\\,dx$ rồi dùng kết quả đó (gán vào `A`) để tính $Q = e^{2A} + \\sin(A)$ (với $A$ tính theo đơn vị Radian). Thao tác nào sau đây dễ dẫn đến sai số hoặc sai kết quả nhất?",
+      "options": [
+        "Tính tích phân, dùng `[VARIABLE]` lưu vào `A` trên 880BTG, kiểm tra thanh trạng thái hiển thị `R`, rồi nhập `e^(2A) + sin(A)`.",
+        "Tính tích phân ra $0{,}34657...$, tự làm tròn $A = 0{,}35$ rồi bấm $e^{2\\cdot 0{,}35} + \\sin(0{,}35)$ ở chế độ `D`.",
+        "Tính tích phân ra $\\frac{1}{2}\\ln 2$, nhập trực tiếp `e^(ln(2)) + sin(0.5ln(2))` ở chế độ `R`.",
+        "Gán tích phân vào `A` bằng `[STO] [A]` trên 580VN X, chuyển `SHIFT MENU 2 2` sang `R`, rồi tính `e^(2A) + sin(A)`."
+      ],
+      "correctIndex": 1,
+      "explanation": "Ở chế độ `R`, $A = \\frac{1}{2}\\ln 2 \\approx 0{,}3465736$, nên $Q = e^{\\ln 2} + \\sin(\\frac{1}{2}\\ln 2) = 2 + 0{,}33967... \\approx 2{,}3397$. Nếu tự làm tròn $A = 0{,}35$ và để chế độ `D` (sai cả làm tròn lẫn đơn vị góc), kết quả thành $e^{0{,}7} + \\sin(0{,}35^\\circ) \\approx 2{,}0199$, sai lệch nghiêm trọng. Ba phương án còn lại đều giữ đủ độ chính xác và đúng đơn vị `R`."
+    },
+    {
+      "id": "casio1-q9",
+      "question": "[M3] Điền đáp án số: Trong một bài toán Vật lí – Toán liên môn, một chất điểm dao động điều hòa với li độ $x(t) = 4\\cos\\left(2\\pi t - \\frac{\\pi}{3}\\right)$ (cm). Một bạn bấm `x(0,25)` trên máy tính ở chế độ `R` nhưng sau đó quên đổi lại `D` khi tính $\\cos(60^\\circ)$ và nhập $\\cos(60)$ vào biểu thức $S = x(0{,}25) + 10\\cos(60)$. Giá trị $S$ sai lệch mà máy hiển thị (làm tròn đến 2 chữ số thập phân) là:",
+      "options": ["$-6{,}06$", "$8{,}46$", "$-9{,}52$", "$3{,}46$"],
+      "correctIndex": 0,
+      "explanation": "Ở chế độ `R`: $x(0{,}25) = 4\\cos\\left(\\frac{\\pi}{2} - \\frac{\\pi}{3}\\right) = 4\\cos\\left(\\frac{\\pi}{6}\\right) = 2\\sqrt{3} \\approx 3{,}4641016$. Khi bấm tiếp $\\cos(60)$ vẫn ở chế độ `R`, máy tính $\\cos(60\\text{ rad}) \\approx -0{,}95241298$. Do đó $S \\approx 3{,}4641016 + 10\\cdot(-0{,}95241298) = -6{,}060028... \\approx -6{,}06$. Giá trị $8{,}46$ là kết quả đúng khi dùng $\\cos(60^\\circ) = 0{,}5$; $-9{,}52$ là $10\\cos(60\\text{ rad})$; $3{,}46$ là $x(0{,}25)$."
+    },
+    {
+      "id": "casio1-q10",
+      "question": "[M3] Đánh giá tính đúng/sai của 4 mệnh đề sau về việc tối ưu tốc độ và độ chính xác khi dùng Casio fx-880BTG trong phòng thi TSA/HSA:\n(a) Nên dùng `[VARIABLE]` lưu các nghiệm lẻ vào `A, B` thay vì chép tay ra nháp rồi gõ lại.\n(b) Nếu đang ở `Angle Unit: Radian`, kết quả của $\\sin(30)$ là $0{,}5$.\n(c) Phím `[SHIFT] + [EXE]` giúp xem ngay giá trị thập phân mà không cần vào menu `[FORMAT]`.\n(d) Khi chuyển từ App `Table` sang App `Calculate`, các giá trị đã lưu trong biến `A, B` vẫn được giữ nguyên.",
+      "options": [
+        "(a) Đúng, (b) Sai, (c) Đúng, (d) Đúng",
+        "(a) Đúng, (b) Đúng, (c) Đúng, (d) Đúng",
+        "(a) Đúng, (b) Sai, (c) Sai, (d) Đúng",
+        "(a) Sai, (b) Sai, (c) Đúng, (d) Sai"
+      ],
+      "correctIndex": 0,
+      "explanation": "(a) Đúng: lưu biến `A, B` giữ đủ 10–15 chữ số có nghĩa bên trong bộ nhớ. (b) Sai: ở chế độ Radian, $\\sin(30) = \\sin(30\\text{ rad}) \\approx -0{,}988$, không phải $0{,}5$. (c) Đúng: `[SHIFT] + [EXE]` là phím tắt xuất thập phân nhanh trên 880BTG. (d) Đúng: vùng nhớ biến `A..F` dùng chung giữa các App tính toán."
     }
   ]
 }

@@ -24,6 +24,26 @@
       "label": "Định luật phóng xạ & Độ phóng xạ",
       "latex": "N = N_0 2^{-t/T} = N_0 e^{-\\lambda t}, \\quad \\Delta N = N_0(1 - 2^{-t/T}), \\quad H = \\lambda N = \\frac{\\ln 2}{T}N",
       "note": "Tính $H$ theo $\\text{Bq}$ bắt buộc đổi chu kì bán rã $T$ sang **giây ($\\text{s}$)**. Đâm xuyên: $\\alpha < \\beta < \\gamma$."
+    },
+    {
+      "label": "Phân dạng & Ví dụ mẫu — Dạng 1: Độ hụt khối, Năng lượng liên kết & Năng lượng phản ứng hạt nhân",
+      "latex": "\\Delta m = Z m_p + (A - Z) m_n - m_X, \\quad E = (\\sum m_{\\text{trước}} - \\sum m_{\\text{sau}}) c^2",
+      "note": "**Phương pháp 3 bước:**\n- **Bước 1:** Xác định số proton $Z$ và số neutron $N = A - Z$ của từng hạt nhân.\n- **Bước 2:** Tính $\\Delta m$ (theo $\\text{amu}$) hoặc độ chênh khối lượng $\\sum m_{\\text{trước}} - \\sum m_{\\text{sau}}$.\n- **Bước 3:** Nhân với $931{,}5\\text{ MeV}/c^2$ để ra năng lượng $\\text{MeV}$; nếu tính $E_{lkr}$ thì chia tiếp cho số khối $A$.\n\n**Ví dụ mẫu:** Cho phản ứng nhiệt hạch ${}_1^2\\text{H} + {}_1^3\\text{H} \\to {}_2^4\\text{He} + {}_0^1\\text{n}$ với $m_{\\text{D}} = 2{,}0136\\text{ amu}$, $m_{\\text{T}} = 3{,}0160\\text{ amu}$, $m_{\\text{He}} = 4{,}0015\\text{ amu}$, $m_n = 1{,}0087\\text{ amu}$, $1\\text{ amu} = 931{,}5\\text{ MeV}/c^2$. Tính năng lượng tỏa ra của một phản ứng.\n\n**Lời giải chi tiết:** Tổng khối lượng trước: $2{,}0136 + 3{,}0160 = 5{,}0296\\text{ amu}$. Tổng khối lượng sau: $4{,}0015 + 1{,}0087 = 5{,}0102\\text{ amu}$. Độ hụt khối lượng: $\\Delta m = 5{,}0296 - 5{,}0102 = 0{,}0194\\text{ amu}$. Năng lượng tỏa ra: $E = 0{,}0194 \\cdot 931{,}5 \\approx 18{,}07\\text{ MeV}$."
+    },
+    {
+      "label": "Phân dạng & Ví dụ mẫu — Dạng 2: Định luật phóng xạ, Tỉ số hạt con/mẹ & Xác định tuổi mẫu vật",
+      "latex": "N = N_0 2^{-t/T}, \\quad \\Delta N = N_0(1 - 2^{-t/T}), \\quad \\frac{N_{\\text{con}}}{N_{\\text{mẹ}}} = 2^{t/T} - 1",
+      "note": "**Phương pháp 3 bước:**\n- **Bước 1:** Phân biệt rõ đề hỏi số hạt **còn lại** ($N$), số hạt **đã phân rã** ($\\Delta N$), hay **tỉ số** hạt con trên hạt mẹ ($2^{t/T} - 1$).\n- **Bước 2:** Dùng tỉ lệ đồng nhất theo số hạt $N$ hoặc khối lượng $m$ (chú ý nếu đổi sang khối lượng con thì $m_{\\text{con}} = \\frac{A_{\\text{con}}}{A_{\\text{mẹ}}}\\Delta m_{\\text{mẹ}}$).\n- **Bước 3:** Giải phương trình mũ $2^{t/T}$ bằng logarit cơ số 2: $t = T \\log_2(\\dots)$ để tìm tuổi $t$.\n\n**Ví dụ mẫu:** Một mẫu đá chứa đồng vị phóng xạ ${}_{92}^{238}\\text{U}$ ($T = 4{,}5\\cdot 10^9\\text{ năm}$) phân rã thành ${}_{82}^{206}\\text{Pb}$ bền. Hiện nay tỉ số số hạt nhân $\\frac{N_{\\text{Pb}}}{N_{\\text{U}}} = 0{,}35$. Giả sử ban đầu mẫu đá không chứa chì, tính tuổi của mẫu đá.\n\n**Lời giải chi tiết:** Ta có $\\frac{N_{\\text{con}}}{N_{\\text{mẹ}}} = 2^{t/T} - 1 = 0{,}35 \\Rightarrow 2^{t/T} = 1{,}35$. Lấy logarit cơ số 2: $\\frac{t}{T} = \\log_2(1{,}35) \\approx 0{,}433$. Suy ra tuổi mẫu đá là $t = 0{,}433 \\cdot 4{,}5\\cdot 10^9 \\approx 1{,}95\\cdot 10^9\\text{ năm}$."
+    },
+    {
+      "label": "Phân dạng & Ví dụ mẫu — Dạng 3: Độ phóng xạ H(t) & Ứng dụng y học hạt nhân",
+      "latex": "H = \\lambda N = \\frac{\\ln 2}{T} N = H_0 2^{-t/T} \\quad (1\\text{ Bq} = 1\\text{ phân rã/s})",
+      "note": "**Phương pháp 3 bước:**\n- **Bước 1:** Đổi chu kì bán rã $T$ sang **giây ($\\text{s}$)** nếu cần tính độ phóng xạ $H$ theo đơn vị Becquerel ($\\text{Bq}$).\n- **Bước 2:** Tính số hạt nhân $N = \\frac{m}{M} N_A$ với $N_A = 6{,}02\\cdot 10^{23}\\text{ mol}^{-1}$.\n- **Bước 3:** Dùng $H = \\frac{\\ln 2}{T}N$ hoặc $H = H_0 2^{-t/T}$ để tìm độ phóng xạ tại thời điểm $t$.\n\n**Ví dụ mẫu:** Một liều thuốc phóng xạ ${}^{99\\text{m}}\\text{Tc}$ ($T = 6\\text{ giờ}$) dùng trong chẩn đoán hình ảnh có độ phóng xạ ban đầu $H_0 = 800\\text{ MBq}$. Tính độ phóng xạ còn lại sau $18\\text{ giờ}$.\n\n**Lời giải chi tiết:** Số chu kì bán rã đã trôi qua: $\\frac{t}{T} = \\frac{18}{6} = 3$. Độ phóng xạ còn lại: $H = H_0 2^{-3} = \\frac{800}{8} = 100\\text{ MBq}$."
+    },
+    {
+      "label": "Phân dạng & Ví dụ mẫu — Dạng 4: Hiệu suất nhà máy điện hạt nhân & Công suất phân hạch",
+      "latex": "\\mathcal{P}_{\\text{điện}} = H \\mathcal{P}_{\\text{nhiệt}} = H \\frac{N_{\\text{ph}} E_{\\text{ph}}}{t}, \\quad m = \\frac{N_{\\text{ph}}}{N_A} M",
+      "note": "**Phương pháp 3 bước:**\n- **Bước 1:** Chia hiệu suất $H$ để tính công suất nhiệt toàn phần $\\mathcal{P}_{\\text{nhiệt}} = \\frac{\\mathcal{P}_{\\text{điện}}}{H}$ và tổng năng lượng nhiệt $Q = \\mathcal{P}_{\\text{nhiệt}} t$.\n- **Bước 2:** Đổi năng lượng một phân hạch $E_{\\text{ph}}$ từ $\\text{MeV}$ sang $\\text{J}$ ($1\\text{ MeV} = 1{,}6\\cdot 10^{-13}\\text{ J}$), rồi tính số phản ứng $N_{\\text{ph}} = \\frac{Q}{E_{\\text{ph}}}$.\n- **Bước 3:** Quy đổi số hạt nhân thành khối lượng nhiên liệu $m = \\frac{N_{\\text{ph}}}{N_A} M$.\n\n**Ví dụ mẫu:** Một lò phản ứng hạt nhân có công suất nhiệt $400\\text{ MW}$ sử dụng nhiên liệu ${}^{235}\\text{U}$ ($E_{\\text{ph}} = 200\\text{ MeV/phân hạch}$). Tính số hạt ${}^{235}\\text{U}$ bị phân hạch trong $1\\text{ giây}$.\n\n**Lời giải chi tiết:** Đổi $E_{\\text{ph}} = 200 \\cdot 1{,}6\\cdot 10^{-13} = 3{,}2\\cdot 10^{-11}\\text{ J}$. Số phân hạch mỗi giây: $N_{\\text{ph}} = \\frac{400\\cdot 10^6}{3{,}2\\cdot 10^{-11}} = 1{,}25\\cdot 10^{19}\\text{ hạt/s}$."
     }
   ],
   "hsaStream": {
@@ -49,21 +69,21 @@
       "question": "[M1] Số proton và số neutron trong hạt nhân Uranium ${}_{92}^{235}\\text{U}$ lần lượt là:",
       "options": ["92 và 235", "92 và 143", "143 và 92", "235 và 92"],
       "correctIndex": 1,
-      "explanation": "$Z = 92$ proton, $N = 235 - 92 = 143$ neutron."
+      "explanation": "$Z = 92$ proton, $N = A - Z = 235 - 92 = 143$ neutron. Các phương án khác nhầm $235$ (số nucleon) thành số neutron hoặc đảo ngược thứ tự proton – neutron."
     },
     {
       "id": "vl12-c15-q2",
       "question": "[M1] Đồng vị Iodine-131 có chu kì bán rã $T = 8\\text{ ngày}$. Sau $24\\text{ ngày}$, phần trăm số hạt nhân đã bị phân rã là:",
       "options": ["$12{,}5\\%$", "$37{,}5\\%$", "$75{,}0\\%$", "$87{,}5\\%$"],
       "correctIndex": 3,
-      "explanation": "$t = 3T \\Rightarrow$ còn lại $2^{-3} = 12{,}5\\% \\Rightarrow$ đã phân rã $87{,}5\\%$."
+      "explanation": "$t = 24 = 3T \\Rightarrow$ còn lại $2^{-3} = 12{,}5\\% \\Rightarrow$ đã phân rã $100\\% - 12{,}5\\% = 87{,}5\\%$. Phương án $12{,}5\\%$ là lượng còn lại; $75{,}0\\%$ nhầm $t = 2T$; $37{,}5\\%$ nhầm phép chia tỉ lệ tuyến tính."
     },
     {
       "id": "vl12-c15-q3",
       "question": "[M2] Cho $m_p = 1{,}0073\\text{ amu}$, $m_n = 1{,}0087\\text{ amu}$, $m_{\\text{He}} = 4{,}0015\\text{ amu}$ ($1\\text{ amu} = 931{,}5\\text{ MeV}/c^2$). Năng lượng liên kết riêng của ${}_2^4\\text{He}$ xấp xỉ:",
       "options": ["$28{,}41\\text{ MeV/nucleon}$", "$14{,}21\\text{ MeV/nucleon}$", "$7{,}10\\text{ MeV/nucleon}$", "$3{,}55\\text{ MeV/nucleon}$"],
       "correctIndex": 2,
-      "explanation": "$\\Delta m = 2(1{,}0073 + 1{,}0087) - 4{,}0015 = 0{,}0305\\text{ amu} \\Rightarrow E_{lkr} = \\frac{0{,}0305\\cdot 931{,}5}{4} \\approx 7{,}10\\text{ MeV/nucleon}$."
+      "explanation": "$\\Delta m = 2(1{,}0073 + 1{,}0087) - 4{,}0015 = 0{,}0305\\text{ amu} \\Rightarrow E_{lkr} = \\frac{0{,}0305\\cdot 931{,}5}{4} \\approx 7{,}10\\text{ MeV/nucleon}$. Phương án $28{,}41$ là năng lượng liên kết $E_{lk}$ (quên chia $A = 4$); $14{,}21$ chia nhầm cho $Z = 2$."
     },
     {
       "id": "vl12-c15-q4",
@@ -75,14 +95,59 @@
         "Hạt nhân ${}_{88}^{226}\\text{Ra}$ phóng xạ $\\alpha$ biến đổi thành hạt nhân con ${}_{86}^{222}\\text{Rn}$."
       ],
       "correctIndex": 0,
-      "explanation": "Phóng xạ là quá trình tự phát từ bên trong hạt nhân, hoàn toàn không phụ thuộc nhiệt độ hay áp suất bên ngoài."
+      "explanation": "Phóng xạ là quá trình tự phát từ bên trong hạt nhân, hoàn toàn không phụ thuộc nhiệt độ hay áp suất bên ngoài (nên A sai). Các phát biểu B, C, D đều đúng theo định luật bảo toàn điện tích, số khối và quy tắc an toàn phóng xạ."
     },
     {
       "id": "vl12-c15-q5",
       "question": "[M3] Nhà máy điện hạt nhân công suất phát điện $800\\text{ MW}$, hiệu suất $25\\%$, dùng ${}^{235}\\text{U}$ ($200\\text{ MeV/phân hạch}$, $M = 235\\text{ g/mol}$, $N_A = 6{,}02\\cdot 10^{23}$). Khối lượng ${}^{235}\\text{U}$ tiêu thụ trong $1\\text{ ngày}$ ($86\\,400\\text{ s}$) xấp xỉ:",
       "options": ["$0{,}84\\text{ kg}$", "$1{,}69\\text{ kg}$", "$3{,}37\\text{ kg}$", "$6{,}74\\text{ kg}$"],
       "correctIndex": 2,
-      "explanation": "$\\mathcal{P}_{\\text{nhiệt}} = 3{,}2\\cdot 10^9\\text{ W} \\Rightarrow N = \\frac{3{,}2\\cdot 10^9\\cdot 86400}{200\\cdot 1{,}6\\cdot 10^{-13}} = 8{,}64\\cdot 10^{24} \\Rightarrow m \\approx 3{,}37\\text{ kg}$."
+      "explanation": "$\\mathcal{P}_{\\text{nhiệt}} = \\frac{800}{0{,}25} = 3{,}2\\cdot 10^9\\text{ W} \\Rightarrow N = \\frac{3{,}2\\cdot 10^9\\cdot 86400}{200\\cdot 1{,}6\\cdot 10^{-13}} = 8{,}64\\cdot 10^{24} \\Rightarrow m = \\frac{8{,}64\\cdot 10^{24}}{6{,}02\\cdot 10^{23}}\\cdot 0{,}235 \\approx 3{,}37\\text{ kg}$. Phương án $0{,}84\\text{ kg}$ quên chia hiệu suất $0{,}25$; $1{,}69\\text{ kg}$ và $6{,}74\\text{ kg}$ sai hệ số $2$."
+    },
+    {
+      "id": "vl12-c15-q6",
+      "question": "[M1 – Điền đáp án số] Trong phản ứng hạt nhân ${}_{13}^{27}\\text{Al} + {}_2^4\\text{He} \\to {}_{15}^{30}\\text{P} + X$, hạt nhân $X$ có số khối $A$ bằng bao nhiêu? (Nhập kết quả là số nguyên).",
+      "options": ["0", "1", "2", "4"],
+      "correctIndex": 1,
+      "explanation": "Áp dụng định luật bảo toàn số khối: $27 + 4 = 30 + A \\Rightarrow A = 1$ (đây là hạt neutron ${}_0^1\\text{n}$). Phương án 0 là số proton $Z$; 2 và 4 sai phép cộng."
+    },
+    {
+      "id": "vl12-c15-q7",
+      "question": "[M2] Một mẫu chất phóng xạ ban đầu có độ phóng xạ $H_0 = 6400\\text{ Bq}$. Sau $12\\text{ ngày}$, độ phóng xạ giảm xuống còn $800\\text{ Bq}$. Chu kì bán rã $T$ của chất phóng xạ này là:",
+      "options": ["$2\\text{ ngày}$", "$3\\text{ ngày}$", "$4\\text{ ngày}$", "$6\\text{ ngày}$"],
+      "correctIndex": 2,
+      "explanation": "Ta có $\\frac{H_0}{H} = \\frac{6400}{800} = 8 = 2^3 \\Rightarrow \\frac{t}{T} = 3 \\Rightarrow T = \\frac{12}{3} = 4\\text{ ngày}$. Phương án $3\\text{ ngày}$ nhầm với số chu kì; $2\\text{ ngày}$ và $6\\text{ ngày}$ sai lũy thừa của 2."
+    },
+    {
+      "id": "vl12-c15-q8",
+      "question": "[M2 – Đúng/Sai 4 mệnh đề] Xét một mẫu chất phóng xạ ${}_{84}^{210}\\text{Po}$ nguyên chất ban đầu có khối lượng $m_0 = 21\\text{ mg}$, chu kì bán rã $T = 138\\text{ ngày}$, phân rã $\\alpha$ tạo thành hạt nhân chì ${}_{82}^{206}\\text{Pb}$ bền ($N_A = 6{,}02\\cdot 10^{23}\\text{ mol}^{-1}$). Xét các mệnh đề sau:\n(a) Phương trình phân rã là ${}_{84}^{210}\\text{Po} \\to {}_2^4\\text{He} + {}_{82}^{206}\\text{Pb}$.\n(b) Số hạt nhân ${}^{210}\\text{Po}$ ban đầu là $6{,}02\\cdot 10^{19}$ hạt.\n(c) Sau $276\\text{ ngày}$, khối lượng ${}^{210}\\text{Po}$ còn lại là $5{,}25\\text{ mg}$.\n(d) Sau $276\\text{ ngày}$, tỉ số giữa số hạt nhân chì tạo thành và số hạt nhân Po còn lại bằng $4$.",
+      "options": [
+        "a) Đúng, b) Đúng, c) Đúng, d) Sai",
+        "a) Đúng, b) Sai, c) Đúng, d) Đúng",
+        "a) Sai, b) Đúng, c) Đúng, d) Sai",
+        "a) Đúng, b) Đúng, c) Sai, d) Sai"
+      ],
+      "correctIndex": 0,
+      "explanation": "(a) Đúng: bảo toàn điện tích $84 = 2 + 82$ và số khối $210 = 4 + 206$. (b) Đúng: $N_0 = \\frac{21\\cdot 10^{-3}}{210}\\cdot 6{,}02\\cdot 10^{23} = 6{,}02\\cdot 10^{19}$ hạt. (c) Đúng: $t = 276 = 2T \\Rightarrow m = 21\\cdot 2^{-2} = 5{,}25\\text{ mg}$. (d) Sai: $\\frac{N_{\\text{Pb}}}{N_{\\text{Po}}} = 2^{t/T} - 1 = 2^2 - 1 = 3$, không phải $4$."
+    },
+    {
+      "id": "vl12-c15-q9",
+      "question": "[M3 – Điền đáp án số] Trong một mẫu cổ vật bằng gỗ, người ta đo được độ phóng xạ của đồng vị ${}^{14}\\text{C}$ ($T = 5730\\text{ năm}$) giảm đi $4$ lần so với một mẫu gỗ tươi cùng loại, cùng khối lượng. Tuổi của cổ vật này bằng bao nhiêu năm? (Nhập kết quả là số nguyên).",
+      "options": ["2865", "5730", "11460", "22920"],
+      "correctIndex": 2,
+      "explanation": "Ta có $H = H_0 2^{-t/T} = \\frac{H_0}{4} = H_0 2^{-2} \\Rightarrow t = 2T = 2\\cdot 5730 = 11\\,460\\text{ năm}$. Phương án 22920 nhầm $t = 4T$; 5730 nhầm $t = T$; 2865 nhầm $t = 0{,}5T$."
+    },
+    {
+      "id": "vl12-c15-q10",
+      "question": "[M3 – Đúng/Sai 4 mệnh đề] Một bệnh viện sử dụng đồng vị phóng xạ ${}_{53}^{131}\\text{I}$ ($T = 8{,}0\\text{ ngày}$) trong điều trị tuyến giáp. Tại $t = 0$, bác sĩ chuẩn bị liều thuốc có độ phóng xạ $H_0 = 3{,}2\\cdot 10^8\\text{ Bq}$. Cảm biến theo dõi độ phóng xạ thu được đồ thị tuyến tính $\\ln H(t)$ theo thời gian $t$. Xét các mệnh đề sau:\n(a) Đồ thị $\\ln H$ theo thời gian $t$ là một đường thẳng có hệ số góc âm bằng $-\\lambda = -\\frac{\\ln 2}{T}$.\n(b) Độ phóng xạ của liều thuốc giảm còn $4{,}0\\cdot 10^7\\text{ Bq}$ sau $24{,}0\\text{ ngày}$.\n(c) Hằng số phóng xạ $\\lambda$ của ${}^{131}\\text{I}$ xấp xỉ $1{,}00\\cdot 10^{-6}\\text{ s}^{-1}$.\n(d) Nếu tăng nhiệt độ bảo quản liều thuốc lên thêm $20^\\circ\\text{C}$, chu kì bán rã $T$ của ${}^{131}\\text{I}$ sẽ giảm đi đáng kể.",
+      "options": [
+        "a) Đúng, b) Đúng, c) Đúng, d) Sai",
+        "a) Đúng, b) Sai, c) Đúng, d) Đúng",
+        "a) Sai, b) Đúng, c) Đúng, d) Sai",
+        "a) Đúng, b) Đúng, c) Sai, d) Đúng"
+      ],
+      "correctIndex": 0,
+      "explanation": "(a) Đúng: từ $H = H_0 e^{-\\lambda t} \\Rightarrow \\ln H = \\ln H_0 - \\lambda t$. (b) Đúng: sau $24 = 3T$, $H = \\frac{3{,}2\\cdot 10^8}{2^3} = 4{,}0\\cdot 10^7\\text{ Bq}$. (c) Đúng: $\\lambda = \\frac{\\ln 2}{8\\cdot 86\\,400} \\approx 1{,}00\\cdot 10^{-6}\\text{ s}^{-1}$. (d) Sai: quá trình phóng xạ tự phát không phụ thuộc vào nhiệt độ môi trường."
     }
   ]
 }

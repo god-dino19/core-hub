@@ -1,0 +1,92 @@
+{
+  "id": "dia-li-10-ky-nang-bieu-do-va-10-cong-thuc-phan-2",
+  "subject": "dia_li",
+  "grade": "10",
+  "title": "Kỹ năng Nhận diện 5 Loại Biểu đồ & 10 Công thức Tính nhanh Địa lí (Phần 2: 10 Công thức Tính nhanh & Số liệu 2024–2025)",
+  "scope": "HSA_ONLY",
+  "examScope": "HSA_ONLY",
+  "estimatedMinutes": 15,
+  "visualModelId": "geo-chart-advisor",
+  "tags": [
+    "Địa lí",
+    "Công thức Địa lí",
+    "Tính toán số liệu",
+    "Trả lời ngắn"
+  ],
+  "essence3Min": "### 10 Công thức tính nhanh bắt buộc thuộc (Số liệu 2024–2025)\n\nCác ví dụ dưới đây khai thác trực tiếp số liệu thống kê thực tế giai đoạn 2024–2025 của Cục Thống kê Việt Nam (NSO) và Tập đoàn Điện lực Việt Nam (EVN), đồng thời rèn thao tác đổi đơn vị và làm tròn chuẩn 4 ký tự (Phần III Tốt nghiệp THPT tô tối đa 4 ký tự, dấu phẩy và dấu trừ tính 1 ký tự; giữ đầy đủ chữ số trung gian, chỉ làm tròn một lần ở kết quả cuối).\n\n1. **Mật độ dân số (người/km²):**\n$$\\text{Mật độ dân số} = \\frac{\\text{Số dân (người)}}{\\text{Diện tích tự nhiên (km}^2\\text{)}}$$\nKhi dân số cho theo triệu người và diện tích theo km², nhân tử số với 1.000.000; mật độ dân số thường làm tròn đến hàng đơn vị (số nguyên dương).\n*Ví dụ:* Năm 2025, dân số trung bình Việt Nam đạt 102,3 triệu người, diện tích tự nhiên đạt 331.344,8 km² (theo Niên giám thống kê 2023). Tính mật độ dân số năm 2025 (làm tròn hàng đơn vị). **Lời giải:** Đổi 102,3 triệu = 102.300.000 người → $\\text{MĐDS} = 102.300.000 / 331.344,8 = 308,74 \\approx \\mathbf{309}$ người/km² (Điều tra biến động dân số thời điểm 01/4/2025 dùng mốc 102,1 triệu người cho kết quả 308 người/km²).\n\n2. **Tỉ suất gia tăng dân số tự nhiên ($T_g$, đơn vị % hoặc ‰):**\n$$T_g\\text{ (‰)} = T_s\\text{ (‰)} - T_t\\text{ (‰)} \\qquad \\Longrightarrow \\qquad T_g\\text{ (\\%)} = \\frac{T_s\\text{ (‰)} - T_t\\text{ (‰)}}{10}$$\nTỉ suất sinh thô ($T_s$) và tỉ suất tử thô ($T_t$) luôn tính bằng phần nghìn (‰), nên khi lệnh hỏi yêu cầu đơn vị phần trăm (%) bắt buộc phải chia cho 10 (tương tự với gia tăng cơ học).\n*Ví dụ:* Theo Điều tra biến động dân số năm 2025 của Cục Thống kê, Việt Nam có $T_s = 13,7\\text{‰}$ và $T_t = 6,1\\text{‰}$. Tính $T_g$ (%) năm 2025 (làm tròn 1 chữ số thập phân). **Lời giải:** $T_g = (13,7 - 6,1) / 10 = 0,76\\% \\approx \\mathbf{0,8}\\%$ (tô 3 ký tự `0,8`).\n\n3. **Năng suất cây trồng (tạ/ha):**\n$$\\text{Năng suất (tạ/ha)} = \\frac{\\text{Sản lượng (tấn)} \\times 10}{\\text{Diện tích gieo trồng (ha)}}$$\nDo 1 tấn = 10 tạ, nếu tử là triệu tấn và mẫu là triệu ha (hoặc cùng bậc nghìn), chỉ cần nhân tử với 10 rồi chia mẫu.\n*Ví dụ:* Năm 2025, sản lượng lúa sơ bộ Việt Nam đạt 43,4 triệu tấn trên diện tích gieo trồng 7,12 triệu ha. Tính năng suất lúa (tạ/ha, làm tròn 1 chữ số thập phân). **Lời giải:** $\\text{Năng suất} = (43,4 \\times 10) / 7,12 = 60,955 \\approx \\mathbf{61,0}$ tạ/ha (Cục Thống kê tính trên số gốc chưa làm tròn cho kết quả 60,9 tạ/ha).\n\n4. **Bình quân lương thực theo đầu người (kg/người):**\n$$\\text{Bình quân lương thực (kg/người)} = \\frac{\\text{Sản lượng lương thực (tấn)} \\times 1.000}{\\text{Số dân (người)}}$$\nVì 1 tấn = 1.000 kg, nếu tử cho theo triệu tấn và mẫu cho theo triệu người, triệt tiêu bậc triệu rồi nhân tử với 1.000.\n*Ví dụ:* Năm 2025, sản lượng lúa Việt Nam đạt 43,4 triệu tấn và dân số trung bình là 102,3 triệu người. Tính bình quân lúa đầu người (kg/người, làm tròn hàng đơn vị). **Lời giải:** $(43,4 \\times 1.000) / 102,3 = 424,24 \\approx \\mathbf{424}$ kg/người.\n\n5. **Sản lượng điện bình quân đầu người (kWh/người):**\n$$\\text{Sản lượng điện/người (kWh/người)} = \\frac{\\text{Sản lượng điện (kWh)}}{\\text{Số dân (người)}}$$\nVì 1 tỉ kWh = $10^9$ kWh và 1 triệu người = $10^6$ người, khi tử theo tỉ kWh và mẫu theo triệu người, ta lấy $(\\text{Tỉ kWh} \\times 1.000) / \\text{Triệu người}$.\n*Ví dụ:* Năm 2025, sản lượng điện sản xuất và nhập khẩu toàn hệ thống theo EVN ước đạt 322,8 tỉ kWh, dân số trung bình đạt 102,3 triệu người. Tính bình quân điện đầu người (kWh/người, làm tròn hàng đơn vị). **Lời giải:** $(322,8 \\times 1.000) / 102,3 = 3.155,43 \\approx \\mathbf{3155}$ kWh/người (tô đủ 4 ký tự `3155`).\n\n6. **Cán cân xuất nhập khẩu (tỉ USD hoặc triệu USD):**\n$$\\text{Cán cân XNK} = \\text{Trị giá Xuất khẩu (XK)} - \\text{Trị giá Nhập khẩu (NK)}$$\nKết quả dương biểu thị xuất siêu (thặng dư), kết quả âm biểu thị nhập siêu (thâm hụt — phải tô dấu `-` vào ô đầu tiên nếu đề yêu cầu giá trị cán cân).\n*Ví dụ:* Năm 2025, xuất khẩu hàng hóa sơ bộ của Việt Nam đạt 475,0 tỉ USD, nhập khẩu đạt 454,9 tỉ USD. Tính cán cân XNK năm 2025. **Lời giải:** $475,0 - 454,9 = \\mathbf{20,1}$ tỉ USD (xuất siêu; tô 4 ký tự `20,1`).\n\n7. **Tổng kim ngạch xuất nhập khẩu (tỉ USD hoặc triệu USD):**\n$$\\text{Tổng kim ngạch XNK} = \\text{Trị giá Xuất khẩu (XK)} + \\text{Trị giá Nhập khẩu (NK)}$$\nKhi đề bài cho biết trước Tổng kim ngạch ($S$) và Cán cân ($D$), có thể suy ngược tức thì: $\\text{XK} = (S + D) / 2$ và $\\text{NK} = (S - D) / 2$.\n*Ví dụ:* Từ số liệu xuất khẩu 475,0 tỉ USD và nhập khẩu 454,9 tỉ USD năm 2025, tổng kim ngạch XNK hàng hóa của Việt Nam là $475,0 + 454,9 = \\mathbf{929,9}$ tỉ USD (làm tròn hàng đơn vị nếu cần tô tối đa 4 ký tự là `930`).\n\n8. **Tỉ trọng cơ cấu (%):**\n$$\\text{Tỉ trọng thành phần } A\\text{ (\\%)} = \\frac{\\text{Giá trị thành phần } A}{\\text{Tổng giá trị toàn bộ}} \\times 100$$\nTổng tỉ trọng mọi thành phần luôn bằng 100%; khi so sánh mức biến động tỉ trọng giữa hai mốc năm, dùng phép trừ và gọi đơn vị là **điểm phần trăm (%)**.\n*Ví dụ:* Với kim ngạch xuất khẩu 475,0 tỉ USD trong tổng XNK 929,9 tỉ USD năm 2025, tính tỉ trọng xuất khẩu (làm tròn 1 chữ số thập phân). **Lời giải:** $(475,0 / 929,9) \\times 100 = 51,08\\% \\approx \\mathbf{51,1}\\%$.\n\n9. **Tốc độ tăng trưởng (%):**\n$$\\text{Chỉ số tăng trưởng năm } t\\text{ (\\%)} = \\frac{\\text{Giá trị năm } t}{\\text{Giá trị năm gốc}} \\times 100 \\qquad \\text{và} \\qquad \\text{Mức tăng thêm (\\%)} = \\text{Chỉ số} - 100\\%$$\nCần đọc kỹ câu hỏi yêu cầu tính \"chỉ số tốc độ tăng trưởng (năm gốc = 100%)\" hay \"tăng thêm bao nhiêu phần trăm\".\n*Ví dụ:* Tổng kim ngạch XNK hàng hóa Việt Nam tăng từ 786,9 tỉ USD (2024) lên 929,9 tỉ USD (2025). Tính chỉ số tăng trưởng và mức tăng năm 2025 so với 2024 (làm tròn 1 chữ số thập phân). **Lời giải:** Chỉ số tăng trưởng = $(929,9 / 786,9) \\times 100 = 118,17\\% \\approx \\mathbf{118,2}\\%$; mức tăng thêm là $118,17\\% - 100\\% = 18,17\\% \\approx \\mathbf{18,2}\\%$ (Cục Thống kê tính trên số gốc chưa làm tròn công bố mức tăng 18,1%).\n\n10. **Nhiệt độ trung bình năm và Biên độ nhiệt năm (°C):**\n$$\\bar{t}_{\\text{năm}} = \\frac{\\sum_{i=1}^{12} t_i}{12} \\qquad \\text{và} \\qquad \\Delta t_{\\text{năm}} = t_{\\text{tháng cao nhất}} - t_{\\text{tháng thấp nhất}}$$\nTránh thói quen máy móc lấy tháng 7 trừ tháng 1 vì nhiều trạm khí tượng có tháng cực đại là tháng 4–6 hoặc cực tiểu là tháng 2, tháng 12; luôn dò đủ cả 12 tháng.\n*Ví dụ:* Nhiệt độ trung bình 12 tháng năm 2024 tại trạm Hà Nội (Láng) lần lượt từ tháng 1 đến tháng 12 là (°C): 18,6; 15,3; 23,1; 24,8; 26,8; 31,4; 30,6; 29,9; 29,0; 26,2; 26,0; 17,8. Tính nhiệt độ trung bình năm và biên độ nhiệt năm (làm tròn 1 chữ số thập phân). **Lời giải:** Tổng 12 tháng = 299,5°C → $\\bar{t}_{\\text{năm}} = 299,5 / 12 = 24,958^\\circ\\text{C} \\approx \\mathbf{25,0}^\\circ\\text{C}$; với $t_{\\max} = 31,4^\\circ\\text{C}$ (tháng 6) và $t_{\\min} = 15,3^\\circ\\text{C}$ (tháng 2), biên độ nhiệt năm là $31,4 - 15,3 = \\mathbf{16,1}^\\circ\\text{C}$.",
+  "coreFormulas": [
+    {
+      "label": "Mật độ dân số & Tỉ suất gia tăng tự nhiên",
+      "latex": "\\text{MĐDS} = \\frac{\\text{Số dân (người)}}{\\text{Diện tích (km}^2\\text{)}} \\qquad T_g(\\%) = \\frac{T_s(\\text{‰}) - T_t(\\text{‰})}{10}",
+      "note": "Chú ý đổi ‰ sang % bằng cách chia cho 10."
+    },
+    {
+      "label": "Năng suất, BQLT & Bình quân điện",
+      "latex": "\\text{Năng suất (tạ/ha)} = \\frac{\\text{Tấn} \\times 10}{\\text{ha}} \\qquad \\text{Điện/người (kWh)} = \\frac{\\text{Tỉ kWh} \\times 1000}{\\text{Triệu người}}",
+      "note": "Triệt tiêu bậc triệu nếu cả tử và mẫu đều tính theo triệu."
+    },
+    {
+      "label": "Cán cân XNK, Tỉ trọng & Tốc độ tăng trưởng",
+      "latex": "\\text{Cán cân} = \\text{XK} - \\text{NK} \\qquad \\text{Chỉ số (\\%)} = \\frac{X_t}{X_0} \\times 100",
+      "note": "Mức tăng thêm (%) = Chỉ số tăng trưởng (%) − 100%."
+    }
+  ],
+  "hsaStream": {
+    "focus": "Thành thạo đổi đơn vị chuẩn (triệu tấn → tạ/kg, ‰ → %, tỉ kWh → kWh) và phân biệt chỉ số tăng trưởng với mức tăng thêm.",
+    "tips": [
+      "Luôn giữ đầy đủ chữ số thập phân ở bước trung gian, chỉ làm tròn một lần ở đáp số cuối cùng.",
+      "Tính biên độ nhiệt năm phải dò đủ 12 tháng, không lấy máy móc tháng 7 trừ tháng 1."
+    ],
+    "miniExample": "Năm 2025, sản lượng lúa Việt Nam đạt 43,4 triệu tấn, diện tích 7,12 triệu ha → Năng suất = (43,4 × 10) / 7,12 = 61,0 tạ/ha."
+  },
+  "practice": [
+    {
+      "id": "dia-t2-p2-q1",
+      "question": "Năm 2025, dân số trung bình Việt Nam đạt 102,3 triệu người, diện tích tự nhiên đạt 331.344,8 km². Mật độ dân số nước ta năm 2025 (làm tròn đến hàng đơn vị) là bao nhiêu?",
+      "options": [
+        "298 người/km²",
+        "309 người/km²",
+        "319 người/km²",
+        "325 người/km²"
+      ],
+      "correctIndex": 1,
+      "explanation": "MĐDS = (102,3 × 1.000.000) / 331.344,8 = 308,74 ≈ 309 người/km²."
+    },
+    {
+      "id": "dia-t2-p2-q2",
+      "question": "Năm 2025, sản lượng điện sản xuất và nhập khẩu toàn hệ thống đạt 322,8 tỉ kWh, dân số trung bình đạt 102,3 triệu người. Sản lượng điện bình quân đầu người năm 2025 (làm tròn hàng đơn vị) là:",
+      "options": [
+        "3.055 kWh/người",
+        "3.155 kWh/người",
+        "3.255 kWh/người",
+        "315 kWh/người"
+      ],
+      "correctIndex": 1,
+      "explanation": "Điện bình quân = (322,8 × 1.000) / 102,3 = 3.155,43 ≈ 3.155 kWh/người."
+    },
+    {
+      "id": "dia-t2-p2-q3",
+      "question": "Năm 2025, xuất khẩu hàng hóa của Việt Nam đạt 475,0 tỉ USD, nhập khẩu đạt 454,9 tỉ USD. Cán cân xuất nhập khẩu và tỉ trọng xuất khẩu trong tổng kim ngạch XNK lần lượt là:",
+      "options": [
+        "Xuất siêu 20,1 tỉ USD; tỉ trọng XK 51,1%",
+        "Nhập siêu 20,1 tỉ USD; tỉ trọng XK 48,9%",
+        "Xuất siêu 20,1 tỉ USD; tỉ trọng XK 48,9%",
+        "Xuất siêu 19,1 tỉ USD; tỉ trọng XK 52,1%"
+      ],
+      "correctIndex": 0,
+      "explanation": "Cán cân = 475,0 − 454,9 = +20,1 tỉ USD (xuất siêu). Tổng XNK = 929,9 tỉ USD → Tỉ trọng XK = (475,0 / 929,9) × 100 = 51,08% ≈ 51,1%."
+    },
+    {
+      "id": "dia-t2-p2-q4",
+      "question": "Theo số liệu năm 2025, Việt Nam có tỉ suất sinh thô là 13,7‰ và tỉ suất tử thô là 6,1‰. Tỉ suất gia tăng dân số tự nhiên (đơn vị %) năm 2025 (làm tròn 1 chữ số thập phân) là:",
+      "options": [
+        "7,6%",
+        "0,8%",
+        "0,7%",
+        "1,9%"
+      ],
+      "correctIndex": 1,
+      "explanation": "T_g(‰) = 13,7 − 6,1 = 7,6‰. Đổi sang % bằng cách chia cho 10: 7,6 / 10 = 0,76% ≈ 0,8%."
+    }
+  ]
+}

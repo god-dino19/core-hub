@@ -14,6 +14,21 @@
       "label": "Kiểm tra nguyên hàm & Tìm ẩn nguyên a, b",
       "latex": "\\left.\\frac{d}{dx}[F(x)]\\right|_{x=2{,}3} - f(2{,}3) \\approx 0 \\qquad | \\qquad a = A - b\\ln 2 \\text{ (quét TABLE } X \\in \\mathbb{Z}\\text{)}",
       "note": "Tránh chọn $x = 0, 1, 2$ khi thử đạo hàm vì dễ trùng ngẫu nhiên ở đa thức bậc thấp; $x = 2{,}3$ là điểm thử an toàn."
+    },
+    {
+      "label": "Phân dạng & Ví dụ mẫu — Dạng 1: Kiểm tra nguyên hàm F(x) của hàm số f(x) bằng d/dx",
+      "latex": "\\left.\\frac{d}{dx}\\left[F(x)\\right]\\right|_{x=x_0} - f(x_0) \\approx 0 \\quad (| \\cdot | < 10^{-8})",
+      "note": "**Phương pháp 3 bước:** Bước 1: Chọn một điểm thử không đặc biệt $x_0$ thuộc tập xác định (ví dụ $x_0 = 2{,}3$, hoặc $x_0 = 0{,}7$ nếu có $\\sin, \\cos$ ở chế độ `R`). Bước 2: Nhập biểu thức $\\frac{d}{dx}[F(x)]|_{x=x_0} - f(x_0)$ cho từng đáp án $F(x)$. Bước 3: Đáp án nào cho kết quả xấp xỉ $0$ (dạng $10^{-9}$ đến $10^{-12}$) là nguyên hàm đúng.\\n\\n**Ví dụ mẫu:** Kiểm tra xem $F(x) = x\\ln x - x$ có phải nguyên hàm của $f(x) = \\ln x$ trên $(0; +\\infty)$ không.\\n\\n**Lời giải chi tiết:** Chọn $x_0 = 2{,}3 > 0$. Nhập `d/dx(X ln(X) - X)|_{x=2.3} - ln(2.3)`. Máy trả về `0` (hoặc `1.1×10^-11`), chứng tỏ $F'(2{,}3) = f(2{,}3)$ và $F(x)$ là nguyên hàm đúng."
+    },
+    {
+      "label": "Phân dạng & Ví dụ mẫu — Dạng 2: Tìm tham số nguyên a, b trong tích phân I = a + b·ln(c)",
+      "latex": "I = \\int_{\\alpha}^{\\beta} f(x)\\,dx \\to A \\implies \\text{TABLE: } Y = A - X\\ln c \\in \\mathbb{Z}",
+      "note": "**Phương pháp 3 bước:** Bước 1: Bấm tích phân $\\int_{\\alpha}^{\\beta} f(x)\\,dx$ và lưu kết quả vào biến nhớ `A`. Bước 2: Vào `TABLE` nhập hàm $f(X) = A - X\\ln c$ (nếu hệ số là phân số $\\frac{p}{q}$ thì nhân thêm mẫu dự kiến), quét $X$ nguyên từ `-10` đến `10` với `Step = 1`. Bước 3: Dòng nào cho giá trị $f(X)$ là **số nguyên** thì chốt ngay $b = X$ và $a = f(X)$.\\n\\n**Ví dụ mẫu:** Biết $\\int_0^1 \\frac{3x + 2}{x + 1}\\,dx = a + b\\ln 2$ ($a, b \\in \\mathbb{Z}$). Tính $S = a + b$.\\n\\n**Lời giải chi tiết:** Bấm $\\int_0^1 \\frac{3x+2}{x+1}\\,dx$ được $2{,}3068528...$, lưu vào `A`. Vào `TABLE` nhập `A - X ln(2)`, quét `Start = -5`, `End = 5`, `Step = 1`. Tại `X = -1`, máy cho `f(-1) = 3` (số nguyên). Suy ra $a = 3, b = -1 \\Rightarrow a + b = 2$."
+    },
+    {
+      "label": "Phân dạng & Ví dụ mẫu — Dạng 3: Diện tích hình phẳng & Thể tích tròn xoay (kết hợp tìm cận SOLVE)",
+      "latex": "S = \\int_A^B |f(x) - g(x)|\\,dx \\qquad | \\qquad V = \\pi \\int_A^B [f(x)]^2\\,dx",
+      "note": "**Phương pháp 3 bước:** Bước 1: Nếu đề chưa cho cận, giải phương trình hoành độ giao điểm $f(x) - g(x) = 0$ bằng `MENU 9` / `Equation` hoặc `SOLVE`, lưu hai nghiệm ngoài cùng vào biến `A` và `B` ($A < B$). Bước 2: Nhập công thức tích phân $\\int_A^B |f(x) - g(x)|\\,dx$ (phím `Abs`) hoặc $\\pi\\int_A^B |f^2(x) - g^2(x)|\\,dx$. Bước 3: Bấm `=` / `EXE` (đợi 2–5 giây để máy tính tích phân số) và đổi sang phân số hoặc thập phân.\\n\\n**Ví dụ mẫu:** Tính diện tích hình phẳng giới hạn bởi $y = x^2 - 2x$ và $y = x$.\\n\\n**Lời giải chi tiết:** Giải $x^2 - 2x = x \\iff x^2 - 3x = 0$ được nghiệm $A = 0, B = 3$. Bấm $\\int_0^3 |X^2 - 3X|\\,dx$. Máy trả về $4{,}5 = \\frac{9}{2}$."
     }
   ],
   "hsaStream": {
@@ -33,14 +48,14 @@
   "practice": [
     {
       "id": "casio4-q1",
-      "question": "Biết $\\int_1^2 \\frac{2x+1}{x}\\,dx = a + b\\ln 2$ ($a, b \\in \\mathbb{Z}$). Giá trị của $a + b$ là:",
+      "question": "[M1] Biết $\\int_1^2 \\frac{2x+1}{x}\\,dx = a + b\\ln 2$ ($a, b \\in \\mathbb{Z}$). Giá trị của $a + b$ là:",
       "options": ["$2$", "$3$", "$4$", "$5$"],
       "correctIndex": 1,
-      "explanation": "Gán tích phân vào `A`, quét $A - X\\ln 2$ thấy $X = 1 \\Rightarrow f(1) = 2$. Vậy $a = 2, b = 1 \\Rightarrow a + b = 3$."
+      "explanation": "Gán tích phân $\\int_1^2 \\frac{2x+1}{x}\\,dx$ vào biến `A` ($\\approx 2{,}693147$), quét `TABLE` $A - X\\ln 2$ thấy tại $X = 1$ có $f(1) = 2$. Vậy $a = 2, b = 1 \\Rightarrow a + b = 3$. Các đáp án $2, 4, 5$ đều sai."
     },
     {
       "id": "casio4-q2",
-      "question": "Để kiểm tra xem $F(x)$ có phải là một nguyên hàm của $f(x)$ trên khoảng xác định hay không, thao tác bấm máy chuẩn xác nhất là:",
+      "question": "[M1] Để kiểm tra xem $F(x)$ có phải là một nguyên hàm của $f(x)$ trên khoảng xác định hay không, thao tác bấm máy chuẩn xác nhất là:",
       "options": [
         "Tính $F(1) - f(1)$",
         "Tính $\\left.\\frac{d}{dx}[F(x)]\\right|_{x=2{,}3} - f(2{,}3)$ xem có xấp xỉ $0$ không",
@@ -48,7 +63,88 @@
         "Bấm `SOLVE` phương trình $F(x) = f(x)$"
       ],
       "correctIndex": 1,
-      "explanation": "Theo định nghĩa, $F'(x) = f(x)$ nên kiểm tra hiệu $\\frac{d}{dx}[F(x)] - f(x)$ tại một điểm không đặc biệt như $x = 2{,}3$."
+      "explanation": "Theo định nghĩa, $F'(x) = f(x)$ nên kiểm tra hiệu $\\frac{d}{dx}[F(x)] - f(x)$ tại một điểm không đặc biệt như $x = 2{,}3$. Tính $F(1) - f(1)$ là so sánh nguyên hàm với hàm gốc (sai); tính tích phân hay `SOLVE` $F(x)=f(x)$ đều không kiểm tra được đạo hàm."
+    },
+    {
+      "id": "casio4-q3",
+      "question": "[M1] Khi bấm tích phân $\\int_0^{\\pi/4} \\tan^2 x\\,dx$ trên máy tính Casio, điều kiện bắt buộc để không bị sai kết quả là:",
+      "options": [
+        "Máy phải ở chế độ `R` (Radian)",
+        "Máy phải ở chế độ `D` (Degree)",
+        "Phải lưu cận $\\pi/4$ vào biến `A` trước",
+        "Phải tắt chế độ số phức"
+      ],
+      "correctIndex": 0,
+      "explanation": "Mọi tích phân lượng giác với biến $x$ thực (nhất là cận $\\pi/4$) bắt buộc máy phải ở chế độ Radian (`R`). Để `D` sẽ làm sai kết quả; lưu $\\pi/4$ vào `A` không bắt buộc và số phức không liên quan."
+    },
+    {
+      "id": "casio4-q4",
+      "question": "[M2] Dùng `d/dx` tại $x = 2{,}3$ để kiểm tra, hàm số nào sau đây là một nguyên hàm của $f(x) = \\frac{1}{x^2 - 1}$ trên $(1; +\\infty)$?",
+      "options": [
+        "$F(x) = \\frac{1}{2}\\ln\\left|\\frac{x - 1}{x + 1}\\right|$",
+        "$F(x) = \\ln|x^2 - 1|$",
+        "$F(x) = \\frac{1}{2}\\ln\\left|\\frac{x + 1}{x - 1}\\right|$",
+        "$F(x) = \\frac{-2x}{(x^2 - 1)^2}$"
+      ],
+      "correctIndex": 0,
+      "explanation": "Thử $\\frac{d}{dx}[F(x)]|_{x=2{,}3} - \\frac{1}{2{,}3^2 - 1}$: phương án A cho kết quả $\\approx 0$ (chính xác là $1/(x^2-1) = 1/4{,}29 \\approx 0{,}2331$). Phương án B là nguyên hàm của $\\frac{2x}{x^2-1}$; phương án C ngược dấu ($-f(x)$); phương án D là đạo hàm $f'(x)$ chứ không phải nguyên hàm."
+    },
+    {
+      "id": "casio4-q5",
+      "question": "[M2] Điền đáp án số: Dùng phím tích phân trên Casio tính giá trị $I = \\int_0^2 x e^{x^2}\\,dx$ (làm tròn kết quả đến hàng phần trăm).",
+      "options": ["$26{,}80$", "$53{,}60$", "$27{,}30$", "$13{,}40$"],
+      "correctIndex": 0,
+      "explanation": "Nhập `∫_0^2 (X e^(X^2)) dx`, máy tính trực tiếp ra $\\approx 26{,}799075... \\approx 26{,}80$ (giá trị đúng là $\\frac{e^4 - 1}{2}$). $53{,}60$ là lỗi quên chia $2$ ($e^4 - 1$); $27{,}30$ và $13{,}40$ là các giá trị sai."
+    },
+    {
+      "id": "casio4-q6",
+      "question": "[M2] Khi bấm tích phân $\\int_0^3 |x^2 - 3x + 2|\\,dx$ trên máy tính Casio, tại sao phải nhập thêm dấu giá trị tuyệt đối `Abs(...)`?",
+      "options": [
+        "Vì $x^2 - 3x + 2$ đổi dấu trên $[0; 3]$ nên nếu bỏ `Abs` sẽ ra hiệu diện tích chứ không phải tổng diện tích.",
+        "Vì máy tính không bấm được tích phân đa thức bậc hai nếu thiếu `Abs`.",
+        "Vì dấu `Abs` giúp máy tính chạy nhanh hơn gấp 10 lần.",
+        "Vì đề bài yêu cầu tính thể tích khối tròn xoay."
+      ],
+      "correctIndex": 0,
+      "explanation": "Trên $[1; 2]$, $x^2 - 3x + 2 \\le 0$. Nếu không có `Abs`, tích phân sẽ mang dấu âm trên $[1; 2]$ và triệt tiêu bớt phần diện tích dương trên $[0; 1]$ và $[2; 3]$. Máy tính vẫn bấm được đa thức không cần `Abs`, và thêm `Abs` thực tế làm máy tính chậm hơn một chút chứ không nhanh hơn."
+    },
+    {
+      "id": "casio4-q7",
+      "question": "[M2] Đánh giá tính đúng/sai của 4 mệnh đề sau khi dùng Casio kiểm tra kiến thức Nguyên hàm – Tích phân:\n(a) Nếu $\\left.\\frac{d}{dx}[F(x)]\\right|_{x=2{,}3} - f(2{,}3) = 0$ thì $F(x) + 2027$ cũng là một nguyên hàm của $f(x)$.\n(b) Khi bấm tích phân hàm chứa trị tuyệt đối `Abs`, máy tính thường mất vài giây xử lý lâu hơn hàm trơn.\n(c) Đạo hàm của $y = \\ln(x^2 + 1)$ tại $x = 1$ bằng $1$.\n(d) Nếu $\\int_1^2 f(x)\\,dx = 5$ thì $\\int_1^2 [3f(x) - 2]\\,dx = 13$.",
+      "options": [
+        "(a) Đúng, (b) Đúng, (c) Đúng, (d) Đúng",
+        "(a) Đúng, (b) Đúng, (c) Sai, (d) Đúng",
+        "(a) Sai, (b) Đúng, (c) Đúng, (d) Đúng",
+        "(a) Đúng, (b) Đúng, (c) Đúng, (d) Sai"
+      ],
+      "correctIndex": 0,
+      "explanation": "(a) Đúng: cộng thêm hằng số $C = 2027$ không làm thay đổi đạo hàm. (b) Đúng: hàm `Abs` có điểm gãy đạo hàm nên thuật toán Gauss-Kronrod trên Casio cần chia nhỏ lưới hơn. (c) Đúng: $y'(1) = \\frac{2(1)}{1^2 + 1} = 1$. (d) Đúng: $3\\cdot 5 - 2(2 - 1) = 15 - 2 = 13$."
+    },
+    {
+      "id": "casio4-q8",
+      "question": "[M3] Điền đáp án số: Biết $\\int_1^3 \\frac{3x^2 + 2}{x^2 + x}\\,dx = a + b\\ln 2 + c\\ln 3$ với $a, b, c \\in \\mathbb{Z}$. Bằng cách kết hợp tính tích phân và tách phân thức (hoặc gán biến kiểm tra), giá trị của $S = a + b + c$ bằng:",
+      "options": ["$3$", "$5$", "$13$", "$-1$"],
+      "correctIndex": 0,
+      "explanation": "Bấm máy tính $\\int_1^3 \\frac{3x^2 + 2}{x^2 + x}\\,dx$ và lưu vào `A` ($\\approx 4{,}73148868$). Tách $\\frac{3x^2+2}{x(x+1)} = 3 + \\frac{2}{x} - \\frac{5}{x+1}$, lấy tích phân từ $1$ đến $3$ được $6 + 2\\ln 3 - 5\\ln 2$. Kiểm tra lại bằng máy: `6 + 2ln(3) - 5ln(2) - A = 0`. Vậy $a = 6, b = -5, c = 2 \\Rightarrow S = 6 + (-5) + 2 = 3$. Các đáp án $5, 13, -1$ đều sai."
+    },
+    {
+      "id": "casio4-q9",
+      "question": "[M3] Dùng Casio tìm giao điểm và tính diện tích hình phẳng giới hạn bởi hai đường $y = x^3 - 3x$ và $y = x$. Diện tích $S$ bằng:",
+      "options": ["$8$", "$4$", "$0$", "$16$"],
+      "correctIndex": 0,
+      "explanation": "Giải $x^3 - 3x = x \\iff x^3 - 4x = 0$ bằng `Equation` (hoặc `SOLVE`) được 3 nghiệm $x = -2, 0, 2$. Cận ngoài cùng là `A = -2` và `B = 2`. Bấm $\\int_{-2}^2 |x^3 - 4x|\\,dx$, máy trả về chính xác $8$. Nếu quên `Abs` thì tích phân ra $0$ (sai); $4$ là nửa diện tích (chỉ lấy từ $0$ đến $2$); $16$ là sai."
+    },
+    {
+      "id": "casio4-q10",
+      "question": "[M3] Đánh giá tính đúng/sai của 4 mệnh đề sau về bài toán Vật lí thực tế giải bằng tích phân trên Casio: Một vật chuyển động với vận tốc $v(t) = 3t^2 - 6t$ (m/s) trong khoảng thời gian từ $t = 0$ đến $t = 4$ (giây).\n(a) Độ dịch chuyển của vật từ $t = 0$ đến $t = 4$ là $\\int_0^4 (3t^2 - 6t)\\,dt = 16\\text{ m}$.\n(b) Quãng đường vật đi được từ $t = 0$ đến $t = 4$ là $\\int_0^4 |3t^2 - 6t|\\,dt = 24\\text{ m}$.\n(c) Độ dịch chuyển luôn nhỏ hơn hoặc bằng tổng quãng đường đi được.\n(d) Tại $t = 3\\text{ s}$, gia tốc của vật bằng $\\left.\\frac{d}{dt}[v(t)]\\right|_{t=3} = 12\\text{ m/s}^2$.",
+      "options": [
+        "(a) Đúng, (b) Đúng, (c) Đúng, (d) Đúng",
+        "(a) Đúng, (b) Sai, (c) Đúng, (d) Đúng",
+        "(a) Sai, (b) Đúng, (c) Đúng, (d) Đúng",
+        "(a) Đúng, (b) Đúng, (c) Đúng, (d) Sai"
+      ],
+      "correctIndex": 0,
+      "explanation": "(a) Đúng: bấm $\\int_0^4 (3X^2 - 6X)\\,dx = [t^3 - 3t^2]_0^4 = 64 - 48 = 16\\text{ m}$. (b) Đúng: bấm $\\int_0^4 |3X^2 - 6X|\\,dx$: trên $[0;2]$ vật đi lùi $4\\text{ m}$, trên $[2;4]$ đi tiến $20\\text{ m}$, tổng quãng đường $4 + 20 = 24\\text{ m}$. (c) Đúng: $|\\int v\\,dt| \\le \\int |v|\\,dt$. (d) Đúng: bấm `d/dx(3X^2 - 6X)|_{x=3} = 12`."
     }
   ]
 }

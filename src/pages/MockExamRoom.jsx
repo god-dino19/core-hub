@@ -1,13 +1,15 @@
-import { useState, useEffect } from 'react';
+import { useState, useEffect, useCallback } from 'react';
 import {
   MonitorCheck,
   Clock,
   Flag,
   Lock,
+  ChevronLeft,
   ChevronRight,
   CheckCircle2,
   BookmarkPlus,
   RotateCcw,
+  AlertTriangle,
 } from 'lucide-react';
 import { EXAM_PRESETS, DEMO_QUESTIONS } from '../features/exam/demoExam';
 import QuestionRenderer from '../features/exam/QuestionRenderer';
@@ -24,8 +26,14 @@ function formatClock(sec) {
   return `${String(h).padStart(2, '0')}:${String(m).padStart(2, '0')}:${String(s).padStart(2, '0')}`;
 }
 
-export default function MockExamRoom({ mockHistory = [], onSaveMockResult, onAddMistake }) {
+export default function MockExamRoom({
+  mockHistory = [],
+  onSaveMockResult,
+  onAddMistake,
+  onRecordError,
+}) {
   const [selectedPreset, setSelectedPreset] = useState(null);
+  const [hsaCombo, setHsaCombo] = useState('Q02');
   const [sectionIdx, setSectionIdx] = useState(0);
   const [questionIdx, setQuestionIdx] = useState(0);
   const [answers, setAnswers] = useState({});
@@ -33,24 +41,83 @@ export default function MockExamRoom({ mockHistory = [], onSaveMockResult, onAdd
   const [secondsLeft, setSecondsLeft] = useState(0);
   const [submitted, setSubmitted] = useState(false);
   const [pushedMistakes, setPushedMistakes] = useState({});
+  const [lockNotice, setLockNotice] = useState('');
+
+  const finishExam = useCallback(
+    (presetObj, currentAnswers) => {
+      if (!presetObj) return;
+      const allIds = presetObj.sections.flatMap((s) => s.questionIds);
+      let correctCount = 0;
+      for (const qId of allIds) {
+        const q = DEMO_QUESTIONS[qId];
+        if (isQuestionCorrect(q, currentAnswers[qId])) {
+          correctCount += 1;
+        } else if (q) {
+          onRecordError?.({
+            questionId: qId,
+            lessonId: null,
+            subjectId: q.subject || 'toan',
+            source: 'exam',
+          });
+        }
+      }
+      onSaveMockResult?.({
+        presetId: presetObj.id,
+        title: presetObj.title,
+        score: correctCount,
+        total: allIds.length,
+      });
+      setSubmitted(true);
+    },
+    [onRecordError, onSaveMockResult]
+  );
 
   useEffect(() => {
-    if (!selectedPreset || submitted || secondsLeft <= 0) return;
+    if (!selectedPreset || submitted) return;
     const t = setInterval(() => {
-      setSecondsLeft((s) => (s > 0 ? s - 1 : 0));
+      setSecondsLeft((s) => {
+        if (s > 1) return s - 1;
+        clearInterval(t);
+        setTimeout(() => {
+          const isSectionTimed = Boolean(selectedPreset.sections[sectionIdx]?.durationMinutes);
+          const isLast = sectionIdx === selectedPreset.sections.length - 1;
+          if (isSectionTimed && !isLast) {
+            const nextIdx = sectionIdx + 1;
+            const nextSec = selectedPreset.sections[nextIdx];
+            setLockNotice(
+              `Hết giờ Phần ${sectionIdx + 1}! Hệ thống đã tự động khóa Phần ${sectionIdx + 1} và chuyển sang Phần ${nextIdx + 1}.`
+            );
+            setSectionIdx(nextIdx);
+            setQuestionIdx(0);
+            setSecondsLeft((nextSec.durationMinutes || 60) * 60);
+          } else {
+            finishExam(selectedPreset, answers);
+          }
+        }, 0);
+        return 0;
+      });
     }, 1000);
     return () => clearInterval(t);
-  }, [selectedPreset, submitted, secondsLeft]);
+  }, [selectedPreset, submitted, sectionIdx, answers, finishExam]);
 
   const startExam = (preset) => {
-    setSelectedPreset(preset);
+    const resolvedPreset = preset.comboOptions
+      ? {
+          ...preset,
+          title: `${preset.title} (${hsaCombo})`,
+          sections: preset.comboOptions[hsaCombo].sections,
+        }
+      : preset;
+    const firstDuration = resolvedPreset.sections[0]?.durationMinutes;
+    setSelectedPreset(resolvedPreset);
     setSectionIdx(0);
     setQuestionIdx(0);
     setAnswers({});
     setFlags({});
     setSubmitted(false);
     setPushedMistakes({});
-    setSecondsLeft(preset.totalMinutes * 60);
+    setLockNotice('');
+    setSecondsLeft((firstDuration || resolvedPreset.totalMinutes) * 60);
   };
 
   if (!selectedPreset) {
@@ -84,6 +151,29 @@ export default function MockExamRoom({ mockHistory = [], onSaveMockResult, onAdd
                 <p className="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">
                   {preset.description}
                 </p>
+                {preset.comboOptions && (
+                  <div className="pt-1 space-y-1.5">
+                    <div className="text-[11px] font-mono font-bold text-cyan-600 dark:text-cyan-300">
+                      Chọn tổ hợp Phần 3 (50 câu):
+                    </div>
+                    <div className="grid grid-cols-2 gap-1.5">
+                      {Object.keys(preset.comboOptions).map((code) => (
+                        <button
+                          key={code}
+                          type="button"
+                          onClick={() => setHsaCombo(code)}
+                          className={`px-2.5 py-1.5 rounded-xl text-[11px] font-bold border transition cursor-pointer ${
+                            hsaCombo === code
+                              ? 'hsa-gradient text-white border-transparent'
+                              : 'border-slate-200 dark:border-white/10 text-slate-600 dark:text-slate-300'
+                          }`}
+                        >
+                          {code}: {code === 'Q02' ? 'Lý–Hóa–Sử' : 'Lý–Sử–Địa'}
+                        </button>
+                      ))}
+                    </div>
+                  </div>
+                )}
               </div>
               <button
                 type="button"
@@ -136,22 +226,48 @@ export default function MockExamRoom({ mockHistory = [], onSaveMockResult, onAdd
 
     return (
       <div className="space-y-6">
-        <div className="bento-card p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-          <div>
-            <div className="text-xs font-mono font-bold uppercase text-emerald-500">
-              Hoàn thành bài thi • {selectedPreset.title}
+        <div className="bento-card p-6 space-y-4">
+          <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <div>
+              <div className="text-xs font-mono font-bold uppercase text-emerald-500">
+                Hoàn thành bài thi • {selectedPreset.title}
+              </div>
+              <h1 className="text-2xl font-extrabold text-slate-900 dark:text-white mt-1">
+                Kết quả: {correctCount}/{allQuestionIds.length} câu đúng
+              </h1>
+              <p className="text-xs text-slate-500 dark:text-slate-400 mt-1">
+                Các câu làm sai đã được tự động đồng bộ vào <strong>Trạm Vá Lỗ Hổng (Error Log)</strong> để ôn lại theo chu kỳ 7 ngày.
+              </p>
             </div>
-            <h1 className="text-2xl font-extrabold text-slate-900 dark:text-white mt-1">
-              Kết quả: {correctCount}/{allQuestionIds.length} câu đúng
-            </h1>
+            <button
+              type="button"
+              onClick={() => setSelectedPreset(null)}
+              className="inline-flex items-center gap-2 px-4 py-2 rounded-xl prism-gradient text-white text-xs font-bold cursor-pointer shrink-0"
+            >
+              <RotateCcw className="w-4 h-4" /> Chọn đề khác
+            </button>
           </div>
-          <button
-            type="button"
-            onClick={() => setSelectedPreset(null)}
-            className="inline-flex items-center gap-2 px-4 py-2 rounded-xl prism-gradient text-white text-xs font-bold cursor-pointer"
-          >
-            <RotateCcw className="w-4 h-4" /> Chọn đề khác
-          </button>
+
+          <div className="grid sm:grid-cols-3 gap-3">
+            {selectedPreset.sections.map((sec) => {
+              const secCorrect = sec.questionIds.filter((qId) =>
+                isQuestionCorrect(DEMO_QUESTIONS[qId], answers[qId])
+              ).length;
+              return (
+                <div
+                  key={sec.id}
+                  className="rounded-xl border border-slate-200 dark:border-white/10 bg-slate-50/70 dark:bg-slate-950/60 p-3 flex items-center justify-between gap-2"
+                >
+                  <span className="text-xs font-semibold text-slate-700 dark:text-slate-200 truncate">
+                    {sec.title}
+                  </span>
+                  <span className="font-mono text-xs font-extrabold text-cyan-600 dark:text-cyan-300 shrink-0">
+                    {secCorrect}/{sec.questionIds.length}
+                  </span>
+                </div>
+              );
+            })}
+          </div>
         </div>
 
         <div className="space-y-4">
@@ -201,24 +317,27 @@ export default function MockExamRoom({ mockHistory = [], onSaveMockResult, onAdd
 
   const handleNextSection = () => {
     if (isLastSection) {
-      const correctCount = allQuestionIds.filter((qId) =>
-        isQuestionCorrect(DEMO_QUESTIONS[qId], answers[qId])
-      ).length;
-      onSaveMockResult?.({
-        presetId: selectedPreset.id,
-        title: selectedPreset.title,
-        score: correctCount,
-        total: allQuestionIds.length,
-      });
-      setSubmitted(true);
+      finishExam(selectedPreset, answers);
     } else {
-      setSectionIdx((i) => i + 1);
+      const nextIdx = sectionIdx + 1;
+      const nextSec = selectedPreset.sections[nextIdx];
+      setSectionIdx(nextIdx);
       setQuestionIdx(0);
+      setLockNotice('');
+      if (nextSec?.durationMinutes) {
+        setSecondsLeft(nextSec.durationMinutes * 60);
+      }
     }
   };
 
   return (
     <div className="space-y-5">
+      {lockNotice && (
+        <div className="rounded-2xl border border-amber-500/40 bg-amber-500/10 px-4 py-3 text-xs sm:text-sm font-semibold text-amber-700 dark:text-amber-300 flex items-center gap-2">
+          <AlertTriangle className="w-4 h-4 shrink-0" />
+          <span>{lockNotice}</span>
+        </div>
+      )}
       {/* Top Exam Bar */}
       <div className="bento-card p-4 flex flex-wrap items-center justify-between gap-3">
         <div>
@@ -314,6 +433,28 @@ export default function MockExamRoom({ mockHistory = [], onSaveMockResult, onAdd
               onChange={(val) => setAnswers((a) => ({ ...a, [currentQId]: val }))}
             />
           )}
+
+          {/* Prev / Next Question Navigation */}
+          <div className="flex items-center justify-between pt-3 border-t border-slate-200 dark:border-white/10">
+            <button
+              type="button"
+              disabled={questionIdx === 0}
+              onClick={() => setQuestionIdx((i) => Math.max(0, i - 1))}
+              className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl border border-slate-200 dark:border-white/10 text-xs font-bold text-slate-700 dark:text-slate-200 disabled:opacity-40 cursor-pointer"
+            >
+              <ChevronLeft className="w-4 h-4" /> Câu trước
+            </button>
+            <button
+              type="button"
+              disabled={questionIdx >= currentSection.questionIds.length - 1}
+              onClick={() =>
+                setQuestionIdx((i) => Math.min(currentSection.questionIds.length - 1, i + 1))
+              }
+              className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl prism-gradient text-white text-xs font-bold disabled:opacity-40 cursor-pointer"
+            >
+              Câu tiếp theo <ChevronRight className="w-4 h-4" />
+            </button>
+          </div>
         </div>
 
         {/* Question Palette */}

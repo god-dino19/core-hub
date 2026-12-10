@@ -6,9 +6,11 @@ import {
   CalendarCheck,
   CheckCircle2,
   Filter,
+  ShieldAlert,
 } from 'lucide-react';
 import { SUBJECTS, SUBJECT_MAP } from '../data/subjects';
 import { getLocalDateString } from '../hooks/useProgress';
+import ErrorLogStation from '../components/ErrorLogStation';
 
 const REASON_TAGS = [
   'Hổng gốc',
@@ -26,10 +28,15 @@ const REASON_STYLES = {
 
 export default function MistakeLog({
   mistakes = [],
+  errorLog = [],
   onAddMistake,
   onMarkReviewed,
   onDeleteMistake,
+  onAttemptErrorReview,
+  onDeleteErrorLogItem,
+  onOpenLesson,
 }) {
+  const [activeMode, setActiveMode] = useState('station'); // 'station' | 'manual'
   const [subject, setSubject] = useState('toan');
   const [problemName, setProblemName] = useState('');
   const [reason, setReason] = useState(REASON_TAGS[0]);
@@ -65,10 +72,52 @@ export default function MistakeLog({
     setKeyTakeaway('');
   };
 
+  const unmasteredCount = useMemo(
+    () => errorLog.filter((e) => !e.mastered).length,
+    [errorLog]
+  );
+
   return (
     <div className="space-y-6">
-      {/* Header */}
-      <div className="bento-card p-6 flex flex-col md:flex-row md:items-center justify-between gap-4">
+      {/* Mode Switcher */}
+      <div className="flex flex-wrap items-center gap-2 p-1.5 rounded-2xl bg-slate-100/90 dark:bg-slate-900/80 border border-indigo-100/80 dark:border-white/10 w-fit">
+        <button
+          type="button"
+          onClick={() => setActiveMode('station')}
+          className={`inline-flex items-center gap-2 px-4 py-2 rounded-xl text-xs sm:text-sm font-bold transition cursor-pointer ${
+            activeMode === 'station'
+              ? 'prism-gradient text-white shadow-md shadow-violet-600/20'
+              : 'text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white'
+          }`}
+        >
+          <ShieldAlert className="w-4 h-4" />
+          Trạm Vá Lỗ Hổng ({unmasteredCount} cần vá)
+        </button>
+        <button
+          type="button"
+          onClick={() => setActiveMode('manual')}
+          className={`inline-flex items-center gap-2 px-4 py-2 rounded-xl text-xs sm:text-sm font-bold transition cursor-pointer ${
+            activeMode === 'manual'
+              ? 'prism-gradient text-white shadow-md shadow-violet-600/20'
+              : 'text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white'
+          }`}
+        >
+          <BookMarked className="w-4 h-4" />
+          Ghi chú lỗi sai thủ công ({mistakes.length})
+        </button>
+      </div>
+
+      {activeMode === 'station' ? (
+        <ErrorLogStation
+          errorLog={errorLog}
+          onAttemptReview={onAttemptErrorReview}
+          onDeleteError={onDeleteErrorLogItem}
+          onOpenLesson={onOpenLesson}
+        />
+      ) : (
+        <>
+          {/* Header */}
+          <div className="bento-card p-6 flex flex-col md:flex-row md:items-center justify-between gap-4">
         <div className="space-y-1.5">
           <div className="inline-flex items-center gap-2 text-xs font-mono font-bold uppercase tracking-wider text-rose-500 dark:text-rose-300">
             <BookMarked className="w-4 h-4" /> Error Log & Spaced Repetition 7 ngày
@@ -278,6 +327,8 @@ export default function MistakeLog({
             );
           })}
         </div>
+      )}
+        </>
       )}
     </div>
   );

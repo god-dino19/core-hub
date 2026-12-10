@@ -37,6 +37,21 @@
       "label": "Mô hình hóa bài toán tối ưu thực tế",
       "latex": "\\text{Đặt biến } x \\in [a; b] \\Rightarrow \\text{Lập hàm } Q(x) \\Rightarrow \\text{Giải } Q'(x) = 0 \\text{ để tìm cực trị}",
       "note": "Lỗi sai kinh điển: Đề bài hỏi giá trị tối ưu $Q(x_0)$ (chi phí, diện tích, lợi nhuận) nhưng thí sinh lại điền vị trí $x_0$."
+    },
+    {
+      "label": "Phân dạng & Ví dụ mẫu — Dạng 1: Tìm GTLN – GTNN của hàm số trên đoạn [a; b]",
+      "latex": "\\max_{[a;b]} f(x),\\; \\min_{[a;b]} f(x) \\in \\{f(a), f(b), f(x_i)\\}",
+      "note": "**Phương pháp 3 bước:**\n- **Bước 1:** Kiểm tra tính liên tục trên $[a; b]$, tính $f'(x)$ và giải $f'(x) = 0$ (tìm các điểm $x_i$ thuộc khoảng $(a; b)$).\n- **Bước 2:** Tính giá trị tại hai đầu mút $f(a), f(b)$ và tại các điểm $x_i \\in (a; b)$.\n- **Bước 3:** Số lớn nhất trong các giá trị vừa tính là $M = \\max_{[a;b]} f(x)$, số nhỏ nhất là $m = \\min_{[a;b]} f(x)$.\n\n**Ví dụ mẫu:** Tìm GTNN của hàm số $y = x^3 - 3x^2 + 2$ trên đoạn $[-1; 3]$.\n\n**Lời giải chi tiết:** $y' = 3x^2 - 6x = 0 \\Leftrightarrow x = 0 \\in (-1; 3)$ hoặc $x = 2 \\in (-1; 3)$. Tính $y(-1) = -2$, $y(0) = 2$, $y(2) = -2$, $y(3) = 2$. So sánh các giá trị, ta được $m = \\min_{[-1;3]} y = -2$."
+    },
+    {
+      "label": "Phân dạng & Ví dụ mẫu — Dạng 2: Tìm tiệm cận đứng, tiệm cận ngang và tiệm cận xiên",
+      "latex": "y = \\frac{ax^2+bx+c}{dx+e} = px + q + \\frac{r}{dx+e} \\Rightarrow \\text{TCX: } y = px + q",
+      "note": "**Phương pháp 3 bước:**\n- **Bước 1 (TCN):** Tính $\\lim_{x \\to \\pm\\infty} f(x)$; nếu ra hằng số $y_0$ thì $y = y_0$ là TCN.\n- **Bước 2 (TCĐ):** Tìm nghiệm $x_0$ của mẫu số (và điểm biên TXĐ), kiểm tra $\\lim_{x \\to x_0^\\pm} f(x) = \\pm\\infty$ (loại nghiệm bị rút gọn hết ở tử).\n- **Bước 3 (TCX):** Nếu $\\lim_{x \\to \\pm\\infty} f(x) = \\infty$ (hàm 2/1), chia đa thức lấy thương bậc nhất $y = px + q$ (với dư $r \\ne 0$) để kết luận TCX.\n\n**Ví dụ mẫu:** Tìm các đường tiệm cận của đồ thị hàm số $y = \\frac{x^2 + x + 1}{x - 1}$.\n\n**Lời giải chi tiết:** Chia đa thức: $y = x + 2 + \\frac{3}{x - 1}$. Vì dư $r = 3 \\ne 0$, đồ thị có tiệm cận đứng $x = 1$ và tiệm cận xiên $y = x + 2$ (không có TCN)."
+    },
+    {
+      "label": "Phân dạng & Ví dụ mẫu — Dạng 3: Mô hình hóa bài toán tối ưu thực tế",
+      "latex": "Q(x) \\xrightarrow{Q'(x)=0} x_0 \\in [a; b] \\Rightarrow Q(x_0)",
+      "note": "**Phương pháp 3 bước:**\n- **Bước 1:** Đặt ẩn $x$ hợp lý (chiều dài, bán kính, số lần tăng giá) và xác định chặt điều kiện miền giá trị $x \\in (a; b)$ hoặc $[a; b]$.\n- **Bước 2:** Thiết lập hàm mục tiêu $Q(x)$ (chi phí, diện tích, thể tích, lợi nhuận) theo một biến $x$ duy nhất.\n- **Bước 3:** Tính $Q'(x) = 0$, lập bảng biến thiên để chứng minh cực trị là GTLN/GTNN và trả lời đúng đại lượng đề hỏi.\n\n**Ví dụ mẫu:** Một trang trại có $120\\text{ m}$ lưới rào thành hình chữ nhật sát một bờ tường có sẵn (chỉ rào $3$ mặt). Diện tích lớn nhất có thể rào được là bao nhiêu?\n\n**Lời giải chi tiết:** Gọi cạnh vuông góc với tường là $x$ ($0 < x < 60$), cạnh song song với tường là $120 - 2x$. Diện tích $S(x) = x(120 - 2x) = 120x - 2x^2$. Giải $S'(x) = 120 - 4x = 0 \\Leftrightarrow x = 30 \\in (0; 60) \\Rightarrow S_{\\max} = 30\\cdot 60 = 1800\\text{ m}^2$."
     }
   ],
   "hsaStream": {
@@ -58,7 +73,7 @@
   "practice": [
     {
       "id": "t12-cd17b-q1",
-      "question": "Gọi $M$ và $m$ lần lượt là giá trị lớn nhất và giá trị nhỏ nhất của hàm số $y = x^3 - 3x + 2$ trên đoạn $[0; 3]$. Giá trị của $M + m$ bằng:",
+      "question": "[M1] Gọi $M$ và $m$ lần lượt là giá trị lớn nhất và giá trị nhỏ nhất của hàm số $y = x^3 - 3x + 2$ trên đoạn $[0; 3]$. Giá trị của $M + m$ bằng:",
       "options": [
         "$20$",
         "$22$",
@@ -70,7 +85,7 @@
     },
     {
       "id": "t12-cd17b-q2",
-      "question": "Một nhà máy điện đặt tại điểm $A$ trên bờ sông thẳng rộng $4$ km. Cần kéo dây cáp điện từ $A$ đến một trạm biến áp $B$ nằm trên bờ sông đối diện, cách hình chiếu vuông góc $H$ của $A$ trên bờ bên kia một khoảng $HB = 8$ km. Người ta chọn một điểm $M$ nằm trên đoạn $HB$ để kéo cáp thẳng dưới nước từ $A$ đến $M$ với chi phí $5$ tỉ đồng/km, rồi kéo cáp trên cạn từ $M$ đến $B$ với chi phí $3$ tỉ đồng/km. Tổng chi phí kéo dây cáp nhỏ nhất bằng bao nhiêu tỉ đồng?",
+      "question": "[M3] Một nhà máy điện đặt tại điểm $A$ trên bờ sông thẳng rộng $4$ km. Cần kéo dây cáp điện từ $A$ đến một trạm biến áp $B$ nằm trên bờ sông đối diện, cách hình chiếu vuông góc $H$ của $A$ trên bờ bên kia một khoảng $HB = 8$ km. Người ta chọn một điểm $M$ nằm trên đoạn $HB$ để kéo cáp thẳng dưới nước từ $A$ đến $M$ với chi phí $5$ tỉ đồng/km, rồi kéo cáp trên cạn từ $M$ đến $B$ với chi phí $3$ tỉ đồng/km. Tổng chi phí kéo dây cáp nhỏ nhất bằng bao nhiêu tỉ đồng?",
       "options": [
         "$40$ tỉ đồng",
         "$44$ tỉ đồng",
@@ -79,6 +94,102 @@
       ],
       "correctIndex": 0,
       "explanation": "Đáp án đúng là **A** ($40$ tỉ đồng). Đặt $HM = x$ (km) với $0 \\le x \\le 8$, khi đó $AM = \\sqrt{16 + x^2}$ và $MB = 8 - x$. Hàm chi phí là $C(x) = 5\\sqrt{16 + x^2} + 3(8 - x)$ trên $[0; 8]$. Tính $C'(x) = \\frac{5x}{\\sqrt{16 + x^2}} - 3 = 0 \\Leftrightarrow 5x = 3\\sqrt{16 + x^2} \\Leftrightarrow 16x^2 = 144 \\Leftrightarrow x = 3 \\in (0; 8)$. So sánh $C(0) = 44$, $C(3) = 5(5) + 3(5) = 40$, $C(8) = 5\\sqrt{80} \\approx 44{,}72$. Vậy chi phí nhỏ nhất là $40$ tỉ đồng."
+    },
+    {
+      "id": "t12-cd17b-q3",
+      "question": "[M1] Tiệm cận đứng và tiệm cận ngang của đồ thị hàm số $y = \\frac{2x - 1}{x + 3}$ lần lượt là:",
+      "options": [
+        "$x = -3$ và $y = 2$",
+        "$x = 3$ và $y = 2$",
+        "$x = -3$ và $y = -\\frac{1}{3}$",
+        "$x = 2$ và $y = -3$"
+      ],
+      "correctIndex": 0,
+      "explanation": "Nghiệm mẫu $x + 3 = 0 \\Leftrightarrow x = -3$ không làm tử bằng $0$ nên TCĐ là $x = -3$. Giới hạn $\\lim_{x \\to \\pm\\infty} \\frac{2x-1}{x+3} = 2$ nên TCN là $y = 2$. Phương án B nhầm dấu nghiệm mẫu; C nhầm hệ số tự do; D đảo ngược TCĐ và TCN."
+    },
+    {
+      "id": "t12-cd17b-q4",
+      "question": "[M1] (Điền đáp án số) Giá trị nhỏ nhất của hàm số $y = x + \\frac{4}{x}$ trên đoạn $[1; 3]$ bằng bao nhiêu?",
+      "options": [
+        "4",
+        "5",
+        "3",
+        "2"
+      ],
+      "correctIndex": 0,
+      "explanation": "Đạo hàm $y' = 1 - \\frac{4}{x^2} = 0 \\Leftrightarrow x = 2 \\in (1; 3)$ (loại $x = -2$). Tính $y(1) = 5$, $y(2) = 4$, $y(3) = \\frac{13}{3} \\approx 4{,}33$. Vậy giá trị nhỏ nhất trên $[1; 3]$ là $4$. Các phương án nhiễu là giá trị đầu mút hoặc vị trí $x = 2$."
+    },
+    {
+      "id": "t12-cd17b-q5",
+      "question": "[M2] Đồ thị hàm số $y = \\frac{\\sqrt{x^2 + 3} - 2}{x^2 - 1}$ có tổng cộng bao nhiêu đường tiệm cận đứng và tiệm cận ngang?",
+      "options": [
+        "$1$",
+        "$2$",
+        "$3$",
+        "$0$"
+      ],
+      "correctIndex": 0,
+      "explanation": "Khi $x \\to \\pm\\infty$, bậc tử nhỏ hơn bậc mẫu nên $\\lim_{x \\to \\pm\\infty} y = 0$ (có $1$ TCN là $y = 0$). Tại nghiệm mẫu $x = \\pm 1$, tử số bằng $\\sqrt{1+3} - 2 = 0$; khử dạng $\\frac{0}{0}$ bằng nhân liên hợp: $y = \\frac{x^2 - 1}{(x^2 - 1)(\\sqrt{x^2+3}+2)} = \\frac{1}{\\sqrt{x^2+3}+2} \\to \\frac{1}{4}$ khi $x \\to \\pm 1$. Do đó không có TCĐ nào. Tổng cộng chỉ có $1$ đường tiệm cận. Các phương án $2, 3$ sai do không khử nghiệm mẫu."
+    },
+    {
+      "id": "t12-cd17b-q6",
+      "question": "[M2] Đường tiệm cận xiên của đồ thị hàm số $y = \\frac{2x^2 - 3x + 5}{x - 1}$ có phương trình là:",
+      "options": [
+        "$y = 2x - 1$",
+        "$y = 2x + 1$",
+        "$y = 2x - 3$",
+        "$y = x - 1$"
+      ],
+      "correctIndex": 0,
+      "explanation": "Thực hiện phép chia đa thức: $2x^2 - 3x + 5 = (2x - 1)(x - 1) + 4$, suy ra $y = 2x - 1 + \\frac{4}{x - 1}$. Vì $\\lim_{x \\to \\pm\\infty} \\frac{4}{x - 1} = 0$, tiệm cận xiên là $y = 2x - 1$. Các phương án còn lại sai do chia sai dấu hệ số tự do."
+    },
+    {
+      "id": "t12-cd17b-q7",
+      "question": "[M2] Cho hàm số $y = \\frac{x^2 + 2x - 2}{x + 2}$. Xét 4 khẳng định sau:\n(a) Đồ thị hàm số có tiệm cận đứng là đường thẳng $x = -2$.\n(b) Đồ thị hàm số có tiệm cận ngang là đường thẳng $y = 1$.\n(c) Đồ thị hàm số có tiệm cận xiên là đường thẳng $y = x$.\n(d) Giao điểm của tiệm cận đứng và tiệm cận xiên có tọa độ là $(-2; -2)$.\nTổ hợp Đúng/Sai theo thứ tự (a)-(b)-(c)-(d) đúng là:",
+      "options": [
+        "Đúng – Sai – Đúng – Đúng",
+        "Đúng – Đúng – Đúng – Đúng",
+        "Đúng – Sai – Sai – Đúng",
+        "Sai – Sai – Đúng – Đúng"
+      ],
+      "correctIndex": 0,
+      "explanation": "Viết lại $y = x - \\frac{2}{x + 2}$. (a) Đúng vì $x = -2$ là nghiệm mẫu và không làm tử bằng $0$. (b) Sai vì $\\lim_{x \\to \\pm\\infty} y = \\pm\\infty$ nên không có TCN. (c) Đúng vì $\\lim_{x \\to \\pm\\infty} [y - x] = 0$. (d) Đúng vì giao của $x = -2$ và $y = x$ là $(-2; -2)$."
+    },
+    {
+      "id": "t12-cd17b-q8",
+      "question": "[M2] (Điền đáp án số) Tìm giá trị thực của tham số $m$ sao cho giá trị lớn nhất của hàm số $y = \\frac{x + m}{x + 1}$ trên đoạn $[1; 2]$ bằng $3$.",
+      "options": [
+        "5",
+        "7",
+        "3",
+        "1"
+      ],
+      "correctIndex": 0,
+      "explanation": "Hàm số đơn điệu trên $[1; 2]$ (khi $m \\ne 1$), có $y(1) = \\frac{1+m}{2}$ và $y(2) = \\frac{2+m}{3}$. Nếu $m < 1$ (đồng biến, vì $y' = \\frac{1-m}{(x+1)^2} > 0$) thì $\\max_{[1;2]} y = y(2) = \\frac{2+m}{3} = 3 \\Rightarrow m = 7$ (loại vì không thỏa $m < 1$). Nếu $m > 1$ (nghịch biến) thì $\\max_{[1;2]} y = y(1) = \\frac{1+m}{2} = 3 \\Rightarrow m = 5$ (thỏa mãn). Phương án nhiễu $7$ do quên kiểm tra điều kiện nghịch biến/đồng biến."
+    },
+    {
+      "id": "t12-cd17b-q9",
+      "question": "[M3] Từ một tấm tôn hình vuông cạnh $12\\text{ cm}$, người ta cắt đi ở $4$ góc bốn hình vuông nhỏ có cùng cạnh $x\\text{ cm}$ ($0 < x < 6$) rồi gập lên thành một chiếc hộp chữ nhật không nắp. Xét 4 khẳng định sau:\n(a) Điều kiện của $x$ để tạo thành chiếc hộp là $0 < x < 6$.\n(b) Thể tích của chiếc hộp tính theo $x$ là $V(x) = x(12 - 2x)^2\\;(\\text{cm}^3)$.\n(c) Thể tích của chiếc hộp đạt giá trị lớn nhất khi $x = 3\\text{ cm}$.\n(d) Thể tích lớn nhất của chiếc hộp là $128\\text{ cm}^3$.\nTổ hợp Đúng/Sai theo thứ tự (a)-(b)-(c)-(d) đúng là:",
+      "options": [
+        "Đúng – Đúng – Sai – Đúng",
+        "Đúng – Đúng – Đúng – Sai",
+        "Đúng – Đúng – Sai – Sai",
+        "Đúng – Sai – Sai – Đúng"
+      ],
+      "correctIndex": 0,
+      "explanation": "(a) Đúng vì cạnh đáy $12 - 2x > 0 \\Leftrightarrow x < 6$. (b) Đúng. (c) Sai vì $V'(x) = (12 - 2x)^2 - 4x(12 - 2x) = (12 - 2x)(12 - 6x) = 0 \\Leftrightarrow x = 2 \\in (0; 6)$. (d) Đúng vì $V_{\\max} = V(2) = 2\\cdot(12 - 4)^2 = 128\\text{ cm}^3$."
+    },
+    {
+      "id": "t12-cd17b-q10",
+      "question": "[M3] (Điền đáp án số) Một bể chứa nước hình trụ có nắp làm bằng kim loại với thể tích cố định $V = 16\\pi\\text{ m}^3$. Để tốn ít vật liệu làm vỏ bể nhất (tổng diện tích toàn phần nhỏ nhất), bán kính đáy $R$ của bể phải bằng bao nhiêu mét?",
+      "options": [
+        "2",
+        "4",
+        "1",
+        "3"
+      ],
+      "correctIndex": 0,
+      "explanation": "Từ $V = \\pi R^2 h = 16\\pi \\Rightarrow h = \\frac{16}{R^2}$. Diện tích toàn phần là $S_{tp}(R) = 2\\pi R^2 + 2\\pi R h = 2\\pi\\left(R^2 + \\frac{16}{R}\\right)$ với $R > 0$. Đạo hàm $S'_{tp}(R) = 2\\pi\\left(2R - \\frac{16}{R^2}\\right) = 0 \\Leftrightarrow R^3 = 8 \\Leftrightarrow R = 2\\text{ m}$. Các giá trị $4, 1, 3$ không làm triệt tiêu đạo hàm."
     }
   ]
 }

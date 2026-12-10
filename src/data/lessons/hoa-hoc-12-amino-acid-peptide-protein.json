@@ -33,6 +33,21 @@
       "label": "Thủy phân peptide trong kiềm",
       "latex": "\\text{Tripeptide} + 3\\text{NaOH} \\xrightarrow{t^\\circ} 3\\text{ muối amino acid} + \\text{H}_2\\text{O}",
       "note": "Mạch peptide viết từ **đầu N** (trái, còn $-\\text{NH}_2$) đến **đầu C** (phải, còn $-\\text{COOH}$). $M_{\\text{peptide}} = \\sum M_{\\text{amino acid}} - (k - 1)\\times 18$ (với $k$ là số gốc $\\alpha$-amino acid)."
+    },
+    {
+      "label": "Phân dạng & Ví dụ mẫu — Dạng 1: Amino acid tác dụng nối tiếp với HCl rồi NaOH (hoặc ngược lại)",
+      "latex": "n_{\\text{NaOH phản ứng}} = n_{-\\text{COOH trong aa}} + n_{\\text{HCl}}",
+      "note": "**Phương pháp 3 bước**:\n- Bước 1: Tính $n_{\\text{amino acid}}$ và số nhóm $-\\text{COOH}$ (Gly/Ala/Val/Lys có 1 $-\\text{COOH}$; Glu có 2 $-\\text{COOH}$).\n- Bước 2: Coi hỗn hợp sau phản ứng đầu như gồm các phân tử ban đầu tác dụng độc lập với chất dư cuối cùng.\n- Bước 3: Tính $n_{\\text{NaOH}} = n_{-\\text{COOH}} + n_{\\text{HCl}}$ (hoặc $n_{\\text{HCl}} = n_{-\\text{NH}_2} + n_{\\text{NaOH}}$).\n\n**Ví dụ mẫu**: Hòa tan $0,15\\text{ mol}$ lysine (2 nhóm $-\\text{NH}_2$, 1 nhóm $-\\text{COOH}$) vào $200\\text{ mL}$ $\\text{HCl } 1\\text{ M}$ được dung dịch $X$. Cho $X$ tác dụng với $\\text{NaOH}$ dư, tính số mol $\\text{NaOH}$ phản ứng.\n\n**Lời giải chi tiết**: $n_{\\text{NaOH}} = 1 \\times 0,15 + 0,2 = 0,35\\text{ mol}$."
+    },
+    {
+      "label": "Phân dạng & Ví dụ mẫu — Dạng 2: Thủy phân peptide mạch hở bằng kiềm (bảo toàn khối lượng)",
+      "latex": "\\text{Peptide }(k\\text{ gốc}) + k\\text{NaOH} \\xrightarrow{t^\\circ} k\\text{ muối} + \\text{H}_2\\text{O}",
+      "note": "**Phương pháp 3 bước**:\n- Bước 1: Tính $M_{\\text{peptide}} = \\sum M_{\\text{aa}} - 18(k - 1)$ (với peptide tạo từ Gly, Ala, Val) để tìm $n_{\\text{peptide}}$.\n- Bước 2: Suy ra $n_{\\text{NaOH}} = k \\cdot n_{\\text{peptide}}$ và $n_{\\text{H}_2\\text{O}} = n_{\\text{peptide}}$.\n- Bước 3: Bảo toàn khối lượng: $m_{\\text{muối}} = m_{\\text{peptide}} + 40 \\cdot n_{\\text{NaOH}} - 18 \\cdot n_{\\text{H}_2\\text{O}}$.\n\n**Ví dụ mẫu**: Thủy phân hoàn toàn $0,1\\text{ mol}$ tetrapeptide Gly-Ala-Gly-Ala trong dung dịch $\\text{NaOH}$ vừa đủ. Tính khối lượng muối thu được.\n\n**Lời giải chi tiết**: $M_{\\text{peptide}} = 2(75 + 89) - 3 \\times 18 = 274 \\implies m_{\\text{peptide}} = 27,4\\text{ g}$. $m_{\\text{muối}} = 27,4 + 0,4 \\times 40 - 0,1 \\times 18 = 41,6\\text{ g}$."
+    },
+    {
+      "label": "Phân dạng & Ví dụ mẫu — Dạng 3: Dự đoán chiều điện di dựa vào điểm đẳng điện (pI)",
+      "latex": "\\text{pH} < \\text{pI} \\Rightarrow \\text{Cation (về cực âm)}; \\quad \\text{pH} > \\text{pI} \\Rightarrow \\text{Anion (về cực dương)}",
+      "note": "**Phương pháp 3 bước**:\n- Bước 1: So sánh $\\text{pH}$ dung dịch đệm với giá trị $\\text{pI}$ của từng amino acid.\n- Bước 2: Nếu $\\text{pH} < \\text{pI}$, môi trường có tính acid hơn $\\implies$ amino acid nhận $\\text{H}^+$ thành cation dương (về cực âm).\n- Bước 3: Nếu $\\text{pH} > \\text{pI}$, amino acid nhường $\\text{H}^+$ thành anion âm (về cực dương); nếu $\\text{pH} \\approx \\text{pI}$ hầu như đứng yên.\n\n**Ví dụ mẫu**: Ở $\\text{pH} = 6,0$, hỗn hợp Glu ($\\text{pI} = 3,2$), Ala ($\\text{pI} = 6,0$), Lys ($\\text{pI} = 9,7$) di chuyển thế nào khi đặt trong điện trường?\n\n**Lời giải chi tiết**: Glu ($6,0 > 3,2$) về cực dương; Ala ($6,0 = 6,0$) hầu như đứng yên; Lys ($6,0 < 9,7$) về cực âm."
     }
   ],
   "hsaStream": {
@@ -54,7 +69,7 @@
   "practice": [
     {
       "id": "hh12-c15-2-q1",
-      "question": "Chất nào sau đây không có phản ứng màu biuret với $\\text{Cu(OH)}_2$ trong môi trường kiềm?",
+      "question": "[M1] Chất nào sau đây không có phản ứng màu biuret với $\\text{Cu(OH)}_2$ trong môi trường kiềm?",
       "options": [
         "Gly-Ala.",
         "Gly-Ala-Val.",
@@ -62,11 +77,11 @@
         "Lòng trắng trứng (albumin)."
       ],
       "correctIndex": 0,
-      "explanation": "Phản ứng màu biuret chỉ xảy ra với các peptide có từ hai liên kết peptide trở lên (từ tripeptide) và protein. Gly-Ala là dipeptide (chỉ có 1 liên kết peptide) nên không cho phản ứng màu biuret.\n**Chốt từ khóa**: Biuret $\\rightarrow$ từ **tripeptide** (2 liên kết peptide) trở lên."
+      "explanation": "Phản ứng màu biuret chỉ xảy ra với các peptide có từ hai liên kết peptide trở lên (từ tripeptide) và protein. Gly-Ala là dipeptide (chỉ có 1 liên kết peptide) nên không cho phản ứng màu biuret. Các chất B (tripeptide), C (tetrapeptide) và D (protein) đều có từ 2 liên kết peptide trở lên nên cho phức màu tím đặc trưng.\n**Chốt từ khóa**: Biuret $\\rightarrow$ từ **tripeptide** (2 liên kết peptide) trở lên."
     },
     {
       "id": "hh12-c15-2-q2",
-      "question": "Biết điểm đẳng điện ($\\text{pI}$) của Gly, Glu và Lys lần lượt là $6,0$; $3,2$ và $9,7$. Xét sự điện di của hỗn hợp ba amino acid trên:\n(a) Ở $\\text{pH} = 6,0$, Gly tồn tại chủ yếu ở dạng ion lưỡng cực nên hầu như không di chuyển.\n(b) Ở $\\text{pH} = 6,0$, Glu tồn tại ở dạng cation và di chuyển về cực âm.\n(c) Ở $\\text{pH} = 6,0$, Lys di chuyển về cực âm.\n(d) Ở $\\text{pH} = 2,0$, cả ba amino acid đều tồn tại chủ yếu ở dạng cation và cùng di chuyển về cực âm.\n\nTổ hợp nhận định Đúng/Sai theo thứ tự (a)–(b)–(c)–(d) là:",
+      "question": "[M2] Biết điểm đẳng điện ($\\text{pI}$) của Gly, Glu và Lys lần lượt là $6,0$; $3,2$ và $9,7$. Xét sự điện di của hỗn hợp ba amino acid trên:\n(a) Ở $\\text{pH} = 6,0$, Gly tồn tại chủ yếu ở dạng ion lưỡng cực nên hầu như không di chuyển.\n(b) Ở $\\text{pH} = 6,0$, Glu tồn tại ở dạng cation và di chuyển về cực âm.\n(c) Ở $\\text{pH} = 6,0$, Lys di chuyển về cực âm.\n(d) Ở $\\text{pH} = 2,0$, cả ba amino acid đều tồn tại chủ yếu ở dạng cation và cùng di chuyển về cực âm.\n\nTổ hợp nhận định Đúng/Sai theo thứ tự (a)–(b)–(c)–(d) là:",
       "options": [
         "Đúng – Sai – Đúng – Đúng",
         "Đúng – Đúng – Đúng – Sai",
@@ -74,11 +89,11 @@
         "Đúng – Sai – Sai – Đúng"
       ],
       "correctIndex": 0,
-      "explanation": "(a) **Đúng**: $\\text{pH} = \\text{pI} = 6,0$.\n(b) **Sai**: Ở $\\text{pH} = 6,0 > 3,2$, Glu mang điện âm (anion) nên di chuyển về cực dương.\n(c) **Đúng**: Ở $\\text{pH} = 6,0 < 9,7$, Lys mang điện dương (cation) nên di chuyển về cực âm.\n(d) **Đúng**: $\\text{pH} = 2,0$ nhỏ hơn $\\text{pI}$ của cả ba amino acid nên cả ba đều tồn tại chủ yếu ở dạng cation.\n**Chốt từ khóa**: $\\text{pH} < \\text{pI}$ $\\rightarrow$ cation về cực âm; $\\text{pH} > \\text{pI}$ $\\rightarrow$ anion về cực dương."
+      "explanation": "(a) **Đúng**: $\\text{pH} = \\text{pI} = 6,0$.\n(b) **Sai**: Ở $\\text{pH} = 6,0 > 3,2$, Glu mang điện âm (anion) nên di chuyển về cực dương.\n(c) **Đúng**: Ở $\\text{pH} = 6,0 < 9,7$, Lys mang điện dương (cation) nên di chuyển về cực âm.\n(d) **Đúng**: $\\text{pH} = 2,0$ nhỏ hơn $\\text{pI}$ của cả ba amino acid nên cả ba đều tồn tại chủ yếu ở dạng cation.\nCác tổ hợp khác sai ở nhận định (b), (c) hoặc (d).\n**Chốt từ khóa**: $\\text{pH} < \\text{pI}$ $\\rightarrow$ cation về cực âm; $\\text{pH} > \\text{pI}$ $\\rightarrow$ anion về cực dương."
     },
     {
       "id": "hh12-c15-2-q3",
-      "question": "Đun nóng $24,5\\text{ g}$ tripeptide mạch hở Gly-Ala-Val tác dụng vừa đủ với dung dịch $\\text{NaOH}$. Cô cạn cẩn thận dung dịch sau phản ứng thu được bao nhiêu gam hỗn hợp muối khan?",
+      "question": "[M2] Đun nóng $24,5\\text{ g}$ tripeptide mạch hở Gly-Ala-Val tác dụng vừa đủ với dung dịch $\\text{NaOH}$. Cô cạn cẩn thận dung dịch sau phản ứng thu được bao nhiêu gam hỗn hợp muối khan?",
       "options": [
         "36,5 g",
         "34,7 g",
@@ -86,11 +101,11 @@
         "28,5 g"
       ],
       "correctIndex": 1,
-      "explanation": "Bước 1: $M_{\\text{Gly-Ala-Val}} = 75 + 89 + 117 - 2 \\times 18 = 245 \\implies n_{\\text{peptide}} = \\frac{24,5}{245} = 0,1\\text{ mol}$.\nBước 2: Phương trình: $\\text{Gly-Ala-Val} + 3\\text{NaOH} \\xrightarrow{t^\\circ} \\text{Gly-Na} + \\text{Ala-Na} + \\text{Val-Na} + \\text{H}_2\\text{O}$.\nBước 3: Bảo toàn khối lượng: $m_{\\text{muối}} = 24,5 + 0,3 \\times 40 - 0,1 \\times 18 = 34,7\\text{ g}$.\n**Chốt từ khóa**: Tripeptide + $3\\text{ NaOH}$ $\\rightarrow$ 3 muối + $1\\text{ H}_2\\text{O}$."
+      "explanation": "Bước 1: $M_{\\text{Gly-Ala-Val}} = 75 + 89 + 117 - 2 \\times 18 = 245 \\implies n_{\\text{peptide}} = \\frac{24,5}{245} = 0,1\\text{ mol}$.\nBước 2: Phương trình: $\\text{Gly-Ala-Val} + 3\\text{NaOH} \\xrightarrow{t^\\circ} \\text{Gly-Na} + \\text{Ala-Na} + \\text{Val-Na} + \\text{H}_2\\text{O}$.\nBước 3: Bảo toàn khối lượng: $m_{\\text{muối}} = 24,5 + 0,3 \\times 40 - 0,1 \\times 18 = 34,7\\text{ g}$.\nĐáp án 36,5 g sai vì quên trừ $0,1 \\times 18\\text{ g H}_2\\text{O}$; 32,9 g sai vì trừ nhầm $2\\text{ H}_2\\text{O}$; 28,5 g sai vì chỉ cộng $1\\text{ NaOH}$.\n**Chốt từ khóa**: Tripeptide + $3\\text{ NaOH}$ $\\rightarrow$ 3 muối + $1\\text{ H}_2\\text{O}$."
     },
     {
       "id": "hh12-c15-2-q4",
-      "question": "Hòa tan $0,1\\text{ mol}$ glutamic acid vào $300\\text{ mL}$ dung dịch $\\text{HCl } 1,0\\text{ M}$ thu được dung dịch $X$. Cho toàn bộ dung dịch $X$ tác dụng với dung dịch $\\text{NaOH}$ dư. Số mol $\\text{NaOH}$ đã tham gia phản ứng là bao nhiêu?",
+      "question": "[M2] Hòa tan $0,1\\text{ mol}$ glutamic acid vào $300\\text{ mL}$ dung dịch $\\text{HCl } 1,0\\text{ M}$ thu được dung dịch $X$. Cho toàn bộ dung dịch $X$ tác dụng với dung dịch $\\text{NaOH}$ dư. Số mol $\\text{NaOH}$ đã tham gia phản ứng là bao nhiêu?",
       "options": [
         "0,3 mol",
         "0,4 mol",
@@ -98,11 +113,11 @@
         "0,6 mol"
       ],
       "correctIndex": 2,
-      "explanation": "Bước 1: $n_{\\text{HCl}} = 0,3 \\times 1,0 = 0,3\\text{ mol}$. Glutamic acid có 2 nhóm $-\\text{COOH}$ và 1 nhóm $-\\text{NH}_2$.\nBước 2: Khi cho $\\text{NaOH}$ dư vào dung dịch $X$, toàn bộ $\\text{HCl}$ và các nhóm $-\\text{COOH}$ của glutamic acid đều phản ứng hết với $\\text{NaOH}$ (nhóm $-\\text{NH}_2$ trả về trạng thái tự do).\nBước 3: $n_{\\text{NaOH}} = 2n_{\\text{Glu}} + n_{\\text{HCl}} = 2 \\times 0,1 + 0,3 = 0,5\\text{ mol}$.\n**Chốt từ khóa**: Tác dụng nối tiếp: $n_{\\text{NaOH}} = n_{-\\text{COOH}} + n_{\\text{HCl}}$."
+      "explanation": "Bước 1: $n_{\\text{HCl}} = 0,3 \\times 1,0 = 0,3\\text{ mol}$. Glutamic acid có 2 nhóm $-\\text{COOH}$ và 1 nhóm $-\\text{NH}_2$.\nBước 2: Khi cho $\\text{NaOH}$ dư vào dung dịch $X$, toàn bộ $\\text{HCl}$ và các nhóm $-\\text{COOH}$ của glutamic acid đều phản ứng hết với $\\text{NaOH}$ (nhóm $-\\text{NH}_2$ trả về trạng thái tự do).\nBước 3: $n_{\\text{NaOH}} = 2n_{\\text{Glu}} + n_{\\text{HCl}} = 2 \\times 0,1 + 0,3 = 0,5\\text{ mol}$.\nĐáp án 0,4 mol sai vì tính nhầm Glu chỉ có 1 nhóm $-\\text{COOH}$; 0,3 mol là số mol $\\text{HCl}$; 0,6 mol sai do tính dư.\n**Chốt từ khóa**: Tác dụng nối tiếp: $n_{\\text{NaOH}} = n_{-\\text{COOH}} + n_{\\text{HCl}}$."
     },
     {
       "id": "hh12-c15-2-q5",
-      "question": "Một tetrapeptide mạch hở $P$ có trình tự Val-Ala-Lys-Gly. Amino acid đầu N và amino acid đầu C của $P$ lần lượt là:",
+      "question": "[M1] Một tetrapeptide mạch hở $P$ có trình tự Val-Ala-Lys-Gly. Amino acid đầu N và amino acid đầu C của $P$ lần lượt là:",
       "options": [
         "Glycine và valine.",
         "Valine và glycine.",
@@ -110,11 +125,11 @@
         "Lysine và valine."
       ],
       "correctIndex": 1,
-      "explanation": "Theo quy ước viết trình tự mạch peptide từ trái sang phải, amino acid đầu N (còn nhóm $-\\text{NH}_2$) nằm bên trái là **valine**, còn amino acid đầu C (còn nhóm $-\\text{COOH}$) nằm bên phải là **glycine**.\n**Chốt từ khóa**: Đầu N bên trái, đầu C bên phải."
+      "explanation": "Theo quy ước viết trình tự mạch peptide từ trái sang phải, amino acid đầu N (còn nhóm $-\\text{NH}_2$) nằm bên trái là **valine**, còn amino acid đầu C (còn nhóm $-\\text{COOH}$) nằm bên phải là **glycine**. Các đáp án A, C, D đảo ngược đầu N – đầu C hoặc chọn nhầm gốc ở giữa mạch.\n**Chốt từ khóa**: Đầu N bên trái, đầu C bên phải."
     },
     {
       "id": "hh12-c15-2-q6",
-      "question": "Khi thủy phân không hoàn toàn tetrapeptide mạch hở $P$ có trình tự Val-Ala-Lys-Gly bằng xúc tác enzyme, có thể thu được tối đa bao nhiêu loại dipeptide khác nhau?",
+      "question": "[M2] Khi thủy phân không hoàn toàn tetrapeptide mạch hở $P$ có trình tự Val-Ala-Lys-Gly bằng xúc tác enzyme, có thể thu được tối đa bao nhiêu loại dipeptide khác nhau?",
       "options": [
         "2",
         "3",
@@ -122,11 +137,11 @@
         "6"
       ],
       "correctIndex": 1,
-      "explanation": "Các dipeptide thu được phải giữ nguyên thứ tự liên kết liền kề trên mạch Val-Ala-Lys-Gly, gồm **3 loại**: Val-Ala, Ala-Lys và Lys-Gly.\n**Chốt từ khóa**: Cắt đôi liền kề trên mạch $k$ gốc $\\rightarrow$ tối đa $(k - 1)$ dipeptide (nếu không trùng)."
+      "explanation": "Các dipeptide thu được phải giữ nguyên thứ tự liên kết liền kề trên mạch Val-Ala-Lys-Gly, gồm **3 loại**: Val-Ala, Ala-Lys và Lys-Gly. Đáp án 2 thiếu đoạn nối ở giữa; 4 là số gốc amino acid; 6 sai vì tính luôn cả tripeptide hoặc ghép không liền kề.\n**Chốt từ khóa**: Cắt đôi liền kề trên mạch $k$ gốc $\\rightarrow$ tối đa $(k - 1)$ dipeptide (nếu không trùng)."
     },
     {
       "id": "hh12-c15-2-q7",
-      "question": "Thủy phân hoàn toàn tetrapeptide $P$ (Val-Ala-Lys-Gly) rồi đem hỗn hợp các amino acid tách bằng phương pháp điện di ở dung dịch đệm $\\text{pH} = 6,0$ (biết $\\text{pI}$ của Val, Ala, Gly đều khoảng $6,0$; của Lys khoảng $9,7$). Amino acid nào di chuyển rõ rệt về phía cực âm?",
+      "question": "[M1] Thủy phân hoàn toàn tetrapeptide $P$ (Val-Ala-Lys-Gly) rồi đem hỗn hợp các amino acid tách bằng phương pháp điện di ở dung dịch đệm $\\text{pH} = 6,0$ (biết $\\text{pI}$ của Val, Ala, Gly đều khoảng $6,0$; của Lys khoảng $9,7$). Amino acid nào di chuyển rõ rệt về phía cực âm?",
       "options": [
         "Valine",
         "Alanine",
@@ -135,6 +150,42 @@
       ],
       "correctIndex": 2,
       "explanation": "Ở $\\text{pH} = 6,0$: Val, Ala, Gly có $\\text{pI} \\approx 6,0$ nên tồn tại chủ yếu ở dạng ion lưỡng cực trung hòa điện (hầu như không di chuyển). Riêng **lysine** có $\\text{pI} = 9,7 > 6,0$ nên tồn tại chủ yếu ở dạng cation mang điện dương và di chuyển về cực âm.\n**Chốt từ khóa**: $\\text{pH} < \\text{pI}$ $\\rightarrow$ cation di chuyển về cực âm."
+    },
+    {
+      "id": "hh12-c15-2-q8",
+      "question": "[M3] Đun nóng $31,96\\text{ g}$ hỗn hợp $E$ gồm hai peptide mạch hở là Gly-Ala ($M = 146$) và Ala-Gly-Ala ($M = 217$) với dung dịch $\\text{NaOH}$ vừa đủ, cô cạn dung dịch sau phản ứng thu được $46,32\\text{ g}$ hỗn hợp muối khan. Phần trăm khối lượng của Gly-Ala trong $E$ là bao nhiêu phần trăm (làm tròn đến hàng phần mười)?",
+      "options": [
+        "45,7",
+        "54,3",
+        "32,4",
+        "67,6"
+      ],
+      "correctIndex": 0,
+      "explanation": "Bước 1: Đặt $n_{\\text{Gly-Ala}} = x\\text{ mol}$, $n_{\\text{Ala-Gly-Ala}} = y\\text{ mol}$. Ta có: $146x + 217y = 31,96$ (1).\nBước 2: Bảo toàn khối lượng khi thủy phân bằng $\\text{NaOH}$: $m_E + 40(2x + 3y) - 18(x + y) = 46,32 \\implies 62x + 102y = 14,36$ (2).\nBước 3: Giải hệ (1) và (2) được $x = 0,10\\text{ mol}$ và $y = 0,08\\text{ mol}$.\nBước 4: $\\%m_{\\text{Gly-Ala}} = \\frac{0,10 \\times 146}{31,96} \\times 100\\% = 45,68\\% \\approx 45,7\\%$.\nPhương án 54,3 là phần trăm của Ala-Gly-Ala; 32,4 và 67,6 sai do quên trừ khối lượng $\\text{H}_2\\text{O}$ sinh ra."
+    },
+    {
+      "id": "hh12-c15-2-q9",
+      "question": "[M3] Tốc độ phản ứng xúc tác bởi một enzyme tuân theo phương trình động học Michaelis–Menten: $v(x) = \\frac{V_{\\max} \\cdot x}{K_M + x}$, trong đó $x$ là nồng độ chất nền ($\\text{mmol/L}$). Một thí nghiệm đo được tốc độ cực đại $V_{\\max} = 120\\text{ }\\mu\\text{mol/(L}\\cdot\\text{phút)}$ và hằng số $K_M = 4,0\\text{ mmol/L}$. Ở nồng độ chất nền $x = 12,0\\text{ mmol/L}$, tốc độ phản ứng đạt bao nhiêu $\\mu\\text{mol/(L}\\cdot\\text{phút)}$?",
+      "options": [
+        "90",
+        "60",
+        "80",
+        "100"
+      ],
+      "correctIndex": 0,
+      "explanation": "Bước 1: Thay $V_{\\max} = 120$, $K_M = 4,0$ và $x = 12,0$ vào công thức Michaelis–Menten.\nBước 2: $v(12,0) = \\frac{120 \\times 12,0}{4,0 + 12,0} = \\frac{1440}{16} = 90\\text{ }\\mu\\text{mol/(L}\\cdot\\text{phút)}$.\nĐáp án 60 ứng với $x = K_M = 4,0\\text{ mmol/L}$ ($V_{\\max}/2$); 80 và 100 sai do tính nhầm mẫu số."
+    },
+    {
+      "id": "hh12-c15-2-q10",
+      "question": "[M3] Đun nóng $15,0\\text{ g}$ glycine ($M = 75$) với lượng dư ethanol có mặt khí $\\text{HCl}$ bão hòa để thực hiện phản ứng ester hóa, hiệu suất phản ứng đạt $80\\%$. Khối lượng muối $\\text{ClH}_3\\text{N}-\\text{CH}_2-\\text{COOC}_2\\text{H}_5$ ($M = 139,5$) thu được là bao nhiêu gam (làm tròn đến hàng phần mười)?",
+      "options": [
+        "22,3",
+        "27,9",
+        "16,5",
+        "20,6"
+      ],
+      "correctIndex": 0,
+      "explanation": "Bước 1: $n_{\\text{Gly}} = \\frac{15,0}{75} = 0,20\\text{ mol}$.\nBước 2: Phương trình: $\\text{H}_2\\text{N}-\\text{CH}_2-\\text{COOH} + \\text{C}_2\\text{H}_5\\text{OH} + \\text{HCl} \\rightarrow \\text{ClH}_3\\text{N}-\\text{CH}_2-\\text{COOC}_2\\text{H}_5 + \\text{H}_2\\text{O}$.\nBước 3: Số mol muối thu được thực tế: $n_{\\text{muối}} = 0,20 \\times 80\\% = 0,16\\text{ mol} \\implies m_{\\text{muối}} = 0,16 \\times 139,5 = 22,32\\text{ g} \\approx 22,3\\text{ g}$.\nPhương án 27,9 sai vì quên nhân hiệu suất $80\\%$; 16,5 và 20,6 sai vì quên cộng phân tử $\\text{HCl}$ tạo muối ($M_{\\text{ester tự do}} = 103$)."
     }
   ]
 }

@@ -34,6 +34,7 @@ export default function LessonView({
   savedPractice,
   onSavePractice,
   onAddMistake,
+  onRecordError,
 }) {
   const lesson = LESSON_MAP[lessonId];
   const hasHSA = Boolean(lesson?.hsaStream) && lesson?.scope !== 'TSA_ONLY';
@@ -93,6 +94,16 @@ export default function LessonView({
     onSavePractice?.(answers, nextChecked);
 
     const practiceList = lesson.practice || [];
+    const checkedQ = practiceList.find((q) => q.id === qId);
+    if (checkedQ && answers[qId] !== checkedQ.correctIndex) {
+      onRecordError?.({
+        questionId: checkedQ.id,
+        lessonId: lesson.id,
+        subjectId: lesson.subject,
+        source: 'lesson',
+      });
+    }
+
     const checkedCount = practiceList.filter((q) => nextChecked[q.id]).length;
     if (practiceList.length > 0 && checkedCount === practiceList.length) {
       if (status !== 'completed') onChangeStatus?.('completed');

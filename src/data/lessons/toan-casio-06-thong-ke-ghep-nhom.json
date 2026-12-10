@@ -14,6 +14,21 @@
       "label": "Ý nghĩa ký hiệu trên màn hình Casio Statistics",
       "latex": "\\bar{x}: \\text{Trung bình} \\quad | \\quad \\sigma^2_x: \\text{Phương sai} \\quad | \\quad \\sigma_x: \\text{Độ lệch chuẩn} \\quad | \\quad Q_1, \\text{Med}, Q_3: \\text{Tứ phân vị}",
       "note": "Lưu ý: Chương trình Toán 12 GDPT 2018 dùng $\\sigma^2_x$ (chia cho $n$), KHÔNG dùng $s^2_x$ (chia cho $n-1$)."
+    },
+    {
+      "label": "Phân dạng & Ví dụ mẫu — Dạng 1: Tính số trung bình, phương sai và độ lệch chuẩn mẫu ghép nhóm",
+      "latex": "\\bar{x} = \\frac{1}{n}\\sum n_i c_i; \\qquad \\sigma^2_x = \\frac{1}{n}\\sum n_i(c_i - \\bar{x})^2; \\qquad \\sigma_x = \\sqrt{\\sigma^2_x}",
+      "note": "**Phương pháp 3 bước:** Bước 1: Bật `Frequency: On` (`SHIFT MENU → ▼ → 3 → 1` trên 580; `Statistics → 1-Variable → TOOLS → Frequency: On` trên 880). Bước 2: Tính giá trị đại diện $c_i = \\frac{a_i + b_i}{2}$ của từng nhóm nhập vào cột `x`, tần số $n_i$ nhập vào cột `Freq`. Bước 3: Mở `1-Var Results` (`OPTN → 2` trên 580; `EXE` trên 880) đọc trực tiếp $\\bar{x}, \\sigma^2_x, \\sigma_x$.\\n\\n**Ví dụ mẫu:** Cho bảng ghép nhóm: $[10; 20)$ có $3$, $[20; 30)$ có $5$, $[30; 40)$ có $8$, $[40; 50)$ có $4$. Tính $\\bar{x}$ và $\\sigma^2_x$.\\n\\n**Lời giải chi tiết:** Nhập cột `x`: `15, 25, 35, 45` và cột `Freq`: `3, 5, 8, 4`. Mở `1-Var` đọc được $\\bar{x} = 31{,}5$; phương sai $\\sigma^2_x = 92{,}75$; độ lệch chuẩn $\\sigma_x \\approx 9{,}63$."
+    },
+    {
+      "label": "Phân dạng & Ví dụ mẫu — Dạng 2: Tìm khoảng biến thiên và khoảng tứ phân vị (R, ΔQ) mẫu ghép nhóm",
+      "latex": "R = u_{k+1} - u_1; \\qquad Q_r = u_m + \\frac{\\frac{rn}{4} - C}{n_m}\\cdot(u_{m+1} - u_m) \\quad (r \\in \\{1, 2, 3\\})",
+      "note": "**Phương pháp 3 bước:** Bước 1: Tính cỡ mẫu $n = \\sum n_i$ (đọc nhanh ở dòng `n =` trong `1-Var` của Casio) và xác định các tần số tích lũy $C$ để tìm nhóm $[u_m; u_{m+1})$ chứa $Q_1, Q_2, Q_3$. Bước 2: Chuyển về chế độ tính toán thường (`Calculate`) để bấm công thức nội suy tuyến tính $Q_1, Q_3$ (không dùng `Q1, Q3` có sẵn của Casio vì Casio tính trên giá trị đại diện rời rạc). Bước 3: Tính khoảng tứ phân vị $\\Delta_Q = Q_3 - Q_1$.\\n\\n**Ví dụ mẫu:** Với mẫu $[10;20):3, [20;30):5, [30;40):8, [40;50):4$ ($n=20$), tìm $Q_1$ và $Q_3$.\\n\\n**Lời giải chi tiết:** $\\frac{n}{4} = 5$ nằm ở nhóm $[20; 30)$ ($C=3, n_2=5$), nên $Q_1 = 20 + \\frac{5 - 3}{5}\\cdot 10 = 24$. $\\frac{3n}{4} = 15$ nằm ở nhóm $[30; 40)$ ($C=8, n_3=8$), nên $Q_3 = 30 + \\frac{15 - 8}{8}\\cdot 10 = 38{,}75$. Suy ra $\\Delta_Q = 38{,}75 - 24 = 14{,}75$."
+    },
+    {
+      "label": "Phân dạng & Ví dụ mẫu — Dạng 3: So sánh độ phân tán giữa hai mẫu số liệu (cùng đơn vị)",
+      "latex": "\\sigma_A < \\sigma_B \\implies \\text{Mẫu } A \\text{ đồng đều (ít phân tán) hơn mẫu } B",
+      "note": "**Phương pháp 3 bước:** Bước 1: Nhập lần lượt mẫu $A$ và mẫu $B$ vào `Statistics (1-Var)` (hoặc dùng `Spreadsheet` trên 880BTG để tính song song). Bước 2: Ghi nhận $\\bar{x}_A, \\sigma_A$ và $\\bar{x}_B, \\sigma_B$ (lưu ý chỉ đọc $\\sigma_x$, không đọc $s_x$). Bước 3: Kết luận mẫu nào có $\\sigma_x$ (hoặc $\\Delta_Q$) nhỏ hơn thì dữ liệu tập trung, ổn định hơn.\\n\\n**Ví dụ mẫu:** Máy A sản xuất linh kiện có $\\sigma_A = 1{,}40\\text{ mm}$; máy B có $\\sigma_B = 2{,}15\\text{ mm}$ (cùng $\\bar{x} = 50\\text{ mm}$). Máy nào ổn định hơn?\\n\\n**Lời giải chi tiết:** Vì $\\sigma_A = 1{,}40 < \\sigma_B = 2{,}15$ nên máy A có độ phân tán nhỏ hơn, sản xuất đồng đều và ổn định hơn máy B."
     }
   ],
   "hsaStream": {
@@ -33,17 +48,93 @@
   "practice": [
     {
       "id": "casio6-q1",
-      "question": "Khi tính phương sai của mẫu số liệu ghép nhóm theo SGK Toán 12 GDPT 2018 trên màn hình `1-Var` của Casio, ta phải đọc giá trị nào?",
+      "question": "[M1] Khi tính phương sai của mẫu số liệu ghép nhóm theo SGK Toán 12 GDPT 2018 trên màn hình `1-Var` của Casio, ta phải đọc giá trị nào?",
       "options": ["$s^2_x$", "$\\sigma^2_x$", "$\\sum x^2$", "$\\text{Med}$"],
       "correctIndex": 1,
-      "explanation": "SGK GDPT 2018 định nghĩa phương sai mẫu ghép nhóm chia cho cỡ mẫu $n$, tương ứng ký hiệu $\\sigma^2_x$ trên Casio."
+      "explanation": "SGK GDPT 2018 định nghĩa phương sai mẫu ghép nhóm chia cho cỡ mẫu $n$, tương ứng ký hiệu $\\sigma^2_x$ trên Casio. Ký hiệu $s^2_x$ là phương sai hiệu chỉnh chia cho $(n-1)$; $\\sum x^2$ là tổng bình phương; $\\text{Med}$ là trung vị."
     },
     {
       "id": "casio6-q2",
-      "question": "Nhập mẫu số liệu $x = \\{5; 7; 9\\}$ với tần số tương ứng $n = \\{2; 5; 3\\}$ (đã bật `Frequency: ON`). Số trung bình $\\bar{x}$ và độ lệch chuẩn $\\sigma_x$ là:",
+      "question": "[M1] Nhập mẫu số liệu $x = \\{5; 7; 9\\}$ với tần số tương ứng $n = \\{2; 5; 3\\}$ (đã bật `Frequency: ON`). Số trung bình $\\bar{x}$ và độ lệch chuẩn $\\sigma_x$ là:",
       "options": ["$\\bar{x} = 7{,}0;\\ \\sigma_x = 1{,}63$", "$\\bar{x} = 7{,}2;\\ \\sigma_x = 1{,}40$", "$\\bar{x} = 7{,}5;\\ \\sigma_x = 1{,}25$", "$\\bar{x} = 7{,}2;\\ \\sigma_x = 1{,}96$"],
       "correctIndex": 1,
-      "explanation": "$\\bar{x} = 7{,}2$, phương sai $\\sigma^2_x = 1{,}96$, độ lệch chuẩn $\\sigma_x = \\sqrt{1{,}96} = 1{,}40$."
+      "explanation": "Ta có $\\bar{x} = \\frac{5\\cdot 2 + 7\\cdot 5 + 9\\cdot 3}{10} = 7{,}2$, phương sai $\\sigma^2_x = 1{,}96$, độ lệch chuẩn $\\sigma_x = \\sqrt{1{,}96} = 1{,}40$. Phương án D nhầm giữa phương sai ($1{,}96$) và độ lệch chuẩn ($1{,}40$); các phương án A và C tính sai cả trung bình."
+    },
+    {
+      "id": "casio6-q3",
+      "question": "[M1] Khi nhập bảng thống kê ghép nhóm có nhóm $[10; 20)$ với tần số $n_1 = 6$ vào chế độ `1-Var` trên Casio, giá trị cần nhập vào cột `x` là:",
+      "options": ["$10$", "$20$", "$15$", "$6$"],
+      "correctIndex": 2,
+      "explanation": "Cột `x` nhập giá trị đại diện của nhóm $[10; 20)$, tức trung bình cộng hai đầu mút $c_1 = \\frac{10 + 20}{2} = 15$. Số $10$ và $20$ là đầu mút nhóm, còn $6$ là tần số (nhập vào cột `Freq`)."
+    },
+    {
+      "id": "casio6-q4",
+      "question": "[M2] Điền đáp án số: Cho mẫu số liệu ghép nhóm: $[10; 20)$ có $3$ giá trị, $[20; 30)$ có $5$ giá trị, $[30; 40)$ có $8$ giá trị, $[40; 50)$ có $4$ giá trị. Dùng Casio tính độ lệch chuẩn $\\sigma_x$ của mẫu số liệu (làm tròn đến hàng phần trăm).",
+      "options": ["$9{,}63$", "$92{,}75$", "$9{,}88$", "$31{,}50$"],
+      "correctIndex": 0,
+      "explanation": "Bật `Frequency: ON`, nhập `x = {15, 25, 35, 45}` và `Freq = {3, 5, 8, 4}`. Màn hình `1-Var` cho $\\bar{x} = 31{,}5$, $\\sigma^2_x = 92{,}75$, và độ lệch chuẩn $\\sigma_x = \\sqrt{92{,}75} \\approx 9{,}63068... \\approx 9{,}63$. $92{,}75$ là phương sai; $9{,}88$ là độ lệch chuẩn hiệu chỉnh $s_x$; $31{,}50$ là số trung bình."
+    },
+    {
+      "id": "casio6-q5",
+      "question": "[M2] Nếu thí sinh quên bật `Frequency: ON` trước khi nhập bảng ghép nhóm có tổng tần số $n = 40$ (gồm 5 nhóm) vào máy tính Casio, chỉ số nào sau đây chắc chắn hiển thị sai trong kết quả `1-Var`?",
+      "options": [
+        "Cỡ mẫu hiển thị $n = 5$ thay vì $n = 40$, làm sai cả $\\bar{x}$ và $\\sigma^2_x$.",
+        "Chỉ có giá trị $\\min X$ bị sai, còn $\\bar{x}$ vẫn đúng.",
+        "Máy tính tự động báo lỗi `Math ERROR`.",
+        "Số trung bình $\\bar{x}$ không đổi nhưng $s_x$ bằng $0$."
+      ],
+      "correctIndex": 0,
+      "explanation": "Khi tắt `Frequency`, máy mặc định mỗi dòng có tần số bằng $1$, nên cỡ mẫu chỉ tính là $n = 5$ (5 dòng) và mọi tần số $n_i$ đều bị bỏ qua, khiến $\\bar{x}, \\sigma^2_x, \\sigma_x$ sai hoàn toàn. Máy không báo lỗi mà vẫn xuất kết quả sai."
+    },
+    {
+      "id": "casio6-q6",
+      "question": "[M2] Tại sao khi tìm tứ phân vị $Q_1, Q_3$ của mẫu số liệu ghép nhóm theo chương trình GDPT 2018, ta KHÔNG được lấy trực tiếp giá trị `Q1, Q3` hiển thị sẵn trong bảng `1-Var` của Casio?",
+      "options": [
+        "Vì Casio tính `Q1, Q3` theo dữ liệu rời rạc tại các giá trị đại diện, còn SGK dùng công thức nội suy tuyến tính trên từng nhóm.",
+        "Vì Casio không tính được `Q1, Q3` khi bật `Frequency: ON`.",
+        "Vì `Q1, Q3` trên Casio luôn bằng số trung bình $\\bar{x}$.",
+        "Vì SGK quy định $Q_1 = \\min X$ và $Q_3 = \\max X$."
+      ],
+      "correctIndex": 0,
+      "explanation": "Casio coi cột `x` là các giá trị rời rạc lặp lại `Freq` lần nên `Q1, Q3` trên máy luôn rơi vào một giá trị đại diện nào đó. Trong khi đó, SGK Toán 12 GDPT 2018 định nghĩa $Q_1, Q_2, Q_3$ của mẫu ghép nhóm bằng công thức nội suy tuyến tính $u_m + \\frac{\\frac{rn}{4} - C}{n_m}(u_{m+1} - u_m)$."
+    },
+    {
+      "id": "casio6-q7",
+      "question": "[M2] Đánh giá tính đúng/sai của 4 mệnh đề sau về mẫu số liệu ghép nhóm $[0; 10): 4$, $[10; 20): 6$, $[20; 30): 10$:\n(a) Cỡ mẫu là $n = 20$.\n(b) Các giá trị đại diện nhập vào cột `x` của Casio lần lượt là $5, 15, 25$.\n(c) Số trung bình của mẫu số liệu bằng $18$.\n(d) Nếu mọi tần số đều tăng gấp đôi thành $8, 12, 20$ thì phương sai $\\sigma^2_x$ tăng gấp đôi.",
+      "options": [
+        "(a) Đúng, (b) Đúng, (c) Đúng, (d) Sai",
+        "(a) Đúng, (b) Đúng, (c) Đúng, (d) Đúng",
+        "(a) Đúng, (b) Sai, (c) Đúng, (d) Sai",
+        "(a) Sai, (b) Đúng, (c) Đúng, (d) Sai"
+      ],
+      "correctIndex": 0,
+      "explanation": "(a) Đúng: $n = 4 + 6 + 10 = 20$. (b) Đúng: trung bình hai đầu mút là $5, 15, 25$. (c) Đúng: $\\bar{x} = \\frac{5\\cdot 4 + 15\\cdot 6 + 25\\cdot 10}{20} = \\frac{360}{20} = 18$. (d) Sai: khi nhân tất cả tần số với $2$, cả tử số $\\sum (2n_i)(c_i - \\bar{x})^2$ và mẫu số $2n$ đều nhân $2$, nên $\\sigma^2_x$ **không đổi**!"
+    },
+    {
+      "id": "casio6-q8",
+      "question": "[M3] Điền đáp án số: Hai lớp 12A và 12B có bảng điểm kiểm tra Toán ghép nhóm như sau — 12A: $[4;6): 4, [6;8): 12, [8;10]: 4$; 12B: $[4;6): 8, [6;8): 4, [8;10]: 8$. Tính hiệu phương sai $\\sigma^2_B - \\sigma^2_A$ (làm tròn đến hàng phần trăm).",
+      "options": ["$1{,}60$", "$0{,}80$", "$2{,}40$", "$3{,}20$"],
+      "correctIndex": 0,
+      "explanation": "Cả hai lớp đều đối xứng quanh $7$ nên $\\bar{x}_A = \\bar{x}_B = 7$ ($n = 20$). Dùng Casio `1-Var` nhập `x = {5, 7, 9}`: với 12A (`Freq = {4, 12, 4}`) cho $\\sigma^2_A = \\frac{4(4) + 12(0) + 4(4)}{20} = 1{,}60$; với 12B (`Freq = {8, 4, 8}`) cho $\\sigma^2_B = \\frac{8(4) + 4(0) + 8(4)}{20} = 3{,}20$. Hiệu $\\sigma^2_B - \\sigma^2_A = 3{,}20 - 1{,}60 = 1{,}60$. Các đáp án khác đều sai."
+    },
+    {
+      "id": "casio6-q9",
+      "question": "[M3] Một bài toán TSA cho mẫu số liệu ghép nhóm với các giá trị đại diện $x = \\{10; 20; 30\\}$ và tần số tương ứng $n = \\{2; m; 3\\}$. Biết số trung bình $\\bar{x} = 21$. Dùng Casio thử hoặc giải phương trình tìm $m$, khi đó phương sai $\\sigma^2_x$ bằng:",
+      "options": ["$49$", "$7$", "$50$", "$44{,}5$"],
+      "correctIndex": 0,
+      "explanation": "Ta có $\\bar{x} = \\frac{2\\cdot 10 + 20m + 3\\cdot 30}{2 + m + 3} = 21 \\iff 110 + 20m = 21(m + 5) = 21m + 105 \\iff m = 5$. Nhập vào Casio `x = {10, 20, 30}`, `Freq = {2, 5, 3}`, đọc `1-Var` thấy $\\sigma^2_x = 49$ (và $\\sigma_x = 7$). Chọn $7$ là nhầm sang độ lệch chuẩn; $50$ và $44{,}5$ đều sai."
+    },
+    {
+      "id": "casio6-q10",
+      "question": "[M3] Đánh giá tính đúng/sai của 4 mệnh đề sau khi phân tích mẫu số liệu ghép nhóm thời gian hoàn thành bài thi (phút): $[15; 25): 3$, $[25; 35): 7$, $[35; 45): 6$, $[45; 55): 4$:\n(a) Nhóm chứa mốt (nhóm có tần số lớn nhất) là $[25; 35)$.\n(b) Khoảng biến thiên của mẫu số liệu là $R = 40$ phút.\n(c) Tứ phân vị thứ nhất $Q_1$ tính theo công thức nội suy SGK là $27{,}86$ (làm tròn 2 chữ số thập phân).\n(d) Nhập giá trị đại diện vào Casio cho độ lệch chuẩn $\\sigma_x \\approx 9{,}73$ phút.",
+      "options": [
+        "(a) Đúng, (b) Đúng, (c) Đúng, (d) Đúng",
+        "(a) Đúng, (b) Sai, (c) Đúng, (d) Đúng",
+        "(a) Đúng, (b) Đúng, (c) Sai, (d) Đúng",
+        "(a) Đúng, (b) Đúng, (c) Đúng, (d) Sai"
+      ],
+      "correctIndex": 0,
+      "explanation": "(a) Đúng: tần số lớn nhất là $7$ thuộc nhóm $[25; 35)$. (b) Đúng: $R = 55 - 15 = 40$. (c) Đúng: $n = 20 \\Rightarrow \\frac{n}{4} = 5$ thuộc nhóm $[25; 35)$ ($C = 3, n_2 = 7$), nên $Q_1 = 25 + \\frac{5 - 3}{7}\\cdot 10 = 25 + \\frac{20}{7} \\approx 27{,}86$. (d) Đúng: nhập `x = {20, 30, 40, 50}`, `Freq = {3, 7, 6, 4}` vào Casio `1-Var` cho $\\bar{x} = 35{,}5$, $\\sigma^2_x = 94{,}75$, và độ lệch chuẩn $\\sigma_x = \\sqrt{94{,}75} \\approx 9{,}734 \\approx 9{,}73$."
     }
   ]
 }

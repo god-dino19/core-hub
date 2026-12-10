@@ -67,6 +67,78 @@
       ],
       "correctIndex": 1,
       "explanation": "Chốt từ khóa: Giơ-ne-vơ 1954 = giải phóng miền Bắc nhưng tạm chia cắt ở vĩ tuyến 17."
+    },
+    {
+      "id": "ls12-cd14p2-q4",
+      "question": "[Chùm tư liệu - Câu 1] Đọc đoạn trích Hiệp định Giơ-ne-vơ về đình chỉ chiến sự ở Việt Nam (21/7/1954): \"Các nước tham dự Hội nghị Giơ-ne-vơ cam kết tôn trọng các quyền dân tộc cơ bản của ba nước Việt Nam, Lào, Cam-pu-chia là độc lập, chủ quyền, thống nhất và toàn vẹn lãnh thổ; không can thiệp vào công việc nội bộ của ba nước...\" — Theo đoạn trích, Hiệp định Giơ-ne-vơ (1954) có giá trị pháp lý quốc tế quan trọng nào đối với Việt Nam?",
+      "options": [
+        "Công nhận các quyền dân tộc cơ bản gồm độc lập, chủ quyền, thống nhất và toàn vẹn lãnh thổ của Việt Nam.",
+        "Trao quyền bảo hộ vĩnh viễn vùng Nam Bộ cho chính quyền thực dân Pháp.",
+        "Xóa bỏ hoàn toàn vĩ tuyến 17 ngay trong tháng 7/1954.",
+        "Cho phép quân đội Mỹ tiếp quản trực tiếp miền Nam Việt Nam để chống cộng."
+      ],
+      "correctIndex": 0,
+      "explanation": "Tuyên bố cuối cùng của Hội nghị Giơ-ne-vơ lần đầu tiên ghi nhận trên văn bản pháp lý quốc tế các quyền dân tộc cơ bản của nhân dân ba nước Đông Dương."
+    },
+    {
+      "id": "ls12-cd14p2-q5",
+      "question": "[Chùm tư liệu - Câu 2] Cũng theo các điều khoản của Hiệp định Giơ-ne-vơ (1954) về việc chuyển quân, tập kết và giới tuyến quân sự tạm thời ở vĩ tuyến 17, thực tế nào sau đây cho thấy thắng lợi năm 1954 vẫn còn mang tính chất bước đầu?",
+      "options": [
+        "Miền Bắc chưa được giải phóng hoàn toàn và Pháp vẫn đóng quân tại Hà Nội.",
+        "Lực lượng vũ trang cách mạng phải tập kết ra Bắc vĩ tuyến 17, trong khi miền Nam tạm thời nằm dưới sự kiểm soát của đối phương, chờ tổng tuyển cử thống nhất sau 2 năm.",
+        "Việt Nam không được tham gia ký kết bất kỳ văn bản nào tại Hội nghị Giơ-ne-vơ.",
+        "Toàn bộ vũ khí của Quân đội nhân dân Việt Nam phải giao nộp cho Ủy ban quốc tế."
+      ],
+      "correctIndex": 1,
+      "explanation": "Hiệp định Giơ-ne-vơ giải phóng hoàn toàn miền Bắc nhưng tạm chia cắt đất nước ở vĩ tuyến 17; tổng tuyển cử thống nhất dự kiến sau 2 năm (7/1956) đã bị Mỹ – Diệm phá hoại."
+    },
+    {
+      "id": "ls12-cd14p2-q6",
+      "question": "[Chùm tư liệu - Câu 3] Từ quy định về giới tuyến quân sự tạm thời trong Hiệp định Giơ-ne-vơ (1954) và sự can thiệp sau đó của Mỹ ở miền Nam, nhiệm vụ chiến lược mới nào được đặt ra cho cách mạng Việt Nam giai đoạn 1954–1975?",
+      "options": [
+        "Ngừng mọi hoạt động xây dựng kinh tế ở miền Bắc để tập trung đánh Pháp trở lại.",
+        "Tiến hành đồng thời hai nhiệm vụ chiến lược: cách mạng XHCN ở miền Bắc và cách mạng dân tộc dân chủ nhân dân ở miền Nam để thống nhất đất nước.",
+        "Chấp nhận chia cắt lâu dài hai miền thành hai quốc gia độc lập.",
+        "Rút toàn bộ cán bộ cách mạng miền Nam ra miền Bắc để bảo toàn lực lượng lâu dài."
+      ],
+      "correctIndex": 1,
+      "explanation": "Do đất nước tạm chia cắt và Mỹ hất cẳng Pháp dựng chính quyền tay sai ở miền Nam, Đảng ta xác định tiến hành đồng thời hai chiến lược cách mạng ở hai miền nhằm thống nhất Tổ quốc."
+    },
+    {
+      "id": "ls12-cd14p2-q7",
+      "question": "Sự kiện chính trị nào tháng 2/1951 đã đánh dấu bước phát triển mới về tổ chức và vai trò lãnh đạo của Đảng trong cuộc kháng chiến chống thực dân Pháp?",
+      "options": [
+        "Hội nghị thành lập Mặt trận Việt Minh.",
+        "Đại hội đại biểu toàn quốc lần thứ II của Đảng (đưa Đảng ra hoạt động công khai với tên gọi Đảng Lao động Việt Nam).",
+        "Hội nghị hợp nhất Việt Minh – Liên Việt.",
+        "Đại hội đại biểu toàn quốc lần thứ III của Đảng."
+      ],
+      "correctIndex": 1,
+      "explanation": "Đại hội II (2/1951) tại Chiêm Hóa (Tuyên Quang) đưa Đảng ra hoạt động công khai với tên gọi Đảng Lao động Việt Nam, thông qua Chính cương Đảng Lao động Việt Nam."
+    },
+    {
+      "id": "ls12-cd14p2-q8",
+      "question": "Trong kế hoạch Na-va (1953–1954), đâu là điểm yếu chí mạng khiến quân Pháp bị động khi đối phó với cuộc Tiến công chiến lược Đông – Xuân 1953–1954 của quân ta?",
+      "options": [
+        "Mâu thuẫn giữa yêu cầu tập trung binh lực với nhu cầu phải phân tán lực lượng để giữ đất trên khắp chiến trường Đông Dương.",
+        "Pháp hoàn toàn không được Mỹ viện trợ tài chính và vũ khí.",
+        "Quân Pháp không có lực lượng cơ động chiến lược nào ở đồng bằng Bắc Bộ.",
+        "Pháp chủ động rút hết quân khỏi Điện Biên Phủ ngay đầu năm 1954."
+      ],
+      "correctIndex": 0,
+      "explanation": "Kế hoạch Na-va chứa mâu thuẫn nội tại giữa tập trung và phân tán; quân ta đánh vào các hướng chiến lược quan trọng (Lai Châu, Trung Lào, Hạ Lào, Tây Nguyên, Thượng Lào) buộc Na-va phải xé nhỏ lực lượng cơ động ra 5 nơi."
+    },
+    {
+      "id": "ls12-cd14p2-q9",
+      "question": "Quyết định chuyển phương châm tác chiến từ \"đánh nhanh, thắng nhanh\" sang \"đánh chắc, tiến chắc\" trong Chiến dịch Điện Biên Phủ (1954) của Đại tướng Võ Nguyên Giáp thể hiện rõ nhất điều gì?",
+      "options": [
+        "Sự thiếu tự tin vào sức mạnh của bộ đội chủ lực Việt Nam.",
+        "Tư duy quân sự thực tiễn, linh hoạt, bám sát sự thay đổi lực lượng địch trên chiến trường để bảo đảm chắc thắng.",
+        "Chủ trương kéo dài chiến tranh sang năm 1955 để chờ viện trợ quốc tế.",
+        "Ý định từ bỏ mục tiêu tiêu diệt tập đoàn cứ điểm Điện Biên Phủ."
+      ],
+      "correctIndex": 1,
+      "explanation": "Khi thấy địch tăng cường lực lượng và công sự ở Điện Biên Phủ, việc chuyển sang \"đánh chắc, tiến chắc\" là quyết định sáng suốt nhất, đảm bảo thắng lợi trọn vẹn ngày 7/5/1954."
     }
   ],
   "visualModelId": "hist-trap-comparator"

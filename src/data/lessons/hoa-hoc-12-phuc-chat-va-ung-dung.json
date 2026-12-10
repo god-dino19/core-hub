@@ -26,6 +26,21 @@
       "label": "Chuỗi phản ứng thế phối tử đổi màu của phức aqua Cu2+",
       "latex": "[\\text{Cu(H}_2\\text{O)}_6]^{2+} + 4\\text{Cl}^- \\rightleftharpoons [\\text{CuCl}_4]^{2-}\\ (\\text{vàng}) + 6\\text{H}_2\\text{O}",
       "note": "Phản ứng tạo phức đồng-ammonia: $[\\text{Cu(OH)}_2(\\text{H}_2\\text{O)}_4] + 4\\text{NH}_3 \\rightarrow [\\text{Cu(NH}_3)_4(\\text{H}_2\\text{O)}_2]^{2+}\\ (\\text{xanh lam đậm}) + 2\\text{OH}^- + 2\\text{H}_2\\text{O}$."
+    },
+    {
+      "label": "Phân dạng & Ví dụ mẫu — Dạng 1: Xác định nguyên tử trung tâm, phối tử và số phối trí",
+      "latex": "q_{\\text{phức}} = \\text{Số oxi hóa (M)} + \\sum q_{\\text{phối tử}}",
+      "note": "**Phương pháp 3 bước**:\n- Bước 1: Xác định điện tích từng phối tử (trung hòa: $\\text{H}_2\\text{O}, \\text{NH}_3, \\text{CO}, \\text{en}$; anion $-1$: $\\text{Cl}^-, \\text{Br}^-, \\text{OH}^-, \\text{CN}^-$; anion $-2$: $\\text{C}_2\\text{O}_4^{2-}$).\n- Bước 2: Lấy điện tích tổng của cầu nội phức chất trừ đi tổng điện tích các phối tử để tìm số oxi hóa của nguyên tử trung tâm.\n- Bước 3: Đếm tổng số liên kết cho – nhận (số phối trí) để suy ra dạng hình học ($4$: tứ diện hoặc vuông phẳng; $6$: bát diện).\n\n**Ví dụ mẫu**: Xác định nguyên tử trung tâm và số phối trí trong phức chất $[\\text{Co(NH}_3)_4\\text{Cl}_2]^+$ và $[\\text{Fe(CN)}_6]^{4-}$.\n\n**Lời giải chi tiết**: Trong $[\\text{Co(NH}_3)_4\\text{Cl}_2]^+$: $q_{\\text{Co}} + 4(0) + 2(-1) = +1 \\implies \\text{Co}^{3+}$, số phối trí $6$ (bát diện). Trong $[\\text{Fe(CN)}_6]^{4-}$: $q_{\\text{Fe}} + 6(-1) = -4 \\implies \\text{Fe}^{2+}$, số phối trí $6$."
+    },
+    {
+      "label": "Phân dạng & Ví dụ mẫu — Dạng 2: Giải thích hiện tượng thế phối tử và cân bằng tạo phức",
+      "latex": "[\\text{M(H}_2\\text{O)}_n]^{z+} + k\\text{L} \\rightleftharpoons [\\text{M(H}_2\\text{O)}_{n-k}\\text{L}_k]^{z+} + k\\text{H}_2\\text{O}",
+      "note": "**Phương pháp 3 bước**:\n- Bước 1: Nhận diện phức aqua ban đầu (ví dụ $[\\text{Cu(H}_2\\text{O)}_6]^{2+}$ màu xanh nhạt).\n- Bước 2: Xác định tác nhân thế phối tử ($\\text{OH}^-$ tạo kết tủa trung hòa; $\\text{NH}_3$ dư tạo phức xanh lam đậm; $\\text{Cl}^-$ đặc tạo phức $[\\text{CuCl}_4]^{2-}$ màu vàng).\n- Bước 3: Vận dụng nguyên lí chuyển dịch cân bằng Le Chatelier khi pha loãng nước hoặc thêm dư phối tử.\n\n**Ví dụ mẫu**: Thêm vài giọt $\\text{HCl}$ đặc vào dung dịch $\\text{CuSO}_4$ thấy chuyển màu vàng, sau đó pha loãng bằng nhiều nước cất thì màu sắc biến đổi thế nào?\n\n**Lời giải chi tiết**: Khi pha loãng bằng nhiều nước cất, nồng độ $\\text{H}_2\\text{O}$ tăng làm cân bằng $[\\text{Cu(H}_2\\text{O)}_6]^{2+} + 4\\text{Cl}^- \\rightleftharpoons [\\text{CuCl}_4]^{2-} + 6\\text{H}_2\\text{O}$ chuyển dịch theo chiều nghịch, dung dịch chuyển từ vàng trở lại xanh nhạt."
+    },
+    {
+      "label": "Phân dạng & Ví dụ mẫu — Dạng 3: Tính toán định lượng tạo phức và ứng dụng sinh học – y học",
+      "latex": "\\text{AgCl}(s) + 2\\text{NH}_3(aq) \\xrightarrow{} [\\text{Ag(NH}_3)_2]^+(aq) + \\text{Cl}^-(aq)",
+      "note": "**Phương pháp 3 bước**:\n- Bước 1: Viết đúng phương trình hòa tan kết tủa tạo phức (ví dụ $\\text{AgCl}$ tan trong $\\text{NH}_3$ tỉ lệ $1 : 2$; $\\text{Cu(OH)}_2$ tan trong $\\text{NH}_3$ tỉ lệ $1 : 4$).\n- Bước 2: Quy đổi số mol chất tan/kết tủa và lượng phối tử tối thiểu.\n- Bước 3: Kết hợp nhận biết phức sinh học: Hemoglobin ($\\text{Fe}^{2+}$), Chlorophyll ($\\text{Mg}^{2+}$), Cisplatin ($\\text{Pt}^{2+}$ vuông phẳng).\n\n**Ví dụ mẫu**: Cần tối thiểu bao nhiêu mL dung dịch $\\text{NH}_3\\ 2,0\\text{ M}$ để hòa tan hoàn toàn $2,87\\text{ g}$ kết tủa $\\text{AgCl}$ ($M = 143,5$)?\n\n**Lời giải chi tiết**: $n_{\\text{AgCl}} = 2,87 / 143,5 = 0,02\\text{ mol} \\implies n_{\\text{NH}_3} = 2 \\times 0,02 = 0,04\\text{ mol} \\implies V = 0,04 / 2,0 = 0,02\\text{ L} = 20\\text{ mL}$."
     }
   ],
   "hsaStream": {
@@ -47,7 +62,7 @@
   "practice": [
     {
       "id": "hh12-c20b-q1",
-      "question": "Trong hai phức chất $[\\text{PtCl}_4]^{2-}$ và $[\\text{Fe(CO)}_5]$, nguyên tử trung tâm lần lượt là",
+      "question": "[M1] Trong hai phức chất $[\\text{PtCl}_4]^{2-}$ và $[\\text{Fe(CO)}_5]$, nguyên tử trung tâm lần lượt là",
       "options": [
         "$\\text{Pt}^{4+}$ và $\\text{Fe}^{2+}$",
         "$\\text{Pt}^{2+}$ và $\\text{Fe}^{2+}$",
@@ -55,11 +70,11 @@
         "$\\text{Cl}^-$ và $\\text{CO}$"
       ],
       "correctIndex": 2,
-      "explanation": "Trong $[\\text{PtCl}_4]^{2-}$, $4\\text{Cl}^-$ có tổng điện tích $-4$ mà ion phức mang điện tích $-2$ nên nguyên tử trung tâm là $\\text{Pt}^{2+}$; trong $[\\text{Fe(CO)}_5]$, phối tử $\\text{CO}$ trung hòa và phức trung hòa nên nguyên tử trung tâm là $\\text{Fe}$ (số oxi hóa $0$). Chốt đáp án C."
+      "explanation": "Trong $[\\text{PtCl}_4]^{2-}$, $4\\text{Cl}^-$ có tổng điện tích $-4$ mà ion phức mang điện tích $-2$ nên nguyên tử trung tâm là $\\text{Pt}^{2+}$; trong $[\\text{Fe(CO)}_5]$, phối tử $\\text{CO}$ trung hòa và phức trung hòa nên nguyên tử trung tâm là $\\text{Fe}$ (số oxi hóa $0$). A và B sai điện tích; D nhầm phối tử thành nguyên tử trung tâm."
     },
     {
       "id": "hh12-c20b-q2",
-      "question": "Thực hiện chuỗi thí nghiệm với dung dịch $\\text{CuSO}_4\\ 5\\%$ (chứa phức aqua $[\\text{Cu(H}_2\\text{O)}_6]^{2+}$ màu xanh):\n(a) Phức chất $[\\text{Cu(H}_2\\text{O)}_6]^{2+}$ có dạng hình học bát diện.\n(b) Nhỏ vài giọt $\\text{NaOH}$ vào ống nghiệm thu được kết tủa xanh, nhỏ tiếp $\\text{NH}_3$ dư thì kết tủa tan tạo dung dịch màu xanh lam đậm chứa phức $[\\text{Cu(NH}_3)_4(\\text{H}_2\\text{O)}_2]^{2+}$.\n(c) Nhỏ dư dung dịch $\\text{HCl}$ đặc vào dung dịch $\\text{CuSO}_4$ thấy dung dịch chuyển sang màu vàng do tạo phức $[\\text{CuCl}_4]^{2-}$.\n(d) Ba phức $[\\text{Cu(H}_2\\text{O)}_6]^{2+}$, $[\\text{Cu(NH}_3)_4(\\text{H}_2\\text{O)}_2]^{2+}$ và $[\\text{CuCl}_4]^{2-}$ có màu sắc khác nhau là do khác nhau về điện tích của nguyên tử trung tâm đồng.\nCác nhận định đúng là:",
+      "question": "[M2] Thực hiện chuỗi thí nghiệm với dung dịch $\\text{CuSO}_4\\ 5\\%$ (chứa phức aqua $[\\text{Cu(H}_2\\text{O)}_6]^{2+}$ màu xanh):\n(a) Phức chất $[\\text{Cu(H}_2\\text{O)}_6]^{2+}$ có dạng hình học bát diện.\n(b) Nhỏ vài giọt $\\text{NaOH}$ vào ống nghiệm thu được kết tủa xanh, nhỏ tiếp $\\text{NH}_3$ dư thì kết tủa tan tạo dung dịch màu xanh lam đậm chứa phức $[\\text{Cu(NH}_3)_4(\\text{H}_2\\text{O)}_2]^{2+}$.\n(c) Nhỏ dư dung dịch $\\text{HCl}$ đặc vào dung dịch $\\text{CuSO}_4$ thấy dung dịch chuyển sang màu vàng do tạo phức $[\\text{CuCl}_4]^{2-}$.\n(d) Ba phức $[\\text{Cu(H}_2\\text{O)}_6]^{2+}$, $[\\text{Cu(NH}_3)_4(\\text{H}_2\\text{O)}_2]^{2+}$ và $[\\text{CuCl}_4]^{2-}$ có màu sắc khác nhau là do khác nhau về điện tích của nguyên tử trung tâm đồng.\nCác nhận định đúng là:",
       "options": [
         "(a), (b), (c)",
         "(a), (b), (d)",
@@ -67,7 +82,103 @@
         "(a), (c), (d)"
       ],
       "correctIndex": 0,
-      "explanation": "(a) Đúng.\n(b) Đúng.\n(c) Đúng.\n(d) Sai: Cả ba phức đều có chung nguyên tử trung tâm là $\\text{Cu}^{2+}$; sự khác biệt màu sắc là do chúng khác nhau về phối tử.\nVậy các nhận định đúng là (a), (b), (c)."
+      "explanation": "(a) **Đúng**.\n(b) **Đúng**.\n(c) **Đúng**.\n(d) **Sai**: Cả ba phức đều có chung nguyên tử trung tâm là $\\text{Cu}^{2+}$; sự khác biệt màu sắc là do chúng khác nhau về **phối tử**.\nCác phương án B, C, D sai vì chứa nhận định (d)."
+    },
+    {
+      "id": "hh12-c20b-q3",
+      "question": "[M1] Trong cấu tạo phức chất, bản chất liên kết giữa nguyên tử trung tâm và phối tử là loại liên kết nào sau đây?",
+      "options": [
+        "Liên kết cộng hóa trị kiểu cho – nhận, trong đó phối tử cho cặp electron hóa trị riêng.",
+        "Liên kết ion, trong đó nguyên tử trung tâm nhường hẳn electron cho phối tử.",
+        "Liên kết hydrogen giữa các phân tử nước.",
+        "Liên kết kim loại giữa các cation."
+      ],
+      "correctIndex": 0,
+      "explanation": "Phối tử (như $\\text{NH}_3, \\text{H}_2\\text{O}, \\text{Cl}^-, \\text{CN}^-$) có cặp electron hóa trị riêng đóng vai trò chất cho, còn nguyên tử/ion kim loại trung tâm có orbital trống đóng vai trò chất nhận tạo thành **liên kết cho – nhận**. Các đáp án B, C, D sai bản chất liên kết phức."
+    },
+    {
+      "id": "hh12-c20b-q4",
+      "question": "[M1] Phức chất nào sau đây có dạng hình học vuông phẳng và được ứng dụng rộng rãi làm thuốc điều trị ung thư?",
+      "options": [
+        "Cisplatin $[\\text{PtCl}_2(\\text{NH}_3)_2]$",
+        "Hexaaquacopper(II) $[\\text{Cu(H}_2\\text{O)}_6]^{2+}$",
+        "Tetrachlorocuprate(II) $[\\text{CuCl}_4]^{2-}$",
+        "Pentacarbonyliron(0) $[\\text{Fe(CO)}_5]$"
+      ],
+      "correctIndex": 0,
+      "explanation": "Cisplatin $[\\text{PtCl}_2(\\text{NH}_3)_2]$ là phức chất vuông phẳng của $\\text{Pt}^{2+}$, được dùng làm thuốc hóa trị ung thư. $[\\text{Cu(H}_2\\text{O)}_6]^{2+}$ có dạng bát diện; $[\\text{CuCl}_4]^{2-}$ có dạng tứ diện; $[\\text{Fe(CO)}_5]$ không dùng làm thuốc trị ung thư."
+    },
+    {
+      "id": "hh12-c20b-q5",
+      "question": "[M2] Nhỏ dung dịch $\\text{HCl}$ đặc vào ống nghiệm chứa dung dịch $\\text{CuSO}_4$ loãng thu được dung dịch màu vàng theo cân bằng: $[\\text{Cu(H}_2\\text{O)}_6]^{2+}(\\text{xanh}) + 4\\text{Cl}^- \\rightleftharpoons [\\text{CuCl}_4]^{2-}(\\text{vàng}) + 6\\text{H}_2\\text{O}$. Nếu thêm lượng lớn nước cất vào ống nghiệm này thì màu sắc dung dịch sẽ biến đổi như thế nào?",
+      "options": [
+        "Chuyển dần từ màu vàng trở lại màu xanh nhạt.",
+        "Chuyển sang màu vàng đậm hơn nữa.",
+        "Xuất hiện kết tủa đen $\\text{CuO}$.",
+        "Mất màu hoàn toàn thành dung dịch trong suốt."
+      ],
+      "correctIndex": 0,
+      "explanation": "Theo nguyên lí chuyển dịch cân bằng Le Chatelier, khi thêm nhiều nước cất, nồng độ $\\text{H}_2\\text{O}$ tăng (và nồng độ $\\text{Cl}^-$ giảm) làm cân bằng chuyển dịch theo **chiều nghịch**, tái tạo phức aqua $[\\text{Cu(H}_2\\text{O)}_6]^{2+}$ màu xanh nhạt. Các đáp án B, C, D sai chiều chuyển dịch cân bằng."
+    },
+    {
+      "id": "hh12-c20b-q6",
+      "question": "[M2] Phức chất sinh học tự nhiên nào sau đây đóng vai trò vận chuyển oxygen trong máu người và động vật, với nguyên tử trung tâm là ion kim loại chuyển tiếp nào?",
+      "options": [
+        "Hemoglobin, nguyên tử trung tâm là $\\text{Fe}^{2+}$.",
+        "Chlorophyll, nguyên tử trung tâm là $\\text{Mg}^{2+}$.",
+        "Hemoglobin, nguyên tử trung tâm là $\\text{Cu}^{2+}$.",
+        "Vitamin $\\text{B}_{12}$, nguyên tử trung tâm là $\\text{Fe}^{3+}$."
+      ],
+      "correctIndex": 0,
+      "explanation": "Hemoglobin trong hồng cầu là phức chất chứa nguyên tử trung tâm $\\text{Fe}^{2+}$ liên kết với vòng porphyrin, có khả năng gắn kết thuận nghịch với $\\text{O}_2$ để vận chuyển đi khắp cơ thể. Chlorophyll ($\\text{Mg}^{2+}$) có vai trò quang hợp ở thực vật; vitamin $\\text{B}_{12}$ chứa nguyên tử trung tâm $\\text{Co}$."
+    },
+    {
+      "id": "hh12-c20b-q7",
+      "question": "[M2] Để hòa tan hoàn toàn $4,90\\text{ g}$ kết tủa $\\text{Cu(OH)}_2$ (dạng ngậm nước $[\\text{Cu(OH)}_2(\\text{H}_2\\text{O)}_4]$) bằng phản ứng thế phối tử tạo phức $[\\text{Cu(NH}_3)_4(\\text{H}_2\\text{O)}_2]^{2+}$, cần dùng tối thiểu bao nhiêu mL dung dịch $\\text{NH}_3\\ 2,0\\text{ M}$?",
+      "options": [
+        "$50\\text{ mL}$",
+        "$100\\text{ mL}$",
+        "$200\\text{ mL}$",
+        "$25\\text{ mL}$"
+      ],
+      "correctIndex": 1,
+      "explanation": "Bước 1: $n_{\\text{Cu(OH)}_2} = \\frac{4,90}{98} = 0,05\\text{ mol}$.\nBước 2: Phương trình tạo phức: $\\text{Cu(OH)}_2 + 4\\text{NH}_3 \\rightarrow [\\text{Cu(NH}_3)_4](\\text{OH})_2 \\implies n_{\\text{NH}_3} = 4 \\times 0,05 = 0,20\\text{ mol}$.\nBước 3: $V_{\\text{dd NH}_3} = \\frac{0,20}{2,0} = 0,10\\text{ L} = 100\\text{ mL}$.\nĐáp án 50 mL sai vì tính nhầm tỉ lệ $1 : 2$; 200 mL sai do tính nhầm $C_M$."
+    },
+    {
+      "id": "hh12-c20b-q8",
+      "question": "[M3] Khi phân tích dung dịch chất điện li mạnh chứa phức chất có công thức đơn giản $\\text{CoCl}_3 \\cdot 5\\text{NH}_3$, người ta cho $0,01\\text{ mol}$ phức chất tác dụng với lượng dư dung dịch $\\text{AgNO}_3$ ở điều kiện thường thì thu được $2,87\\text{ g}$ kết tủa trắng $\\text{AgCl}$ ($M = 143,5$). Công thức cấu tạo chính xác của phức chất trên (biết số phối trí của $\\text{Co}^{3+}$ là $6$) là:",
+      "options": [
+        "$[\\text{Co(NH}_3)_5\\text{Cl}]\\text{Cl}_2$",
+        "$[\\text{Co(NH}_3)_5]\\text{Cl}_3$",
+        "$[\\text{Co(NH}_3)_4\\text{Cl}_2]\\text{Cl}\\cdot\\text{NH}_3$",
+        "$[\\text{Co(NH}_3)_3\\text{Cl}_3]\\cdot 2\\text{NH}_3$"
+      ],
+      "correctIndex": 0,
+      "explanation": "Bước 1: $n_{\\text{AgCl}} = \\frac{2,87}{143,5} = 0,02\\text{ mol} = 2n_{\\text{phức}}$.\nBước 2: Chỉ các ion $\\text{Cl}^-$ nằm ở **cầu ngoại** (tự do trong dung dịch) mới kết tủa ngay với $\\text{Ag}^+$, chứng tỏ phức có $2\\text{ Cl}^-$ ở cầu ngoại và $1\\text{ Cl}^-$ phối trí trong cầu nội cùng $5\\text{ NH}_3$ (tổng số phối trí $= 5 + 1 = 6$).\nBước 3: Công thức đúng là $[\\text{Co(NH}_3)_5\\text{Cl}]\\text{Cl}_2$. Các phương án B, C, D sai số lượng $\\text{Cl}^-$ cầu ngoại hoặc sai số phối trí."
+    },
+    {
+      "id": "hh12-c20b-q9",
+      "question": "[M3] Trong kĩ thuật nhiếp ảnh truyền thống, muối $\\text{AgBr}$ chưa bị phân hủy trên phim được rửa sạch bằng dung dịch $\\text{Na}_2\\text{S}_2\\text{O}_3$ (sodium thiosulfate) nhờ phản ứng tạo phức tan: $\\text{AgBr}(s) + 2\\text{S}_2\\text{O}_3^{2-}(aq) \\rightarrow [\\text{Ag(S}_2\\text{O}_3)_2]^{3-}(aq) + \\text{Br}^-(aq)$. Cần tối thiểu bao nhiêu gam $\\text{Na}_2\\text{S}_2\\text{O}_3$ ($M = 158$) để hòa tan hoàn toàn $4,70\\text{ g}$ $\\text{AgBr}$ ($M = 188$) (làm tròn kết quả đến hàng phần mười)?",
+      "options": [
+        "7,9",
+        "4,0",
+        "15,8",
+        "6,3"
+      ],
+      "correctIndex": 0,
+      "explanation": "Bước 1: $n_{\\text{AgBr}} = \\frac{4,70}{188} = 0,025\\text{ mol}$.\nBước 2: Theo tỉ lệ phương trình $1\\text{ AgBr} : 2\\text{ S}_2\\text{O}_3^{2-}$, số mol $\\text{Na}_2\\text{S}_2\\text{O}_3$ tối thiểu là $2 \\times 0,025 = 0,05\\text{ mol}$.\nBước 3: $m_{\\text{Na}_2\\text{S}_2\\text{O}_3} = 0,05 \\times 158 = 7,9\\text{ g}$.\nĐáp án 4,0 sai vì quên nhân hệ số $2$; 15,8 sai do nhân nhầm thêm $2$ lần."
+    },
+    {
+      "id": "hh12-c20b-q10",
+      "question": "[M3] Một mẫu hợp chất phức của $\\text{Pt}^{2+}$ chứa $65,0\\%$ khối lượng $\\text{Pt}$ ($M = 195$), $23,67\\%$ $\\text{Cl}$ ($M = 35,5$), $9,33\\%$ $\\text{N}$ ($M = 14$) và $2,00\\%$ $\\text{H}$ ($M = 1$). Phân tử khối của phức chất bằng $300\\text{ amu}$. Xác định số phối tử trong cầu nội của phức chất trên là bao nhiêu?",
+      "options": [
+        "4",
+        "2",
+        "6",
+        "3"
+      ],
+      "correctIndex": 0,
+      "explanation": "Bước 1: Tìm số nguyên tử mỗi nguyên tố trong 1 phân tử ($M = 300$):\n- $n_{\\text{Pt}} = \\frac{300 \\times 65,0\\%}{195} = 1$\n- $n_{\\text{Cl}} = \\frac{300 \\times 23,67\\%}{35,5} = 2$\n- $n_{\\text{N}} = \\frac{300 \\times 9,33\\%}{14} = 2$\n- $n_{\\text{H}} = \\frac{300 \\times 2,00\\%}{1} = 6$\nBước 2: Công thức phân tử phức chất là $[\\text{PtCl}_2(\\text{NH}_3)_2]$ (cisplatin/transplatin), gồm $2$ phối tử $\\text{Cl}^-$ và $2$ phối tử $\\text{NH}_3$.\nBước 3: Tổng số phối tử trong cầu nội $= 2 + 2 = 4$. Các đáp án 2, 3, 6 sai do đếm thiếu loại phối tử hoặc nhầm sang phức bát diện."
     }
   ]
 }

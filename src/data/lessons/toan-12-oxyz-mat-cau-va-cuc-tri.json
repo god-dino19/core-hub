@@ -30,6 +30,21 @@
       "label": "Cực trị khoảng cách điểm đến mặt cầu",
       "latex": "\\min_{M\\in(S)} MA = |IA - R|; \\quad \\max_{M\\in(S)} MA = IA + R",
       "note": "Điểm $M$ đạt cực trị nằm trên đường thẳng $IA$. **Lỗi sai kinh điển:** Viết $IA - R$ không có trị tuyệt đối khi điểm $A$ nằm bên trong mặt cầu ($IA < R$)."
+    },
+    {
+      "label": "Phân dạng & Ví dụ mẫu — Dạng 1: Xác định tâm, bán kính và viết phương trình mặt cầu",
+      "latex": "I(a;b;c) = \\left(-\\frac{A}{2}; -\\frac{B}{2}; -\\frac{C}{2}\\right); \\qquad R = \\sqrt{a^2 + b^2 + c^2 - d}",
+      "note": "**Phương pháp 3 bước:**\n- **Bước 1:** Với phương trình khai triển $x^2+y^2+z^2+Ax+By+Cz+d=0$, chia các hệ số $A, B, C$ cho $-2$ để lấy tâm $I(a; b; c)$.\n- **Bước 2:** Kiểm tra điều kiện $a^2 + b^2 + c^2 - d > 0$ và tính $R = \\sqrt{a^2 + b^2 + c^2 - d}$.\n- **Bước 3:** Nếu viết phương trình mặt cầu biết tâm $I$ và đi qua $A$ (hoặc đường kính $AB$), tính $R = IA$ (hoặc $I = \\text{trung điểm } AB, R = \\frac{AB}{2}$) rồi lắp vào dạng chính tắc.\n\n**Ví dụ mẫu:** Viết phương trình mặt cầu đường kính $AB$ với $A(1; -2; 3)$ và $B(3; 2; -1)$.\n\n**Lời giải chi tiết:** Tâm $I$ là trung điểm $AB$: $I(2; 0; 1)$. Bán kính $R = IA = \\sqrt{(1-2)^2 + (-2-0)^2 + (3-1)^2} = \\sqrt{1 + 4 + 4} = 3$. Phương trình $(S): (x - 2)^2 + y^2 + (z - 1)^2 = 9$."
+    },
+    {
+      "label": "Phân dạng & Ví dụ mẫu — Dạng 2: Tương giao đường thẳng, mặt phẳng với mặt cầu",
+      "latex": "r = \\sqrt{R^2 - d^2(I, (P))}; \\qquad AB = 2\\sqrt{R^2 - d^2(I, d)}",
+      "note": "**Phương pháp 3 bước:**\n- **Bước 1:** Xác định tâm $I$ và bán kính $R$ của mặt cầu $(S)$.\n- **Bước 2:** Tính khoảng cách $h = d(I, (P))$ (mặt phẳng) hoặc $h = d(I, d) = \\frac{|[\\overrightarrow{IA}, \\vec{u}_d]|}{|\\vec{u}_d|}$ (đường thẳng).\n- **Bước 3:** Nếu $h < R$, áp dụng Pytago tính bán kính đường tròn giao tuyến $r = \\sqrt{R^2 - h^2}$ hoặc độ dài dây cung $AB = 2\\sqrt{R^2 - h^2}$.\n\n**Ví dụ mẫu:** Mặt cầu $(S)$ tâm $I(1; 0; -2)$, $R = 5$ cắt mặt phẳng $(P): 2x - 2y + z - 9 = 0$ theo đường tròn bán kính $r$. Tính $r$.\n\n**Lời giải chi tiết:** $h = d(I, (P)) = \\frac{|2(1) - 2(0) + (-2) - 9|}{\\sqrt{4 + 4 + 1}} = \\frac{9}{3} = 3 < 5$. Bán kính đường tròn giao tuyến là $r = \\sqrt{5^2 - 3^2} = 4$."
+    },
+    {
+      "label": "Phân dạng & Ví dụ mẫu — Dạng 3: Cực trị khoảng cách điểm đến mặt cầu & mặt phẳng",
+      "latex": "\\min_{M\\in(P)} (MA + MB) = A'B \\; (A, B \\text{ cùng phía}); \\qquad \\min_{M\\in(S)} MA = |IA - R|",
+      "note": "**Phương pháp 3 bước:**\n- **Bước 1:** Kiểm tra vị trí tương đối: tính $IA$ so với $R$ (đối với mặt cầu), hoặc thay $A, B$ vào vế trái $(P)$ xét dấu tích $f(A)\\cdot f(B)$ (đối với mặt phẳng).\n- **Bước 2:** Nếu $A, B$ cùng phía với $(P)$, tìm hình chiếu $H$ của $A$ lên $(P)$ và lấy đối xứng $A' = 2H - A$.\n- **Bước 3:** Kết luận cực trị: $MA + MB \\ge A'B$ (khi $M = A'B \\cap (P)$), hoặc $\\min MA = |IA - R|, \\max MA = IA + R$.\n\n**Ví dụ mẫu:** Tìm $\\max_{M\\in(S)} MA$ với $A(1; 1; 1)$ và $(S): (x-1)^2 + (y+3)^2 + (z-4)^2 = 4$.\n\n**Lời giải chi tiết:** Tâm $I(1; -3; 4)$, $R = 2$. $IA = \\sqrt{0 + 4^2 + (-3)^2} = 5$. Do đó $\\max MA = IA + R = 5 + 2 = 7$."
     }
   ],
   "hsaStream": {
@@ -51,7 +66,7 @@
   "practice": [
     {
       "id": "t12-cd21-2-q1",
-      "question": "Trong không gian $Oxyz$, mặt cầu $(S): x^2 + y^2 + z^2 - 4x + 2y - 6z + 5 = 0$ có tọa độ tâm $I$ và bán kính $R$ lần lượt là:",
+      "question": "[M1] Trong không gian $Oxyz$, mặt cầu $(S): x^2 + y^2 + z^2 - 4x + 2y - 6z + 5 = 0$ có tọa độ tâm $I$ và bán kính $R$ lần lượt là:",
       "options": [
         "$I(2; -1; 3)$ và $R = 3$",
         "$I(-2; 1; -3)$ và $R = 3$",
@@ -63,7 +78,7 @@
     },
     {
       "id": "t12-cd21-2-q2",
-      "question": "Trong không gian $Oxyz$ (đơn vị trên mỗi trục là kilômét), một trạm kiểm soát không lưu đặt tại tâm $I(1; 2; -1)$ có vùng phủ sóng radar là khối cầu bán kính $R = 5\\text{ km}$. Một máy bay bay theo đường thẳng $d$ đi qua điểm $A(6; 0; 3)$ với vectơ chỉ phương $\\vec{u} = (2; -2; 1)$. Hỏi quãng đường máy bay nằm trong vùng phủ sóng của radar dài bao nhiêu kilômét?",
+      "question": "[M3] Trong không gian $Oxyz$ (đơn vị trên mỗi trục là kilômét), một trạm kiểm soát không lưu đặt tại tâm $I(1; 2; -1)$ có vùng phủ sóng radar là khối cầu bán kính $R = 5\\text{ km}$. Một máy bay bay theo đường thẳng $d$ đi qua điểm $A(6; 0; 3)$ với vectơ chỉ phương $\\vec{u} = (2; -2; 1)$. Hỏi quãng đường máy bay nằm trong vùng phủ sóng của radar dài bao nhiêu kilômét?",
       "options": [
         "8",
         "4",
@@ -75,7 +90,7 @@
     },
     {
       "id": "t12-cd21-2-q3",
-      "question": "Trong không gian $Oxyz$, cho điểm $A(1; -2; 3)$ và mặt cầu $(S): (x-3)^2 + (y+1)^2 + (z-1)^2 = 4$. Điểm $M$ di động trên mặt cầu $(S)$. Độ dài đoạn thẳng $MA$ nhỏ nhất bằng bao nhiêu?",
+      "question": "[M2] Trong không gian $Oxyz$, cho điểm $A(1; -2; 3)$ và mặt cầu $(S): (x-3)^2 + (y+1)^2 + (z-1)^2 = 4$. Điểm $M$ di động trên mặt cầu $(S)$. Độ dài đoạn thẳng $MA$ nhỏ nhất bằng bao nhiêu?",
       "options": [
         "1",
         "3",
@@ -83,7 +98,91 @@
         "2"
       ],
       "correctIndex": 0,
-      "explanation": "Mặt cầu $(S)$ có tâm $I(3; -1; 1)$ và bán kính $R = 2$. Khoảng cách $IA = \\sqrt{(1-3)^2 + (-2+1)^2 + (3-1)^2} = \\sqrt{4 + 1 + 4} = 3 > R$, nên $A$ nằm ngoài mặt cầu. Do đó $\\min MA = IA - R = 3 - 2 = 1$."
+      "explanation": "Mặt cầu $(S)$ có tâm $I(3; -1; 1)$ và bán kính $R = 2$. Khoảng cách $IA = \\sqrt{(1-3)^2 + (-2+1)^2 + (3-1)^2} = \\sqrt{4 + 1 + 4} = 3 > R$, nên $A$ nằm ngoài mặt cầu. Do đó $\\min MA = IA - R = 3 - 2 = 1$. Phương án $3$ là $IA$; $5$ là $\\max MA = IA + R$; $2$ là bán kính $R$."
+    },
+    {
+      "id": "t12-cd21-2-q4",
+      "question": "[M1] Trong không gian $Oxyz$, phương trình mặt cầu có tâm $I(1; -2; 3)$ và đi qua điểm $A(3; 0; 2)$ là:",
+      "options": [
+        "$(x - 1)^2 + (y + 2)^2 + (z - 3)^2 = 9$",
+        "$(x - 1)^2 + (y + 2)^2 + (z - 3)^2 = 3$",
+        "$(x + 1)^2 + (y - 2)^2 + (z + 3)^2 = 9$",
+        "$(x - 3)^2 + y^2 + (z - 2)^2 = 9$"
+      ],
+      "correctIndex": 0,
+      "explanation": "Bán kính mặt cầu $R = IA = \\sqrt{(3-1)^2 + (0+2)^2 + (2-3)^2} = \\sqrt{4 + 4 + 1} = 3$, suy ra $R^2 = 9$. Phương trình mặt cầu là $(x - 1)^2 + (y + 2)^2 + (z - 3)^2 = 9$. Phương án B quên bình phương $R$; C sai dấu tọa độ tâm; D lấy nhầm tâm là $A$."
+    },
+    {
+      "id": "t12-cd21-2-q5",
+      "question": "[M1] (Điền đáp án số) Trong không gian $Oxyz$, mặt cầu $(S): x^2 + y^2 + z^2 - 6x + 2y - 4z - 2 = 0$ có bán kính $R$ bằng bao nhiêu?",
+      "options": [
+        "4",
+        "16",
+        "2",
+        "6"
+      ],
+      "correctIndex": 0,
+      "explanation": "Tâm của mặt cầu là $I(3; -1; 2)$ và $d = -2$. Bán kính $R = \\sqrt{3^2 + (-1)^2 + 2^2 - (-2)} = \\sqrt{9 + 1 + 4 + 2} = \\sqrt{16} = 4$. Phương án $16$ quên khai căn; $2$ nhầm $d = 2$ (cho $\\sqrt{12}$ hoặc tính sai)."
+    },
+    {
+      "id": "t12-cd21-2-q6",
+      "question": "[M2] Trong không gian $Oxyz$, mặt phẳng $(P): 2x - y + 2z - 3 = 0$ cắt mặt cầu $(S): (x-1)^2 + (y+2)^2 + (z-1)^2 = 25$ theo giao tuyến là một đường tròn $(C)$. Bán kính $r$ của đường tròn $(C)$ bằng:",
+      "options": [
+        "$2\\sqrt{6}$",
+        "$\\sqrt{26}$",
+        "$4$",
+        "$1$"
+      ],
+      "correctIndex": 0,
+      "explanation": "Mặt cầu $(S)$ có tâm $I(1; -2; 1)$ và bán kính $R = 5$. Khoảng cách từ $I$ đến $(P)$ là $h = d(I, (P)) = \\frac{|2(1) - (-2) + 2(1) - 3|}{\\sqrt{2^2 + (-1)^2 + 2^2}} = \\frac{3}{3} = 1$. Bán kính đường tròn giao tuyến là $r = \\sqrt{R^2 - h^2} = \\sqrt{25 - 1} = \\sqrt{24} = 2\\sqrt{6}$. Phương án B cộng nhầm $R^2 + h^2$; D lấy nhầm khoảng cách $h = 1$."
+    },
+    {
+      "id": "t12-cd21-2-q7",
+      "question": "[M2] Trong không gian $Oxyz$, cho mặt cầu $(S): (x - 1)^2 + (y - 2)^2 + (z + 1)^2 = 9$ và điểm $A(2; 4; 1)$. Xét 4 khẳng định sau:\n(a) Tâm của $(S)$ là $I(1; 2; -1)$ và bán kính $R = 3$.\n(b) Điểm $A(2; 4; 1)$ nằm bên ngoài mặt cầu $(S)$.\n(c) Mặt phẳng tiếp diện của $(S)$ tại điểm $A$ có một vectơ pháp tuyến là $\\vec{n} = (1; 2; 2)$.\n(d) Khoảng cách lớn nhất từ $A$ đến một điểm $M$ thuộc $(S)$ bằng $6$.\nTổ hợp Đúng/Sai theo thứ tự (a)-(b)-(c)-(d) đúng là:",
+      "options": [
+        "Đúng – Sai – Đúng – Đúng",
+        "Đúng – Đúng – Đúng – Đúng",
+        "Đúng – Sai – Sai – Đúng",
+        "Đúng – Sai – Đúng – Sai"
+      ],
+      "correctIndex": 0,
+      "explanation": "(a) Đúng. (b) Sai vì $IA = \\sqrt{(2-1)^2 + (4-2)^2 + (1+1)^2} = \\sqrt{1 + 4 + 4} = 3 = R$, nên $A$ nằm ngay trên mặt cầu $(S)$. (c) Đúng vì mặt phẳng tiếp diện tại $A$ vuông góc với bán kính $IA$, nhận $\\overrightarrow{IA} = (1; 2; 2)$ làm vectơ pháp tuyến. (d) Đúng vì $\\max_{M\\in(S)} MA = IA + R = 3 + 3 = 6$."
+    },
+    {
+      "id": "t12-cd21-2-q8",
+      "question": "[M2] (Điền đáp án số) Trong không gian $Oxyz$, có bao nhiêu giá trị nguyên của tham số $m$ để phương trình $x^2 + y^2 + z^2 - 2mx + 4y - 2z + 2m^2 - 4 = 0$ là phương trình của một mặt cầu có bán kính $R < 3$?",
+      "options": [
+        "4",
+        "5",
+        "6",
+        "3"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ta có $a = m, b = -2, c = 1$ và $d = 2m^2 - 4$. Điều kiện tồn tại mặt cầu có bán kính $R < 3$ là $0 < a^2 + b^2 + c^2 - d < 9 \\Leftrightarrow 0 < m^2 + 4 + 1 - (2m^2 - 4) < 9 \\Leftrightarrow 0 < 9 - m^2 < 9 \\Leftrightarrow 0 < m^2 < 9$. Vì $m \\in \\mathbb{Z}$ nên $m \\in \\{-2; -1; 1; 2\\}$, có $4$ giá trị. Phương án $5$ quên loại $m = 0$ (tại $m=0$ thì $R = 3$); $6$ hoặc $3$ đếm sai đầu mút."
+    },
+    {
+      "id": "t12-cd21-2-q9",
+      "question": "[M3] Trong không gian $Oxyz$, cho mặt phẳng $(P): x + y + z - 3 = 0$ và hai điểm $A(1; 2; 3)$, $B(2; 1; 4)$. Gọi $M$ là điểm di động trên mặt phẳng $(P)$. Xét 4 khẳng định sau:\n(a) Hai điểm $A$ và $B$ nằm khác phía đối với mặt phẳng $(P)$.\n(b) Hình chiếu vuông góc của $A$ lên $(P)$ là điểm $H(0; 1; 2)$.\n(c) Điểm đối xứng của $A$ qua $(P)$ là $A'(-1; 0; 1)$.\n(d) Giá trị nhỏ nhất của tổng $MA + MB$ bằng $\\sqrt{19}$.\nTổ hợp Đúng/Sai theo thứ tự (a)-(b)-(c)-(d) đúng là:",
+      "options": [
+        "Sai – Đúng – Đúng – Đúng",
+        "Đúng – Đúng – Đúng – Đúng",
+        "Sai – Đúng – Sai – Đúng",
+        "Sai – Sai – Đúng – Đúng"
+      ],
+      "correctIndex": 0,
+      "explanation": "(a) Sai vì thay $A, B$ vào vế trái $(P)$ được $1+2+3-3 = 3 > 0$ và $2+1+4-3 = 4 > 0$ (cùng dấu nên cùng phía). (b) Đúng vì đường thẳng qua $A$ vuông góc $(P)$ là $(1+t; 2+t; 3+t)$, giao $(P)$ khi $6 + 3t - 3 = 0 \\Leftrightarrow t = -1 \\Rightarrow H(0; 1; 2)$. (c) Đúng vì $A' = 2H - A = (-1; 0; 1)$. (d) Đúng vì $\\min(MA + MB) = A'B = \\sqrt{(2+1)^2 + (1-0)^2 + (4-1)^2} = \\sqrt{19}$."
+    },
+    {
+      "id": "t12-cd21-2-q10",
+      "question": "[M3] (Điền đáp án số) Trong không gian $Oxyz$ (đơn vị trên mỗi trục là mét), một thiết bị phát sóng Wi-Fi đặt tại điểm $I(0; 0; 3)$ có vùng phủ sóng là khối cầu bán kính $R = 5\\text{ m}$. Diện tích phần mặt sàn $(Oxy): z = 0$ nhận được sóng Wi-Fi bằng $k\\pi\\;(\\text{m}^2)$. Giá trị của $k$ bằng bao nhiêu?",
+      "options": [
+        "16",
+        "25",
+        "9",
+        "4"
+      ],
+      "correctIndex": 0,
+      "explanation": "Khoảng cách từ tâm phát sóng $I(0; 0; 3)$ đến mặt sàn $(Oxy): z = 0$ là $h = 3\\text{ m}$. Giao của khối cầu phủ sóng với mặt sàn là hình tròn có bán kính $r = \\sqrt{R^2 - h^2} = \\sqrt{5^2 - 3^2} = 4\\text{ m}$. Diện tích vùng phủ sóng trên mặt sàn là $S = \\pi r^2 = 16\\pi\\;(\\text{m}^2)$, suy ra $k = 16$. Phương án $25$ lấy nhầm $R^2$; $4$ là bán kính $r$."
     }
   ]
 }

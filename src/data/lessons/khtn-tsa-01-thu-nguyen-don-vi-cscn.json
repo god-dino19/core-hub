@@ -58,6 +58,66 @@
       "options": ["$2{,}400\\text{ m}^2$", "$0{,}2400\\text{ m}^2$", "$0{,}02400\\text{ m}^2$", "$0{,}002400\\text{ m}^2$"],
       "correctIndex": 2,
       "explanation": "$1\\text{ cm}^2 = 10^{-4}\\text{ m}^2 \\Rightarrow 240{,}0\\text{ cm}^2 = 240{,}0 \\times 10^{-4} = 0{,}02400\\text{ m}^2$."
+    },
+    {
+      "id": "khtn1-q5",
+      "question": "[Chùm thực nghiệm - Câu 1] Trong thí nghiệm đo khối lượng riêng của một hợp kim hình trụ đặc, học sinh ghi được bảng số liệu sau:\n| Lần đo | Khối lượng $m\\ (\\text{g})$ | Đường kính $d\\ (\\text{cm})$ | Chiều cao $h\\ (\\text{cm})$ |\n| --- | --- | --- | --- |\n| 1 | $156{,}4$ | $2{,}00$ | $6{,}20$ |\n| 2 | $156{,}8$ | $2{,}02$ | $6{,}18$ |\n| 3 | $156{,}6$ | $1{,}98$ | $6{,}22$ |\nGiá trị trung bình của khối lượng $m$ viết theo đúng số chữ số có nghĩa của phép đo là:",
+      "options": [
+        "$156{,}6\\text{ g}$ (4 CSCN)",
+        "$156{,}60\\text{ g}$ (5 CSCN)",
+        "$157\\text{ g}$ (3 CSCN)",
+        "$156{,}600\\text{ g}$ (6 CSCN)"
+      ],
+      "correctIndex": 0,
+      "explanation": "Trung bình cộng $\\bar{m} = (156{,}4 + 156{,}8 + 156{,}6)/3 = 156{,}6\\text{ g}$. Mỗi phép đo $m$ có 1 chữ số thập phân (4 CSCN) nên kết quả trung bình giữ 1 chữ số thập phân là $156{,}6\\text{ g}$ (4 CSCN)."
+    },
+    {
+      "id": "khtn1-q6",
+      "question": "[Chùm thực nghiệm - Câu 2] Dựa vào bảng số liệu thí nghiệm trên với giá trị trung bình $\\bar{m} = 156{,}6\\text{ g}$, $\\bar{d} = 2{,}00\\text{ cm}$ và $\\bar{h} = 6{,}20\\text{ cm}$. Thể tích hình trụ $V = \\frac{\\pi \\bar{d}^2 \\bar{h}}{4}$ tính theo $\\text{cm}^3$ và làm tròn đúng quy tắc CSCN là:",
+      "options": [
+        "$19{,}478\\text{ cm}^3$",
+        "$19{,}48\\text{ cm}^3$",
+        "$19{,}5\\text{ cm}^3$",
+        "$19\\text{ cm}^3$"
+      ],
+      "correctIndex": 2,
+      "explanation": "$V = \\frac{\\pi \\times (2{,}00)^2 \\times 6{,}20}{4} = 6{,}20\\pi \\approx 19{,}47787\\text{ cm}^3$. Cả $\\bar{d} = 2{,}00$ và $\\bar{h} = 6{,}20$ đều có 3 CSCN ($\\pi$ và $4$ có vô hạn CSCN), nên kết quả giữ 3 CSCN là $19{,}5\\text{ cm}^3$."
+    },
+    {
+      "id": "khtn1-q7",
+      "question": "[Chùm thực nghiệm - Câu 3] Từ $\\bar{m} = 156{,}6\\text{ g}$ và $V = 19{,}5\\text{ cm}^3$, khối lượng riêng $\\rho = m/V$ của hợp kim đổi sang đơn vị chuẩn SI ($\\text{kg/m}^3$) và làm tròn theo 3 CSCN là:",
+      "options": [
+        "$8{,}03\\text{ kg/m}^3$",
+        "$80{,}3\\text{ kg/m}^3$",
+        "$803\\text{ kg/m}^3$",
+        "$8{,}03 \\times 10^3\\text{ kg/m}^3$"
+      ],
+      "correctIndex": 3,
+      "explanation": "$\\rho = \\frac{156{,}6\\text{ g}}{19{,}5\\text{ cm}^3} = 8{,}03\\text{ g/cm}^3$. Đổi sang SI: $1\\text{ g/cm}^3 = 10^{-3}\\text{ kg}/10^{-6}\\text{ m}^3 = 10^3\\text{ kg/m}^3 \\Rightarrow \\rho = 8{,}03 \\times 10^3\\text{ kg/m}^3$."
+    },
+    {
+      "id": "khtn1-q8",
+      "question": "Trong phương trình khí lý tưởng $pV = nRT$, thứ nguyên của tích $pV$ trùng với thứ nguyên của đại lượng vật lý nào sau đây?",
+      "options": [
+        "Công suất ($M L^2 T^{-3}$)",
+        "Công và Năng lượng ($M L^2 T^{-2}$)",
+        "Áp suất ($M L^{-1} T^{-2}$)",
+        "Động lượng ($M L T^{-1}$)"
+      ],
+      "correctIndex": 1,
+      "explanation": "$[pV] = (M L^{-1} T^{-2}) \\cdot L^3 = M L^2 T^{-2}$, chính là thứ nguyên của Công và Năng lượng ($\\text{J}$)."
+    },
+    {
+      "id": "khtn1-q9",
+      "question": "Một dung dịch chuẩn có nồng độ $2{,}50\\text{ mg/mL}$. Khi quy đổi sang đơn vị $\\text{kg/m}^3$, giá trị đúng là:",
+      "options": [
+        "$0{,}250\\text{ kg/m}^3$",
+        "$2{,}50\\text{ kg/m}^3$",
+        "$25{,}0\\text{ kg/m}^3$",
+        "$250\\text{ kg/m}^3$"
+      ],
+      "correctIndex": 1,
+      "explanation": "$2{,}50\\text{ mg/mL} = \\frac{2{,}50 \\times 10^{-6}\\text{ kg}}{10^{-6}\\text{ m}^3} = 2{,}50\\text{ kg/m}^3$."
     }
   ]
 }

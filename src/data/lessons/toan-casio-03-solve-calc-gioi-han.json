@@ -14,6 +14,21 @@
       "label": "Mẹo bấm Giới hạn bằng CALC",
       "latex": "\\lim_{x \\to a^+} f(x) \\approx f(a + 10^{-6}); \\qquad \\lim_{x \\to +\\infty} f(x) \\approx f(10^9)",
       "note": "Nếu kết quả có dạng $1{,}23\\times 10^{-8}$ $\\to$ Giới hạn bằng $0$; dạng $10^{12}$ $\\to$ $\\pm\\infty$."
+    },
+    {
+      "label": "Phân dạng & Ví dụ mẫu — Dạng 1: Dò nhiều nghiệm bằng SOLVE kết hợp chia nhân tử (X - A)",
+      "latex": "\\frac{f(X)}{X - A} = 0 \\xrightarrow{\\text{SOLVE}} x_2 \\to B \\implies \\frac{f(X)}{(X - A)(X - B)} = 0",
+      "note": "**Phương pháp 3 bước:** Bước 1: Nhập phương trình $f(X) = 0$ (hoặc vế trái $-$ vế phải), bấm `SHIFT + CALC` (`SOLVE`), nhập giá trị khởi tạo `x0` trong tập xác định để tìm nghiệm $x_1$, lưu vào `A`. Bước 2: Sửa biểu thức thành `f(X) ÷ (X - A)` rồi bấm `SOLVE` lần 2 (thử `x0` khác) để tìm nghiệm $x_2$, lưu vào `B`. Bước 3: Lặp lại chia cho `(X - B)` đến khi máy báo `Can't Solve` (hết nghiệm thực).\\n\\n**Ví dụ mẫu:** Tìm tổng các nghiệm của phương trình $2^{x^2 - 3x} = 4$.\\n\\n**Lời giải chi tiết:** Nhập `2^(X^2 - 3X) - 4`, bấm `SOLVE` với `x0 = 5` ra $x_1 = 3{,}56155...$, lưu vào `A`. Sửa biểu thức thành `(2^(X^2 - 3X) - 4) ÷ (X - A)`, bấm `SOLVE` với `x0 = -2` ra $x_2 = -0{,}56155...$, lưu vào `B`. Tổng hai nghiệm `A + B = 3`."
+    },
+    {
+      "label": "Phân dạng & Ví dụ mẫu — Dạng 2: Cô lập tham số m bằng TABLE kết hợp CALC",
+      "latex": "f(x, m) = 0 \\iff m = g(x) \\quad (\\text{quét } g(x) \\text{ trên miền xác định } D)",
+      "note": "**Phương pháp 3 bước:** Bước 1: Biến đổi phương trình về dạng cô lập $m = g(x)$. Bước 2: Vào `TABLE` nhập $g(x)$, quét trên tập xác định $D$ (với `Step = (End - Start)/44`) để vẽ phác bảng biến thiên của $g(x)$. Bước 3: Dựa vào các giá trị cực trị và giới hạn tại biên (kiểm tra thêm bằng `CALC` tại $\\pm 10^9$ hoặc $a \\pm 10^{-6}$) để chốt khoảng giá trị của $m$.\\n\\n**Ví dụ mẫu:** Tìm tất cả giá trị $m$ để phương trình $x^3 - 3x = m$ có $3$ nghiệm phân biệt.\\n\\n**Lời giải chi tiết:** Cô lập $m = g(x) = x^3 - 3x$. Quét `TABLE` từ `-3` đến `3` (`Step = 0,5`): thấy $g(x)$ tăng lên cực đại $g(-1) = 2$, giảm xuống cực tiểu $g(1) = -2$, rồi tăng lên $+\\infty$. Đường thẳng $y = m$ cắt đồ thị tại 3 điểm phân biệt khi $-2 < m < 2$."
+    },
+    {
+      "label": "Phân dạng & Ví dụ mẫu — Dạng 3: Tính giới hạn hàm số dạng 0/0 và ∞/∞ bằng CALC",
+      "latex": "x \\to a^\\pm \\implies x = a \\pm 10^{-6} \\quad | \\quad x \\to \\pm\\infty \\implies x = \\pm 10^9",
+      "note": "**Phương pháp 3 bước:** Bước 1: Nhập biểu thức hàm $f(x)$ vào màn hình tính toán (`Calculate`). Bước 2: Bấm phím `CALC`; nếu $x \\to a^+$ nhập $a + 10^{-6}$, nếu $x \\to a^-$ nhập $a - 10^{-6}$, nếu $x \\to \\pm\\infty$ nhập $\\pm 10^9$. Bước 3: Đọc kết quả: số hữu hạn đẹp thì làm tròn phân số; cỡ $10^{-8}$ trở xuống là $0$; cỡ $10^9$ trở lên là $\\pm\\infty$.\\n\\n**Ví dụ mẫu:** Tính $L = \\lim_{x \\to 1} \\frac{x^3 - 1}{\\sqrt{x + 3} - 2}$.\\n\\n**Lời giải chi tiết:** Nhập `(X^3 - 1) ÷ (√(X + 3) - 2)`. Bấm `CALC` nhập `X = 1 + 10^(-6)` (`1.000001`). Máy hiển thị `12.000006...`, suy ra $L = 12$."
     }
   ],
   "hsaStream": {
@@ -33,17 +48,88 @@
   "practice": [
     {
       "id": "casio3-q1",
-      "question": "Để tính nhanh giới hạn $\\lim_{x \\to 2^+} \\frac{\\sqrt{x+2} - 2}{x - 2}$ bằng phím `CALC`, giá trị $x$ hợp lý nhất cần nhập là:",
+      "question": "[M1] Để tính nhanh giới hạn $\\lim_{x \\to 2^+} \\frac{\\sqrt{x+2} - 2}{x - 2}$ bằng phím `CALC`, giá trị $x$ hợp lý nhất cần nhập là:",
       "options": ["$x = 2$", "$x = 2 + 10^{-6}$", "$x = 2 - 10^{-6}$", "$x = 10^9$"],
       "correctIndex": 1,
-      "explanation": "Giới hạn phải $x \\to 2^+$ nhập $x = 2 + 10^{-6} = 2{,}000001$ (kết quả $\\approx 0{,}25 = 1/4$)."
+      "explanation": "Giới hạn phải $x \\to 2^+$ nhập $x = 2 + 10^{-6} = 2{,}000001$ (kết quả $\\approx 0{,}25 = 1/4$). Nhập $x = 2$ gây lỗi `Math ERROR` (chia cho 0); $2 - 10^{-6}$ là giới hạn trái $2^-$; $10^9$ dùng cho $x \\to +\\infty$."
     },
     {
       "id": "casio3-q2",
-      "question": "Khi bấm `CALC` tại $x = 10^9$ cho một phân thức hữu tỉ và máy hiển thị `3.000000001`, điều đó chứng tỏ:",
+      "question": "[M1] Khi bấm `CALC` tại $x = 10^9$ cho một phân thức hữu tỉ và máy hiển thị `3.000000001`, điều đó chứng tỏ:",
       "options": ["Hàm số có tiệm cận đứng $x = 3$", "Hàm số có tiệm cận ngang $y = 3$ khi $x \\to +\\infty$", "Hàm số không có giới hạn", "Giới hạn bằng $0$"],
       "correctIndex": 1,
-      "explanation": "$\\lim_{x\\to +\\infty} f(x) = 3$ nên đường thẳng $y = 3$ là tiệm cận ngang."
+      "explanation": "Khi $x = 10^9$ (đại diện $x \\to +\\infty$), giá trị hàm số tiến sát về $3$, tức $\\lim_{x\\to +\\infty} f(x) = 3$ nên đường thẳng $y = 3$ là tiệm cận ngang. Tiệm cận đứng phải là $x = x_0$ làm mẫu bằng 0; hai phương án còn lại đều sai với kết quả hiển thị."
+    },
+    {
+      "id": "casio3-q3",
+      "question": "[M1] Sau khi dùng `SOLVE` tìm được nghiệm thứ nhất $x_1$ của phương trình $f(x) = 0$ và lưu vào biến `A`, để dò tiếp nghiệm thứ hai $x_2 \\neq x_1$, ta sửa biểu thức trên màn hình thành:",
+      "options": ["$f(X) \\cdot (X - A)$", "$\\dfrac{f(X)}{X - A}$", "$f(X) + A$", "$f(X - A)$"],
+      "correctIndex": 1,
+      "explanation": "Chia $f(X)$ cho $(X - A)$ giúp triệt tiêu nghiệm $x_1 = A$ (tại $X = A$ biểu thức không xác định nên thuật toán Newton của `SOLVE` sẽ né $A$ và hội tụ về nghiệm khác). Nhân $(X - A)$ làm $A$ thành nghiệm kép; cộng $A$ hay dịch $f(X - A)$ làm thay đổi tập nghiệm."
+    },
+    {
+      "id": "casio3-q4",
+      "question": "[M2] Dùng `CALC` để tính giới hạn $L = \\lim_{x \\to 0} \\frac{e^{2x} - 1}{\\sin(3x)}$ (máy tính ở chế độ Radian). Giá trị của $L$ là:",
+      "options": ["$\\dfrac{2}{3}$", "$\\dfrac{3}{2}$", "$1$", "$0$"],
+      "correctIndex": 0,
+      "explanation": "Đặt máy ở chế độ `R`. Nhập `(e^(2X) - 1) ÷ sin(3X)`, bấm `CALC` tại `X = 10^(-6)`. Máy hiển thị `0.666667...` $= \\frac{2}{3}$. Các đáp án $\\frac{3}{2}$ (lộn tử mẫu), $1$ và $0$ đều sai."
+    },
+    {
+      "id": "casio3-q5",
+      "question": "[M2] Điền đáp án số: Dùng `SOLVE` tìm nghiệm dương của phương trình $\\log_2(x + 3) + x = 5$, sau đó tính giá trị $P = x^2 + 1$ (làm tròn kết quả đến hàng phần trăm).",
+      "options": ["$7{,}41$", "$6{,}41$", "$8{,}28$", "$5{,}53$"],
+      "correctIndex": 0,
+      "explanation": "Nhập `log_2(X + 3) + X - 5`, bấm `SOLVE` với `x0 = 2`. Máy trả về nghiệm $x \\approx 2{,}532158$ (lưu vào `A`). Tính `A^2 + 1` được $7{,}4118... \\approx 7{,}41$. Các đáp án $6{,}41$ (quên $+1$), $8{,}28$ và $5{,}53$ đều sai."
+    },
+    {
+      "id": "casio3-q6",
+      "question": "[M2] Khi dùng `SOLVE` cho phương trình $\\ln(x - 2) = 3 - x$, nếu chọn giá trị khởi tạo `x0 = 1`, máy tính sẽ báo lỗi gì và cách khắc phục là gì?",
+      "options": [
+        "Báo `Math ERROR` (hoặc `Can't Solve`); khắc phục bằng cách chọn `x0 > 2` (ví dụ `x0 = 3`).",
+        "Báo `Syntax ERROR`; khắc phục bằng cách đổi sang chế độ Radian.",
+        "Máy tự động tìm ra nghiệm đúng $x \\approx 2{,}79$.",
+        "Báo `Stack ERROR`; khắc phục bằng cách bấm `AC` và tính lại."
+      ],
+      "correctIndex": 0,
+      "explanation": "Điều kiện xác định của $\\ln(x - 2)$ là $x > 2$. Tại `x0 = 1`, biểu thức $x - 2 = -1 < 0$ nằm ngoài tập xác định nên `SOLVE` báo lỗi ngay lập tức; chỉ cần nhập `x0 = 3` (thuộc $(2; +\\infty)$) là máy hội tụ về nghiệm $x \\approx 2{,}7919$. Các phương án khác mô tả sai nguyên nhân lỗi."
+    },
+    {
+      "id": "casio3-q7",
+      "question": "[M2] Đánh giá tính đúng/sai của 4 mệnh đề sau khi dùng `CALC` tính giới hạn của hàm số $f(x) = \\frac{2x^2 - 5x + 2}{x^2 - 4}$:\n(a) Khi bấm `CALC` tại $x = 2 + 10^{-6}$, kết quả xấp xỉ $0{,}75 = \\frac{3}{4}$.\n(b) Đường thẳng $x = 2$ là tiệm cận đứng của đồ thị hàm số.\n(c) Khi bấm `CALC` tại $x = -2 + 10^{-6}$, kết quả có độ lớn cỡ $10^6$, chứng tỏ $x = -2$ là tiệm cận đứng.\n(d) Khi bấm `CALC` tại $x = 10^9$, kết quả xấp xỉ $2$, chứng tỏ $y = 2$ là tiệm cận ngang.",
+      "options": [
+        "(a) Đúng, (b) Sai, (c) Đúng, (d) Đúng",
+        "(a) Đúng, (b) Đúng, (c) Đúng, (d) Đúng",
+        "(a) Sai, (b) Sai, (c) Đúng, (d) Đúng",
+        "(a) Đúng, (b) Sai, (c) Sai, (d) Đúng"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ta có $f(x) = \\frac{(x-2)(2x-1)}{(x-2)(x+2)} = \\frac{2x-1}{x+2}$ ($x \\neq \\pm 2$). (a) Đúng: $\\lim_{x\\to 2} f(x) = \\frac{3}{4} = 0{,}75$. (b) Sai: vì giới hạn tại $x \\to 2$ hữu hạn ($0{,}75$), $x = 2$ không phải tiệm cận đứng. (c) Đúng: $\\lim_{x\\to -2^+} f(x) = -\\infty$, máy ra $\\approx -1{,}25\\times 10^6$. (d) Đúng: $\\lim_{x\\to +\\infty} f(x) = 2$."
+    },
+    {
+      "id": "casio3-q8",
+      "question": "[M3] Điền đáp án số: Biết phương trình $e^x + x = 4$ có nghiệm duy nhất $x_0$. Dùng `SOLVE` tìm $x_0$, lưu vào biến `A`, rồi tính giá trị $T = x_0^3 + 2x_0$ (làm tròn kết quả đến hàng phần trăm).",
+      "options": ["$3{,}39$", "$2{,}15$", "$4{,}00$", "$3{,}24$"],
+      "correctIndex": 0,
+      "explanation": "Nhập `e^X + X - 4`, bấm `SOLVE` với `x0 = 1` thu được $x_0 \\approx 1{,}073729$, lưu vào `A`. Tính `A^3 + 2A` được $3{,}3854... \\approx 3{,}39$. Các số $2{,}15$ (gần $2x_0$), $4{,}00$ và $3{,}24$ đều sai."
+    },
+    {
+      "id": "casio3-q9",
+      "question": "[M3] Cho phương trình $2\\sqrt{x^2 + 1} - x = m$. Bằng cách cô lập $m$ và dùng `TABLE` kết hợp `CALC` tại $\\pm 10^9$, giá trị nhỏ nhất của $m$ để phương trình có nghiệm thực là:",
+      "options": ["$\\sqrt{3}$", "$2$", "$1$", "$0$"],
+      "correctIndex": 0,
+      "explanation": "Đặt $g(x) = 2\\sqrt{x^2 + 1} - x$. Quét `TABLE` trên $[-5; 5]$ thấy $g(x)$ giảm rồi tăng, đạt cực tiểu quanh $x \\approx 0{,}577$ ($= \\frac{1}{\\sqrt{3}}$). Thu hẹp quanh $[0{,}5; 0{,}7]$ thấy $\\min g(x) = g\\left(\\frac{1}{\\sqrt{3}}\\right) = 2\\sqrt{\\frac{4}{3}} - \\frac{1}{\\sqrt{3}} = \\frac{3}{\\sqrt{3}} = \\sqrt{3} \\approx 1{,}732$. Khi $x \\to \\pm\\infty$, $g(x) \\to +\\infty$. Vậy PT có nghiệm khi $m \\ge \\sqrt{3}$. Các giá trị $2$ ($=g(0)$), $1$, $0$ đều sai."
+    },
+    {
+      "id": "casio3-q10",
+      "question": "[M3] Đánh giá tính đúng/sai của 4 mệnh đề sau khi dùng `SOLVE` và `CALC` giải phương trình $3^{x^2 - 4} = 5^{x - 2}$:\n(a) Phương trình luôn có một nghiệm nguyên $x = 2$.\n(b) Khi chia biểu thức vế trái trừ vế phải cho $(X - 2)$ rồi bấm `SOLVE`, máy tìm được thêm một nghiệm âm.\n(c) Tổng tất cả các nghiệm thực của phương trình lớn hơn $1$.\n(d) Nếu nhập $\\ln(3^{x^2-4}) - \\ln(5^{x-2}) = 0$ (lấy logarit tự nhiên hai vế) thì vẫn tìm được đầy đủ tập nghiệm tương đương.",
+      "options": [
+        "(a) Đúng, (b) Đúng, (c) Đúng, (d) Đúng",
+        "(a) Đúng, (b) Sai, (c) Đúng, (d) Đúng",
+        "(a) Đúng, (b) Đúng, (c) Sai, (d) Đúng",
+        "(a) Đúng, (b) Đúng, (c) Đúng, (d) Sai"
+      ],
+      "correctIndex": 0,
+      "explanation": "Lấy $\\ln$ hai vế: $(x^2 - 4)\\ln 3 = (x - 2)\\ln 5 \\iff (x - 2)[(x + 2)\\ln 3 - \\ln 5] = 0$. (a) Đúng: $x_1 = 2$. (b) Đúng: chia cho $(X-2)$ rồi `SOLVE` ra $x_2 = \\log_3 5 - 2 \\approx 1{,}465 - 2 = -0{,}535 < 0$. (c) Đúng: tổng hai nghiệm $x_1 + x_2 = \\log_3 5 \\approx 1{,}465 > 1$. (d) Đúng: vì $3^{x^2-4} > 0, 5^{x-2} > 0$ với mọi $x \\in \\mathbb{R}$ nên lấy $\\ln$ hai vế là phép biến đổi tương đương (và giúp `SOLVE` hội tụ nhanh, tránh tràn số mũ lớn)."
     }
   ]
 }

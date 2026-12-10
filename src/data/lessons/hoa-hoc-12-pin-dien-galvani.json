@@ -31,6 +31,21 @@
       "label": "Vai trò cầu muối (KCl / KNO3 bão hòa)",
       "latex": "\\text{Anion } (\\text{Cl}^-,\\ \\text{NO}_3^-) \\xrightarrow{} \\text{Anode}; \\quad \\text{Cation } (\\text{K}^+) \\xrightarrow{} \\text{Cathode}",
       "note": "Cầu muối giúp khép kín mạch điện và trung hòa điện tích hai dung dịch bán pin khi pin hoạt động."
+    },
+    {
+      "label": "Phân dạng & Ví dụ mẫu — Dạng 1: Dự đoán chiều phản ứng oxi hóa – khử bằng quy tắc alpha",
+      "latex": "E^\\circ_{\\text{pin}} = E^\\circ_{\\text{oxi hóa mạnh/khử yếu}} - E^\\circ_{\\text{oxi hóa yếu/khử mạnh}} > 0",
+      "note": "**Phương pháp 3 bước**:\n- Bước 1: Sắp xếp các cặp oxi hóa – khử theo chiều tăng dần thế điện cực chuẩn $E^\\circ$ từ trái sang phải.\n- Bước 2: Áp dụng quy tắc alpha ($\\alpha$): chất khử có $E^\\circ$ nhỏ hơn tác dụng với chất oxi hóa có $E^\\circ$ lớn hơn.\n- Bước 3: Kiểm tra sản phẩm (đặc biệt lưu ý cặp $\\text{Fe}^{3+}/\\text{Fe}^{2+}$ nằm giữa $\\text{Cu}^{2+}/\\text{Cu}$ và $\\text{Ag}^+/\\text{Ag}$).\n\n**Ví dụ mẫu**: Cho $E^\\circ_{\\text{Cu}^{2+}/\\text{Cu}} = +0,340\\text{ V}$, $E^\\circ_{\\text{Fe}^{3+}/\\text{Fe}^{2+}} = +0,771\\text{ V}$, $E^\\circ_{\\text{Ag}^+/\\text{Ag}} = +0,799\\text{ V}$. Viết phản ứng tự diễn biến khi cho $\\text{Cu}$ vào dung dịch $\\text{Fe(NO}_3)_3$ dư.\n\n**Lời giải chi tiết**: Vì $+0,340 < +0,771$, $\\text{Cu}$ khử $\\text{Fe}^{3+}$ theo phản ứng: $\\text{Cu} + 2\\text{Fe}^{3+} \\rightarrow \\text{Cu}^{2+} + 2\\text{Fe}^{2+}$."
+    },
+    {
+      "label": "Phân dạng & Ví dụ mẫu — Dạng 2: Xác định cực, phương trình điện cực và tính sức điện động chuẩn",
+      "latex": "E^\\circ_{\\text{pin}} = E^\\circ_{\\text{cathode}} - E^\\circ_{\\text{anode}}",
+      "note": "**Phương pháp 3 bước**:\n- Bước 1: So sánh $E^\\circ$: cặp có $E^\\circ$ nhỏ hơn là **Anode ($-$)** (xảy ra oxi hóa), cặp có $E^\\circ$ lớn hơn là **Cathode ($+$)** (xảy ra khử).\n- Bước 2: Viết bán phản ứng ở mỗi điện cực và hướng dòng electron mạch ngoài (từ Anode $\\rightarrow$ Cathode).\n- Bước 3: Tính $E^\\circ_{\\text{pin}} = E^\\circ_{\\text{cathode}} - E^\\circ_{\\text{anode}}$ (tuyệt đối không nhân hệ số phương trình vào $E^\\circ$).\n\n**Ví dụ mẫu**: Tính $E^\\circ_{\\text{pin}}$ của pin Galvani $\\text{Zn}-\\text{Ag}$ biết $E^\\circ_{\\text{Zn}^{2+}/\\text{Zn}} = -0,762\\text{ V}$ và $E^\\circ_{\\text{Ag}^+/\\text{Ag}} = +0,799\\text{ V}$.\n\n**Lời giải chi tiết**: Anode là $\\text{Zn}$, Cathode là $\\text{Ag}$. $E^\\circ_{\\text{pin}} = +0,799 - (-0,762) = 1,561\\text{ V}$."
+    },
+    {
+      "label": "Phân dạng & Ví dụ mẫu — Dạng 3: Liên hệ biến thiên khối lượng điện cực khi pin hoạt động",
+      "latex": "n_e = \\frac{n_{\\text{kim loại anode tan}}}{z_1} \\text{ (sai: nhân } z_1\\text{)} \\implies n_{\\text{e trao đổi}} = z_1 \\cdot n_{\\text{anode tan}} = z_2 \\cdot n_{\\text{cathode bám}}",
+      "note": "**Phương pháp 3 bước**:\n- Bước 1: Tính số mol kim loại tan ở anode hoặc kim loại bám thêm ở cathode.\n- Bước 2: Bảo toàn mol electron trao đổi giữa hai bán pin: $z_1 \\cdot n_{\\text{anode}} = z_2 \\cdot n_{\\text{cathode}}$.\n- Bước 3: Suy ra khối lượng điện cực còn lại tăng hoặc giảm tương ứng.\n\n**Ví dụ mẫu**: Trong pin $\\text{Zn}-\\text{Ag}$ hoạt động một thời gian, khối lượng thanh $\\text{Zn}$ giảm $1,30\\text{ g}$. Tính khối lượng thanh $\\text{Ag}$ tăng lên.\n\n**Lời giải chi tiết**: $n_{\\text{Zn tan}} = 1,30 / 65 = 0,02\\text{ mol} \\implies n_e = 2 \\times 0,02 = 0,04\\text{ mol} \\implies n_{\\text{Ag bám}} = 0,04\\text{ mol} \\implies m_{\\text{Ag tăng}} = 0,04 \\times 108 = 4,32\\text{ g}$."
     }
   ],
   "hsaStream": {
@@ -53,7 +68,7 @@
   "practice": [
     {
       "id": "hh12-c17a-q1",
-      "question": "Cho thế điện cực chuẩn: $E^\\circ_{\\text{Fe}^{2+}/\\text{Fe}} = -0,440\\text{ V}$; $E^\\circ_{\\text{Cu}^{2+}/\\text{Cu}} = +0,340\\text{ V}$; $E^\\circ_{\\text{Fe}^{3+}/\\text{Fe}^{2+}} = +0,771\\text{ V}$; $E^\\circ_{\\text{Ag}^+/\\text{Ag}} = +0,799\\text{ V}$. Ở điều kiện chuẩn, phản ứng nào sau đây không tự xảy ra?",
+      "question": "[M1] Cho thế điện cực chuẩn: $E^\\circ_{\\text{Fe}^{2+}/\\text{Fe}} = -0,440\\text{ V}$; $E^\\circ_{\\text{Cu}^{2+}/\\text{Cu}} = +0,340\\text{ V}$; $E^\\circ_{\\text{Fe}^{3+}/\\text{Fe}^{2+}} = +0,771\\text{ V}$; $E^\\circ_{\\text{Ag}^+/\\text{Ag}} = +0,799\\text{ V}$. Ở điều kiện chuẩn, phản ứng nào sau đây không tự xảy ra?",
       "options": [
         "$\\text{Fe} + \\text{Cu}^{2+} \\rightarrow \\text{Fe}^{2+} + \\text{Cu}$",
         "$\\text{Cu} + 2\\text{Fe}^{3+} \\rightarrow \\text{Cu}^{2+} + 2\\text{Fe}^{2+}$",
@@ -61,11 +76,11 @@
         "$\\text{Cu} + \\text{Fe}^{2+} \\rightarrow \\text{Cu}^{2+} + \\text{Fe}$"
       ],
       "correctIndex": 3,
-      "explanation": "Theo quy tắc alpha, chất khử ở cặp có $E^\\circ$ nhỏ hơn khử được chất oxi hóa ở cặp có $E^\\circ$ lớn hơn. Vì $E^\\circ_{\\text{Cu}^{2+}/\\text{Cu}} = +0,340\\text{ V} > E^\\circ_{\\text{Fe}^{2+}/\\text{Fe}} = -0,440\\text{ V}$ nên $\\text{Cu}$ không thể khử $\\text{Fe}^{2+}$. Chốt đáp án D."
+      "explanation": "Theo quy tắc alpha, chất khử ở cặp có $E^\\circ$ nhỏ hơn khử được chất oxi hóa ở cặp có $E^\\circ$ lớn hơn. Vì $E^\\circ_{\\text{Cu}^{2+}/\\text{Cu}} = +0,340\\text{ V} > E^\\circ_{\\text{Fe}^{2+}/\\text{Fe}} = -0,440\\text{ V}$ nên $\\text{Cu}$ không thể khử $\\text{Fe}^{2+}$. Các phản ứng A, B, C đều thỏa mãn $E^\\circ_{\\text{khử}} < E^\\circ_{\\text{oxi hóa}}$ nên tự diễn biến."
     },
     {
       "id": "hh12-c17a-q2",
-      "question": "Lắp pin Galvani $\\text{Fe}-\\text{Ag}$ ở điều kiện chuẩn từ hai cặp $\\text{Fe}^{2+}/\\text{Fe}$ ($E^\\circ = -0,440\\text{ V}$) và $\\text{Ag}^+/\\text{Ag}$ ($E^\\circ = +0,799\\text{ V}$). Xét 4 nhận định sau:\n(a) Thanh sắt đóng vai trò là anode (cực âm), thanh bạc đóng vai trò là cathode (cực dương).\n(b) Ở mạch ngoài, dòng electron di chuyển từ thanh bạc sang thanh sắt.\n(c) Sức điện động chuẩn của pin $\\text{Fe}-\\text{Ag}$ bằng $1,239\\text{ V}$.\n(d) Trong quá trình pin hoạt động, khối lượng thanh sắt giảm dần còn khối lượng thanh bạc tăng dần.\nCác nhận định đúng là:",
+      "question": "[M2] Lắp pin Galvani $\\text{Fe}-\\text{Ag}$ ở điều kiện chuẩn từ hai cặp $\\text{Fe}^{2+}/\\text{Fe}$ ($E^\\circ = -0,440\\text{ V}$) và $\\text{Ag}^+/\\text{Ag}$ ($E^\\circ = +0,799\\text{ V}$). Xét 4 nhận định sau:\n(a) Thanh sắt đóng vai trò là anode (cực âm), thanh bạc đóng vai trò là cathode (cực dương).\n(b) Ở mạch ngoài, dòng electron di chuyển từ thanh bạc sang thanh sắt.\n(c) Sức điện động chuẩn của pin $\\text{Fe}-\\text{Ag}$ bằng $1,239\\text{ V}$.\n(d) Trong quá trình pin hoạt động, khối lượng thanh sắt giảm dần còn khối lượng thanh bạc tăng dần.\nCác nhận định đúng là:",
       "options": [
         "(a), (c), (d)",
         "(a), (b), (c)",
@@ -73,7 +88,103 @@
         "(a), (b), (c), (d)"
       ],
       "correctIndex": 0,
-      "explanation": "(a) Đúng: Vì $E^\\circ_{\\text{Fe}^{2+}/\\text{Fe}} < E^\\circ_{\\text{Ag}^+/\\text{Ag}}$ nên $\\text{Fe}$ làm anode ($-$) và $\\text{Ag}$ làm cathode ($+$).\n(b) Sai: Dòng electron di chuyển ở mạch ngoài từ anode (thanh sắt) sang cathode (thanh bạc).\n(c) Đúng: $E^\\circ_{\\text{pin}} = +0,799 - (-0,440) = 1,239\\text{ V}$.\n(d) Đúng: Tại anode xảy ra $\\text{Fe} \\rightarrow \\text{Fe}^{2+} + 2\\text{e}$ (tan dần), tại cathode xảy ra $\\text{Ag}^+ + \\text{e} \\rightarrow \\text{Ag}$ (bám thêm).\nVậy có 3 nhận định đúng là (a), (c), (d)."
+      "explanation": "(a) **Đúng**: Vì $E^\\circ_{\\text{Fe}^{2+}/\\text{Fe}} < E^\\circ_{\\text{Ag}^+/\\text{Ag}}$ nên $\\text{Fe}$ làm anode ($-$) và $\\text{Ag}$ làm cathode ($+$).\n(b) **Sai**: Dòng electron di chuyển ở mạch ngoài từ anode (thanh sắt) sang cathode (thanh bạc).\n(c) **Đúng**: $E^\\circ_{\\text{pin}} = +0,799 - (-0,440) = 1,239\\text{ V}$.\n(d) **Đúng**: Tại anode xảy ra $\\text{Fe} \\rightarrow \\text{Fe}^{2+} + 2\\text{e}$ (tan dần), tại cathode xảy ra $\\text{Ag}^+ + \\text{e} \\rightarrow \\text{Ag}$ (bám thêm).\nCác phương án B, C, D sai vì chứa nhận định (b)."
+    },
+    {
+      "id": "hh12-c17a-q3",
+      "question": "[M1] Trong pin Galvani $\\text{Zn}-\\text{Cu}$ sử dụng cầu muối chứa dung dịch $\\text{KCl}$ bão hòa, chiều di chuyển của các ion trong cầu muối khi pin hoạt động là:",
+      "options": [
+        "Ion $\\text{K}^+$ đi về bán pin cathode ($\\text{Cu}$), ion $\\text{Cl}^-$ đi về bán pin anode ($\\text{Zn}$).",
+        "Ion $\\text{K}^+$ đi về bán pin anode ($\\text{Zn}$), ion $\\text{Cl}^-$ đi về bán pin cathode ($\\text{Cu}$).",
+        "Cả $\\text{K}^+$ và $\\text{Cl}^-$ đều di chuyển về phía bán pin anode ($\\text{Zn}$).",
+        "Các ion trong cầu muối đứng yên hoàn toàn, chỉ có electron chạy qua cầu muối."
+      ],
+      "correctIndex": 0,
+      "explanation": "Tại bán pin anode sinh thêm cation $\\text{Zn}^{2+}$ nên anion $\\text{Cl}^-$ từ cầu muối đi sang để trung hòa điện tích; tại bán pin cathode tiêu thụ cation $\\text{Cu}^{2+}$ nên cation $\\text{K}^+$ từ cầu muối đi sang để bù điện tích dương. Các phương án B, C, D sai về chiều di chuyển ion hoặc nhầm electron chạy trong dung dịch."
+    },
+    {
+      "id": "hh12-c17a-q4",
+      "question": "[M1] Phát biểu nào sau đây đúng về pin Galvani $\\text{Zn}-\\text{Cu}$ ở điều kiện chuẩn?",
+      "options": [
+        "Tại cathode xảy ra quá trình oxi hóa $\\text{Zn}$ thành $\\text{Zn}^{2+}$.",
+        "Tại anode xảy ra quá trình khử $\\text{Cu}^{2+}$ thành $\\text{Cu}$.",
+        "Pin Galvani chuyển hóa trực tiếp hóa năng thành điện năng nhờ phản ứng oxi hóa – khử tự diễn biến.",
+        "Dung dịch $\\text{CuSO}_4$ ở bán pin đồng có màu xanh lam đậm dần theo thời gian pin hoạt động."
+      ],
+      "correctIndex": 2,
+      "explanation": "Pin Galvani chuyển hóa hóa năng thành điện năng dựa trên phản ứng oxi hóa – khử tự diễn biến. A và B sai vì Anode luôn xảy ra oxi hóa, Cathode luôn xảy ra khử; D sai vì $\\text{Cu}^{2+}$ bị khử thành $\\text{Cu}$ nên màu xanh lam nhạt dần."
+    },
+    {
+      "id": "hh12-c17a-q5",
+      "question": "[M2] Cho các cặp oxi hóa – khử với thế điện cực chuẩn tương ứng: $E^\\circ_{\\text{Mg}^{2+}/\\text{Mg}} = -2,356\\text{ V}$, $E^\\circ_{\\text{Zn}^{2+}/\\text{Zn}} = -0,762\\text{ V}$, $E^\\circ_{\\text{Cu}^{2+}/\\text{Cu}} = +0,340\\text{ V}$. Sức điện động chuẩn của pin Galvani $\\text{Mg}-\\text{Cu}$ là bao nhiêu vôn?",
+      "options": [
+        "2,696 V",
+        "2,016 V",
+        "1,102 V",
+        "1,594 V"
+      ],
+      "correctIndex": 0,
+      "explanation": "Bước 1: Vì $E^\\circ_{\\text{Mg}^{2+}/\\text{Mg}} < E^\\circ_{\\text{Cu}^{2+}/\\text{Cu}}$, điện cực $\\text{Mg}$ là anode ($-$) và điện cực $\\text{Cu}$ là cathode ($+$).\nBước 2: $E^\\circ_{\\text{pin}} = E^\\circ_{\\text{cathode}} - E^\\circ_{\\text{anode}} = +0,340 - (-2,356) = 2,696\\text{ V}$.\nPhương án 2,016 V sai do tính nhầm phép trừ dấu âm ($2,356 - 0,340$); 1,102 V là của pin $\\text{Zn}-\\text{Cu}$; 1,594 V là của pin $\\text{Mg}-\\text{Zn}$."
+    },
+    {
+      "id": "hh12-c17a-q6",
+      "question": "[M2] Khi lắp pin quả chanh sử dụng một thanh kẽm và một thanh đồng nối với vôn kế có độ nhạy cao, học sinh nhận thấy kim vôn kế chỉ đúng giá trị $0\\text{ V}$. Nguyên nhân thực nghiệm nào sau đây hợp lý nhất?",
+      "options": [
+        "Thanh đồng có kích thước lớn hơn thanh kẽm.",
+        "Quả chanh chứa quá nhiều acid hữu cơ làm tăng độ dẫn điện.",
+        "Hai thanh kim loại chạm trực tiếp vào nhau bên trong quả chanh gây đoản mạch.",
+        "Nối cực dương vôn kế với thanh đồng và cực âm với thanh kẽm."
+      ],
+      "correctIndex": 2,
+      "explanation": "Nếu hai thanh $\\text{Zn}$ và $\\text{Cu}$ chạm vào nhau bên trong quả chanh, electron truyền trực tiếp giữa hai thanh mà không qua mạch ngoài (đoản mạch) khiến hiệu điện thế đo trên vôn kế bằng $0\\text{ V}$. A, B không làm mất điện áp; D là cách mắc đúng chiều."
+    },
+    {
+      "id": "hh12-c17a-q7",
+      "question": "[M2] Dựa vào bảng thế điện cực chuẩn: $E^\\circ_{\\text{Al}^{3+}/\\text{Al}} = -1,676\\text{ V}$, $E^\\circ_{\\text{Ni}^{2+}/\\text{Ni}} = -0,257\\text{ V}$, $E^\\circ_{\\text{Ag}^+/\\text{Ag}} = +0,799\\text{ V}$. Thứ tự giảm dần tính khử của các kim loại trên là:",
+      "options": [
+        "$\\text{Al} > \\text{Ni} > \\text{Ag}$",
+        "$\\text{Ag} > \\text{Ni} > \\text{Al}$",
+        "$\\text{Ni} > \\text{Al} > \\text{Ag}$",
+        "$\\text{Al} > \\text{Ag} > \\text{Ni}$"
+      ],
+      "correctIndex": 0,
+      "explanation": "Thế điện cực chuẩn $E^\\circ$ càng nhỏ (càng âm) thì dạng khử (kim loại) có tính khử càng mạnh. Vì $-1,676 < -0,257 < +0,799$ nên tính khử giảm dần theo thứ tự: $\\text{Al} > \\text{Ni} > \\text{Ag}$. Các phương án B, C, D sắp xếp ngược hoặc sai vị trí."
+    },
+    {
+      "id": "hh12-c17a-q8",
+      "question": "[M3] Lắp một pin Galvani $\\text{Zn}-\\text{Ag}$ sử dụng hai dung dịch điện li $\\text{Zn(NO}_3)_2\\ 1\\text{ M}$ và $\\text{AgNO}_3\\ 1\\text{ M}$ (dư) nối qua cầu muối. Sau một thời gian pin phóng điện, người ta cân lại và thấy khối lượng thanh $\\text{Zn}$ giảm đi $1,95\\text{ g}$. Giả sử toàn bộ $\\text{Ag}$ sinh ra bám hết lên thanh $\\text{Ag}$, khối lượng thanh $\\text{Ag}$ tăng lên bao nhiêu gam (làm tròn đến hàng phần mười)?",
+      "options": [
+        "6,5",
+        "3,2",
+        "13,0",
+        "4,9"
+      ],
+      "correctIndex": 0,
+      "explanation": "Bước 1: Tại anode ($\\text{Zn}$): $\\text{Zn} \\rightarrow \\text{Zn}^{2+} + 2\\text{e}$. Số mol $\\text{Zn}$ tan $= \\frac{1,95}{65} = 0,03\\text{ mol} \\implies n_e = 2 \\times 0,03 = 0,06\\text{ mol}$.\nBước 2: Tại cathode ($\\text{Ag}$): $\\text{Ag}^+ + \\text{e} \\rightarrow \\text{Ag} \\implies n_{\\text{Ag bám}} = n_e = 0,06\\text{ mol}$.\nBước 3: $m_{\\text{Ag tăng}} = 0,06 \\times 108 = 6,48\\text{ g} \\approx 6,5\\text{ g}$.\nĐáp án 3,2 sai vì quên nhân $2$ số mol electron; 13,0 và 4,9 sai do nhầm hóa trị."
+    },
+    {
+      "id": "hh12-c17a-q9",
+      "question": "[M3] Hai pin Galvani chuẩn được lắp đặt với cùng điện cực chuẩn $\\text{Cu}^{2+}/\\text{Cu}$ ($E^\\circ = +0,340\\text{ V}$). Pin 1 ghép giữa kim loại $X$ ($X^{2+}/X$) với $\\text{Cu}$ đo được $E^\\circ_{\\text{pin 1}} = 1,102\\text{ V}$ (trong đó $X$ là anode). Pin 2 ghép giữa $X$ và kim loại $Y$ ($Y^{2+}/Y$) đo được $E^\\circ_{\\text{pin 2}} = 0,636\\text{ V}$ (trong đó $X$ vẫn là anode). Thế điện cực chuẩn $E^\\circ_{Y^{2+}/Y}$ bằng bao nhiêu vôn?",
+      "options": [
+        "-0,126",
+        "+0,126",
+        "-1,398",
+        "+0,976"
+      ],
+      "correctIndex": 0,
+      "explanation": "Bước 1: Ở Pin 1, $X$ là anode nên $E^\\circ_{\\text{pin 1}} = E^\\circ_{\\text{Cu}^{2+}/\\text{Cu}} - E^\\circ_{X^{2+}/X} \\implies 1,102 = 0,340 - E^\\circ_{X^{2+}/X} \\implies E^\\circ_{X^{2+}/X} = -0,762\\text{ V}$.\nBước 2: Ở Pin 2, $X$ vẫn là anode nên $E^\\circ_{\\text{pin 2}} = E^\\circ_{Y^{2+}/Y} - E^\\circ_{X^{2+}/X} \\implies 0,636 = E^\\circ_{Y^{2+}/Y} - (-0,762)$.\nBước 3: $E^\\circ_{Y^{2+}/Y} = 0,636 - 0,762 = -0,126\\text{ V}$ (chính là cặp $\\text{Pb}^{2+}/\\text{Pb}$).\nCác phương án khác sai dấu khi chuyển vế hoặc đảo ngược anode/cathode."
+    },
+    {
+      "id": "hh12-c17a-q10",
+      "question": "[M3] Một thiết bị cảm biến môi trường sử dụng pin nhiên liệu hydrogen – oxygen hoạt động với công suất điện ổn định $24,125\\text{ W}$ và hiệu suất chuyển hóa năng lượng $80\\%$. Biết phản ứng tổng cộng trong pin là $2\\text{H}_2(g) + \\text{O}_2(g) \\rightarrow 2\\text{H}_2\\text{O}(l)$ giải phóng $\\Delta_r H^\\circ_{298} = -571,6\\text{ kJ}$. Thời gian pin hoạt động liên tục khi tiêu thụ hết $10,0\\text{ g}$ khí $\\text{H}_2$ là bao nhiêu giờ (làm tròn đến hàng phần mười)?",
+      "options": [
+        "13,2",
+        "16,5",
+        "26,4",
+        "10,5"
+      ],
+      "correctIndex": 0,
+      "explanation": "Bước 1: $n_{\\text{H}_2} = \\frac{10,0}{2} = 5,0\\text{ mol}$. Nhiệt lượng tỏa ra khi đốt $2\\text{ mol H}_2$ là $571,6\\text{ kJ} \\implies$ tổng hóa năng từ $5,0\\text{ mol H}_2$ là $Q = 571,6 \\times \\frac{5,0}{2} = 1429\\text{ kJ}$.\nBước 2: Điện năng hữu ích thu được (hiệu suất $80\\%$): $A = 1429 \\times 80\\% = 1143,2\\text{ kJ} = 1\\,143\\,200\\text{ J}$.\nBước 3: Thời gian hoạt động: $t = \\frac{A}{P} = \\frac{1\\,143\\,200}{24,125} = 47\\,386,5\\text{ giây} = \\frac{47\\,386,5}{3600} \\approx 13,16\\text{ giờ} \\approx 13,2\\text{ giờ}$.\nĐáp án 16,5 sai vì quên nhân hiệu suất $80\\%$; 26,4 sai vì quên chia $2$ ở hệ số $2\\text{H}_2$."
     }
   ]
 }

@@ -55,6 +55,78 @@
       "options": ["$1{,}5\\text{ mol}$", "$3{,}0\\text{ mol}$", "$6{,}0\\text{ mol}$", "$12{,}0\\text{ mol}$"],
       "correctIndex": 2,
       "explanation": "$1{,}5\\text{ mol Maltose} \\to 3{,}0\\text{ mol Glucose} \\to 6{,}0\\text{ mol Pyruvate} \\to 6{,}0\\text{ mol Acid lactic}$."
+    },
+    {
+      "id": "khtn3-q4",
+      "question": "[Chùm thực nghiệm - Câu 1] Xét chuỗi phản ứng công nghiệp sản xuất $\\text{H}_2\\text{SO}_4$ (quy trình tiếp xúc) với số liệu đo thực nghiệm ở từng công đoạn:\n| Công đoạn | Phản ứng chính | Điều kiện | Hiệu suất thực nghiệm |\n| --- | --- | --- | --- |\n| 1. Đốt quặng | $4\\text{FeS}_2 + 11\\text{O}_2 \\to 2\\text{Fe}_2\\text{O}_3 + 8\\text{SO}_2$ | $850\\ ^\\circ\\text{C}$ | $90\\%$ |\n| 2. Oxi hóa $\\text{SO}_2$ | $2\\text{SO}_2 + \\text{O}_2 \\rightleftharpoons 2\\text{SO}_3$ | $450\\ ^\\circ\\text{C}, \\text{V}_2\\text{O}_5$ | $96\\%$ (có tuần hoàn khí dư) |\n| 3. Hấp thụ | $\\text{SO}_3 + \\text{H}_2\\text{SO}_4(\\text{đặc}) \\to \\text{H}_2\\text{S}_2\\text{O}_7$ | Tháp hấp thụ | $100\\%$ |\nNếu đưa $1{,}00\\text{ tấn}$ quặng pirit chứa $60\\%$ $\\text{FeS}_2$ ($M = 120\\text{ g/mol}$) vào công đoạn 1, số kmol $\\text{SO}_2$ thực tế thu được sau công đoạn 1 là:",
+      "options": [
+        "$4{,}5\\text{ kmol}$",
+        "$9{,}0\\text{ kmol}$",
+        "$10{,}0\\text{ kmol}$",
+        "$18{,}0\\text{ kmol}$"
+      ],
+      "correctIndex": 1,
+      "explanation": "Khối lượng $\\text{FeS}_2 = 600\\text{ kg} = 5\\text{ kmol}$. Theo tỉ lệ $1\\text{ FeS}_2 \\to 2\\text{ SO}_2$, lượng lý thuyết là $10{,}0\\text{ kmol}$. Với hiệu suất $90\\%$, lượng thực tế là $10{,}0 \\times 0{,}90 = 9{,}0\\text{ kmol}$."
+    },
+    {
+      "id": "khtn3-q5",
+      "question": "[Chùm thực nghiệm - Câu 2] Dựa vào bảng quy trình sản xuất $\\text{H}_2\\text{SO}_4$ trên, vì sao ở công đoạn 3 người ta dùng $\\text{H}_2\\text{SO}_4$ đặc để hấp thụ $\\text{SO}_3$ tạo oleum ($\text{H}_2\\text{S}_2\\text{O}_7$) thay vì phun trực tiếp nước vào $\\text{SO}_3$?",
+      "options": [
+        "Vì $\\text{SO}_3$ hoàn toàn không phản ứng với nước ở điều kiện thường.",
+        "Vì phản ứng giữa $\\text{SO}_3$ và nước tỏa nhiệt rất mạnh, tạo sương mù acid $\\text{H}_2\\text{SO}_4$ khó thu hồi và gây ăn mòn.",
+        "Vì $\\text{H}_2\\text{SO}_4$ đặc làm chất xúc tác giúp oxi hóa ngược $\\text{SO}_3$ thành $\\text{SO}_2$.",
+        "Vì dùng nước sẽ tạo ra khí $\\text{H}_2\\text{S}$ rất độc."
+      ],
+      "correctIndex": 1,
+      "explanation": "$\\text{SO}_3 + \\text{H}_2\\text{O}$ tỏa nhiệt lớn làm hóa hơi nước và tạo mù acid khó ngưng tụ, nên công nghiệp dùng $\\text{H}_2\\text{SO}_4$ đặc hấp thụ thành oleum rồi mới pha loãng."
+    },
+    {
+      "id": "khtn3-q6",
+      "question": "[Chùm thực nghiệm - Câu 3] Từ $9{,}0\\text{ kmol SO}_2$ thu được sau công đoạn 1, tính theo hiệu suất của công đoạn 2 và 3 trong bảng, khối lượng $\\text{H}_2\\text{SO}_4$ ($M = 98\\text{ g/mol}$) thu được cuối quy trình (sau khi pha loãng oleum với nước) là:",
+      "options": [
+        "$846{,}7\\text{ kg}$",
+        "$882{,}0\\text{ kg}$",
+        "$940{,}8\\text{ kg}$",
+        "$423{,}4\\text{ kg}$"
+      ],
+      "correctIndex": 0,
+      "explanation": "Số kmol $\\text{H}_2\\text{SO}_4 = n_{\\text{SO}_2} \\times 0{,}96 \\times 1{,}00 = 9{,}0 \\times 0{,}96 = 8{,}64\\text{ kmol}$. Khối lượng $= 8{,}64 \\times 98 = 846{,}72\\text{ kg} \\approx 846{,}7\\text{ kg}$."
+    },
+    {
+      "id": "khtn3-q7",
+      "question": "Trong sơ đồ chuỗi chuyển hóa sinh hóa $A \\xrightarrow{E_1} B \\xrightarrow{E_2} C \\xrightarrow{E_3} D$, nếu một chất ức chế đặc hiệu khóa hoàn toàn hoạt tính của enzyme $E_2$, hiện tượng nào sẽ xảy ra ngay sau đó?",
+      "options": [
+        "Nồng độ chất $B$ tăng tích tụ, còn nồng độ chất $C$ và $D$ giảm mạnh.",
+        "Nồng độ chất $C$ tăng tích tụ, còn nồng độ chất $B$ giảm mạnh.",
+        "Tốc độ tạo thành chất $D$ tăng vọt để bù đắp.",
+        "Nồng độ chất $A$ giảm về $0$ nhưng nồng độ chất $D$ không đổi."
+      ],
+      "correctIndex": 0,
+      "explanation": "Khi nút $E_2$ bị tắc, cơ chất ngay trước nút ($B$) không chuyển hóa tiếp được nên tích tụ tăng lên, còn các sản phẩm phía sau ($C, D$) bị cạn dần."
+    },
+    {
+      "id": "khtn3-q8",
+      "question": "Trong chu trình lên men lactic đồng hình ở người khi vận động mạnh thiếu $\\text{O}_2$, nếu bước khử Pyruvate thành Acid lactic bị ức chế, bước đường phân (Glucose $\\to$ Pyruvate) cũng sớm bị đình trệ vì:",
+      "options": [
+        "Acid lactic là nguồn cung cấp glucose cho đường phân.",
+        "Không tái sinh được $\\text{NAD}^+$ từ $\\text{NADH}$ để duy trì phản ứng oxi hóa ở đường phân.",
+        "Pyruvate làm vỡ màng ty thể ngay lập tức.",
+        "Tế bào tổng hợp quá nhiều ATP gây ức chế ngược."
+      ],
+      "correctIndex": 1,
+      "explanation": "Đường phân cần $\\text{NAD}^+$ làm chất nhận electron; bước tạo acid lactic giúp oxi hóa $\\text{NADH}$ trở lại $\\text{NAD}^+$."
+    },
+    {
+      "id": "khtn3-q9",
+      "question": "Một quy trình tổng hợp có hiệu suất mỗi lượt là $h = 20\\%$ ($0{,}20$). Nếu thực hiện $2$ lượt tuần hoàn kín (không nạp thêm nguyên liệu), hiệu suất tích lũy $H_2$ đạt:",
+      "options": [
+        "$32\\%$",
+        "$36\\%$",
+        "$40\\%$",
+        "$64\\%$"
+      ],
+      "correctIndex": 1,
+      "explanation": "$H_2 = [1 - (1 - 0{,}20)^2] \\times 100\\% = (1 - 0{,}64) \\times 100\\% = 36\\%$."
     }
   ]
 }

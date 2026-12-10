@@ -31,6 +31,7 @@ const DEFAULT_STATE = {
   practiceMap: {},
   mockHistory: [],
   mistakes: [],
+  errorLog: [],
   studyDates: [],
   completedDatesMap: {},
   lastLessonId: null,
@@ -124,6 +125,37 @@ function sanitizeState(raw) {
         })
     : [];
 
+  const errorLog = Array.isArray(raw.errorLog)
+    ? raw.errorLog
+        .filter((item) => isPlainObject(item) && typeof item.questionId === 'string')
+        .map((item) => {
+          const lastWrongAt =
+            typeof item.lastWrongAt === 'string' && DATE_REGEX.test(item.lastWrongAt)
+              ? item.lastWrongAt
+              : today;
+          const nextReviewAt =
+            typeof item.nextReviewAt === 'string' && DATE_REGEX.test(item.nextReviewAt)
+              ? item.nextReviewAt
+              : shiftDateString(lastWrongAt, 7);
+          const consecutiveCorrect = Number.isFinite(Number(item.consecutiveCorrect))
+            ? Math.max(0, Number(item.consecutiveCorrect))
+            : 0;
+          return {
+            questionId: item.questionId,
+            lessonId: typeof item.lessonId === 'string' ? item.lessonId : null,
+            subjectId: typeof item.subjectId === 'string' ? item.subjectId : 'toan',
+            source: item.source === 'exam' ? 'exam' : 'lesson',
+            wrongCount: Number.isFinite(Number(item.wrongCount))
+              ? Math.max(1, Number(item.wrongCount))
+              : 1,
+            consecutiveCorrect,
+            lastWrongAt,
+            nextReviewAt,
+            mastered: Boolean(item.mastered) || consecutiveCorrect >= 2,
+          };
+        })
+    : [];
+
   const studyDatesSet = new Set();
   if (Array.isArray(raw.studyDates)) {
     for (const d of raw.studyDates) {
@@ -196,6 +228,7 @@ function sanitizeState(raw) {
     practiceMap,
     mockHistory,
     mistakes,
+    errorLog,
     studyDates,
     completedDatesMap,
     lastLessonId: typeof raw.lastLessonId === 'string' ? raw.lastLessonId : null,
@@ -353,6 +386,96 @@ export function useProgress() {
     setState((prev) => ({
       ...prev,
       mistakes: prev.mistakes.filter((m) => m.id !== id),
+    }));
+  }, []);
+
+  const recordError = useCallback(({ questionId, lessonId = null, subjectId = 'toan', source = 'lesson' }) => {
+    if (!questionId) return;
+    const today = getLocalDateString();
+    const nextReview = shiftDateString(today, 7);
+
+    setState((prev) => {
+      const list = prev.errorLog || [];
+      const existingIdx = list.findIndex(
+        (item) => item.questionId === questionId && (item.lessonId || null) === (lessonId || null)
+      );
+
+      let nextErrorLog;
+      if (existingIdx >= 0) {
+        nextErrorLog = list.map((item, idx) =>
+          idx === existingIdx
+            ? {
+                ...item,
+                wrongCount: (item.wrongCount || 1) + 1,
+                consecutiveCorrect: 0,
+                lastWrongAt: today,
+                nextReviewAt: nextReview,
+                mastered: false,
+              }
+            : item
+        );
+      } else {
+        const entry = {
+          questionId,
+          lessonId: lessonId || null,
+          subjectId: subjectId || 'toan',
+          source: source === 'exam' ? 'exam' : 'lesson',
+          wrongCount: 1,
+          consecutiveCorrect: 0,
+          lastWrongAt: today,
+          nextReviewAt: nextReview,
+          mastered: false,
+        };
+        nextErrorLog = [entry, ...list];
+      }
+
+      return {
+        ...prev,
+        errorLog: nextErrorLog,
+        studyDates: Array.from(new Set([...prev.studyDates, today])).sort(),
+      };
+    });
+  }, []);
+
+  const attemptErrorReview = useCallback((questionId, lessonId, isCorrect) => {
+    if (!questionId) return;
+    const today = getLocalDateString();
+
+    setState((prev) => ({
+      ...prev,
+      errorLog: (prev.errorLog || []).map((item) => {
+        if (item.questionId !== questionId || (item.lessonId || null) !== (lessonId || null)) {
+          return item;
+        }
+        if (isCorrect) {
+          const nextConsecutive = (item.consecutiveCorrect || 0) + 1;
+          const mastered = nextConsecutive >= 2;
+          return {
+            ...item,
+            consecutiveCorrect: nextConsecutive,
+            mastered,
+            nextReviewAt: shiftDateString(today, mastered ? 30 : 7),
+          };
+        }
+        return {
+          ...item,
+          wrongCount: (item.wrongCount || 1) + 1,
+          consecutiveCorrect: 0,
+          mastered: false,
+          lastWrongAt: today,
+          nextReviewAt: shiftDateString(today, 7),
+        };
+      }),
+      studyDates: Array.from(new Set([...prev.studyDates, today])).sort(),
+    }));
+  }, []);
+
+  const deleteErrorLogItem = useCallback((questionId, lessonId = null) => {
+    setState((prev) => ({
+      ...prev,
+      errorLog: (prev.errorLog || []).filter(
+        (item) => !(item.questionId === questionId && (item.lessonId || null) === (lessonId || null))
+      ),
     }));
   }, []);
 
@@ -518,6 +641,9 @@ export function useProgress() {
     addMistake,
     markMistakeReviewed,
     deleteMistake,
+    recordError,
+    attemptErrorReview,
+    deleteErrorLogItem,
     setStudyFlowMode,
     toggleTheme,
     setExamDates,

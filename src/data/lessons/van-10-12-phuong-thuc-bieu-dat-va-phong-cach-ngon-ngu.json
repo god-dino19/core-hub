@@ -71,6 +71,66 @@
       ],
       "correctIndex": 1,
       "explanation": "Đáp án B: Kết hợp tri thức khoa học khách quan (Thuyết minh/Thông tin) với đánh giá thách thức và kêu gọi chính sách (Nghị luận/Bình luận)."
+    },
+    {
+      "id": "van-c1-q6",
+      "question": "[M1 – Phân biệt PTBĐ] Đoạn văn sau sử dụng phương thức biểu đạt chính nào? *\"Mặt trời vừa nhô lên khỏi rặng tre, nhuộm hồng cả mặt sông phẳng lặng. Từng giọt sương đêm còn đọng trên lá cỏ long lanh như những hạt thủy tinh bé xíu.\"*",
+      "options": [
+        "Tự sự",
+        "Miêu tả",
+        "Nghị luận",
+        "Hành chính – Công vụ"
+      ],
+      "correctIndex": 1,
+      "explanation": "Đáp án B (Miêu tả): Đoạn văn dừng lại tái hiện màu sắc (nhuộm hồng), trạng thái (phẳng lặng), hình dáng ánh sáng (long lanh như hạt thủy tinh) của cảnh vật, không kể chuỗi sự kiện nối tiếp."
+    },
+    {
+      "id": "van-c1-q7",
+      "question": "[M1 – Nhận diện PCNN] Một văn bản có đầy đủ Quốc hiệu, Tiêu ngữ, số hiệu công văn, căn cứ pháp lý và các điều khoản quy định bắt buộc thi hành thuộc phong cách ngôn ngữ nào?",
+      "options": [
+        "Phong cách ngôn ngữ chính luận",
+        "Phong cách ngôn ngữ hành chính",
+        "Phong cách ngôn ngữ báo chí",
+        "Phong cách ngôn ngữ sinh hoạt"
+      ],
+      "correctIndex": 1,
+      "explanation": "Đáp án B (Hành chính): Mang đầy đủ 3 đặc trưng của văn bản quản lý nhà nước là tính khuôn mẫu nghiêm ngặt, tính minh xác và tính công vụ phi cá thể."
+    },
+    {
+      "id": "van-c1-q8",
+      "question": "[M2 – Bẫy Báo chí vs Chính luận] Một bản tin ngắn trên cổng thông tin điện tử đưa tin: *\"Sáng 15/10, tại Hà Nội, Bộ Công Thương đã tổ chức hội thảo công bố lộ trình phát triển điện mặt trời mái nhà giai đoạn 2025–2030 với sự tham gia của 200 doanh nghiệp.\"* Đoạn tin này thuộc phong cách ngôn ngữ nào?",
+      "options": [
+        "Phong cách ngôn ngữ báo chí",
+        "Phong cách ngôn ngữ hành chính",
+        "Phong cách ngôn ngữ nghệ thuật",
+        "Phong cách ngôn ngữ sinh hoạt"
+      ],
+      "correctIndex": 0,
+      "explanation": "Đáp án A (Báo chí): Bản tin có thời gian (sáng 15/10), địa điểm (Hà Nội), sự kiện cụ thể, ngắn gọn súc tích và mang tính thời sự — đây là dấu hiệu đặc trưng của phong cách ngôn ngữ báo chí."
+    },
+    {
+      "id": "van-c1-q9",
+      "question": "[M2 – Suy luận TSA] Trong đề thi TSA, khi xác định được ngữ liệu dài 900 từ thuộc **Phong cách ngôn ngữ khoa học** kết hợp **Báo chí – Kinh tế**, thí sinh nên tìm bằng chứng cho các câu hỏi chi tiết và Đúng/Sai ở đâu?",
+      "options": [
+        "Trong các hình ảnh ẩn dụ, so sánh tu từ mang tính cảm xúc chủ quan.",
+        "Trong các định nghĩa khái niệm, số liệu định lượng, tên tổ chức nghiên cứu và quan hệ nhân – quả khách quan.",
+        "Trong lời chỉ dẫn sân khấu và đối thoại nhân vật.",
+        "Trong khẩu ngữ sinh hoạt hàng ngày của người dân."
+      ],
+      "correctIndex": 1,
+      "explanation": "Đáp án B: Văn bản khoa học/kinh tế giữ giọng điệu trung tính, đặt trọng tâm thông tin ở định nghĩa, số liệu thực nghiệm và chuỗi nhân – quả."
+    },
+    {
+      "id": "van-c1-q10",
+      "question": "[M3 – Đúng/Sai TSA All-or-Nothing] Xét 4 mệnh đề phân biệt PTBĐ và PCNN: (a) *Mọi văn bản có chứa số liệu thống kê đều thuộc phong cách ngôn ngữ báo chí*; (b) *Phương thức tự sự tập trung kể chuỗi sự việc có diễn biến theo thời gian, còn miêu tả tập trung tái hiện đặc điểm, dáng vẻ sự vật*; (c) *Phong cách ngôn ngữ nghệ thuật nổi bật với tính hình tượng, truyền cảm và đa nghĩa*; (d) *Văn bản thuyết minh luôn bày tỏ thái độ khen chê chủ quan để thuyết phục người đọc theo một lập trường chính trị*. Tổ hợp đúng là:",
+      "options": [
+        "(a) Sai, (b) Đúng, (c) Đúng, (d) Sai",
+        "(a) Đúng, (b) Đúng, (c) Đúng, (d) Sai",
+        "(a) Sai, (b) Đúng, (c) Sai, (d) Sai",
+        "(a) Sai, (b) Sai, (c) Đúng, (d) Đúng"
+      ],
+      "correctIndex": 0,
+      "explanation": "Đáp án A: (a) Sai (văn bản khoa học, chính luận, thuyết minh cũng dùng rất nhiều số liệu); (b) Đúng; (c) Đúng; (d) Sai (thuyết minh cung cấp tri thức khách quan; bày tỏ thái độ đúng–sai là Nghị luận)."
     }
   ]
 }

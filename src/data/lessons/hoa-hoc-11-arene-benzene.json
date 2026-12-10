@@ -75,6 +75,30 @@
       ],
       "correctIndex": 0,
       "explanation": "Bước 1: $M_{\\text{toluene}} = 92\\text{ g/mol}$; $M_{\\text{TNT}} = 227\\text{ g/mol}$.\nBước 2: $n_{\\text{toluene}} = \\frac{460}{92} = 5\\text{ kmol}$.\nBước 3: Áp dụng hiệu suất 80%: $n_{\\text{TNT}} = 5 \\times 0,80 = 4\\text{ kmol} \\Rightarrow m_{\\text{TNT}} = 4 \\times 227 = 908\\text{ kg}$. Chọn A."
+    },
+    {
+      "id": "hh11-c10b-q3",
+      "question": "[M1] Công thức phân tử tổng quát của dãy đồng đẳng benzene (alkylbenzene) là:",
+      "options": [
+        "$\\text{C}_n\\text{H}_{2n-6}$ ($n \\ge 6$)",
+        "$\\text{C}_n\\text{H}_{2n-2}$ ($n \\ge 6$)",
+        "$\\text{C}_n\\text{H}_{2n}$ ($n \\ge 6$)",
+        "$\\text{C}_n\\text{H}_{2n-4}$ ($n \\ge 6$)"
+      ],
+      "correctIndex": 0,
+      "explanation": "Vòng benzene có 1 vòng và 3 liên kết $\\pi$ ($k = 4$), nên công thức tổng quát của dãy đồng đẳng benzene là $\\text{C}_n\\text{H}_{2n-6}$ ($n \\ge 6$). Các phương án B ($k=2$), C ($k=1$), D ($k=3$) đều sai độ bất bão hòa."
+    },
+    {
+      "id": "hh11-c10b-q4",
+      "question": "[M2] Oxi hóa hoàn toàn $9{,}2\\text{ g}$ toluene bằng lượng dư dung dịch $\\text{KMnO}_4$ đun nóng. Sau phản ứng, cô cạn dung dịch thu được muối potassium benzoate ($\\text{C}_6\\text{H}_5\\text{COOK}$). Khối lượng muối thu được (với hiệu suất 100%) là:",
+      "options": [
+        "$12{,}2\\text{ g}$",
+        "$16{,}0\\text{ g}$",
+        "$15{,}0\\text{ g}$",
+        "$14{,}4\\text{ g}$"
+      ],
+      "correctIndex": 1,
+      "explanation": "$n_{\\text{toluene}} = \\frac{9{,}2}{92} = 0{,}1\\text{ mol}$. Bảo toàn gốc $\\text{C}_6\\text{H}_5\\text{C}-$ thu được $0{,}1\\text{ mol}$ $\\text{C}_6\\text{H}_5\\text{COOK}$ ($M = 160$). Vậy $m = 0{,}1 \\times 160 = 16{,}0\\text{ g}$. Phương án A tính nhầm ra benzoic acid ($M=122$)."
     }
   ]
 }

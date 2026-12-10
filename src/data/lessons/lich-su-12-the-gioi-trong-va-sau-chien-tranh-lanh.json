@@ -120,6 +120,30 @@
       ],
       "correctIndex": 2,
       "explanation": "Chốt từ khóa: Thế giới đa cực + toàn cầu hóa -> thách thức cạnh tranh và bài toán giữ vững độc lập, tự chủ."
+    },
+    {
+      "id": "ls12-cd11-q8",
+      "question": "Sự kiện nào tháng 12/1989 được coi là mốc chính thức tuyên bố chấm dứt cuộc Chiến tranh lạnh kéo dài hơn bốn thập kỷ giữa hai siêu cường Mỹ và Liên Xô?",
+      "options": [
+        "Tổng thống Mỹ G. Bu-sơ và Tổng Bí thư Liên Xô M. Goóc-ba-chốp gặp gỡ tại đảo Man-ta (12/1989).",
+        "Liên bang Cộng hòa xã hội chủ nghĩa Xô viết chính thức tan rã (12/1991).",
+        "Bức tường Béc-lin được xây dựng tại nước Đức (1961).",
+        "Hiệp ước thành lập Tổ chức Hiệp ước Vác-sa-va được ký kết (1955)."
+      ],
+      "correctIndex": 0,
+      "explanation": "Cuộc gặp cấp cao Mỹ – Xô tại đảo Man-ta (12/1989) chính thức tuyên bố chấm dứt Chiến tranh lạnh; còn sự tan rã của Liên Xô (12/1991) đánh dấu sự sụp đổ hoàn toàn của Trật tự hai cực I-an-ta."
+    },
+    {
+      "id": "ls12-cd11-q9",
+      "question": "Mục tiêu cao nhất và cơ quan giữ vai trò trọng yếu trong việc duy trì hòa bình, an ninh quốc tế của Liên Hợp Quốc (thành lập năm 1945) là gì?",
+      "options": [
+        "Thúc đẩy tự do thương mại; cơ quan trọng yếu là Tổ chức Thương mại Thế giới (WTO).",
+        "Duy trì hòa bình và an ninh thế giới; cơ quan giữ vai trò trọng yếu là Hội đồng Bảo an.",
+        "Xóa bỏ hoàn toàn biên giới quốc gia; cơ quan trọng yếu là Đại hội đồng.",
+        "Thiết lập một chính phủ thế giới duy nhất; cơ quan trọng yếu là Tòa án Quốc tế."
+      ],
+      "correctIndex": 1,
+      "explanation": "Hiến chương Liên Hợp Quốc (1945) xác định mục tiêu hàng đầu là duy trì hòa bình và an ninh quốc tế, trong đó Hội đồng Bảo an (gồm 5 nước Ủy viên thường trực có quyền phủ quyết) giữ vai trò trọng yếu."
     }
   ],
   "visualModelId": "hist-timeline-builder"

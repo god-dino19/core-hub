@@ -120,6 +120,30 @@
       ],
       "correctIndex": 1,
       "explanation": "Chốt từ khóa: Đồng thuận (Consensus) = bảo vệ chủ quyền từng nước nhưng dễ làm chậm phản ứng chung."
+    },
+    {
+      "id": "ls12-cd12-q8",
+      "question": "Sự kiện nào đánh dấu bước ngoặt về mặt pháp lý và thể chế, đưa ASEAN trở thành một tổ chức khu vực có tư cách pháp nhân và vận hành theo quy định chặt chẽ?",
+      "options": [
+        "Ký Tuyên bố Băng Cốc (8/1967).",
+        "Ký Hiến chương ASEAN (11/2007).",
+        "Thành lập Khu vực Mậu dịch Tự do ASEAN – AFTA (1992).",
+        "Ký Hiệp ước Thân thiện và Hợp tác ở Đông Nam Á – TAC (1976)."
+      ],
+      "correctIndex": 1,
+      "explanation": "Hiến chương ASEAN được thông qua tại Hội nghị cấp cao ASEAN lần thứ 13 (11/2007) tại Xin-ga-po và có hiệu lực từ 12/2008, tạo khung pháp lý và thể chế chặt chẽ cho ASEAN."
+    },
+    {
+      "id": "ls12-cd12-q9",
+      "question": "Ba trụ cột chính của Cộng đồng ASEAN (chính thức hình thành ngày 31/12/2015) bao gồm những lĩnh vực nào?",
+      "options": [
+        "Cộng đồng Chính trị – An ninh (APSC), Cộng đồng Kinh tế (AEC) và Cộng đồng Văn hóa – Xã hội (ASCC).",
+        "Cộng đồng Quân sự (AMC), Cộng đồng Tài chính (AFC) và Cộng đồng Giáo dục (AED).",
+        "Cộng đồng Quốc phòng (ADC), Cộng đồng Thương mại (ATC) và Cộng đồng Môi trường (AEC).",
+        "Cộng đồng Ngoại giao (ADC), Cộng đồng Công nghệ (ATC) và Cộng đồng Du lịch (ASC)."
+      ],
+      "correctIndex": 0,
+      "explanation": "Cộng đồng ASEAN xây dựng trên 3 trụ cột: Chính trị – An ninh (APSC), Kinh tế (AEC) và Văn hóa – Xã hội (ASCC)."
     }
   ],
   "visualModelId": "hist-timeline-builder"

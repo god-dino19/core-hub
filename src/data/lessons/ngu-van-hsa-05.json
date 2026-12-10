@@ -1,0 +1,160 @@
+{
+  "id": "ngu-van-hsa-05",
+  "subject": "ngu_van",
+  "grade": "12",
+  "scope": "HSA_ONLY",
+  "examScope": "HSA_ONLY",
+  "title": "Chuyên đề HSA 05: Đọc hiểu Thơ trữ tình & Thơ hiện đại ngoài SGK",
+  "estimatedMinutes": 15,
+  "visualModelId": "lit-rhetoric-decoder",
+  "tags": ["Ngữ văn 12", "HSA", "Đọc hiểu thơ", "Thơ hiện đại", "Ngoài SGK"],
+  "essence3Min": "Trong đề thi HSA (chùm 5 câu đọc hiểu văn bản văn học), **Thơ trữ tình và Thơ hiện đại ngoài sách giáo khoa** là dạng ngữ liệu đòi hỏi thí sinh không học tủ mà phải biết **giải mã trực tiếp từ văn bản**. Khác với thơ trung đại hay thơ cách mạng quen thuộc trong SGK, thơ hiện đại thường sử dụng **hình ảnh tượng trưng, cấu trúc tự do, giọng điệu đa thanh** và những khoảng lặng liên tưởng.\n\nĐể làm chủ chùm câu hỏi đọc hiểu thơ ngoài SGK, cần thực hiện **quy trình 4 bước giải mã thi phẩm**:\n\n1. **Xác định Thể thơ & Nhân vật trữ tình:** Đếm số tiếng mỗi dòng để phân biệt *lục bát, thất ngôn, năm chữ, tự do* hay *thơ văn xuôi*. Nhận diện chủ thể phát ngôn (*tôi, anh, em, chúng ta* hoặc *chủ thể ẩn*) để nắm đúng góc nhìn cảm xúc.\n2. **Bóc tách Hệ thống hình ảnh & Biện pháp tu từ:** Thơ hiện đại ít kể lể trực tiếp mà gửi tư tưởng qua các **từ khóa thị giác/thính giác** và phép chuyển nghĩa (*ẩn dụ, hoán dụ, nhân hóa, nghịch ngữ, vắt dòng*). Cần phân biệt rõ *hình ảnh thực* với *ý nghĩa biểu tượng*.\n3. **Theo dõi Mạch vận động cảm xúc (Tứ thơ):** Đọc từ khổ đầu đến khổ cuối để thấy sự dịch chuyển của thời gian, không gian và tâm trạng (ví dụ: từ *bối rối, cô đơn* chuyển sang *tỉnh thức, hi vọng*).\n4. **Khái quát Chủ đề & Thông điệp tư tưởng:** Tổng hợp hai lớp nghĩa: **nghĩa bề mặt** (cảnh vật, sự việc được nhắc tới) và **nghĩa hàm ẩn** (triết lý nhân sinh, thái độ sống của tác giả). Tuyệt đối tránh suy diễn quá xa hoặc gán ghép thông điệp chính trị – xã hội không có cơ sở trong văn bản.\n\n### Bảng bản đồ giải mã 5 dạng câu hỏi Đọc hiểu Thơ HSA\n| Dạng câu hỏi HSA | Trọng tâm kiểm tra | Thao tác xử lý chuẩn | Bẫy phương án nhiễu thường gặp |\n| --- | --- | --- | --- |\n| **Nhận biết thể thơ / vần / nhịp** | Đếm chữ, quy luật gieo vần, ngắt nhịp | Kiểm tra 4–6 dòng liên tiếp; nếu số chữ biến thiên không đều là **Thơ tự do** | Nhầm thơ 7 chữ hiện đại với thất ngôn bát cú Đường luật |\n| **Xác định từ ngữ / hình ảnh trung tâm** | Chi tiết đắt giá xuất hiện trực tiếp | Khoanh tròn danh từ/động từ lặp lại hoặc đứng ở vị trí kết khổ | Chọn chi tiết có nghĩa suy diễn thay vì chi tiết hiện diện nguyên văn |\n| **Phân tích biện pháp tu từ** | Gọi tên đúng + nêu đúng **tác dụng biểu cảm** | Đặt biện pháp vào mạch cảm xúc chung của khổ thơ | Đúng tên biện pháp nhưng **sai sắc thái thái độ** (ca ngợi vs phê phán) |\n| **Giải mã ý nghĩa biểu tượng** | Ý nghĩa hàm ẩn của hình ảnh nghệ thuật | Tìm các tính từ, động từ đi kèm hình ảnh đó để suy ra trường nghĩa | Hiểu máy móc theo nghĩa đen từ điển |\n| **Thông điệp / Giọng điệu chủ đạo** | Thái độ, tư tưởng xuyên suốt bài thơ | Tổng hợp từ kết cấu đầu – cuối và các từ cảm thán | Chọn đáp án nói quá, sáo rỗng không bám sát câu chữ |",
+  "coreFormulas": [
+    {
+      "label": "Công thức giải mã Hình ảnh biểu tượng trong thơ hiện đại",
+      "latex": "\\text{Ý nghĩa biểu tượng} = \\text{Nghĩa thực (Sự vật)} + \\text{Định ngữ/Động từ đi kèm} + \\text{Mạch cảm xúc toàn bài}",
+      "note": "Ví dụ: *\"ngọn đèn khuya\"* đi với *\"thức trắng, soi đường\"* $\\Rightarrow$ Biểu tượng cho niềm tin và sự bền bỉ."
+    },
+    {
+      "label": "Quy tắc nhận diện nhanh Thể thơ",
+      "latex": "\\text{Số tiếng các dòng bằng nhau (5, 7, 8)} \\Rightarrow \\text{Thơ 5/7/8 chữ}; \\quad \\text{Số tiếng thay đổi tự do} \\Rightarrow \\text{Thơ tự do}",
+      "note": "Thơ thất ngôn Đường luật phải đủ 8 câu 7 chữ và tuân thủ niêm, luật, đối; thơ mới 7 chữ chỉ giữ số tiếng."
+    },
+    {
+      "label": "Nguyên tắc 3 bước trả lời câu hỏi Tác dụng tu từ",
+      "latex": "\\text{Tên biện pháp} + \\text{Gợi hình / Tạo nhịp (Nghệ thuật)} + \\text{Tình cảm, thái độ tác giả (Nội dung)}",
+      "note": "Đáp án đúng trong HSA luôn phải khớp cả 2 vế: đúng cơ chế tu từ và đúng tình cảm tác giả."
+    }
+  ],
+  "hsaStream": {
+    "focus": "Đọc hiểu nhanh các đoạn thơ trữ tình hiện đại ngoài SGK (nhận diện thể thơ, hình ảnh biểu tượng, biện pháp tu từ, mạch cảm xúc và thông điệp).",
+    "tips": [
+      "Đọc lướt câu hỏi trước khi đọc bài thơ để xác định vùng dòng thơ cần tập trung.",
+      "Chú ý hiện tượng **vắt dòng (enjambment)** trong thơ hiện đại: một câu ngữ pháp bị ngắt qua hai dòng thơ liên tiếp; phải nối liền hai dòng mới hiểu đúng nghĩa.",
+      "Loại trừ ngay các phương án mang tính áp đặt đạo lý chung chung nếu trong bài thơ không có từ ngữ gợi ý."
+    ],
+    "miniExample": "Với hai dòng thơ *\"Mùa đông đi qua những ô cửa hẹp / Để lại trên cành khô một nụ mầm xanh\"*, hình ảnh *\"nụ mầm xanh trên cành khô\"* không chỉ tả thực thiên nhiên mà biểu tượng cho **sức sống âm thầm và hi vọng tái sinh sau thử thách**."
+  },
+  "practice": [
+    {
+      "id": "ngu-van-hsa-05-q1",
+      "question": "[M1] Đọc đoạn thơ sau và xác định **thể thơ**: *\"Tôi muốn tắt nắng đi / Cho màu đừng nhạt mất; / Tôi muốn buộc gió lại / Cho hương đừng bay đi.\"* (Xuân Diệu)",
+      "options": [
+        "Thơ lục bát",
+        "Thơ năm chữ (ngũ ngôn hiện đại)",
+        "Thơ bảy chữ",
+        "Thơ tự do"
+      ],
+      "correctIndex": 1,
+      "explanation": "Đáp án B: Cả bốn dòng thơ đều có đúng 5 tiếng với nhịp điệu dứt khoát, mang đặc trưng của thể thơ năm chữ hiện đại."
+    },
+    {
+      "id": "ngu-van-hsa-05-q2",
+      "question": "[M1] Trong hai dòng thơ: *\"Những chiếc giỏ xe chở đầy hoa phượng / Em chở mùa hè của tôi đi đâu?\"* (Đỗ Trung Quân), từ **\"mùa hè\"** được sử dụng theo biện pháp tu từ nào?",
+      "options": [
+        "So sánh",
+        "Ẩn dụ (chỉ tuổi học trò, kỷ niệm gắn với mùa hè và hoa phượng)",
+        "Nói quá",
+        "Đảo ngữ"
+      ],
+      "correctIndex": 1,
+      "explanation": "Đáp án B: *\"Mùa hè\"* không thể \"chở\" theo nghĩa đen; tác giả dùng *mùa hè* để ẩn dụ cho khoảng thời gian kỷ niệm tuổi học trò tươi đẹp và nỗi nhớ khi chia xa."
+    },
+    {
+      "id": "ngu-van-hsa-05-q3",
+      "question": "[M1] Đọc đoạn thơ: *\"Sông được lúc dềnh dàng / Chim bắt đầu vội vã / Có đám mây mùa hạ / Vắt nửa mình sang thu.\"* (Hữu Thỉnh). Biện pháp tu từ nổi bật nhất ở hai dòng đầu là gì?",
+      "options": [
+        "Nhân hóa (*dềnh dàng, vội vã*) kết hợp phép đối tương phản",
+        "Câu hỏi tu từ",
+        "Nói giảm nói tránh",
+        "Chêm xen"
+      ],
+      "correctIndex": 0,
+      "explanation": "Đáp án A: Các từ ngữ chỉ tâm trạng, hành động của con người (*dềnh dàng, vội vã*) được gán cho *sông* và *chim*, tạo thế đối lập tinh tế gợi bước chuyển mùa."
+    },
+    {
+      "id": "ngu-van-hsa-05-q4",
+      "question": "[M2] Xác định tác dụng của phép điệp ngữ trong đoạn thơ: *\"Ta đi tới, trên đường ta bước tiếp / Rắn như thép, vững như đồng / Đội ngũ ta trùng trùng điệp điệp.\"*",
+      "options": [
+        "Diễn tả sự mệt mỏi, chần chừ trên chặng đường dài.",
+        "Tạo âm hưởng hào hùng, nhịp điệu dồn dập, nhấn mạnh ý chí tiến bước kiên cường của tập thể.",
+        "Miêu tả cụ thể địa hình núi non hiểm trở.",
+        "Thể hiện thái độ mỉa mai đối với người đi trước."
+      ],
+      "correctIndex": 1,
+      "explanation": "Đáp án B: Việc lặp lại đại từ *\"ta\"* cùng từ láy *\"trùng trùng điệp điệp\"* tạo nhịp điệu mạnh mẽ, khẳng định khí thế đoàn kết và quyết tâm tiến lên."
+    },
+    {
+      "id": "ngu-van-hsa-05-q5",
+      "question": "[M2] Đọc đoạn thơ hiện đại: *\"Có những ngày thành phố rất chật / Ta đi qua nhau bằng những cái nhìn lướt vội / Chỉ còn tiếng rao đêm níu lại chút bình yên.\"* Giọng điệu chủ đạo của đoạn thơ là gì?",
+      "options": [
+        "Hùng tráng, sôi nổi",
+        "Trầm lắng, suy tư trước nhịp sống đô thị vội vã",
+        "Châm biếm, đả kích gay gắt",
+        "Vui tươi, náo nức"
+      ],
+      "correctIndex": 1,
+      "explanation": "Đáp án B: Các hình ảnh *\"thành phố rất chật\"*, *\"cái nhìn lướt vội\"*, *\"tiếng rao đêm níu lại chút bình yên\"* gợi cảm giác trầm lắng, suy tư và khao khát sự kết nối giữa phố thị."
+    },
+    {
+      "id": "ngu-van-hsa-05-q6",
+      "question": "[M2] Trong đoạn thơ: *\"Cây lúa cúi đầu khi hạt chín / Dòng sông lặng lẽ chở phù sa / Người đi qua bão giông thường ít nói / Chỉ để lại sau lưng những mùa hoa.\"* Hình ảnh **\"Cây lúa cúi đầu khi hạt chín\"** mang ý nghĩa biểu tượng gì?",
+      "options": [
+        "Sự yếu đuối, khuất phục trước thiên tai.",
+        "Đức tính khiêm nhường của con người khi đã đạt được độ chín về tri thức và trải nghiệm.",
+        "Kỹ thuật canh tác nông nghiệp truyền thống.",
+        "Nỗi buồn cô đơn khi mùa màng thất bát."
+      ],
+      "correctIndex": 1,
+      "explanation": "Đáp án B: Đối chiếu với hai câu sau (*\"Người đi qua bão giông thường ít nói / Chỉ để lại sau lưng những mùa hoa\"*), hình ảnh *cây lúa cúi đầu khi hạt chín* biểu tượng cho sự khiêm tốn, điềm tĩnh của người trưởng thành."
+    },
+    {
+      "id": "ngu-van-hsa-05-q7",
+      "question": "[M2] Hiện tượng nghệ thuật nào xuất hiện trong hai dòng thơ sau: *\"Tôi gửi lại ngã tư đèn đỏ những vội vàng / để bước vào khu vườn có tiếng chim...\"*?",
+      "options": [
+        "Vắt dòng (câu thơ ngắt xuống dòng giữa trạng ngữ/động từ và bổ ngữ mục đích) kết hợp ẩn dụ (*gửi lại những vội vàng*).",
+        "Nghịch ngữ kết hợp nói mỉa.",
+        "Đối xứng chỉnh tề theo luật Đường.",
+        "Nói quá phóng đại âm thanh."
+      ],
+      "correctIndex": 0,
+      "explanation": "Đáp án A: Ý câu kéo liền từ dòng 1 sang dòng 2 (*gửi lại... để bước vào...*) là kỹ thuật vắt dòng đặc trưng của thơ hiện đại; đồng thời *\"gửi lại những vội vàng\"* là ẩn dụ cụ thể hóa trạng thái tâm lý."
+    },
+    {
+      "id": "ngu-van-hsa-05-q8",
+      "question": "[M3] Đọc đoạn thơ: *\"Mẹ gánh cả hoàng hôn trên đôi vai gầy guộc / Bóng mẹ đổ dài hơn cả con đường làng / Nhưng nụ cười mẹ vẫn sáng như ngọn đèn dầu trước gió.\"* Nhận xét nào **CHÍNH XÁC NHẤT** về nghệ thuật của đoạn thơ?",
+      "options": [
+        "Kết hợp ẩn dụ (*gánh cả hoàng hôn*), nói quá (*bóng đổ dài hơn con đường*) và so sánh (*sáng như ngọn đèn dầu*) để tôn vinh sự tần tảo, lạc quan của người mẹ.",
+        "Chỉ sử dụng biện pháp liệt kê thuần túy để kể lại công việc đồng áng.",
+        "Sử dụng biện pháp nói mỉa để phê phán cuộc sống vất vả ở nông thôn.",
+        "Sử dụng thể thơ thất ngôn bát cú với niêm luật chặt chẽ."
+      ],
+      "correctIndex": 0,
+      "explanation": "Đáp án A: Cả ba biện pháp *ẩn dụ* (gánh hoàng hôn = gánh thời gian, nhọc nhằn), *nói quá* (bóng đổ dài hơn con đường) và *so sánh* (nụ cười sáng như ngọn đèn dầu) đều hiện diện rõ ràng và cùng phục vụ chủ đề ngợi ca người mẹ."
+    },
+    {
+      "id": "ngu-van-hsa-05-q9",
+      "question": "[M3] Đọc đoạn thơ: *\"Đừng đếm tuổi mình bằng những nếp nhăn / Hãy đếm bằng những lần đứng dậy sau vấp ngã / Bằng những cái nắm tay chưa từng buông lơi.\"* Thông điệp cốt lõi của đoạn thơ là gì?",
+      "options": [
+        "Con người cần chăm sóc sức khỏe để làm chậm quá trình lão hóa.",
+        "Giá trị thực sự của thời gian sống nằm ở bản lĩnh vượt qua thử thách và tình người gắn bó.",
+        "Tuổi tác là thước đo duy nhất của sự trưởng thành.",
+        "Cần tránh mọi sai lầm trong cuộc sống để không bị vấp ngã."
+      ],
+      "correctIndex": 1,
+      "explanation": "Đáp án B: Tác giả phủ định thước đo sinh học (*nếp nhăn*) và đề xuất thước đo tinh thần (*đứng dậy sau vấp ngã* = bản lĩnh; *cái nắm tay* = tình yêu thương, gắn kết)."
+    },
+    {
+      "id": "ngu-van-hsa-05-q10",
+      "question": "[M3] Xét đoạn thơ: *\"Cánh cửa khép lại sau lưng một mùa thu cũ / Ngoài hiên, chiếc lá cuối cùng không rơi xuống đất / mà bay ngang qua bầu trời như một dấu hỏi.\"* Hình ảnh **\"chiếc lá... bay ngang qua bầu trời như một dấu hỏi\"** gợi ra trạng thái tâm lý gì của nhân vật trữ tình?",
+      "options": [
+        "Sự thỏa mãn tuyệt đối khi mọi dự định đã hoàn thành.",
+        "Nỗi băn khoăn, trăn trở và tâm thế mở ngỏ trước những biến đổi, bất định của tương lai.",
+        "Niềm vui hân hoan chào đón mùa xuân sắp tới.",
+        "Sự giận dữ, phản kháng trước quy luật tự nhiên."
+      ],
+      "correctIndex": 1,
+      "explanation": "Đáp án B: Chiếc lá không rơi theo quy luật thông thường mà *\"bay ngang qua bầu trời như một dấu hỏi\"* (so sánh giàu tính suy tư), trực tiếp gợi ra sự băn khoăn, câu hỏi chưa có lời đáp về chặng đường phía trước."
+    }
+  ]
+}

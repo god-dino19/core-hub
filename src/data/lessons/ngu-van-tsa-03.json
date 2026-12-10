@@ -1,0 +1,159 @@
+{
+  "id": "ngu-van-tsa-03",
+  "title": "Chuyên đề TSA 03: Chiến thuật giải bẫy Đúng/Sai All-or-Nothing Đọc hiểu TSA",
+  "subject": "ngu_van",
+  "grade": "12",
+  "scope": "TSA_ONLY",
+  "examScope": "TSA_ONLY",
+  "visualModelId": "lit-text-highlighter",
+  "estimatedMinutes": 18,
+  "tags": ["TSA", "Đúng/Sai All-or-Nothing", "Chiến thuật giải bẫy", "Tư duy phản biện"],
+  "essence3Min": "Trong đề thi Tư duy Đọc hiểu TSA, dạng câu hỏi **Đúng / Sai gồm 4 mệnh đề (A, B, C, D)** áp dụng quy tắc chấm điểm khắc nghiệt nhất: **All-or-Nothing (Tất cả hoặc Không)**. Chỉ cần bạn xác định sai 1 trong 4 ý, toàn bộ câu hỏi bị tính **0 điểm**. Ngược lại, khi nắm vững bản đồ 6 loại bẫy kinh điển mà người ra đề TSA thường cài cắm, dạng bài này lại trở thành \"mỏ điểm\" chắc chắn nhất.\n\n### Bảng 1: Bản đồ 6 loại bẫy Đúng/Sai kinh điển trong đề TSA\n| STT | Tên loại bẫy | Từ khóa báo động (Red Flags) | Cách kiểm chứng & Phá bẫy |\n| --- | --- | --- | --- |\n| **1** | **Bẫy Tuyệt đối hóa** | *tất cả, mọi, luôn luôn, hoàn toàn, duy nhất, chỉ, không bao giờ, chắc chắn* | Soi lại bài gốc xem tác giả dùng từ giảm nhẹ (*phần lớn, một số, thường, có thể*) hay không. Nếu bài gốc có ngoại lệ $\\Rightarrow$ **Sai**. |\n| **2** | **Bẫy Đảo ngược Nhân – Quả** | *vì... nên..., dẫn đến, do đó, nhờ vào, là hệ quả của* | Kiểm tra chiều mũi tên $A \\rightarrow B$. Đề thường đổi $B$ thành nguyên nhân gây ra $A$ hoặc biến tương quan thành nhân – quả. |\n| **3** | **Bẫy Đánh tráo Chủ thể / Phạm vi** | Tên quốc gia, tổ chức, nhóm tuổi, giai đoạn lịch sử | Soi kỹ chủ ngữ của mệnh đề. Mệnh đề lấy hành động/số liệu của đối tượng $X$ gán cho đối tượng $Y$. |\n| **4** | **Bẫy Sai lệch Định lượng / Thời gian** | *tăng/giảm, gấp đôi, hơn, dưới, trước/sau năm...* | Đối chiếu từng con số, đơn vị ($\\text{MW}$ vs $\\text{TWh}$, $\\%$ vs $\\text{tấn}$) và phân biệt *thí điểm* vs *chính thức*. |\n| **5** | **Bẫy Suy diễn ngoài văn bản** | Kiến thức phổ thông đúng ngoài đời nhưng không có trong bài | Nguyên tắc vàng TSA: **Chỉ dựa 100% vào ngữ liệu**. Điều không được nhắc tới hoặc suy diễn quá xa là **Sai**. |\n| **6** | **Bẫy Phủ định kép / Đổi hướng nghĩa** | *không thể không, phủ nhận rằng, chưa từng bác bỏ* | Đọc tách lớp phủ định từ trong ra ngoài để quy về câu khẳng định đơn giản trước khi đối chiếu. |\n\n### Bảng 2: Quy trình 4 bước xử lý 1 câu Đúng/Sai trong 90 giây\n| Bước | Thao tác thực hiện | Mục tiêu kiểm soát sai sót |\n| --- | --- | --- |\n| **Bước 1: Chẻ đôi mệnh đề** | Tách mệnh đề thành **Chủ thể** + **Hành động/Mức độ** + **Điều kiện/Thời gian** | Không đọc lướt cả câu dài dễ bị \"ảo giác quen mặt từ khóa\". |\n| **Bước 2: Khoanh Red Flags** | Gạch chân ngay các từ tuyệt đối hóa, từ nối nhân – quả, con số | Khoanh vùng 80% vị trí có khả năng gài bẫy cao nhất. |\n| **Bước 3: Soi điểm neo** | Nhảy về đúng đoạn văn chứa từ khóa trong ngữ liệu | Đối chiếu trực diện câu gốc, không nhớ mang máng từ trí nhớ. |\n| **Bước 4: Chốt & Rà lại** | Nếu 1 ý mơ hồ giữa Đúng/Sai, kiểm tra xem có từ khóa mở rộng phạm vi không | Đảm bảo cả 4/4 ý đều có bằng chứng rõ ràng từ văn bản. |",
+  "coreFormulas": [
+    {
+      "label": "Quy tắc chấm điểm All-or-Nothing",
+      "latex": "\\text{Điểm câu} = \\begin{cases} 100\\% & \\text{nếu đúng } 4/4 \\text{ mệnh đề} \\\\ 0 & \\text{nếu sai } \\ge 1 \\text{ mệnh đề} \\end{cases}",
+      "note": "Một câu hỏi 4 ý Đúng/Sai đòi hỏi độ chính xác tuyệt đối ở cả 4 phát biểu."
+    },
+    {
+      "label": "Công thức phá bẫy Tuyệt đối hóa",
+      "latex": "\\text{Văn bản: } \\{\\text{đa số, có thể, phần lớn}\\} \\;\\xrightarrow{\\text{Đề đổi thành}}\\; \\{\\text{tất cả, luôn luôn, duy nhất}\\} \\Rightarrow \\text{SAI}",
+      "note": "Chỉ cần tìm được 1 trường hợp ngoại lệ được nhắc trong bài, mệnh đề tuyệt đối hóa lập tức Sai."
+    },
+    {
+      "label": "Công thức kiểm tra Nhân – Quả",
+      "latex": "\\text{Bài gốc: } A \\xrightarrow{\\text{gây ra}} B \\quad\\neq\\quad \\text{Mệnh đề: } B \\xrightarrow{\\text{gây ra}} A",
+      "note": "Luôn vẽ mũi tên nhỏ trên nháp khi gặp các từ 'do', 'nhờ', 'khiến', 'dẫn đến'."
+    }
+  ],
+  "tsaStream": {
+    "focus": "Thành thạo kỹ năng bóc tách 6 loại bẫy Đúng/Sai All-or-Nothing trong đề TSA để không mất điểm oan vì 1/4 mệnh đề.",
+    "tips": [
+      "Đừng bao giờ đánh giá một mệnh đề là Đúng chỉ vì thấy 80% từ ngữ trong đó xuất hiện ở bài đọc; bẫy thường nằm ở **1 từ nối** hoặc **1 phó từ mức độ** ở cuối câu.",
+      "Trong bài đọc có hai thái độ (ủng hộ và phản biện), luôn kiểm tra xem mệnh đề Đúng/Sai đang trích lời **tác giả** hay lời **một nhóm đối tượng được tác giả dẫn lại để bác bỏ**."
+    ],
+    "miniExample": "Bài viết: *\"Một số chuyên gia lo ngại AI có thể thay thế phần lớn công việc nhập liệu lặp lại.\"* $\\Rightarrow$ Mệnh đề *\"Các chuyên gia khẳng định AI chắc chắn thay thế mọi công việc văn phòng\"* mắc 2 bẫy tuyệt đối hóa (*chắc chắn*, *mọi*) $\\Rightarrow$ **Sai**."
+  },
+  "practice": [
+    {
+      "id": "ngu-van-tsa-03-q1",
+      "question": "[M1 – Nhận diện bẫy] Văn bản gốc viết: *\"Phần lớn các đô thị ven biển Đông Nam Á đang đối mặt với nguy cơ ngập lụt gia tăng do biến đổi khí hậu.\"* Mệnh đề: *\"Tất cả các đô thị ở Đông Nam Á đều chắc chắn bị ngập lụt do biến đổi khí hậu.\"* mắc những loại bẫy nào?",
+      "options": [
+        "Bẫy Tuyệt đối hóa và Bẫy Mở rộng sai phạm vi (bỏ chữ \"ven biển\", đổi \"phần lớn\" thành \"tất cả\")",
+        "Bẫy Phủ định kép",
+        "Bẫy Sai lệch đơn vị đo lường",
+        "Không mắc bẫy nào, mệnh đề hoàn toàn Đúng"
+      ],
+      "correctIndex": 0,
+      "explanation": "Đáp án A: Mệnh đề đã tuyệt đối hóa (\"phần lớn\" $\\rightarrow$ \"tất cả\", \"nguy cơ\" $\\rightarrow$ \"chắc chắn\") đồng thời mở rộng sai phạm vi khi lược bỏ giới hạn \"ven biển\"."
+    },
+    {
+      "id": "ngu-van-tsa-03-q2",
+      "question": "[M1 – Bẫy Nhân Quả] Văn bản gốc: *\"Tình trạng thiếu hụt nguồn cung chip nhớ băng thông cao (HBM) đã đẩy giá máy chủ AI tăng vọt trong năm 2024.\"* Mệnh đề nào dưới đây phản ánh **Đúng** quan hệ nhân – quả của câu gốc?",
+      "options": [
+        "Giá máy chủ AI tăng vọt là nguyên nhân trực tiếp gây ra tình trạng thiếu hụt chip nhớ HBM.",
+        "Việc thiếu hụt nguồn cung chip nhớ HBM là nguyên nhân khiến giá máy chủ AI tăng vọt trong năm 2024.",
+        "Chip nhớ HBM tăng giá vì các hãng sản xuất giảm nhu cầu mua máy chủ AI.",
+        "Năm 2024, nguồn cung chip nhớ HBM dư thừa khiến giá máy chủ AI giảm mạnh."
+      ],
+      "correctIndex": 1,
+      "explanation": "Đáp án B: Giữ nguyên chiều mũi tên nhân – quả: Thiếu hụt chip nhớ HBM (nguyên nhân) $\\rightarrow$ Giá máy chủ AI tăng vọt (hệ quả). Phương án A đảo ngược nhân – quả."
+    },
+    {
+      "id": "ngu-van-tsa-03-q3",
+      "question": "[M2 – Bẫy Chủ thể] Đoạn trích: *\"Trong khi nhóm nước phát triển coi cơ chế thuế carbon biên giới là công cụ bảo vệ khí hậu công bằng, nhiều nền kinh tế mới nổi lại chỉ trích đây là hàng rào bảo hộ thương mại trá hình.\"* Mệnh đề: *\"Tác giả bài viết khẳng định thuế carbon biên giới chắc chắn là hàng rào bảo hộ thương mại trá hình.\"* là Đúng hay Sai và vì sao?",
+      "options": [
+        "Đúng, vì cụm từ \"hàng rào bảo hộ thương mại trá hình\" xuất hiện nguyên văn trong bài.",
+        "Sai, vì đây là quan điểm của \"nhiều nền kinh tế mới nổi\" được tác giả dẫn lại, không phải khẳng định chắc chắn của tác giả.",
+        "Đúng, vì nhóm nước phát triển cũng đồng tình với nhận định này.",
+        "Sai, vì bài viết không nhắc đến cụm từ thuế carbon biên giới."
+      ],
+      "correctIndex": 1,
+      "explanation": "Đáp án B: Bẫy đánh tráo chủ thể phát ngôn. Tác giả chỉ tường thuật hai luồng quan điểm đối lập, không khẳng định cá nhân theo hướng tuyệt đối hóa."
+    },
+    {
+      "id": "ngu-van-tsa-03-q4",
+      "question": "[M2 – Bẫy Phủ định] Câu gốc: *\"Không thể phủ nhận rằng việc ứng dụng mô hình ngôn ngữ lớn đã giúp rút ngắn thời gian lập trình sơ cấp, song nó chưa thể thay thế hoàn toàn vai trò kiểm định kiến trúc của kỹ sư giàu kinh nghiệm.\"* Mệnh đề nào **ĐÚNG** với câu gốc?",
+      "options": [
+        "Tác giả phủ nhận tác dụng rút ngắn thời gian lập trình của mô hình ngôn ngữ lớn.",
+        "Mô hình ngôn ngữ lớn đã thay thế hoàn toàn kỹ sư giàu kinh nghiệm trong kiểm định kiến trúc.",
+        "Tác giả thừa nhận mô hình ngôn ngữ lớn giúp rút ngắn thời gian lập trình sơ cấp nhưng chưa thể thay thế hoàn toàn kỹ sư kinh nghiệm ở khâu kiểm định kiến trúc.",
+        "Kỹ sư giàu kinh nghiệm không thể sử dụng mô hình ngôn ngữ lớn."
+      ],
+      "correctIndex": 2,
+      "explanation": "Đáp án C: \"Không thể phủ nhận\" = thừa nhận/khẳng định; vế sau giữ nguyên giới hạn \"chưa thể thay thế hoàn toàn\"."
+    },
+    {
+      "id": "ngu-van-tsa-03-q5",
+      "question": "[M2 – Bẫy Suy diễn ngoài bài] Ngữ liệu chỉ viết: *\"Pin thể rắn sử dụng chất điện phân rắn thay cho dung dịch lỏng dễ cháy, hứa hẹn nâng cao độ an toàn cho xe điện.\"* Mệnh đề nào mắc bẫy **Suy diễn ngoài văn bản**?",
+      "options": [
+        "Pin thể rắn không dùng dung dịch điện phân lỏng dễ cháy.",
+        "Pin thể rắn có triển vọng giúp xe điện an toàn hơn.",
+        "Hiện nay, 100% xe điện thương mại trên thế giới đều đã sử dụng pin thể rắn với giá thành rẻ hơn pin Lithium-ion.",
+        "Chất điện phân trong pin thể rắn ở trạng thái rắn."
+      ],
+      "correctIndex": 2,
+      "explanation": "Đáp án C: Ngữ liệu không hề đề cập đến tỷ lệ 100% xe thương mại hay giá thành rẻ hơn pin Lithium-ion; đây là thông tin bịa thêm/suy diễn ngoài bài."
+    },
+    {
+      "id": "ngu-van-tsa-03-q6",
+      "question": "[M2 – All-or-Nothing Thực hành 1] Cho đoạn trích: *\"Nghiên cứu của Viện Hàn lâm Khoa học cho thấy việc ngủ dưới 6 giờ mỗi đêm trong thời gian dài làm suy giảm khả năng ghi nhớ ngắn hạn ở phần lớn người trưởng thành. Tuy nhiên, khoảng 1–3% dân số mang biến thể gen DEC2 có thể duy trì sự tỉnh táo tự nhiên chỉ với 4–5 giờ ngủ.\"* Xét 4 mệnh đề: (a) *Mọi người trưởng thành ngủ dưới 6 giờ đều bị suy giảm trí nhớ ngắn hạn*; (b) *Khoảng 1–3% dân số mang biến thể gen DEC2 vẫn tỉnh táo tự nhiên với 4–5 giờ ngủ*; (c) *Ngủ dưới 6 giờ mỗi đêm kéo dài ảnh hưởng đến khả năng ghi nhớ ngắn hạn của phần lớn người trưởng thành*; (d) *Biến thể gen DEC2 là nguyên nhân gây ra chứng mất ngủ ở người trưởng thành*. Tổ hợp đúng là:",
+      "options": [
+        "(a) Sai, (b) Đúng, (c) Đúng, (d) Sai",
+        "(a) Đúng, (b) Đúng, (c) Đúng, (d) Sai",
+        "(a) Sai, (b) Sai, (c) Đúng, (d) Sai",
+        "(a) Sai, (b) Đúng, (c) Sai, (d) Đúng"
+      ],
+      "correctIndex": 0,
+      "explanation": "Đáp án A: (a) Sai (dùng \"Mọi\", bỏ qua ngoại lệ 1–3% gen DEC2); (b) Đúng; (c) Đúng; (d) Sai (gen DEC2 giúp tỉnh táo tự nhiên với ít giờ ngủ, không phải nguyên nhân gây chứng mất ngủ)."
+    },
+    {
+      "id": "ngu-van-tsa-03-q7",
+      "question": "[M3 – All-or-Nothing Thực hành 2] Cho đoạn trích: *\"Từ năm 2020 đến 2023, tỷ lệ thanh toán không dùng tiền mặt tại khu vực đô thị tăng từ 38% lên 67%. Dù vậy, tại các vùng nông thôn hẻo lánh, tiền mặt vẫn giữ vai trò chủ đạo do hạ tầng mạng viễn thông chưa đồng bộ và thói quen chi tiêu truyền thống.\"* Xét 4 mệnh đề: (a) *Đến năm 2023, thanh toán không dùng tiền mặt đã chiếm 67% ở cả thành thị lẫn nông thôn*; (b) *Hạ tầng viễn thông chưa đồng bộ là một trong những nguyên nhân khiến tiền mặt vẫn phổ biến ở nông thôn hẻo lánh*; (c) *Giai đoạn 2020–2023 ghi nhận mức tăng tỷ lệ thanh toán không tiền mặt tại đô thị*; (d) *Thói quen chi tiêu truyền thống hoàn toàn biến mất tại các đô thị từ năm 2020*. Tổ hợp đúng là:",
+      "options": [
+        "(a) Sai, (b) Đúng, (c) Đúng, (d) Sai",
+        "(a) Đúng, (b) Đúng, (c) Đúng, (d) Sai",
+        "(a) Sai, (b) Đúng, (c) Sai, (d) Sai",
+        "(a) Sai, (b) Sai, (c) Đúng, (d) Đúng"
+      ],
+      "correctIndex": 0,
+      "explanation": "Đáp án A: (a) Sai (67% chỉ tính tại khu vực đô thị); (b) Đúng; (c) Đúng (tăng từ 38% lên 67%); (d) Sai (suy diễn cực đoan \"hoàn toàn biến mất\" không có trong bài)."
+    },
+    {
+      "id": "ngu-van-tsa-03-q8",
+      "question": "[M3 – All-or-Nothing Thực hành 3] Cho đoạn trích: *\"Kinh tế tuần hoàn không chỉ đơn thuần là tái chế rác thải ở khâu cuối cùng, mà là tái thiết kế toàn bộ vòng đời sản phẩm ngay từ khâu chọn nguyên liệu để tối đa hóa khả năng sửa chữa và tái sử dụng.\"* Xét 4 mệnh đề: (a) *Kinh tế tuần hoàn đồng nghĩa hoàn toàn với việc chỉ tái chế rác thải ở khâu cuối*; (b) *Kinh tế tuần hoàn chú trọng thiết kế vòng đời sản phẩm ngay từ khâu chọn nguyên liệu*; (c) *Tối đa hóa khả năng sửa chữa và tái sử dụng là mục tiêu của kinh tế tuần hoàn*; (d) *Kinh tế tuần hoàn loại bỏ hoàn toàn việc tái chế ở khâu cuối*. Tổ hợp đúng là:",
+      "options": [
+        "(a) Sai, (b) Đúng, (c) Đúng, (d) Sai",
+        "(a) Sai, (b) Đúng, (c) Đúng, (d) Đúng",
+        "(a) Đúng, (b) Sai, (c) Đúng, (d) Sai",
+        "(a) Sai, (b) Đúng, (c) Sai, (d) Sai"
+      ],
+      "correctIndex": 0,
+      "explanation": "Đáp án A: (a) Sai (câu gốc viết \"không chỉ đơn thuần là...\"); (b) Đúng; (c) Đúng; (d) Sai (\"không chỉ đơn thuần\" nghĩa là bao gồm cả tái chế nhưng mở rộng ra khâu thiết kế đầu, chứ không phải loại bỏ hoàn toàn tái chế)."
+    },
+    {
+      "id": "ngu-van-tsa-03-q9",
+      "question": "[M3 – Bẫy số liệu & Thời gian] Văn bản viết: *\"Dự án tuyến đường sắt đô thị dự kiến hoàn thành giải phóng mặt bằng vào quý IV/2025 và bắt đầu chạy thử nghiệm kỹ thuật vào giữa năm 2027 trước khi vận hành thương mại năm 2028.\"* Mệnh đề nào **SAI**?",
+      "options": [
+        "Công tác giải phóng mặt bằng dự kiến xong vào quý IV/2025.",
+        "Năm 2027 là thời điểm dự kiến chạy thử nghiệm kỹ thuật.",
+        "Tuyến đường sắt đô thị dự kiến đi vào vận hành thương mại ngay trong năm 2027.",
+        "Vận hành thương mại dự kiến diễn ra sau giai đoạn chạy thử nghiệm kỹ thuật."
+      ],
+      "correctIndex": 2,
+      "explanation": "Đáp án C sai: Bài viết nêu chạy thử nghiệm kỹ thuật vào giữa năm 2027, còn vận hành thương mại là năm 2028 (bẫy gán nhầm mốc thời gian giữa hai giai đoạn)."
+    },
+    {
+      "id": "ngu-van-tsa-03-q10",
+      "question": "[M3 – Chiến lược làm bài] Trong phòng thi TSA, nếu bạn chắc chắn 3 mệnh đề (a), (b), (c) là Đúng/Sai rõ ràng, nhưng mệnh đề (d) chứa cụm từ *\"đóng vai trò duy nhất quyết định sự thành công\"* mà trong bài đọc tác giả viết *\"là một trong những yếu tố then chốt góp phần vào thành công\"*, bạn nên chốt mệnh đề (d) là gì?",
+      "options": [
+        "Đúng, vì ý nghĩa tổng thể đều khen ngợi yếu tố này.",
+        "Sai, vì \"duy nhất quyết định\" là bẫy tuyệt đối hóa mâu thuẫn trực tiếp với \"một trong những yếu tố then chốt\".",
+        "Đúng, vì trong văn nghị luận có thể bỏ qua các từ phụ như \"duy nhất\".",
+        "Chọn ngẫu nhiên vì hai cách diễn đạt tương đương nhau."
+      ],
+      "correctIndex": 1,
+      "explanation": "Đáp án B: Trong logic Đúng/Sai TSA, \"một trong những\" (tồn tại nhiều yếu tố khác) đối lập hoàn toàn với \"duy nhất\" (chỉ có 1 yếu tố). Mệnh đề (d) chắc chắn Sai."
+    }
+  ]
+}

@@ -1,0 +1,165 @@
+{
+  "id": "ngu-van-hsa-01",
+  "subject": "ngu_van",
+  "grade": "12",
+  "scope": "HSA_ONLY",
+  "examScope": "HSA_ONLY",
+  "title": "Chuyên đề HSA 01: Bắt lỗi ngữ pháp – logic – quy chiếu câu đơn",
+  "estimatedMinutes": 15,
+  "visualModelId": "lit-sentence-xray",
+  "tags": ["Ngữ văn 12", "HSA", "Sửa lỗi câu", "Ngữ pháp", "Logic", "Quy chiếu"],
+  "essence3Min": "Trong phần Tư duy định tính (Ngữ văn) của đề thi Đánh giá năng lực ĐHQGHN (HSA), nhóm câu hỏi **nhận diện lỗi sai và sửa lỗi câu đơn** chiếm tỷ trọng ổn định từ 4–6 câu. Điểm đặc trưng của HSA là các câu sai thường được viết rất mượt về mặt ngữ âm, khiến thí sinh đọc lướt theo cảm tính dễ bỏ qua lỗi cấu trúc hoặc lỗi tư duy.\n\nĐể xử lý triệt để dạng bài này, cần nắm vững **4 nhóm lỗi nền tảng**:\n\n1. **Lỗi thiếu nòng cốt câu (thiếu Chủ ngữ hoặc thiếu Vị ngữ):** Lỗi thiếu Chủ ngữ xảy ra khi người viết đặt các giới từ *Qua, Bằng, Với, Thông qua, Từ, Ở, Trong* trước một cụm danh từ làm nó biến thành Trạng ngữ, rồi viết tiếp ngay động từ chính. Lỗi thiếu Vị ngữ xảy ra khi câu chỉ là một cụm danh từ rất dài có chứa thành phần phụ chú hoặc mệnh đề quan hệ bắt đầu bằng *mà, cái mà, người mà*.\n2. **Lỗi chập cấu trúc và sai quan hệ từ:** Ghép gượng ép hai mô hình câu đúng lại với nhau (ví dụ vừa dùng *Vì...* vừa dùng *...đã khiến cho...*), hoặc phối hợp sai cặp quan hệ từ (*Tuy... nhưng...* bị viết nhầm thành *Tuy... nên...*).\n3. **Lỗi sai logic ngữ nghĩa và logic định lượng:** Chủ ngữ của trạng ngữ rút gọn không tương thích với chủ ngữ vế chính (ví dụ: *\"Đang ngủ say, tiếng chuông báo thức vang lên\"* khiến tiếng chuông trở thành đối tượng đang ngủ), hoặc mâu thuẫn số liệu, trình tự thời gian, quan hệ bao hàm (ví dụ: *\"sinh viên và thanh niên\"* khi sinh viên đã nằm trong thanh niên).\n4. **Lỗi mơ hồ quy chiếu:** Sử dụng đại từ thay thế (*anh ấy, cô ấy, họ, nó, việc đó*) khi phía trước có từ hai đối tượng cùng ngôi, cùng giới hoặc cùng cấp độ trở lên, khiến người đọc không thể xác định đại từ quy chiếu về đối tượng nào.\n\n### Bảng phân loại và thao tác kiểm tra nhanh 4 nhóm lỗi HSA\n| Nhóm lỗi | Dấu hiệu nhận diện nhanh | Thao tác kiểm tra 5 giây | Ví dụ lỗi thường gặp |\n| --- | --- | --- | --- |\n| **Thiếu Chủ ngữ** | Đầu câu có *Qua, Bằng, Với, Theo, Tại...* + Cụm DT | Che phần trước dấu phẩy; nếu phần sau bắt đầu bằng *đã, đang, sẽ, là, giúp...* thì thiếu CN | *\"Thông qua hội thảo đã giúp sinh viên định hướng nghề nghiệp.\"* |\n| **Thiếu Vị ngữ** | Câu dài nhưng chỉ gồm Danh từ trung tâm + *mà...* | Rút gọn toàn bộ định ngữ sau danh từ chính để xem còn động/tính từ vị ngữ không | *\"Những giá trị văn hóa truyền thống mà cha ông ta đã dày công vun đắp.\"* |\n| **Sai Logic** | Có trạng ngữ rút gọn đầu câu hoặc số liệu %, tỉ lệ, phân loại | Kiểm tra chủ thể hành động của trạng ngữ; kiểm tra phép tính $\\text{tổng} = 100\\%$ | *\"Bước ra khỏi phòng thi, nụ cười rạng rỡ hiện lên trên khuôn mặt thí sinh.\"* |\n| **Mơ hồ quy chiếu** | Vế sau có *anh ta, cô ấy, nó, điều này* sau 2+ danh từ | Thay đại từ bằng từng danh từ đứng trước; nếu cả 2 đều hợp lý thì câu bị mơ hồ | *\"Hùng mượn sách của Minh vì cậu ấy sắp thi cuối kỳ.\"* |\n\nKhi gặp câu yêu cầu tìm **câu chuẩn xác nhất**, hãy ưu tiên loại trừ theo thứ tự: **Đủ C–V $\\rightarrow$ Đúng quan hệ từ $\\rightarrow$ Hợp logic chủ thể & số liệu $\\rightarrow$ Rõ quy chiếu**.",
+  "coreFormulas": [
+    {
+      "label": "Công thức kiểm tra nòng cốt câu C–V",
+      "latex": "\\text{Câu chuẩn} = (\\text{Trạng ngữ}) + \\text{Chủ ngữ (Ai / Cái gì?)} + \\text{Vị ngữ (Làm gì / Như thế nào?)}",
+      "note": "Tuyệt đối không để giới từ (*Qua, Bằng, Với, Từ*) đứng đầu cụm danh từ rồi nối thẳng sang Vị ngữ."
+    },
+    {
+      "label": "Quy tắc tương thích chủ thể trạng ngữ rút gọn",
+      "latex": "\\text{Chủ thể (Trạng ngữ đầu câu)} \\equiv \\text{Chủ ngữ (Vế chính sau dấu phẩy)}",
+      "note": "Nếu hai chủ thể không trùng nhau, câu mắc lỗi logic ngữ nghĩa (chủ thể lơ lửng)."
+    },
+    {
+      "label": "Quy tắc loại trừ lỗi mơ hồ quy chiếu",
+      "latex": "\\text{Số lượng tiền ngữ hợp lệ cho đại từ} = 1",
+      "note": "Nếu đại từ (*họ, nó, cô ấy, điều đó*) có $\\ge 2$ tiền ngữ cùng khả năng thay thế, phải thay bằng danh từ cụ thể."
+    },
+    {
+      "label": "Kiểm tra logic tập hợp và định lượng",
+      "latex": "A \\subset B \\Rightarrow \\text{Không viết } \"A \\text{ và } B\" \\text{ ngang hàng}; \\quad \\sum \\text{Tỉ lệ phần} = 100\\%",
+      "note": "Tránh gộp tập con và tập mẹ ngang hàng (vd: *\"trái cây và cam\"*), tránh chia vượt quá $100\\%$."
+    }
+  ],
+  "hsaStream": {
+    "focus": "Nhận diện câu sai ngữ pháp, sai logic, mơ hồ quy chiếu và chọn phương án sửa câu chuẩn mực nhất trong chùm câu đơn HSA.",
+    "tips": [
+      "Đừng chỉ đọc bằng tai; hãy dùng bút chì gạch chân ranh giới giữa Trạng ngữ, Chủ ngữ và Vị ngữ.",
+      "Cảnh giác với các câu văn dài có dấu gạch ngang chêm xen hoặc mệnh đề *mà...* vì chúng rất hay giấu lỗi thiếu Vị ngữ.",
+      "Với câu có số liệu tăng/giảm phần trăm, luôn nhẩm nhanh phép tính tỷ lệ trước khi kết luận câu đúng."
+    ],
+    "miniExample": "Câu *\"Nhờ sự hỗ trợ kịp thời của các tình nguyện viên đã giúp bà con vùng lũ sớm ổn định cuộc sống\"* sai vì thiếu Chủ ngữ (chỉ cần bỏ *\"Nhờ\"* hoặc bỏ *\"đã giúp\"* thay bằng *\"mà bà con... đã sớm ổn định\"*)."
+  },
+  "practice": [
+    {
+      "id": "ngu-van-hsa-01-q1",
+      "question": "[M1] Câu văn nào dưới đây mắc lỗi **thiếu chủ ngữ**?",
+      "options": [
+        "Những tác phẩm văn học hiện thực phê phán giai đoạn 1930–1945 phản ánh sâu sắc nỗi khổ của người nông dân.",
+        "Qua những trang viết chân thực của Nam Cao đã khắc họa thành công bi kịch tinh thần của người trí thức nghèo.",
+        "Bức tranh làng quê Bắc Bộ hiện lên thật bình yên qua ngòi bút tinh tế của Thạch Lam.",
+        "Văn học dân gian là kho tàng tri thức quý báu được nhân dân lao động sáng tạo và lưu truyền qua nhiều thế hệ."
+      ],
+      "correctIndex": 1,
+      "explanation": "Đáp án B: Cụm từ *\"Qua những trang viết chân thực của Nam Cao\"* là Trạng ngữ chỉ phương tiện, phần còn lại *\"đã khắc họa...\"* là Vị ngữ nên câu bị thiếu Chủ ngữ."
+    },
+    {
+      "id": "ngu-van-hsa-01-q2",
+      "question": "[M1] Câu văn *\"Bộ tiểu thuyết lịch sử vừa mới xuất bản tuần trước với gần năm trăm trang viết đầy tâm huyết của nhà văn trẻ.\"* mắc lỗi gì?",
+      "options": [
+        "Thiếu chủ ngữ",
+        "Thiếu vị ngữ",
+        "Sai quan hệ từ",
+        "Mơ hồ quy chiếu"
+      ],
+      "correctIndex": 1,
+      "explanation": "Đáp án B: Toàn bộ câu chỉ là một Cụm danh từ lớn có danh từ trung tâm là *\"Bộ tiểu thuyết lịch sử\"* kèm các định ngữ phía sau; câu hoàn toàn thiếu Vị ngữ."
+    },
+    {
+      "id": "ngu-van-hsa-01-q3",
+      "question": "[M1] Xác định lỗi sai trong câu: *\"Mặc dù điều kiện thí nghiệm còn nhiều thiếu thốn nhưng nhóm nghiên cứu đã không ngừng nỗ lực nên cuối cùng cũng đạt được kết quả khả quan.\"*",
+      "options": [
+        "Câu hoàn toàn đúng chuẩn ngữ pháp và logic.",
+        "Sai cặp quan hệ từ *Mặc dù... nhưng...*.",
+        "Thiếu chủ ngữ ở vế đầu.",
+        "Lỗi mơ hồ quy chiếu."
+      ],
+      "correctIndex": 0,
+      "explanation": "Đáp án A: Câu kết hợp đúng quan hệ tương phản (*Mặc dù... nhưng...*) và quan hệ nguyên nhân – kết quả (*...nên...*), đầy đủ nòng cốt C–V ở mọi vế."
+    },
+    {
+      "id": "ngu-van-hsa-01-q4",
+      "question": "[M2] Câu văn *\"Vừa bước chân ra khỏi nhà ga, cơn mưa rào bất chợt trút xuống làm ướt sũng hành lý của chúng tôi.\"* mắc lỗi gì?",
+      "options": [
+        "Thiếu vị ngữ ở vế chính.",
+        "Sai logic giữa chủ thể trạng ngữ rút gọn và chủ ngữ vế chính.",
+        "Dùng sai từ Hán Việt.",
+        "Lỗi lặp từ không có giá trị biểu cảm."
+      ],
+      "correctIndex": 1,
+      "explanation": "Đáp án B: Chủ ngữ vế chính là *\"cơn mưa rào\"*, khiến người đọc hiểu nhầm *\"cơn mưa rào\"* là đối tượng *\"vừa bước chân ra khỏi nhà ga\"*."
+    },
+    {
+      "id": "ngu-van-hsa-01-q5",
+      "question": "[M2] Câu văn *\"Trong buổi tọa đàm, các đại biểu đã tập trung thảo luận về giải pháp bảo vệ môi trường, ứng phó biến đổi khí hậu và rác thải nhựa.\"* mắc lỗi gì?",
+      "options": [
+        "Thiếu chủ ngữ.",
+        "Lỗi kết hợp không đồng loại về logic ngữ nghĩa (đặt *\"rác thải nhựa\"* ngang hàng với *\"bảo vệ môi trường, ứng phó biến đổi khí hậu\"*).",
+        "Sai quan hệ từ.",
+        "Mơ hồ quy chiếu."
+      ],
+      "correctIndex": 1,
+      "explanation": "Đáp án B: *\"Bảo vệ môi trường\"* và *\"ứng phó biến đổi khí hậu\"* là các hành động/giải pháp, còn *\"rác thải nhựa\"* là đối tượng/vấn nạn; đặt chúng ngang hàng sau *\"giải pháp...\"* gây khập khiễng logic (phải viết *\"giảm thiểu rác thải nhựa\"*)."
+    },
+    {
+      "id": "ngu-van-hsa-01-q6",
+      "question": "[M2] Câu văn nào dưới đây mắc lỗi **mơ hồ quy chiếu**?",
+      "options": [
+        "Khi bước vào thư viện, Lan thấy ánh nắng chiếu xiên qua khung cửa sổ.",
+        "Tuấn đưa cho Huy bản kế hoạch mới ngay sau khi anh ta vừa hoàn thành phần chỉnh sửa.",
+        "Vì trời đổ mưa lớn nên buổi dã ngoại của lớp phải dời sang tuần sau.",
+        "Cuốn sách này không chỉ cung cấp kiến thức nền tảng mà còn gợi mở nhiều góc nhìn mới."
+      ],
+      "correctIndex": 1,
+      "explanation": "Đáp án B: Có hai danh từ chỉ người cùng giới đứng trước (*Tuấn* và *Huy*), nên đại từ *\"anh ta\"* ở vế sau không rõ là chỉ Tuấn hay Huy."
+    },
+    {
+      "id": "ngu-van-hsa-01-q7",
+      "question": "[M2] Chọn phương án sửa chuẩn xác nhất cho câu: *\"Với tinh thần đoàn kết và ý chí kiên cường của quân dân ta đã làm nên chiến thắng lịch sử.\"*",
+      "options": [
+        "Thay *\"Với\"* bằng *\"Bằng\"*.",
+        "Bỏ từ *\"Với\"* ở đầu câu để cụm danh từ *\"Tinh thần đoàn kết và ý chí kiên cường của quân dân ta\"* làm Chủ ngữ.",
+        "Thêm dấu phẩy sau từ *\"chiến thắng\"*.",
+        "Thay *\"đã làm nên\"* bằng *\"nên đã làm nên\"*."
+      ],
+      "correctIndex": 1,
+      "explanation": "Đáp án B: Bỏ giới từ *\"Với\"* giúp khôi phục chức năng Chủ ngữ cho cụm danh từ đứng đầu, kết hợp với Vị ngữ *\"đã làm nên chiến thắng lịch sử\"* tạo thành câu đủ C–V."
+    },
+    {
+      "id": "ngu-van-hsa-01-q8",
+      "question": "[M3] Xác định lỗi logic trong câu: *\"Chiến dịch tình nguyện năm nay thu hút sự tham gia của đông đảo sinh viên, học sinh, thanh niên và các bạn trẻ trên địa bàn thành phố.\"*",
+      "options": [
+        "Thiếu chủ ngữ.",
+        "Lỗi sắp xếp các khái niệm bao hàm nhau ngang hàng trong cùng một phép liệt kê (*sinh viên, học sinh* đã thuộc nhóm *thanh niên / các bạn trẻ*).",
+        "Sai trật tự thời gian.",
+        "Mơ hồ quy chiếu."
+      ],
+      "correctIndex": 1,
+      "explanation": "Đáp án B: *\"Thanh niên\"* và *\"các bạn trẻ\"* là khái niệm rộng bao trùm cả *\"sinh viên, học sinh\"*; đặt chúng ngang hàng nhau tạo ra sự trùng lặp logic phân loại."
+    },
+    {
+      "id": "ngu-van-hsa-01-q9",
+      "question": "[M3] Xác định lỗi sai trong câu: *\"Nhờ áp dụng công nghệ tưới nhỏ giọt, chi phí nước tưới của trang trại đã giảm đi 120% so với phương pháp truyền thống.\"*",
+      "options": [
+        "Thiếu vị ngữ.",
+        "Sai logic định lượng (một đại lượng dương như chi phí nước không thể giảm quá 100%).",
+        "Sai quan hệ từ *\"Nhờ\"*.",
+        "Mơ hồ quy chiếu."
+      ],
+      "correctIndex": 1,
+      "explanation": "Đáp án B: Mức giảm tối đa của một đại lượng không âm (chi phí) là 100% (tức giảm về 0); nói *\"giảm đi 120%\"* là phi logic toán học."
+    },
+    {
+      "id": "ngu-van-hsa-01-q10",
+      "question": "[M3] Chọn câu **KHÔNG** mắc bất kỳ lỗi nào về ngữ pháp, logic hay quy chiếu:",
+      "options": [
+        "Dù gặp nhiều khó khăn về kinh phí nhưng dự án bảo tồn vẫn được triển khai đúng hạn.",
+        "Sau khi đọc xong bài báo, những số liệu thống kê khiến tôi phải suy nghĩ rất nhiều.",
+        "Bằng những nỗ lực không biết mệt mỏi của toàn thể y bác sĩ bệnh viện.",
+        "Nam báo tin vui cho Hùng ngay khi cậu ấy nhận được giấy báo trúng tuyển."
+      ],
+      "correctIndex": 0,
+      "explanation": "Đáp án A chuẩn xác về ngữ pháp (*Dù... nhưng...*, đủ C–V), logic và quy chiếu. B sai chủ thể trạng ngữ rút gọn; C thiếu Vị ngữ; D mơ hồ quy chiếu (*cậu ấy*)."
+    }
+  ]
+}

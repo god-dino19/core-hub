@@ -17,6 +17,21 @@
       "label": "Định luật De Morgan cho mệnh đề",
       "latex": "\\overline{P \\land Q} \\equiv \\overline{P} \\lor \\overline{Q}, \\qquad \\overline{P \\lor Q} \\equiv \\overline{P} \\land \\overline{Q}",
       "note": "Phủ định của 'VÀ' là 'HOẶC', phủ định của 'HOẶC' là 'VÀ'."
+    },
+    {
+      "label": "Phân dạng & Ví dụ mẫu — Dạng 1: Chuyển đổi mệnh đề kéo theo & Điều kiện cần/đủ",
+      "latex": "(P \\Rightarrow Q) \\iff (\\overline{Q} \\Rightarrow \\overline{P}) \\iff (\\overline{P} \\lor Q)",
+      "note": "**Phương pháp 3 bước:** Bước 1: Mã hóa phát biểu ngôn ngữ thành $P \\Rightarrow Q$ (nhớ: *\"P chỉ khi Q\"* hoặc *\"Nếu P thì Q\"* đều là $P \\Rightarrow Q$; *\"P khi và chỉ khi Q\"* là $P \\Leftrightarrow Q$). Bước 2: Xác định mệnh đề tương đương bằng phản đảo $\\overline{Q} \\Rightarrow \\overline{P}$, loại ngay mệnh đề đảo ($Q \\Rightarrow P$) và mệnh đề nghịch ($\\overline{P} \\Rightarrow \\overline{Q}$). Bước 3: Nếu đề hỏi phủ định của $P \\Rightarrow Q$, dùng công thức $\\overline{P \\Rightarrow Q} \\equiv P \\land \\overline{Q}$ ($P$ đúng nhưng $Q$ sai).\\n\\n**Ví dụ mẫu:** Tìm mệnh đề phủ định của câu: *\"Nếu trời mưa thì đường ướt.\"*\\n\\n**Lời giải chi tiết:** Đặt $P$: \"trời mưa\", $Q$: \"đường ướt\". Phủ định của $P \\Rightarrow Q$ là $P \\land \\overline{Q}$, tức là: *\"Trời mưa nhưng đường không ướt.\"* (Lưu ý: câu *\"Nếu trời không mưa thì đường không ướt\"* KHÔNG phải phủ định mà là mệnh đề nghịch)."
+    },
+    {
+      "label": "Phân dạng & Ví dụ mẫu — Dạng 2: Bài toán Nói thật – Nói dối (Phản chứng & Cặp mâu thuẫn)",
+      "latex": "A \\text{ nói } X, \\; B \\text{ nói } \\overline{X} \\implies \\text{Đúng 1 người nói thật trong } \\{A, B\\}",
+      "note": "**Phương pháp 3 bước:** Bước 1: Tìm hai phát biểu đối lập trực tiếp ($X$ và $\\overline{X}$) để khoanh vùng cặp chắc chắn có 1 thật – 1 dối (nếu đề cho tổng cộng chỉ 1 người nói thật thì mọi người ngoài cặp này đều nói dối). Bước 2: Nếu không có cặp đối lập, lần lượt giả sử từng đối tượng (ví dụ: quà ở hộp 1, 2, 3) hoặc từng người nói thật. Bước 3: Đếm số câu đúng/sai trong giả sử đó; trường hợp nào khớp đúng số lượng đề bài cho thì chốt nghiệm.\\n\\n**Ví dụ mẫu:** Ba bạn An, Bình, Chi có đúng 1 người làm vỡ kính. An: *\"Em không làm\"*; Bình: *\"An làm\"*; Chi: *\"Em không làm\"*. Biết chỉ có **đúng 1 người nói thật**, ai làm vỡ kính?\\n\\n**Lời giải chi tiết:** Phát biểu của An và Bình mâu thuẫn trực tiếp (1 thật, 1 dối). Vì cả nhóm chỉ có đúng 1 người nói thật nên Chi chắc chắn **nói dối**. Chi nói \"Em không làm\" là dối $\\implies$ **Chi** là người làm vỡ kính (khi đó An đúng, Bình sai, Chi sai: khớp 1 thật!)."
+    },
+    {
+      "label": "Phân dạng & Ví dụ mẫu — Dạng 3: Bài toán Xếp lịch & Thứ tự (Khối liền kề + Loại trừ ô)",
+      "latex": "\\text{Khối cố định } [A, B] \\xrightarrow{\\text{Ràng buộc biên}} \\text{Bảng vị trí } 1..n",
+      "note": "**Phương pháp 3 bước:** Bước 1: Kẻ bảng các vị trí $1, 2, \\dots, n$ (hoặc các ngày Thứ 2..Chủ nhật). Bước 2: Điền trước các dữ kiện cố định tuyệt đối (ví dụ *\"X ngồi ghế 2\"*) và gộp các dữ kiện *\"liền kề / ngay bên trái-phải\"* thành một khối cứng `[X, Y]`. Bước 3: Đặt khối cứng vào bảng và dùng các điều kiện phủ định (*\"không ở đầu/cuối\"*, *\"cách nhau 1 ghế\"*) để loại phương án sai.\\n\\n**Ví dụ mẫu:** Xếp 4 môn Toán, Lý, Hóa, Anh vào 4 tiết $1..4$ sao cho Lý ngay sau Toán, Hóa không ở tiết 1, Anh ở tiết 4. Tìm thứ tự đúng.\\n\\n**Lời giải chi tiết:** Tiết 4 là Anh. Khối cứng `[Toán, Lý]` chỉ có thể đặt ở $(1,2)$ hoặc $(2,3)$. Vì Hóa không ở tiết 1 nên Hóa phải ở tiết 3, đẩy `[Toán, Lý]` vào $(1, 2)$. Thứ tự duy nhất: **Toán – Lý – Hóa – Anh**."
     }
   ],
   "tsaStream": {
@@ -38,10 +53,34 @@
         "An học bài đầy đủ hoặc An qua môn Giải tích."
       ],
       "correctIndex": 0,
-      "explanation": "Áp dụng mệnh đề phản đảo $(P \\Rightarrow Q) \\Leftrightarrow (\\overline{Q} \\Rightarrow \\overline{P})$: 'Nếu không qua môn ($\\overline{Q}$) thì chưa học bài đầy đủ ($\\overline{P}$)'. Phương án B là mệnh đề nghịch, C là mệnh đề đảo — đều không tương đương!"
+      "explanation": "Áp dụng mệnh đề phản đảo $(P \\Rightarrow Q) \\Leftrightarrow (\\overline{Q} \\Rightarrow \\overline{P})$: 'Nếu không qua môn ($\\overline{Q}$) thì chưa học bài đầy đủ ($\\overline{P}$)'. Phương án B là mệnh đề nghịch ($\\overline{P} \\Rightarrow \\overline{Q}$), C là mệnh đề đảo ($Q \\Rightarrow P$), D sai vì $(P \\Rightarrow Q) \\equiv (\\overline{P} \\lor Q)$ chứ không phải $P \\lor Q$."
     },
     {
       "id": "tsa-m01-q2",
+      "question": "[M1] Phát biểu *\"Tứ giác $ABCD$ là hình vuông **chỉ khi** $ABCD$ có bốn góc vuông\"* được viết dưới dạng mệnh đề kéo theo là:",
+      "options": [
+        "$ABCD$ là hình vuông $\\Rightarrow$ $ABCD$ có bốn góc vuông.",
+        "$ABCD$ có bốn góc vuông $\\Rightarrow$ $ABCD$ là hình vuông.",
+        "$ABCD$ không là hình vuông $\\Rightarrow$ $ABCD$ không có bốn góc vuông.",
+        "$ABCD$ là hình vuông $\\Leftrightarrow$ $ABCD$ có bốn góc vuông."
+      ],
+      "correctIndex": 0,
+      "explanation": "Cấu trúc \"$P$ chỉ khi $Q$\" nghĩa là $P \\Rightarrow Q$ ($Q$ là điều kiện cần của $P$). Hình chữ nhật cũng có bốn góc vuông nhưng chưa chắc là hình vuông nên B và D sai; C là mệnh đề nghịch (sai)."
+    },
+    {
+      "id": "tsa-m01-q3",
+      "question": "[M1] Phủ định của mệnh đề *\"Mọi học sinh lớp 12A đều thích môn Toán và thích môn Lý\"* là:",
+      "options": [
+        "Tồn tại ít nhất một học sinh lớp 12A không thích môn Toán hoặc không thích môn Lý.",
+        "Mọi học sinh lớp 12A đều không thích môn Toán và không thích môn Lý.",
+        "Tồn tại ít nhất một học sinh lớp 12A không thích môn Toán và không thích môn Lý.",
+        "Mọi học sinh lớp 12A đều không thích môn Toán hoặc không thích môn Lý."
+      ],
+      "correctIndex": 0,
+      "explanation": "Phủ định của lượng từ $\\forall$ là $\\exists$ (tồn tại ít nhất một), và theo định luật De Morgan, phủ định của \"Thích Toán VÀ thích Lý\" là \"Không thích Toán HOẶC không thích Lý\". Ba phương án còn lại đều sai ở lượng từ $\\forall$ hoặc phép nối \"VÀ\"."
+    },
+    {
+      "id": "tsa-m01-q4",
       "question": "[M2] Phủ định của mệnh đề $\\forall x \\in \\mathbb{R},\\; x^2 + 2x + 5 > 0$ là:",
       "options": [
         "$\\exists x \\in \\mathbb{R},\\; x^2 + 2x + 5 \\le 0$",
@@ -50,10 +89,10 @@
         "$\\forall x \\in \\mathbb{R},\\; x^2 + 2x + 5 < 0$"
       ],
       "correctIndex": 0,
-      "explanation": "Phủ định của $\\forall$ là $\\exists$, và phủ định của $> 0$ là $\\le 0$ (chú ý lấy cả dấu bằng!)."
+      "explanation": "Phủ định của $\\forall$ là $\\exists$, và phủ định của $> 0$ là $\\le 0$ (chú ý lấy cả dấu bằng!). Phương án B thiếu dấu bằng; phương án C và D giữ nguyên $\\forall$ nên sai."
     },
     {
-      "id": "tsa-m01-q3",
+      "id": "tsa-m01-q5",
       "question": "[M2] Có 3 hộp kín: Đỏ, Xanh, Vàng, trong đó chỉ có đúng 1 hộp chứa quà. Trên mỗi hộp dán 1 câu:\n- Hộp Đỏ: *\"Quà không nằm trong hộp này.\"*\n- Hộp Xanh: *\"Quà nằm trong hộp Đỏ.\"*\n- Hộp Vàng: *\"Quà không nằm trong hộp Vàng.\"*\nBiết có **đúng 1** câu nói thật và 2 câu nói dối. Quà nằm ở hộp nào?",
       "options": [
         "Hộp Đỏ",
@@ -62,10 +101,29 @@
         "Không xác định được"
       ],
       "correctIndex": 2,
-      "explanation": "Thử từng hộp: Nếu quà ở hộp Vàng → Đỏ đúng, Xanh sai, Vàng sai (đúng 1 câu thật: thỏa mãn!). Nếu quà ở Đỏ → Đỏ sai, Xanh đúng, Vàng đúng (2 câu thật: loại). Nếu quà ở Xanh → Đỏ đúng, Xanh sai, Vàng đúng (2 câu thật: loại). Vậy quà ở hộp Vàng."
+      "explanation": "Thử từng hộp: Nếu quà ở hộp Vàng → Đỏ đúng, Xanh sai, Vàng sai (đúng 1 câu thật: thỏa mãn!). Nếu quà ở Đỏ → Đỏ sai, Xanh đúng, Vàng đúng (2 câu thật: loại). Nếu quà ở Xanh → Đỏ đúng, Xanh sai, Vàng đúng (2 câu thật: loại). Vậy quà chắc chắn ở hộp Vàng."
     },
     {
-      "id": "tsa-m01-q4",
+      "id": "tsa-m01-q6",
+      "question": "[M2] Đánh giá tính đúng/sai của 4 mệnh đề sau với số thực $x$:\n(a) Mệnh đề \"$x > 2 \\Rightarrow x^2 > 4$\" là mệnh đề đúng.\n(b) Mệnh đề đảo \"$x^2 > 4 \\Rightarrow x > 2$\" là mệnh đề đúng.\n(c) \"$|x| < 1$\" là điều kiện cần và đủ để \"$x^2 < 1$\".\n(d) Phủ định của mệnh đề \"$x \\ge 1$\" là \"$x < 1$\".",
+      "options": [
+        "(a) Đúng, (b) Sai, (c) Đúng, (d) Đúng",
+        "(a) Đúng, (b) Đúng, (c) Đúng, (d) Đúng",
+        "(a) Sai, (b) Sai, (c) Đúng, (d) Đúng",
+        "(a) Đúng, (b) Sai, (c) Sai, (d) Đúng"
+      ],
+      "correctIndex": 0,
+      "explanation": "(a) Đúng: $x > 2 \\implies x^2 > 4$. (b) Sai: với $x = -3$, $x^2 = 9 > 4$ nhưng $x = -3$ không lớn hơn $2$. (c) Đúng: $|x| < 1 \\iff x^2 < 1$. (d) Đúng: phủ định của $\\ge$ là $<$."
+    },
+    {
+      "id": "tsa-m01-q7",
+      "question": "[M2] Điền đáp án số: Trong một buổi họp mặt có $4$ người: An, Bình, Chi, Dũng. An nói: *\"Có đúng $1$ người trong chúng tôi nói dối\"*. Bình nói: *\"Có đúng $2$ người nói dối\"*. Chi nói: *\"Có đúng $3$ người nói dối\"*. Dũng nói: *\"Cả $4$ chúng tôi đều nói dối\"*. Hỏi có bao nhiêu người **nói thật** trong nhóm?",
+      "options": ["$1$", "$0$", "$2$", "$3$"],
+      "correctIndex": 0,
+      "explanation": "Cả 4 câu đều mô tả số người nói dối khác nhau ($1, 2, 3, 4$), nên tối đa chỉ có **1 người nói thật** (không thể 2 người cùng đúng). Câu của Dũng (\"cả 4 đều nói dối\") tự mâu thuẫn nếu Dũng nói thật, nên Dũng chắc chắn nói dối. Nếu có đúng 1 người nói thật thì có $4 - 1 = 3$ người nói dối — khớp hoàn toàn với câu của Chi! Khi đó Chi nói thật; An, Bình, Dũng nói dối. Vậy có $1$ người nói thật."
+    },
+    {
+      "id": "tsa-m01-q8",
       "question": "[M3] Bốn bạn A, B, C, D ngồi thành một hàng ngang 4 ghế (đánh số 1, 2, 3, 4 từ trái sang phải). Biết:\n1) A ngồi cạnh B.\n2) C không ngồi ở ghế cuối cùng (ghế 4).\n3) D ngồi ngay bên phải B.\nVị trí từ ghế 1 đến ghế 4 chắc chắn là:",
       "options": [
         "A, B, D, C",
@@ -74,19 +132,26 @@
         "A, C, B, D"
       ],
       "correctIndex": 1,
-      "explanation": "Từ (3) ta có khối liền kề `[B, D]`. Từ (1) A ngồi cạnh B nên A phải đứng ngay bên trái B → khối liền `[A, B, D]`. Ghế còn lại dành cho C: hoặc `[C, A, B, D]` hoặc `[A, B, D, C]`. Kết hợp (2) C không ngồi ở ghế 4 nên loại `[A, B, D, C]`, suy ra thứ tự duy nhất là `C, A, B, D`."
+      "explanation": "Từ (3) ta có khối liền kề `[B, D]`. Từ (1) A ngồi cạnh B nên A phải đứng ngay bên trái B → khối liền `[A, B, D]` (loại `B, D, A, C` vì A không cạnh B). Ghế còn lại dành cho C: hoặc `[C, A, B, D]` hoặc `[A, B, D, C]`. Kết hợp (2) C không ngồi ở ghế 4 nên loại `[A, B, D, C]`; `A, C, B, D` cũng sai vì A không cạnh B. Thứ tự duy nhất là `C, A, B, D`."
     },
     {
-      "id": "tsa-m01-q5",
-      "question": "[M3] Trong một giải đấu có 4 đội bóng thi đấu vòng tròn 1 lượt (mỗi cặp gặp nhau đúng 1 lần; thắng 3 điểm, hòa 1 điểm, thua 0 điểm). Kết thúc giải, tổng điểm của cả 4 đội là 16 điểm. Có tất cả bao nhiêu trận hòa trong giải?",
+      "id": "tsa-m01-q9",
+      "question": "[M3] Điền đáp án số: Trong một giải đấu có 4 đội bóng thi đấu vòng tròn 1 lượt (mỗi cặp gặp nhau đúng 1 lần; thắng 3 điểm, hòa 1 điểm, thua 0 điểm). Kết thúc giải, tổng điểm của cả 4 đội là 16 điểm. Có tất cả bao nhiêu trận hòa trong giải?",
+      "options": ["$2$", "$1$", "$3$", "$4$"],
+      "correctIndex": 0,
+      "explanation": "Tổng số trận đấu là $\\binom{4}{2} = 6$ trận. Mỗi trận thắng–thua đóng góp $3 + 0 = 3$ điểm; mỗi trận hòa đóng góp $1 + 1 = 2$ điểm. Gọi số trận thắng–thua là $x$ và số trận hòa là $y$: $x + y = 6$ và $3x + 2y = 16 \\Rightarrow x = 4, y = 2$ trận hòa. Nếu $y=1, 3, 4$ thì tổng điểm lần lượt là $17, 15, 14$ (sai)."
+    },
+    {
+      "id": "tsa-m01-q10",
+      "question": "[M3] Một lịch trực phòng Lab từ Thứ Hai đến Thứ Sáu gồm 5 bạn P, Q, R, S, T (mỗi ngày đúng 1 bạn trực). Biết:\n1) P trực trước Q đúng $2$ ngày.\n2) R trực vào Thứ Tư.\n3) S không trực vào Thứ Hai và cũng không trực kề ngày với R.\nĐánh giá tính đúng/sai của 4 mệnh đề sau:\n(a) P chỉ có thể trực vào Thứ Hai hoặc Thứ Ba.\n(b) S bắt buộc phải trực vào Thứ Sáu.\n(c) Q trực vào Thứ Năm.\n(d) T trực vào Thứ Hai.",
       "options": [
-        "2 trận hòa",
-        "1 trận hòa",
-        "3 trận hòa",
-        "4 trận hòa"
+        "(a) Đúng, (b) Đúng, (c) Đúng, (d) Đúng",
+        "(a) Đúng, (b) Sai, (c) Đúng, (d) Đúng",
+        "(a) Đúng, (b) Đúng, (c) Sai, (d) Đúng",
+        "(a) Sai, (b) Đúng, (c) Đúng, (d) Sai"
       ],
       "correctIndex": 0,
-      "explanation": "Tổng số trận đấu là $\\binom{4}{2} = 6$ trận. Mỗi trận có kết quả thắng–thua đóng góp $3 + 0 = 3$ điểm; mỗi trận hòa đóng góp $1 + 1 = 2$ điểm. Gọi số trận thắng–thua là $x$ và số trận hòa là $y$: $x + y = 6$ và $3x + 2y = 16 \\Rightarrow x = 4, y = 2$ trận hòa."
+      "explanation": "R ở Thứ Tư (ngày 3). S không ở Thứ Hai (1) và không kề Thứ Tư (2, 4) nên S bắt buộc ở **Thứ Sáu (5)** $\\implies$ (b) Đúng. Còn lại ngày 1, 2, 4 cho P, Q, T. Vì P trực trước Q đúng 2 ngày ($Q - P = 2$) mà chỉ còn cặp $(2, 4)$ thỏa mãn (cặp $(1, 3)$ bị R chiếm, $(3, 5)$ bị R, S chiếm), nên **P trực Thứ Ba (2)**, **Q trực Thứ Năm (4)**, và **T trực Thứ Hai (1)**. Vậy cả 4 mệnh đề (a), (b), (c), (d) đều Đúng!"
     }
   ]
 }

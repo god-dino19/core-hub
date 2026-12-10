@@ -36,6 +36,21 @@
       "label": "Biến đổi tuyến tính y = ax + b",
       "latex": "R_y = |a|R_x; \\quad \\Delta_{Q_y} = |a|\\Delta_{Q_x}; \\quad s_y^2 = a^2 s_x^2; \\quad s_y = |a|s_x",
       "note": "Phép tịnh tiến $+b$ không làm thay đổi độ phân tán của dữ liệu, chỉ phép nhân hệ số $a$ mới làm giãn/co các thước đo phân tán."
+    },
+    {
+      "label": "Phân dạng & Ví dụ mẫu — Dạng 1: Khoảng biến thiên R và Khoảng tứ phân vị Δ_Q",
+      "latex": "R = u_{k+1} - u_1; \\qquad \\Delta_Q = Q_3 - Q_1; \\qquad Q_r = u_m + \\frac{\\frac{rn}{4} - C_{m-1}}{m_m}(u_{m+1} - u_m)",
+      "note": "**Phương pháp 3 bước:**\n- **Bước 1:** Với $R$, kiểm tra kỹ hai nhóm đầu và cuối có tần số dương ($m_i > 0$). Với $\\Delta_Q$, lập cột tần số tích lũy $C_i$.\n- **Bước 2:** Xác định nhóm chứa $Q_1$ (ứng với $n/4$) và nhóm chứa $Q_3$ (ứng với $3n/4$), thay vào công thức nội suy.\n- **Bước 3:** Tính $\\Delta_Q = Q_3 - Q_1$ và kiểm tra giá trị ngoại lệ nếu cần ($x > Q_3 + 1{,}5\\Delta_Q$ hoặc $x < Q_1 - 1{,}5\\Delta_Q$).\n\n**Ví dụ mẫu:** Mẫu số liệu: $[10; 20): 4$; $[20; 30): 8$; $[30; 40): 6$; $[40; 50): 2$. Tính $\\Delta_Q$.\n\n**Lời giải chi tiết:** $n = 20$, tần số tích lũy: $4; 12; 18; 20$. Nhóm chứa $Q_1$ ($n/4 = 5$) là $[20; 30)$: $Q_1 = 20 + \\frac{5-4}{8}\\cdot 10 = 21{,}25$. Nhóm chứa $Q_3$ ($3n/4 = 15$) là $[30; 40)$: $Q_3 = 30 + \\frac{15-12}{6}\\cdot 10 = 35$. Vậy $\\Delta_Q = 35 - 21{,}25 = 13{,}75$."
+    },
+    {
+      "label": "Phân dạng & Ví dụ mẫu — Dạng 2: Phương sai s² và Độ lệch chuẩn s",
+      "latex": "\\bar{x} = \\frac{1}{n}\\sum m_i x_i; \\qquad s^2 = \\frac{1}{n}\\sum m_i x_i^2 - \\bar{x}^2; \\qquad s = \\sqrt{s^2}",
+      "note": "**Phương pháp 3 bước:**\n- **Bước 1:** Tính giá trị đại diện $x_i = \\frac{u_i + u_{i+1}}{2}$ của từng nhóm và tổng cỡ mẫu $n = \\sum m_i$.\n- **Bước 2:** Bật chế độ thống kê có tần số (`Freq: On`) trên Casio, nhập $x_i$ và $m_i$ (hoặc tính tay $\\bar{x}$ rồi tính $\\frac{1}{n}\\sum m_i x_i^2 - \\bar{x}^2$).\n- **Bước 3:** Đọc đúng $\\sigma_x^2$ (phương sai) và $\\sigma_x$ (độ lệch chuẩn), tuyệt đối không chọn $s_x$.\n\n**Ví dụ mẫu:** Cho mẫu $[0; 2): 2$; $[2; 4): 6$; $[4; 6): 2$. Tính phương sai $s^2$.\n\n**Lời giải chi tiết:** Giá trị đại diện $x_i = 1; 3; 5$, $n = 10$. Trung bình $\\bar{x} = \\frac{2(1)+6(3)+2(5)}{10} = 3$. Phương sai $s^2 = \\frac{2(1-3)^2 + 6(3-3)^2 + 2(5-3)^2}{10} = \\frac{16}{10} = 1{,}6$."
+    },
+    {
+      "label": "Phân dạng & Ví dụ mẫu — Dạng 3: So sánh độ ổn định & Biến đổi tuyến tính",
+      "latex": "y = ax + b \\Rightarrow s_y = |a|s_x,\\; s_y^2 = a^2 s_x^2,\\; \\Delta_{Q_y} = |a|\\Delta_{Q_x}",
+      "note": "**Phương pháp 3 bước:**\n- **Bước 1:** Tính hoặc đối chiếu $\\bar{x}$ của hai mẫu; nếu $\\bar{x}$ bằng nhau (hoặc tương đương), dùng $s$ hoặc $\\Delta_Q$ để so sánh.\n- **Bước 2:** Kết luận mẫu nào có $s$ (hoặc $\\Delta_Q$) nhỏ hơn thì dữ liệu đồng đều hơn, ổn định hơn và ít rủi ro hơn.\n- **Bước 3:** Nếu mẫu bị biến đổi $y = ax + b$, bỏ qua hằng số $+b$ khi tính độ phân tán, chỉ nhân thêm $|a|$ (hoặc $a^2$ với phương sai).\n\n**Ví dụ mẫu:** Một mẫu có $s_x = 2{,}5$. Nếu tăng mỗi số liệu lên $3$ lần rồi trừ $10$, độ lệch chuẩn mới là bao nhiêu?\n\n**Lời giải chi tiết:** Phép biến đổi $y = 3x - 10$ có $a = 3$, nên $s_y = |3|\\cdot 2{,}5 = 7{,}5$."
     }
   ],
   "hsaStream": {
@@ -57,7 +72,7 @@
   "practice": [
     {
       "id": "t12-cd19-q1",
-      "question": "Một mẫu số liệu ghép nhóm có bảng tần số như sau: $[10; 20): 0$; $[20; 30): 4$; $[30; 40): 8$; $[40; 50): 6$; $[50; 60): 2$. Khoảng biến thiên $R$ của mẫu số liệu ghép nhóm này bằng:",
+      "question": "[M1] Một mẫu số liệu ghép nhóm có bảng tần số như sau: $[10; 20): 0$; $[20; 30): 4$; $[30; 40): 8$; $[40; 50): 6$; $[50; 60): 2$. Khoảng biến thiên $R$ của mẫu số liệu ghép nhóm này bằng:",
       "options": [
         "$50$",
         "$40$",
@@ -69,7 +84,7 @@
     },
     {
       "id": "t12-cd19-q2",
-      "question": "Cho mẫu số liệu ghép nhóm: $[0; 4): 2$; $[4; 8): 4$; $[8; 12): 6$; $[12; 16): 4$; $[16; 20): 4$. Phương sai $s^2$ của mẫu số liệu ghép nhóm trên bằng:",
+      "question": "[M2] Cho mẫu số liệu ghép nhóm: $[0; 4): 2$; $[4; 8): 4$; $[8; 12): 6$; $[12; 16): 4$; $[16; 20): 4$. Phương sai $s^2$ của mẫu số liệu ghép nhóm trên bằng:",
       "options": [
         "$\\frac{624}{25}$",
         "$\\frac{499}{19}$",
@@ -81,7 +96,7 @@
     },
     {
       "id": "t12-cd19-q3",
-      "question": "Cân nặng (kg) của $40$ bao nông sản được ghép nhóm: $[20; 30): 4$; $[30; 40): 10$; $[40; 50): 16$; $[50; 60): 8$; $[60; 70): 2$. Xét tính Đúng/Sai của 4 khẳng định sau:\n(a) Tứ phân vị thứ nhất của mẫu số liệu ghép nhóm là $Q_1 = 36$.\n(b) Tứ phân vị thứ ba của mẫu số liệu ghép nhóm là $Q_3 = 50$.\n(c) Khoảng tứ phân vị của mẫu số liệu ghép nhóm là $\\Delta_Q = 14$.\n(d) Nếu một bao nông sản cân nặng $70$ kg thì $70$ là giá trị ngoại lệ của mẫu số liệu trên.\nTổ hợp Đúng – Sai lần lượt của (a), (b), (c), (d) là:",
+      "question": "[M2] Cân nặng (kg) của $40$ bao nông sản được ghép nhóm: $[20; 30): 4$; $[30; 40): 10$; $[40; 50): 16$; $[50; 60): 8$; $[60; 70): 2$. Xét tính Đúng/Sai của 4 khẳng định sau:\n(a) Tứ phân vị thứ nhất của mẫu số liệu ghép nhóm là $Q_1 = 36$.\n(b) Tứ phân vị thứ ba của mẫu số liệu ghép nhóm là $Q_3 = 50$.\n(c) Khoảng tứ phân vị của mẫu số liệu ghép nhóm là $\\Delta_Q = 14$.\n(d) Nếu một bao nông sản cân nặng $70$ kg thì $70$ là giá trị ngoại lệ của mẫu số liệu trên.\nTổ hợp Đúng – Sai lần lượt của (a), (b), (c), (d) là:",
       "options": [
         "Đúng – Đúng – Đúng – Sai",
         "Đúng – Đúng – Đúng – Đúng",
@@ -93,7 +108,7 @@
     },
     {
       "id": "t12-cd19-q4",
-      "question": "Thời gian sử dụng liên tục (giờ) của $40$ viên pin cùng loại được thống kê như sau: $[5; 6): 4$; $[6; 7): 10$; $[7; 8): 16$; $[8; 9): 10$. Độ lệch chuẩn của mẫu số liệu ghép nhóm này (làm tròn đến hàng phần trăm) bằng:",
+      "question": "[M1] Thời gian sử dụng liên tục (giờ) của $40$ viên pin cùng loại được thống kê như sau: $[5; 6): 4$; $[6; 7): 10$; $[7; 8): 16$; $[8; 9): 10$. Độ lệch chuẩn của mẫu số liệu ghép nhóm này (làm tròn đến hàng phần trăm) bằng:",
       "options": [
         "$0{,}86$ giờ",
         "$0{,}93$ giờ",
@@ -105,7 +120,7 @@
     },
     {
       "id": "t12-cd19-q5",
-      "question": "Một mẫu số liệu ghép nhóm có phương sai bằng $9$ và khoảng tứ phân vị bằng $6$. Nếu ta nhân mỗi đầu mút của tất cả các nhóm lên $2$ lần rồi cộng thêm $5$ (giữ nguyên các tần số tương ứng) để được một mẫu số liệu mới, thì tổng độ lệch chuẩn mới và khoảng tứ phân vị mới bằng:",
+      "question": "[M2] Một mẫu số liệu ghép nhóm có phương sai bằng $9$ và khoảng tứ phân vị bằng $6$. Nếu ta nhân mỗi đầu mút của tất cả các nhóm lên $2$ lần rồi cộng thêm $5$ (giữ nguyên các tần số tương ứng) để được một mẫu số liệu mới, thì tổng độ lệch chuẩn mới và khoảng tứ phân vị mới bằng:",
       "options": [
         "$18$",
         "$23$",
@@ -114,6 +129,66 @@
       ],
       "correctIndex": 0,
       "explanation": "Đáp án đúng là **A** ($18$). Mẫu cũ có độ lệch chuẩn $s = \\sqrt{9} = 3$ và $\\Delta_Q = 6$. Khi biến đổi $y = 2x + 5$, phép cộng $+5$ không làm thay đổi độ phân tán, còn phép nhân $2$ nhân cả độ lệch chuẩn lẫn khoảng tứ phân vị lên $2$ lần: $s' = 2\\cdot 3 = 6$ và $\\Delta_Q' = 2\\cdot 6 = 12$. Tổng bằng $6 + 12 = 18$. Bẫy hay gặp là cộng thêm $5$ vào $s'$ hoặc quên khai căn phương sai $9$."
+    },
+    {
+      "id": "t12-cd19-q6",
+      "question": "[M1] (Điền đáp án số) Một mẫu số liệu ghép nhóm có phương sai bằng $12{,}25$. Độ lệch chuẩn của mẫu số liệu đó bằng bao nhiêu (nhập số thập phân chính xác)?",
+      "options": [
+        "3,5",
+        "12,25",
+        "6,125",
+        "2,5"
+      ],
+      "correctIndex": 0,
+      "explanation": "Độ lệch chuẩn là căn bậc hai của phương sai: $s = \\sqrt{s^2} = \\sqrt{12{,}25} = 3{,}5$. Phương án $12{,}25$ là phương sai; $6{,}125$ nhầm phép khai căn sang chia đôi."
+    },
+    {
+      "id": "t12-cd19-q7",
+      "question": "[M2] (Điền đáp án số) Thống kê chiều cao (cm) của $40$ học sinh thu được bảng ghép nhóm: $[150; 155): 6$; $[155; 160): 14$; $[160; 165): 12$; $[165; 170): 8$. Khoảng tứ phân vị $\\Delta_Q$ của mẫu số liệu ghép nhóm này bằng bao nhiêu cm (làm tròn đến hàng phần trăm)?",
+      "options": [
+        "7,74",
+        "7,86",
+        "15,00",
+        "6,50"
+      ],
+      "correctIndex": 0,
+      "explanation": "Cỡ mẫu $n = 40$, tần số tích lũy: $6; 20; 32; 40$. Ta có $\\frac{n}{4} = 10 \\in (6; 20]$ nên $Q_1 = 155 + \\frac{10 - 6}{14}\\cdot 5 = 155 + \\frac{10}{7} \\approx 156{,}43$. Tương tự $\\frac{3n}{4} = 30 \\in (20; 32]$ nên $Q_3 = 160 + \\frac{30 - 20}{12}\\cdot 5 = 160 + \\frac{25}{6} \\approx 164{,}17$. Suy ra $\\Delta_Q = Q_3 - Q_1 = \\frac{325}{42} \\approx 7{,}74$ cm. Các phương án nhiễu do nội suy sai tần số tích lũy."
+    },
+    {
+      "id": "t12-cd19-q8",
+      "question": "[M3] Tuổi thọ (năm) của $25$ bóng đèn loại A và $25$ bóng đèn loại B được thống kê như sau:\n- Loại A: $[2; 4): 5$; $[4; 6): 15$; $[6; 8): 5$.\n- Loại B: $[2; 4): 2$; $[4; 6): 21$; $[6; 8): 2$.\nXét 4 khẳng định sau:\n(a) Tuổi thọ trung bình của hai loại bóng đèn bằng nhau và đều bằng $5$ năm.\n(b) Phương sai của mẫu số liệu loại A bằng $1{,}6$.\n(c) Độ lệch chuẩn của mẫu số liệu loại B bằng $0{,}8$ năm.\n(d) Tuổi thọ của bóng đèn loại A đồng đều và ổn định hơn loại B.\nTổ hợp Đúng/Sai theo thứ tự (a)-(b)-(c)-(d) đúng là:",
+      "options": [
+        "Đúng – Đúng – Đúng – Sai",
+        "Đúng – Đúng – Sai – Sai",
+        "Đúng – Đúng – Đúng – Đúng",
+        "Đúng – Sai – Đúng – Sai"
+      ],
+      "correctIndex": 0,
+      "explanation": "Giá trị đại diện là $3; 5; 7$. (a) Đúng vì cả hai mẫu đối xứng quanh $5$ nên $\\bar{x}_A = \\bar{x}_B = 5$. (b) Đúng vì $s_A^2 = \\frac{5(3-5)^2 + 15(0) + 5(7-5)^2}{25} = \\frac{40}{25} = 1{,}6$. (c) Đúng vì $s_B^2 = \\frac{2(4) + 2(4)}{25} = 0{,}64 \\Rightarrow s_B = 0{,}8$. (d) Sai vì $s_B = 0{,}8 < s_A = \\sqrt{1{,}6} \\approx 1{,}26$, nên loại B ổn định hơn loại A."
+    },
+    {
+      "id": "t12-cd19-q9",
+      "question": "[M3] Điểm thi thử của một nhóm học sinh được ghép nhóm: $[4; 6): 4$; $[6; 8): x$; $[8; 10): 6$ (với $x \\in \\mathbb{N}^*$). Biết rằng điểm trung bình của mẫu số liệu ghép nhóm này là $\\bar{x} = 7{,}2$. Phương sai $s^2$ của mẫu số liệu bằng:",
+      "options": [
+        "$1{,}96$",
+        "$1{,}40$",
+        "$2{,}06$",
+        "$1{,}69$"
+      ],
+      "correctIndex": 0,
+      "explanation": "Giá trị đại diện là $5; 7; 9$. Từ $\\bar{x} = \\frac{4(5) + 7x + 6(9)}{10 + x} = 7{,}2 \\Leftrightarrow 74 + 7x = 72 + 7{,}2x \\Leftrightarrow 0{,}2x = 2 \\Leftrightarrow x = 10$. Cỡ mẫu $n = 20$. Phương sai $s^2 = \\frac{4(5 - 7{,}2)^2 + 10(7 - 7{,}2)^2 + 6(9 - 7{,}2)^2}{20} = \\frac{19{,}36 + 0{,}4 + 19{,}44}{20} = 1{,}96$. Nhiễu $1{,}40$ là độ lệch chuẩn $\\sqrt{1{,}96}$; $2{,}06$ là chia $n-1 = 19$."
+    },
+    {
+      "id": "t12-cd19-q10",
+      "question": "[M3] (Điền đáp án số) Thời gian chạy $100\\text{ m}$ (giây) của $20$ vận động viên được ghi nhận: $[10; 11): 3$; $[11; 12): 7$; $[12; 13): 6$; $[13; 14): 3$; $[14; 15): 1$. Theo quy tắc khoảng tứ phân vị, ngưỡng giá trị ngoại lệ trên ($Q_3 + 1{,}5\\Delta_Q$) của mẫu số liệu bằng bao nhiêu giây (làm tròn đến hàng phần mười)?",
+      "options": [
+        "15,2",
+        "14,8",
+        "12,8",
+        "16,1"
+      ],
+      "correctIndex": 0,
+      "explanation": "Cỡ mẫu $n = 20$, tần số tích lũy: $3; 10; 16; 19; 20$. Nhóm chứa $Q_1$ ($n/4 = 5$) là $[11; 12)$: $Q_1 = 11 + \\frac{5-3}{7} = \\frac{79}{7}$. Nhóm chứa $Q_3$ ($3n/4 = 15$) là $[12; 13)$: $Q_3 = 12 + \\frac{15-10}{6} = \\frac{77}{6}$. Khoảng tứ phân vị $\\Delta_Q = \\frac{77}{6} - \\frac{79}{7} = \\frac{65}{42}$. Ngưỡng ngoại lệ trên: $Q_3 + 1{,}5\\Delta_Q = \\frac{77}{6} + \\frac{3}{2}\\cdot\\frac{65}{42} = \\frac{1273}{84} \\approx 15{,}15 \\approx 15{,}2$ giây."
     }
   ]
 }

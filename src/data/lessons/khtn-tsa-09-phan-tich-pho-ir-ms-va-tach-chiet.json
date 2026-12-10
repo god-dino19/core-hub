@@ -88,6 +88,54 @@
       ],
       "correctIndex": 0,
       "explanation": "Aldehyde ($\\text{CH}_3\\text{CHO}$) có nhóm $\\text{C=O}$ ($\\sim 1725\\text{ cm}^{-1}$) nhưng không có $-\\text{OH}$. Khi bị khử hoàn toàn thành alcohol ($\\text{C}_2\\text{H}_5\\text{OH}$), peak $\\text{C=O}$ biến mất và thay bằng dải tù rộng $-\\text{OH}$ quanh $3350\\text{ cm}^{-1}$."
+    },
+    {
+      "id": "khtn9-q6",
+      "question": "[Chùm thực nghiệm - Câu 1] Một hợp chất hữu cơ $X$ (chứa $\\text{C, H, O}$) có kết quả phân tích phổ khối lượng (MS) và phổ hồng ngoại (IR) như sau:\n| Phương pháp | Tín hiệu thực nghiệm ghi nhận |\n| --- | --- |\n| Phổ MS | Peak ion phân tử $[M]^+$ tại $m/z = 88$; mảnh cơ sở tại $m/z = 43$ |\n| Phổ IR | Peak nhọn mạnh tại $1740\\text{ cm}^{-1}$; dải $\\text{C–O}$ tại $1240\\text{ cm}^{-1}$; **không có** dải tù rộng ở $3200 - 3600\\text{ cm}^{-1}$ |\nTừ phổ IR trên, $X$ nhiều khả năng thuộc loại hợp chất nào?",
+      "options": [
+        "Alcohol no, đơn chức, mạch hở.",
+        "Carboxylic acid no, đơn chức.",
+        "Ester đơn chức (có nhóm $\\text{C=O}$ và $\\text{C–O}$, không có nhóm $-\\text{OH}$).",
+        "Phenol có vòng thơm."
+      ],
+      "correctIndex": 2,
+      "explanation": "Peak mạnh ở $1740\\text{ cm}^{-1}$ đặc trưng cho nhóm $\\text{C=O}$ của ester; không có dải tù rộng $3200 - 3600\\text{ cm}^{-1}$ chứng tỏ không chứa nhóm $-\\text{OH}$ của alcohol hay carboxylic acid."
+    },
+    {
+      "id": "khtn9-q7",
+      "question": "[Chùm thực nghiệm - Câu 2] Với giá trị $M = 88$ trên phổ MS, công thức phân tử của ester no, đơn chức, mạch hở $X$ là:",
+      "options": [
+        "$\\text{C}_3\\text{H}_6\\text{O}_2$",
+        "$\\text{C}_4\\text{H}_8\\text{O}_2$",
+        "$\\text{C}_5\\text{H}_{10}\\text{O}_2$",
+        "$\\text{C}_4\\text{H}_{10}\\text{O}$"
+      ],
+      "correctIndex": 1,
+      "explanation": "Ester no, đơn chức, mạch hở có công thức $\\text{C}_n\\text{H}_{2n}\\text{O}_2$: $14n + 32 = 88 \\Rightarrow 14n = 56 \\Rightarrow n = 4 \\Rightarrow \\text{C}_4\\text{H}_8\\text{O}_2$."
+    },
+    {
+      "id": "khtn9-q8",
+      "question": "[Chùm thực nghiệm - Câu 3] Kết hợp mảnh ion cơ sở tại $m/z = 43$ (tương ứng mảnh $\\text{CH}_3\\text{C=O}^+$ có $M = 43$), công thức cấu tạo phù hợp nhất của $X$ là:",
+      "options": [
+        "$\\text{HCOOCH}_2\\text{CH}_2\\text{CH}_3$ (propyl formate)",
+        "$\\text{CH}_3\\text{COOC}_2\\text{H}_5$ (ethyl acetate)",
+        "$\\text{C}_2\\text{H}_5\\text{COOCH}_3$ (methyl propionate)",
+        "$\\text{CH}_3\\text{CH}_2\\text{CH}_2\\text{COOH}$ (butanoic acid)"
+      ],
+      "correctIndex": 1,
+      "explanation": "Ethyl acetate ($\\text{CH}_3\\text{COOC}_2\\text{H}_5$) khi phân mảnh ở liên kết $\\text{C–O}$ tạo ion acylium $[\\text{CH}_3\\text{C}\\equiv\\text{O}]^+$ có $m/z = 15 + 12 + 16 = 43$."
+    },
+    {
+      "id": "khtn9-q9",
+      "question": "Để tách riêng hỗn hợp chất rắn gồm muối ăn ($\\text{NaCl}$) tan tốt trong nước và cát mịn ($\\text{SiO}_2$) không tan, trình tự thao tác phòng thí nghiệm chuẩn xác nhất là:",
+      "options": [
+        "Hòa tan vào nước $\\to$ Lọc lấy cát trên giấy lọc $\\to$ Cô cạn dung dịch nước lọc để thu $\\text{NaCl}$ kết tinh.",
+        "Chưng cất phân đoạn hỗn hợp rắn ở $100\\ ^\\circ\\text{C}$.",
+        "Chiết bằng phễu chiết với dung môi hexane.",
+        "Sắc ký cột với pha động là ethanol."
+      ],
+      "correctIndex": 0,
+      "explanation": "Dựa vào sự khác biệt độ tan: hòa tan chọn lọc $\\text{NaCl}$ vào nước, lọc tách $\\text{SiO}_2$ không tan, rồi cô cạn (kết tinh) để thu lại $\\text{NaCl}$."
     }
   ]
 }

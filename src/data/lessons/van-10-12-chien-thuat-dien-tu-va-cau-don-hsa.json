@@ -84,6 +84,66 @@
       ],
       "correctIndex": 1,
       "explanation": "Đáp án B: Vế trước phủ định \"không nên...\", nên vế sau cần từ đối lập \"ngược lại\" và thuật ngữ chuẩn \"tư duy sinh thái học văn hóa\"."
+    },
+    {
+      "id": "van-c8-q6",
+      "question": "[M1] Chọn cặp từ thích hợp nhất điền vào chỗ trống: *\"Trong bối cảnh biến đổi khí hậu toàn cầu, việc _______ các nguồn năng lượng tái tạo không chỉ giúp giảm phát thải khí nhà kính mà còn đảm bảo _______ năng lượng quốc gia.\"*",
+      "options": [
+        "khai thác / an ninh",
+        "tiêu thụ / khủng hoảng",
+        "hạn chế / độc quyền",
+        "từ bỏ / tự do"
+      ],
+      "correctIndex": 0,
+      "explanation": "Đáp án A: Kết hợp từ chuẩn trong chính sách và khoa học môi trường là \"khai thác nguồn năng lượng tái tạo\" và \"an ninh năng lượng quốc gia\"."
+    },
+    {
+      "id": "van-c8-q7",
+      "question": "[M2] Chọn cặp từ thích hợp nhất điền vào chỗ trống: *\"Dù công nghệ trí tuệ nhân tạo có thể _______ nhiều công việc lặp lại, nó vẫn không thể thay thế hoàn toàn _______ sáng tạo và đồng cảm của con người.\"*",
+      "options": [
+        "tối ưu hóa / năng lực",
+        "làm phức tạp / thiết bị",
+        "xóa bỏ / máy móc",
+        "trì hoãn / thuật toán"
+      ],
+      "correctIndex": 0,
+      "explanation": "Đáp án A: \"Tối ưu hóa\" phù hợp với ngữ cảnh nâng cao hiệu quả công việc lặp lại; \"năng lực\" đi tự nhiên với cụm \"sáng tạo và đồng cảm của con người\"."
+    },
+    {
+      "id": "van-c8-q8",
+      "question": "[M2] Chọn cặp từ thích hợp nhất điền vào chỗ trống: *\"Nghiên cứu lịch sử không phải là việc _______ quá khứ một cách cảm tính, mà là quá trình _______ tư liệu khách quan để rút ra bài học cho hiện tại.\"*",
+      "options": [
+        "tô hồng / thẩm định",
+        "phủ nhận / tưởng tượng",
+        "ghi chép / bịa đặt",
+        "lãng quên / sưu tầm"
+      ],
+      "correctIndex": 0,
+      "explanation": "Đáp án A: Cấu trúc đối lập \"không phải... mà là...\" đòi hỏi một hành động mang tính chủ quan/cảm tính ở vế 1 (\"tô hồng quá khứ\") và một thao tác khoa học ở vế 2 (\"thẩm định tư liệu khách quan\")."
+    },
+    {
+      "id": "van-c8-q9",
+      "question": "[M3] Chọn cặp từ điền vào chỗ trống để đảm bảo tính chính xác của văn bản khoa học – hành chính: *\"Các số liệu điều tra xã hội học chỉ có giá trị _______ khi mẫu khảo sát được lựa chọn một cách ngẫu nhiên, đại diện và không bị _______ bởi định kiến của người nghiên cứu.\"*",
+      "options": [
+        "khái quát / chi phối",
+        "cá biệt / thúc đẩy",
+        "tạm thời / bảo vệ",
+        "cảm tính / kiểm soát"
+      ],
+      "correctIndex": 0,
+      "explanation": "Đáp án A: \"Giá trị khái quát\" (generalizability) là thuật ngữ chuẩn của nghiên cứu định lượng; \"bị chi phối bởi định kiến\" là kết hợp từ chuẩn nghĩa bị động."
+    },
+    {
+      "id": "van-c8-q10",
+      "question": "[M3] Chọn cặp từ thích hợp nhất điền vào chỗ trống: *\"Một nền giáo dục khai phóng không nhằm mục đích _______ người học vào những khuôn mẫu có sẵn; _______, nó khơi mở tư duy phản biện và khả năng tự học suốt đời.\"*",
+      "options": [
+        "đóng khung / trái lại",
+        "giải phóng / do đó",
+        "khuyến khích / tuy nhiên",
+        "định hướng / vì vậy"
+      ],
+      "correctIndex": 0,
+      "explanation": "Đáp án A: \"Đóng khung\" đi với \"vào những khuôn mẫu có sẵn\" tạo hình ảnh logic chặt chẽ; \"trái lại\" thể hiện đúng quan hệ tương phản sau dấu chấm phẩy."
     }
   ]
 }

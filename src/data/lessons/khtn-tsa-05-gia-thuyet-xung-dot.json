@@ -48,6 +48,90 @@
       ],
       "correctIndex": 0,
       "explanation": "Khớp dự đoán của Kỹ sư B: khi phổ ánh sáng biến thiên dưới trời nhiều mây, ràng buộc khớp dòng làm 2T hụt sản lượng so với 4T."
+    },
+    {
+      "id": "khtn5-q3",
+      "question": "[Chùm thực nghiệm - Câu 1] Hai nhà khoa học tranh luận về nguyên nhân gây ra sự suy giảm nhanh quần thể lưỡng cư ở vùng núi cao:\n- *Nhà khoa học 1 (Nấm ký sinh):* Nấm *Batrachochytrium* (Bd) phát triển mạnh khi nhiệt độ ban ngày ấm vừa phải, phá hủy lớp da hô hấp gây chết hàng loạt.\n- *Nhà khoa học 2 (Tia cực tím UV-B):* Suy giảm tầng ozone làm tăng bức xạ UV-B ở vùng núi cao, gây đột biến DNA và chết phôi lưỡng cư.\nBảng số liệu thực địa tại 3 độ cao ($500\\text{ m}, 1500\\text{ m}, 2500\\text{ m}$) thu được như sau:\n| Độ cao | Cường độ UV-B ($\\text{W/m}^2$) | Tỉ lệ nhiễm nấm Bd ($\\%$) | Tỉ lệ tử vong ($\\%$) | Tỉ lệ tử vong khi che màng lọc $100\\%$ UV-B ($\\%$) |\n| --- | --- | --- | --- | --- |\n| $500\\text{ m}$ | $0{,}8$ | $10$ | $8$ | $7$ |\n| $1500\\text{ m}$ | $1{,}4$ | $65$ | $58$ | $56$ |\n| $2500\\text{ m}$ | $2{,}2$ | $15$ | $14$ | $12$ |\nĐiểm đồng thuận nền mà cả hai nhà khoa học cùng thừa nhận là gì?",
+      "options": [
+        "Quần thể lưỡng cư ở vùng núi cao đang bị suy giảm nhanh.",
+        "Nấm Bd chỉ lây lan khi có sự hỗ trợ của tia UV-B.",
+        "Tia UV-B là nguyên nhân duy nhất gây chết phôi lưỡng cư.",
+        "Độ cao $2500\\text{ m}$ luôn có tỉ lệ tử vong cao nhất."
+      ],
+      "correctIndex": 0,
+      "explanation": "Cả hai nhà khoa học đều xuất phát từ cùng một hiện tượng nền: quần thể lưỡng cư vùng núi cao đang suy giảm nhanh, chỉ bất đồng về cơ chế nguyên nhân (Nấm Bd vs. UV-B)."
+    },
+    {
+      "id": "khtn5-q4",
+      "question": "[Chùm thực nghiệm - Câu 2] Dựa vào bảng số liệu thực địa trên, kết quả ở độ cao $1500\\text{ m}$ và $2500\\text{ m}$ ủng hộ giả thuyết nào?",
+      "options": [
+        "Ủng hộ Nhà khoa học 2 vì cường độ UV-B ở $2500\\text{ m}$ cao nhất.",
+        "Ủng hộ Nhà khoa học 1 vì tỉ lệ tử vong biến thiên đồng biến chặt chẽ với tỉ lệ nhiễm nấm Bd (đạt đỉnh ở $1500\\text{ m}$), không tăng theo UV-B.",
+        "Bác bỏ cả hai giả thuyết vì ở $500\\text{ m}$ vẫn có $8\\%$ tử vong.",
+        "Không phân định được vì không có số liệu ở $0\\text{ m}$."
+      ],
+      "correctIndex": 1,
+      "explanation": "Theo Nhà khoa học 2, UV-B tăng liên tục theo độ cao nên tử vong phải cao nhất ở $2500\\text{ m}$, nhưng thực tế tử vong đạt đỉnh $58\\%$ tại $1500\\text{ m}$ (nơi nấm Bd cao nhất $65\\%$) rồi giảm mạnh xuống $14\\%$ ở $2500\\text{ m}$."
+    },
+    {
+      "id": "khtn5-q5",
+      "question": "[Chùm thực nghiệm - Câu 3] Cột dữ liệu \"Tỉ lệ tử vong khi che màng lọc $100\\%$ UV-B\" ($7\\%, 56\\%, 12\\%$, gần như không đổi so với $8\\%, 58\\%, 14\\%$) có ý nghĩa trực tiếp gì đối với hai giả thuyết?",
+      "options": [
+        "Chứng minh UV-B là tác nhân chính gây tử vong.",
+        "Bác bỏ giả thuyết của Nhà khoa học 2 vì việc loại bỏ hoàn toàn UV-B không làm giảm đáng kể tỉ lệ tử vong.",
+        "Chứng minh màng lọc UV-B kích thích nấm Bd phát triển mạnh hơn.",
+        "Ủng hộ cả hai giả thuyết như nhau."
+      ],
+      "correctIndex": 1,
+      "explanation": "Nếu giả thuyết của Nhà khoa học 2 đúng, khi chặn $100\\%$ tia UV-B thì tỉ lệ tử vong phải giảm mạnh; thực tế tỉ lệ tử vong hầu như không đổi ($58\\% \\to 56\\%$), bác bỏ vai trò chính của UV-B."
+    },
+    {
+      "id": "khtn5-q6",
+      "question": "Trong bài toán 2 giả thuyết xung đột (G1 và G2), nếu một thí nghiệm mới cho kết quả **mâu thuẫn với dự đoán của cả G1 lẫn G2**, kết luận khoa học đúng nhất là:",
+      "options": [
+        "Chọn giả thuyết nào có lời giải thích ngắn gọn hơn.",
+        "Kết quả thực nghiệm bác bỏ đồng thời cả G1 và G2 (hoặc đòi hỏi sửa đổi cả hai giả thuyết).",
+        "Kết quả này chứng tỏ thí nghiệm bị lỗi nên phải bỏ qua.",
+        "Ủng hộ G1 vì G1 được đề xuất trước."
+      ],
+      "correctIndex": 1,
+      "explanation": "Theo ma trận phân định bằng chứng: dữ kiện mâu thuẫn cả G1 và G2 sẽ bác bỏ đồng thời cả hai giả thuyết."
+    },
+    {
+      "id": "khtn5-q7",
+      "question": "Hai nhà vật lý tranh luận về sự rơi của hai quả cầu cùng kích thước (1 bằng sắt nặng $1\\text{ kg}$, 1 bằng nhựa nặng $0{,}1\\text{ kg}$) thả từ độ cao $20\\text{ m}$ trong không khí:\n- *Quan điểm A:* Trong chân không và không khí, mọi vật luôn chạm đất cùng lúc.\n- *Quan điểm B:* Quả cầu sắt chạm đất trước vì có trọng lượng lớn hơn hẳn lực cản không khí có cùng độ lớn ban đầu.\nThực nghiệm thả trong không khí thấy quả cầu sắt chạm đất sớm hơn $0{,}25\\text{ s}$, còn trong ống chân không cả hai chạm đất cùng lúc. Kết quả này:",
+      "options": [
+        "Bác bỏ hoàn toàn cả hai quan điểm.",
+        "Ủng hộ Quan điểm B trong điều kiện có không khí và làm rõ giới hạn đúng của Quan điểm A chỉ nằm trong chân không.",
+        "Chứng minh gia tốc rơi tự do $g$ phụ thuộc vào khối lượng vật ngay cả trong chân không.",
+        "Không phân định được giữa hai quan điểm."
+      ],
+      "correctIndex": 1,
+      "explanation": "Quan điểm A sai khi gộp chung không khí với chân không; thực nghiệm khớp với phân tích lực cản không khí của Quan điểm B."
+    },
+    {
+      "id": "khtn5-q8",
+      "question": "Khi đánh giá 2 giả thuyết khoa học, dấu hiệu nhận biết nhanh một phương án nhiễu dạng \"không phân định được\" là:",
+      "options": [
+        "Phương án đó nêu một kết quả trái ngược hoàn toàn với cả hai giả thuyết.",
+        "Phương án đó chỉ lặp lại hiện tượng nền mà cả hai giả thuyết đều thừa nhận hoặc giải thích được.",
+        "Phương án đó chỉ ra một thí nghiệm can thiệp trực tiếp vào biến độc lập khác nhau giữa hai giả thuyết.",
+        "Phương án đó sử dụng số liệu định lượng có đơn vị SI."
+      ],
+      "correctIndex": 1,
+      "explanation": "Bằng chứng thuộc điểm đồng thuận nền (cả hai bên đều dự đoán giống nhau) không có giá trị phân định."
+    },
+    {
+      "id": "khtn5-q9",
+      "question": "Hai nhà hóa học tranh luận về nguyên nhân dung dịch $\\text{H}_2\\text{O}_2$ trong lọ thủy tinh bị phân hủy nhanh hơn khi để ngoài nắng:\n- *NKH 1:* Do ánh sáng Mặt Trời cung cấp photon phá vỡ liên kết $\\text{O–O}$.\n- *NKH 2:* Do nhiệt độ tăng lên làm tăng tốc độ phân hủy nhiệt.\nThí nghiệm nào sau đây phân định trực tiếp nhất giữa NKH 1 và NKH 2?",
+      "options": [
+        "Đặt hai lọ $\\text{H}_2\\text{O}_2$ ở cùng nhiệt độ $25\\ ^\\circ\\text{C}$: một lọ bọc giấy bạc tối hoàn toàn, một lọ chiếu đèn LED lạnh không tỏa nhiệt.",
+        "Đặt một lọ ngoài nắng $40\\ ^\\circ\\text{C}$ và một lọ trong tủ lạnh $4\\ ^\\circ\\text{C}$.",
+        "Thêm xúc tác $\\text{MnO}_2$ vào cả hai lọ đặt trong phòng tối.",
+        "Đo pH của dung dịch $\\text{H}_2\\text{O}_2$ trước khi đem phơi nắng."
+      ],
+      "correctIndex": 0,
+      "explanation": "Giữ cố định nhiệt độ $25\\ ^\\circ\\text{C}$ (khóa biến nhiệt độ của NKH 2) và chỉ thay đổi yếu tố ánh sáng giúp tách bạch hoàn toàn tác động của photon ánh sáng (NKH 1) với nhiệt độ (NKH 2)."
     }
   ]
 }

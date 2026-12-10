@@ -17,6 +17,21 @@
       "label": "Chia kẹo Euler (Nghiệm nguyên không âm)",
       "latex": "x_1 + x_2 + \\dots + x_k = n \\;(x_i \\ge 0) \\Longrightarrow \\binom{n + k - 1}{k - 1}",
       "note": "Nếu có điều kiện $x_i \\ge a_i$, đổi biến $y_i = x_i - a_i \\ge 0$ rồi áp dụng công thức."
+    },
+    {
+      "label": "Phân dạng & Ví dụ mẫu — Dạng 1: Nguyên lý Dirichlet (Tìm số phần tử tối thiểu 'chắc chắn có')",
+      "latex": "N_{\\min} = \\sum_{i=1}^{k} \\min(n_i, m - 1) + 1",
+      "note": "**Phương pháp 3 bước:** Bước 1: Xác định số nhóm (chuồng) $k$ và ngưỡng cần đạt $m$ phần tử cùng nhóm. Bước 2: Giả sử trường hợp *\"xui xẻo nhất\"*: lấy tối đa $m - 1$ phần tử ở mỗi nhóm (những nhóm nào có tổng số lượng $< m$ thì lấy sạch toàn bộ). Bước 3: Cộng thêm $1$ phần tử nữa để chắc chắn có ít nhất một nhóm đạt đủ $m$ phần tử.\\n\\n**Ví dụ mẫu:** Một hộp có $8$ bi đỏ, $6$ bi xanh, $2$ bi vàng. Cần bốc ít nhất bao nhiêu viên để chắc chắn có $4$ bi cùng màu?\\n\\n**Lời giải chi tiết:** Trường hợp xấu nhất: bốc $3$ bi đỏ + $3$ bi xanh + lấy hết $2$ bi vàng $= 8$ viên (chưa có màu nào đủ 4). Bốc thêm $1$ viên nữa là $9$ viên chắc chắn có $4$ bi đỏ hoặc $4$ bi xanh."
+    },
+    {
+      "label": "Phân dạng & Ví dụ mẫu — Dạng 2: Đếm bằng Nguyên lý Bao hàm – Loại trừ (2 tập và 3 tập)",
+      "latex": "|A \\cup B| = |A| + |B| - |A \\cap B| \\quad | \\quad \\text{Không thuộc } A, B: \\; |U| - |A \\cup B|",
+      "note": "**Phương pháp 3 bước:** Bước 1: Đặt tập $A, B, C$ ứng với từng điều kiện đề bài (ví dụ chia hết cho $2, 3, 5$) trong tập vũ trụ $U$. Bước 2: Tính kích thước từng tập đơn $|A|, |B|, |C|$ và các tập giao đôi $|A\\cap B|, \\dots$, giao ba $|A\\cap B\\cap C|$ bằng $\\lfloor N/d \\rfloor$. Bước 3: Thay vào công thức Bao hàm – Loại trừ để tìm $|A \\cup B \\cup C|$, hoặc lấy $|U| - |A \\cup B \\cup C|$ nếu đề hỏi phần bù.\\n\\n**Ví dụ mẫu:** Từ $1$ đến $60$ có bao nhiêu số nguyên dương chia hết cho ít nhất một trong hai số $2$ hoặc $3$?\\n\\n**Lời giải chi tiết:** Số chia hết cho $2$ là $\\lfloor 60/2 \\rfloor = 30$; cho $3$ là $\\lfloor 60/3 \\rfloor = 20$; cho cả $2$ và $3$ (tức $6$) là $\\lfloor 60/6 \\rfloor = 10$. Vậy số lượng cần tìm là $30 + 20 - 10 = 40$ số."
+    },
+    {
+      "label": "Phân dạng & Ví dụ mẫu — Dạng 3: Chia kẹo Euler có ràng buộc cận dưới (Đổi biến về ≥ 0)",
+      "latex": "\\sum_{i=1}^k x_i = n \\; (x_i \\ge a_i) \\xrightarrow{y_i = x_i - a_i \\ge 0} \\sum_{i=1}^k y_i = n - \\sum a_i \\implies \\binom{n - \\sum a_i + k - 1}{k - 1}",
+      "note": "**Phương pháp 3 bước:** Bước 1: Lập phương trình tổng $x_1 + x_2 + \\dots + x_k = n$ và liệt kê ràng buộc cận dưới $x_i \\ge a_i$ (nếu nguyên dương thì $a_i = 1$). Bước 2: Đổi biến $y_i = x_i - a_i \\ge 0$, tính tổng mới $n' = n - \\sum a_i$. Bước 3: Áp dụng công thức $\\binom{n' + k - 1}{k - 1}$ bằng phím `nCr` trên Casio.\\n\\n**Ví dụ mẫu:** Có bao nhiêu cách chia $15$ chiếc kẹo giống nhau cho $4$ em nhỏ sao cho mỗi em có ít nhất $2$ chiếc?\\n\\n**Lời giải chi tiết:** Đặt $x_1 + x_2 + x_3 + x_4 = 15$ với $x_i \\ge 2$. Đổi biến $y_i = x_i - 2 \\ge 0$ được $y_1 + y_2 + y_3 + y_4 = 15 - 8 = 7$. Số cách chia là $\\binom{7 + 4 - 1}{4 - 1} = \\binom{10}{3} = 120$ cách."
     }
   ],
   "tsaStream": {
@@ -38,10 +53,24 @@
         "9 viên"
       ],
       "correctIndex": 0,
-      "explanation": "Trường hợp xấu nhất: bốc được tối đa 2 bi đỏ + 2 bi xanh + 2 bi vàng = 6 viên mà chưa có màu nào đủ 3 viên. Bốc thêm 1 viên nữa (tổng 7 viên) chắc chắn có ít nhất 3 viên cùng màu."
+      "explanation": "Trường hợp xấu nhất: bốc được tối đa 2 bi đỏ + 2 bi xanh + 2 bi vàng = 6 viên mà chưa có màu nào đủ 3 viên. Bốc thêm 1 viên nữa (tổng 7 viên) chắc chắn có ít nhất 3 viên cùng màu. 6 viên có thể rơi vào (2,2,2) nên chưa chắc chắn; 8 và 9 viên dư thừa."
     },
     {
       "id": "tsa-m03-q2",
+      "question": "[M1] Một lớp có $35$ học sinh. Theo nguyên lý Dirichlet, chắc chắn tồn tại một tháng trong năm (gồm $12$ tháng) có ít nhất bao nhiêu học sinh cùng sinh nhật trong tháng đó?",
+      "options": ["$3$ học sinh", "$2$ học sinh", "$4$ học sinh", "$5$ học sinh"],
+      "correctIndex": 0,
+      "explanation": "Chia $35$ học sinh vào $12$ tháng: $\\lceil 35 / 12 \\rceil = \\lceil 2{,}916... \\rceil = 3$ học sinh (vì nếu mỗi tháng chỉ có tối đa 2 bạn thì tổng chỉ là $2\\times 12 = 24 < 35$). $2$ chưa đủ tối đa, $4$ và $5$ không chắc chắn xảy ra."
+    },
+    {
+      "id": "tsa-m03-q3",
+      "question": "[M1] Số cách chia $8$ quả táo giống nhau vào $3$ giỏ khác nhau (có thể có giỏ trống) là:",
+      "options": ["$45$", "$21$", "$36$", "$56$"],
+      "correctIndex": 0,
+      "explanation": "Số nghiệm nguyên không âm của $x_1 + x_2 + x_3 = 8$ là $\\binom{8 + 3 - 1}{3 - 1} = \\binom{10}{2} = 45$. $21 = \\binom{7}{2}$ là trường hợp mỗi giỏ $\\ge 1$; $36$ và $56$ đều sai."
+    },
+    {
+      "id": "tsa-m03-q4",
       "question": "[M2] Có bao nhiêu số nguyên dương từ $1$ đến $100$ **không** chia hết cho cả $2$ và $5$?",
       "options": [
         "40",
@@ -50,10 +79,10 @@
         "60"
       ],
       "correctIndex": 0,
-      "explanation": "Từ 1 đến 100 có $50$ số chia hết cho 2, $20$ số chia hết cho 5, và $10$ số chia hết cho cả 2 và 5 (chia hết cho 10). Số lượng chia hết cho ít nhất một trong hai số là $50 + 20 - 10 = 60$. Vậy có $100 - 60 = 40$ số không chia hết cho cả 2 và 5."
+      "explanation": "Từ 1 đến 100 có $50$ số chia hết cho 2, $20$ số chia hết cho 5, và $10$ số chia hết cho cả 2 và 5 (chia hết cho 10). Số lượng chia hết cho ít nhất một trong hai số là $50 + 20 - 10 = 60$. Vậy có $100 - 60 = 40$ số không chia hết cho cả 2 và 5. $60$ là số chia hết (quên lấy phần bù); $30$ là lỗi quên cộng lại giao $10$."
     },
     {
-      "id": "tsa-m03-q3",
+      "id": "tsa-m03-q5",
       "question": "[M2] Có bao nhiêu bộ nghiệm nguyên không âm $(x; y; z)$ thỏa mãn phương trình $x + y + z = 10$?",
       "options": [
         "66",
@@ -62,10 +91,29 @@
         "120"
       ],
       "correctIndex": 0,
-      "explanation": "Áp dụng công thức chia kẹo Euler với $n = 10, k = 3$: $C_{10 + 3 - 1}^{3 - 1} = C_{12}^2 = \\frac{12 \\cdot 11}{2} = 66$."
+      "explanation": "Áp dụng công thức chia kẹo Euler với $n = 10, k = 3$: $C_{10 + 3 - 1}^{3 - 1} = C_{12}^2 = \\frac{12 \\cdot 11}{2} = 66$. $36 = C_9^2$ là số nghiệm nguyên dương; $55 = C_{11}^2$; $120 = C_{10}^3$."
     },
     {
-      "id": "tsa-m03-q4",
+      "id": "tsa-m03-q6",
+      "question": "[M2] Điền đáp án số: Trong một hộp có $10$ bi đỏ, $7$ bi xanh, $5$ bi vàng và $2$ bi trắng. Cần lấy ngẫu nhiên ít nhất bao nhiêu viên bi (không nhìn) để **chắc chắn** có ít nhất $5$ viên bi cùng màu?",
+      "options": ["$15$", "$17$", "$13$", "$14$"],
+      "correctIndex": 0,
+      "explanation": "Trường hợp xấu nhất: lấy tối đa $4$ bi đỏ + $4$ bi xanh + $4$ bi vàng + lấy hết $2$ bi trắng (vì màu trắng chỉ có 2 bi $< 5$) $= 4 + 4 + 4 + 2 = 14$ viên mà chưa có màu nào đủ 5 bi. Lấy thêm $1$ viên nữa là $15$ viên chắc chắn thỏa mãn. $17 = 4\\cdot 4 + 1$ sai vì bi trắng chỉ có 2 viên; $13, 14$ chưa chắc chắn."
+    },
+    {
+      "id": "tsa-m03-q7",
+      "question": "[M2] Đánh giá tính đúng/sai của 4 mệnh đề sau về kỹ thuật đếm tổ hợp:\n(a) Số nghiệm nguyên dương của $x + y + z + t = 10$ là $\\binom{9}{3} = 84$.\n(b) Trong $5$ số nguyên bất kỳ luôn tồn tại ít nhất $2$ số có hiệu chia hết cho $4$.\n(c) Với hai tập hữu hạn $A, B$, luôn có $|A \\cup B| = |A| + |B|$.\n(d) Số cách xếp $5$ người vào một bàn tròn gồm $5$ ghế là $4! = 24$ cách.",
+      "options": [
+        "(a) Đúng, (b) Đúng, (c) Sai, (d) Đúng",
+        "(a) Đúng, (b) Đúng, (c) Đúng, (d) Đúng",
+        "(a) Sai, (b) Đúng, (c) Sai, (d) Đúng",
+        "(a) Đúng, (b) Sai, (c) Sai, (d) Đúng"
+      ],
+      "correctIndex": 0,
+      "explanation": "(a) Đúng: $\\binom{10-1}{4-1} = \\binom{9}{3} = 84$. (b) Đúng: có $4$ số dư khi chia cho $4$ ($0, 1, 2, 3$); với $5$ số nguyên theo Dirichlet có ít nhất $2$ số cùng số dư khi chia $4$, nên hiệu của chúng chia hết cho $4$. (c) Sai: thiếu $-|A \\cap B|$. (d) Đúng: hoán vị vòng quanh $(5-1)! = 24$."
+    },
+    {
+      "id": "tsa-m03-q8",
       "question": "[M3] Có bao nhiêu bộ nghiệm nguyên dương $(x; y; z)$ thỏa mãn $x + y + z = 12$ và $x \\ge 3$?",
       "options": [
         "36",
@@ -74,19 +122,31 @@
         "28"
       ],
       "correctIndex": 0,
-      "explanation": "Điều kiện nguyên dương nên $y \\ge 1, z \\ge 1$, và đề thêm $x \\ge 3$. Đặt $x' = x - 3 \\ge 0,\\; y' = y - 1 \\ge 0,\\; z' = z - 1 \\ge 0$. Phương trình trở thành $x' + y' + z' = 12 - 3 - 1 - 1 = 7$. Số nghiệm là $C_{7 + 3 - 1}^{3 - 1} = C_9^2 = 36$."
+      "explanation": "Điều kiện nguyên dương nên $y \\ge 1, z \\ge 1$, và đề thêm $x \\ge 3$. Đặt $x' = x - 3 \\ge 0,\\; y' = y - 1 \\ge 0,\\; z' = z - 1 \\ge 0$. Phương trình trở thành $x' + y' + z' = 12 - 3 - 1 - 1 = 7$. Số nghiệm là $C_{7 + 3 - 1}^{3 - 1} = C_9^2 = 36$. $55 = C_{11}^2$ là quên điều kiện $x \\ge 3$; $45 = C_{10}^2$ và $28 = C_8^2$ đều sai."
     },
     {
-      "id": "tsa-m03-q5",
-      "question": "[M3] Trong một lớp có 45 học sinh, biết mỗi học sinh đều thích ít nhất một trong 3 môn Toán, Lý, Hóa. Có 25 em thích Toán, 20 em thích Lý, 18 em thích Hóa; 8 em thích cả Toán và Lý, 6 em thích cả Lý và Hóa, 7 em thích cả Toán và Hóa. Số học sinh thích **cả 3 môn** là:",
+      "id": "tsa-m03-q9",
+      "question": "[M3] Điền đáp án số: Trong một lớp có 45 học sinh, biết mỗi học sinh đều thích ít nhất một trong 3 môn Toán, Lý, Hóa. Có 25 em thích Toán, 20 em thích Lý, 18 em thích Hóa; 8 em thích cả Toán và Lý, 6 em thích cả Lý và Hóa, 7 em thích cả Toán và Hóa. Có bao nhiêu học sinh thích **cả 3 môn**?",
       "options": [
-        "3 học sinh",
-        "2 học sinh",
-        "4 học sinh",
-        "5 học sinh"
+        "$3$",
+        "$2$",
+        "$4$",
+        "$5$"
       ],
       "correctIndex": 0,
-      "explanation": "Theo Bao hàm – Loại trừ: $45 = 25 + 20 + 18 - (8 + 6 + 7) + |T \\cap L \\cap H| = 63 - 21 + |T \\cap L \\cap H| \\Rightarrow |T \\cap L \\cap H| = 45 - 42 = 3$ học sinh."
+      "explanation": "Theo Bao hàm – Loại trừ: $45 = 25 + 20 + 18 - (8 + 6 + 7) + |T \\cap L \\cap H| = 63 - 21 + |T \\cap L \\cap H| \\Rightarrow |T \\cap L \\cap H| = 45 - 42 = 3$ học sinh. Các số $2, 4, 5$ đều không khớp phương trình."
+    },
+    {
+      "id": "tsa-m03-q10",
+      "question": "[M3] Đánh giá tính đúng/sai của 4 mệnh đề sau khi đếm các số nguyên dương thuộc tập $S = \\{1; 2; \\dots; 120\\}$:\n(a) Số các số chia hết cho $2$ hoặc $3$ là $80$.\n(b) Số các số chia hết cho cả $2, 3$ và $5$ là $4$.\n(c) Số các số **không** chia hết cho bất kỳ số nào trong $\\{2, 3, 5\\}$ là $32$.\n(d) Số lượng số nguyên dương $\\le 120$ nguyên tố cùng nhau với $30$ (tức không chia hết cho $2, 3, 5$) chính bằng $32$.",
+      "options": [
+        "(a) Đúng, (b) Đúng, (c) Đúng, (d) Đúng",
+        "(a) Đúng, (b) Đúng, (c) Sai, (d) Sai",
+        "(a) Sai, (b) Đúng, (c) Đúng, (d) Đúng",
+        "(a) Đúng, (b) Sai, (c) Đúng, (d) Đúng"
+      ],
+      "correctIndex": 0,
+      "explanation": "(a) Đúng: $\\lfloor 120/2\\rfloor + \\lfloor 120/3\\rfloor - \\lfloor 120/6\\rfloor = 60 + 40 - 20 = 80$. (b) Đúng: $\\text{BCNN}(2,3,5) = 30$, có $120/30 = 4$ số. (c) Đúng: $|A \\cup B \\cup C| = 60 + 40 + 24 - (20 + 12 + 8) + 4 = 88$; phần bù là $120 - 88 = 32$. (d) Đúng: vì $30 = 2\\cdot 3\\cdot 5$ nên số nguyên tố cùng nhau với $30$ chính là số không chia hết cho $2, 3, 5$, có đúng $32$ số."
     }
   ]
 }

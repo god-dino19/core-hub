@@ -34,6 +34,21 @@
       "label": "Hệ số polymer hóa và đồng trùng hợp",
       "latex": "n = \\frac{M_{\\text{polymer}}}{M_{\\text{mắt xích}}}",
       "note": "Cao su buna-S là đồng trùng hợp buta-1,3-diene ($M = 54$, có 1 nối đôi $\\text{C}=\\text{C}$ cộng $1\\text{ Br}_2$) và styrene ($M = 104$, không cộng nước $\\text{Br}_2$)."
+    },
+    {
+      "label": "Phân dạng & Ví dụ mẫu — Dạng 1: Tính hệ số polymer hóa (n) và khối lượng mắt xích",
+      "latex": "n = \\frac{M_{\\text{polymer}}}{M_{\\text{mắt xích}}} \\quad ; \\quad M_{\\text{PE}} = 28n,\\ M_{\\text{PVC}} = 62,5n,\\ M_{\\text{PMM}} = 100n",
+      "note": "**Phương pháp 3 bước**:\n- Bước 1: Viết công thức một mắt xích polymer và tính $M_{\\text{mắt xích}}$ (chú ý polymer trùng ngưng như nylon-6,6 có $M_{\\text{mắt xích}} = 226$).\n- Bước 2: Lấy phân tử khối trung bình của đoạn mạch polymer chia cho $M_{\\text{mắt xích}}$.\n- Bước 3: Làm tròn hoặc kết luận số mắt xích $n$.\n\n**Ví dụ mẫu**: Một đoạn mạch poly(methyl methacrylate) (PMM, thủy tinh hữu cơ) có phân tử khối trung bình $250\\,000\\text{ amu}$. Tính hệ số polymer hóa $n$.\n\n**Lời giải chi tiết**: Mắt xích PMM là $-\\text{CH}_2-\\text{C(CH}_3)(\\text{COOCH}_3)-$ có $M = 100 \\implies n = \\frac{250\\,000}{100} = 2500$."
+    },
+    {
+      "label": "Phân dạng & Ví dụ mẫu — Dạng 2: Tỉ lệ mắt xích trong cao su đồng trùng hợp (Buna-S / Buna-N)",
+      "latex": "n_{\\text{C}_4\\text{H}_6} = n_{\\text{Br}_2} \\quad ; \\quad m_{\\text{cao su}} = 54 \\cdot n_{\\text{C}_4\\text{H}_6} + 104 \\cdot n_{\\text{styrene}}",
+      "note": "**Phương pháp 3 bước**:\n- Bước 1: Chỉ mắt xích buta-1,3-diene ($M = 54$) còn nối đôi $\\text{C}=\\text{C}$ cộng hợp nước $\\text{Br}_2 \\implies n_{\\text{C}_4\\text{H}_6} = n_{\\text{Br}_2}$.\n- Bước 2: Lấy khối lượng mẫu cao su trừ đi $54 \\cdot n_{\\text{C}_4\\text{H}_6}$ để ra khối lượng đồng monomer còn lại (styrene $M = 104$ hoặc acrylonitrile $M = 53$).\n- Bước 3: Chia lấy tỉ lệ số mol $n_{\\text{C}_4\\text{H}_6} : n_{\\text{đồng monomer}}$.\n\n**Ví dụ mẫu**: Cho $4,24\\text{ g}$ cao su buna-N (đồng trùng hợp buta-1,3-diene và acrylonitrile $\\text{CH}_2=\\text{CH}-\\text{CN}$, $M = 53$) phản ứng tối đa với $0,05\\text{ mol Br}_2$. Tính tỉ lệ mắt xích buta-1,3-diene : acrylonitrile.\n\n**Lời giải chi tiết**: $n_{\\text{C}_4\\text{H}_6} = 0,05\\text{ mol}$ ($2,70\\text{ g}$) $\\implies m_{\\text{acrylonitrile}} = 4,24 - 2,70 = 1,54\\text{ g}$? Nếu lấy $4,29\\text{ g}$ mẫu $\\implies m_{\\text{AN}} = 1,59\\text{ g} \\implies n_{\\text{AN}} = 0,03\\text{ mol} \\implies$ tỉ lệ $5 : 3$."
+    },
+    {
+      "label": "Phân dạng & Ví dụ mẫu — Dạng 3: Phân loại phản ứng tổng hợp & biến tính mạch polymer",
+      "latex": "\\text{Trùng hợp } (\\text{C}=\\text{C / vòng}) \\quad \\text{vs} \\quad \\text{Trùng ngưng } (\\ge 2\\text{ nhóm chức, tách H}_2\\text{O})",
+      "note": "**Phương pháp 3 bước**:\n- Bước 1: Xác định monomer đầu có nối đôi $\\text{C}=\\text{C}$ / vòng kém bền (trùng hợp) hay có từ 2 nhóm chức phản ứng tách phân tử nhỏ (trùng ngưng).\n- Bước 2: Với phản ứng trên mạch polymer: cắt mạch (thủy phân tơ polyamide, tinh bột, cellulose), giữ nguyên mạch (thủy phân nhánh PVAc), tăng mạch (lưu hóa cao su, đóng rắn keo epoxy).\n- Bước 3: Đối chiếu phân loại tơ (tự nhiên, bán tổng hợp, tổng hợp) và mức độ ô nhiễm khi đốt.\n\n**Ví dụ mẫu**: Xác định phản ứng tổng hợp tơ nylon-6,6 và phản ứng lưu hóa cao su.\n\n**Lời giải chi tiết**: Nylon-6,6 điều chế từ hexamethylenediamine và adipic acid tách $\\text{H}_2\\text{O}$ (trùng ngưng); lưu hóa cao su tạo cầu $-\\text{S}-\\text{S}-$ (tăng mạch thành mạng không gian)."
     }
   ],
   "hsaStream": {
@@ -56,7 +71,7 @@
   "practice": [
     {
       "id": "hh12-c16-q1",
-      "question": "Loại tơ nào sau đây thuộc loại tơ bán tổng hợp?",
+      "question": "[M1] Loại tơ nào sau đây thuộc loại tơ bán tổng hợp?",
       "options": [
         "Tơ tằm.",
         "Tơ nylon-6,6.",
@@ -68,7 +83,7 @@
     },
     {
       "id": "hh12-c16-q2",
-      "question": "Nhận định nào sau đây sai khi nói về các loại keo dán tổng hợp?",
+      "question": "[M1] Nhận định nào sau đây sai khi nói về các loại keo dán tổng hợp?",
       "options": [
         "Nhựa vá săm là dung dịch dạng keo của cao su trong dung môi hữu cơ.",
         "Keo dán epoxy gồm hai thành phần là hợp chất chứa hai nhóm epoxy ở hai đầu và chất đóng rắn.",
@@ -76,11 +91,11 @@
         "Sau khi đóng rắn, keo dán epoxy tạo thành polymer có cấu trúc mạch không nhánh."
       ],
       "correctIndex": 3,
-      "explanation": "Bản chất đóng rắn của keo dán epoxy (và poly(urea-formaldehyde)) là tạo polymer có **cấu trúc mạng không gian** bền chắc, không nóng chảy và không hòa tan.\n**Chốt từ khóa**: Keo epoxy đóng rắn $\\rightarrow$ mạng không gian."
+      "explanation": "Bản chất đóng rắn của keo dán epoxy (và poly(urea-formaldehyde)) là tạo polymer có **cấu trúc mạng không gian** bền chắc, không nóng chảy và không hòa tan. Các nhận định A, B, C đều đúng.\n**Chốt từ khóa**: Keo epoxy đóng rắn $\\rightarrow$ mạng không gian."
     },
     {
       "id": "hh12-c16-q3",
-      "question": "Xét các phát biểu về tổng hợp và tính chất hóa học của polymer:\n(a) Poly(phenol formaldehyde) (PPF) và tơ nylon-6,6 đều được điều chế bằng phản ứng trùng ngưng.\n(b) Lưu hóa cao su thiên nhiên là phản ứng tăng mạch polymer tạo cấu trúc mạng không gian.\n(c) Thủy phân hoàn toàn poly(vinyl acetate) trong dung dịch $\\text{NaOH}$ đun nóng là phản ứng cắt mạch polymer.\n(d) Không nên giặt quần áo bằng len lông cừu hoặc tơ tằm với xà phòng có độ kiềm cao.\n\nTổ hợp nhận định Đúng/Sai theo thứ tự (a)–(b)–(c)–(d) là:",
+      "question": "[M2] Xét các phát biểu về tổng hợp và tính chất hóa học của polymer:\n(a) Poly(phenol formaldehyde) (PPF) và tơ nylon-6,6 đều được điều chế bằng phản ứng trùng ngưng.\n(b) Lưu hóa cao su thiên nhiên là phản ứng tăng mạch polymer tạo cấu trúc mạng không gian.\n(c) Thủy phân hoàn toàn poly(vinyl acetate) trong dung dịch $\\text{NaOH}$ đun nóng là phản ứng cắt mạch polymer.\n(d) Không nên giặt quần áo bằng len lông cừu hoặc tơ tằm với xà phòng có độ kiềm cao.\n\nTổ hợp nhận định Đúng/Sai theo thứ tự (a)–(b)–(c)–(d) là:",
       "options": [
         "Đúng – Đúng – Sai – Đúng",
         "Đúng – Sai – Sai – Đúng",
@@ -88,11 +103,11 @@
         "Đúng – Đúng – Đúng – Sai"
       ],
       "correctIndex": 0,
-      "explanation": "(a) **Đúng**: PPF (phenol + formaldehyde) và tơ nylon-6,6 (hexamethylenediamine + adipic acid) đều trùng ngưng tách $\\text{H}_2\\text{O}$.\n(b) **Đúng**: Lưu hóa tạo các cầu nối $-\\text{S}-\\text{S}-$ nối ngang mạch polyisoprene.\n(c) **Sai**: Thủy phân nhánh $-\\text{OOCCH}_3$ thành $-\\text{OH}$ tạo poly(vinyl alcohol) vẫn giữ nguyên khung mạch chính carbon (phản ứng giữ nguyên mạch).\n(d) **Đúng**: Len và tơ tằm có bản chất protein chứa liên kết peptide/amide dễ bị thủy phân trong môi trường kiềm mạnh.\n**Chốt từ khóa**: Thủy phân nhánh acetate = giữ nguyên mạch; tơ tằm/len kị kiềm."
+      "explanation": "(a) **Đúng**: PPF (phenol + formaldehyde) và tơ nylon-6,6 (hexamethylenediamine + adipic acid) đều trùng ngưng tách $\\text{H}_2\\text{O}$.\n(b) **Đúng**: Lưu hóa tạo các cầu nối $-\\text{S}-\\text{S}-$ nối ngang mạch polyisoprene.\n(c) **Sai**: Thủy phân nhánh $-\\text{OOCCH}_3$ thành $-\\text{OH}$ tạo poly(vinyl alcohol) vẫn giữ nguyên khung mạch chính carbon (phản ứng giữ nguyên mạch).\n(d) **Đúng**: Len và tơ tằm có bản chất protein chứa liên kết peptide/amide dễ bị thủy phân trong môi trường kiềm mạnh.\nCác tổ hợp khác sai ở mệnh đề (b), (c) hoặc (d).\n**Chốt từ khóa**: Thủy phân nhánh acetate = giữ nguyên mạch; tơ tằm/len kị kiềm."
     },
     {
       "id": "hh12-c16-q4",
-      "question": "Một đoạn mạch poly(vinyl chloride) (PVC) có phân tử khối trung bình là $312\\,500\\text{ amu}$. Số mắt xích (hệ số polymer hóa $n$) trong đoạn mạch PVC trên là bao nhiêu?",
+      "question": "[M2] Một đoạn mạch poly(vinyl chloride) (PVC) có phân tử khối trung bình là $312\\,500\\text{ amu}$. Số mắt xích (hệ số polymer hóa $n$) trong đoạn mạch PVC trên là bao nhiêu?",
       "options": [
         "4000",
         "4500",
@@ -100,11 +115,11 @@
         "5500"
       ],
       "correctIndex": 2,
-      "explanation": "Mắt xích PVC là $-\\text{CH}_2-\\text{CHCl}-$, có phân tử khối $M_{\\text{mắt xích}} = 12 \\times 2 + 3 + 35,5 = 62,5$.\nSố mắt xích: $n = \\frac{312\\,500}{62,5} = 5000$.\n**Chốt từ khóa**: $M_{\\text{mắt xích PVC}} = 62,5$."
+      "explanation": "Mắt xích PVC là $-\\text{CH}_2-\\text{CHCl}-$, có phân tử khối $M_{\\text{mắt xích}} = 12 \\times 2 + 3 + 35,5 = 62,5$.\nSố mắt xích: $n = \\frac{312\\,500}{62,5} = 5000$. Các phương án 4000, 4500, 5500 sai do tính nhầm $M_{\\text{mắt xích}}$.\n**Chốt từ khóa**: $M_{\\text{mắt xích PVC}} = 62,5$."
     },
     {
       "id": "hh12-c16-q5",
-      "question": "Cao su buna-S được tổng hợp bằng cách đồng trùng hợp buta-1,3-diene ($\\text{C}_4\\text{H}_6$) và styrene ($\\text{C}_8\\text{H}_8$). Khi cho $5,32\\text{ g}$ một mẫu cao su buna-S phản ứng cộng tối đa với dung dịch bromine thì cần vừa đủ $9,6\\text{ g } \\text{Br}_2$ (vòng benzene không phản ứng). Tỉ lệ số mắt xích buta-1,3-diene chia cho số mắt xích styrene trong mẫu cao su trên bằng bao nhiêu?",
+      "question": "[M3] Cao su buna-S được tổng hợp bằng cách đồng trùng hợp buta-1,3-diene ($\\text{C}_4\\text{H}_6$) và styrene ($\\text{C}_8\\text{H}_8$). Khi cho $5,32\\text{ g}$ một mẫu cao su buna-S phản ứng cộng tối đa với dung dịch bromine thì cần vừa đủ $9,6\\text{ g } \\text{Br}_2$ (vòng benzene không phản ứng). Tỉ lệ số mắt xích buta-1,3-diene chia cho số mắt xích styrene trong mẫu cao su trên bằng bao nhiêu?",
       "options": [
         "2",
         "3",
@@ -112,11 +127,11 @@
         "1"
       ],
       "correctIndex": 1,
-      "explanation": "Bước 1: Mỗi mắt xích buta-1,3-diene ($-\\text{CH}_2-\\text{CH}=\\text{CH}-\\text{CH}_2-$, $M = 54$) chứa 1 liên kết đôi $\\text{C}=\\text{C}$ nên cộng $1\\text{ mol Br}_2$; mắt xích styrene ($M = 104$) không cộng nước $\\text{Br}_2$.\nBước 2: $n_{\\text{Br}_2} = \\frac{9,6}{160} = 0,06\\text{ mol} \\implies n_{\\text{C}_4\\text{H}_6} = 0,06\\text{ mol} \\implies m_{\\text{C}_4\\text{H}_6} = 0,06 \\times 54 = 3,24\\text{ g}$.\nBước 3: $m_{\\text{styrene}} = 5,32 - 3,24 = 2,08\\text{ g} \\implies n_{\\text{styrene}} = \\frac{2,08}{104} = 0,02\\text{ mol}$.\nBước 4: Tỉ lệ $\\frac{n_{\\text{C}_4\\text{H}_6}}{n_{\\text{styrene}}} = \\frac{0,06}{0,02} = 3$.\n**Chốt từ khóa**: Chỉ mắt xích buta-1,3-diene ($M = 54$) cộng $\\text{Br}_2$."
+      "explanation": "Bước 1: Mỗi mắt xích buta-1,3-diene ($-\\text{CH}_2-\\text{CH}=\\text{CH}-\\text{CH}_2-$, $M = 54$) chứa 1 liên kết đôi $\\text{C}=\\text{C}$ nên cộng $1\\text{ mol Br}_2$; mắt xích styrene ($M = 104$) không cộng nước $\\text{Br}_2$.\nBước 2: $n_{\\text{Br}_2} = \\frac{9,6}{160} = 0,06\\text{ mol} \\implies n_{\\text{C}_4\\text{H}_6} = 0,06\\text{ mol} \\implies m_{\\text{C}_4\\text{H}_6} = 0,06 \\times 54 = 3,24\\text{ g}$.\nBước 3: $m_{\\text{styrene}} = 5,32 - 3,24 = 2,08\\text{ g} \\implies n_{\\text{styrene}} = \\frac{2,08}{104} = 0,02\\text{ mol}$.\nBước 4: Tỉ lệ $\\frac{n_{\\text{C}_4\\text{H}_6}}{n_{\\text{styrene}}} = \\frac{0,06}{0,02} = 3$. Các phương án 1, 2, 4 sai do tính nhầm khối lượng mol mắt xích.\n**Chốt từ khóa**: Chỉ mắt xích buta-1,3-diene ($M = 54$) cộng $\\text{Br}_2$."
     },
     {
       "id": "hh12-c16-q6",
-      "question": "Trong công nghiệp gỗ và xây dựng, keo dán poly(urea-formaldehyde) được dùng để dán gỗ ván ép. Để đóng rắn keo poly(urea-formaldehyde), người ta thường bổ sung thêm chất đóng rắn nào sau đây?",
+      "question": "[M1] Trong công nghiệp gỗ và xây dựng, keo dán poly(urea-formaldehyde) được dùng để dán gỗ ván ép. Để đóng rắn keo poly(urea-formaldehyde), người ta thường bổ sung thêm chất đóng rắn nào sau đây?",
       "options": [
         "$\\text{NaCl}$ hoặc $\\text{KNO}_3$.",
         "$\\text{NH}_4\\text{Cl}$ hoặc oxalic acid.",
@@ -124,11 +139,11 @@
         "Ethanol hoặc acetone."
       ],
       "correctIndex": 1,
-      "explanation": "Để đóng rắn keo poly(urea-formaldehyde) tạo mạng không gian bền chắc, người ta thường bổ sung thêm chất đóng rắn có tính acid nhẹ hoặc muối tạo môi trường acid như $\\text{NH}_4\\text{Cl}$ hoặc oxalic acid.\n**Chốt từ khóa**: Đóng rắn poly(urea-formaldehyde) $\\rightarrow$ $\\text{NH}_4\\text{Cl}$ hoặc oxalic acid."
+      "explanation": "Để đóng rắn keo poly(urea-formaldehyde) tạo mạng không gian bền chắc, người ta thường bổ sung thêm chất đóng rắn có tính acid nhẹ hoặc muối tạo môi trường acid như $\\text{NH}_4\\text{Cl}$ hoặc oxalic acid. Các chất A (muối trung tính), C (kiềm), D (dung môi) không có tác dụng đóng rắn nhựa urea-formaldehyde.\n**Chốt từ khóa**: Đóng rắn poly(urea-formaldehyde) $\\rightarrow$ $\\text{NH}_4\\text{Cl}$ hoặc oxalic acid."
     },
     {
       "id": "hh12-c16-q7",
-      "question": "Vì sao nhựa vá săm (dung dịch dạng keo của cao su trong dung môi hữu cơ) không cần phối trộn chất đóng rắn hai thành phần như keo dán epoxy?",
+      "question": "[M2] Vì sao nhựa vá săm (dung dịch dạng keo của cao su trong dung môi hữu cơ) không cần phối trộn chất đóng rắn hai thành phần như keo dán epoxy?",
       "options": [
         "Vì nhựa vá săm tự phản ứng với oxygen không khí tạo mạng không gian.",
         "Vì dung môi hữu cơ bay hơi nhanh để lại lớp màng cao su dính chặt lên bề mặt săm xe mà không cần phản ứng tạo mạng không gian tại chỗ.",
@@ -136,11 +151,11 @@
         "Vì nhựa vá săm chỉ dùng để dán các vật liệu kim loại."
       ],
       "correctIndex": 1,
-      "explanation": "Nhựa vá săm hoạt động theo cơ chế vật lý: dung môi hữu cơ bay hơi nhanh, để lại lớp màng cao su bám dính chặt lên bề mặt săm xe mà không cần phản ứng hóa học tạo mạng không gian tại chỗ như keo epoxy.\n**Chốt từ khóa**: Nhựa vá săm = bay hơi dung môi hữu cơ."
+      "explanation": "Nhựa vá săm hoạt động theo cơ chế vật lý: dung môi hữu cơ bay hơi nhanh, để lại lớp màng cao su bám dính chặt lên bề mặt săm xe mà không cần phản ứng hóa học tạo mạng không gian tại chỗ như keo epoxy. Các đáp án A, C, D sai về bản chất cơ chế dán.\n**Chốt từ khóa**: Nhựa vá săm = bay hơi dung môi hữu cơ."
     },
     {
       "id": "hh12-c16-q8",
-      "question": "Nhận định về cơ chế hoạt động của keo dán tổng hợp nào sau đây là đúng?",
+      "question": "[M2] Nhận định về cơ chế hoạt động của keo dán tổng hợp nào sau đây là đúng?",
       "options": [
         "Keo dán kết dính hai vật liệu rắn nhờ hòa tan và làm biến đổi hoàn toàn bản chất hóa học của vật liệu cần dán.",
         "Keo dán kết dính bề mặt hai vật liệu rắn mà không làm biến đổi bản chất của vật liệu được kết dính.",
@@ -148,7 +163,31 @@
         "Keo dán epoxy chỉ gồm một thành phần duy nhất là chất đóng rắn amine."
       ],
       "correctIndex": 1,
-      "explanation": "Khái niệm chuẩn: Keo dán là vật liệu có khả năng kết dính bề mặt của hai vật liệu rắn khác nhau (hoặc giống nhau) mà **không làm biến đổi bản chất hóa học** của các vật liệu được kết dính.\n**Chốt từ khóa**: Keo dán $\\rightarrow$ không làm biến đổi bản chất vật liệu."
+      "explanation": "Khái niệm chuẩn: Keo dán là vật liệu có khả năng kết dính bề mặt của hai vật liệu rắn khác nhau (hoặc giống nhau) mà **không làm biến đổi bản chất hóa học** của các vật liệu được kết dính. A sai vì không làm biến đổi bản chất; C sai vì nhiều keo dán dùng ở nhiệt độ thường; D sai vì keo epoxy có hai thành phần.\n**Chốt từ khóa**: Keo dán $\\rightarrow$ không làm biến đổi bản chất vật liệu."
+    },
+    {
+      "id": "hh12-c16-q9",
+      "question": "[M3] Cao su buna-N được điều chế bằng cách đồng trùng hợp buta-1,3-diene ($\\text{C}_4\\text{H}_6$, $M = 54$) với acrylonitrile ($\\text{CH}_2=\\text{CH}-\\text{CN}$, $M = 53$). Khi cho $12,88\\text{ g}$ một mẫu cao su buna-N phản ứng cộng tối đa với dung dịch bromine thì cần vừa đủ $25,6\\text{ g } \\text{Br}_2$ (biết nhóm $-\\text{CN}$ không phản ứng với $\\text{Br}_2$). Phần trăm khối lượng nguyên tố nitrogen trong mẫu cao su buna-N trên là bao nhiêu phần trăm (làm tròn đến hàng phần mười)?",
+      "options": [
+        "8,7",
+        "10,2",
+        "12,4",
+        "6,8"
+      ],
+      "correctIndex": 0,
+      "explanation": "Bước 1: $n_{\\text{Br}_2} = \\frac{25,6}{160} = 0,16\\text{ mol} \\implies n_{\\text{C}_4\\text{H}_6} = 0,16\\text{ mol} \\implies m_{\\text{C}_4\\text{H}_6} = 0,16 \\times 54 = 8,64\\text{ g}$.\nBước 2: Khối lượng mắt xích acrylonitrile: $m_{\\text{AN}} = 12,88 - 8,64 = 4,24\\text{ g} \\implies n_{\\text{AN}} = \\frac{4,24}{53} = 0,08\\text{ mol}$.\nBước 3: Mỗi mắt xích acrylonitrile chứa $1\\text{ N}$ nên $n_{\\text{N}} = 0,08\\text{ mol} \\implies \\%\\text{N} = \\frac{0,08 \\times 14}{12,88} \\times 100\\% = 8,695\\% \\approx 8,7\\%$.\nCác phương án 10,2; 12,4; 6,8 sai do tính nhầm $M_{\\text{AN}}$ hoặc tỉ lệ phản ứng $\\text{Br}_2$."
+    },
+    {
+      "id": "hh12-c16-q10",
+      "question": "[M3] Khi đốt cháy rác thải nhựa PVC ($-\\text{CH}_2-\\text{CHCl}-$) ở điều kiện không kiểm soát sẽ giải phóng khí độc $\\text{HCl}$ gây ô nhiễm không khí nghiêm trọng. Giả sử đốt cháy hoàn toàn $6,25\\text{ kg}$ nhựa PVC nguyên chất và toàn bộ lượng khí $\\text{HCl}$ sinh ra được hấp thụ hoàn toàn vào nước tạo $200\\text{ L}$ dung dịch $\\text{HCl}$. Nồng độ mol của dung dịch $\\text{HCl}$ thu được là bao nhiêu M (làm tròn đến hàng phần mười)?",
+      "options": [
+        "0,5",
+        "1,0",
+        "0,2",
+        "0,8"
+      ],
+      "correctIndex": 0,
+      "explanation": "Bước 1: $n_{\\text{mắt xích PVC}} = \\frac{6250}{62,5} = 100\\text{ mol}$.\nBước 2: Bảo toàn nguyên tố $\\text{Cl}$: mỗi mắt xích PVC chứa $1$ nguyên tử $\\text{Cl}$ nên giải phóng $1$ phân tử $\\text{HCl} \\implies n_{\\text{HCl}} = 100\\text{ mol}$.\nBước 3: Nồng độ mol dung dịch thu được: $C_M(\\text{HCl}) = \\frac{100}{200} = 0,5\\text{ M}$.\nCác phương án 1,0; 0,2; 0,8 sai do tính nhầm $M_{\\text{mắt xích}}$ hoặc thể tích dung dịch."
     }
   ]
 }

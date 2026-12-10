@@ -34,6 +34,21 @@
       "label": "Công thức Góc & Khoảng cách 2 đường chéo nhau",
       "latex": "\\cos(d_1, d_2) = \\frac{|\\vec{u}_1\\cdot\\vec{u}_2|}{|\\vec{u}_1|\\cdot|\\vec{u}_2|}; \\quad \\sin(d, (P)) = \\frac{|\\vec{u}_d\\cdot\\vec{n}_P|}{|\\vec{u}_d|\\cdot|\\vec{n}_P|}; \\quad d(d_1, d_2) = \\frac{|[\\vec{u}_1, \\vec{u}_2]\\cdot\\overrightarrow{M_1M_2}|}{|[\\vec{u}_1, \\vec{u}_2]|}",
       "note": "Góc giữa 2 mặt phẳng dùng $\\cos((P),(Q)) = \\frac{|\\vec{n}_P\\cdot\\vec{n}_Q|}{|\\vec{n}_P|\\cdot|\\vec{n}_Q|}$. **Lỗi sai kinh điển:** Nhầm $\\sin$ thành $\\cos$ khi tính góc giữa đường thẳng và mặt phẳng."
+    },
+    {
+      "label": "Phân dạng & Ví dụ mẫu — Dạng 1: Viết phương trình mặt phẳng (P)",
+      "latex": "\\vec{n}_P = [\\vec{u}_1, \\vec{u}_2]; \\qquad A(x-x_0) + B(y-y_0) + C(z-z_0) = 0",
+      "note": "**Phương pháp 3 bước:**\n- **Bước 1:** Tìm một điểm $M_0(x_0; y_0; z_0)$ thuộc $(P)$ và cặp vectơ chỉ phương $\\vec{u}_1, \\vec{u}_2$ (nếu chưa có sẵn $\\vec{n}_P$).\n- **Bước 2:** Tính tích có hướng $\\vec{n}_P = [\\vec{u}_1, \\vec{u}_2] = (A; B; C)$ (rút gọn tỉ lệ nếu cần).\n- **Bước 3:** Thay vào phương trình $A(x-x_0)+B(y-y_0)+C(z-z_0)=0$ và kiểm tra lại không trùng mặt phẳng song song.\n\n**Ví dụ mẫu:** Viết phương trình mặt phẳng $(P)$ đi qua $A(1; 0; 2)$, $B(2; 1; 0)$ và vuông góc với $(Q): x + y - z + 3 = 0$.\n\n**Lời giải chi tiết:** Có $\\overrightarrow{AB} = (1; 1; -2)$ và $\\vec{n}_Q = (1; 1; -1)$. Tính $\\vec{n}_P = [\\overrightarrow{AB}, \\vec{n}_Q] = (1; -1; 0)$. Mặt phẳng $(P)$ qua $A(1; 0; 2)$ có phương trình: $1(x - 1) - 1(y - 0) + 0(z - 2) = 0 \\Leftrightarrow x - y - 1 = 0$."
+    },
+    {
+      "label": "Phân dạng & Ví dụ mẫu — Dạng 2: Đường thẳng d, giao điểm và hình chiếu vuông góc",
+      "latex": "M \\in d \\Rightarrow M(x_0+at;\\; y_0+bt;\\; z_0+ct)",
+      "note": "**Phương pháp 3 bước:**\n- **Bước 1:** Chuyển phương trình đường thẳng $d$ về dạng tham số $M(x_0+at; y_0+bt; z_0+ct)$.\n- **Bước 2:** Nếu tìm giao điểm với $(P)$, thay tọa độ $M$ vào $(P)$ giải $t$; nếu tìm hình chiếu của $A$ lên $d$, giải $\\overrightarrow{AM}\\cdot\\vec{u}_d = 0$ tìm $t$.\n- **Bước 3:** Thay $t$ vừa tìm được trở lại tọa độ tham số để kết luận điểm $M$ (hoặc lấy $A' = 2M - A$ nếu tìm điểm đối xứng).\n\n**Ví dụ mẫu:** Tìm hình chiếu vuông góc $H$ của $A(2; 1; 0)$ lên đường thẳng $d: x = 1 + t, y = 2 - t, z = 1 + 2t$.\n\n**Lời giải chi tiết:** $H \\in d \\Rightarrow H(1+t; 2-t; 1+2t)$, $\\overrightarrow{AH} = (t-1; 1-t; 1+2t)$ và $\\vec{u}_d = (1; -1; 2)$. Điều kiện vuông góc: $(t-1) - (1-t) + 2(1+2t) = 0 \\Leftrightarrow 6t = 0 \\Leftrightarrow t = 0 \\Rightarrow H(1; 2; 1)$."
+    },
+    {
+      "label": "Phân dạng & Ví dụ mẫu — Dạng 3: Góc và khoảng cách trong Oxyz",
+      "latex": "d(M_0, d) = \\frac{|[\\overrightarrow{AM_0}, \\vec{u}_d]|}{|\\vec{u}_d|}; \\qquad d(d_1, d_2) = \\frac{|[\\vec{u}_1, \\vec{u}_2]\\cdot\\overrightarrow{M_1M_2}|}{|[\\vec{u}_1, \\vec{u}_2]|}",
+      "note": "**Phương pháp 3 bước:**\n- **Bước 1:** Trích xuất chính xác điểm đi qua ($A, M_1, M_2$) và vectơ chỉ phương/pháp tuyến ($\\vec{u}, \\vec{n}$) từ đề bài.\n- **Bước 2:** Tính tích có hướng và tích vô hướng (khuyên dùng chế độ Vector 3D trên Casio để tránh nhầm dấu).\n- **Bước 3:** Lắp vào đúng công thức (lấy trị tuyệt đối ở tử, độ dài vectơ ở mẫu; phân biệt $\\sin$ cho góc đường–mặt và $\\cos$ cho góc đường–đường / mặt–mặt).\n\n**Ví dụ mẫu:** Tính khoảng cách từ $M(1; 2; 3)$ đến đường thẳng $d: \\frac{x}{1} = \\frac{y - 1}{2} = \\frac{z - 1}{2}$.\n\n**Lời giải chi tiết:** $A(0; 1; 1) \\in d$, $\\vec{u}_d = (1; 2; 2)$ ($|\\vec{u}_d|=3$). $\\overrightarrow{AM} = (1; 1; 2) \\Rightarrow [\\overrightarrow{AM}, \\vec{u}_d] = (-2; 0; 1)$. Do đó $d(M, d) = \\frac{\\sqrt{(-2)^2 + 0^2 + 1^2}}{3} = \\frac{\\sqrt{5}}{3}$."
     }
   ],
   "hsaStream": {
@@ -55,7 +70,7 @@
   "practice": [
     {
       "id": "t12-cd21-1-q1",
-      "question": "Trong không gian $Oxyz$, khoảng cách từ điểm $M(1; -2; 3)$ đến mặt phẳng $(P): 2x - y + 2z + 5 = 0$ bằng bao nhiêu?",
+      "question": "[M1] Trong không gian $Oxyz$, khoảng cách từ điểm $M(1; -2; 3)$ đến mặt phẳng $(P): 2x - y + 2z + 5 = 0$ bằng bao nhiêu?",
       "options": [
         "5",
         "15",
@@ -67,7 +82,7 @@
     },
     {
       "id": "t12-cd21-1-q2",
-      "question": "Trong không gian $Oxyz$, cho mặt phẳng $(P): x - 2y + 2z - 3 = 0$ và đường thẳng $d: \\frac{x - 1}{2} = \\frac{y + 1}{1} = \\frac{z}{2}$. Xét 4 khẳng định sau:\n(a) Điểm $A(1; -1; 0)$ thuộc cả đường thẳng $d$ và mặt phẳng $(P)$.\n(b) Giá trị $\\sin$ của góc giữa đường thẳng $d$ và mặt phẳng $(P)$ bằng $\\frac{4}{9}$.\n(c) Mặt phẳng $(Q)$ đi qua $M(1; 0; 1)$ và nhận $\\vec{n} = (1; -2; 2)$ làm vectơ pháp tuyến song song với mặt phẳng $(P)$.\n(d) Đường thẳng $d$ cắt mặt phẳng $(P)$ tại đúng một điểm.\nTổ hợp Đúng/Sai theo thứ tự (a)-(b)-(c)-(d) nào sau đây là chính xác?",
+      "question": "[M2] Trong không gian $Oxyz$, cho mặt phẳng $(P): x - 2y + 2z - 3 = 0$ và đường thẳng $d: \\frac{x - 1}{2} = \\frac{y + 1}{1} = \\frac{z}{2}$. Xét 4 khẳng định sau:\n(a) Điểm $A(1; -1; 0)$ thuộc cả đường thẳng $d$ và mặt phẳng $(P)$.\n(b) Giá trị $\\sin$ của góc giữa đường thẳng $d$ và mặt phẳng $(P)$ bằng $\\frac{4}{9}$.\n(c) Mặt phẳng $(Q)$ đi qua $M(1; 0; 1)$ và nhận $\\vec{n} = (1; -2; 2)$ làm vectơ pháp tuyến song song với mặt phẳng $(P)$.\n(d) Đường thẳng $d$ cắt mặt phẳng $(P)$ tại đúng một điểm.\nTổ hợp Đúng/Sai theo thứ tự (a)-(b)-(c)-(d) nào sau đây là chính xác?",
       "options": [
         "Đúng – Đúng – Sai – Đúng",
         "Đúng – Sai – Sai – Đúng",
@@ -79,7 +94,7 @@
     },
     {
       "id": "t12-cd21-1-q3",
-      "question": "Trong không gian $Oxyz$, cho hai điểm $M(2; 0; 1)$, $N(0; 1; -2)$ và đường thẳng $d: \\begin{cases} x = 3 + 2t \\\\ y = 1 + t \\\\ z = 2 - 2t \\end{cases}$. Gọi $H, K$ lần lượt là hình chiếu vuông góc của $M, N$ lên đường thẳng $d$. Độ dài đoạn thẳng $HK$ bằng bao nhiêu?",
+      "question": "[M3] Trong không gian $Oxyz$, cho hai điểm $M(2; 0; 1)$, $N(0; 1; -2)$ và đường thẳng $d: \\begin{cases} x = 3 + 2t \\\\ y = 1 + t \\\\ z = 2 - 2t \\end{cases}$. Gọi $H, K$ lần lượt là hình chiếu vuông góc của $M, N$ lên đường thẳng $d$. Độ dài đoạn thẳng $HK$ bằng bao nhiêu?",
       "options": [
         "1",
         "3",
@@ -88,6 +103,90 @@
       ],
       "correctIndex": 0,
       "explanation": "Ta có $\\overrightarrow{MN} = (-2; 1; -3)$ và $\\vec{u}_d = (2; 1; -2)$ ($|\\vec{u}_d| = 3$). Vì $HK$ là độ dài hình chiếu của $\\overrightarrow{MN}$ lên phương $\\vec{u}_d$ nên $HK = \\frac{|\\overrightarrow{MN} \\cdot \\vec{u}_d|}{|\\vec{u}_d|} = \\frac{|(-2)(2) + 1(1) + (-3)(-2)|}{3} = \\frac{3}{3} = 1$. Bẫy hay gặp là đi tìm tọa độ từng hình chiếu $H, K$ mất nhiều thời gian dễ nhầm dấu, hoặc quên chia cho $|\\vec{u}_d| = 3$ (chọn nhầm 3)."
+    },
+    {
+      "id": "t12-cd21-1-q4",
+      "question": "[M1] Trong không gian $Oxyz$, mặt phẳng $(P)$ đi qua ba điểm $A(2; 0; 0)$, $B(0; -3; 0)$, $C(0; 0; 4)$ có phương trình là:",
+      "options": [
+        "$6x - 4y + 3z - 12 = 0$",
+        "$6x + 4y + 3z - 12 = 0$",
+        "$2x - 3y + 4z - 1 = 0$",
+        "$6x - 4y + 3z + 12 = 0$"
+      ],
+      "correctIndex": 0,
+      "explanation": "Áp dụng phương trình mặt phẳng theo đoạn chắn: $\\frac{x}{2} + \\frac{y}{-3} + \\frac{z}{4} = 1$. Quy đồng mẫu số chung $12$ được $6x - 4y + 3z = 12 \\Leftrightarrow 6x - 4y + 3z - 12 = 0$. Phương án B sai dấu $-3$; C viết nhầm hệ số; D sai dấu hằng số tự do."
+    },
+    {
+      "id": "t12-cd21-1-q5",
+      "question": "[M1] (Điền đáp án số) Trong không gian $Oxyz$, đường thẳng $d: \\frac{x - 1}{2} = \\frac{y + 2}{-1} = \\frac{z - 3}{2}$ có một vectơ chỉ phương là $\\vec{u} = (2; b; c)$. Giá trị của $b + c$ bằng bao nhiêu?",
+      "options": [
+        "1",
+        "-1",
+        "3",
+        "-3"
+      ],
+      "correctIndex": 0,
+      "explanation": "Từ phương trình chính tắc của $d$, đọc trực tiếp mẫu số ta được vectơ chỉ phương $\\vec{u} = (2; -1; 2)$, suy ra $b = -1$ và $c = 2$. Vậy $b + c = -1 + 2 = 1$. Các phương án nhiễu do đọc nhầm dấu ở tử số."
+    },
+    {
+      "id": "t12-cd21-1-q6",
+      "question": "[M2] Trong không gian $Oxyz$, giao điểm của đường thẳng $d: \\begin{cases} x = 1 + t \\\\ y = 2 - t \\\\ z = 3 + 2t \\end{cases}$ và mặt phẳng $(P): x + 2y - z + 4 = 0$ có tọa độ là:",
+      "options": [
+        "$(3; 0; 7)$",
+        "$(-1; 4; -1)$",
+        "$(2; 1; 5)$",
+        "$(1; 2; 3)$"
+      ],
+      "correctIndex": 0,
+      "explanation": "Thay phương trình tham số của $d$ vào $(P)$: $(1 + t) + 2(2 - t) - (3 + 2t) + 4 = 0 \\Leftrightarrow 6 - 3t = 0 \\Leftrightarrow t = 2$. Thay $t = 2$ vào $d$ được giao điểm $(3; 0; 7)$. Các phương án còn lại tương ứng với các giá trị $t$ sai dấu."
+    },
+    {
+      "id": "t12-cd21-1-q7",
+      "question": "[M2] Trong không gian $Oxyz$, cho điểm $M(1; 2; -1)$ và mặt phẳng $(P): x - 2y + 2z + 14 = 0$. Xét 4 khẳng định sau:\n(a) Khoảng cách từ điểm $M$ đến mặt phẳng $(P)$ bằng $3$.\n(b) Hình chiếu vuông góc của điểm $M$ lên mặt phẳng $(P)$ là điểm $H(0; 4; -3)$.\n(c) Mặt phẳng $(Q)$ đi qua $M$ và song song với $(P)$ có phương trình là $x - 2y + 2z + 5 = 0$.\n(d) Điểm $M$ nằm trên mặt phẳng $(P)$.\nTổ hợp Đúng/Sai theo thứ tự (a)-(b)-(c)-(d) đúng là:",
+      "options": [
+        "Đúng – Đúng – Đúng – Sai",
+        "Đúng – Sai – Đúng – Sai",
+        "Đúng – Đúng – Sai – Sai",
+        "Sai – Đúng – Đúng – Sai"
+      ],
+      "correctIndex": 0,
+      "explanation": "(a) Đúng vì $d(M, (P)) = \\frac{|1 - 2(2) + 2(-1) + 14|}{\\sqrt{1 + 4 + 4}} = \\frac{9}{3} = 3$. (b) Đúng vì đường thẳng qua $M$ vuông góc $(P)$ là $(1+t; 2-2t; -1+2t)$, giao $(P)$ khi $9t + 9 = 0 \\Leftrightarrow t = -1 \\Rightarrow H(0; 4; -3)$. (c) Đúng vì $(Q)$ có dạng $x - 2y + 2z + D = 0$, thay $M(1; 2; -1)$ được $1 - 4 - 2 + D = 0 \\Rightarrow D = 5$. (d) Sai vì $d(M, (P)) = 3 \\ne 0$."
+    },
+    {
+      "id": "t12-cd21-1-q8",
+      "question": "[M2] (Điền đáp án số) Trong không gian $Oxyz$, khoảng cách từ điểm $M(2; 1; -1)$ đến đường thẳng $d: \\frac{x - 1}{2} = \\frac{y}{1} = \\frac{z + 1}{2}$ bằng bao nhiêu?",
+      "options": [
+        "1",
+        "3",
+        "2",
+        "0"
+      ],
+      "correctIndex": 0,
+      "explanation": "Đường thẳng $d$ đi qua $A(1; 0; -1)$ và có vectơ chỉ phương $\\vec{u}_d = (2; 1; 2)$ ($|\\vec{u}_d| = 3$). Ta có $\\overrightarrow{AM} = (1; 1; 0)$ và $[\\overrightarrow{AM}, \\vec{u}_d] = (2; -2; -1)$ có độ dài $\\sqrt{4 + 4 + 1} = 3$. Suy ra $d(M, d) = \\frac{3}{3} = 1$. Phương án $3$ quên chia cho $|\\vec{u}_d|$."
+    },
+    {
+      "id": "t12-cd21-1-q9",
+      "question": "[M3] Trong không gian $Oxyz$, khoảng cách giữa hai đường thẳng chéo nhau $d_1: \\frac{x - 1}{2} = \\frac{y}{1} = \\frac{z + 1}{-2}$ và $d_2: \\frac{x + 1}{1} = \\frac{y - 2}{2} = \\frac{z}{2}$ bằng:",
+      "options": [
+        "$\\frac{7}{3}$",
+        "$\\frac{5}{3}$",
+        "$7$",
+        "$3$"
+      ],
+      "correctIndex": 0,
+      "explanation": "Chọn $M_1(1; 0; -1) \\in d_1$, $\\vec{u}_1 = (2; 1; -2)$ và $M_2(-1; 2; 0) \\in d_2$, $\\vec{u}_2 = (1; 2; 2)$. Ta có $\\overrightarrow{M_1 M_2} = (-2; 2; 1)$ và $[\\vec{u}_1, \\vec{u}_2] = (6; -6; 3)$ có độ dài $9$. Tích hỗn tạp $|[\\vec{u}_1, \\vec{u}_2]\\cdot\\overrightarrow{M_1 M_2}| = |-12 - 12 + 3| = 21$. Vậy $d(d_1, d_2) = \\frac{21}{9} = \\frac{7}{3}$. Phương án $7$ chia sai độ dài tích có hướng."
+    },
+    {
+      "id": "t12-cd21-1-q10",
+      "question": "[M3] (Điền đáp án số) Trong không gian $Oxyz$ (đơn vị mét), một mái nhà phẳng đi qua ba điểm $A(6; 0; 3)$, $B(0; 6; 3)$ và $C(0; 0; 6)$. Người ta dựng một cột chống thẳng đứng từ điểm $M(1; 1; 0)$ trên mặt sàn $(Oxy)$ lên chạm vào mái nhà tại điểm $N(1; 1; z_N)$. Chiều cao $z_N$ của cột chống bằng bao nhiêu mét?",
+      "options": [
+        "5",
+        "4",
+        "6",
+        "4,5"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ta có $\\overrightarrow{AB} = (-6; 6; 0)$ và $\\overrightarrow{AC} = (-6; 0; 3)$, suy ra $[\\overrightarrow{AB}, \\overrightarrow{AC}] = (18; 18; 36) = 18(1; 1; 2)$. Mặt phẳng mái nhà qua $C(0; 0; 6)$ có vectơ pháp tuyến $\\vec{n} = (1; 1; 2)$ nên có phương trình $x + y + 2(z - 6) = 0 \\Leftrightarrow x + y + 2z - 12 = 0$. Thay $x = 1, y = 1$ vào được $1 + 1 + 2z_N - 12 = 0 \\Leftrightarrow z_N = 5\\text{ m}$."
     }
   ]
 }

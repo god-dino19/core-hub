@@ -1,0 +1,153 @@
+{
+  "id": "ngu-van-hsa-07",
+  "subject": "ngu_van",
+  "grade": "12",
+  "scope": "HSA_ONLY",
+  "examScope": "HSA_ONLY",
+  "title": "Chuyên đề HSA 07: Đọc hiểu Văn nghị luận xã hội & văn học ngoài SGK",
+  "estimatedMinutes": 15,
+  "tags": ["Ngữ văn 12", "HSA", "Đọc hiểu nghị luận", "Thao tác lập luận", "Luận điểm"],
+  "essence3Min": "Văn bản nghị luận (nghị luận xã hội về tư tưởng đạo lý, hiện tượng đời sống hoặc nghị luận văn học) chiếm tỷ lệ rất cao trong chùm 5 câu đọc hiểu HSA. Khác với văn bản văn học giàu tính hình tượng, văn bản nghị luận vận hành bằng **hệ thống luận điểm, lý lẽ và dẫn chứng** chặt chẽ.\n\nĐể giải nhanh các câu hỏi đọc hiểu văn nghị luận, thí sinh cần nắm vững **4 yếu tố cấu trúc**:\n\n1. **Xác định Luận đề & Luận điểm chính:** *Luận đề* là vấn đề bao trùm toàn bài (thường nằm ở nhan đề hoặc câu mở đoạn đầu). *Luận điểm* là các ý kiến đánh giá cụ thể (thường nằm ở câu chủ đề đầu đoạn hoặc câu chốt cuối đoạn theo kết cấu Diễn dịch, Quy nạp, Tổng – Phân – Hợp).\n2. **Nhận diện chính xác 6 Thao tác lập luận:**\n   - **Giải thích:** Làm rõ khái niệm (*\"...là gì?\"*, *\"Hiểu một cách đúng đắn...\"*).\n   - **Phân tích:** Chia nhỏ vấn đề thành nhiều mặt, nhiều khía cạnh để xem xét.\n   - **Chứng minh:** Đưa số liệu, sự kiện, nhân vật thực tế làm bằng chứng xác thực.\n   - **So sánh:** Đặt hai đối tượng/quan điểm cạnh nhau để thấy điểm giống và khác.\n   - **Bác bỏ:** Dùng lý lẽ chỉ ra chỗ sai, phiến diện của một ý kiến đối lập (*\"Không ít người lầm tưởng... nhưng thực tế...\"*).\n   - **Bình luận:** Đánh giá đúng/sai, hay/dở và đề xuất thái độ, giải pháp hành động.\n3. **Phân biệt Lý lẽ vs. Dẫn chứng:** *Lý lẽ* là lập luận suy diễn logic trả lời câu hỏi *\"Vì sao?\"*; *Dẫn chứng* là sự việc cụ thể, có thật ngoài đời hoặc trong tác phẩm.\n4. **Xác định Thái độ & Mục đích của người viết:** Chú ý các từ ngữ biểu thị sắc thái khẳng định, cảnh báo, phê phán hay kêu gọi hành động.\n\n### Bảng nhận diện nhanh Thao tác lập luận & Kết cấu đoạn văn HSA\n| Yếu tố cần tìm | Tín hiệu ngôn ngữ đặc trưng | Vị trí thường gặp trong đoạn | Lưu ý tránh nhầm lẫn |\n| --- | --- | --- | --- |\n| **Thao tác Giải thích** | *Là, có nghĩa là, tức là, được hiểu là...* | Đầu văn bản hoặc đầu đoạn 1 | Khác với Chứng minh (Giải thích dùng định nghĩa, không dùng sự kiện) |\n| **Thao tác Bác bỏ** | *Nhiều người cho rằng... nhưng thực chất; Không phải... mà là...* | Giữa văn bản khi lật ngược vấn đề | Luôn có hai vế: nêu ý kiến sai rồi dùng lý lẽ phủ định |\n| **Thao tác Chứng minh** | *Theo số liệu..., ví dụ như..., điển hình là trường hợp...* | Sau câu nêu luận điểm/lý lẽ | Nếu chỉ nêu nhận xét trừu tượng thì là Lý lẽ, không phải Chứng minh |\n| **Đoạn Tổng – Phân – Hợp** | Câu đầu nêu ý khái quát, giữa phân tích, câu cuối chốt nâng cao | Đoạn văn nghị luận hoàn chỉnh | Câu cuối không lặp lại nguyên văn câu đầu mà mở rộng, nâng tầm |",
+  "coreFormulas": [
+    {
+      "label": "Công thức nhận diện cấu trúc Lập luận chuẩn",
+      "latex": "\\text{Luận điểm} = \\text{Quan điểm đánh giá} + \\text{Lý lẽ (Vì sao?)} + \\text{Bằng chứng (Ví dụ thực tế)}",
+      "note": "Thiếu bằng chứng thì lập luận thiếu thuyết phục; thiếu lý lẽ thì dẫn chứng bị rời rạc."
+    },
+    {
+      "label": "Phân biệt Thao tác Bác bỏ vs. Bình luận",
+      "latex": "\\text{Bác bỏ} = \\text{Chỉ ra cái sai của ý kiến đối lập}; \\quad \\text{Bình luận} = \\text{Đánh giá giá trị \\& đề xuất hướng đi}",
+      "note": "Đề HSA rất hay hỏi thao tác bác bỏ ở các đoạn có cấu trúc *\"Có ý kiến cho rằng... Tuy nhiên...\"*."
+    },
+    {
+      "label": "Xác định câu chủ đề theo 3 kiểu đoạn phổ biến",
+      "latex": "\\text{Diễn dịch (Câu đầu)} \\;|\\; \\text{Quy nạp (Câu cuối)} \\;|\\; \\text{Song hành (Không có câu chốt riêng)}",
+      "note": "Đọc câu đầu và câu cuối của mỗi đoạn để tóm tắt mạch lập luận trong 10 giây."
+    }
+  ],
+  "hsaStream": {
+    "focus": "Xác định luận đề, luận điểm chính, thao tác lập luận, mối quan hệ giữa lý lẽ – dẫn chứng và quan điểm của tác giả trong văn bản nghị luận.",
+    "tips": [
+      "Khi câu hỏi hỏi *\"Thao tác lập luận chính\"*, hãy xác định mục đích chủ đạo của cả đoạn (ví dụ: đoạn dùng 1 câu định nghĩa ngắn rồi 4 câu đưa ví dụ thực tế thì thao tác chính là **Chứng minh**).",
+      "Với câu hỏi *\"Nhận định nào sau đây KHÔNG suy ra được từ văn bản?\"*, kiểm tra kỹ các từ tuyệt đối hóa (*luôn luôn, mọi, duy nhất, hoàn toàn*) trong các phương án."
+    ],
+    "miniExample": "Trong đoạn văn: *\"Nhiều người nghĩ rằng đọc sách giấy là lỗi thời. Thực tế, các nghiên cứu thần kinh học cho thấy việc đọc trên giấy giúp não bộ ghi nhớ sâu và tập trung hơn hẳn màn hình điện tử\"*, tác giả đã sử dụng thao tác **Bác bỏ** kết hợp **Chứng minh**."
+  },
+  "practice": [
+    {
+      "id": "ngu-van-hsa-07-q1",
+      "question": "[M1] Đọc đoạn văn: *\"Thất bại không phải là dấu chấm hết, mà là điểm tựa để con người nhìn lại năng lực của bản thân. Khi biết phân tích nguyên nhân sai lầm, mỗi lần vấp ngã sẽ trở thành một bài học quý giá giúp ta trưởng thành vững vàng hơn.\"* Câu chủ đề của đoạn văn nằm ở vị trí nào và đoạn viết theo kiểu gì?",
+      "options": [
+        "Câu cuối đoạn — kiểu Quy nạp.",
+        "Câu đầu đoạn — kiểu Diễn dịch.",
+        "Không có câu chủ đề — kiểu Song hành.",
+        "Câu giữa đoạn — kiểu Móc xích."
+      ],
+      "correctIndex": 1,
+      "explanation": "Đáp án B: Câu đầu tiên nêu luận điểm khái quát (*Thất bại không phải là dấu chấm hết, mà là điểm tựa...*), câu sau triển khai làm rõ lý do, đặc trưng của đoạn Diễn dịch."
+    },
+    {
+      "id": "ngu-van-hsa-07-q2",
+      "question": "[M1] Thao tác lập luận chính được sử dụng trong câu văn sau là gì? *\"Tự trọng là biết coi trọng và giữ gìn phẩm giá, danh dự của chính mình, không làm những điều hổ thẹn với lương tâm ngay cả khi không có ai giám sát.\"*",
+      "options": ["Chứng minh", "Giải thích", "Bác bỏ", "So sánh"],
+      "correctIndex": 1,
+      "explanation": "Đáp án B (Giải thích): Câu văn sử dụng từ nối *\"là\"* để làm rõ nội hàm khái niệm *\"tự trọng\"*."
+    },
+    {
+      "id": "ngu-van-hsa-07-q3",
+      "question": "[M1] Trong văn bản nghị luận, yếu tố nào sau đây được xem là **bằng chứng (dẫn chứng)**?",
+      "options": [
+        "Những suy luận logic của tác giả về tầm quan trọng của kỷ luật.",
+        "Số liệu thống kê của UNESCO về tỷ lệ biết chữ và trường hợp thực tế của các quốc gia Bắc Âu.",
+        "Câu hỏi tu từ đặt ra ở cuối bài viết.",
+        "Định nghĩa về khái niệm học tập suốt đời."
+      ],
+      "correctIndex": 1,
+      "explanation": "Đáp án B: Số liệu thống kê xác thực và trường hợp cụ thể của các quốc gia Bắc Âu là dẫn chứng thực tế dùng để chứng minh cho luận điểm."
+    },
+    {
+      "id": "ngu-van-hsa-07-q4",
+      "question": "[M2] Đọc đoạn trích: *\"Có quan điểm cho rằng giới trẻ ngày nay quá thực dụng khi chọn ngành học theo mức thu nhập. Tuy nhiên, nếu nhìn nhận công bằng, việc cân nhắc khả năng tự lập tài chính là một biểu hiện của tư duy trách nhiệm, miễn là người trẻ không đánh mất đam mê và giá trị đạo đức.\"* Thao tác lập luận nổi bật của đoạn trích là:",
+      "options": [
+        "Giải thích khái niệm thực dụng.",
+        "Bác bỏ kết hợp bình luận (phản biện cách nhìn phiến diện và đưa ra đánh giá cân bằng).",
+        "Chứng minh bằng số liệu khảo sát sinh viên.",
+        "Phân tích cấu trúc chương trình đại học."
+      ],
+      "correctIndex": 1,
+      "explanation": "Đáp án B: Cấu trúc *\"Có quan điểm cho rằng... Tuy nhiên...\"* cho thấy tác giả bác bỏ cách đánh giá quy chụp, đồng thời bình luận mở rộng góc nhìn công bằng hơn."
+    },
+    {
+      "id": "ngu-van-hsa-07-q5",
+      "question": "[M2] Đọc đoạn nghị luận văn học: *\"Nếu tiểu thuyết là dòng sông rộng lớn chuyên chở nhiều số phận, thì truyện ngắn giống như một lát cắt ngang thân gỗ cổ thụ: nhỏ gọn nhưng hiện lên trọn vẹn những vòng năm tháng và chấn động của cả một đời người.\"* Tác giả sử dụng thao tác lập luận nào để làm nổi bật đặc trưng truyện ngắn?",
+      "options": [
+        "So sánh (đối chiếu truyện ngắn với tiểu thuyết qua hình ảnh ẩn dụ).",
+        "Bác bỏ giá trị của tiểu thuyết.",
+        "Thống kê số lượng chữ trong truyện ngắn.",
+        "Kể lại cốt truyện một tác phẩm cụ thể."
+      ],
+      "correctIndex": 0,
+      "explanation": "Đáp án A: Tác giả đặt *tiểu thuyết* và *truyện ngắn* cạnh nhau (*Nếu... thì...*) để làm bật lên đặc trưng cô đọng, hàm súc của truyện ngắn."
+    },
+    {
+      "id": "ngu-van-hsa-07-q6",
+      "question": "[M2] Đọc đoạn văn: *\"Sống chậm không có nghĩa là lười biếng hay trốn tránh công việc. Sống chậm là khả năng điều chỉnh nhịp độ để thực sự hiện diện trong từng khoảnh khắc, lắng nghe bản thân và trân trọng những kết nối xung quanh.\"* Mục đích chính của đoạn văn là gì?",
+      "options": [
+        "Kêu gọi mọi người nghỉ việc để đi du lịch.",
+        "Đính chính cách hiểu sai và làm rõ bản chất tích cực của lối sống chậm.",
+        "Phê phán những người làm việc chăm chỉ.",
+        "So sánh cuộc sống ở nông thôn và thành thị."
+      ],
+      "correctIndex": 1,
+      "explanation": "Đáp án B: Câu 1 loại trừ hiểu nhầm (*không có nghĩa là lười biếng*), câu 2 định nghĩa đúng bản chất của *sống chậm* (*hiện diện, lắng nghe, trân trọng*)."
+    },
+    {
+      "id": "ngu-van-hsa-07-q7",
+      "question": "[M2] Trong đoạn văn nghị luận: *\"Mỗi cuốn sách hay là một cuộc đối thoại thầm lặng giữa người viết và người đọc qua nhiều thế kỷ. Đọc sách không chỉ để tích lũy thông tin, mà còn để mở rộng biên giới của sự thấu cảm.\"* Ý nào sau đây **KHÔNG** thể hiện đúng quan điểm của tác giả?",
+      "options": [
+        "Đọc sách giúp con người giao tiếp tinh thần vượt qua rào cản thời gian.",
+        "Giá trị của việc đọc vượt lên trên mục đích thu thập thông tin đơn thuần.",
+        "Đọc sách góp phần nuôi dưỡng khả năng đồng cảm ở con người.",
+        "Chỉ những cuốn sách cổ cách đây nhiều thế kỷ mới có giá trị đối thoại."
+      ],
+      "correctIndex": 3,
+      "explanation": "Đáp án D: Phương án D suy diễn sai bằng từ tuyệt đối hóa *\"Chỉ những cuốn sách cổ... mới...\"*; văn bản nói sách hay là cuộc đối thoại *\"qua nhiều thế kỷ\"*, không giới hạn chỉ sách cổ."
+    },
+    {
+      "id": "ngu-van-hsa-07-q8",
+      "question": "[M3] Đọc đoạn trích: *\"Một nền văn hóa mạnh không phải là nền văn hóa đóng kín cửa để giữ gìn bản sắc trong lồng kính, mà là nền văn hóa đủ tự tin tiếp nhận cái mới, chuyển hóa tinh hoa nhân loại thành sinh lực của riêng mình.\"* Luận điểm cốt lõi của đoạn trích là:",
+      "options": [
+        "Cần xóa bỏ hoàn toàn văn hóa truyền thống để tiếp nhận văn hóa ngoại lai.",
+        "Bản sắc văn hóa chỉ được phát huy bền vững thông qua sự mở cửa, giao lưu và tiếp biến chủ động.",
+        "Mọi yếu tố văn hóa nước ngoài đều nguy hiểm đối với bản sắc dân tộc.",
+        "Việc bảo tồn di sản nên thực hiện bằng cách tách biệt khỏi đời sống hiện đại."
+      ],
+      "correctIndex": 1,
+      "explanation": "Đáp án B: Tác giả đối lập giữa *\"đóng kín cửa trong lồng kính\"* (thụ động) và *\"tự tin tiếp nhận, chuyển hóa\"* (tiếp biến chủ động để tạo sinh lực mới)."
+    },
+    {
+      "id": "ngu-van-hsa-07-q9",
+      "question": "[M3] Xác định mối quan hệ logic giữa hai câu sau trong một đoạn nghị luận: *(1) Trong kỷ nguyên bùng nổ thông tin, khả năng đặt câu hỏi đúng quan trọng hơn việc ghi nhớ sẵn câu trả lời. (2) Bởi lẽ, dữ liệu thô có thể được máy móc tra cứu trong tích tắc, nhưng tư duy phản biện để nhận diện bản chất vấn đề chỉ thuộc về con người.*",
+      "options": [
+        "Quan hệ tương phản – đối lập.",
+        "Quan hệ luận điểm – lý lẽ giải thích nguyên nhân (Câu 2 lý giải cơ sở cho nhận định ở Câu 1).",
+        "Quan hệ trình tự thời gian.",
+        "Quan hệ giả thiết – hệ quả."
+      ],
+      "correctIndex": 1,
+      "explanation": "Đáp án B: Liên từ *\"Bởi lẽ\"* ở đầu câu 2 báo hiệu đây là lý lẽ giải thích nguyên nhân, củng cố tính thuyết phục cho luận điểm ở câu 1."
+    },
+    {
+      "id": "ngu-van-hsa-07-q10",
+      "question": "[M3] Đọc đoạn nghị luận: *\"Phê bình văn học chân chính không phải là bản cáo trạng lạnh lùng đi tìm lỗi sai của tác giả, càng không phải là lời tâng bốc xã giao. Đó là hành trình đồng sáng tạo, nơi nhà phê bình giúp người đọc khám phá những tầng nghĩa ẩn giấu sau con chữ.\"* Thái độ của tác giả đối với hoạt động phê bình văn học là gì?",
+      "options": [
+        "Phủ nhận hoàn toàn vai trò của nhà phê bình văn học.",
+        "Đề cao sứ mệnh đồng sáng tạo và dẫn đường thẩm mỹ của phê bình văn học chân chính, đồng thời phê phán lối phê bình cực đoan hoặc hời hợt.",
+        "Cho rằng nhà phê bình có quyền sửa lại tác phẩm của nhà văn.",
+        "Khuyên người đọc không nên đọc các bài phê bình."
+      ],
+      "correctIndex": 1,
+      "explanation": "Đáp án B: Tác giả vừa phủ định hai thái cực lệch lạc (*cáo trạng lạnh lùng* và *tâng bốc xã giao*), vừa khẳng định giá trị đồng sáng tạo, khai mở chiều sâu tác phẩm của phê bình chân chính."
+    }
+  ]
+}

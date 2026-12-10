@@ -1,0 +1,159 @@
+{
+  "id": "ngu-van-tsa-02",
+  "title": "Chuyên đề TSA 02: Đọc hiểu văn bản Kinh tế – Chính sách & Số liệu (800–1.000 từ)",
+  "subject": "ngu_van",
+  "grade": "12",
+  "scope": "TSA_ONLY",
+  "examScope": "TSA_ONLY",
+  "visualModelId": "lit-text-highlighter",
+  "estimatedMinutes": 18,
+  "tags": ["TSA", "Kinh tế - Chính sách", "Đọc số liệu", "Văn bản dài"],
+  "essence3Min": "Khác với văn bản Khoa học thuần túy, bài đọc **Kinh tế – Chính sách** trong đề TSA thường chứa các **chuỗi tác động chính sách đa tầng**, quan điểm đối lập giữa các nhóm lợi ích và dày đặc **số liệu định lượng** (tỷ lệ $\\%$, $\\text{USD}$, $\\text{tấn } \\text{CO}_2$, mốc năm). Sai lầm phổ biến nhất của thí sinh là nhầm lẫn giữa **tác động ngắn hạn** với **mục tiêu dài hạn**, hoặc đọc nhầm đơn vị của con số.\n\n| Nhóm tín hiệu | Từ khóa cần khoanh vùng | Câu hỏi TSA thường nhắm tới |\n| --- | --- | --- | \n| **Số liệu & Mốc thời gian** | $\\%$, tỷ USD, giai đoạn 2025–2030, năm 2028 | So sánh tăng/giảm, bẫy gán nhầm số liệu của năm A cho năm B |\n| **Quan hệ Nhân – Quả** | *dẫn đến, kéo theo, khiến cho, hệ lụy là* | Kéo – Thả chuỗi nguyên nhân – hệ quả chính sách |\n| **Lợi ích – Phản biện** | *tuy nhiên, mặt khác, giới chuyên gia lo ngại* | Phân biệt góc nhìn ủng hộ vs. góc nhìn phản biện |\n| **Khuyến nghị hành động** | *cần phải, giải pháp then chốt, lộ trình* | Ý chính đoạn kết, trích xuất cụm từ giải pháp |\n\n---\n\n### Ngữ liệu thực hành chuẩn TSA (850+ từ): Thị trường Tín chỉ Carbon & Bài toán Chuyển dịch Xanh ở Đông Nam Á\n\n**Đoạn 1.** Trong nỗ lực đạt mục tiêu phát thải ròng bằng không (Net Zero) vào giữa thế kỷ XXI, định giá carbon đang nổi lên như một công cụ kinh tế trọng tâm tại nhiều nền kinh tế lớn. Về nguyên lý, **thị trường tín chỉ carbon** vận hành theo cơ chế \"giới hạn và trao đổi\" (cap-and-trade) hoặc bù trừ tự nguyện: mỗi tín chỉ tương đương với $1\\text{ tấn khí } \\text{CO}_2$ (hoặc khí nhà kính quy đổi) được cắt giảm hay hấp thụ khỏi khí quyển. Những doanh nghiệp phát thải vượt hạn mức cho phép buộc phải mua thêm tín chỉ từ các đơn vị giảm phát thải tốt hơn hoặc từ các dự án bảo tồn rừng, qua đó biến trách nhiệm môi trường thành chi phí tài chính cụ thể.\n\n**Đoạn 2.** Tại khu vực Đông Nam Á, tốc độ hình thành khung pháp lý cho thị trường carbon đang tăng tốc rõ rệt trong giai đoạn 2023–2026. Singapore là quốc gia tiên phong khi áp dụng thuế carbon từ năm 2019 ở mức $5\\text{ SGD/tấn } \\text{CO}_2$, nâng lên $25\\text{ SGD/tấn}$ vào năm 2024 và dự kiến đạt $50\\text{–}80\\text{ SGD/tấn}$ vào năm 2030. Trong khi đó, Indonesia đã vận hành sàn giao dịch carbon IDXCarbon từ tháng 9/2023 cho các nhà máy nhiệt điện than, còn Việt Nam đặt mục tiêu thí điểm sàn giao dịch tín chỉ carbon vào năm 2025 và vận hành chính thức toàn diện vào năm 2028 theo lộ trình Luật Bảo vệ Môi trường 2020.\n\n**Đoạn 3.** Động lực thúc đẩy các nước ASEAN đẩy nhanh tiến độ không chỉ xuất phát từ cam kết khí hậu COP26, mà còn từ áp lực thương mại quốc tế. Khi Liên minh châu Âu (EU) triển khai Cơ chế Điều chỉnh Carbon Biên giới (CBAM) và nhiều tập đoàn đa quốc gia yêu cầu chuỗi cung ứng công bố dấu chân carbon, việc thiếu một sàn giao dịch nội địa đồng nghĩa với việc doanh nghiệp xuất khẩu phải nộp phí carbon trực tiếp cho ngân sách nước nhập khẩu. Ngược lại, nếu xây dựng được thị trường định giá carbon trong nước, nguồn thu từ thuế và giao dịch hạn mức sẽ được giữ lại để tái đầu tư cho hạ tầng năng lượng tái tạo quốc gia.\n\n**Đoạn 4.** Bên cạnh lợi ích tài chính, thị trường carbon tự nguyện được kỳ vọng mở ra nguồn vốn xanh khổng lồ cho ngành lâm nghiệp và nông nghiệp bền vững tại Đông Nam Á. Theo ước tính của Ngân hàng Thế giới (World Bank), khu vực này sở hữu hơn $15\\%$ diện tích rừng nhiệt đới và rừng ngập mặn ven biển toàn cầu — những \"bể chứa carbon\" có khả năng hấp thụ khí nhà kính cao gấp 3 đến 4 lần rừng ôn đới. Nếu quy trình đo đạc, báo cáo và thẩm định (MRV) đạt chuẩn quốc tế, các dự án trồng rừng và canh tác lúa giảm phát thải có thể mang về hàng tỷ USD mỗi năm cho cộng đồng địa phương.\n\n**Đoạn 5.** Tuy vậy, bức tranh thực tế vẫn tồn tại nhiều khoảng trống thể chế và rủi ro đạo đức đáng lo ngại. Trong giai đoạn 2022–2024, hàng loạt cuộc điều tra quốc tế đã phơi bày tình trạng \"tín chỉ ma\" trên thị trường tự nguyện toàn cầu: nhiều dự án bảo vệ rừng thổi phồng số liệu cơ sở để bán ra lượng tín chỉ vượt xa mức giảm phát thải thực tế. Hệ quả là giá trị của các tín chỉ chất lượng thấp lao dốc, làm xói mòn niềm tin của nhà đầu tư và khiến nhiều tập đoàn lớn bị chỉ trích là \"tẩy xanh\" (greenwashing) — dùng tiền mua tín chỉ rẻ để che đậy việc không chịu cắt giảm khí thải tại chính nhà máy của mình.\n\n**Đoạn 6.** Đối với các nền kinh tế đang phát triển, thách thức còn nằm ở nguy cơ xung đột giữa mục tiêu giảm phát thải và an ninh chi phí cho doanh nghiệp vừa và nhỏ (SMEs). Phần lớn SMEs trong khu vực hiện chưa có đủ nhân lực kỹ thuật và nguồn lực tài chính để thực hiện kiểm kê khí nhà kính định kỳ, vốn tiêu tốn hàng chục nghìn USD mỗi năm nếu thuê đơn vị kiểm toán nước ngoài. Nếu chính phủ áp đặt hạn mức phát thải quá khắt khe ngay lập tức mà thiếu gói tín dụng ưu đãi đi kèm, chi phí tuân thủ tăng vọt có thể đẩy nhiều doanh nghiệp sản xuất nội địa vào thế mất sức cạnh tranh hoặc thậm chí phải thu hẹp quy mô.\n\n**Đoạn 7.** Do đó, các nhà kinh tế chính sách khuyến nghị một lộ trình chuyển đổi \"hai tốc độ\": áp dụng bắt buộc trước đối với các ngành phát thải lớn như nhiệt điện, xi măng, sắt thép, đồng thời hỗ trợ kỹ thuật và chuẩn hóa hệ thống MRV cho khối SMEs trước khi mở rộng toàn diện. Thị trường tín chỉ carbon chỉ thực sự phát huy hiệu quả khi nó đóng vai trò là đòn bẩy thúc đẩy đổi mới công nghệ sạch từ bên trong, chứ không phải một \"giấy phép xả thải\" hợp pháp hóa sự trì trệ của các ngành công nghiệp nặng.",
+  "coreFormulas": [
+    {
+      "label": "Công thức đọc số liệu chính sách",
+      "latex": "\\text{Chủ thể} + \\text{Mốc thời gian} + \\text{Con số/Đơn vị} \\Rightarrow \\text{Xu hướng}",
+      "note": "Không bao giờ đọc con số tách rời khỏi chủ thể và năm áp dụng (vd: Singapore 2024 là 25 SGD, 2030 là 50–80 SGD)."
+    },
+    {
+      "label": "Cơ chế giữ nguồn thu nội địa",
+      "latex": "\\text{Có sàn carbon nội địa} \\Rightarrow \\text{Giữ phí carbon tái đầu tư năng lượng xanh}",
+      "note": "Nếu không có sàn nội địa, doanh nghiệp xuất khẩu phải nộp phí carbon sang ngân sách nước nhập khẩu (như EU qua CBAM)."
+    },
+    {
+      "label": "Phân biệt bản chất Tín chỉ Carbon chuẩn vs. Tẩy xanh",
+      "latex": "\\text{Đòn bẩy đổi mới công nghệ} \\neq \\text{Giấy phép xả thải (Greenwashing)}",
+      "note": "Đây là luận điểm cốt lõi ở Đoạn 5 và Đoạn 7."
+    }
+  ],
+  "tsaStream": {
+    "focus": "Rèn kỹ năng đọc hiểu văn bản Kinh tế – Chính sách 800–1.000 từ: đối chiếu chính xác mốc năm/quốc gia, phân tích chuỗi nhân – quả chính sách và nhận diện rủi ro phản biện.",
+    "tips": [
+      "Khi gặp nhiều quốc gia trong cùng một đoạn (Singapore, Indonesia, Việt Nam ở Đoạn 2), khoanh tròn tên nước trước khi đối chiếu số liệu để tránh bẫy \"râu ông nọ cắm cằm bà kia\".",
+      "Chú ý các thuật ngữ viết tắt như **MRV**, **SMEs**, **CBAM** — đề TSA thường hỏi chức năng hoặc khó khăn gắn với các đối tượng này."
+    ],
+    "miniExample": "Mệnh đề *\"Việt Nam dự kiến vận hành chính thức toàn diện sàn giao dịch tín chỉ carbon từ năm 2025\"* $\\Rightarrow$ **Sai**, vì 2025 chỉ là năm **thí điểm**, còn vận hành chính thức toàn diện là **2028**."
+  },
+  "practice": [
+    {
+      "id": "ngu-van-tsa-02-q1",
+      "question": "[M1 – Số liệu] Theo Đoạn 1 và Đoạn 2, một tín chỉ carbon tương đương với lượng khí nhà kính nào và mức thuế carbon của Singapore vào năm 2024 là bao nhiêu?",
+      "options": [
+        "1 tấn CO2; 25 SGD/tấn CO2",
+        "10 tấn CO2; 5 SGD/tấn CO2",
+        "1 tấn CO2; 50–80 SGD/tấn CO2",
+        "15 tấn CO2; 25 USD/tấn CO2"
+      ],
+      "correctIndex": 0,
+      "explanation": "Đáp án A: Đoạn 1 quy định 1 tín chỉ = 1 tấn khí CO2 (hoặc quy đổi); Đoạn 2 nêu mức thuế carbon của Singapore năm 2024 là 25 SGD/tấn (5 SGD là năm 2019, 50–80 SGD là dự kiến năm 2030)."
+    },
+    {
+      "id": "ngu-van-tsa-02-q2",
+      "question": "[M1 – Điền từ TSA] Hoàn thành câu sau bằng cụm từ **không quá HAI tiếng** trích nguyên văn từ Đoạn 5: *\"Hành vi các tập đoàn lớn mua tín chỉ giá rẻ để che đậy việc không cắt giảm khí thải tại nhà máy bị chỉ trích là _______.\"*",
+      "options": [
+        "tẩy xanh",
+        "tín chỉ ma",
+        "rủi ro đạo đức",
+        "giảm phát thải"
+      ],
+      "correctIndex": 0,
+      "explanation": "Đáp án A (\"tẩy xanh\"): Gồm đúng 2 tiếng, trích nguyên văn từ Đoạn 5, khớp trực tiếp với phần giải thích sau dấu gạch ngang."
+    },
+    {
+      "id": "ngu-van-tsa-02-q3",
+      "question": "[M1 – Chi tiết quốc gia] Theo Đoạn 2, quốc gia nào tại Đông Nam Á đã vận hành sàn giao dịch carbon IDXCarbon từ tháng 9/2023 cho các nhà máy nhiệt điện than?",
+      "options": [
+        "Singapore",
+        "Indonesia",
+        "Việt Nam",
+        "Thái Lan"
+      ],
+      "correctIndex": 1,
+      "explanation": "Đáp án B (Indonesia): Đoạn 2 ghi rõ Indonesia đã vận hành sàn IDXCarbon từ tháng 9/2023 cho các nhà máy nhiệt điện than."
+    },
+    {
+      "id": "ngu-van-tsa-02-q4",
+      "question": "[M2 – Động lực chính sách] Theo Đoạn 3, lợi ích tài chính vĩ mô lớn nhất khi một quốc gia ASEAN xây dựng được sàn giao dịch định giá carbon nội địa là gì?",
+      "options": [
+        "Miễn toàn bộ thuế nhập khẩu khi xuất khẩu sang Hoa Kỳ.",
+        "Giữ lại nguồn thu từ thuế và giao dịch hạn mức trong nước để tái đầu tư hạ tầng năng lượng tái tạo, thay vì nộp phí sang ngân sách nước nhập khẩu.",
+        "Giảm giá điện sinh hoạt cho người dân xuống một nửa.",
+        "Thay thế hoàn toàn vai trò của Ngân hàng Thế giới trong khu vực."
+      ],
+      "correctIndex": 1,
+      "explanation": "Đáp án B: Đoạn 3 đối lập hai kịch bản: thiếu sàn nội địa thì doanh nghiệp phải nộp phí trực tiếp cho ngân sách nước nhập khẩu (qua CBAM), còn có sàn nội địa sẽ giữ lại nguồn thu để tái đầu tư năng lượng tái tạo."
+    },
+    {
+      "id": "ngu-van-tsa-02-q5",
+      "question": "[M2 – Nguyên nhân & Điều kiện] Theo Đoạn 4, điều kiện tiên quyết để các dự án trồng rừng và lúa giảm phát thải tại Đông Nam Á thu về hàng tỷ USD mỗi năm là gì?",
+      "options": [
+        "Phải chuyển toàn bộ rừng nhiệt đới thành rừng ôn đới.",
+        "Quy trình đo đạc, báo cáo và thẩm định (MRV) phải đạt chuẩn quốc tế.",
+        "Các doanh nghiệp vừa và nhỏ phải tự bỏ tiền thuê kiểm toán nước ngoài.",
+        "Ngừng xuất khẩu nông sản sang thị trường châu Âu."
+      ],
+      "correctIndex": 1,
+      "explanation": "Đáp án B: Đoạn 4 nêu rõ câu điều kiện \"Nếu quy trình đo đạc, báo cáo và thẩm định (MRV) đạt chuẩn quốc tế, các dự án... có thể mang về hàng tỷ USD mỗi năm\"."
+    },
+    {
+      "id": "ngu-van-tsa-02-q6",
+      "question": "[M2 – Kéo thả TSA] Sắp xếp 3 mắt xích sau theo đúng chuỗi nhân – quả của hiện tượng \"tín chỉ ma\" ở Đoạn 5: (1) *Giá trị tín chỉ thấp lao dốc và nhà đầu tư mất niềm tin*; (2) *Dự án bảo vệ rừng thổi phồng số liệu cơ sở*; (3) *Bán ra lượng tín chỉ vượt xa mức giảm phát thải thực tế*.",
+      "options": [
+        "(2) $\\rightarrow$ (3) $\\rightarrow$ (1)",
+        "(1) $\\rightarrow$ (2) $\\rightarrow$ (3)",
+        "(3) $\\rightarrow$ (2) $\\rightarrow$ (1)",
+        "(2) $\\rightarrow$ (1) $\\rightarrow$ (3)"
+      ],
+      "correctIndex": 0,
+      "explanation": "Đáp án A: Thổi phồng số liệu cơ sở (2) dẫn đến bán vượt mức giảm phát thải thực tế (3), từ đó kéo theo hệ quả giá trị lao dốc và xói mòn niềm tin nhà đầu tư (1)."
+    },
+    {
+      "id": "ngu-van-tsa-02-q7",
+      "question": "[M2 – Khó khăn SMEs] Theo Đoạn 6, vì sao việc áp đặt hạn mức phát thải quá khắt khe ngay lập tức mà thiếu gói tín dụng ưu đãi lại gây nguy hiểm cho khối SMEs?",
+      "options": [
+        "Vì SMEs không muốn tham gia thị trường xuất khẩu.",
+        "Vì chi phí kiểm kê khí nhà kính và chi phí tuân thủ tăng vọt trong khi SMEs thiếu nhân lực kỹ thuật và vốn, dễ làm mất sức cạnh tranh hoặc thu hẹp quy mô.",
+        "Vì các tập đoàn đa quốc gia cấm SMEs sử dụng năng lượng tái tạo.",
+        "Vì Việt Nam chưa ban hành Luật Bảo vệ Môi trường."
+      ],
+      "correctIndex": 1,
+      "explanation": "Đáp án B: Đoạn 6 chỉ rõ SMEs thiếu nhân lực kỹ thuật, thiếu vốn cho kiểm kê tốn hàng chục nghìn USD/năm, nên áp đặt gắt ngay lập tức sẽ làm tăng vọt chi phí tuân thủ và giảm sức cạnh tranh."
+    },
+    {
+      "id": "ngu-van-tsa-02-q8",
+      "question": "[M3 – Đúng/Sai TSA All-or-Nothing] Xét 4 mệnh đề về ngữ liệu: (a) *Rừng nhiệt đới và rừng ngập mặn hấp thụ carbon cao gấp 3–4 lần rừng ôn đới*; (b) *Việt Nam dự kiến vận hành chính thức toàn diện sàn giao dịch tín chỉ carbon vào năm 2025*; (c) *Lộ trình chuyển đổi \"hai tốc độ\" đề xuất áp dụng bắt buộc trước với nhiệt điện, xi măng, sắt thép*; (d) *Singapore áp dụng thuế carbon lần đầu tiên vào năm 2024*. Tổ hợp đúng là:",
+      "options": [
+        "(a) Đúng, (b) Sai, (c) Đúng, (d) Sai",
+        "(a) Đúng, (b) Đúng, (c) Đúng, (d) Sai",
+        "(a) Sai, (b) Sai, (c) Đúng, (d) Đúng",
+        "(a) Đúng, (b) Sai, (c) Sai, (d) Sai"
+      ],
+      "correctIndex": 0,
+      "explanation": "Đáp án A: (a) Đúng (Đoạn 4); (b) Sai (2025 là thí điểm, 2028 mới vận hành chính thức toàn diện ở Đoạn 2); (c) Đúng (Đoạn 7); (d) Sai (Singapore áp dụng từ năm 2019 ở mức 5 SGD/tấn)."
+    },
+    {
+      "id": "ngu-van-tsa-02-q9",
+      "question": "[M3 – Giải pháp] Theo Đoạn 7, lộ trình chuyển đổi \"hai tốc độ\" mang lại ý nghĩa cân bằng gì?",
+      "options": [
+        "Cho phép các ngành công nghiệp nặng xả thải tự do trong 10 năm đầu.",
+        "Vừa kiểm soát ngay các ngành phát thải lớn (nhiệt điện, xi măng, sắt thép), vừa tạo khoảng đệm hỗ trợ kỹ thuật và chuẩn hóa MRV cho SMEs.",
+        "Tách rời hoàn toàn thị trường carbon trong nước khỏi tiêu chuẩn quốc tế.",
+        "Chỉ đánh thuế doanh nghiệp nước ngoài, miễn thuế cho doanh nghiệp nội địa."
+      ],
+      "correctIndex": 1,
+      "explanation": "Đáp án B: Đoạn 7 nêu rõ cơ chế hai tốc độ: áp dụng bắt buộc trước với ngành phát thải lớn và đồng thời hỗ trợ kỹ thuật, chuẩn hóa MRV cho khối SMEs trước khi mở rộng toàn diện."
+    },
+    {
+      "id": "ngu-van-tsa-02-q10",
+      "question": "[M3 – Thái độ & Thông điệp] Câu kết bài viết: *\"Thị trường tín chỉ carbon chỉ thực sự phát huy hiệu quả khi nó đóng vai trò là đòn bẩy thúc đẩy đổi mới công nghệ sạch từ bên trong, chứ không phải một 'giấy phép xả thải' hợp pháp hóa sự trì trệ...\"* thể hiện quan điểm nào của tác giả?",
+      "options": [
+        "Phản đối hoàn toàn việc thành lập sàn giao dịch carbon tại Đông Nam Á.",
+        "Ủng hộ định giá carbon nhưng nhấn mạnh mục tiêu cốt lõi phải là chuyển đổi công nghệ sạch thực chất, tránh biến tướng thành công cụ tẩy xanh.",
+        "Cho rằng công nghệ sạch không cần đến bất kỳ chính sách kinh tế nào.",
+        "Khẳng định các ngành công nghiệp nặng không thể giảm phát thải."
+      ],
+      "correctIndex": 1,
+      "explanation": "Đáp án B: Tác giả đánh giá tích cực vai trò đòn bẩy kinh tế của thị trường carbon, nhưng cảnh báo điều kiện tiên quyết là phải thúc đẩy đổi mới công nghệ thực chất thay vì lạm dụng như giấy phép xả thải."
+    }
+  ]
+}

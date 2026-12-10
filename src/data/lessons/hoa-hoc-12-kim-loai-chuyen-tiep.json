@@ -26,6 +26,21 @@
       "label": "Phương trình chuẩn độ Fe2+ bằng thuốc tím KMnO4 (môi trường H2SO4 loãng)",
       "latex": "5\\text{Fe}^{2+} + \\text{MnO}_4^- + 8\\text{H}^+ \\xrightarrow{} 5\\text{Fe}^{3+} + \\text{Mn}^{2+} + 4\\text{H}_2\\text{O} \\quad (n_{\\text{Fe}^{2+}} = 5n_{\\text{KMnO}_4})",
       "note": "Không dùng $\\text{HCl}$ tạo môi trường acid vì $\\text{MnO}_4^-$ oxi hóa $\\text{Cl}^-$ thành $\\text{Cl}_2$ gây sai số tăng thể tích $\\text{KMnO}_4$."
+    },
+    {
+      "label": "Phân dạng & Ví dụ mẫu — Dạng 1: Viết cấu hình electron nguyên tử và cation kim loại chuyển tiếp",
+      "latex": "\\text{M } ([\\text{Ar}]3d^a4s^b) \\xrightarrow{-n\\text{e}} \\text{M}^{n+} \\text{ (tách electron } 4s \\text{ trước, } 3d \\text{ sau)}",
+      "note": "**Phương pháp 3 bước**:\n- Bước 1: Viết cấu hình electron nguyên tử ở trạng thái cơ bản (nhớ 2 ngoại lệ $\\text{Cr}$: $3d^54s^1$ và $\\text{Cu}$: $3d^{10}4s^1$).\n- Bước 2: Khi tạo cation $\\text{M}^{n+}$, tách hết electron lớp ngoài cùng $4s$ trước rồi mới tách tiếp ở $3d$.\n- Bước 3: Đếm số electron độc thân hoặc dự đoán tính chất màu sắc/từ tính.\n\n**Ví dụ mẫu**: Viết cấu hình electron của nguyên tử $\\text{Mn}$ ($Z = 25$) và ion $\\text{Mn}^{2+}$.\n\n**Lời giải chi tiết**: $\\text{Mn}$ ($Z=25$): $[\\text{Ar}]3d^54s^2$. Khi tạo $\\text{Mn}^{2+}$, tách $2\\text{e}$ ở phân lớp $4s$ thu được $\\text{Mn}^{2+}$: $[\\text{Ar}]3d^5$."
+    },
+    {
+      "label": "Phân dạng & Ví dụ mẫu — Dạng 2: Chuẩn độ dung dịch Fe2+ bằng KMnO4 (tính nồng độ mol)",
+      "latex": "n_{\\text{Fe}^{2+}} = 5 \\cdot n_{\\text{KMnO}_4} \\implies C_M(\\text{Fe}^{2+}) = \\frac{5 \\cdot C_M(\\text{KMnO}_4) \\cdot V_{\\text{tb}}(\\text{KMnO}_4)}{V_{\\text{Fe}^{2+}}}",
+      "note": "**Phương pháp 3 bước**:\n- Bước 1: Tính thể tích trung bình $V_{\\text{tb}}(\\text{KMnO}_4)$ sau 3 lần chuẩn độ lặp lại.\n- Bước 2: Tính $n_{\\text{KMnO}_4} = C_M \\cdot V_{\\text{tb}}$ và suy ra $n_{\\text{Fe}^{2+}} = 5n_{\\text{KMnO}_4}$.\n- Bước 3: Chia cho thể tích mẫu $\\text{Fe}^{2+}$ hút bằng pipette để tìm $C_M(\\text{Fe}^{2+})$.\n\n**Ví dụ mẫu**: Chuẩn độ $10,0\\text{ mL}$ dung dịch $\\text{FeSO}_4$ trong $\\text{H}_2\\text{SO}_4$ loãng cần trung bình $15,0\\text{ mL}$ dung dịch $\\text{KMnO}_4\\ 0,02\\text{ M}$. Tính $C_M(\\text{FeSO}_4)$.\n\n**Lời giải chi tiết**: $n_{\\text{KMnO}_4} = 0,015 \\times 0,02 = 3\\times 10^{-4}\\text{ mol} \\implies n_{\\text{Fe}^{2+}} = 1,5\\times 10^{-3}\\text{ mol} \\implies C_M = 0,15\\text{ M}$."
+    },
+    {
+      "label": "Phân dạng & Ví dụ mẫu — Dạng 3: Xác định độ tinh khiết mẫu muối Fe(II) có pha loãng định mức",
+      "latex": "n_{\\text{Fe}^{2+}\\text{ (bình định mức)}} = \\frac{V_{\\text{định mức}}}{V_{\\text{mẫu hút}}} \\cdot 5 \\cdot n_{\\text{KMnO}_4}",
+      "note": "**Phương pháp 3 bước**:\n- Bước 1: Tính $n_{\\text{Fe}^{2+}}$ trong thể tích mẫu nhỏ (ví dụ $25,0\\text{ mL}$) đi chuẩn độ.\n- Bước 2: Nhân hệ số pha loãng ($V_{\\text{định mức}} / V_{\\text{mẫu hút}}$, thường là $10$) để ra tổng $n_{\\text{Fe}^{2+}}$ trong toàn bộ mẫu rắn ban đầu.\n- Bước 3: Tính khối lượng muối tinh khiết ($M_{\\text{FeSO}_4\\cdot 7\\text{H}_2\\text{O}} = 278$) và chia cho khối lượng mẫu cân ban đầu.\n\n**Ví dụ mẫu**: Hòa tan $2,78\\text{ g}$ mẫu $\\text{FeSO}_4\\cdot 7\\text{H}_2\\text{O}$ định mức thành $100\\text{ mL}$; lấy $10,0\\text{ mL}$ chuẩn độ hết $9,5\\text{ mL}$ $\\text{KMnO}_4\\ 0,02\\text{ M}$. Tính $\\%m$ tinh khiết.\n\n**Lời giải chi tiết**: $n_{\\text{Fe}^{2+}\\text{ (10 mL)}} = 5 \\times 0,0095 \\times 0,02 = 0,00095\\text{ mol} \\implies$ trong $100\\text{ mL}$ có $0,0095\\text{ mol} \\implies \\%m = \\frac{0,0095 \\times 278}{2,78} \\times 100\\% = 95\\%$."
     }
   ],
   "hsaStream": {
@@ -47,7 +62,7 @@
   "practice": [
     {
       "id": "hh12-c20a-q1",
-      "question": "Theo SGK Hóa học 12 Kết nối tri thức, kim loại nào sau đây không thuộc dãy kim loại chuyển tiếp thứ nhất?",
+      "question": "[M1] Theo SGK Hóa học 12 Kết nối tri thức, kim loại nào sau đây không thuộc dãy kim loại chuyển tiếp thứ nhất?",
       "options": [
         "$\\text{Sc}$",
         "$\\text{Cr}$",
@@ -55,11 +70,11 @@
         "$\\text{Zn}$"
       ],
       "correctIndex": 3,
-      "explanation": "Dãy kim loại chuyển tiếp thứ nhất gồm 9 nguyên tố từ $\\text{Sc}\\ (Z=21)$ đến $\\text{Cu}\\ (Z=29)$; $\\text{Zn}\\ (Z=30)$ có phân lớp $3d^{10}$ bão hòa ở cả nguyên tử và ion $\\text{Zn}^{2+}$ nên không thuộc dãy này. Chốt đáp án D."
+      "explanation": "Dãy kim loại chuyển tiếp thứ nhất gồm 9 nguyên tố từ $\\text{Sc}\\ (Z=21)$ đến $\\text{Cu}\\ (Z=29)$; $\\text{Zn}\\ (Z=30)$ có phân lớp $3d^{10}$ bão hòa ở cả nguyên tử và ion $\\text{Zn}^{2+}$ nên không thuộc dãy này. Các nguyên tố $\\text{Sc}, \\text{Cr}, \\text{Cu}$ đều thuộc dãy kim loại chuyển tiếp thứ nhất."
     },
     {
       "id": "hh12-c20a-q2",
-      "question": "Dùng pipette lấy chính xác $10,0\\text{ mL}$ dung dịch $\\text{FeSO}_4$ (đã thêm dư $\\text{H}_2\\text{SO}_4$ loãng) cho vào bình tam giác, chuẩn độ bằng dung dịch $\\text{KMnO}_4\\ 0,02\\text{ M}$ qua 3 lần lặp lại thu được thể tích thuốc tím lần lượt là $12,40\\text{ mL}$, $12,50\\text{ mL}$ và $12,60\\text{ mL}$. Nồng độ mol của dung dịch $\\text{FeSO}_4$ là bao nhiêu M?",
+      "question": "[M2] Dùng pipette lấy chính xác $10,0\\text{ mL}$ dung dịch $\\text{FeSO}_4$ (đã thêm dư $\\text{H}_2\\text{SO}_4$ loãng) cho vào bình tam giác, chuẩn độ bằng dung dịch $\\text{KMnO}_4\\ 0,02\\text{ M}$ qua 3 lần lặp lại thu được thể tích thuốc tím lần lượt là $12,40\\text{ mL}$, $12,50\\text{ mL}$ và $12,60\\text{ mL}$. Nồng độ mol của dung dịch $\\text{FeSO}_4$ là bao nhiêu M?",
       "options": [
         "$0,025\\text{ M}$",
         "$0,125\\text{ M}$",
@@ -67,11 +82,11 @@
         "$0,100\\text{ M}$"
       ],
       "correctIndex": 1,
-      "explanation": "Bước 1: Tính thể tích trung bình của $\\text{KMnO}_4$: $V_{\\text{tb}} = \\frac{12,40 + 12,50 + 12,60}{3} = 12,50\\text{ mL} = 0,0125\\text{ L}$.\nBước 2: Bảo toàn electron: $n_{\\text{KMnO}_4} = 0,0125 \\times 0,02 = 0,00025\\text{ mol} \\implies n_{\\text{FeSO}_4} = 5 \\times 0,00025 = 0,00125\\text{ mol}$.\nBước 3: Nồng độ mol: $C_M(\\text{FeSO}_4) = \\frac{0,00125}{0,010} = 0,125\\text{ M}$. Chốt đáp án 0,125 M."
+      "explanation": "Bước 1: Tính thể tích trung bình của $\\text{KMnO}_4$: $V_{\\text{tb}} = \\frac{12,40 + 12,50 + 12,60}{3} = 12,50\\text{ mL} = 0,0125\\text{ L}$.\nBước 2: Bảo toàn electron: $n_{\\text{KMnO}_4} = 0,0125 \\times 0,02 = 0,00025\\text{ mol} \\implies n_{\\text{FeSO}_4} = 5 \\times 0,00025 = 0,00125\\text{ mol}$.\nBước 3: Nồng độ mol: $C_M(\\text{FeSO}_4) = \\frac{0,00125}{0,010} = 0,125\\text{ M}$.\nĐáp án 0,025 M sai vì quên nhân hệ số $5$; 0,250 M và 0,100 M sai do tính nhầm số mol hoặc thể tích."
     },
     {
       "id": "hh12-c20a-q3",
-      "question": "Cân $5,56\\text{ g}$ một mẫu muối $\\text{FeSO}_4\\cdot 7\\text{H}_2\\text{O}$ (chứa tạp chất trơ không phản ứng với $\\text{KMnO}_4$) hòa tan vào nước cất có thêm $\\text{H}_2\\text{SO}_4$ loãng rồi định mức thành $250\\text{ mL}$ dung dịch $X$. Lấy chính xác $25,0\\text{ mL}$ dung dịch $X$ đem chuẩn độ bằng dung dịch $\\text{KMnO}_4\\ 0,02\\text{ M}$ thì tiêu tốn vừa đủ $19,0\\text{ mL}$. Phần trăm khối lượng của $\\text{FeSO}_4\\cdot 7\\text{H}_2\\text{O}$ ($M = 278$) trong mẫu muối ban đầu là bao nhiêu?",
+      "question": "[M3] Cân $5,56\\text{ g}$ một mẫu muối $\\text{FeSO}_4\\cdot 7\\text{H}_2\\text{O}$ (chứa tạp chất trơ không phản ứng với $\\text{KMnO}_4$) hòa tan vào nước cất có thêm $\\text{H}_2\\text{SO}_4$ loãng rồi định mức thành $250\\text{ mL}$ dung dịch $X$. Lấy chính xác $25,0\\text{ mL}$ dung dịch $X$ đem chuẩn độ bằng dung dịch $\\text{KMnO}_4\\ 0,02\\text{ M}$ thì tiêu tốn vừa đủ $19,0\\text{ mL}$. Phần trăm khối lượng của $\\text{FeSO}_4\\cdot 7\\text{H}_2\\text{O}$ ($M = 278$) trong mẫu muối ban đầu là bao nhiêu?",
       "options": [
         "$85\\%$",
         "$90\\%$",
@@ -79,7 +94,91 @@
         "$98\\%$"
       ],
       "correctIndex": 2,
-      "explanation": "Bước 1: Trong $25,0\\text{ mL}$ dung dịch $X$: $n_{\\text{KMnO}_4} = 0,019 \\times 0,02 = 0,00038\\text{ mol} \\implies n_{\\text{Fe}^{2+}\\ (25\\text{ mL})} = 5 \\times 0,00038 = 0,0019\\text{ mol}$.\nBước 2: Trong toàn bộ $250\\text{ mL}$ dung dịch $X$ (gấp $10$ lần thể tích mẫu): $n_{\\text{FeSO}_4\\cdot 7\\text{H}_2\\text{O}} = 0,0019 \\times 10 = 0,019\\text{ mol}$.\nBước 3: $m_{\\text{FeSO}_4\\cdot 7\\text{H}_2\\text{O}} = 0,019 \\times 278 = 5,282\\text{ g} \\implies \\%m = \\frac{5,282}{5,56} \\times 100\\% = 95\\%$. Chốt đáp án 95%."
+      "explanation": "Bước 1: Trong $25,0\\text{ mL}$ dung dịch $X$: $n_{\\text{KMnO}_4} = 0,019 \\times 0,02 = 0,00038\\text{ mol} \\implies n_{\\text{Fe}^{2+}\\ (25\\text{ mL})} = 5 \\times 0,00038 = 0,0019\\text{ mol}$.\nBước 2: Trong toàn bộ $250\\text{ mL}$ dung dịch $X$ (gấp $10$ lần thể tích mẫu): $n_{\\text{FeSO}_4\\cdot 7\\text{H}_2\\text{O}} = 0,0019 \\times 10 = 0,019\\text{ mol}$.\nBước 3: $m_{\\text{FeSO}_4\\cdot 7\\text{H}_2\\text{O}} = 0,019 \\times 278 = 5,282\\text{ g} \\implies \\%m = \\frac{5,282}{5,56} \\times 100\\% = 95\\%$.\nCác phương án 85%, 90%, 98% sai do tính nhầm hệ số pha loãng hoặc $M$."
+    },
+    {
+      "id": "hh12-c20a-q4",
+      "question": "[M1] Cấu hình electron của nguyên tử $\\text{Cr}$ ($Z = 24$) và ion $\\text{Fe}^{3+}$ ($Z = 26$) ở trạng thái cơ bản lần lượt là:",
+      "options": [
+        "$[\\text{Ar}]3d^54s^1$ và $[\\text{Ar}]3d^5$",
+        "$[\\text{Ar}]3d^44s^2$ và $[\\text{Ar}]3d^6$",
+        "$[\\text{Ar}]3d^54s^1$ và $[\\text{Ar}]3d^34s^2$",
+        "$[\\text{Ar}]3d^44s^2$ và $[\\text{Ar}]3d^5$"
+      ],
+      "correctIndex": 0,
+      "explanation": "$\\text{Cr}$ ($Z=24$) có cấu hình bán bão hòa bền vững là $[\\text{Ar}]3d^54s^1$. Nguyên tử $\\text{Fe}$ ($Z=26$) có cấu hình $[\\text{Ar}]3d^64s^2$; khi tạo ion $\\text{Fe}^{3+}$ phải tách $2\\text{e}$ ở $4s$ trước rồi tách $1\\text{e}$ ở $3d$ nên còn $[\\text{Ar}]3d^5$. B, C, D sai ở cấu hình ngoại lệ của $\\text{Cr}$ hoặc thứ tự tách electron $4s$ trước $3d$."
+    },
+    {
+      "id": "hh12-c20a-q5",
+      "question": "[M1] Khi nhỏ dung dịch $\\text{NaOH}$ dư vào dung dịch $\\text{FeSO}_4$ trong điều kiện tiếp xúc với không khí, hiện tượng quan sát được là:",
+      "options": [
+        "Xuất hiện kết tủa trắng xanh $\\text{Fe(OH)}_2$, sau đó chuyển dần sang màu nâu đỏ $\\text{Fe(OH)}_3$.",
+        "Xuất hiện ngay kết tủa đỏ gạch $\\text{Fe}_2\\text{O}_3$.",
+        "Xuất hiện kết tủa xanh lam $\\text{Fe(OH)}_2$ không đổi màu.",
+        "Dung dịch không tạo kết tủa mà chuyển sang màu tím."
+      ],
+      "correctIndex": 0,
+      "explanation": "Ban đầu tạo kết tủa trắng xanh $\\text{Fe(OH)}_2$, sau đó $\\text{Fe(OH)}_2$ bị $\\text{O}_2$ không khí oxi hóa nhanh thành kết tủa nâu đỏ $\\text{Fe(OH)}_3$: $4\\text{Fe(OH)}_2 + \\text{O}_2 + 2\\text{H}_2\\text{O} \\rightarrow 4\\text{Fe(OH)}_3$. Các đáp án B, C, D mô tả sai màu sắc và diễn biến phản ứng."
+    },
+    {
+      "id": "hh12-c20a-q6",
+      "question": "[M2] Xét quy trình thực hành chuẩn độ dung dịch $\\text{FeSO}_4$ bằng dung dịch chuẩn $\\text{KMnO}_4$ trong môi trường acid:\n(a) Phải dùng $\\text{H}_2\\text{SO}_4$ loãng tạo môi trường acid, không thay bằng $\\text{HCl}$ vì $\\text{MnO}_4^-$ oxi hóa $\\text{Cl}^-$ thành $\\text{Cl}_2$.\n(b) Bình tam giác đựng dung dịch cần chuẩn độ phải tráng sạch bằng chính dung dịch $\\text{FeSO}_4$ trước khi hút mẫu vào.\n(c) Nạp dung dịch $\\text{KMnO}_4$ lên burette có khóa thủy tinh và đọc thể tích ở mép trên của chất lỏng đậm màu.\n(d) Điểm dừng chuẩn độ là khi dung dịch trong bình tam giác xuất hiện màu hồng nhạt bền trong khoảng $20\\text{ giây}$.\n\nTổ hợp nhận định Đúng/Sai theo thứ tự (a)–(b)–(c)–(d) là:",
+      "options": [
+        "Đúng – Sai – Đúng – Đúng",
+        "Đúng – Đúng – Đúng – Sai",
+        "Sai – Sai – Đúng – Đúng",
+        "Đúng – Sai – Sai – Đúng"
+      ],
+      "correctIndex": 0,
+      "explanation": "(a) **Đúng**: $\\text{HCl}$ gây sai số dương cho thể tích $\\text{KMnO}_4$.\n(b) **Sai**: Bình tam giác chỉ tráng bằng **nước cất**; nếu tráng bằng $\\text{FeSO}_4$ sẽ làm tăng lượng $\\text{Fe}^{2+}$ thực tế trong bình.\n(c) **Đúng**: $\\text{KMnO}_4$ oxi hóa cao su nên dùng burette khóa thủy tinh và đọc mép trên.\n(d) **Đúng**: Dấu hiệu nhận biết điểm tương đương."
+    },
+    {
+      "id": "hh12-c20a-q7",
+      "question": "[M2] Dãy kim loại chuyển tiếp thứ nhất có đặc điểm vật lí chung nào sau đây?",
+      "options": [
+        "Đều là kim loại nhẹ ($D < 5\\text{ g/cm}^3$) và dễ nóng chảy.",
+        "Có nhiệt độ nóng chảy cao, độ cứng lớn và đa số là kim loại nặng (trừ $\\text{Sc}$ và $\\text{Ti}$).",
+        "Không dẫn điện và không dẫn nhiệt ở điều kiện thường.",
+        "Chỉ có một số oxi hóa duy nhất trong mọi hợp chất."
+      ],
+      "correctIndex": 1,
+      "explanation": "Do có nhiều electron hóa trị trên cả phân lớp $3d$ và $4s$ tham gia liên kết kim loại, các kim loại chuyển tiếp thứ nhất cứng, khó nóng chảy và có khối lượng riêng lớn (chỉ $\\text{Sc}$ và $\\text{Ti}$ nhẹ). A, C, D sai về tính chất đặc trưng của kim loại chuyển tiếp."
+    },
+    {
+      "id": "hh12-c20a-q8",
+      "question": "[M2] Trong phòng thí nghiệm, tại sao khi chuẩn độ $\\text{Fe}^{2+}$ bằng $\\text{KMnO}_4$ người ta không cần thêm chất chỉ thị màu từ bên ngoài?",
+      "options": [
+        "Vì bản thân dung dịch $\\text{KMnO}_4$ có màu tím đậm đóng vai trò chất tự chỉ thị (dư 1 giọt làm dung dịch có màu hồng nhạt).",
+        "Vì ion $\\text{Fe}^{3+}$ sinh ra có màu xanh lam đậm dễ quan sát.",
+        "Vì ion $\\text{Mn}^{2+}$ sinh ra có kết tủa trắng.",
+        "Vì $\\text{H}_2\\text{SO}_4$ tự đổi màu khi hết $\\text{Fe}^{2+}$."
+      ],
+      "correctIndex": 0,
+      "explanation": "Dung dịch $\\text{KMnO}_4$ có màu tím rất đậm; trước điểm tương đương $\\text{MnO}_4^-$ bị khử thành $\\text{Mn}^{2+}$ gần như không màu. Ngay khi vừa hết $\\text{Fe}^{2+}$, chỉ cần dư 1 giọt $\\text{KMnO}_4$ cũng làm toàn bộ dung dịch chuyển sang màu hồng nhạt bền nên $\\text{KMnO}_4$ đóng vai trò **chất tự chỉ thị**."
+    },
+    {
+      "id": "hh12-c20a-q9",
+      "question": "[M3] Để xác định hàm lượng sắt trong một mẫu quặng siderite (chứa $\\text{FeCO}_3$ và tạp chất trơ), người ta cân $1,45\\text{ g}$ mẫu quặng, hòa tan hoàn toàn trong lượng dư dung dịch $\\text{H}_2\\text{SO}_4$ loãng rồi định mức thành $100\\text{ mL}$ dung dịch $Y$. Chuẩn độ $20,0\\text{ mL}$ dung dịch $Y$ bằng dung dịch $\\text{KMnO}_4\\ 0,02\\text{ M}$ thì tiêu tốn vừa đủ $15,0\\text{ mL}$. Phần trăm khối lượng của $\\text{FeCO}_3$ ($M = 116$) trong mẫu quặng trên là bao nhiêu phần trăm (làm tròn đến hàng phần mười)?",
+      "options": [
+        "60,0",
+        "12,0",
+        "48,0",
+        "75,0"
+      ],
+      "correctIndex": 0,
+      "explanation": "Bước 1: Trong $20,0\\text{ mL}$ dung dịch $Y$: $n_{\\text{KMnO}_4} = 0,015 \\times 0,02 = 0,0003\\text{ mol} \\implies n_{\\text{Fe}^{2+}\\ (20\\text{ mL})} = 5 \\times 0,0003 = 0,0015\\text{ mol}$.\nBước 2: Trong toàn bộ $100\\text{ mL}$ dung dịch $Y$ (gấp $5$ lần): $n_{\\text{FeCO}_3} = 0,0015 \\times 5 = 0,0075\\text{ mol}$.\nBước 3: $m_{\\text{FeCO}_3} = 0,0075 \\times 116 = 0,87\\text{ g} \\implies \\%m = \\frac{0,87}{1,45} \\times 100\\% = 60,0\\%$.\nĐáp án 12,0 sai vì quên nhân hệ số pha loãng $5$; 48,0 và 75,0 sai do tính nhầm $M_{\\text{FeCO}_3}$."
+    },
+    {
+      "id": "hh12-c20a-q10",
+      "question": "[M3] Hòa tan hoàn toàn $1,28\\text{ g}$ kim loại đồng ($\\text{Cu}$) bằng lượng vừa đủ dung dịch $\\text{HNO}_3$ loãng, thu được dung dịch $Z$ và khí $\\text{NO}$ duy nhất. Cho dung dịch $\\text{NaOH}$ dư vào $Z$ thu được kết tủa $T$. Nung $T$ trong không khí đến khối lượng không đổi thu được $m\\text{ g}$ chất rắn. Mặt khác, nếu cho $1,28\\text{ g}$ $\\text{Cu}$ tác dụng với dung dịch $\\text{Fe}_2(\\text{SO}_4)_3$ dư thì số mol $\\text{Fe}^{2+}$ tạo thành tối đa là $x\\text{ mol}$. Giá trị của $m$ và $x$ lần lượt là:",
+      "options": [
+        "$1,60\\text{ g}$ và $0,04\\text{ mol}$",
+        "$1,60\\text{ g}$ và $0,02\\text{ mol}$",
+        "$1,96\\text{ g}$ và $0,04\\text{ mol}$",
+        "$1,28\\text{ g}$ và $0,02\\text{ mol}$"
+      ],
+      "correctIndex": 0,
+      "explanation": "Bước 1: $n_{\\text{Cu}} = \\frac{1,28}{64} = 0,02\\text{ mol}$. Bảo toàn $\\text{Cu}$: $n_{\\text{CuO}} = n_{\\text{Cu}} = 0,02\\text{ mol} \\implies m = 0,02 \\times 80 = 1,60\\text{ g}$ (đáp án 1,96 g là $\\text{Cu(OH)}_2$ chưa nung).\nBước 2: Phản ứng $\\text{Cu} + 2\\text{Fe}^{3+} \\rightarrow \\text{Cu}^{2+} + 2\\text{Fe}^{2+} \\implies x = 2n_{\\text{Cu}} = 0,04\\text{ mol}$.\nCác phương án B, C, D sai ở bước nung kết tủa hoặc tỉ lệ $1 : 2$ giữa $\\text{Cu}$ và $\\text{Fe}^{2+}$."
     }
   ]
 }

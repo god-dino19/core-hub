@@ -1,0 +1,100 @@
+{
+  "id": "dia-li-12-chuyen-de-07-vi-tri-34-tinh-va-thien-nhien-am-gio-mua-phan-1",
+  "subject": "dia_li",
+  "grade": "12",
+  "title": "Chuyên đề 7: Vị trí địa lí, Phạm vi lãnh thổ và Thiên nhiên nhiệt đới ẩm gió mùa (Phần 1: Vị trí địa lí, 34 Tỉnh/TP & Vùng biển)",
+  "scope": "HSA_ONLY",
+  "examScope": "HSA_ONLY",
+  "estimatedMinutes": 15,
+  "visualModelId": "geo-climate-wind-sim",
+  "tags": [
+    "Địa lí",
+    "Lớp 12",
+    "Chuyên đề 7",
+    "34 tỉnh thành",
+    "HSA Q03"
+  ],
+  "essence3Min": "### 1. Vị trí địa lí và Phạm vi lãnh thổ — \"Mã nguồn\" tự nhiên & kinh tế\n\nVị trí địa lí là nhân tố quyết định mọi đặc điểm tự nhiên và thế mạnh địa – kinh tế của Việt Nam:\n- **Vĩ độ nội chí tuyến (8°34'B đến 23°23'B):** Nằm hoàn toàn trong vùng nội chí tuyến bán cầu Bắc và gần trung tâm Đông Nam Á, nhận lượng bức xạ Mặt Trời lớn quanh năm, hai lần Mặt Trời lên thiên đỉnh tạo nền nhiệt độ cao.\n- **Khu vực gió mùa châu Á & giáp Biển Đông:** Tiếp giáp trực tiếp Biển Đông rộng lớn (hồ chứa nhiệt – ẩm khổng lồ), hình thành cơ chế gió mùa xen kẽ Tín phong và nguồn ẩm dồi dào, tránh được cảnh quan hoang mạc – bán hoang mạc như nhiều quốc gia cùng vĩ độ ở Tây Á hay Bắc Phi.\n- **Cầu nối đất liền – biển đảo:** Nằm trên ngã tư đường hàng hải và hàng không quốc tế, mở ra cánh cửa giao lưu kinh tế toàn cầu, song cũng đặt đất nước vào vị trí chiến lược nhạy cảm về quốc phòng và là tâm điểm chịu ảnh hưởng nặng nề của bão, áp thấp nhiệt đới.\n\n### 2. Dữ liệu chuẩn hóa 34 Tỉnh/Thành phố sau Nghị quyết 202/2025/QH15 (12/6/2025)\n\nSự kiện sắp xếp còn **34 tỉnh, thành phố trực thuộc Trung ương** làm thay đổi trực tiếp tỉnh quản lí điểm cực Bắc, số lượng tỉnh giáp biển và danh sách tỉnh biên giới đất liền:\n\n| Tiêu chí lãnh thổ | Dữ liệu chuẩn hóa sau Nghị quyết 202/2025/QH15 (12/6/2025) | Điểm thay đổi cốt lõi so với giai đoạn 63 tỉnh/TP |\n| --- | --- | --- |\n| **4 điểm cực trên đất liền** | Cực Bắc: 23°23'B (xã Lũng Cú, **Tuyên Quang**); Cực Nam: 8°34'B (xã Đất Mũi, Cà Mau); Cực Tây: 102°09'Đ (xã Sín Thầu, Điện Biên); Cực Đông: 109°28'Đ (xã Đại Lãnh, Khánh Hòa) | Điểm cực Bắc đổi tỉnh quản lí từ Hà Giang sang **Tuyên Quang** (do hợp nhất Hà Giang + Tuyên Quang) |\n| **Quy mô ĐVHC cấp tỉnh** | **34 đơn vị** = 28 tỉnh + 6 TP trực thuộc TW (Hà Nội, Hải Phòng, Huế, Đà Nẵng, TP. Hồ Chí Minh, Cần Thơ) | Giảm 29 tỉnh; gồm 23 đơn vị hình thành sau sắp xếp (19 tỉnh, 4 TP) và 11 đơn vị không sắp xếp (9 tỉnh, 2 TP: Hà Nội, Huế) |\n| **Tỉnh/TP giáp Biển Đông** | **21/34 đơn vị (61,8%):** Quảng Ninh, Hải Phòng, Hưng Yên, Ninh Bình, Thanh Hóa, Nghệ An, Hà Tĩnh, Quảng Trị, Huế, Đà Nẵng, Quảng Ngãi, Gia Lai, Đắk Lắk, Khánh Hòa, Lâm Đồng, TP.HCM, Cần Thơ, Vĩnh Long, Đồng Tháp, Cà Mau, An Giang | Tỉ lệ tỉnh giáp biển tăng mạnh từ 44,4% (28/63) lên **61,8%**; toàn bộ 5 tỉnh/TP ĐBSCL mới và toàn bộ 6 tỉnh/TP Nam Trung Bộ – Tây Nguyên mới đều giáp biển |\n| **Biên giới đất liền (~4.924 km)** | **22/34 đơn vị:** giáp Trung Quốc (7 tỉnh: Điện Biên, Lai Châu, Lào Cai, Tuyên Quang, Cao Bằng, Lạng Sơn, Quảng Ninh); giáp Lào (9 tỉnh/TP: Điện Biên, Sơn La, Thanh Hóa, Nghệ An, Hà Tĩnh, Quảng Trị, Huế, Đà Nẵng, Quảng Ngãi); giáp Campuchia (8 tỉnh: Quảng Ngãi, Gia Lai, Đắk Lắk, Lâm Đồng, Đồng Nai, Tây Ninh, Đồng Tháp, An Giang) | Ngã ba Đông Dương (giáp cả Lào và Campuchia) nay thuộc tỉnh **Quảng Ngãi** mới (hợp nhất Kon Tum + Quảng Ngãi); TP. Đà Nẵng mới giáp Lào (do hợp nhất Quảng Nam) |\n| **Tỉnh/TP nội địa hoàn toàn** | **4 đơn vị** (không giáp biển, không biên giới đất liền): Hà Nội, Bắc Ninh, Thái Nguyên, Phú Thọ | Rút gọn mạnh; Hưng Yên, Cần Thơ, Vĩnh Long, Đồng Tháp, An Giang, Gia Lai, Đắk Lắk, Lâm Đồng không còn là địa phương nội địa |\n| **Vùng biển Việt Nam (~1 triệu km²)** | 5 bộ phận theo Luật Biển Việt Nam (UNCLOS 1982): **Nội thủy** → **Lãnh hải** (12 hải lí từ đường cơ sở) → **Vùng tiếp giáp lãnh hải** (12 hải lí tiếp theo) → **Vùng đặc quyền kinh tế** (200 hải lí từ đường cơ sở) → **Thềm lục địa** | Hệ thống quản lí hải đảo chuyển sang mô hình **13 đặc khu** (thuộc 9 tỉnh/TP), gồm Đặc khu Hoàng Sa (TP. Đà Nẵng) và Đặc khu Trường Sa (Khánh Hòa) |\n\n### 3. Lưu ý chống bẫy Tốt nghiệp THPT & HSA\n\n- **Bẫy cập nhật địa giới 34 tỉnh/TP:** Các khẳng định \"điểm cực Bắc thuộc Hà Giang\", \"Tây Nguyên không giáp biển\" hay \"Việt Nam có 28 tỉnh giáp biển\" đều đã **SAI** từ sau ngày 12/6/2025. Khi tính tỉ lệ % tỉnh giáp biển ở phần Trả lời ngắn, phải chia cho mẫu số mới là **34** ($21/34 = 61,8\\%$), không chia cho 63.\n- **Bẫy pháp lí vùng biển:** Vùng có chủ quyền hoàn toàn, đầy đủ và tuyệt đối như đất liền là **Nội thủy**; trong **Lãnh hải** (12 hải lí), tàu thuyền nước ngoài vẫn có quyền đi qua không gây hại theo UNCLOS 1982.",
+  "coreFormulas": [
+    {
+      "label": "Cơ cấu hành chính mới theo NQ 202/2025/QH15",
+      "latex": "\\text{34 ĐVHC (28 tỉnh, 6 TP)} \\rightarrow \\text{21 giáp biển (61,8\\%)} \\cdot \\text{22 biên giới đất liền} \\cdot \\text{4 nội địa}",
+      "note": "Hiệu lực từ 01/7/2025; quản lí hải đảo theo mô hình 13 đặc khu thuộc 9 tỉnh/TP."
+    },
+    {
+      "label": "5 bộ phận vùng biển Việt Nam",
+      "latex": "\\text{Nội thủy} \\rightarrow \\text{Lãnh hải (12 HL)} \\rightarrow \\text{Tiếp giáp LH (12 HL)} \\rightarrow \\text{ĐQKT (200 HL)} \\rightarrow \\text{Thềm lục địa}",
+      "note": "Nội thủy nằm phía trong đường cơ sở; tàu thuyền nước ngoài được đi qua không gây hại trong Lãnh hải."
+    }
+  ],
+  "hsaStream": {
+    "focus": "Cập nhật chính xác địa giới 34 tỉnh/TP sau Nghị quyết 202/2025/QH15, trục kinh tế rừng – cao nguyên – biển và 13 đặc khu hải đảo.",
+    "tips": [
+      "Quảng Ngãi mới (Kon Tum + Quảng Ngãi) giáp cả Lào và Campuchia; Đặc khu Hoàng Sa thuộc TP. Đà Nẵng, Đặc khu Trường Sa thuộc Khánh Hòa.",
+      "Chỉ còn 4 tỉnh/TP nội địa hoàn toàn: Hà Nội, Bắc Ninh, Thái Nguyên, Phú Thọ."
+    ],
+    "miniExample": "Tỉ lệ tỉnh/TP giáp Biển Đông sau Nghị quyết 202/2025/QH15 = (21 / 34) × 100 = 61,76% ≈ 61,8%."
+  },
+  "practice": [
+    {
+      "id": "dia-cd7-p1-q1",
+      "question": "[Ngữ liệu] Theo Nghị quyết số 202/2025/QH15 ngày 12/6/2025 của Quốc hội, Việt Nam sắp xếp lại đơn vị hành chính cấp tỉnh còn 34 tỉnh, thành phố trực thuộc Trung ương (28 tỉnh và 6 thành phố), trong đó có 21 đơn vị giáp Biển Đông. Đáng chú ý, việc hợp nhất các tỉnh Tây Nguyên cũ với các tỉnh Duyên hải Nam Trung Bộ đã tạo nên các tỉnh mới như Quảng Ngãi (Kon Tum + Quảng Ngãi), Gia Lai (Bình Định + Gia Lai), Đắk Lắk (Phú Yên + Đắk Lắk) và Lâm Đồng (Đắk Nông + Bình Thuận + Lâm Đồng). Hệ thống đơn vị hành chính hải đảo cũng được tổ chức lại thành 13 đặc khu trực thuộc 9 tỉnh, thành phố kể từ ngày 01/7/2025.\n\n**Câu hỏi 1:** Sau khi thực hiện Nghị quyết 202/2025/QH15, tỉnh nào sau đây đồng thời có đường biên giới đất liền với cả Lào và Campuchia?",
+      "options": [
+        "Gia Lai.",
+        "Quảng Ngãi.",
+        "Đắk Lắk.",
+        "Thành phố Đà Nẵng."
+      ],
+      "correctIndex": 1,
+      "explanation": "Theo Nghị quyết 202/2025/QH15, tỉnh Kon Tum hợp nhất với tỉnh Quảng Ngãi thành tỉnh Quảng Ngãi mới, tiếp giáp với cả Lào và Campuchia (khu vực Ngã ba Đông Dương). Gia Lai và Đắk Lắk chỉ giáp Campuchia; Đà Nẵng chỉ giáp Lào."
+    },
+    {
+      "id": "dia-cd7-p1-q2",
+      "question": "[Ngữ liệu NQ 202/2025/QH15 ở trên]\n\n**Câu hỏi 2:** Việc hợp nhất các tỉnh Tây Nguyên cũ với các tỉnh ven biển Nam Trung Bộ mang lại thay đổi mang tính đột phá nào nhất về mặt không gian phát triển kinh tế – lãnh thổ?",
+      "options": [
+        "Giúp các tỉnh khu vực này xóa bỏ hoàn toàn sự phân hóa khí hậu theo đai cao.",
+        "Tạo trục không gian liên hoàn rừng – cao nguyên – đồng bằng – biển trong cùng một đơn vị hành chính, kết nối trực tiếp vùng nguyên liệu nông lâm sản với cảng biển.",
+        "Làm tăng chiều dài đường biên giới đất liền của Việt Nam với Vương quốc Campuchia.",
+        "Chuyển toàn bộ các tỉnh vùng này sang thuộc vùng kinh tế – xã hội Bắc Trung Bộ."
+      ],
+      "correctIndex": 1,
+      "explanation": "Việc hợp nhất tạo ra hành lang phát triển Đông – Tây nội tỉnh khép kín từ rừng – cao nguyên bazan – đồng bằng duyên hải – cảng biển nước sâu, tối ưu hóa logistics xuất khẩu nông sản và quy hoạch thống nhất."
+    },
+    {
+      "id": "dia-cd7-p1-q3",
+      "question": "[Ngữ liệu NQ 202/2025/QH15 ở trên]\n\n**Câu hỏi 3:** Trong số 13 đặc khu hải đảo vận hành từ ngày 01/7/2025, Đặc khu Hoàng Sa và Đặc khu Trường Sa lần lượt trực thuộc các đơn vị hành chính cấp tỉnh nào?",
+      "options": [
+        "Thành phố Huế và tỉnh Khánh Hòa.",
+        "Tỉnh Quảng Ngãi và tỉnh Lâm Đồng.",
+        "Thành phố Đà Nẵng và tỉnh Khánh Hòa.",
+        "Thành phố Đà Nẵng và tỉnh Gia Lai."
+      ],
+      "correctIndex": 2,
+      "explanation": "Từ ngày 01/7/2025, Đặc khu Hoàng Sa trực thuộc TP. Đà Nẵng (sau khi hợp nhất Đà Nẵng + Quảng Nam) và Đặc khu Trường Sa trực thuộc tỉnh Khánh Hòa (sau khi hợp nhất Khánh Hòa + Ninh Thuận)."
+    },
+    {
+      "id": "dia-cd7-p1-q4",
+      "question": "[Đúng / Sai] Cho thông tin về phạm vi lãnh thổ và vùng biển Việt Nam sau ngày 12/6/2025: Việt Nam có đường bờ biển dài 3.260 km cùng vùng biển rộng khoảng 1 triệu km² trên Biển Đông, tiếp giáp với 3 quốc gia trên đất liền và nhiều quốc gia trên biển. Hãy xác định mỗi nhận định sau là Đúng hay Sai:\n- **a)** Sau sáp nhập năm 2025, điểm cực Bắc trên đất liền của nước ta nằm tại xã Lũng Cú, tỉnh Tuyên Quang.\n- **b)** Trong 34 đơn vị hành chính cấp tỉnh hiện nay, chỉ còn 4 tỉnh, thành phố hoàn toàn không giáp biển và không có biên giới đất liền là Hà Nội, Bắc Ninh, Thái Nguyên và Phú Thọ.\n- **c)** Vùng lãnh hải của nước ta có chiều rộng 12 hải lí tính từ đường cơ sở, là bộ phận thuộc chủ quyền hoàn toàn, đầy đủ và tuyệt đối như trên đất liền (không cho phép tàu thuyền nước ngoài đi qua).\n- **d)** Biển Đông rộng lớn, nhiệt độ nước biển cao và biến động theo mùa là nhân tố chính làm tăng độ ẩm không khí và giảm tính khắc nghiệt của thời tiết lạnh khô trong mùa đông ở nước ta.",
+      "options": [
+        "a) Đúng – b) Đúng – c) Đúng – d) Đúng",
+        "a) Đúng – b) Đúng – c) Sai – d) Đúng",
+        "a) Sai – b) Đúng – c) Sai – d) Đúng",
+        "a) Đúng – b) Sai – c) Sai – d) Đúng"
+      ],
+      "correctIndex": 1,
+      "explanation": "a) Đúng (Hà Giang sáp nhập vào Tuyên Quang); b) Đúng (chỉ còn 4 đơn vị nội địa hoàn toàn); c) Sai (vùng có chế độ pháp lí tuyệt đối như đất liền là Nội thủy; trong Lãnh hải tàu thuyền nước ngoài được đi qua không gây hại theo UNCLOS 1982); d) Đúng."
+    },
+    {
+      "id": "dia-cd7-p1-q5",
+      "question": "[Tính toán số liệu] Sau Nghị quyết 202/2025/QH15 ngày 12/6/2025, cả nước có 34 đơn vị hành chính cấp tỉnh, trong đó có 21 đơn vị giáp Biển Đông. Hãy tính tỉ lệ phần trăm số đơn vị hành chính cấp tỉnh giáp biển trong tổng số đơn vị hành chính cấp tỉnh của Việt Nam (làm tròn kết quả đến một chữ số thập phân).",
+      "options": [
+        "65,0",
+        "61,8",
+        "60,3",
+        "63,6"
+      ],
+      "correctIndex": 1,
+      "explanation": "Tỉ lệ (%) = (21 / 34) × 100 = 61,7647...% ≈ 61,8%."
+    }
+  ]
+}

@@ -37,6 +37,21 @@
       "label": "Quãng đường trong chuyển động thẳng",
       "latex": "s = \\int_{t_1}^{t_2} |v(t)|\\,dt",
       "note": "Với bài toán hãm phanh, cần giải $v(t) = 0$ để tìm thời điểm xe dừng hẳn làm cận trên tích phân."
+    },
+    {
+      "label": "Phân dạng & Ví dụ mẫu — Dạng 1: Diện tích hình phẳng giới hạn bởi các đường cong",
+      "latex": "S = \\int_a^b |f(x) - g(x)|\\,dx",
+      "note": "**Phương pháp 3 bước:**\n- **Bước 1:** Giải phương trình hoành độ giao điểm $f(x) = g(x)$ để tìm hai cận $a < b$ (hoặc dùng các cận $x = a, x = b$ đề đã cho).\n- **Bước 2:** Xét dấu $f(x) - g(x)$ trên $[a; b]$ để phá dấu giá trị tuyệt đối (hoặc tách đoạn tại nghiệm trung gian).\n- **Bước 3:** Tính tích phân xác định (có thể bấm Casio với hàm `Abs(...)` để kiểm tra lại).\n\n**Ví dụ mẫu:** Tính diện tích hình phẳng giới hạn bởi $y = x^2 - 1$ và $y = x + 1$.\n\n**Lời giải chi tiết:** Hoành độ giao điểm: $x^2 - 1 = x + 1 \\Leftrightarrow x^2 - x - 2 = 0 \\Leftrightarrow x = -1$ hoặc $x = 2$. Trên $[-1; 2]$, $x + 1 \\ge x^2 - 1$, nên $S = \\int_{-1}^2 (x + 2 - x^2)\\,dx = \\left.\\left(\\frac{x^2}{2} + 2x - \\frac{x^3}{3}\\right)\\right|_{-1}^2 = \\frac{9}{2}$."
+    },
+    {
+      "label": "Phân dạng & Ví dụ mẫu — Dạng 2: Thể tích vật thể theo thiết diện & Khối tròn xoay",
+      "latex": "V_{\\text{thiết diện}} = \\int_a^b S(x)\\,dx; \\qquad V_{\\text{tròn xoay } Ox} = \\pi \\int_a^b |f^2(x) - g^2(x)|\\,dx",
+      "note": "**Phương pháp 3 bước:**\n- **Bước 1:** Phân biệt rõ: nếu cắt bởi thiết diện hình vuông/tam giác/chữ nhật thì dùng $S(x)$ (KHÔNG có $\\pi$); nếu quay quanh $Ox$ thì dùng công thức có $\\pi$.\n- **Bước 2:** Xác định đúng hai cận $a < b$ và thiết lập hàm $S(x)$ (hoặc $f^2(x)$).\n- **Bước 3:** Tính tích phân trên $[a; b]$ và giữ nguyên hằng số $\\pi$ nếu là khối tròn xoay.\n\n**Ví dụ mẫu:** Quay hình phẳng giới hạn bởi $y = \\sqrt{x^2 + 1}$, $Ox$, $x = 0$, $x = 1$ quanh $Ox$. Tính thể tích $V$.\n\n**Lời giải chi tiết:** $V = \\pi \\int_0^1 (\\sqrt{x^2 + 1})^2\\,dx = \\pi \\int_0^1 (x^2 + 1)\\,dx = \\pi\\left.\\left(\\frac{x^3}{3} + x\\right)\\right|_0^1 = \\frac{4\\pi}{3}$."
+    },
+    {
+      "label": "Phân dạng & Ví dụ mẫu — Dạng 3: Bài toán thực tế cổng Parabol & Chuyển động thẳng",
+      "latex": "y = h - kx^2; \\qquad s = \\int_{t_1}^{t_2} |v(t)|\\,dt = \\int_{t_1}^{t_2} \\left|\\int a(t)\\,dt\\right|\\,dt",
+      "note": "**Phương pháp 3 bước:**\n- **Bước 1:** Với cổng parabol, gắn hệ trục $Oxy$ tại trung điểm chân cổng để có $y = h - kx^2$; với chuyển động, tìm $v(t) = \\int a(t)\\,dt + C$ từ vận tốc ban đầu.\n- **Bước 2:** Tìm giao điểm với đường ngang (hoặc thời điểm dừng/đổi chiều $v(t) = 0$).\n- **Bước 3:** Lấy tích phân từng phần (hoặc tính chi phí $= \\text{Diện tích} \\times \\text{Đơn giá}$).\n\n**Ví dụ mẫu:** Một vật chuyển động với $v(t) = 6t - t^2\\;(\\text{m/s})$. Tính quãng đường đi được trong $3$ giây đầu.\n\n**Lời giải chi tiết:** Trên $[0; 3]$, $v(t) \\ge 0$ nên $s = \\int_0^3 (6t - t^2)\\,dt = \\left.\\left(3t^2 - \\frac{t^3}{3}\\right)\\right|_0^3 = 27 - 9 = 18\\text{ m}$."
     }
   ],
   "hsaStream": {
@@ -58,7 +73,7 @@
   "practice": [
     {
       "id": "t12-cd20b-q1",
-      "question": "Xét hình phẳng $(H)$ giới hạn bởi đồ thị hàm số $y = x^2 - 2x$, trục hoành $Ox$ và hai đường thẳng $x = 0, x = 2$. Xét tính Đúng/Sai của 4 khẳng định sau:\n(a) Diện tích hình phẳng $(H)$ được tính bởi công thức $S = \\int_0^2 (x^2 - 2x)\\,dx$.\n(b) Diện tích hình phẳng $(H)$ bằng $\\frac{4}{3}$.\n(c) Thể tích khối tròn xoay tạo thành khi quay $(H)$ quanh trục $Ox$ bằng $\\frac{16\\pi}{15}$.\n(d) Một vật thể giới hạn bởi hai mặt phẳng $x = 0, x = 2$ có thiết diện vuông góc với trục $Ox$ tại điểm có hoành độ $x \\in [0; 2]$ là một hình vuông cạnh $x$. Thể tích vật thể đó bằng $\\frac{8}{3}$.\nTổ hợp Đúng – Sai lần lượt của (a), (b), (c), (d) là:",
+      "question": "[M2] Xét hình phẳng $(H)$ giới hạn bởi đồ thị hàm số $y = x^2 - 2x$, trục hoành $Ox$ và hai đường thẳng $x = 0, x = 2$. Xét tính Đúng/Sai của 4 khẳng định sau:\n(a) Diện tích hình phẳng $(H)$ được tính bởi công thức $S = \\int_0^2 (x^2 - 2x)\\,dx$.\n(b) Diện tích hình phẳng $(H)$ bằng $\\frac{4}{3}$.\n(c) Thể tích khối tròn xoay tạo thành khi quay $(H)$ quanh trục $Ox$ bằng $\\frac{16\\pi}{15}$.\n(d) Một vật thể giới hạn bởi hai mặt phẳng $x = 0, x = 2$ có thiết diện vuông góc với trục $Ox$ tại điểm có hoành độ $x \\in [0; 2]$ là một hình vuông cạnh $x$. Thể tích vật thể đó bằng $\\frac{8}{3}$.\nTổ hợp Đúng – Sai lần lượt của (a), (b), (c), (d) là:",
       "options": [
         "Sai – Đúng – Đúng – Đúng",
         "Đúng – Đúng – Đúng – Đúng",
@@ -70,7 +85,7 @@
     },
     {
       "id": "t12-cd20b-q2",
-      "question": "Một ô tô đang chạy với vận tốc $20$ m/s thì người lái đạp phanh. Từ thời điểm đó, ô tô chuyển động chậm dần đều với vận tốc $v(t) = 20 - 4t$ (m/s), trong đó $t$ là khoảng thời gian tính bằng giây kể từ lúc đạp phanh. Quãng đường ô tô di chuyển được từ lúc đạp phanh đến khi dừng hẳn bằng:",
+      "question": "[M1] Một ô tô đang chạy với vận tốc $20$ m/s thì người lái đạp phanh. Từ thời điểm đó, ô tô chuyển động chậm dần đều với vận tốc $v(t) = 20 - 4t$ (m/s), trong đó $t$ là khoảng thời gian tính bằng giây kể từ lúc đạp phanh. Quãng đường ô tô di chuyển được từ lúc đạp phanh đến khi dừng hẳn bằng:",
       "options": [
         "$25$ m",
         "$50$ m",
@@ -82,7 +97,7 @@
     },
     {
       "id": "t12-cd20b-q3",
-      "question": "Một cổng chào có hình dạng một parabol chiều rộng chân cổng là $6$ m và chiều cao là $4{,}5$ m. Người ta kẻ một đường ngang ở độ cao $2{,}5$ m so với mặt đất để chia toàn bộ mặt cổng thành hai phần: phần phía trên trang trí hoa tươi với chi phí $300$ nghìn đồng/$\\text{m}^2$, phần phía dưới gắn khung đèn với chi phí $150$ nghìn đồng/$\\text{m}^2$. Tổng chi phí trang trí toàn bộ mặt cổng bằng bao nhiêu nghìn đồng?",
+      "question": "[M3] Một cổng chào có hình dạng một parabol chiều rộng chân cổng là $6$ m và chiều cao là $4{,}5$ m. Người ta kẻ một đường ngang ở độ cao $2{,}5$ m so với mặt đất để chia toàn bộ mặt cổng thành hai phần: phần phía trên trang trí hoa tươi với chi phí $300$ nghìn đồng/$\\text{m}^2$, phần phía dưới gắn khung đèn với chi phí $150$ nghìn đồng/$\\text{m}^2$. Tổng chi phí trang trí toàn bộ mặt cổng bằng bao nhiêu nghìn đồng?",
       "options": [
         "$3500$ nghìn đồng",
         "$3200$ nghìn đồng",
@@ -91,6 +106,90 @@
       ],
       "correctIndex": 0,
       "explanation": "Đáp án đúng là **A** ($3500$ nghìn đồng). Gắn hệ trục $Oxy$ với gốc $O$ tại trung điểm chân cổng, parabol đỉnh $(0; 4{,}5)$ đi qua $(\\pm 3; 0)$ có phương trình $y = 4{,}5 - 0{,}5x^2$. Diện tích toàn cổng là $S_{\\text{tổng}} = \\int_{-3}^{3} (4{,}5 - 0{,}5x^2)\\,dx = 18\\text{ m}^2$. Đường ngang $y = 2{,}5$ cắt parabol tại $x = \\pm 2$, cho diện tích phần hoa phía trên là $S_{\\text{trên}} = \\int_{-2}^2 [(4{,}5 - 0{,}5x^2) - 2{,}5]\\,dx = \\frac{16}{3}\\text{ m}^2$, phần đèn phía dưới là $S_{\\text{dưới}} = 18 - \\frac{16}{3} = \\frac{38}{3}\\text{ m}^2$. Tổng chi phí là $300\\cdot\\frac{16}{3} + 150\\cdot\\frac{38}{3} = 1600 + 1900 = 3500$ nghìn đồng."
+    },
+    {
+      "id": "t12-cd20b-q4",
+      "question": "[M1] Diện tích hình phẳng giới hạn bởi đồ thị hàm số $y = x^3$, trục hoành $Ox$ và hai đường thẳng $x = 0, x = 2$ bằng:",
+      "options": [
+        "$4$",
+        "$8$",
+        "$2$",
+        "$16$"
+      ],
+      "correctIndex": 0,
+      "explanation": "Trên $[0; 2]$, $x^3 \\ge 0$ nên $S = \\int_0^2 x^3\\,dx = \\left.\\frac{x^4}{4}\\right|_0^2 = \\frac{16}{4} = 4$. Các phương án $8, 2, 16$ sai do quên chia $4$ hoặc lấy nhầm nguyên hàm."
+    },
+    {
+      "id": "t12-cd20b-q5",
+      "question": "[M1] (Điền đáp án số) Cho hình phẳng $(H)$ giới hạn bởi đồ thị hàm số $y = \\sqrt{x}$, trục hoành và hai đường thẳng $x = 0, x = 4$. Quay $(H)$ quanh trục $Ox$ thu được khối tròn xoay có thể tích bằng $k\\pi$. Giá trị của $k$ bằng bao nhiêu?",
+      "options": [
+        "8",
+        "16",
+        "4",
+        "32/3"
+      ],
+      "correctIndex": 0,
+      "explanation": "Áp dụng công thức thể tích khối tròn xoay: $V = \\pi \\int_0^4 (\\sqrt{x})^2\\,dx = \\pi \\int_0^4 x\\,dx = \\pi\\left.\\frac{x^2}{2}\\right|_0^4 = 8\\pi$. Do đó $k = 8$. Phương án $16$ quên chia $2$; $32/3$ nhầm sang tính diện tích hoặc bình phương thêm lần nữa."
+    },
+    {
+      "id": "t12-cd20b-q6",
+      "question": "[M2] Diện tích hình phẳng giới hạn bởi đồ thị hàm số $y = x^2$ và đường thẳng $y = 2x + 3$ bằng:",
+      "options": [
+        "$\\frac{32}{3}$",
+        "$\\frac{16}{3}$",
+        "$\\frac{64}{3}$",
+        "$\\frac{32\\pi}{3}$"
+      ],
+      "correctIndex": 0,
+      "explanation": "Phương trình hoành độ giao điểm: $x^2 = 2x + 3 \\Leftrightarrow x^2 - 2x - 3 = 0 \\Leftrightarrow x = -1$ hoặc $x = 3$. Trên $[-1; 3]$, $2x + 3 \\ge x^2$ nên $S = \\int_{-1}^3 (2x + 3 - x^2)\\,dx = \\left.\\left(x^2 + 3x - \\frac{x^3}{3}\\right)\\right|_{-1}^3 = 9 - \\left(-\\frac{5}{3}\\right) = \\frac{32}{3}$. Phương án D nhầm sang thể tích nên nhân thêm $\\pi$."
+    },
+    {
+      "id": "t12-cd20b-q7",
+      "question": "[M2] Một vật thể giới hạn bởi hai mặt phẳng $x = 0$ và $x = 3$. Cắt vật thể bởi mặt phẳng vuông góc với trục $Ox$ tại điểm có hoành độ $x \\in [0; 3]$ thu được thiết diện là một tam giác đều có cạnh bằng $2\\sqrt{x}$. Thể tích của vật thể đó bằng:",
+      "options": [
+        "$\\frac{9\\sqrt{3}}{2}$",
+        "$\\frac{9\\sqrt{3}\\pi}{2}$",
+        "$9\\sqrt{3}$",
+        "$\\frac{3\\sqrt{3}}{2}$"
+      ],
+      "correctIndex": 0,
+      "explanation": "Diện tích thiết diện là $S(x) = \\frac{(2\\sqrt{x})^2\\sqrt{3}}{4} = x\\sqrt{3}$. Thể tích vật thể là $V = \\int_0^3 S(x)\\,dx = \\int_0^3 x\\sqrt{3}\\,dx = \\left.\\frac{x^2\\sqrt{3}}{2}\\right|_0^3 = \\frac{9\\sqrt{3}}{2}$. Phương án B nhân thừa $\\pi$; C quên chia $2$."
+    },
+    {
+      "id": "t12-cd20b-q8",
+      "question": "[M2] (Điền đáp án số) Thể tích khối tròn xoay tạo thành khi quay hình phẳng giới hạn bởi hai đường $y = x^2$ và $y = x$ quanh trục $Ox$ bằng $\\frac{a\\pi}{b}$ với $\\frac{a}{b}$ là phân số tối giản ($a, b \\in \\mathbb{N}^*$). Tính giá trị của $a + b$.",
+      "options": [
+        "17",
+        "7",
+        "15",
+        "19"
+      ],
+      "correctIndex": 0,
+      "explanation": "Giao điểm của $y = x^2$ và $y = x$ là $x = 0$ và $x = 1$. Trên $[0; 1]$ có $0 \\le x^2 \\le x$, nên $V = \\pi \\int_0^1 (x^2 - x^4)\\,dx = \\pi\\left(\\frac{1}{3} - \\frac{1}{5}\\right) = \\frac{2\\pi}{15}$. Suy ra $a = 2, b = 15 \\Rightarrow a + b = 17$. Phương án $7$ nhầm tính diện tích $\\frac{1}{6}$."
+    },
+    {
+      "id": "t12-cd20b-q9",
+      "question": "[M3] Một chất điểm chuyển động thẳng với gia tốc $a(t) = 6t - 12\\;(\\text{m/s}^2)$, biết tại thời điểm ban đầu $t = 0$ chất điểm có vận tốc $v(0) = 9\\text{ m/s}$. Xét 4 khẳng định sau:\n(a) Biểu thức vận tốc theo thời gian của chất điểm là $v(t) = 3t^2 - 12t + 9\\;(\\text{m/s})$.\n(b) Chất điểm dừng lại tức thời tại các thời điểm $t = 1\\text{ s}$ và $t = 3\\text{ s}$.\n(c) Trong $3$ giây đầu tiên ($t \\in [0; 3]$), chất điểm luôn chuyển động theo một chiều cố định.\n(d) Tổng quãng đường chất điểm đi được trong $3$ giây đầu tiên bằng $8\\text{ m}$.\nTổ hợp Đúng/Sai theo thứ tự (a)-(b)-(c)-(d) đúng là:",
+      "options": [
+        "Đúng – Đúng – Sai – Đúng",
+        "Đúng – Đúng – Đúng – Đúng",
+        "Đúng – Đúng – Sai – Sai",
+        "Đúng – Sai – Sai – Đúng"
+      ],
+      "correctIndex": 0,
+      "explanation": "(a) Đúng vì $v(t) = \\int (6t - 12)\\,dt = 3t^2 - 12t + C$, với $v(0) = 9 \\Rightarrow C = 9$. (b) Đúng vì $v(t) = 3(t - 1)(t - 3) = 0 \\Leftrightarrow t = 1$ hoặc $t = 3$. (c) Sai vì trên $(0; 1)$ thì $v(t) > 0$, trên $(1; 3)$ thì $v(t) < 0$ nên chất điểm đổi chiều tại $t = 1\\text{ s}$. (d) Đúng vì $s = \\int_0^3 |v(t)|\\,dt = \\int_0^1 (3t^2 - 12t + 9)\\,dt + \\int_1^3 (-3t^2 + 12t - 9)\\,dt = 4 + 4 = 8\\text{ m}$."
+    },
+    {
+      "id": "t12-cd20b-q10",
+      "question": "[M3] (Điền đáp án số) Một cái trống trường có chiều dài $1\\text{ m}$, hai mặt đáy là hình tròn bán kính $0{,}3\\text{ m}$, mặt xung quanh là phần mặt tròn xoay khi quay cung parabol $y = a - bx^2$ ($x \\in [-0{,}5; 0{,}5]$) quanh trục $Ox$. Biết bán kính ở chính giữa thân trống ($x = 0$) là $0{,}4\\text{ m}$. Thể tích của cái trống bằng bao nhiêu lít (làm tròn đến hàng đơn vị, biết $1\\text{ m}^3 = 1000$ lít)?",
+      "options": [
+        "425",
+        "398",
+        "452",
+        "502"
+      ],
+      "correctIndex": 0,
+      "explanation": "Tại $x = 0$, $y(0) = 0{,}4 \\Rightarrow a = 0{,}4$. Tại $x = 0{,}5$, $y(0{,}5) = 0{,}4 - 0{,}25b = 0{,}3 \\Rightarrow b = 0{,}4$. Vậy $y = 0{,}4(1 - x^2)$. Thể tích trống là $V = \\pi \\int_{-0{,}5}^{0{,}5} 0{,}16(1 - x^2)^2\\,dx = 0{,}32\\pi \\int_0^{0{,}5} (1 - 2x^2 + x^4)\\,dx = 0{,}32\\pi\\cdot\\frac{203}{480} = \\frac{203\\pi}{1500} \\approx 0{,}42516\\text{ m}^3 \\approx 425$ lít."
     }
   ]
 }

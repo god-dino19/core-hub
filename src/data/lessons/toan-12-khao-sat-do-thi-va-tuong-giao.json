@@ -31,6 +31,21 @@
       "label": "Nhận diện đồ thị hàm phân thức 2/1",
       "latex": "y = \\frac{ax^2 + bx + c}{dx + e}: \\quad \\text{Tâm đối xứng } I = \\text{TCĐ} \\cap \\text{TCX}",
       "note": "Nếu hàm có 2 cực trị $x_1, x_2$ thì tâm đối xứng $I$ chính là trung điểm của đoạn nối 2 điểm cực trị đồ thị. Đồ thị cắt $Oy$ tại $(0; c/e)$."
+    },
+    {
+      "label": "Phân dạng & Ví dụ mẫu — Dạng 1: Nhận diện đồ thị & xác định dấu hệ số",
+      "latex": "a > 0 \\text{ (nhánh phải đi lên)}; \\quad y(0) = d \\text{ (giao } Oy\\text{)}; \\quad x_1 + x_2 = -\\frac{2b}{3a}",
+      "note": "**Phương pháp 3 bước:**\n- **Bước 1:** Quan sát nhánh phải cùng của đồ thị để xác định dấu hệ số bậc cao nhất ($a > 0$ nếu đi lên, $a < 0$ nếu đi xuống) hoặc nhận diện TCĐ, TCN/TCX đối với hàm phân thức.\n- **Bước 2:** Đọc giao điểm với trục tung $Oy$ để chốt dấu hệ số tự do ($d$ hoặc $c/e$).\n- **Bước 3:** Dựa vào vị trí tâm đối xứng $I$ và dấu các điểm cực trị ($x_1 + x_2, x_1 x_2$) theo định lí Vi-ét cho $y' = 0$ để suy ra dấu của $b, c$.\n\n**Ví dụ mẫu:** Đồ thị hàm số $y = ax^3 + bx^2 + cx + d$ có nhánh phải đi lên, cắt $Oy$ tại điểm có tung độ âm và hai điểm cực trị $x_1 < 0 < x_2$ thỏa mãn $x_1 + x_2 < 0$. Xác định dấu của $a, b, c, d$.\n\n**Lời giải chi tiết:** Nhánh phải đi lên $\\Rightarrow a > 0$. Cắt $Oy$ dưới trục hoành $\\Rightarrow d < 0$. Hai cực trị trái dấu $\\Rightarrow x_1 x_2 = \\frac{c}{3a} < 0 \\Rightarrow c < 0$. Tổng hai cực trị $x_1 + x_2 = -\\frac{2b}{3a} < 0 \\Rightarrow b > 0$."
+    },
+    {
+      "label": "Phân dạng & Ví dụ mẫu — Dạng 2: Tương giao đồ thị & biện luận số nghiệm",
+      "latex": "f(x) = g(x) \\quad \\text{hoặc} \\quad f(x) = m \\;\\text{(số giao điểm với đường ngang } y = m\\text{)}",
+      "note": "**Phương pháp 3 bước:**\n- **Bước 1:** Lập phương trình hoành độ giao điểm $f(x) = g(x)$ (đặt điều kiện mẫu khác $0$ nếu là hàm phân thức).\n- **Bước 2:** Nếu có tham số $m$, cô lập $m$ về một vế $h(x) = m$ và lập bảng biến thiên của $h(x)$.\n- **Bước 3:** Kẻ đường thẳng ngang $y = m$ cắt bảng biến thiên (hoặc giải phương trình bậc 2/bậc 3) để kết luận số giao điểm.\n\n**Ví dụ mẫu:** Tìm $m$ để phương trình $x^3 - 3x = m$ có đúng $3$ nghiệm phân biệt.\n\n**Lời giải chi tiết:** Xét $h(x) = x^3 - 3x \\Rightarrow h'(x) = 3x^2 - 3 = 0 \\Leftrightarrow x = \\pm 1$. Có $h(-1) = 2$ (cực đại) và $h(1) = -2$ (cực tiểu). Đường thẳng $y = m$ cắt đồ thị tại $3$ điểm phân biệt khi và chỉ khi $-2 < m < 2$."
+    },
+    {
+      "label": "Phân dạng & Ví dụ mẫu — Dạng 3: Khảo sát toàn diện tính chất đồ thị & tâm đối xứng",
+      "latex": "I = \\text{TCĐ} \\cap \\text{TCX} \\quad (\\text{hàm phân thức}); \\qquad x_I = -\\frac{b}{3a} \\quad (\\text{hàm bậc 3})",
+      "note": "**Phương pháp 3 bước:**\n- **Bước 1:** Tìm tập xác định $D$, tính $y'$, tìm cực trị và lập bảng biến thiên.\n- **Bước 2:** Tìm các đường tiệm cận (TCĐ, TCN, TCX bằng cách chia đa thức đối với hàm $2/1$).\n- **Bước 3:** Xác định tâm đối xứng $I$ (điểm uốn $y''=0$ với bậc 3, hoặc giao điểm hai tiệm cận với hàm phân thức) và điểm nguyên/tiếp tuyến nếu đề hỏi.\n\n**Ví dụ mẫu:** Tìm tâm đối xứng của đồ thị hàm số $y = \\frac{2x^2 - 3x + 3}{x - 1}$.\n\n**Lời giải chi tiết:** Chia đa thức: $y = 2x - 1 + \\frac{2}{x - 1}$. Đồ thị có TCĐ: $x = 1$ và TCX: $y = 2x - 1$. Giao điểm của chúng là $I(1; 2(1) - 1) = I(1; 1)$, chính là tâm đối xứng của đồ thị."
     }
   ],
   "hsaStream": {
@@ -52,7 +67,7 @@
   "practice": [
     {
       "id": "t12-cd17c-q1",
-      "question": "Cho hàm số $f(x) = \\frac{x^2 - 2x + 4}{x - 2}$. Xét tính Đúng/Sai của 4 khẳng định sau:\n(a) Đạo hàm của hàm số là $f'(x) = \\frac{x(x - 4)}{(x - 2)^2}$ với mọi $x \\ne 2$.\n(b) Đồ thị hàm số có tiệm cận đứng là $x = 2$ và tiệm cận xiên là $y = x$.\n(c) Hàm số nghịch biến trên khoảng $(0; 4)$.\n(d) Đồ thị hàm số nhận điểm $I(2; 2)$ làm tâm đối xứng.\nTổ hợp Đúng – Sai lần lượt của (a), (b), (c), (d) là:",
+      "question": "[M2] Cho hàm số $f(x) = \\frac{x^2 - 2x + 4}{x - 2}$. Xét tính Đúng/Sai của 4 khẳng định sau:\n(a) Đạo hàm của hàm số là $f'(x) = \\frac{x(x - 4)}{(x - 2)^2}$ với mọi $x \\ne 2$.\n(b) Đồ thị hàm số có tiệm cận đứng là $x = 2$ và tiệm cận xiên là $y = x$.\n(c) Hàm số nghịch biến trên khoảng $(0; 4)$.\n(d) Đồ thị hàm số nhận điểm $I(2; 2)$ làm tâm đối xứng.\nTổ hợp Đúng – Sai lần lượt của (a), (b), (c), (d) là:",
       "options": [
         "Đúng – Đúng – Sai – Đúng",
         "Đúng – Đúng – Đúng – Đúng",
@@ -61,6 +76,114 @@
       ],
       "correctIndex": 0,
       "explanation": "Đáp án đúng là **A** (Đúng – Đúng – Sai – Đúng). Chia đa thức được $f(x) = x + \\frac{4}{x - 2}$. Ý (a) **Đúng** vì $f'(x) = 1 - \\frac{4}{(x-2)^2} = \\frac{x(x-4)}{(x-2)^2}$. Ý (b) **Đúng** vì $\\lim_{x\\to 2^\\pm} f(x) = \\pm\\infty$ (TCĐ $x = 2$) và $\\lim_{x\\to\\pm\\infty}[f(x)-x] = 0$ (TCX $y = x$). Ý (c) **Sai** vì hàm số không xác định tại $x = 2 \\in (0; 4)$; phát biểu đúng phải là nghịch biến trên từng khoảng $(0; 2)$ và $(2; 4)$. Ý (d) **Đúng** vì giao điểm của TCĐ $x = 2$ và TCX $y = x$ là $I(2; 2)$."
+    },
+    {
+      "id": "t12-cd17c-q2",
+      "question": "[M1] Đồ thị hàm số bậc ba $y = ax^3 + bx^2 + cx + d$ ($a \\ne 0$) có nhánh phải cùng đi lên, cắt trục tung $Oy$ tại điểm có tung độ dương và có hai điểm cực trị $x_1 < 0 < x_2$ thỏa mãn $x_1 + x_2 > 0$. Dấu của các hệ số $a, b, d$ lần lượt là:",
+      "options": [
+        "$a > 0, b < 0, d > 0$",
+        "$a > 0, b > 0, d > 0$",
+        "$a < 0, b < 0, d > 0$",
+        "$a > 0, b < 0, d < 0$"
+      ],
+      "correctIndex": 0,
+      "explanation": "Nhánh phải đi lên suy ra $a > 0$. Đồ thị cắt $Oy$ tại $(0; d)$ có tung độ dương nên $d > 0$. Phương trình $y' = 3ax^2 + 2bx + c = 0$ có tổng hai nghiệm $x_1 + x_2 = -\\frac{2b}{3a} > 0$, mà $a > 0$ nên $b < 0$. Các phương án còn lại sai dấu của $a, b$ hoặc $d$."
+    },
+    {
+      "id": "t12-cd17c-q3",
+      "question": "[M1] Tâm đối xứng của đồ thị hàm số $y = \\frac{2x + 1}{x - 1}$ là điểm nào dưới đây?",
+      "options": [
+        "$I(1; 2)$",
+        "$I(2; 1)$",
+        "$I(-1; 2)$",
+        "$I(1; -1)$"
+      ],
+      "correctIndex": 0,
+      "explanation": "Đồ thị hàm phân thức $1/1$ có tiệm cận đứng $x = 1$ và tiệm cận ngang $y = 2$. Tâm đối xứng là giao điểm của hai đường tiệm cận nên có tọa độ $I(1; 2)$. Phương án B đảo ngược hoành độ và tung độ; C nhầm dấu TCĐ; D nhầm TCN."
+    },
+    {
+      "id": "t12-cd17c-q4",
+      "question": "[M1] (Điền đáp án số) Giao điểm của đồ thị hàm số $y = x^3 - 3x + 2$ với trục tung $Oy$ có tung độ bằng bao nhiêu?",
+      "options": [
+        "2",
+        "0",
+        "-2",
+        "1"
+      ],
+      "correctIndex": 0,
+      "explanation": "Giao điểm với trục tung $Oy$ có hoành độ $x = 0$. Thay $x = 0$ vào hàm số được $y = 0^3 - 3(0) + 2 = 2$. Các giá trị $0, -2, 1$ là bẫy nhầm sang hoành độ giao điểm hoặc điểm cực trị."
+    },
+    {
+      "id": "t12-cd17c-q5",
+      "question": "[M2] Có bao nhiêu giá trị nguyên của tham số $m$ để phương trình $x^3 - 3x^2 + 1 = m$ có đúng $3$ nghiệm thực phân biệt?",
+      "options": [
+        "$3$",
+        "$5$",
+        "$4$",
+        "$2$"
+      ],
+      "correctIndex": 0,
+      "explanation": "Xét $f(x) = x^3 - 3x^2 + 1 \\Rightarrow f'(x) = 3x^2 - 6x = 0 \\Leftrightarrow x = 0$ ($f(0) = 1$) hoặc $x = 2$ ($f(2) = -3$). Đường thẳng $y = m$ cắt đồ thị tại $3$ điểm phân biệt khi và chỉ khi $-3 < m < 1$. Vì $m \\in \\mathbb{Z}$ nên $m \\in \\{-2; -1; 0\\}$, có $3$ giá trị. Phương án B ($5$) do lấy cả hai đầu mút $-3$ và $1$ (khi đó chỉ có $2$ nghiệm)."
+    },
+    {
+      "id": "t12-cd17c-q6",
+      "question": "[M2] Số giao điểm của đồ thị hàm số $y = \\frac{2x + 1}{x - 1}$ và đường thẳng $d: y = x + 1$ là:",
+      "options": [
+        "$2$",
+        "$1$",
+        "$0$",
+        "$3$"
+      ],
+      "correctIndex": 0,
+      "explanation": "Phương trình hoành độ giao điểm (điều kiện $x \\ne 1$): $\\frac{2x + 1}{x - 1} = x + 1 \\Leftrightarrow 2x + 1 = x^2 - 1 \\Leftrightarrow x^2 - 2x - 2 = 0$. Phương trình bậc hai có $\\Delta' = 1 + 2 = 3 > 0$ và hai nghiệm $x = 1 \\pm \\sqrt{3}$ đều khác $1$. Vậy có $2$ giao điểm."
+    },
+    {
+      "id": "t12-cd17c-q7",
+      "question": "[M2] (Điền đáp án số) Gọi $I(x_I; y_I)$ là tâm đối xứng của đồ thị hàm số $y = x^3 - 6x^2 + 9x - 1$. Giá trị của tổng $x_I + y_I$ bằng bao nhiêu?",
+      "options": [
+        "3",
+        "1",
+        "2",
+        "5"
+      ],
+      "correctIndex": 0,
+      "explanation": "Tâm đối xứng của đồ thị hàm bậc ba là điểm uốn thỏa mãn $y'' = 0$. Ta có $y' = 3x^2 - 12x + 9$, $y'' = 6x - 12 = 0 \\Leftrightarrow x_I = 2$. Thay vào hàm số: $y_I = 2^3 - 6(2)^2 + 9(2) - 1 = 8 - 24 + 18 - 1 = 1$. Do đó $x_I + y_I = 2 + 1 = 3$. Các phương án $1, 2, 5$ sai do tính nhầm $y(2)$."
+    },
+    {
+      "id": "t12-cd17c-q8",
+      "question": "[M3] Cho hàm số $y = \\frac{x^2 - 2x + 5}{x - 1}$ có đồ thị $(C)$. Tiếp tuyến của $(C)$ tại điểm có hoành độ $x_0 = 2$ cắt hai trục tọa độ $Ox, Oy$ lần lượt tại $A, B$. Diện tích tam giác $OAB$ bằng:",
+      "options": [
+        "$\\frac{121}{6}$",
+        "$\\frac{121}{3}$",
+        "$\\frac{25}{6}$",
+        "$11$"
+      ],
+      "correctIndex": 0,
+      "explanation": "Viết lại $y = x - 1 + \\frac{4}{x - 1}$. Tại $x_0 = 2$ ta có $y_0 = 5$ và $y'(2) = 1 - \\frac{4}{(2 - 1)^2} = -3$. Phương trình tiếp tuyến tại $(2; 5)$ là $y = -3(x - 2) + 5 = -3x + 11$. Tiếp tuyến cắt $Ox$ tại $A\\left(\\frac{11}{3}; 0\\right)$ và $Oy$ tại $B(0; 11)$. Diện tích $S_{\\triangle OAB} = \\frac{1}{2} OA \\cdot OB = \\frac{1}{2}\\cdot\\frac{11}{3}\\cdot 11 = \\frac{121}{6}$. Phương án B quên nhân $\\frac{1}{2}$; C và D tính sai hệ số tiếp tuyến."
+    },
+    {
+      "id": "t12-cd17c-q9",
+      "question": "[M3] Cho hàm số bậc ba $y = ax^3 + bx^2 + cx + d$ ($a \\ne 0$) có đồ thị $(C)$ cắt trục tung tại điểm $(0; 1)$, đạt cực đại tại $x = 0$ và đạt cực tiểu tại $x = 2$ với giá trị cực tiểu $y_{CT} = -3$. Xét 4 khẳng định sau:\n(a) Hệ số $a > 0$ và $c = 0$.\n(b) Công thức của hàm số là $y = x^3 - 3x^2 + 1$.\n(c) Phương trình $|ax^3 + bx^2 + cx + d| = 2$ có đúng $4$ nghiệm thực phân biệt.\n(d) Tâm đối xứng của $(C)$ là điểm $I(1; 0)$.\nTổ hợp Đúng/Sai theo thứ tự (a)-(b)-(c)-(d) đúng là:",
+      "options": [
+        "Đúng – Đúng – Đúng – Sai",
+        "Đúng – Đúng – Sai – Sai",
+        "Đúng – Sai – Đúng – Sai",
+        "Đúng – Đúng – Đúng – Đúng"
+      ],
+      "correctIndex": 0,
+      "explanation": "Vì hàm đạt cực trị tại $x = 0, x = 2$ nên $y' = 3ax(x - 2) = 3ax^2 - 6ax$, suy ra $c = 0$ và $b = -3a$. Lại có $d = y(0) = 1$ và $y(2) = 8a + 4(-3a) + 1 = -4a + 1 = -3 \\Rightarrow a = 1$. Vậy $y = x^3 - 3x^2 + 1$. (a) Đúng. (b) Đúng. (c) Đúng vì đồ thị $y = |x^3 - 3x^2 + 1|$ có hai đỉnh cực trị lật lên bằng $1$ và $3$, nên đường thẳng $y = 2$ cắt tại $4$ điểm phân biệt. (d) Sai vì $x_I = 1 \\Rightarrow y_I = 1 - 3 + 1 = -1$, tức $I(1; -1)$."
+    },
+    {
+      "id": "t12-cd17c-q10",
+      "question": "[M3] (Điền đáp án số) Cho hàm số $y = \\frac{2x + 1}{x - 1}$ có đồ thị $(C)$. Có tất cả bao nhiêu điểm $M$ thuộc $(C)$ mà cả hoành độ và tung độ của $M$ đều là các số nguyên?",
+      "options": [
+        "4",
+        "2",
+        "6",
+        "3"
+      ],
+      "correctIndex": 0,
+      "explanation": "Chia đa thức được $y = 2 + \\frac{3}{x - 1}$. Để $x, y \\in \\mathbb{Z}$ thì $x - 1$ phải là ước nguyên của $3$, tức $x - 1 \\in \\{-3; -1; 1; 3\\}$. Tương ứng ta có $4$ giá trị $x \\in \\{-2; 0; 2; 4\\}$, cho $4$ điểm nguyên thuộc $(C)$. Các phương án $2, 6, 3$ sai do quên các ước âm của $3$."
     }
   ]
 }

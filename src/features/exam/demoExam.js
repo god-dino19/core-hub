@@ -6,8 +6,12 @@ import {
   DOC_HIEU_TSA_IDS,
 } from './readingComprehensionExam';
 import { HSA_VIETNAMESE_QUESTIONS, HSA_VIETNAMESE_IDS } from './hsaVietnameseExam';
+import { HSA_FULL_PRESET_BASE, HSA_FULL_QUESTIONS } from './hsaFullExam';
+import { TSA_FULL_PRESET, TSA_FULL_QUESTIONS } from './tsaFullExam';
 
 export const EXAM_PRESETS = [
+  HSA_FULL_PRESET_BASE,
+  TSA_FULL_PRESET,
   {
     id: 'TSA_MATH_12',
     title: 'Đề Thực chiến Tư duy Toán học TSA (12 câu • 5 định dạng)',
@@ -185,4 +189,6 @@ export const DEMO_QUESTIONS = {
   ...TSA_SCIENCE_QUESTIONS,
   ...READING_COMPREHENSION_QUESTIONS,
   ...HSA_VIETNAMESE_QUESTIONS,
+  ...HSA_FULL_QUESTIONS,
+  ...TSA_FULL_QUESTIONS,
 };

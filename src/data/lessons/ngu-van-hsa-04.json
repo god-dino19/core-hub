@@ -1,0 +1,139 @@
+{
+  "id": "ngu-van-hsa-04",
+  "subject": "ngu_van",
+  "grade": "12",
+  "scope": "HSA_ONLY",
+  "examScope": "HSA_ONLY",
+  "title": "Chuyên đề HSA 04: Điền từ đúng sắc thái phong cách & ngữ cảnh",
+  "estimatedMinutes": 15,
+  "visualModelId": "lit-hanviet-arena",
+  "tags": ["Ngữ văn 12", "HSA", "Điền từ", "Sắc thái phong cách", "Collocation"],
+  "essence3Min": "Ở dạng bài **Điền từ/cặp từ vào chỗ trống** (Câu 56–60 trong đề HSA), nhiều phương án nhiễu có nghĩa từ điển gần giống với đáp án đúng, nhưng lại **sai sắc thái phong cách** hoặc **lệch kết hợp từ tự nhiên (Collocation)**. Ví dụ, cả *\"nhìn nhận\"* và *\"chiêm ngưỡng\"* đều chỉ hành động quan sát, nhưng trước một *\"vấn đề kinh tế\"* ta phải dùng *\"nhìn nhận\"*, còn trước một *\"kiệt tác nghệ thuật\"* ta mới dùng *\"chiêm ngưỡng\"*.\n\nĐể chọn đúng 100%, cần kết hợp **3 bộ lọc ngữ cảnh**:\n\n1. **Bộ lọc Phong cách ngôn ngữ:** Xác định câu văn thuộc phong cách **Khoa học** (thuật ngữ chuẩn, khách quan), **Chính luận – Báo chí** (lập luận sắc sảo, từ ngữ xã hội), **Hành chính** (khuôn mẫu, trang trọng) hay **Nghệ thuật** (giàu hình ảnh, gợi cảm).\n2. **Bộ lọc Kết hợp từ (Collocation):** Kiểm tra xem từ điền vào có đi tự nhiên với danh từ/động từ/giới từ đứng ngay cạnh nó không (ví dụ: *phát huy + thế mạnh*, *khắc phục + hạn chế*, *nâng cao + nhận thức*, *bảo tồn + di sản*).\n3. **Bộ lọc Quan hệ logic giữa hai vế:** Nếu câu có 2 ô trống, phải xác định mối quan hệ giữa hai vế (đồng thuận bổ sung, tương phản đối lập, hay nguyên nhân – kết quả) trước khi chốt phương án.\n\n### Bảng đối chiếu Sắc thái phong cách & Kết hợp từ chuẩn trong HSA\n| Phong cách ngữ cảnh | Đặc trưng từ vựng cần chọn | Cặp kết hợp từ (Collocation) chuẩn | Lỗi lệch phong cách cần tránh |\n| --- | --- | --- | --- |\n| **Khoa học – Kỹ thuật** | Thuật ngữ chính xác, đơn nghĩa, trung tính | *Kiểm chứng giả thuyết, tối ưu hóa quy trình, luân canh cây trồng* | Dùng từ cảm tính, văn hoa (*tô vẽ giả thuyết, xoay vòng cây*) |\n| **Chính luận – Xã hội** | Từ Hán Việt giàu sức khái quát, lập luận | *Đảm bảo an ninh năng lượng, bình đẳng giới, tư duy phản biện* | Dùng khẩu ngữ suồng sã (*chắc cú năng lượng, cãi lại*) |\n| **Hành chính – Công vụ** | Khuôn mẫu, trang trọng, rõ trách nhiệm | *Ban hành nghị quyết, thẩm định hồ sơ, chỉnh đốn kỷ cương* | Dùng từ biểu cảm cá nhân (*khen ngợi hồ sơ, sửa lưng*) |\n| **Nghệ thuật – Tản văn** | Từ láy, từ gợi hình, gợi cảm, giàu nhạc điệu | *Lắng đọng ký ức, xao xuyến bâng khuâng, ánh sáng dịu êm* | Dùng thuật ngữ khô khan (*lưu trữ dữ liệu ký ức*) |",
+  "coreFormulas": [
+    {
+      "label": "Quy trình 3 bước chọn từ đúng ngữ cảnh",
+      "latex": "\\text{Xác định Từ loại} \\rightarrow \\text{Kiểm tra Collocation} \\rightarrow \\text{Đối chiếu Sắc thái phong cách}",
+      "note": "Nếu có 2 ô trống, luôn kiểm tra ô trống thứ 2 để loại nhanh 2–3 phương án nhiễu."
+    },
+    {
+      "label": "Quy tắc đồng nhất sắc thái trong cấu trúc song hành",
+      "latex": "A \\;\\text{và}\\; B \\Rightarrow \\text{Sắc thái}(A) \\approx \\text{Sắc thái}(B)",
+      "note": "Không ghép một từ khẩu ngữ bình dân song hành với một thuật ngữ Hán Việt trang trọng."
+    },
+    {
+      "label": "Tín hiệu quan hệ từ đảo chiều",
+      "latex": "\\text{Không những... mà còn (Bổ sung)} \\;\\neq\\; \\text{Tuy nhiên / Trái lại / Ngược lại (Tương phản)}",
+      "note": "Đọc kỹ dấu chấm phẩy và các liên từ chuyển ý giữa hai vế."
+    }
+  ],
+  "hsaStream": {
+    "focus": "Chọn từ hoặc cặp từ thích hợp nhất về ngữ nghĩa, kết hợp từ và sắc thái phong cách để hoàn chỉnh câu đơn HSA.",
+    "tips": [
+      "Khi phân vân giữa hai từ đồng nghĩa, hãy thử ghép từng từ với giới từ hoặc danh từ đi kèm ngay sau ô trống.",
+      "Chú ý các cặp từ hay bị đánh tráo sắc thái khen/chê (ví dụ: *kiên định* vs *bảo thủ*; *phóng khoáng* vs *buông thả*; *tự tin* vs *tự phụ*)."
+    ],
+    "miniExample": "Trong câu *\"Nhà nghiên cứu cần giữ thái độ _______ khi đánh giá các tư liệu lịch sử gây tranh cãi\"*, từ đúng là **khách quan** (phong cách khoa học), loại bỏ *vô tư* (khẩu ngữ) hay *thờ ơ* (tiêu cực)."
+  },
+  "practice": [
+    {
+      "id": "ngu-van-hsa-04-q1",
+      "question": "[M1] Chọn cặp từ thích hợp nhất điền vào chỗ trống: *\"Để thích ứng với thị trường lao động hiện đại, sinh viên cần chủ động _______ kiến thức chuyên môn và rèn luyện kỹ năng _______.\"*",
+      "options": [
+        "trau dồi / thích nghi",
+        "mua bán / giải trí",
+        "tích trữ / phán xét",
+        "ghi nhớ / sao chép"
+      ],
+      "correctIndex": 0,
+      "explanation": "Đáp án A: *\"Trau dồi kiến thức\"* và *\"kỹ năng thích nghi\"* là các kết hợp từ chuẩn mực, phù hợp với ngữ cảnh giáo dục – nghề nghiệp."
+    },
+    {
+      "id": "ngu-van-hsa-04-q2",
+      "question": "[M1] Chọn từ thích hợp nhất điền vào chỗ trống trong câu văn miêu tả: *\"Mỗi độ thu về, hương hoa sữa dịu nhẹ lại khiến lòng người _______ nhớ về những con phố cũ.\"*",
+      "options": ["xao xuyến", "náo loạn", "hoảng hốt", "căng thẳng"],
+      "correctIndex": 0,
+      "explanation": "Đáp án A (xao xuyến): Phù hợp với sắc thái trữ tình, nhẹ nhàng của nỗi nhớ trong ngữ cảnh mùa thu."
+    },
+    {
+      "id": "ngu-van-hsa-04-q3",
+      "question": "[M1] Chọn cặp từ thích hợp nhất điền vào chỗ trống: *\"Mạng xã hội mang lại cơ hội kết nối rộng mở nhưng cũng tiềm ẩn nhiều _______ về thông tin giả nếu người dùng thiếu tư duy _______.\"*",
+      "options": [
+        "lợi ích / cảm tính",
+        "rủi ro / phản biện",
+        "thành công / thụ động",
+        "niềm vui / máy móc"
+      ],
+      "correctIndex": 1,
+      "explanation": "Đáp án B: Quan hệ tương phản (*nhưng cũng...*) đòi hỏi vế sau nêu mặt trái (*rủi ro*) và giải pháp nhận thức (*tư duy phản biện*)."
+    },
+    {
+      "id": "ngu-van-hsa-04-q4",
+      "question": "[M2] Chọn từ có sắc thái phong cách phù hợp nhất với văn bản khoa học: *\"Trước khi đưa ra kết luận chính thức, nhóm tác giả đã tiến hành _______ mô hình dự báo trên ba bộ dữ liệu độc lập.\"*",
+      "options": ["ngắm nghía", "kiểm chứng", "tưởng tượng", "bàn tán"],
+      "correctIndex": 1,
+      "explanation": "Đáp án B (kiểm chứng): Là thuật ngữ khoa học chuẩn xác chỉ thao tác đối chiếu mô hình với dữ liệu thực tế."
+    },
+    {
+      "id": "ngu-van-hsa-04-q5",
+      "question": "[M2] Chọn cặp từ thích hợp nhất điền vào chỗ trống: *\"Sự phát triển kinh tế chỉ thực sự _______ khi đi đôi với việc _______ môi trường sinh thái và bảo đảm công bằng xã hội.\"*",
+      "options": [
+        "bền vững / bảo vệ",
+        "tạm bợ / khai thác",
+        "chậm chạp / tàn phá",
+        "rực rỡ / bỏ mặc"
+      ],
+      "correctIndex": 0,
+      "explanation": "Đáp án A: *\"Phát triển bền vững\"* và *\"bảo vệ môi trường sinh thái\"* là cặp kết hợp từ chuẩn của văn bản chính luận – xã hội."
+    },
+    {
+      "id": "ngu-van-hsa-04-q6",
+      "question": "[M2] Chọn từ thích hợp nhất điền vào chỗ trống: *\"Dù trải qua nhiều thăng trầm của lịch sử, những làn điệu dân ca vẫn giữ được sức sống _______ trong đời sống tinh thần của cộng đồng.\"*",
+      "options": ["bền bỉ", "mong manh", "nhất thời", "lạnh lẽo"],
+      "correctIndex": 0,
+      "explanation": "Đáp án A (bền bỉ): Vế trước có *\"Dù trải qua nhiều thăng trầm\"*, nên vế sau cần tính từ khẳng định sự tồn tại lâu dài, dẻo dai (*sức sống bền bỉ*)."
+    },
+    {
+      "id": "ngu-van-hsa-04-q7",
+      "question": "[M2] Chọn cặp từ thích hợp nhất điền vào chỗ trống: *\"Trong tranh luận học thuật, sự _______ không nằm ở việc nói lớn tiếng mà ở khả năng đưa ra lập luận _______ và dẫn chứng xác thực.\"*",
+      "options": [
+        "thuyết phục / sắc bén",
+        "áp đặt / cảm tính",
+        "lúng túng / mơ hồ",
+        "thành công / cẩu thả"
+      ],
+      "correctIndex": 0,
+      "explanation": "Đáp án A: *\"Sự thuyết phục\"* đối lập với *\"nói lớn tiếng\"*, còn *\"lập luận sắc bén\"* song hành chuẩn mực với *\"dẫn chứng xác thực\"*."
+    },
+    {
+      "id": "ngu-van-hsa-04-q8",
+      "question": "[M3] Chọn cặp từ thích hợp nhất để hoàn chỉnh câu văn chính luận: *\"Đổi mới phương pháp dạy học không phải là _______ hoàn toàn các giá trị truyền thống, mà là quá trình _______ có chọn lọc những tinh hoa xưa trong điều kiện mới.\"*",
+      "options": [
+        "phủ nhận / kế thừa",
+        "sao chép / xóa bỏ",
+        "tôn vinh / từ chối",
+        "bảo lưu / chia tách"
+      ],
+      "correctIndex": 0,
+      "explanation": "Đáp án A: Cấu trúc đối lập *\"không phải... mà là...\"* yêu cầu cặp động từ trái chiều hợp lý về tư duy văn hóa: không *phủ nhận* hoàn toàn mà *kế thừa* có chọn lọc."
+    },
+    {
+      "id": "ngu-van-hsa-04-q9",
+      "question": "[M3] Chọn từ thích hợp nhất điền vào chỗ trống trong văn bản hành chính: *\"Các đơn vị trực thuộc cần nghiêm túc _______ nguyên nhân chậm tiến độ và đề xuất biện pháp khắc phục trước ngày 15.\"*",
+      "options": ["tâm sự", "kiểm điểm", "kể lể", "than phiền"],
+      "correctIndex": 1,
+      "explanation": "Đáp án B (kiểm điểm): Mang sắc thái hành chính – công vụ trang trọng, chỉ việc tự xem xét trách nhiệm và nguyên nhân sai sót."
+    },
+    {
+      "id": "ngu-van-hsa-04-q10",
+      "question": "[M3] Chọn cặp từ điền vào chỗ trống vừa đảm bảo quan hệ logic, vừa chuẩn sắc thái nghệ thuật: *\"Ngôn ngữ thơ ca không nhằm _______ hiện thực một cách khô khan như biên bản, mà hướng tới việc _______ những rung động tinh tế nhất của tâm hồn.\"*",
+      "options": [
+        "sao chụp / khơi gợi",
+        "tô hồng / che giấu",
+        "mô phỏng / thống kê",
+        "phản ánh / loại bỏ"
+      ],
+      "correctIndex": 0,
+      "explanation": "Đáp án A: *\"Sao chụp hiện thực một cách khô khan\"* diễn tả chính xác tính chất cơ học đối lập với nghệ thuật; *\"khơi gợi những rung động tinh tế\"* khớp hoàn toàn với chức năng thẩm mỹ của thơ ca."
+    }
+  ]
+}

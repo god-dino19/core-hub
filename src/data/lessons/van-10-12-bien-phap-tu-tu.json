@@ -96,6 +96,66 @@
       ],
       "correctIndex": 0,
       "explanation": "Đáp án A: Ở Câu (1), *sen* gắn mùa hạ, *cúc* gắn mùa thu theo quan hệ tương cận (Hoán dụ). Ở Câu (2), hình ảnh chiếc lá rụng trên mái ngói mang ý nghĩa biểu tượng cho quyền được ký ức."
+    },
+    {
+      "id": "van-c2-q6",
+      "question": "[M1] Trong hai câu thơ *\"Lom khom dưới núi tiều vài chú / Lác đác bên sông chợ mấy nhà\"* (Bà Huyện Thanh Quan), biện pháp tu từ cú pháp nào được sử dụng nổi bật nhất?",
+      "options": [
+        "Nói giảm nói tránh",
+        "Đảo ngữ kết hợp phép đối",
+        "Câu hỏi tu từ",
+        "Chêm xen"
+      ],
+      "correctIndex": 1,
+      "explanation": "Đáp án B: Hai từ láy tượng hình *lom khom*, *lác đác* (vị ngữ) được đảo lên đầu câu trước chủ ngữ (*tiều vài chú*, *chợ mấy nhà*), đồng thời hai câu đối nhau chỉnh tề cả về thanh điệu, từ loại và hình ảnh."
+    },
+    {
+      "id": "van-c2-q7",
+      "question": "[M2] Câu văn *\"Bác sĩ vừa mới rời đi — người đã thức trắng hai đêm liền bên giường bệnh — để lại cho cả khoa một sự nể trọng thầm lặng\"* sử dụng biện pháp tu từ nào (theo chương trình GDPT 2018)?",
+      "options": [
+        "Nghịch ngữ",
+        "Nói mỉa",
+        "Chêm xen",
+        "Hoán dụ"
+      ],
+      "correctIndex": 2,
+      "explanation": "Đáp án C (Chêm xen): Bộ phận *\"— người đã thức trắng hai đêm liền bên giường bệnh —\"* được tách bằng cặp gạch ngang để bổ sung thông tin giải thích cho chủ ngữ *Bác sĩ*, làm nổi bật sự tận tụy."
+    },
+    {
+      "id": "van-c2-q8",
+      "question": "[M2] Cách diễn đạt *\"hạnh phúc của một tang gia\"* (Vũ Trọng Phụng) là ví dụ điển hình cho biện pháp tu từ nào?",
+      "options": [
+        "Nghịch ngữ (kết hợp hai khái niệm đối lập nhau về bản chất)",
+        "Nói giảm nói tránh",
+        "Nhân hóa",
+        "Điệp cấu trúc"
+      ],
+      "correctIndex": 0,
+      "explanation": "Đáp án A (Nghịch ngữ): *Hạnh phúc* (niềm vui) và *tang gia* (nỗi đau mất mát) vốn mâu thuẫn, loại trừ nhau; việc ghép chung phơi bày sự giả dối, vô đạo đức của xã hội thượng lưu rởm."
+    },
+    {
+      "id": "van-c2-q9",
+      "question": "[M3] Trong câu *\"Ôi, một công trình vĩ đại biết bao khi người ta bỏ ra hàng chục tỉ đồng chỉ để dựng lên một cổng chào trống rỗng giữa cánh đồng hoang!\"*, biện pháp tu từ chủ đạo và thái độ của tác giả là gì?",
+      "options": [
+        "Nói quá — ca ngợi quy mô hoành tráng của công trình kiến trúc.",
+        "Nói mỉa — dùng lời khen bề mặt (*vĩ đại biết bao*) để châm biếm sự lãng phí, phô trương hình thức.",
+        "So sánh — đối chiếu cổng chào với cánh đồng hoang.",
+        "Chêm xen — giải thích chi phí xây dựng."
+      ],
+      "correctIndex": 1,
+      "explanation": "Đáp án B (Nói mỉa): Sự đối lập giữa tính từ ca ngợi (*vĩ đại biết bao*) với thực tế phi lý (*hàng chục tỉ đồng chỉ để dựng cổng chào trống rỗng*) tạo nên sắc thái mỉa mai, phê phán."
+    },
+    {
+      "id": "van-c2-q10",
+      "question": "[M3] Xác định sự khác biệt về cơ chế chuyển nghĩa giữa từ *\"mặt trời\"* trong câu (1) *\"Ngày ngày mặt trời đi qua trên lăng / Thấy một mặt trời trong lăng rất đỏ\"* (Viễn Phương) và từ *\"áo chàm\"* trong câu (2) *\"Áo chàm đưa buổi phân li\"* (Tố Hữu):",
+      "options": [
+        "Cả hai đều là hoán dụ dựa trên quan hệ gần gũi thực tế.",
+        "\"Mặt trời\" thứ hai trong (1) là ẩn dụ (tương đồng về ánh sáng, lý tưởng soi đường); \"Áo chàm\" trong (2) là hoán dụ (dấu hiệu trang phục chỉ đồng bào Việt Bắc).",
+        "\"Mặt trời\" trong (1) là hoán dụ; \"Áo chàm\" trong (2) là nhân hóa.",
+        "Cả hai đều là nói quá nhằm phóng đại hình tượng nhân vật."
+      ],
+      "correctIndex": 1,
+      "explanation": "Đáp án B: Ở (1), Bác Hồ được ví như *mặt trời* vì sự tương đồng về nguồn sáng dẫn đường và sức sống (Ẩn dụ). Ở (2), *áo chàm* là trang phục đặc trưng gắn liền với người dân Việt Bắc (Hoán dụ lấy dấu hiệu sự vật chỉ con người)."
     }
   ],
   "visualModelId": "lit-rhetoric-decoder"

@@ -91,6 +91,66 @@
       ],
       "correctIndex": 1,
       "explanation": "Đáp án B: Bản chất đánh đổi giữa điểm nhìn hạn tri (chân thực, tò mò) và toàn trí (bao quát tâm lý đa chiều)."
+    },
+    {
+      "id": "van-c4-q6",
+      "question": "[M1 – Thể loại Kịch] Trong văn bản kịch bản văn học (GDPT 2018), thành phần nào thường được in nghiêng và đặt trong ngoặc đơn để mô tả hành động, cử chỉ, bối cảnh hoặc sắc thái giọng nói của nhân vật?",
+      "options": [
+        "Chủ thể trữ tình",
+        "Lời chỉ dẫn sân khấu",
+        "Điểm nhìn toàn trí",
+        "Vần lưng và nhịp thơ"
+      ],
+      "correctIndex": 1,
+      "explanation": "Đáp án B (Lời chỉ dẫn sân khấu): Là thành phần đặc trưng của kịch, cung cấp thông tin về bối cảnh, hành động, thái độ nhân vật để người đọc/đạo diễn hình dung không gian kịch."
+    },
+    {
+      "id": "van-c4-q7",
+      "question": "[M1 – Thể loại Kí] Đặc trưng nổi bật nhất phân biệt thể loại **tản văn, tùy bút** (thuộc loại hình Kí) với truyện ngắn hư cấu là gì?",
+      "options": [
+        "Luôn có xung đột kịch căng thẳng và lời chỉ dẫn sân khấu.",
+        "Đề cao cái tôi trữ tình chân thực, ghi chép người thật việc thật kết hợp giàu chất suy tưởng, trữ tình.",
+        "Bắt buộc phải viết theo thể thơ lục bát có vần chân.",
+        "Chỉ sử dụng số liệu thống kê hành chính, không có cảm xúc cá nhân."
+      ],
+      "correctIndex": 1,
+      "explanation": "Đáp án B: Kí (tản văn, tùy bút) lấy điểm tựa từ cái tôi trữ tình trực tiếp và sự quan sát đời sống chân thực kết hợp suy tư cá nhân, khác với cốt truyện hư cấu của truyện ngắn."
+    },
+    {
+      "id": "van-c4-q8",
+      "question": "[M2 – Thơ trữ tình] Khi phân tích một bài thơ mới ngoài SGK, việc theo dõi sự chuyển biến tâm lý của chủ thể trữ tình từ khổ đầu đến khổ kết được gọi là xác định yếu tố nào?",
+      "options": [
+        "Mạch cảm xúc",
+        "Cốt truyện thắt nút",
+        "Lời đối thoại kịch",
+        "Thao tác bác bỏ"
+      ],
+      "correctIndex": 0,
+      "explanation": "Đáp án A (Mạch cảm xúc): Là dòng chảy, sự vận động và biến chuyển tâm trạng của chủ thể trữ tình xuyên suốt bài thơ từ mở đầu đến kết thúc."
+    },
+    {
+      "id": "van-c4-q9",
+      "question": "[M2 – Lời trần thuật] Đọc đoạn trích truyện ngắn: *\"Bà lão nhìn ra ngõ. Chiều nay trời lại nổi gió rồi. Chẳng biết thằng Út ngoài đảo có đủ áo ấm không, hay nó lại chủ quan như hồi ở nhà.\"* Câu văn in nghiêng tâm trạng *\"Chẳng biết thằng Út...\"* dù không đặt trong ngoặc kép vẫn hòa vào giọng người kể ngôi thứ ba là kiểu lời trần thuật nào?",
+      "options": [
+        "Lời đối thoại trực tiếp",
+        "Lời nửa trực tiếp (kết hợp giọng người kể và dòng ý thức nhân vật)",
+        "Lời chỉ dẫn sân khấu",
+        "Lời văn bản hành chính"
+      ],
+      "correctIndex": 1,
+      "explanation": "Đáp án B (Lời nửa trực tiếp): Là hình thức lời kể ngôi thứ ba nhưng mượn giọng điệu, suy nghĩ, cảm xúc chủ quan của chính nhân vật mà không dùng dấu ngoặc kép hay gạch đầu dòng."
+    },
+    {
+      "id": "van-c4-q10",
+      "question": "[M3 – Đúng/Sai TSA All-or-Nothing] Xét 4 mệnh đề về đặc trưng thể loại ngoài SGK: (a) *Một bài thơ không có đại từ \"tôi\" hay \"ta\" nghĩa là bài thơ đó không có chủ thể trữ tình*; (b) *Điểm nhìn ngôi thứ nhất hạn tri tạo cảm giác chân thực, gần gũi nhưng bị giới hạn hiểu biết về nội tâm nhân vật khác*; (c) *Xung đột kịch là động lực thúc đẩy hành động và bộc lộ tính cách nhân vật trong kịch*; (d) *Đọc kịch chỉ cần đọc lời thoại, có thể bỏ qua lời chỉ dẫn sân khấu*. Tổ hợp đúng là:",
+      "options": [
+        "(a) Sai, (b) Đúng, (c) Đúng, (d) Sai",
+        "(a) Đúng, (b) Đúng, (c) Đúng, (d) Sai",
+        "(a) Sai, (b) Sai, (c) Đúng, (d) Sai",
+        "(a) Sai, (b) Đúng, (c) Sai, (d) Đúng"
+      ],
+      "correctIndex": 0,
+      "explanation": "Đáp án A: (a) Sai (chủ thể trữ tình vẫn tồn tại ở dạng ẩn mình qua góc nhìn, giọng điệu); (b) Đúng; (c) Đúng; (d) Sai (lời chỉ dẫn sân khấu rất quan trọng để nắm tâm lý và bối cảnh kịch)."
     }
   ]
 }

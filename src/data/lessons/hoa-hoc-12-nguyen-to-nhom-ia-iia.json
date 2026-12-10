@@ -32,6 +32,21 @@
       "label": "Ba dạng thạch cao & Làm mềm nước cứng",
       "latex": "\\text{CaSO}_4\\cdot 2\\text{H}_2\\text{O}\\ (\\text{sống}); \\quad \\text{CaSO}_4\\cdot 0,5\\text{H}_2\\text{O}\\ (\\text{nung}); \\quad \\text{CaSO}_4\\ (\\text{khan})",
       "note": "Thạch cao nung dùng bó bột gãy xương, đúc tượng. Nước cứng tạm thời ($\\text{HCO}_3^-$) làm mềm bằng đun sôi hoặc $\\text{Ca(OH)}_2$ vừa đủ; nước cứng vĩnh cửu ($\\text{Cl}^-, \\text{SO}_4^{2-}$) và toàn phần dùng $\\text{Na}_2\\text{CO}_3, \\text{Na}_3\\text{PO}_4$ hoặc nhựa trao đổi ion."
+    },
+    {
+      "label": "Phân dạng & Ví dụ mẫu — Dạng 1: Bảo toàn nguyên tố Na trong quy trình Solvay",
+      "latex": "2\\text{NaCl} \\xrightarrow{H_1} 2\\text{NaHCO}_3 \\xrightarrow{H_2} \\text{Na}_2\\text{CO}_3",
+      "note": "**Phương pháp 3 bước**:\n- Bước 1: Tính số mol $\\text{NaCl}$ ($M = 58,5$) ban đầu hoặc số mol $\\text{Na}_2\\text{CO}_3$ ($M = 106$) cần điều chế.\n- Bước 2: Dùng bảo toàn nguyên tố $\\text{Na}$: $n_{\\text{Na}_2\\text{CO}_3\\text{ lý thuyết}} = \\frac{1}{2} n_{\\text{NaCl}}$.\n- Bước 3: Nhân tích hiệu suất $H_1 \\cdot H_2$ (tính thuận) hoặc chia cho $H_1 \\cdot H_2$ (tính ngược).\n\n**Ví dụ mẫu**: Từ $117\\text{ tấn}$ $\\text{NaCl}$ tinh khiết sản xuất soda $\\text{Na}_2\\text{CO}_3$ qua 2 giai đoạn với hiệu suất lần lượt $75\\%$ và $80\\%$. Tính khối lượng $\\text{Na}_2\\text{CO}_3$ thu được.\n\n**Lời giải chi tiết**: $n_{\\text{NaCl}} = 2\\text{ Mmol} \\implies n_{\\text{Na}_2\\text{CO}_3} = \\frac{2}{2} \\times 0,75 \\times 0,80 = 0,60\\text{ Mmol} \\implies m = 0,60 \\times 106 = 63,6\\text{ tấn}$."
+    },
+    {
+      "label": "Phân dạng & Ví dụ mẫu — Dạng 2: Tính lượng hóa chất làm mềm nước cứng",
+      "latex": "n_{\\text{Na}_2\\text{CO}_3} = n_{\\text{Ca}^{2+}} + n_{\\text{Mg}^{2+}} \\quad (\\text{hoặc } n_{\\text{Ca(OH)}_2} = \\frac{1}{2} n_{\\text{HCO}_3^-}\\text{ cho nước cứng tạm thời})",
+      "note": "**Phương pháp 3 bước**:\n- Bước 1: Quy đổi thể tích nước cứng (từ $\\text{m}^3$ sang lít: $1\\text{ m}^3 = 1000\\text{ L}$) và tính tổng số mol $\\text{Ca}^{2+}, \\text{Mg}^{2+}$.\n- Bước 2: Xác định loại nước cứng (tạm thời dùng $\\text{Ca(OH)}_2$ vừa đủ; vĩnh cửu/toàn phần dùng $\\text{Na}_2\\text{CO}_3$ hoặc $\\text{Na}_3\\text{PO}_4$).\n- Bước 3: Tính khối lượng hóa chất tối thiểu theo tỉ lệ kết tủa $1 : 1$ với $\\text{CO}_3^{2-}$ (hoặc $3\\text{ M}^{2+} : 2\\text{ PO}_4^{3-}$).\n\n**Ví dụ mẫu**: Để làm mềm $5\\text{ m}^3$ nước cứng chứa $\\text{Ca}^{2+}\\ 0,003\\text{ M}$ và $\\text{Mg}^{2+}\\ 0,001\\text{ M}$ cần tối thiểu bao nhiêu gam $\\text{Na}_2\\text{CO}_3$?\n\n**Lời giải chi tiết**: $n_{\\text{M}^{2+}} = 5000 \\times (0,003 + 0,001) = 20\\text{ mol} \\implies m_{\\text{Na}_2\\text{CO}_3} = 20 \\times 106 = 2120\\text{ g} = 2,12\\text{ kg}$."
+    },
+    {
+      "label": "Phân dạng & Ví dụ mẫu — Dạng 3: Kim loại kiềm / kiềm thổ tác dụng với H2O (bảo toàn electron)",
+      "latex": "n_{\\text{H}_2} = \\frac{1}{2} n_{\\text{OH}^-\\text{ tạo thành}} = \\frac{1}{2} (n_{\\text{IA}} + 2n_{\\text{IIA}})",
+      "note": "**Phương pháp 3 bước**:\n- Bước 1: Tính $n_{\\text{H}_2}$ sinh ra từ kim loại tác dụng với nước.\n- Bước 2: Suy ra $n_{\\text{OH}^-} = 2n_{\\text{H}_2}$ (dùng tính $\\text{pH}$ dung dịch hoặc lượng kết tủa khi sục $\\text{CO}_2$ / tác dụng acid).\n- Bước 3: Kiểm tra độ tan của hydroxide ($\\text{Be}, \\text{Mg}$ hầu như không tan trong nước lạnh; $\\text{Ca(OH)}_2$ ít tan).\n\n**Ví dụ mẫu**: Hòa tan hoàn toàn $4,6\\text{ g}$ $\\text{Na}$ vào nước thu được $200\\text{ mL}$ dung dịch $X$. Tính nồng độ mol của dung dịch $X$.\n\n**Lời giải chi tiết**: $n_{\\text{Na}} = 0,2\\text{ mol} \\implies n_{\\text{NaOH}} = 0,2\\text{ mol} \\implies C_M = 0,2 / 0,2 = 1,0\\text{ M}$."
     }
   ],
   "hsaStream": {
@@ -53,7 +68,7 @@
   "practice": [
     {
       "id": "hh12-c19-q1",
-      "question": "Khi đốt nóng muối của ion kim loại nào sau đây trên ngọn lửa không màu sẽ quan sát thấy màu vàng đặc trưng?",
+      "question": "[M1] Khi đốt nóng muối của ion kim loại nào sau đây trên ngọn lửa không màu sẽ quan sát thấy màu vàng đặc trưng?",
       "options": [
         "$\\text{K}^+$",
         "$\\text{Na}^+$",
@@ -61,11 +76,11 @@
         "$\\text{Ca}^{2+}$"
       ],
       "correctIndex": 1,
-      "explanation": "Màu ngọn lửa đặc trưng: $\\text{Na}^+$ màu vàng, $\\text{K}^+$ màu tím nhạt, $\\text{Ca}^{2+}$ màu đỏ cam, $\\text{Ba}^{2+}$ màu lục. Chốt đáp án B."
+      "explanation": "Màu ngọn lửa đặc trưng: $\\text{Na}^+$ màu vàng, $\\text{K}^+$ màu tím nhạt, $\\text{Ca}^{2+}$ màu đỏ cam, $\\text{Ba}^{2+}$ màu xanh lục. Các phương án A, C, D không cho màu vàng."
     },
     {
       "id": "hh12-c19-q2",
-      "question": "Chất nào sau đây làm mềm được cả nước cứng tạm thời lẫn nước cứng vĩnh cửu?",
+      "question": "[M1] Chất nào sau đây làm mềm được cả nước cứng tạm thời lẫn nước cứng vĩnh cửu?",
       "options": [
         "$\\text{HCl}$",
         "$\\text{Ca(OH)}_2$",
@@ -73,11 +88,11 @@
         "$\\text{NaCl}$"
       ],
       "correctIndex": 2,
-      "explanation": "$\\text{Na}_2\\text{CO}_3$ cung cấp $\\text{CO}_3^{2-}$ kết tủa hoàn toàn $\\text{Ca}^{2+}, \\text{Mg}^{2+}$ trong mọi loại nước cứng; $\\text{Ca(OH)}_2$ không làm mềm được nước cứng vĩnh cửu; $\\text{HCl}$ không loại bỏ ion $\\text{Ca}^{2+}, \\text{Mg}^{2+}$. Chốt đáp án C."
+      "explanation": "$\\text{Na}_2\\text{CO}_3$ cung cấp $\\text{CO}_3^{2-}$ kết tủa hoàn toàn $\\text{Ca}^{2+}, \\text{Mg}^{2+}$ trong mọi loại nước cứng; $\\text{Ca(OH)}_2$ không làm mềm được nước cứng vĩnh cửu; $\\text{HCl}$ và $\\text{NaCl}$ không loại bỏ được ion $\\text{Ca}^{2+}, \\text{Mg}^{2+}$."
     },
     {
       "id": "hh12-c19-q3",
-      "question": "Xét quy trình Solvay sản xuất soda ($\\text{Na}_2\\text{CO}_3$) trong công nghiệp:\n(a) Nguyên liệu đầu vào chính của quy trình Solvay gồm đá vôi ($\\text{CaCO}_3$) và muối ăn ($\\text{NaCl}$).\n(b) Trong giai đoạn kết tinh, $\\text{NaHCO}_3$ tách ra trước do có độ tan trong nước thấp hơn các muối còn lại ở nhiệt độ thấp.\n(c) Khí $\\text{NH}_3$ được tái chế bằng cách cho dung dịch $\\text{NH}_4\\text{Cl}$ tác dụng với vôi tôi $\\text{Ca(OH)}_2$.\n(d) Trong quy trình Solvay, không phát sinh bất kỳ sản phẩm phụ muối thải nào.\nCác nhận định đúng là:",
+      "question": "[M2] Xét quy trình Solvay sản xuất soda ($\\text{Na}_2\\text{CO}_3$) trong công nghiệp:\n(a) Nguyên liệu đầu vào chính của quy trình Solvay gồm đá vôi ($\\text{CaCO}_3$) và muối ăn ($\\text{NaCl}$).\n(b) Trong giai đoạn kết tinh, $\\text{NaHCO}_3$ tách ra trước do có độ tan trong nước thấp hơn các muối còn lại ở nhiệt độ thấp.\n(c) Khí $\\text{NH}_3$ được tái chế bằng cách cho dung dịch $\\text{NH}_4\\text{Cl}$ tác dụng với vôi tôi $\\text{Ca(OH)}_2$.\n(d) Trong quy trình Solvay, không phát sinh bất kỳ sản phẩm phụ muối thải nào.\nCác nhận định đúng là:",
       "options": [
         "(a), (b), (c)",
         "(a), (b), (d)",
@@ -85,11 +100,11 @@
         "(a), (c), (d)"
       ],
       "correctIndex": 0,
-      "explanation": "(a) Đúng: Đá vôi cung cấp $\\text{CO}_2$ và $\\text{CaO}$ (tạo $\\text{Ca(OH)}_2$); muối ăn cung cấp $\\text{Na}^+$.\n(b) Đúng.\n(c) Đúng ($2\\text{NH}_4\\text{Cl} + \\text{Ca(OH)}_2 \\rightarrow \\text{CaCl}_2 + 2\\text{NH}_3 + 2\\text{H}_2\\text{O}$).\n(d) Sai: Quy trình thải ra sản phẩm phụ là muối $\\text{CaCl}_2$.\nVậy các nhận định đúng là (a), (b), (c)."
+      "explanation": "(a) **Đúng**: Đá vôi cung cấp $\\text{CO}_2$ và $\\text{CaO}$ (tạo $\\text{Ca(OH)}_2$); muối ăn cung cấp $\\text{Na}^+$.\n(b) **Đúng**.\n(c) **Đúng** ($2\\text{NH}_4\\text{Cl} + \\text{Ca(OH)}_2 \\rightarrow \\text{CaCl}_2 + 2\\text{NH}_3 + 2\\text{H}_2\\text{O}$).\n(d) **Sai**: Quy trình thải ra sản phẩm phụ là muối $\\text{CaCl}_2$.\nCác phương án B, C, D sai vì chứa nhận định (d)."
     },
     {
       "id": "hh12-c19-q4",
-      "question": "Một nguồn nước cứng chứa đồng thời $\\text{Ca}^{2+}$ nồng độ $0,004\\text{ M}$ và $\\text{Mg}^{2+}$ nồng độ $0,002\\text{ M}$ (cùng các anion $\\text{Cl}^-, \\text{SO}_4^{2-}$). Để làm mềm hoàn toàn $10\\text{ m}^3$ ($10\\,000\\text{ L}$) nước cứng này bằng $\\text{Na}_2\\text{CO}_3$ khan, cần dùng tối thiểu bao nhiêu kg $\\text{Na}_2\\text{CO}_3$?",
+      "question": "[M2] Một nguồn nước cứng chứa đồng thời $\\text{Ca}^{2+}$ nồng độ $0,004\\text{ M}$ và $\\text{Mg}^{2+}$ nồng độ $0,002\\text{ M}$ (cùng các anion $\\text{Cl}^-, \\text{SO}_4^{2-}$). Để làm mềm hoàn toàn $10\\text{ m}^3$ ($10\\,000\\text{ L}$) nước cứng này bằng $\\text{Na}_2\\text{CO}_3$ khan, cần dùng tối thiểu bao nhiêu kg $\\text{Na}_2\\text{CO}_3$?",
       "options": [
         "$4,24\\text{ kg}$",
         "$6,36\\text{ kg}$",
@@ -97,11 +112,11 @@
         "$3,18\\text{ kg}$"
       ],
       "correctIndex": 1,
-      "explanation": "Bước 1: Tổng nồng độ cation gây cứng: $0,004 + 0,002 = 0,006\\text{ M}$.\nBước 2: Tổng số mol $\\text{Ca}^{2+}$ và $\\text{Mg}^{2+}$ trong $10\\,000\\text{ L}$ nước: $n_{\\text{M}^{2+}} = 0,006 \\times 10\\,000 = 60\\text{ mol}$.\nBước 3: Theo $\\text{M}^{2+} + \\text{CO}_3^{2-} \\rightarrow \\text{MCO}_3\\downarrow$, cần $n_{\\text{Na}_2\\text{CO}_3} = 60\\text{ mol} \\implies m_{\\text{Na}_2\\text{CO}_3} = 60 \\times 106 = 6360\\text{ g} = 6,36\\text{ kg}$. Chốt đáp án 6,36 kg."
+      "explanation": "Bước 1: Tổng nồng độ cation gây cứng: $0,004 + 0,002 = 0,006\\text{ M}$.\nBước 2: Tổng số mol $\\text{Ca}^{2+}$ và $\\text{Mg}^{2+}$ trong $10\\,000\\text{ L}$ nước: $n_{\\text{M}^{2+}} = 0,006 \\times 10\\,000 = 60\\text{ mol}$.\nBước 3: Theo $\\text{M}^{2+} + \\text{CO}_3^{2-} \\rightarrow \\text{MCO}_3\\downarrow$, cần $n_{\\text{Na}_2\\text{CO}_3} = 60\\text{ mol} \\implies m_{\\text{Na}_2\\text{CO}_3} = 60 \\times 106 = 6360\\text{ g} = 6,36\\text{ kg}$.\nĐáp án 4,24 kg và 3,18 kg sai do tính thiếu một cation; 8,48 kg sai do tính nhầm hệ số."
     },
     {
       "id": "hh12-c19-q5",
-      "question": "Tiến hành sản xuất soda khan ($\\text{Na}_2\\text{CO}_3$) theo quy trình Solvay từ $58,5\\text{ tấn}$ $\\text{NaCl}$ tinh khiết. Biết hiệu suất giai đoạn kết tinh tạo $\\text{NaHCO}_3$ đạt $80\\%$ và hiệu suất giai đoạn nhiệt phân $\\text{NaHCO}_3$ tạo $\\text{Na}_2\\text{CO}_3$ đạt $90\\%$. Khối lượng $\\text{Na}_2\\text{CO}_3$ thu được là bao nhiêu tấn?",
+      "question": "[M3] Tiến hành sản xuất soda khan ($\\text{Na}_2\\text{CO}_3$) theo quy trình Solvay từ $58,5\\text{ tấn}$ $\\text{NaCl}$ tinh khiết. Biết hiệu suất giai đoạn kết tinh tạo $\\text{NaHCO}_3$ đạt $80\\%$ và hiệu suất giai đoạn nhiệt phân $\\text{NaHCO}_3$ tạo $\\text{Na}_2\\text{CO}_3$ đạt $90\\%$. Khối lượng $\\text{Na}_2\\text{CO}_3$ thu được là bao nhiêu tấn?",
       "options": [
         "$38,16\\text{ tấn}$",
         "$42,40\\text{ tấn}$",
@@ -109,7 +124,67 @@
         "$53,00\\text{ tấn}$"
       ],
       "correctIndex": 0,
-      "explanation": "Bước 1: Số mol $\\text{NaCl}$ ban đầu (theo tấn-mol): $n_{\\text{NaCl}} = \\frac{58,5}{58,5} = 1,0$.\nBước 2: Bảo toàn nguyên tố $\\text{Na}$ qua sơ đồ $2\\text{NaCl} \\xrightarrow{H_1 = 80\\%} 2\\text{NaHCO}_3 \\xrightarrow{H_2 = 90\\%} \\text{Na}_2\\text{CO}_3$: $n_{\\text{Na}_2\\text{CO}_3\\text{ thực tế}} = \\frac{1,0}{2} \\times 80\\% \\times 90\\% = 0,36$.\nBước 3: Khối lượng soda thu được: $m_{\\text{Na}_2\\text{CO}_3} = 0,36 \\times 106 = 38,16\\text{ tấn}$. Chốt đáp án 38,16 tấn."
+      "explanation": "Bước 1: Số mol $\\text{NaCl}$ ban đầu (theo tấn-mol): $n_{\\text{NaCl}} = \\frac{58,5}{58,5} = 1,0$.\nBước 2: Bảo toàn nguyên tố $\\text{Na}$ qua sơ đồ $2\\text{NaCl} \\xrightarrow{H_1 = 80\\%} 2\\text{NaHCO}_3 \\xrightarrow{H_2 = 90\\%} \\text{Na}_2\\text{CO}_3$: $n_{\\text{Na}_2\\text{CO}_3\\text{ thực tế}} = \\frac{1,0}{2} \\times 80\\% \\times 90\\% = 0,36$.\nBước 3: Khối lượng soda thu được: $m_{\\text{Na}_2\\text{CO}_3} = 0,36 \\times 106 = 38,16\\text{ tấn}$.\nĐáp án 53,00 tấn sai vì quên cả hai hiệu suất; 42,40 tấn và 47,70 tấn sai vì chỉ nhân một hiệu suất."
+    },
+    {
+      "id": "hh12-c19-q6",
+      "question": "[M1] Phát biểu nào sau đây đúng về quy luật biến đổi tính chất các hợp chất kim loại nhóm IIA (từ $\\text{Be}$ đến $\\text{Ba}$)?",
+      "options": [
+        "Độ tan của các hydroxide $\\text{M(OH)}_2$ tăng dần, còn độ tan của các muối sulfate $\\text{MSO}_4$ giảm dần.",
+        "Độ bền nhiệt của các muối carbonate $\\text{MCO}_3$ giảm dần từ $\\text{MgCO}_3$ đến $\\text{BaCO}_3$.",
+        "Tất cả các muối sulfate nhóm IIA đều tan tốt trong nước.",
+        "Nhiệt độ nóng chảy của các kim loại nhóm IIA giảm đều đặn từ $\\text{Be}$ đến $\\text{Ba}$."
+      ],
+      "correctIndex": 0,
+      "explanation": "Từ $\\text{Be}$ đến $\\text{Ba}$: độ tan $\\text{M(OH)}_2$ tăng dần ($\\text{Mg(OH)}_2$ kết tủa, $\\text{Ba(OH)}_2$ tan tốt) còn độ tan $\\text{MSO}_4$ giảm dần ($\\text{MgSO}_4$ tan tốt, $\\text{BaSO}_4$ kết tủa trắng). B sai vì độ bền nhiệt muối carbonate tăng dần; C sai vì $\\text{BaSO}_4$ không tan; D sai vì $t^\\circ_{\\text{nc}}$ nhóm IIA biến đổi không đều."
+    },
+    {
+      "id": "hh12-c19-q7",
+      "question": "[M2] Trong phòng thí nghiệm, nếu xảy ra sự cố cháy mẩu kim loại kiềm ($\\text{Na}$ hoặc $\\text{K}$), cần xử lí đám cháy bằng cách nào sau đây để đảm bảo an toàn?",
+      "options": [
+        "Phun nước trực tiếp vào đám cháy.",
+        "Dùng bình chữa cháy khí $\\text{CO}_2$ xịt trực tiếp.",
+        "Phủ kín đám cháy bằng cát khô hoặc bột $\\text{NaCl}$ khô.",
+        "Dùng khăn ướt trùm lên đám cháy."
+      ],
+      "correctIndex": 2,
+      "explanation": "Kim loại kiềm phản ứng mãnh liệt với nước (sinh $\\text{H}_2$ dễ nổ) và phản ứng được với $\\text{CO}_2$ ở nhiệt độ cao, nên tuyệt đối không dùng nước, khăn ướt hay bình $\\text{CO}_2$. Phải dùng **cát khô** hoặc **bột $\\text{NaCl}$ khô** để cách li oxygen và dập tắt đám cháy."
+    },
+    {
+      "id": "hh12-c19-q8",
+      "question": "[M2] Để tẩy sạch lớp cặn trắng ($\\text{CaCO}_3, \\text{MgCO}_3$) bám lâu ngày dưới đáy ấm đun nước bằng nhôm/inox ở gia đình một cách an toàn và hiệu quả, người ta thường dùng dung dịch nào sau đây?",
+      "options": [
+        "Giấm ăn (chứa acetic acid loãng) hoặc nước cốt chanh.",
+        "Nước muối ăn ($\\text{NaCl}$ bão hòa).",
+        "Dung dịch nước vôi trong ($\\text{Ca(OH)}_2$).",
+        "Cồn $90^\\circ$."
+      ],
+      "correctIndex": 0,
+      "explanation": "Acid yếu trong giấm ăn ($\\text{CH}_3\\text{COOH}$) hoặc chanh (citric acid) hòa tan lớp cặn carbonate thành muối tan và khí $\\text{CO}_2$ thoát ra mà không ăn mòn mạnh vỏ ấm. Các chất B, C, D không hòa tan được $\\text{CaCO}_3$."
+    },
+    {
+      "id": "hh12-c19-q9",
+      "question": "[M3] Hòa tan hoàn toàn $6,8\\text{ g}$ hỗn hợp $X$ gồm $\\text{Na}$ và $\\text{Ba}$ vào lượng nước dư, thu được dung dịch $Y$ và $1,4874\\text{ L}$ khí $\\text{H}_2$ (đo ở đkc $25\\ ^\\circ\\text{C}, 1\\text{ bar}$). Cho dung dịch $Y$ tác dụng với lượng dư dung dịch $\\text{Na}_2\\text{SO}_4$, thu được $m\\text{ g}$ kết tủa trắng. Giá trị của $m$ là bao nhiêu gam (làm tròn đến hàng phần mười)?",
+      "options": [
+        "9,3",
+        "11,7",
+        "4,7",
+        "14,0"
+      ],
+      "correctIndex": 0,
+      "explanation": "Bước 1: $n_{\\text{H}_2} = \\frac{1,4874}{24,79} = 0,06\\text{ mol}$.\nBước 2: Đặt $n_{\\text{Na}} = x\\text{ mol}$, $n_{\\text{Ba}} = y\\text{ mol}$. Ta có hệ:\n$23x + 137y = 6,8$ (1) và bảo toàn electron: $x + 2y = 2 \\times 0,06 = 0,12$ (2).\nBước 3: Giải hệ (1) và (2) được $x = 0,04\\text{ mol}$ và $y = 0,04\\text{ mol}$.\nBước 4: Dung dịch $Y$ chứa $0,04\\text{ mol Ba}^{2+}$, khi tác dụng $\\text{Na}_2\\text{SO}_4$ dư tạo $0,04\\text{ mol BaSO}_4 \\implies m = 0,04 \\times 233 = 9,32\\text{ g} \\approx 9,3\\text{ g}$.\nĐáp án 11,7; 4,7; 14,0 sai do giải nhầm hệ phương trình hoặc quên hệ số $2$ của $\\text{Ba}$."
+    },
+    {
+      "id": "hh12-c19-q10",
+      "question": "[M3] Thạch cao nung ($\\text{CaSO}_4 \\cdot 0,5\\text{H}_2\\text{O}$, $M = 145$) được sản xuất bằng cách nung thạch cao sống ($\\text{CaSO}_4 \\cdot 2\\text{H}_2\\text{O}$, $M = 172$) ở khoảng $150\\ ^\\circ\\text{C}$. Trong một mẻ nung $34,4\\text{ kg}$ thạch cao sống, hiệu suất chuyển hóa đạt $90\\%$. Khối lượng chất rắn thu được sau khi nung (gồm thạch cao nung và thạch cao sống còn dư) là bao nhiêu kg (làm tròn đến hàng phần mười)?",
+      "options": [
+        "29,5",
+        "26,1",
+        "30,0",
+        "29,0"
+      ],
+      "correctIndex": 0,
+      "explanation": "Bước 1: $n_{\\text{CaSO}_4\\cdot 2\\text{H}_2\\text{O ban đầu}} = \\frac{34,4}{172} = 0,20\\text{ kmol}$.\nBước 2: Phương trình nung: $\\text{CaSO}_4\\cdot 2\\text{H}_2\\text{O} \\xrightarrow{150\\ ^\\circ\\text{C}} \\text{CaSO}_4\\cdot 0,5\\text{H}_2\\text{O} + 1,5\\text{H}_2\\text{O}\\uparrow$.\nBước 3: Số kmol thạch cao sống phản ứng $= 0,20 \\times 90\\% = 0,18\\text{ kmol} \\implies n_{\\text{H}_2\\text{O bay hơi}} = 1,5 \\times 0,18 = 0,27\\text{ kmol}$ ($m_{\\text{H}_2\\text{O}} = 0,27 \\times 18 = 4,86\\text{ kg}$).\nBước 4: Bảo toàn khối lượng: $m_{\\text{rắn sau}} = 34,4 - 4,86 = 29,54\\text{ kg} \\approx 29,5\\text{ kg}$.\nĐáp án 26,1 sai vì bỏ quên phần thạch cao sống còn dư ($0,02\\text{ kmol}$); 29,0 ứng với hiệu suất $100\\%$."
     }
   ]
 }

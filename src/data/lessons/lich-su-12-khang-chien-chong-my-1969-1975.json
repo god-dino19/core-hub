@@ -108,6 +108,42 @@
       ],
       "correctIndex": 2,
       "explanation": "Chốt từ khóa: Đoàn kết dân tộc + sức mạnh thời đại + đường lối độc lập, tự chủ của Đảng."
+    },
+    {
+      "id": "ls12-cd15p2-q7",
+      "question": "Điểm mới nổi bật của chiến lược \"Việt Nam hóa chiến tranh\" (1969–1973) so với \"Chiến tranh cục bộ\" (1965–1968) là gì?",
+      "options": [
+        "Tăng cường ồ ạt quân viễn chinh Mỹ trực tiếp chiến đấu trên bộ ở miền Nam.",
+        "Rút dần quân Mỹ và đồng minh, tăng cường trang bị và sử dụng quân đội Sài Gòn làm lực lượng chủ yếu dưới sự yểm trợ của hỏa lực và không quân Mỹ.",
+        "Chỉ tiến hành chiến tranh tâm lý, không sử dụng hỏa lực không quân.",
+        "Chấp nhận rút hết quân Mỹ ngay trong năm 1969 không kèm điều kiện."
+      ],
+      "correctIndex": 1,
+      "explanation": "\"Việt Nam hóa chiến tranh\" thực chất là \"dùng người Việt đánh người Việt\" bằng quân đội Sài Gòn làm nòng cốt, kết hợp hỏa lực, không quân, hải quân và cố vấn Mỹ."
+    },
+    {
+      "id": "ls12-cd15p2-q8",
+      "question": "Chiến thắng Đường 14 – Phước Long (cuối 1974 – đầu 1975) có ý nghĩa như một \"trận trinh sát chiến lược\" giúp Bộ Chính trị nhận định điều gì?",
+      "options": [
+        "Quân đội Sài Gòn hoàn toàn đủ sức phản công tái chiếm các vùng giải phóng.",
+        "Mỹ vẫn sẽ đưa quân viễn chinh quay trở lại miền Nam nếu chính quyền Sài Gòn lâm nguy.",
+        "Lực lượng quân đội Sài Gòn đã suy yếu rõ rệt, khả năng can thiệp trở lại bằng quân sự của Mỹ rất hạn chế, thời cơ giải phóng miền Nam đã chín muồi.",
+        "Cần hoãn kế hoạch giải phóng miền Nam sang năm 1977."
+      ],
+      "correctIndex": 2,
+      "explanation": "Chiến thắng Phước Long (1/1975) cho thấy sự suy sụp của quân đội Sài Gòn và phản ứng yếu ớt của Mỹ, củng cố quyết tâm của Bộ Chính trị giải phóng miền Nam trong năm 1975."
+    },
+    {
+      "id": "ls12-cd15p2-q9",
+      "question": "Vì sao Chiến dịch Tây Nguyên (3/1975) chọn Buôn Ma Thuột làm trận mở màn then chốt?",
+      "options": [
+        "Vì Buôn Ma Thuột là nơi tập trung toàn bộ hải quân của chính quyền Sài Gòn.",
+        "Vì đây là vị trí chiến lược quan trọng nhưng địch bố phòng sơ hở, khi bị đánh chiếm sẽ làm rung chuyển toàn bộ hệ thống phòng thủ của địch ở Tây Nguyên và miền Trung.",
+        "Vì Buôn Ma Thuột nằm sát vĩ tuyến 17, thuận tiện cho quân ta tiến công từ miền Bắc.",
+        "Vì đây là thủ đô hành chính của chính quyền Việt Nam Cộng hòa."
+      ],
+      "correctIndex": 1,
+      "explanation": "Đánh trúng điểm yếu Buôn Ma Thuột (10/3/1975) đã tạo thế chia cắt chiến lược, khiến địch hoảng loạn rút chạy khỏi Tây Nguyên và mở ra thời cơ giải phóng Huế – Đà Nẵng."
     }
   ],
   "visualModelId": "hist-trap-comparator"

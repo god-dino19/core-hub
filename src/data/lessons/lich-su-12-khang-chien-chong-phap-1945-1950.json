@@ -84,6 +84,66 @@
       ],
       "correctIndex": 1,
       "explanation": "Chốt từ khóa: Thêm bạn bớt thù -> tránh đối đầu nhiều kẻ thù cùng lúc."
+    },
+    {
+      "id": "ls12-cd14p1-q5",
+      "question": "Vì sao ngay sau Cách mạng tháng Tám năm 1945, Chủ tịch Hồ Chí Minh và Chính phủ Việt Nam Dân chủ Cộng hòa xác định \"giặc đói, giặc dốt\" là những kẻ thù nguy hiểm bên cạnh \"giặc ngoại xâm\"?",
+      "options": [
+        "Vì nạn đói và nạn dốt làm suy yếu sức dân, đe dọa trực tiếp đến sự tồn vong của chính quyền non trẻ và khả năng kháng chiến lâu dài.",
+        "Vì đây là điều kiện bắt buộc do quân Trung Hoa Dân quốc đặt ra trước khi rút quân.",
+        "Vì Việt Nam muốn ưu tiên phát triển kinh tế trước rồi mới bảo vệ chủ quyền sau.",
+        "Vì các nước phương Tây chỉ công nhận chính phủ nào xóa bỏ được hoàn toàn nạn mù chữ."
+      ],
+      "correctIndex": 0,
+      "explanation": "Giải quyết nạn đói, nạn dốt và khó khăn tài chính là nhiệm vụ cấp bách nhằm củng cố thực lực, tạo thế và lực để bảo vệ chính quyền cách mạng."
+    },
+    {
+      "id": "ls12-cd14p1-q6",
+      "question": "Thắng lợi của Chiến dịch Việt Bắc thu – đông năm 1947 có ý nghĩa chiến lược gì đối với cuộc kháng chiến chống thực dân Pháp?",
+      "options": [
+        "Giành quyền chủ động chiến lược trên chiến trường chính Bắc Bộ.",
+        "Bảo vệ an toàn cơ quan đầu não kháng chiến, làm phá sản hoàn toàn kế hoạch \"đánh nhanh, thắng nhanh\" của Pháp, buộc chúng chuyển sang đánh lâu dài.",
+        "Khai thông đường liên lạc giữa Việt Nam với Trung Quốc và các nước xã hội chủ nghĩa.",
+        "Đập tan hoàn toàn kế hoạch Na-va của thực dân Pháp và can thiệp Mỹ."
+      ],
+      "correctIndex": 1,
+      "explanation": "Việt Bắc thu – đông 1947 là chiến dịch phản công lớn đầu tiên, bảo vệ cơ quan đầu não và làm phá sản kế hoạch \"đánh nhanh, thắng nhanh\" của Pháp."
+    },
+    {
+      "id": "ls12-cd14p1-q7",
+      "question": "Điểm khác biệt căn bản về thế và lực của quân dân Việt Nam trong Chiến dịch Biên giới thu – đông năm 1950 so với Chiến dịch Việt Bắc thu – đông năm 1947 là gì?",
+      "options": [
+        "Ở Biên giới 1950 ta chủ động mở chiến dịch tiến công quy mô lớn đầu tiên, còn ở Việt Bắc 1947 ta ở thế phản công.",
+        "Ở Biên giới 1950 ta chỉ sử dụng chiến tranh du kích, còn ở Việt Bắc 1947 ta đánh vận động chiến.",
+        "Ở Biên giới 1950 có quân đội các nước Đồng minh trực tiếp tham chiến cùng bộ đội Việt Nam.",
+        "Ở Việt Bắc 1947 ta đã giải phóng hoàn toàn đồng bằng Bắc Bộ, còn ở Biên giới 1950 ta mới phòng ngự."
+      ],
+      "correctIndex": 0,
+      "explanation": "Việt Bắc 1947 là chiến dịch phản công; Biên giới 1950 là chiến dịch chủ động tiến công quy mô lớn đầu tiên của bộ đội chủ lực Việt Nam."
+    },
+    {
+      "id": "ls12-cd14p1-q8",
+      "question": "Thắng lợi của Chiến dịch Biên giới thu – đông năm 1950 đã làm phá sản kế hoạch quân sự nào của thực dân Pháp?",
+      "options": [
+        "Kế hoạch Na-va.",
+        "Kế hoạch Rơ-ve.",
+        "Kế hoạch Đờ Lát đơ Tát-xi-nhi.",
+        "Kế hoạch Bô-la-éc."
+      ],
+      "correctIndex": 1,
+      "explanation": "Chiến dịch Biên giới 1950 đập tan hành lang Đông – Tây và khóa biên giới Việt – Trung của kế hoạch Rơ-ve, giành quyền chủ động chiến lược trên chiến trường chính Bắc Bộ."
+    },
+    {
+      "id": "ls12-cd14p1-q9",
+      "question": "Sự kiện nào đánh dấu cuộc kháng chiến toàn quốc chống thực dân Pháp chính thức bùng nổ trên phạm vi cả nước?",
+      "options": [
+        "Quân Pháp nổ súng đánh chiếm trụ sở Ủy ban nhân dân Nam Bộ (23/9/1945).",
+        "Chủ tịch Hồ Chí Minh ký Hiệp định Sơ bộ (6/3/1946).",
+        "Đêm 19/12/1946, quân dân Hà Nội nổ súng mở đầu cuộc kháng chiến toàn quốc và Chủ tịch Hồ Chí Minh ra Lời kêu gọi toàn quốc kháng chiến.",
+        "Quân Pháp nhảy dù xuống thị xã Bắc Kạn (7/10/1947)."
+      ],
+      "correctIndex": 2,
+      "explanation": "Trước tối hậu thư của Pháp (18/12/1946), đêm 19/12/1946 cuộc kháng chiến toàn quốc chính thức bùng nổ."
     }
   ],
   "visualModelId": "hist-trap-comparator"

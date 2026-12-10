@@ -30,6 +30,21 @@
       "label": "Thành phần hợp kim & quặng trọng tâm",
       "latex": "\\text{Gang: } 2-5\\%\\ \\text{C}; \\quad \\text{Thép: } 0,01-2\\%\\ \\text{C}; \\quad \\text{Duralumin: } >90\\%\\ \\text{Al} + 4\\%\\ \\text{Cu}",
       "note": "Quặng phổ biến: bauxite ($\\text{Al}_2\\text{O}_3\\cdot 2\\text{H}_2\\text{O}$), hematite ($\\text{Fe}_2\\text{O}_3$), pyrite ($\\text{FeS}_2$), sphalerite ($\\text{ZnS}$), chalcopyrite ($\\text{CuFeS}_2$). Cực trị vật lí: dẻo nhất $\\text{Au}$; dẫn điện $\\text{Ag} > \\text{Cu} > \\text{Au} > \\text{Al} > \\text{Fe}$; cứng nhất $\\text{Cr}$; $t^\\circ_{\\text{nc}}$ cao nhất $\\text{W}$, thấp nhất $\\text{Hg}$."
+    },
+    {
+      "label": "Phân dạng & Ví dụ mẫu — Dạng 1: Tăng giảm khối lượng khi kim loại tác dụng dung dịch muối",
+      "latex": "\\Delta m_{\\text{thanh KL}} = m_{\\text{KL bám vào}} - m_{\\text{KL tan ra}} \\quad (z_1 \\cdot n_{\\text{KL tan}} = z_2 \\cdot n_{\\text{KL bám}})",
+      "note": "**Phương pháp 3 bước**:\n- Bước 1: Viết thứ tự phản ứng (ion có tính oxi hóa mạnh hơn như $\\text{Ag}^+$ bị khử trước $\\text{Cu}^{2+}$).\n- Bước 2: Bảo toàn electron tìm $n_{\\text{KL tan}}$ (kiểm tra kim loại dư hay hết).\n- Bước 3: Tính $m_{\\text{thanh sau}} = m_{\\text{ban đầu}} - m_{\\text{KL tan}} + m_{\\text{KL bám}}$.\n\n**Ví dụ mẫu**: Nhúng thanh $\\text{Zn}$ dư nặng $20\\text{ g}$ vào $100\\text{ mL}$ dung dịch $\\text{AgNO}_3\\ 0,4\\text{ M}$ đến phản ứng hoàn toàn. Tính khối lượng thanh $\\text{Zn}$ sau phản ứng.\n\n**Lời giải chi tiết**: $n_{\\text{Ag}^+} = 0,04\\text{ mol} \\implies n_{\\text{Ag bám}} = 0,04\\text{ mol}$; bảo toàn electron: $2n_{\\text{Zn tan}} = 0,04 \\implies n_{\\text{Zn tan}} = 0,02\\text{ mol}$. $m_{\\text{sau}} = 20 - 0,02 \\times 65 + 0,04 \\times 108 = 23,02\\text{ g}$."
+    },
+    {
+      "label": "Phân dạng & Ví dụ mẫu — Dạng 2: Nhiệt luyện khử oxide kim loại bằng CO / H2 / C",
+      "latex": "\\text{M}_x\\text{O}_y + y\\text{CO} \\xrightarrow{t^\\circ} x\\text{M} + y\\text{CO}_2 \\quad (n_{\\text{O mất đi}} = n_{\\text{CO pứ}} = n_{\\text{CO}_2})",
+      "note": "**Phương pháp 3 bước**:\n- Bước 1: Chỉ các oxide của kim loại đứng sau $\\text{Al}$ ($\\text{ZnO}, \\text{Fe}_x\\text{O}_y, \\text{CuO}, \\text{PbO}$) mới bị khử bởi $\\text{CO}, \\text{H}_2$; các oxide $\\text{MgO}, \\text{Al}_2\\text{O}_3$ giữ nguyên.\n- Bước 2: Bảo toàn nguyên tố kim loại hoặc dùng $n_{\\text{O bị khử}} = n_{\\text{CO}_2}$ (hoặc $n_{\\text{CaCO}_3}$ nếu hấp thụ vào nước vôi trong dư).\n- Bước 3: Tính $m_{\\text{rắn sau}} = m_{\\text{rắn đầu}} - m_{\\text{O mất đi}}$ (nhân hiệu suất nếu có).\n\n**Ví dụ mẫu**: Khử hoàn toàn $16\\text{ g}$ $\\text{Fe}_2\\text{O}_3$ bằng khí $\\text{CO}$ dư ở nhiệt độ cao, hấp thụ toàn bộ khí $\\text{CO}_2$ vào nước vôi trong dư thu được bao nhiêu gam kết tủa?\n\n**Lời giải chi tiết**: $n_{\\text{Fe}_2\\text{O}_3} = 0,1\\text{ mol} \\implies n_{\\text{O}} = 0,3\\text{ mol} \\implies n_{\\text{CO}_2} = 0,3\\text{ mol} \\implies m_{\\text{CaCO}_3} = 0,3 \\times 100 = 30\\text{ g}$."
+    },
+    {
+      "label": "Phân dạng & Ví dụ mẫu — Dạng 3: Phân biệt ăn mòn điện hóa và ăn mòn hóa học",
+      "latex": "\\text{Ăn mòn điện hóa} \\iff \\text{2 điện cực khác bản chất} + \\text{Tiếp xúc} + \\text{Chất điện li}",
+      "note": "**Phương pháp 3 bước**:\n- Bước 1: Kiểm tra đồng thời cả 3 điều kiện; thiếu 1 điều kiện $\\implies$ ăn mòn hóa học.\n- Bước 2: Xác định cực âm (Anode): kim loại có tính khử mạnh hơn (nhỏ hơn về $E^\\circ$) đóng vai trò anode và bị ăn mòn.\n- Bước 3: Kim loại yếu hơn đóng vai trò cathode và được bảo vệ (nguyên tắc bảo vệ điện hóa bằng vật hi sinh).\n\n**Ví dụ mẫu**: Gắn các tấm $\\text{Zn}$ vào vỏ tàu biển bằng thép có xảy ra ăn mòn điện hóa không và kim loại nào bị ăn mòn?\n\n**Lời giải chi tiết**: Có 2 điện cực khác bản chất ($\\text{Zn}$ và $\\text{Fe}$), tiếp xúc trực tiếp và cùng nhúng trong nước biển (chất điện li) $\\implies$ ăn mòn điện hóa; $\\text{Zn}$ mạnh hơn nên làm anode bị ăn mòn thay để bảo vệ vỏ tàu thép."
     }
   ],
   "hsaStream": {
@@ -52,7 +67,7 @@
   "practice": [
     {
       "id": "hh12-c18-q1",
-      "question": "Hợp kim nào sau đây có thành phần chính là nhôm (trên $90\\%$) kết hợp với đồng và một số nguyên tố khác, nhẹ và bền, được dùng chế tạo khung vỏ máy bay?",
+      "question": "[M1] Hợp kim nào sau đây có thành phần chính là nhôm (trên $90\\%$) kết hợp với đồng và một số nguyên tố khác, nhẹ và bền, được dùng chế tạo khung vỏ máy bay?",
       "options": [
         "Thép inox",
         "Đồng thau",
@@ -60,11 +75,11 @@
         "Gang trắng"
       ],
       "correctIndex": 2,
-      "explanation": "Duralumin là hợp kim của nhôm (trên $90\\%$ $\\text{Al}$, khoảng $4\\%$ $\\text{Cu}$ cùng $\\text{Mg}, \\text{Mn}$), vừa nhẹ vừa bền nên dùng chế tạo thân vỏ máy bay. Chốt đáp án C."
+      "explanation": "Duralumin là hợp kim của nhôm (trên $90\\%$ $\\text{Al}$, khoảng $4\\%$ $\\text{Cu}$ cùng $\\text{Mg}, \\text{Mn}$), vừa nhẹ vừa bền nên dùng chế tạo thân vỏ máy bay. Thép inox và gang trắng có thành phần chính là sắt; đồng thau là hợp kim $\\text{Cu}-\\text{Zn}$."
     },
     {
       "id": "hh12-c18-q2",
-      "question": "Để các cặp hợp kim sau ngoài không khí ẩm một thời gian: (1) $\\text{Fe}-\\text{Cu}$; (2) $\\text{Fe}-\\text{C}$; (3) $\\text{Fe}-\\text{Zn}$; (4) $\\text{Fe}-\\text{Mg}$. Số cặp trong đó sắt ($\\text{Fe}$) bị ăn mòn điện hóa là",
+      "question": "[M2] Để các cặp hợp kim sau ngoài không khí ẩm một thời gian: (1) $\\text{Fe}-\\text{Cu}$; (2) $\\text{Fe}-\\text{C}$; (3) $\\text{Fe}-\\text{Zn}$; (4) $\\text{Fe}-\\text{Mg}$. Số cặp trong đó sắt ($\\text{Fe}$) bị ăn mòn điện hóa là",
       "options": [
         "1",
         "2",
@@ -72,11 +87,11 @@
         "4"
       ],
       "correctIndex": 1,
-      "explanation": "Sắt chỉ bị ăn mòn điện hóa khi nó là cực âm (tính khử mạnh hơn điện cực còn lại). Trong 4 cặp, $\\text{Fe}$ mạnh hơn $\\text{Cu}$ và $\\text{C}$ nên bị ăn mòn ở cặp (1) và (2); ở cặp (3) và (4), $\\text{Zn}$ và $\\text{Mg}$ bị ăn mòn thay để bảo vệ $\\text{Fe}$. Có 2 cặp thỏa mãn. Chốt đáp án B."
+      "explanation": "Sắt chỉ bị ăn mòn điện hóa khi nó là cực âm (tính khử mạnh hơn điện cực còn lại). Trong 4 cặp, $\\text{Fe}$ mạnh hơn $\\text{Cu}$ và $\\text{C}$ nên bị ăn mòn ở cặp (1) và (2); ở cặp (3) và (4), $\\text{Zn}$ và $\\text{Mg}$ bị ăn mòn thay để bảo vệ $\\text{Fe}$. Có 2 cặp thỏa mãn; các đáp án 1, 3, 4 sai do nhầm vai trò anode ở cặp $\\text{Fe}-\\text{Zn}$ hoặc $\\text{Fe}-\\text{Mg}$."
     },
     {
       "id": "hh12-c18-q3",
-      "question": "Xét các phát biểu về gang, thép và sự ăn mòn của chúng:\n(a) Hàm lượng nguyên tố carbon trong gang cao hơn trong thép.\n(b) Nhờ hàm lượng carbon thấp hơn gang nên thép có tính dẻo và khả năng chịu lực tốt hơn gang.\n(c) Đốt dây sắt trong bình khí $\\text{O}_2$ khô là quá trình ăn mòn điện hóa.\n(d) Để miếng thép carbon lâu ngày ngoài không khí ẩm xảy ra ăn mòn điện hóa do hình thành các pin điện hóa $\\text{Fe}-\\text{C}$.\nCác phát biểu đúng là:",
+      "question": "[M2] Xét các phát biểu về gang, thép và sự ăn mòn của chúng:\n(a) Hàm lượng nguyên tố carbon trong gang cao hơn trong thép.\n(b) Nhờ hàm lượng carbon thấp hơn gang nên thép có tính dẻo và khả năng chịu lực tốt hơn gang.\n(c) Đốt dây sắt trong bình khí $\\text{O}_2$ khô là quá trình ăn mòn điện hóa.\n(d) Để miếng thép carbon lâu ngày ngoài không khí ẩm xảy ra ăn mòn điện hóa do hình thành các pin điện hóa $\\text{Fe}-\\text{C}$.\nCác phát biểu đúng là:",
       "options": [
         "(a), (b), (d)",
         "(a), (b), (c)",
@@ -84,11 +99,11 @@
         "(a), (c), (d)"
       ],
       "correctIndex": 0,
-      "explanation": "(a) Đúng: Gang chứa $2-5\\%$ $\\text{C}$, thép chứa $0,01-2\\%$ $\\text{C}$.\n(b) Đúng.\n(c) Sai: Không có hai điện cực khác bản chất và không có dung dịch chất điện li $\\rightarrow$ đây là ăn mòn hóa học.\n(d) Đúng.\nVậy các phát biểu đúng là (a), (b), (d)."
+      "explanation": "(a) **Đúng**: Gang chứa $2-5\\%$ $\\text{C}$, thép chứa $0,01-2\\%$ $\\text{C}$.\n(b) **Đúng**.\n(c) **Sai**: Không có hai điện cực khác bản chất và không có dung dịch chất điện li $\\rightarrow$ đây là ăn mòn hóa học.\n(d) **Đúng**.\nCác phương án B, C, D sai vì chứa nhận định (c)."
     },
     {
       "id": "hh12-c18-q4",
-      "question": "Khử hoàn toàn $40,0\\text{ g}$ quặng hematite chứa $80\\%$ $\\text{Fe}_2\\text{O}_3$ về khối lượng (tạp chất trơ không phản ứng) bằng khí $\\text{CO}$ dư ở nhiệt độ cao, hiệu suất phản ứng đạt $75\\%$. Khối lượng kim loại sắt thu được là bao nhiêu gam?",
+      "question": "[M2] Khử hoàn toàn $40,0\\text{ g}$ quặng hematite chứa $80\\%$ $\\text{Fe}_2\\text{O}_3$ về khối lượng (tạp chất trơ không phản ứng) bằng khí $\\text{CO}$ dư ở nhiệt độ cao, hiệu suất phản ứng đạt $75\\%$. Khối lượng kim loại sắt thu được là bao nhiêu gam?",
       "options": [
         "$11,2\\text{ g}$",
         "$16,8\\text{ g}$",
@@ -96,11 +111,11 @@
         "$24,0\\text{ g}$"
       ],
       "correctIndex": 1,
-      "explanation": "Bước 1: Tính số mol $\\text{Fe}_2\\text{O}_3$: $m_{\\text{Fe}_2\\text{O}_3} = 40,0 \\times 80\\% = 32,0\\text{ g} \\implies n_{\\text{Fe}_2\\text{O}_3} = \\frac{32,0}{160} = 0,2\\text{ mol}$.\nBước 2: Bảo toàn nguyên tố $\\text{Fe}$: $\\text{Fe}_2\\text{O}_3 \\rightarrow 2\\text{Fe} \\implies n_{\\text{Fe thực tế}} = 2 \\times 0,2 \\times 75\\% = 0,3\\text{ mol}$.\nBước 3: Khối lượng sắt thu được: $m_{\\text{Fe}} = 0,3 \\times 56 = 16,8\\text{ g}$. Chốt đáp án 16,8 g."
+      "explanation": "Bước 1: Tính số mol $\\text{Fe}_2\\text{O}_3$: $m_{\\text{Fe}_2\\text{O}_3} = 40,0 \\times 80\\% = 32,0\\text{ g} \\implies n_{\\text{Fe}_2\\text{O}_3} = \\frac{32,0}{160} = 0,2\\text{ mol}$.\nBước 2: Bảo toàn nguyên tố $\\text{Fe}$: $\\text{Fe}_2\\text{O}_3 \\rightarrow 2\\text{Fe} \\implies n_{\\text{Fe thực tế}} = 2 \\times 0,2 \\times 75\\% = 0,3\\text{ mol}$.\nBước 3: Khối lượng sắt thu được: $m_{\\text{Fe}} = 0,3 \\times 56 = 16,8\\text{ g}$.\nĐáp án 22,4 g sai vì quên nhân hiệu suất $75\\%$; 11,2 g sai vì quên hệ số $2$ của $\\text{Fe}$; 24,0 g sai do tính nhầm $M_{\\text{Fe}_2\\text{O}_3}$."
     },
     {
       "id": "hh12-c18-q5",
-      "question": "Nhúng một thanh sắt nặng $20,0\\text{ g}$ vào $200\\text{ mL}$ dung dịch chứa đồng thời $\\text{CuSO}_4\\ 0,5\\text{ M}$ và $\\text{AgNO}_3\\ 0,5\\text{ M}$. Sau khi các phản ứng xảy ra hoàn toàn, toàn bộ kim loại sinh ra bám hết lên thanh sắt. Khối lượng thanh sắt sau thí nghiệm là bao nhiêu gam?",
+      "question": "[M3] Nhúng một thanh sắt nặng $20,0\\text{ g}$ vào $200\\text{ mL}$ dung dịch chứa đồng thời $\\text{CuSO}_4\\ 0,5\\text{ M}$ và $\\text{AgNO}_3\\ 0,5\\text{ M}$. Sau khi các phản ứng xảy ra hoàn toàn, toàn bộ kim loại sinh ra bám hết lên thanh sắt. Khối lượng thanh sắt sau thí nghiệm là bao nhiêu gam?",
       "options": [
         "$25,6\\text{ g}$",
         "$28,8\\text{ g}$",
@@ -108,7 +123,67 @@
         "$37,2\\text{ g}$"
       ],
       "correctIndex": 1,
-      "explanation": "Bước 1: Tính số mol ion muối: $n_{\\text{Cu}^{2+}} = 0,2 \\times 0,5 = 0,1\\text{ mol}$; $n_{\\text{Ag}^+} = 0,2 \\times 0,5 = 0,1\\text{ mol}$.\nBước 2: Bảo toàn electron: $2n_{\\text{Fe tan}} = n_{\\text{Ag}^+} + 2n_{\\text{Cu}^{2+}} = 0,1 + 2 \\times 0,1 = 0,3\\text{ mol} \\implies n_{\\text{Fe tan}} = 0,15\\text{ mol}$ ($m_{\\text{Fe tan}} = 0,15 \\times 56 = 8,4\\text{ g} < 20,0\\text{ g}$, chứng tỏ sắt dư và hai muối phản ứng hết).\nBước 3: Khối lượng kim loại bám vào: $m_{\\text{bám vào}} = 0,1 \\times 108 + 0,1 \\times 64 = 17,2\\text{ g} \\implies m_{\\text{thanh sau}} = 20,0 - 8,4 + 17,2 = 28,8\\text{ g}$. Chốt đáp án 28,8 g."
+      "explanation": "Bước 1: Tính số mol ion muối: $n_{\\text{Cu}^{2+}} = 0,2 \\times 0,5 = 0,1\\text{ mol}$; $n_{\\text{Ag}^+} = 0,2 \\times 0,5 = 0,1\\text{ mol}$.\nBước 2: Bảo toàn electron: $2n_{\\text{Fe tan}} = n_{\\text{Ag}^+} + 2n_{\\text{Cu}^{2+}} = 0,1 + 2 \\times 0,1 = 0,3\\text{ mol} \\implies n_{\\text{Fe tan}} = 0,15\\text{ mol}$ ($m_{\\text{Fe tan}} = 0,15 \\times 56 = 8,4\\text{ g} < 20,0\\text{ g}$, chứng tỏ sắt dư và hai muối phản ứng hết).\nBước 3: Khối lượng kim loại bám vào: $m_{\\text{bám vào}} = 0,1 \\times 108 + 0,1 \\times 64 = 17,2\\text{ g} \\implies m_{\\text{thanh sau}} = 20,0 - 8,4 + 17,2 = 28,8\\text{ g}$.\nĐáp án 37,2 g sai vì quên trừ khối lượng sắt bị tan ($8,4\\text{ g}$); 25,6 g và 31,6 g sai do tính nhầm số mol electron."
+    },
+    {
+      "id": "hh12-c18-q6",
+      "question": "[M1] Tính chất vật lí chung của kim loại (tính dẻo, tính dẫn điện, tính dẫn nhiệt, ánh kim) gây nên chủ yếu bởi thành phần nào trong cấu tạo tinh thể kim loại?",
+      "options": [
+        "Các electron tự do chuyển động trong mạng tinh thể.",
+        "Các lớp ion dương liên kết cộng hóa trị bền vững.",
+        "Các phân tử khí $\\text{H}_2$ hấp phụ trên bề mặt kim loại.",
+        "Các nguyên tử phi kim xen kẽ trong mạng tinh thể."
+      ],
+      "correctIndex": 0,
+      "explanation": "Mạng tinh thể kim loại gồm các cation $\\text{M}^{n+}$ nằm ở các nút mạng và các electron hóa trị tự do chuyển động hỗn loạn (\"biển\" electron) quyết định 4 tính chất vật lí chung của kim loại. B sai vì kim loại liên kết bằng liên kết kim loại, không phải cộng hóa trị; C, D sai về bản chất cấu tạo tinh thể."
+    },
+    {
+      "id": "hh12-c18-q7",
+      "question": "[M1] Phương pháp thích hợp nhất để điều chế kim loại $\\text{Mg}$ từ $\\text{MgCl}_2$ trong công nghiệp là:",
+      "options": [
+        "Điện phân nóng chảy $\\text{MgCl}_2$.",
+        "Điện phân dung dịch $\\text{MgCl}_2$ có màng ngăn.",
+        "Dùng khí $\\text{CO}$ khử $\\text{MgO}$ ở nhiệt độ cao.",
+        "Dùng kim loại $\\text{Fe}$ đẩy $\\text{Mg}$ ra khỏi dung dịch $\\text{MgCl}_2$."
+      ],
+      "correctIndex": 0,
+      "explanation": "$\\text{Mg}$ là kim loại hoạt động hóa học mạnh (đứng trước $\\text{Al}$ trong dãy hoạt động), chỉ điều chế được bằng **điện phân nóng chảy** muối halide ($\text{MgCl}_2$). B sai vì trong dung dịch nước, $\\text{H}_2\\text{O}$ bị khử thay cho $\\text{Mg}^{2+}$; C sai vì $\\text{CO}$ không khử được $\\text{MgO}$; D sai vì $\\text{Fe}$ yếu hơn $\\text{Mg}$."
+    },
+    {
+      "id": "hh12-c18-q8",
+      "question": "[M2] Để bảo vệ vỏ tàu biển bằng thép khỏi bị ăn mòn điện hóa trong nước biển, người ta gắn các tấm kim loại nào sau đây lên phần chìm của vỏ tàu (phương pháp bảo vệ điện hóa bằng vật hi sinh)?",
+      "options": [
+        "Tấm đồng ($\\text{Cu}$)",
+        "Tấm thiếc ($\\text{Sn}$)",
+        "Tấm kẽm ($\\text{Zn}$)",
+        "Tấm chì ($\\text{Pb}$)"
+      ],
+      "correctIndex": 2,
+      "explanation": "Để bảo vệ vỏ tàu thép ($\\text{Fe}$), kim loại gắn vào phải có tính khử **mạnh hơn $\\text{Fe}$** ($E^\\circ$ âm hơn $-0,44\\text{ V}$) để đóng vai trò anode bị ăn mòn thay cho thép. Trong 4 kim loại, chỉ có **kẽm ($\\text{Zn}$, $E^\\circ = -0,762\\text{ V}$)** mạnh hơn $\\text{Fe}$; các kim loại $\\text{Cu}, \\text{Sn}, \\text{Pb}$ đều yếu hơn $\\text{Fe}$ nên sẽ làm vỏ tàu thép gỉ nhanh hơn."
+    },
+    {
+      "id": "hh12-c18-q9",
+      "question": "[M3] Dẫn từ từ đến dư khí $\\text{CO}$ qua ống sứ nung nóng chứa $34,8\\text{ g}$ hỗn hợp rắn $X$ gồm $\\text{Fe}_2\\text{O}_3$, $\\text{CuO}$ và $\\text{Al}_2\\text{O}_3$. Sau khi các phản ứng xảy ra hoàn toàn, thu được chất rắn $Y$ và hỗn hợp khí $Z$. Sục toàn bộ khí $Z$ vào dung dịch $\\text{Ca(OH)}_2$ dư thu được $45,0\\text{ g}$ kết tủa trắng. Khối lượng chất rắn $Y$ thu được là bao nhiêu gam (làm tròn đến hàng phần mười)?",
+      "options": [
+        "27,6",
+        "21,2",
+        "30,0",
+        "24,8"
+      ],
+      "correctIndex": 0,
+      "explanation": "Bước 1: $\\text{CO}$ chỉ khử được $\\text{Fe}_2\\text{O}_3$ và $\\text{CuO}$ thành kim loại, còn $\\text{Al}_2\\text{O}_3$ không bị khử.\nBước 2: $n_{\\text{CaCO}_3} = \\frac{45,0}{100} = 0,45\\text{ mol} \\implies n_{\\text{CO}_2} = 0,45\\text{ mol}$.\nBước 3: Theo phương trình khử oxide, $n_{\\text{O trong oxide bị khử}} = n_{\\text{CO}_2} = 0,45\\text{ mol} \\implies m_{\\text{O mất đi}} = 0,45 \\times 16 = 7,2\\text{ g}$.\nBước 4: $m_Y = m_X - m_{\\text{O mất đi}} = 34,8 - 7,2 = 27,6\\text{ g}$.\nĐáp án 21,2 sai do trừ nhầm khối lượng $\\text{CO}_2$; 30,0 và 24,8 sai do tính nhầm $n_{\\text{O}}$."
+    },
+    {
+      "id": "hh12-c18-q10",
+      "question": "[M3] Một nhà máy luyện kim sử dụng $120\\text{ tấn}$ quặng sphalerite chứa $80\\%$ $\\text{ZnS}$ ($M = 97$) về khối lượng để sản xuất kẽm theo quy trình: đốt quặng $\\text{ZnS}$ trong không khí tạo $\\text{ZnO}$, sau đó khử $\\text{ZnO}$ bằng than cốc ở nhiệt độ cao. Biết hiệu suất toàn bộ quy trình đạt $80\\%$. Khối lượng kẽm ($M = 65$) thu được là bao nhiêu tấn (làm tròn đến hàng phần mười)?",
+      "options": [
+        "51,5",
+        "64,3",
+        "41,2",
+        "80,4"
+      ],
+      "correctIndex": 0,
+      "explanation": "Bước 1: Khối lượng $\\text{ZnS}$ nguyên chất: $m_{\\text{ZnS}} = 120 \\times 80\\% = 96\\text{ tấn} \\implies n_{\\text{ZnS}} = \\frac{96}{97}\\text{ Mmol}$.\nBước 2: Bảo toàn nguyên tố $\\text{Zn}$ qua sơ đồ $\\text{ZnS} \\rightarrow \\text{ZnO} \\rightarrow \\text{Zn}$: $n_{\\text{Zn thực tế}} = \\frac{96}{97} \\times 80\\% = \\frac{76,8}{97}\\text{ Mmol}$.\nBước 3: $m_{\\text{Zn}} = \\frac{76,8}{97} \\times 65 = 51,464\\text{ tấn} \\approx 51,5\\text{ tấn}$.\nĐáp án 64,3 sai vì quên nhân hiệu suất $80\\%$; 80,4 sai vì quên độ tinh khiết $80\\%$; 41,2 sai do nhân nhầm hiệu suất hai lần."
     }
   ]
 }

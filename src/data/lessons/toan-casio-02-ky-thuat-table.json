@@ -14,6 +14,21 @@
       "label": "Bước nhảy tối ưu 45 dòng trên fx-580VN X",
       "latex": "\\text{Step} = \\frac{\\text{End} - \\text{Start}}{44}",
       "note": "Ví dụ trên $[-2; 4]$: $\\text{Step} = (4 - (-2)) / 44 = 6/44$. Nếu cực trị nguyên, có thể dùng $\\text{Step} = 0{,}5$."
+    },
+    {
+      "label": "Phân dạng & Ví dụ mẫu — Dạng 1: Tìm GTLN – GTNN của hàm số trên đoạn [a; b]",
+      "latex": "\\text{Start} = a, \\quad \\text{End} = b, \\quad \\text{Step} = \\frac{b - a}{44} \\;\\;(\\text{thu hẹp quanh } x_0)",
+      "note": "**Phương pháp 3 bước:** Bước 1: Tắt $g(x)$ trên 580VN X (`SHIFT MENU → Table → f(x)`), vào `TABLE` nhập $f(x)$. Bước 2: Đặt `Start = a`, `End = b`, `Step = (b - a)/44`, quét cột `f(x)` tìm giá trị lớn nhất/nhỏ nhất thô tại $x_0$. Bước 3: Nếu cực trị không rơi vào điểm đẹp, thu hẹp khoảng $[x_0 - \\text{Step}; x_0 + \\text{Step}]$ và chia tiếp cho 44 để lấy 4–5 chữ số thập phân.\\n\\n**Ví dụ mẫu:** Tìm GTLN của $f(x) = x + \\frac{4}{x}$ trên đoạn $[1; 3]$.\\n\\n**Lời giải chi tiết:** Nhập $f(x) = X + 4/X$ vào `TABLE`, chọn `Start = 1`, `End = 3`, `Step = (3-1)/44 = 2/44`. Quét cột `f(x)` thấy tại $x = 1$ thì $f(1) = 5$; giá trị giảm xuống $4$ tại $x = 2$ rồi tăng lên $4{,}333$ tại $x = 3$. Vậy $\\max_{[1;3]} f(x) = 5$ (và $\\min = 4$)."
+    },
+    {
+      "label": "Phân dạng & Ví dụ mẫu — Dạng 2: Đếm số nghiệm phương trình f(x) = 0 qua đổi dấu",
+      "latex": "f(x_k) \\cdot f(x_{k+1}) < 0 \\;\\;\\text{hoặc}\\;\\; f(x_k) = 0 \\implies \\text{có nghiệm trong } [x_k; x_{k+1}]",
+      "note": "**Phương pháp 3 bước:** Bước 1: Chuyển hết về một vế $f(x) = 0$ và nhập $f(x)$ vào `TABLE`. Bước 2: Chọn miền quét `[Start; End]` phù hợp tập xác định (ví dụ $[-5; 5]$ hoặc $[-10; 10]$) với `Step = (End - Start)/44`. Bước 3: Đếm số lần cột `f(x)` đổi dấu từ dương sang âm (hoặc ngược lại) và các dòng có `f(x) = 0` để kết luận số nghiệm.\\n\\n**Ví dụ mẫu:** Tìm số nghiệm thực của phương trình $x^3 - 3x + 1 = 0$ trên $\\mathbb{R}$.\\n\\n**Lời giải chi tiết:** Nhập $f(x) = x^3 - 3x + 1$ vào `TABLE`, quét từ `-3` đến `3`, `Step = 6/44` (hoặc `0,2`). Quan sát thấy: tại $x = -2$, $f(-2) = -1 < 0$; tại $x = -1$, $f(-1) = 3 > 0$ (đổi dấu lần 1); tại $x = 1$, $f(1) = -1 < 0$ (đổi dấu lần 2); tại $x = 2$, $f(2) = 3 > 0$ (đổi dấu lần 3). Vì bậc 3 có tối đa 3 nghiệm nên phương trình có đúng $3$ nghiệm thực."
+    },
+    {
+      "label": "Phân dạng & Ví dụ mẫu — Dạng 3: Dò khoảng đơn điệu và nhận diện đồ thị hàm số",
+      "latex": "f(x_{k+1}) > f(x_k) \\text{ (đồng biến)} \\quad | \\quad f(x_{k+1}) < f(x_k) \\text{ (nghịch biến)}",
+      "note": "**Phương pháp 3 bước:** Bước 1: Đọc 2–3 điểm đặc biệt trên đồ thị đề bài (giao $Oy$ tại $x=0$, cực trị, tiệm cận). Bước 2: Nhập hàm số ở từng đáp án vào `TABLE` (hoặc quét đồng thời $f(x), g(x)$) trên khoảng chứa các điểm đặc biệt với `Step = 0,5` hoặc `1`. Bước 3: Loại các đáp án không đi qua điểm đặc biệt hoặc sai chiều tăng/giảm.\\n\\n**Ví dụ mẫu:** Cho hàm số đi qua $(0; 1)$, đạt cực tiểu tại $(1; -1)$ và cực đại tại $(-1; 3)$. Hàm số đó có thể là $y = x^3 - 3x + 1$ không?\\n\\n**Lời giải chi tiết:** Nhập $f(x) = x^3 - 3x + 1$ vào `TABLE`, đặt `Start = -2`, `End = 2`, `Step = 0,5`. Bảng trả về: $f(-1{,}5) = 2{,}125 < f(-1) = 3 > f(-0{,}5) = 2{,}375$ (cực đại tại $(-1;3)$); $f(0) = 1$; $f(0{,}5) = -0{,}375 > f(1) = -1 < f(1{,}5) = -0{,}125$ (cực tiểu tại $(1;-1)$). Hoàn toàn khớp!"
     }
   ],
   "hsaStream": {
@@ -33,17 +48,98 @@
   "practice": [
     {
       "id": "casio2-q1",
-      "question": "Khi dùng `TABLE` trên Casio fx-580VN X (chế độ 1 hàm $f(x)$ tối đa 45 dòng) để quét đoạn $[a; b]$, công thức chia `Step` tối ưu nhất là:",
+      "question": "[M1] Khi dùng `TABLE` trên Casio fx-580VN X (chế độ 1 hàm $f(x)$ tối đa 45 dòng) để quét đoạn $[a; b]$, công thức chia `Step` tối ưu nhất là:",
       "options": ["$(b - a) / 29$", "$(b - a) / 44$", "$(b - a) / 45$", "$(b - a) / 100$"],
       "correctIndex": 1,
-      "explanation": "45 dòng tương ứng 44 khoảng chia đều nên $\\text{Step} = (b - a)/44$."
+      "explanation": "Bảng 45 dòng gồm điểm đầu $a$, điểm cuối $b$ và 44 khoảng chia đều nhau nên $\\text{Step} = (b - a)/44$. Dùng $(b-a)/29$ chỉ quét 30 dòng (chế độ 2 hàm); chia $45$ làm thiếu 1 khoảng hoặc thừa dòng; chia $100$ gây lỗi `Insufficient Memory`."
     },
     {
       "id": "casio2-q2",
-      "question": "Dùng `TABLE` quét hàm $f(x) = x^3 - 3x^2 - 9x + 5$ trên $[-2; 4]$. Giá trị lớn nhất của $f(x)$ trên đoạn này bằng:",
+      "question": "[M1] Dùng `TABLE` quét hàm $f(x) = x^3 - 3x^2 - 9x + 5$ trên $[-2; 4]$. Giá trị lớn nhất của $f(x)$ trên đoạn này bằng:",
       "options": ["$3$", "$5$", "$10$", "$15$"],
       "correctIndex": 2,
-      "explanation": "Tại $x = -1$, $f(-1) = -1 - 3 + 9 + 5 = 10$."
+      "explanation": "Quét `TABLE` với `Start = -2`, `End = 4`, `Step = 0,5`: tại $x = -2$ có $f(-2) = 3$; tại $x = -1$ có $f(-1) = -1 - 3 + 9 + 5 = 10$; tại $x = 0$ có $f(0) = 5$; tại $x = 3$ có $f(3) = -22$; tại $x = 4$ có $f(4) = -15$. Vậy GTLN là $10$. Các số $3, 5$ là giá trị tại $x=-2, x=0$; $15$ không đạt được trên $[-2; 4]$."
+    },
+    {
+      "id": "casio2-q3",
+      "question": "[M1] Khi quét `TABLE` của hàm số $f(x) = \\frac{2x - 1}{x - 1}$ với `Start = -2`, `End = 4`, `Step = 0,5`, tại dòng $x = 1$ máy tính hiển thị `ERROR`. Điều này có ý nghĩa gì?",
+      "options": [
+        "Máy tính bị hết bộ nhớ",
+        "Hàm số không xác định tại $x = 1$ (có thể là tiệm cận đứng)",
+        "Giá trị hàm số tại $x = 1$ bằng $0$",
+        "Hàm số đạt cực đại tại $x = 1$"
+      ],
+      "correctIndex": 1,
+      "explanation": "Tại $x = 1$, mẫu số $x - 1 = 0$ nên hàm số không xác định, máy báo `ERROR` ở đúng dòng đó (không phải lỗi tràn bộ nhớ như `Insufficient Memory`). Vì tử số $2(1)-1 = 1 \\neq 0$ nên $x=1$ là tiệm cận đứng."
+    },
+    {
+      "id": "casio2-q4",
+      "question": "[M2] Dùng `TABLE` quét $f(x) = x^4 - 4x^2 + 3$ trên $[-2; 2]$ với `Step = 0,2`. Số lần $f(x)$ bằng $0$ hoặc đổi dấu trên bảng cho biết phương trình $x^4 - 4x^2 + 3 = 0$ có bao nhiêu nghiệm thực?",
+      "options": ["$2$ nghiệm", "$3$ nghiệm", "$4$ nghiệm", "Vô nghiệm"],
+      "correctIndex": 2,
+      "explanation": "Khi quét `TABLE` từ $-2$ đến $2$, ta thấy $f(x) = 0$ tại $x = -1, x = 1$, và $f(x)$ đổi dấu quanh $\\pm\\sqrt{3} \\approx \\pm 1{,}732$ (tại $x = \\pm 1{,}6$ thì $f < 0$, tại $x = \\pm 1{,}8$ thì $f > 0$). Tổng cộng có $4$ nghiệm thực ($\\pm 1, \\pm\\sqrt{3}$). Chọn $2$ hoặc $3$ là do bỏ sót nghiệm vô tỉ $\\pm\\sqrt{3}$."
+    },
+    {
+      "id": "casio2-q5",
+      "question": "[M2] Điền đáp án số: Dùng `TABLE` thu hẹp nhiều lần để tìm giá trị nhỏ nhất của hàm số $f(x) = x^2 + \\frac{16}{x}$ trên khoảng $(0; +\\infty)$ (làm tròn kết quả đến hàng đơn vị).",
+      "options": ["$12$", "$10$", "$17$", "$8$"],
+      "correctIndex": 0,
+      "explanation": "Quét `TABLE` trên `[0,5; 5]` với `Step = 0,5`: thấy tại $x = 1$ có $f(1) = 17$; tại $x = 2$ có $f(2) = 4 + 8 = 12$; tại $x = 2{,}5$ có $f(2{,}5) = 12{,}65$. Thu hẹp quanh `[1,5; 2,5]` với `Step = 1/44` thấy cực tiểu đạt chính xác tại $x = 2$ với $\\min f(x) = 12$. Các đáp án $10, 17, 8$ đều sai."
+    },
+    {
+      "id": "casio2-q6",
+      "question": "[M2] Trên Casio fx-580VN X, nếu quên tắt hàm $g(x)$ (đang ở chế độ 2 hàm $f(x), g(x)$) mà đặt `Start = 0`, `End = 44`, `Step = 1`, máy sẽ báo lỗi gì?",
+      "options": [
+        "`Syntax ERROR`",
+        "`Insufficient Memory` (hoặc `Range ERROR`)",
+        "`Math ERROR`",
+        "`Can't Solve`"
+      ],
+      "correctIndex": 1,
+      "explanation": "Ở chế độ 2 hàm trên 580VN X, bộ nhớ chỉ chứa tối đa $30$ dòng (ứng với 29 khoảng). Yêu cầu 45 dòng (`0` đến `44`, `Step = 1`) vượt quá 30 dòng nên máy báo `Insufficient Memory` (hoặc `Range ERROR` tùy phiên bản). `Syntax ERROR` là lỗi cú pháp nhập, `Math ERROR` là lỗi chia 0/căn âm, `Can't Solve` là lỗi của phím `SOLVE`."
+    },
+    {
+      "id": "casio2-q7",
+      "question": "[M2] Đánh giá tính đúng/sai của 4 mệnh đề sau khi dùng `TABLE` khảo sát hàm số $f(x) = \\frac{x^2 - 3x + 3}{x - 1}$ trên đoạn $[2; 5]$:\n(a) Hàm số xác định tại mọi điểm thuộc đoạn $[2; 5]$.\n(b) Trên $[2; 5]$, giá trị nhỏ nhất của $f(x)$ là $1$ đạt tại $x = 2$.\n(c) Trên $[2; 5]$, hàm số nghịch biến.\n(d) Giá trị lớn nhất của $f(x)$ trên $[2; 5]$ bằng $3{,}25$.",
+      "options": [
+        "(a) Đúng, (b) Đúng, (c) Sai, (d) Đúng",
+        "(a) Đúng, (b) Sai, (c) Sai, (d) Đúng",
+        "(a) Đúng, (b) Đúng, (c) Đúng, (d) Sai",
+        "(a) Sai, (b) Đúng, (c) Sai, (d) Đúng"
+      ],
+      "correctIndex": 0,
+      "explanation": "Quét `TABLE` từ `2` đến `5`, `Step = 3/44` (hoặc `0,25`): (a) Đúng vì mẫu $x - 1 \\ge 1 > 0$. (b) Đúng vì $f(2) = \\frac{4-6+3}{1} = 1$ và các giá trị sau đều tăng. (c) Sai vì cột `f(x)` tăng liên tục từ $1$ lên $3{,}25$, tức là hàm số đồng biến trên $[2; 5]$. (d) Đúng vì $f(5) = \\frac{25-15+3}{4} = \\frac{13}{4} = 3{,}25$."
+    },
+    {
+      "id": "casio2-q8",
+      "question": "[M3] Điền đáp án số: Một tấm tôn hình chữ nhật kích thước $20\\text{ cm} \\times 30\\text{ cm}$ được cắt 4 hình vuông cạnh $x$ (cm) ở 4 góc rồi gập thành hộp không nắp có thể tích $V(x) = x(20 - 2x)(30 - 2x)$. Dùng `TABLE` quét và thu hẹp trên $(0; 10)$, thể tích lớn nhất của hộp bằng bao nhiêu $\\text{cm}^3$ (làm tròn đến hàng đơn vị)?",
+      "options": ["$1056$", "$1000$", "$960$", "$1125$"],
+      "correctIndex": 0,
+      "explanation": "Nhập $f(x) = X(20-2X)(30-2X)$ vào `TABLE`, quét `[0; 10]` với `Step = 10/44` thấy cực đại quanh $x \\approx 3{,}9$. Thu hẹp `[3,5; 4,5]` với `Step = 1/44` thấy tại $x \\approx 3{,}923$ cho $V_{\\max} \\approx 1056{,}3 \\approx 1056\\text{ cm}^3$ (chính xác là $\\frac{4000 + 1400\\sqrt{7}}{...} \\approx 1056{,}3$). Các số $1000$ (tại $x=5$), $960$ (tại $x=3$) và $1125$ đều không phải cực đại."
+    },
+    {
+      "id": "casio2-q9",
+      "question": "[M3] Cho phương trình $\\sqrt{x + 3} + \\sqrt{6 - x} = m$. Dùng `TABLE` khảo sát hàm $f(x) = \\sqrt{x + 3} + \\sqrt{6 - x}$ trên tập xác định $[-3; 6]$, kết luận nào sau đây ĐÚNG về điều kiện để phương trình có nghiệm?",
+      "options": [
+        "$3 \\le m \\le 3\\sqrt{2}$",
+        "$0 \\le m \\le 3\\sqrt{2}$",
+        "$3 < m < 3\\sqrt{2}$",
+        "$m \\ge 3$"
+      ],
+      "correctIndex": 0,
+      "explanation": "Quét `TABLE` hàm $f(x) = \\sqrt{x+3} + \\sqrt{6-x}$ trên `[-3; 6]` với `Step = 9/44` (hoặc `0,5`): tại hai đầu mút $x = -3$ và $x = 6$, $f(x) = \\sqrt{9} = 3$; tại điểm giữa $x = 1{,}5$, $f(1{,}5) = 2\\sqrt{4{,}5} = 3\\sqrt{2} \\approx 4{,}2426$. Vì hàm liên tục trên $[-3; 6]$, phương trình có nghiệm khi và chỉ khi $3 \\le m \\le 3\\sqrt{2}$. Chọn $0 \\le m$ hoặc $m \\ge 3$ sẽ thừa miền vô nghiệm, còn $3 < m < 3\\sqrt{2}$ bỏ sót hai nghiệm tại $m=3$ và $m=3\\sqrt{2}$."
+    },
+    {
+      "id": "casio2-q10",
+      "question": "[M3] Đánh giá tính đúng/sai của 4 mệnh đề sau khi dùng `TABLE` tìm số đường tiệm cận của đồ thị hàm số $y = \\frac{\\sqrt{x^2 + 1}}{x - 2}$:\n(a) Tại $x = 2$, bảng giá trị báo `ERROR` nên $x = 2$ là một tiệm cận đứng.\n(b) Khi nhập $x = 10^9$ (trong `CALC`), kết quả xấp xỉ $1$ nên $y = 1$ là tiệm cận ngang.\n(c) Khi nhập $x = -10^9$ (trong `CALC`), kết quả cũng xấp xỉ $1$.\n(d) Đồ thị hàm số có tổng cộng $3$ đường tiệm cận (1 đứng, 2 ngang).",
+      "options": [
+        "(a) Đúng, (b) Đúng, (c) Sai, (d) Đúng",
+        "(a) Đúng, (b) Đúng, (c) Đúng, (d) Sai",
+        "(a) Sai, (b) Đúng, (c) Sai, (d) Đúng",
+        "(a) Đúng, (b) Sai, (c) Sai, (d) Sai"
+      ],
+      "correctIndex": 0,
+      "explanation": "(a) Đúng: tại $x=2$ mẫu bằng $0$ còn tử bằng $\\sqrt{5} \\neq 0$ nên $x=2$ là TCĐ. (b) Đúng: tại $x = 10^9$, $\\frac{\\sqrt{10^{18}+1}}{10^9-2} \\approx 1$, suy ra $y = 1$ là TCN. (c) Sai: tại $x = -10^9$, tử số $\\sqrt{x^2+1} > 0$ còn mẫu $x - 2 < 0$, nên kết quả xấp xỉ $-1$ (cho TCN thứ hai $y = -1$). (d) Đúng: đồ thị có 1 TCĐ ($x=2$) và 2 TCN ($y=1, y=-1$)."
     }
   ]
 }

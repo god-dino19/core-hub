@@ -1,0 +1,153 @@
+{
+  "id": "ngu-van-hsa-08",
+  "subject": "ngu_van",
+  "grade": "12",
+  "scope": "HSA_ONLY",
+  "examScope": "HSA_ONLY",
+  "title": "Chuyên đề HSA 08: Đọc hiểu Văn bản thông tin tổng hợp & Chùm 5 câu HSA",
+  "estimatedMinutes": 15,
+  "tags": ["Ngữ văn 12", "HSA", "Văn bản thông tin", "Chùm 5 câu", "Đọc hiểu tổng hợp"],
+  "essence3Min": "Theo định hướng chương trình GDPT 2018 và cấu trúc đề thi HSA, **Văn bản thông tin tổng hợp** (thường viết về khoa học, công nghệ, môi trường, di sản văn hóa, xã hội học) đi kèm **chùm 5 câu hỏi liên hoàn** là phần phân hóa rõ rệt năng lực đọc hiểu thực tế. Văn bản có thể là văn bản thông tin đơn thuần hoặc **văn bản đa phương thức** (kết hợp đoạn văn với số liệu thống kê, bảng biểu, mốc thời gian).\n\nĐể tối ưu tốc độ và độ chính xác khi xử lý chùm 5 câu HSA, hãy áp dụng **Chiến thuật Đọc Quét – Định Vị – Đối Chiếu**:\n\n1. **Bước 1 — Đọc lướt cấu trúc (30 giây):** Đọc nhan đề, câu đầu mỗi đoạn và các con số/thuật ngữ in đậm để lập \"bản đồ vị trí\" (Đoạn 1: khái niệm/bối cảnh; Đoạn 2: nguyên nhân/cơ chế; Đoạn 3: số liệu tác động; Đoạn 4: giải pháp/triển vọng).\n2. **Bước 2 — Giải quyết chùm 5 câu theo đúng cấp độ tư duy:**\n   - **Câu 1–2 (Nhận biết thông tin tường minh):** Tìm từ khóa trong câu hỏi, quay lại đúng đoạn chứa từ khóa và đối chiếu nguyên văn. Không tự suy diễn.\n   - **Câu 3 (Mục đích / Phương thức biểu đạt / Cách trình bày dữ liệu):** Xác định văn bản dùng trình tự *thời gian, nhân quả, phân loại* hay *so sánh*; nhận diện phương thức **Thuyết minh** là chủ đạo (có thể kết hợp nghị luận hoặc tự sự).\n   - **Câu 4 (Suy luận logic từ văn bản):** Tìm mối liên hệ giữa hai thông tin nằm ở hai đoạn khác nhau, kiểm tra tính chính xác của phép so sánh tăng/giảm số liệu.\n   - **Câu 5 (Ý chính toàn bài / Thông điệp mở rộng):** Tổng hợp câu chủ đề các đoạn; loại trừ phương án chỉ đúng cho 1 đoạn nhỏ hoặc nói quá phạm vi văn bản.\n\n### Bảng phân tích cấu trúc Chùm 5 câu Văn bản thông tin HSA\n| Thứ tự câu | Cấp độ tư duy | Mục tiêu kiểm tra điển hình | Mẹo tránh bẫy HSA |\n| --- | --- | --- | --- |\n| **Câu 1** | Nhận biết (M1) | Phương thức biểu đạt chính / Mục đích văn bản / Thông tin chi tiết | Văn bản cung cấp tri thức khách quan luôn lấy **Thuyết minh** làm chính |\n| **Câu 2** | Nhận biết (M1) | Xác định chi tiết đúng/sai theo văn bản | Cẩn thận bẫy **đánh tráo con số, đơn vị** hoặc đổi *\"có thể\"* thành *\"chắc chắn\"* |\n| **Câu 3** | Thông hiểu (M2) | Ý nghĩa thuật ngữ / Tác dụng của việc dẫn số liệu hoặc trích dẫn chuyên gia | Trích dẫn số liệu/chuyên gia luôn nhằm **tăng tính khách quan, độ tin cậy** |\n| **Câu 4** | Thông hiểu – Vận dụng (M2–M3) | Suy luận nguyên nhân – kết quả hoặc đối chiếu dữ liệu | Không chọn đáp án đúng theo kiến thức ngoài đời nhưng **không có trong bài** |\n| **Câu 5** | Vận dụng (M3) | Nhan đề phù hợp nhất / Ý tưởng trung tâm toàn văn bản | Nhan đề chuẩn phải bao quát được **cả đối tượng và khía cạnh trọng tâm** |",
+  "coreFormulas": [
+    {
+      "label": "Nguyên tắc 3 KHÔNG khi làm Đọc hiểu Văn bản thông tin",
+      "latex": "\\text{Không suy diễn ngoài bài} \\;\\bullet\\; \\text{Không bỏ qua từ chỉ mức độ} \\;\\bullet\\; \\text{Không chọn ý bộ phận làm ý toàn bài}",
+      "note": "Chú ý các từ hạn định: *chỉ, mọi, duy nhất, hầu hết, một phần, có xu hướng*."
+    },
+    {
+      "label": "Tác dụng chuẩn của Số liệu & Trích dẫn khoa học",
+      "latex": "\\text{Số liệu / Chuyên gia} \\Rightarrow \\text{Tăng tính xác thực, khách quan \\& sức thuyết phục}",
+      "note": "Đây là đáp án chuẩn mực nhất cho câu hỏi về vai trò của số liệu trong văn bản thông tin."
+    },
+    {
+      "label": "Công thức đặt Nhan đề / Tìm Ý chính toàn bài",
+      "latex": "\\text{Ý chính} = \\text{Đối tượng trung tâm} + \\text{Vấn đề / Tác động xuyên suốt các đoạn}",
+      "note": "Một nhan đề tốt không được quá hẹp (chỉ nói 1 đoạn) và không được quá rộng (vượt ngoài phạm vi bài viết)."
+    }
+  ],
+  "hsaStream": {
+    "focus": "Xử lý trọn vẹn chùm 5 câu đọc hiểu văn bản thông tin tổng hợp (nhận diện chi tiết, kiểm tra số liệu, giải mã vai trò trích dẫn, suy luận logic và xác định ý chính toàn văn bản).",
+    "tips": [
+      "Luôn kiểm tra kỹ các câu hỏi phủ định (*\"Thông tin nào KHÔNG được đề cập...\"* hoặc *\"Nhận định nào SAI...\"*).",
+      "Nếu văn bản có nhiều mốc thời gian hoặc số liệu %, hãy gạch chân ngay khi đọc lần đầu để không mất thời gian tìm lại."
+    ],
+    "miniExample": "Trong câu hỏi chùm 5 câu: nếu Đoạn 1 nêu *\"Rác thải nhựa đại dương tăng 15%\"* và Đoạn 2 nêu *\"Giải pháp nhựa sinh học mới chỉ thay thế được 3%\"*, đáp án đúng phải phản ánh đúng khoảng cách thực tế, loại bỏ phương án nói *\"nhựa sinh học đã giải quyết triệt để ô nhiễm\"*."
+  },
+  "practice": [
+    {
+      "id": "ngu-van-hsa-08-q1",
+      "question": "[M1] Phương thức biểu đạt chính của một văn bản thông tin trình bày về *cơ chế hình thành hiện tượng El Nino và tác động của nó đến nông nghiệp Việt Nam* là gì?",
+      "options": ["Biểu cảm", "Thuyết minh", "Tự sự", "Nghị luận"],
+      "correctIndex": 1,
+      "explanation": "Đáp án B (Thuyết minh): Văn bản nhằm cung cấp tri thức khoa học khách quan về bản chất, cơ chế và tác động của một hiện tượng tự nhiên nên phương thức biểu đạt chính là Thuyết minh."
+    },
+    {
+      "id": "ngu-van-hsa-08-q2",
+      "question": "[M1] Đọc đoạn văn bản thông tin: *\"Theo báo cáo của Viện Nghiên cứu Bền vững (2024), việc sử dụng vật liệu xây dựng tái chế có thể giúp giảm từ 25% đến 35% lượng phát thải carbon trong giai đoạn thi công, đồng thời tiết kiệm khoảng 18% chi phí xử lý phế thải.\"* Theo đoạn văn, lợi ích nào sau đây được đề cập trực tiếp?",
+      "options": [
+        "Giảm hoàn toàn 100% chi phí nhân công xây dựng.",
+        "Giảm 25%–35% lượng phát thải carbon khi thi công và tiết kiệm khoảng 18% chi phí xử lý phế thải.",
+        "Thay thế toàn bộ xi măng truyền thống vào năm 2025.",
+        "Tăng tuổi thọ công trình lên gấp đôi."
+      ],
+      "correctIndex": 1,
+      "explanation": "Đáp án B: Thông tin này trùng khớp nguyên văn với số liệu được nêu trực tiếp trong đoạn trích."
+    },
+    {
+      "id": "ngu-van-hsa-08-q3",
+      "question": "[M1] Trong một văn bản thông tin, việc tác giả trích dẫn số liệu từ *\"Báo cáo của Tổ chức Y tế Thế giới (WHO)\"* có tác dụng chính là gì?",
+      "options": [
+        "Tạo không khí hồi hộp, kịch tính cho câu chuyện.",
+        "Tăng tính khách quan, độ tin cậy và giá trị khoa học cho thông tin được trình bày.",
+        "Bộc lộ cảm xúc buồn bã cá nhân của người viết.",
+        "Tăng dung lượng chữ để bài viết dài hơn."
+      ],
+      "correctIndex": 1,
+      "explanation": "Đáp án B: Trích dẫn nguồn tổ chức uy tín và số liệu cụ thể là phương tiện chuẩn của văn bản thông tin nhằm đảm bảo tính xác thực, khách quan."
+    },
+    {
+      "id": "ngu-van-hsa-08-q4",
+      "question": "[M2] Đọc đoạn văn sau (ngữ liệu cho chùm câu hỏi): *\"(1) Kinh tế tuần hoàn là mô hình kinh tế trong đó các hoạt động thiết kế, sản xuất và tiêu dùng đều hướng tới việc kéo dài vòng đời vật chất, giảm thiểu tối đa chất thải ra môi trường. (2) Khác với mô hình kinh tế tuyến tính truyền thống (khai thác – sản xuất – vứt bỏ), kinh tế tuần hoàn biến phế phẩm của ngành này thành nguyên liệu đầu vào cho ngành khác. (3) Tuy nhiên, quá trình chuyển đổi sang mô hình này đòi hỏi chi phí đầu tư công nghệ ban đầu khá lớn và sự thay đổi đồng bộ trong thói quen tiêu dùng của xã hội.\"* Câu (2) sử dụng cách trình bày thông tin nào?",
+      "options": [
+        "So sánh – đối chiếu (giữa kinh tế tuần hoàn và kinh tế tuyến tính).",
+        "Trình tự không gian địa lý.",
+        "Phỏng vấn nhân vật lịch sử.",
+        "Miêu tả tâm lý người tiêu dùng."
+      ],
+      "correctIndex": 0,
+      "explanation": "Đáp án A: Cụm từ *\"Khác với mô hình kinh tế tuyến tính truyền thống...\"* cho thấy tác giả dùng cách đối chiếu hai mô hình để làm nổi bật đặc điểm của kinh tế tuần hoàn."
+    },
+    {
+      "id": "ngu-van-hsa-08-q5",
+      "question": "[M2] Tiếp tục dựa vào đoạn văn ở câu 4, thông tin nào sau đây **KHÔNG** đúng với nội dung văn bản?",
+      "options": [
+        "Kinh tế tuần hoàn hướng tới kéo dài vòng đời vật chất và giảm chất thải.",
+        "Mô hình kinh tế tuyến tính vận hành theo chuỗi khai thác – sản xuất – vứt bỏ.",
+        "Việc chuyển đổi sang kinh tế tuần hoàn diễn ra dễ dàng, không tốn chi phí đầu tư công nghệ.",
+        "Kinh tế tuần hoàn tận dụng phế phẩm làm nguyên liệu đầu vào cho ngành khác."
+      ],
+      "correctIndex": 2,
+      "explanation": "Đáp án C: Câu (3) nêu rõ quá trình chuyển đổi *\"đòi hỏi chi phí đầu tư công nghệ ban đầu khá lớn\"*, trái ngược hoàn toàn với nhận định ở phương án C."
+    },
+    {
+      "id": "ngu-van-hsa-08-q6",
+      "question": "[M2] Đọc đoạn văn: *\"Rừng ngập mặn ven biển đóng vai trò như những 'bức tường xanh' tự nhiên giúp tiêu giảm tới 60%–70% năng lượng sóng bão trước khi đổ bộ vào đê điều. Không chỉ vậy, hệ rễ chằng chịt của cây đước, cây mắm còn giữ phù sa, tạo nơi sinh cư cho hàng trăm loài thủy sản.\"* Hình ảnh **\"bức tường xanh\"** trong ngoặc kép có tác dụng gì?",
+      "options": [
+        "Gây hiểu lầm rằng rừng ngập mặn được xây bằng gạch sơn xanh.",
+        "Giúp người đọc hình dung trực quan, sinh động chức năng chắn sóng, bảo vệ bờ biển của rừng ngập mặn.",
+        "Thể hiện thái độ mỉa mai đối với công tác trồng rừng.",
+        "Báo hiệu một thuật ngữ toán học."
+      ],
+      "correctIndex": 1,
+      "explanation": "Đáp án B: Sử dụng ẩn dụ *\"bức tường xanh\"* trong văn bản thông tin giúp cụ thể hóa vai trò phòng hộ tự nhiên của rừng ngập mặn một cách dễ hiểu, giàu hình ảnh."
+    },
+    {
+      "id": "ngu-van-hsa-08-q7",
+      "question": "[M2] Nếu một văn bản thông tin gồm 3 đoạn: Đoạn 1 giới thiệu định nghĩa *Trí tuệ nhân tạo tạo sinh (Generative AI)*; Đoạn 2 trình bày *cơ hội nâng cao năng suất trong giáo dục và y tế*; Đoạn 3 cảnh báo *nguy cơ tin giả và xâm phạm bản quyền*. Nhan đề nào phù hợp và bao quát nhất cho văn bản này?",
+      "options": [
+        "Cách lập trình một mô hình trí tuệ nhân tạo.",
+        "Trí tuệ nhân tạo tạo sinh: Khái niệm, tiềm năng và những thách thức đặt ra.",
+        "Tác hại nghiêm trọng của tin giả trên mạng xã hội.",
+        "Ứng dụng công nghệ thông tin trong bệnh viện."
+      ],
+      "correctIndex": 1,
+      "explanation": "Đáp án B: Nhan đề này bao quát đầy đủ cả 3 nội dung trọng tâm của 3 đoạn (khái niệm, cơ hội/tiềm năng và nguy cơ/thách thức). Các phương án khác đều quá hẹp hoặc lệch trọng tâm."
+    },
+    {
+      "id": "ngu-van-hsa-08-q8",
+      "question": "[M3] Đọc dữ liệu sau: *\"Năm 2020, tỷ lệ thanh toán không dùng tiền mặt tại một địa phương đạt 32%. Đến năm 2023, con số này tăng lên 64% nhờ sự phổ cập của mã QR và ví điện tử. Tuy nhiên, khảo sát cho thấy nhóm người cao tuổi ở khu vực nông thôn vẫn gặp rào cản vì lo ngại rủi ro bảo mật.\"* Nhận định suy luận nào sau đây là **CHÍNH XÁC NHẤT** từ dữ liệu?",
+      "options": [
+        "Tỷ lệ thanh toán không dùng tiền mặt năm 2023 tăng gấp đôi so với năm 2020, nhưng mức độ tiếp cận chưa đồng đều giữa các nhóm dân cư.",
+        "Năm 2023, 100% người dân địa phương đã ngừng sử dụng tiền mặt.",
+        "Người cao tuổi ở thành thị là nhóm duy nhất sử dụng ví điện tử.",
+        "Mã QR là nguyên nhân khiến người cao tuổi lo ngại rủi ro bảo mật."
+      ],
+      "correctIndex": 0,
+      "explanation": "Đáp án A: Từ 32% lên 64% là tăng gấp đôi; đồng thời chi tiết về rào cản ở nhóm người cao tuổi nông thôn cho thấy sự tiếp cận chưa đồng đều."
+    },
+    {
+      "id": "ngu-van-hsa-08-q9",
+      "question": "[M3] Trong văn bản đa phương thức kết hợp giữa **đoạn văn thuyết minh** và **biểu đồ cột thể hiện lượng mưa trung bình 12 tháng**, vai trò chính của biểu đồ là gì?",
+      "options": [
+        "Thay thế hoàn toàn ngôn ngữ viết trong mọi tình huống.",
+        "Trực quan hóa số liệu, giúp người đọc nhận diện nhanh xu hướng biến động theo thời gian và đối chiếu dễ dàng giữa các tháng.",
+        "Trang trí cho trang báo đẹp mắt hơn mà không mang thông tin.",
+        "Thể hiện quan điểm chính trị của tác giả."
+      ],
+      "correctIndex": 1,
+      "explanation": "Đáp án B: Trong văn bản thông tin đa phương thức, biểu đồ có chức năng trực quan hóa dữ liệu định lượng, hỗ trợ so sánh và nắm bắt xu hướng nhanh hơn văn bản thuần chữ."
+    },
+    {
+      "id": "ngu-van-hsa-08-q10",
+      "question": "[M3] Đọc đoạn kết của một văn bản thông tin về bảo tồn di sản đô thị: *\"Giữ lại một ngôi nhà cổ không chỉ là giữ mấy bức tường gạch cũ kỹ, mà là giữ lại điểm tựa ký ức cho cộng đồng giữa dòng chảy hiện đại hóa. Khi đô thị biết đối thoại với quá khứ, tương lai mới có chiều sâu bền vững.\"* Nhận xét nào đúng nhất về đặc điểm kết hợp phương thức ở đoạn kết này?",
+      "options": [
+        "Văn bản chuyển hoàn toàn sang thể loại truyện ngắn hư cấu.",
+        "Từ nền tảng văn bản thông tin, tác giả kết hợp yếu tố nghị luận giàu tính biểu cảm ở đoạn kết để khơi gợi thông điệp và thái độ trân trọng di sản.",
+        "Đoạn kết chỉ liệt kê số lượng gạch ngói của ngôi nhà cổ.",
+        "Đoạn kết bác bỏ hoàn toàn quá trình hiện đại hóa đô thị."
+      ],
+      "correctIndex": 1,
+      "explanation": "Đáp án B: Văn bản thông tin tổng hợp thường kết hợp nghị luận ở phần kết để nâng tầm ý nghĩa xã hội của thông tin đã cung cấp, khơi gợi nhận thức và trách nhiệm nơi người đọc."
+    }
+  ]
+}

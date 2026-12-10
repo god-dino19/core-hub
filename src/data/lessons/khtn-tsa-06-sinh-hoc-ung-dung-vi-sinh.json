@@ -55,6 +55,78 @@
       ],
       "correctIndex": 0,
       "explanation": "Mũi nhắc lại khai thác trực tiếp quần thể tế bào nhớ của đáp ứng thứ cấp."
+    },
+    {
+      "id": "khtn6-q4",
+      "question": "[Chùm thực nghiệm - Câu 1] Một nhóm nghiên cứu nuôi cấy vi khuẩn *Lactobacillus plantarum* trong môi trường dịch chiết lên men ở $37\\ ^\\circ\\text{C}$ và đo mật độ tế bào $\\log_{10}(\\text{CFU/mL})$ theo thời gian:\n| Thời gian (giờ) | 0 | 2 | 4 | 8 | 12 | 16 | 24 |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| $\\log_{10}(\\text{CFU/mL})$ | $5{,}0$ | $5{,}0$ | $5{,}6$ | $7{,}4$ | $8{,}8$ | $8{,}8$ | $8{,}2$ |\nKhoảng thời gian $0\\text{–}2\\text{ giờ}$ tương ứng với pha nào trong đường cong sinh trưởng của quần thể vi khuẩn?",
+      "options": [
+        "Pha tiềm phát (pha lag): vi khuẩn thích nghi môi trường, mật độ tế bào chưa tăng.",
+        "Pha lũy thừa (pha log): tốc độ phân chia đạt cực đại.",
+        "Pha cân bằng: số tế bào sinh ra bằng số tế bào chết đi.",
+        "Pha suy vong: chất độc tích tụ làm tế bào chết hàng loạt."
+      ],
+      "correctIndex": 0,
+      "explanation": "Từ $0\\text{–}2\\text{ giờ}$, $\\log_{10}(\\text{CFU/mL})$ giữ nguyên ở $5{,}0$ ($10^5\\text{ CFU/mL}$), chứng tỏ vi khuẩn đang ở pha tiềm phát để tổng hợp enzyme thích nghi."
+    },
+    {
+      "id": "khtn6-q5",
+      "question": "[Chùm thực nghiệm - Câu 2] Dựa vào bảng số liệu nuôi cấy *L. plantarum* trên, tại thời điểm đạt đỉnh ở pha cân bằng ($12\\text{–}16\\text{ giờ}$), mật độ vi khuẩn đã tăng gấp bao nhiêu lần so với thời điểm ban đầu ($0\\text{ giờ}$)?",
+      "options": [
+        "$1{,}76$ lần",
+        "$3{,}8$ lần",
+        "$10^{3{,}8} \\approx 6.310$ lần",
+        "$10^{13{,}8}$ lần"
+      ],
+      "correctIndex": 2,
+      "explanation": "Mật độ ban đầu là $10^{5{,}0}$, tại đỉnh cân bằng là $10^{8{,}8}$. Tỷ lệ tăng $= 10^{8{,}8} / 10^{5{,}0} = 10^{3{,}8} \\approx 6.310$ lần."
+    },
+    {
+      "id": "khtn6-q6",
+      "question": "[Chùm thực nghiệm - Câu 3] Từ giờ thứ $16$ đến giờ thứ $24$, mật độ vi khuẩn giảm từ $8{,}8$ xuống $8{,}2$ (đơn vị $\\log_{10}$) chủ yếu do nguyên nhân nào?",
+      "options": [
+        "Vi khuẩn chuyển sang hô hấp quang hợp.",
+        "Chất dinh dưỡng cạn kiệt và sản phẩm acid lactic tích tụ làm pH giảm sâu, bước vào pha suy vong.",
+        "Nhiệt độ $37\\ ^\\circ\\text{C}$ đột ngột làm đông đặc môi trường.",
+        "Tế bào B nhớ trong môi trường tiêu diệt hết vi khuẩn."
+      ],
+      "correctIndex": 1,
+      "explanation": "Sau pha cân bằng ($12\\text{–}16\\text{ giờ}$), dinh dưỡng cạn và chất thải (acid lactic) tích tụ khiến số tế bào chết vượt số sinh ra, quần thể bước vào pha suy vong."
+    },
+    {
+      "id": "khtn6-q7",
+      "question": "Trong một quần thể người đang cân bằng di truyền Hardy–Weinberg, tỉ lệ người có nhóm máu O (kiểu gene $I^O I^O$) là $9\\%$. Tần số allele $I^O$ trong quần thể này là:",
+      "options": [
+        "$0{,}09$",
+        "$0{,}18$",
+        "$0{,}30$",
+        "$0{,}70$"
+      ],
+      "correctIndex": 2,
+      "explanation": "Tần số kiểu gene $I^O I^O = q^2 = 0{,}09 \\Rightarrow q(I^O) = \\sqrt{0{,}09} = 0{,}30$."
+    },
+    {
+      "id": "khtn6-q8",
+      "question": "Một quần thể cân bằng Hardy–Weinberg có tần số allele lặn $a$ là $q = 0{,}1$. Nếu một cặp vợ chồng đều có kiểu hình bình thường kết hôn với nhau, xác suất để cả hai vợ chồng đều có kiểu gene dị hợp $Aa$ là:",
+      "options": [
+        "$\\left(\\frac{0{,}18}{0{,}99}\\right)^2 \\approx 3{,}31\\%$",
+        "$(0{,}18)^2 = 3{,}24\\%$",
+        "$\\frac{0{,}18}{0{,}99} \\approx 18{,}18\\%$",
+        "$0{,}25 = 25\\%$"
+      ],
+      "correctIndex": 0,
+      "explanation": "Với $q = 0{,}1 \\Rightarrow p = 0{,}9$. Tỉ lệ $AA = 0{,}81$, $Aa = 0{,}18$, bình thường $= 0{,}99$. Xác suất mỗi người bình thường mang kiểu gene $Aa$ là $\\frac{0{,}18}{0{,}99}$; xác suất cả hai cùng là $Aa$ là $\\left(\\frac{0{,}18}{0{,}99}\\right)^2 \\approx 3{,}31\\%$."
+    },
+    {
+      "id": "khtn6-q9",
+      "question": "Trong đáp ứng miễn dịch thích ứng, sự khác biệt đặc trưng nhất về động học kháng thể giữa đáp ứng thứ cấp (tái tiếp xúc cùng kháng nguyên) so với đáp ứng sơ cấp là:",
+      "options": [
+        "Thời gian tiềm tàng ngắn hơn hẳn, đỉnh nồng độ kháng thể IgG cao hơn nhiều lần và duy trì lâu hơn.",
+        "Thời gian tiềm tàng dài gấp đôi và chỉ có kháng thể IgM được tiết ra.",
+        "Không cần sự tham gia của tế bào lympho B.",
+        "Nồng độ kháng thể luôn giảm về $0$ sau 24 giờ."
+      ],
+      "correctIndex": 0,
+      "explanation": "Nhờ tế bào B nhớ đã hình thành từ lần tiếp xúc đầu, đáp ứng thứ cấp có pha tiềm tàng ngắn (1–3 ngày), nồng độ IgG tăng vọt và bền vững."
     }
   ]
 }

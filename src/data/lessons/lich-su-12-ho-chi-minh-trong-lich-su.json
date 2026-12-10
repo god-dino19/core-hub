@@ -124,6 +124,30 @@
       ],
       "correctIndex": 0,
       "explanation": "Tư tưởng, đạo đức, phong cách Hồ Chí Minh sống mãi nhờ sự kết hợp hài hòa giữa lòng yêu nước nồng nàn, đức hy sinh vì dân với tinh thần nhân văn, hòa bình cao cả. Chốt từ khóa: sức sống trường tồn -> yêu nước, vì dân + nhân văn, hòa bình."
+    },
+    {
+      "id": "ls12-cd19-q8",
+      "question": "Sự kiện nào đầu năm 1930 gắn liền với vai trò trực tiếp của Nguyễn Ái Quốc trong việc chấm dứt cuộc khủng hoảng về đường lối và tổ chức của cách mạng Việt Nam?",
+      "options": [
+        "Gửi Bản yêu sách của nhân dân An Nam tới Hội nghị Véc-xai.",
+        "Chủ trì Hội nghị hợp nhất các tổ chức cộng sản, thành lập Đảng Cộng sản Việt Nam và soạn thảo Cương lĩnh chính trị đầu tiên.",
+        "Thành lập Mặt trận Việt Minh tại Pác Bó (Cao Bằng).",
+        "Đọc Tuyên ngôn Độc lập tại Quảng trường Ba Đình."
+      ],
+      "correctIndex": 1,
+      "explanation": "Đầu năm 1930, Nguyễn Ái Quốc chủ trì Hội nghị hợp nhất ba tổ chức cộng sản thành Đảng Cộng sản Việt Nam, thông qua Chính cương vắn tắt, Sách lược vắn tắt (Cương lĩnh chính trị đầu tiên)."
+    },
+    {
+      "id": "ls12-cd19-q9",
+      "question": "Năm 1941, sau 30 năm bôn ba tìm đường cứu nước, Nguyễn Ái Quốc trở về Tổ quốc trực tiếp lãnh đạo cách mạng tại Pác Bó (Cao Bằng) và chủ trì Hội nghị Trung ương 8 (5/1941) với quyết định chuyển hướng chiến lược quan trọng nào?",
+      "options": [
+        "Đặt nhiệm vụ giải phóng dân tộc lên hàng đầu, thành lập Mặt trận Việt Minh.",
+        "Phát động ngay cuộc Tổng tiến công và nổi dậy trên toàn quốc.",
+        "Tạm gác khẩu hiệu độc lập dân tộc để thực hiện triệt để cách mạng ruộng đất.",
+        "Ký hiệp ước hợp tác quân sự với chính quyền thực dân Pháp."
+      ],
+      "correctIndex": 0,
+      "explanation": "Hội nghị Trung ương 8 (5/1941) do Nguyễn Ái Quốc chủ trì đặt nhiệm vụ giải phóng dân tộc lên hàng đầu, thành lập Việt Nam Độc lập Đồng minh (Việt Minh), chuẩn bị trực tiếp cho Cách mạng tháng Tám 1945."
     }
   ],
   "visualModelId": "hist-timeline-builder"

@@ -31,6 +31,21 @@
       "label": "Tính chất Tích phân xác định",
       "latex": "\\int_a^b f(x)\\,dx = -\\int_b^a f(x)\\,dx; \\quad \\int_a^b f(x)\\,dx = \\int_a^c f(x)\\,dx + \\int_c^b f(x)\\,dx; \\quad \\int_a^b k\\,dx = k(b - a)",
       "note": "Lỗi sai kinh điển: Quên nhân độ dài đoạn $(b - a)$ khi lấy tích phân hằng số (ví dụ $\\int_1^3 4\\,dx$ phải là $4(3-1) = 8$, không phải $4$)."
+    },
+    {
+      "label": "Phân dạng & Ví dụ mẫu — Dạng 1: Nguyên hàm cơ bản & điều kiện đầu F(x_0) = y_0",
+      "latex": "F(x) = \\int f(x)\\,dx + C; \\qquad F(x_0) = y_0 \\Rightarrow C",
+      "note": "**Phương pháp 3 bước:**\n- **Bước 1:** Biến đổi $f(x)$ về tổng/hiệu các hàm sơ cấp cơ bản hoặc dạng hàm hợp bậc nhất $(ax+b)$.\n- **Bước 2:** Lấy nguyên hàm từng số hạng (nhớ hệ số $\\frac{1}{a}$ và dấu giá trị tuyệt đối $\\ln|x|$ nếu chưa biết dấu) rồi cộng $+C$.\n- **Bước 3:** Thay điều kiện đầu $F(x_0) = y_0$ để tìm hằng số $C$ duy nhất, rồi tính giá trị $F(x_1)$ theo yêu cầu.\n\n**Ví dụ mẫu:** Biết $F(x)$ là một nguyên hàm của $f(x) = 3x^2 - \\frac{2}{x}$ trên $(0; +\\infty)$ và $F(1) = 4$. Tính $F(e)$.\n\n**Lời giải chi tiết:** $F(x) = x^3 - 2\\ln x + C$ (do $x > 0$). Từ $F(1) = 1 - 0 + C = 4 \\Rightarrow C = 3$. Vậy $F(e) = e^3 - 2\\ln e + 3 = e^3 + 1$."
+    },
+    {
+      "label": "Phân dạng & Ví dụ mẫu — Dạng 2: Tích phân đổi biến số",
+      "latex": "\\int_a^b f(u(x))\\,u'(x)\\,dx = \\int_{u(a)}^{u(b)} f(u)\\,du",
+      "note": "**Phương pháp 3 bước:**\n- **Bước 1:** Chọn ẩn phụ $u = u(x)$ (thường là biểu thức dưới căn, trong ngoặc lũy thừa cao, hoặc số mũ của $e$) và tính vi phân $du = u'(x)\\,dx$.\n- **Bước 2:** Đổi cận tương ứng: $x = a \\Rightarrow u = u(a)$ và $x = b \\Rightarrow u = u(b)$ (hoặc giữ cận $x$ nếu đổi ngược lại).\n- **Bước 3:** Thay toàn bộ theo biến $u$, tính nguyên hàm và thế cận $u$ mới để ra kết quả.\n\n**Ví dụ mẫu:** Tính $I = \\int_0^1 x(x^2 + 1)^3\\,dx$.\n\n**Lời giải chi tiết:** Đặt $u = x^2 + 1 \\Rightarrow du = 2x\\,dx \\Rightarrow x\\,dx = \\frac{1}{2}du$. Đổi cận: $x = 0 \\Rightarrow u = 1$; $x = 1 \\Rightarrow u = 2$. Khi đó $I = \\frac{1}{2}\\int_1^2 u^3\\,du = \\frac{1}{2}\\left.\\frac{u^4}{4}\\right|_1^2 = \\frac{1}{8}(16 - 1) = \\frac{15}{8}$."
+    },
+    {
+      "label": "Phân dạng & Ví dụ mẫu — Dạng 3: Tích phân từng phần & tích phân hàm ẩn",
+      "latex": "\\int_a^b u\\,dv = \\left.uv\\right|_a^b - \\int_a^b v\\,du",
+      "note": "**Phương pháp 3 bước:**\n- **Bước 1:** Đặt $u$ và $dv$ theo thứ tự ưu tiên **Nhất log – Nhì đa – Tam lượng – Tứ mũ** (với hàm ẩn $x f'(x)$, luôn đặt $u = x, dv = f'(x)\\,dx$).\n- **Bước 2:** Tính $du$ (lấy đạo hàm $u$) và $v$ (lấy nguyên hàm $dv$).\n- **Bước 3:** Ráp vào công thức từng phần $\\left.uv\\right|_a^b - \\int_a^b v\\,du$ và thay các giả thiết tích phân đề bài cho.\n\n**Ví dụ mẫu:** Tính $I = \\int_1^e x\\ln x\\,dx$.\n\n**Lời giải chi tiết:** Đặt $u = \\ln x \\Rightarrow du = \\frac{1}{x}dx$; $dv = x\\,dx \\Rightarrow v = \\frac{x^2}{2}$. Khi đó $I = \\left.\\frac{x^2}{2}\\ln x\\right|_1^e - \\int_1^e \\frac{x}{2}\\,dx = \\frac{e^2}{2} - \\left.\\frac{x^2}{4}\\right|_1^e = \\frac{e^2}{2} - \\frac{e^2 - 1}{4} = \\frac{e^2 + 1}{4}$."
     }
   ],
   "hsaStream": {
@@ -52,7 +67,7 @@
   "practice": [
     {
       "id": "t12-cd20a-q1",
-      "question": "Họ tất cả các nguyên hàm của hàm số $f(x) = \\frac{1}{x} + e^{2x} - \\sin x$ trên khoảng $(0; +\\infty)$ là:",
+      "question": "[M1] Họ tất cả các nguyên hàm của hàm số $f(x) = \\frac{1}{x} + e^{2x} - \\sin x$ trên khoảng $(0; +\\infty)$ là:",
       "options": [
         "$\\ln x + e^{2x} + \\cos x + C$",
         "$\\ln x + \\frac{1}{2}e^{2x} + \\cos x + C$",
@@ -64,7 +79,7 @@
     },
     {
       "id": "t12-cd20a-q2",
-      "question": "Biết $\\int_1^3 f(x)\\,dx = 5$ và $\\int_1^3 g(x)\\,dx = -2$. Giá trị của tích phân $I = \\int_1^3 [2f(x) - 3g(x) + 4]\\,dx$ bằng:",
+      "question": "[M1] Biết $\\int_1^3 f(x)\\,dx = 5$ và $\\int_1^3 g(x)\\,dx = -2$. Giá trị của tích phân $I = \\int_1^3 [2f(x) - 3g(x) + 4]\\,dx$ bằng:",
       "options": [
         "$24$",
         "$20$",
@@ -73,6 +88,102 @@
       ],
       "correctIndex": 0,
       "explanation": "Đáp án đúng là **A** ($24$). Áp dụng tính chất tuyến tính: $I = 2(5) - 3(-2) + 4(3 - 1) = 10 + 6 + 8 = 24$. Bẫy hay gặp là viết $\\int_1^3 4\\,dx = 4$ (ra $20$) hoặc quên đổi dấu $-3(-2)$ (ra $12$)."
+    },
+    {
+      "id": "t12-cd20a-q3",
+      "question": "[M1] (Điền đáp án số) Giá trị của tích phân $I = \\int_0^2 (3x^2 - 2x + 1)\\,dx$ bằng bao nhiêu?",
+      "options": [
+        "6",
+        "4",
+        "8",
+        "5"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ta có $I = \\left.(x^3 - x^2 + x)\\right|_0^2 = (2^3 - 2^2 + 2) - 0 = 8 - 4 + 2 = 6$. Các phương án $4, 8, 5$ sai do tính nhầm dấu hoặc quên tích phân hằng số $1$."
+    },
+    {
+      "id": "t12-cd20a-q4",
+      "question": "[M2] Biết $F(x)$ là một nguyên hàm của hàm số $f(x) = \\frac{1}{2x - 1}$ trên khoảng $\\left(\\frac{1}{2}; +\\infty\\right)$ và thỏa mãn $F(1) = 2$. Giá trị của $F(5)$ bằng:",
+      "options": [
+        "$\\ln 3 + 2$",
+        "$2\\ln 3 + 2$",
+        "$\\ln 9 + 2$",
+        "$\\ln 3 - 2$"
+      ],
+      "correctIndex": 0,
+      "explanation": "Nguyên hàm $F(x) = \\frac{1}{2}\\ln(2x - 1) + C$. Từ $F(1) = \\frac{1}{2}\\ln 1 + C = 2 \\Rightarrow C = 2$. Do đó $F(5) = \\frac{1}{2}\\ln 9 + 2 = \\ln 3 + 2$. Phương án B nhân nhầm $2$ thay vì $\\frac{1}{2}$; C quên rút gọn $\\frac{1}{2}\\ln 9 = \\ln 3$; D sai dấu hằng số $C$."
+    },
+    {
+      "id": "t12-cd20a-q5",
+      "question": "[M2] Tính tích phân $I = \\int_0^1 x e^{x^2}\\,dx$.",
+      "options": [
+        "$\\frac{e - 1}{2}$",
+        "$e - 1$",
+        "$\\frac{e}{2}$",
+        "$2(e - 1)$"
+      ],
+      "correctIndex": 0,
+      "explanation": "Đặt $u = x^2 \\Rightarrow du = 2x\\,dx \\Rightarrow x\\,dx = \\frac{1}{2}du$. Đổi cận: $x = 0 \\Rightarrow u = 0$; $x = 1 \\Rightarrow u = 1$. Suy ra $I = \\frac{1}{2}\\int_0^1 e^u\\,du = \\frac{e - 1}{2}$. Phương án B quên hệ số $\\frac{1}{2}$; C nhầm $e^0 = 0$; D nhân đôi thay vì chia đôi."
+    },
+    {
+      "id": "t12-cd20a-q6",
+      "question": "[M2] Cho hàm số $f(x)$ liên tục trên $\\mathbb{R}$ thỏa mãn $\\int_0^4 f(x)\\,dx = 10$ và $\\int_0^2 f(x)\\,dx = 4$. Xét 4 khẳng định sau:\n(a) $\\int_2^4 f(x)\\,dx = 6$.\n(b) $\\int_4^0 f(x)\\,dx = -10$.\n(c) $\\int_0^2 [3f(x) - 2]\\,dx = 10$.\n(d) $\\int_0^2 f(2x)\\,dx = 5$.\nTổ hợp Đúng/Sai theo thứ tự (a)-(b)-(c)-(d) đúng là:",
+      "options": [
+        "Đúng – Đúng – Sai – Đúng",
+        "Đúng – Đúng – Đúng – Đúng",
+        "Đúng – Sai – Sai – Đúng",
+        "Đúng – Đúng – Sai – Sai"
+      ],
+      "correctIndex": 0,
+      "explanation": "(a) Đúng vì $\\int_2^4 f(x)\\,dx = \\int_0^4 f(x)\\,dx - \\int_0^2 f(x)\\,dx = 10 - 4 = 6$. (b) Đúng theo tính chất đổi cận. (c) Sai vì $\\int_0^2 [3f(x) - 2]\\,dx = 3(4) - 2(2 - 0) = 12 - 4 = 8 \\ne 10$. (d) Đúng vì đặt $t = 2x \\Rightarrow \\int_0^2 f(2x)\\,dx = \\frac{1}{2}\\int_0^4 f(t)\\,dt = 5$."
+    },
+    {
+      "id": "t12-cd20a-q7",
+      "question": "[M2] (Điền đáp án số) Biết $\\int_0^{\\pi/2} (x + \\cos x)\\,dx = \\frac{\\pi^2}{a} + b$ với $a, b \\in \\mathbb{Z}$. Tính giá trị của $a + b$.",
+      "options": [
+        "9",
+        "5",
+        "7",
+        "10"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ta có $\\int_0^{\\pi/2} (x + \\cos x)\\,dx = \\left.\\left(\\frac{x^2}{2} + \\sin x\\right)\\right|_0^{\\pi/2} = \\frac{\\pi^2}{8} + 1$. Suy ra $a = 8, b = 1 \\Rightarrow a + b = 9$. Phương án nhiễu $5$ do nhầm $\\frac{(\\pi/2)^2}{2} = \\frac{\\pi^2}{4}$."
+    },
+    {
+      "id": "t12-cd20a-q8",
+      "question": "[M3] Cho hàm số $f(x)$ có đạo hàm liên tục trên $\\mathbb{R}$ thỏa mãn $f(1) = 3$, $\\int_1^2 f(x)\\,dx = 4$ và $\\int_1^2 x f'(x)\\,dx = 5$. Giá trị của $f(2)$ bằng:",
+      "options": [
+        "$6$",
+        "$4$",
+        "$3$",
+        "$12$"
+      ],
+      "correctIndex": 0,
+      "explanation": "Áp dụng tích phân từng phần với $u = x, dv = f'(x)\\,dx \\Rightarrow du = dx, v = f(x)$: $\\int_1^2 x f'(x)\\,dx = \\left.x f(x)\\right|_1^2 - \\int_1^2 f(x)\\,dx = 2f(2) - f(1) - 4$. Theo giả thiết, $2f(2) - 3 - 4 = 5 \\Leftrightarrow 2f(2) = 12 \\Leftrightarrow f(2) = 6$. Phương án $12$ quên chia $2$; $4$ và $3$ sai dấu khi chuyển vế."
+    },
+    {
+      "id": "t12-cd20a-q9",
+      "question": "[M3] Cho hàm số $f(x) = |x - 1|$ trên đoạn $[0; 3]$. Xét 4 khẳng định sau:\n(a) Hàm số $f(x)$ liên tục trên đoạn $[0; 3]$ nên có nguyên hàm trên $[0; 3]$.\n(b) Hàm số $f(x)$ có đạo hàm tại mọi điểm thuộc khoảng $(0; 3)$.\n(c) $\\int_0^3 |x - 1|\\,dx = \\int_0^1 (1 - x)\\,dx + \\int_1^3 (x - 1)\\,dx$.\n(d) Giá trị của tích phân $\\int_0^3 |x - 1|\\,dx$ bằng $\\frac{5}{2}$.\nTổ hợp Đúng/Sai theo thứ tự (a)-(b)-(c)-(d) đúng là:",
+      "options": [
+        "Đúng – Sai – Đúng – Đúng",
+        "Đúng – Đúng – Đúng – Đúng",
+        "Đúng – Sai – Đúng – Sai",
+        "Sai – Sai – Đúng – Đúng"
+      ],
+      "correctIndex": 0,
+      "explanation": "(a) Đúng vì mọi hàm liên tục trên đoạn $[a; b]$ đều có nguyên hàm trên đoạn đó. (b) Sai vì tại $x = 1$, đạo hàm trái bằng $-1$ khác đạo hàm phải bằng $1$ nên $f(x)$ không có đạo hàm tại $x = 1$. (c) Đúng theo quy tắc phá dấu giá trị tuyệt đối. (d) Đúng vì $\\int_0^1 (1 - x)\\,dx + \\int_1^3 (x - 1)\\,dx = \\frac{1}{2} + 2 = \\frac{5}{2}$."
+    },
+    {
+      "id": "t12-cd20a-q10",
+      "question": "[M3] (Điền đáp án số) Một ô tô đang chạy với vận tốc $20\\text{ m/s}$ thì người lái đạp phanh; từ thời điểm đó, ô tô chuyển động chậm dần đều với vận tốc $v(t) = 20 - 4t$ ($\text{m/s}$), trong đó $t$ là thời gian tính bằng giây kể từ lúc đạp phanh. Quãng đường ô tô đi được từ lúc đạp phanh đến khi dừng hẳn là bao nhiêu mét?",
+      "options": [
+        "50",
+        "100",
+        "40",
+        "25"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ô tô dừng hẳn khi $v(t) = 0 \\Leftrightarrow 20 - 4t = 0 \\Leftrightarrow t = 5$ (giây). Quãng đường đi được là $S = \\int_0^5 (20 - 4t)\\,dt = \\left.(20t - 2t^2)\\right|_0^5 = 100 - 50 = 50\\text{ m}$. Phương án $100$ quên trừ $2t^2$; $25$ nhầm quãng đường bằng $\\frac{1}{2}v(0)t$ sai hệ số."
     }
   ]
 }

@@ -60,6 +60,78 @@
       ],
       "correctIndex": 1,
       "explanation": "Lặp lại nhiều lần ($n = 3, 5\\dots$) nhằm giảm sai số ngẫu nhiên và đánh giá độ ổn định thống kê."
+    },
+    {
+      "id": "khtn4-q4",
+      "question": "[Chùm thực nghiệm - Câu 1] Một nhóm nghiên cứu thử nghiệm hiệu quả ức chế nấm *Botrytis* trên dâu tây của hai loại tinh dầu thực vật ở nhiệt độ bảo quản $10\\ ^\\circ\\text{C}$, độ ẩm $85\\%$ ($n = 4$ hộp/lô, $20$ quả/hộp):\n| Lô thí nghiệm | Xử lý bề mặt | Nhiệt độ ($^\\circ\\text{C}$) | Tỉ lệ quả thối mốc sau 7 ngày ($\\%$) |\n| --- | --- | --- | --- |\n| Lô A | Không phun (đối chứng) | $10$ | $65{,}0$ |\n| Lô B | Dung môi ethanol $5\\%$ (không tinh dầu) | $10$ | $62{,}5$ |\n| Lô C | Tinh dầu sả $1\\%$ pha trong ethanol $5\\%$ | $10$ | $15{,}0$ |\n| Lô D | Tinh dầu quế $1\\%$ pha trong ethanol $5\\%$ | $4$ | $5{,}0$ |\nVai trò của Lô B (chỉ phun dung môi ethanol $5\\%$) trong thiết kế thí nghiệm trên là gì?",
+      "options": [
+        "Làm đối chứng dương để chứng minh ethanol $5\\%$ diệt sạch $100\\%$ nấm mốc.",
+        "Kiểm soát ảnh hưởng của dung môi ethanol $5\\%$, tách biệt tác dụng thật sự của tinh dầu sả ở Lô C.",
+        "Thay thế hoàn toàn Lô A nên có thể bỏ Lô A khỏi thí nghiệm.",
+        "Tạo ra biến gây nhiễu để làm tăng tỉ lệ mốc ở Lô C."
+      ],
+      "correctIndex": 1,
+      "explanation": "Vì tinh dầu ở Lô C được hòa tan trong ethanol $5\\%$, cần có Lô B chỉ chứa dung môi ethanol $5\\%$ ở cùng $10\\ ^\\circ\\text{C}$ để chứng minh sự giảm mốc từ $62{,}5\\%$ xuống $15{,}0\\%$ là do tinh dầu sả chứ không phải do dung môi."
+    },
+    {
+      "id": "khtn4-q5",
+      "question": "[Chùm thực nghiệm - Câu 2] Dựa vào bảng số liệu trên, vì sao **KHÔNG** thể kết luận \"tinh dầu quế $1\\%$ ức chế nấm mạnh gấp $3$ lần tinh dầu sả $1\\%$\" khi so sánh Lô D với Lô C?",
+      "options": [
+        "Vì số lượng quả mỗi hộp chỉ là $20$ quả.",
+        "Vì Lô D và Lô C khác nhau đồng thời ở hai yếu tố: loại tinh dầu (quế vs. sả) và nhiệt độ bảo quản ($4\\ ^\\circ\\text{C}$ vs. $10\\ ^\\circ\\text{C}$).",
+        "Vì Lô D không sử dụng dung môi ethanol $5\\%$.",
+        "Vì độ ẩm $85\\%$ là quá thấp đối với sự phát triển của nấm."
+      ],
+      "correctIndex": 1,
+      "explanation": "Lô D bảo quản ở $4\\ ^\\circ\\text{C}$ còn Lô C ở $10\\ ^\\circ\\text{C}$. Nhiệt độ thấp $4\\ ^\\circ\\text{C}$ tự nó đã ức chế nấm, trở thành biến gây nhiễu khiến không thể quy toàn bộ mức giảm xuống $5{,}0\\%$ cho tinh dầu quế."
+    },
+    {
+      "id": "khtn4-q6",
+      "question": "[Chùm thực nghiệm - Câu 3] Để so sánh công bằng hiệu quả của tinh dầu quế $1\\%$ và tinh dầu sả $1\\%$ trong thí nghiệm trên, cần thiết kế lại Lô D như thế nào?",
+      "options": [
+        "Giữ nguyên tinh dầu quế $1\\%$ pha trong ethanol $5\\%$, đặt ở nhiệt độ $10\\ ^\\circ\\text{C}$ và độ ẩm $85\\%$.",
+        "Đưa Lô C về $4\\ ^\\circ\\text{C}$ và giữ Lô D ở $10\\ ^\\circ\\text{C}$.",
+        "Tăng nồng độ tinh dầu quế lên $5\\%$ nhưng vẫn giữ nhiệt độ $4\\ ^\\circ\\text{C}$.",
+        "Bỏ dung môi ethanol $5\\%$ khỏi cả Lô C và Lô D."
+      ],
+      "correctIndex": 0,
+      "explanation": "Theo nguyên tắc khóa biến kiểm soát, muốn so sánh loại tinh dầu (quế vs. sả), mọi thông số nền (nồng độ $1\\%$, dung môi ethanol $5\\%$, nhiệt độ $10\\ ^\\circ\\text{C}$, độ ẩm $85\\%$) phải giống hệt Lô C."
+    },
+    {
+      "id": "khtn4-q7",
+      "question": "Trong một thí nghiệm khảo sát ảnh hưởng của nồng độ phân đạm ($0, 50, 100, 150\\text{ kg/ha}$) đến năng suất lúa, đại lượng nào đóng vai trò là **biến phụ thuộc**?",
+      "options": [
+        "Nồng độ phân đạm bón cho mỗi ô ruộng.",
+        "Năng suất thóc thu hoạch được ($\text{tấn/ha}$).",
+        "Giống lúa và lượng nước tưới giữ cố định giữa các ô.",
+        "Diện tích tiêu chuẩn của mỗi ô thí nghiệm."
+      ],
+      "correctIndex": 1,
+      "explanation": "Biến độc lập là lượng phân đạm chủ động thay đổi; biến phụ thuộc là kết quả đo được (năng suất thóc); giống lúa, nước tưới, diện tích ô là biến kiểm soát."
+    },
+    {
+      "id": "khtn4-q8",
+      "question": "Khi kiểm tra một bộ cảm biến đo nồng độ glucose mới bằng dung dịch chuẩn đã biết chính xác nồng độ $5{,}0\\text{ mmol/L}$, mẫu dung dịch chuẩn này đóng vai trò là:",
+      "options": [
+        "Đối chứng dương để xác nhận thiết bị đo hoạt động chuẩn xác.",
+        "Đối chứng âm để kiểm tra nhiễu nền của nước cất.",
+        "Biến gây nhiễu cần loại bỏ khỏi phép đo.",
+        "Mẫu lặp ngẫu nhiên của nhóm thử nghiệm."
+      ],
+      "correctIndex": 0,
+      "explanation": "Dung dịch chuẩn có giá trị đã biết trước dùng để xác nhận hệ thống đo cho kết quả dương tính đúng ngưỡng gọi là đối chứng dương."
+    },
+    {
+      "id": "khtn4-q9",
+      "question": "Một học sinh kết luận: \"Ánh sáng xanh giúp cây đậu nảy mầm nhanh hơn ánh sáng đỏ\" dựa trên thí nghiệm: Hộp 1 chiếu ánh sáng xanh ở $28\\ ^\\circ\\text{C}$, tưới $20\\text{ mL}$ nước/ngày; Hộp 2 chiếu ánh sáng đỏ ở $20\\ ^\\circ\\text{C}$, tưới $10\\text{ mL}$ nước/ngày. Kết luận này không hợp lệ vì:",
+      "options": [
+        "Cây đậu không cần ánh sáng để nảy mầm.",
+        "Có ít nhất 2 biến gây nhiễu (nhiệt độ và lượng nước tưới) không được khóa cố định giữa hai hộp.",
+        "Không có hộp nào đặt trong bóng tối hoàn toàn.",
+        "Cường độ ánh sáng xanh luôn mạnh hơn ánh sáng đỏ."
+      ],
+      "correctIndex": 1,
+      "explanation": "Hai hộp khác nhau đồng thời ở màu ánh sáng, nhiệt độ ($28\\ ^\\circ\\text{C}$ vs. $20\\ ^\\circ\\text{C}$) và lượng nước ($20\\text{ mL}$ vs. $10\\text{ mL}$), vi phạm nguyên tắc chỉ thay đổi 1 biến độc lập."
     }
   ]
 }

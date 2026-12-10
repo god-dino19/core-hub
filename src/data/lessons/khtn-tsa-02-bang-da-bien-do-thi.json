@@ -70,6 +70,78 @@
       ],
       "correctIndex": 3,
       "explanation": "$10^8 / 10^5 = 10^3 = 1.000$ lần."
+    },
+    {
+      "id": "khtn2-q4",
+      "question": "[Chùm thực nghiệm - Câu 1] Nhóm nghiên cứu đo tốc độ quang hợp thực ($P_n$, đơn vị $\\mu\\text{mol CO}_2/\\text{m}^2\\cdot\\text{s}$) của cây C3 theo cường độ ánh sáng $I$ ($\\mu\\text{mol photon/m}^2\\cdot\\text{s}$) ở 2 nồng độ $\\text{CO}_2$:\n| $I$ | 0 | 100 | 300 | 600 | 1000 | 1400 |\n| --- | --- | --- | --- | --- | --- | --- |\n| $P_n$ (ở $400\\text{ ppm CO}_2$) | $-2{,}0$ | $4{,}0$ | $11{,}5$ | $16{,}0$ | $17{,}8$ | $17{,}9$ |\n| $P_n$ (ở $800\\text{ ppm CO}_2$) | $-2{,}0$ | $5{,}5$ | $16{,}5$ | $25{,}0$ | $29{,}5$ | $30{,}0$ |\nTại $I = 0$, giá trị $P_n = -2{,}0\\ \\mu\\text{mol CO}_2/\\text{m}^2\\cdot\\text{s}$ phản ánh quá trình nào?",
+      "options": [
+        "Cây quang hợp đạt cực đại ngay trong bóng tối.",
+        "Cây không quang hợp mà chỉ hô hấp tế bào, thải ra $2{,}0\\ \\mu\\text{mol CO}_2/\\text{m}^2\\cdot\\text{s}$.",
+        "Khí khổng đóng hoàn toàn nên không có trao đổi khí.",
+        "Cây hấp thụ $\\text{O}_2$ để tổng hợp tinh bột."
+      ],
+      "correctIndex": 1,
+      "explanation": "Trong tối ($I = 0$), quang hợp bằng $0$, chỉ còn hô hấp thải $\\text{CO}_2$ nên tốc độ quang hợp thực $P_n = P_g - R = 0 - R = -2{,}0$."
+    },
+    {
+      "id": "khtn2-q5",
+      "question": "[Chùm thực nghiệm - Câu 2] Dựa vào bảng số liệu quang hợp trên, ở nồng độ $800\\text{ ppm CO}_2$, độ dốc trung bình $\\Delta P_n / \\Delta I$ trong khoảng $I \\in [100; 300]$ so với khoảng $I \\in [1000; 1400]$ cho thấy điều gì?",
+      "options": [
+        "Độ dốc giảm mạnh từ $0{,}055$ xuống $0{,}00125$, chứng tỏ cây đang tiến gần điểm bão hòa ánh sáng.",
+        "Độ dốc tăng gấp đôi khi ánh sáng vượt $1000\\ \\mu\\text{mol photon/m}^2\\cdot\\text{s}$.",
+        "Giá trị $P_n$ giảm xuống âm khi cường độ ánh sáng đạt $1400$.",
+        "Nồng độ $\\text{CO}_2$ $800\\text{ ppm}$ ức chế hoàn toàn quang hợp ở ánh sáng mạnh."
+      ],
+      "correctIndex": 0,
+      "explanation": "Khoảng $[100; 300]$: $(16{,}5 - 5{,}5)/(300 - 100) = 0{,}055$. Khoảng $[1000; 1400]$: $(30{,}0 - 29{,}5)/(1400 - 1000) = 0{,}00125$. Độ dốc tiến dần về $0$ là dấu hiệu đặc trưng của vùng bão hòa ánh sáng."
+    },
+    {
+      "id": "khtn2-q6",
+      "question": "[Chùm thực nghiệm - Câu 3] Từ bảng số liệu trên, tại $I = 1000\\ \\mu\\text{mol photon/m}^2\\cdot\\text{s}$, việc tăng gấp đôi nồng độ $\\text{CO}_2$ từ $400\\text{ ppm}$ lên $800\\text{ ppm}$ làm tốc độ quang hợp thực $P_n$ thay đổi như thế nào?",
+      "options": [
+        "Tăng thêm $11{,}7\\ \\mu\\text{mol CO}_2/\\text{m}^2\\cdot\\text{s}$ (tương ứng tăng khoảng $65{,}7\\%$).",
+        "Tăng đúng gấp đôi lên $35{,}6\\ \\mu\\text{mol CO}_2/\\text{m}^2\\cdot\\text{s}$.",
+        "Không thay đổi vì ánh sáng là yếu tố giới hạn duy nhất.",
+        "Giảm đi một nửa do ngộ độc $\\text{CO}_2$."
+      ],
+      "correctIndex": 0,
+      "explanation": "Tại $I = 1000$: $P_n(800) - P_n(400) = 29{,}5 - 17{,}8 = 11{,}7$, tỷ lệ tăng $11{,}7 / 17{,}8 \\approx 65{,}7\\%$."
+    },
+    {
+      "id": "khtn2-q7",
+      "question": "Khi phân tích một bảng số liệu gồm 3 biến: Áp suất $P$, Nhiệt độ $T$ và Độ hòa tan khí $S$, để kết luận chính xác ảnh hưởng của nhiệt độ $T$ đến độ hòa tan $S$, ta phải:",
+      "options": [
+        "So sánh các ô có cùng giá trị Áp suất $P$ nhưng khác Nhiệt độ $T$.",
+        "So sánh các ô có cùng Nhiệt độ $T$ nhưng khác Áp suất $P$.",
+        "Lấy trung bình cộng của tất cả các hàng trong bảng.",
+        "Chọn ô có $P$ lớn nhất và ô có $T$ nhỏ nhất để so sánh chéo."
+      ],
+      "correctIndex": 0,
+      "explanation": "Quy tắc khóa biến kiểm soát: muốn đánh giá biến độc lập $T$, phải giữ cố định biến còn lại ($P$)."
+    },
+    {
+      "id": "khtn2-q8",
+      "question": "Trên đồ thị đường cong chuẩn độ hoặc đường cong bão hòa, phát biểu \"độ dốc đường cong giảm dần khi $X$ tăng\" có nghĩa là:",
+      "options": [
+        "Giá trị $Y$ chắc chắn đang giảm xuống.",
+        "$Y$ vẫn tăng theo $X$ nhưng tốc độ tăng chậm dần lại.",
+        "$Y$ đã đổi dấu từ dương sang âm.",
+        "Biến $X$ và biến $Y$ tỉ lệ nghịch với nhau."
+      ],
+      "correctIndex": 1,
+      "explanation": "Độ dốc dương nhưng giảm dần (tiệm cận về $0$) nghĩa là $Y$ vẫn tăng nhưng mức tăng trên mỗi đơn vị $X$ nhỏ dần."
+    },
+    {
+      "id": "khtn2-q9",
+      "question": "Một đồ thị biểu diễn công suất phát điện $P\\ (\\text{kW})$ theo tốc độ gió $v\\ (\\text{m/s})$ có dạng $P \\propto v^3$ trong vùng tuyến tính log–log. Nếu tốc độ gió tăng từ $5\\text{ m/s}$ lên $10\\text{ m/s}$, công suất $P$ tăng bao nhiêu lần?",
+      "options": [
+        "$2$ lần",
+        "$4$ lần",
+        "$8$ lần",
+        "$16$ lần"
+      ],
+      "correctIndex": 2,
+      "explanation": "$P_2 / P_1 = (v_2 / v_1)^3 = (10 / 5)^3 = 2^3 = 8$ lần."
     }
   ]
 }

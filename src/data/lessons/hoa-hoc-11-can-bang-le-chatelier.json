@@ -68,6 +68,30 @@
       ],
       "correctIndex": 2,
       "explanation": "Phân tích từng phát biểu:\n- (a) Đúng: tăng nhiệt độ đẩy cân bằng về chiều thu nhiệt tạo thêm khí $\\text{NO}_2$ màu nâu đỏ.\n- (b) Sai: màu nhạt đi vì chuyển dịch theo chiều giảm mol khí là đúng, nhưng $K_C$ chỉ phụ thuộc nhiệt độ nên không đổi.\n- (c) Đúng: $\\text{CO}_3^{2-}$ thủy phân tạo $\\text{OH}^-$ cho $\\text{pH} > 8$; $\\text{Al}^{3+}$ thủy phân tạo $\\text{H}^+$ cho $\\text{pH} < 7$.\n- (d) Đúng: nước cất còn đọng làm loãng dung dịch $\\text{NaOH}$ trên burette $\\Rightarrow$ cần xả thể tích $V_{\\text{NaOH}}$ lớn hơn để trung hòa hết $\\text{HCl} \\Rightarrow C_{\\text{NaOH}} = \\frac{C_{\\text{HCl}}V_{\\text{HCl}}}{V_{\\text{NaOH}}}$ tính được nhỏ hơn thực tế.\nVậy có 3 phát biểu đúng (a, c, d). Chọn C."
+    },
+    {
+      "id": "hh11-c7a-q3",
+      "question": "[M1] Yếu tố nào sau đây KHÔNG làm chuyển dịch cân bằng hóa học của một hệ đang ở trạng thái cân bằng?",
+      "options": [
+        "Thay đổi nồng độ chất phản ứng.",
+        "Thay đổi nhiệt độ của hệ.",
+        "Thêm chất xúc tác vào hệ.",
+        "Thay đổi áp suất đối với hệ có số mol khí hai vế khác nhau."
+      ],
+      "correctIndex": 2,
+      "explanation": "Chất xúc tác làm tăng tốc độ phản ứng thuận và nghịch như nhau nên chỉ giúp hệ nhanh đạt cân bằng hơn, KHÔNG làm chuyển dịch cân bằng. Các yếu tố nồng độ, nhiệt độ, áp suất (khi $\\Delta n_{\\text{khí}} \\neq 0$) đều làm chuyển dịch cân bằng."
+    },
+    {
+      "id": "hh11-c7a-q4",
+      "question": "[M2] Cho cân bằng tổng hợp ammonia: $\\text{N}_2(g) + 3\\text{H}_2(g) \\rightleftharpoons 2\\text{NH}_3(g)$ với $\\Delta_r H^\\circ_{298} = -91{,}8\\text{ kJ}$. Để cân bằng chuyển dịch theo chiều thuận (tăng hiệu suất tạo $\\text{NH}_3$), cần tác động như thế nào?",
+      "options": [
+        "Tăng nhiệt độ và giảm áp suất.",
+        "Giảm nhiệt độ và tăng áp suất.",
+        "Tăng nhiệt độ và tăng áp suất.",
+        "Giảm nhiệt độ và giảm áp suất."
+      ],
+      "correctIndex": 1,
+      "explanation": "Phản ứng thuận tỏa nhiệt ($\\Delta_r H < 0$) nên giảm nhiệt độ đẩy cân bằng theo chiều thuận. Tổng số mol khí vế trái ($1+3=4$) lớn hơn vế phải ($2$) nên tăng áp suất đẩy cân bằng theo chiều thuận."
     }
   ]
 }

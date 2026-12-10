@@ -31,6 +31,21 @@
       "label": "Phản ứng thế ở vòng thơm của aniline",
       "latex": "\\text{C}_6\\text{H}_5\\text{NH}_2 + 3\\text{Br}_2\\text{(aq)} \\xrightarrow{} \\text{C}_6\\text{H}_2\\text{Br}_3\\text{NH}_2\\downarrow + 3\\text{HBr}",
       "note": "Xuất hiện ngay **kết tủa trắng** 2,4,6-tribromoaniline, tương tự phản ứng của phenol với nước bromine."
+    },
+    {
+      "label": "Phân dạng & Ví dụ mẫu — Dạng 1: Amine tác dụng với dung dịch acid (HCl / H2SO4)",
+      "latex": "\\text{R}(\\text{NH}_2)_x + x\\text{HCl} \\xrightarrow{} \\text{R}(\\text{NH}_3\\text{Cl})_x \\quad ; \\quad m_{\\text{muối}} = m_{\\text{amine}} + 36,5 \\cdot n_{\\text{HCl}}",
+      "note": "**Phương pháp 3 bước**:\n- Bước 1: Tính $n_{\\text{HCl}} = \\frac{m_{\\text{muối}} - m_{\\text{amine}}}{36,5}$ (tăng giảm khối lượng).\n- Bước 2: Với amine đơn chức, $n_{\\text{amine}} = n_{\\text{HCl}} \\implies M_{\\text{amine}} = m_{\\text{amine}} / n_{\\text{amine}}$.\n- Bước 3: Đối chiếu $M_{\\text{amine}} = 14n + 17$ (amine no, đơn chức, mạch hở $\\text{C}_n\\text{H}_{2n+3}\\text{N}$) để tìm công thức.\n\n**Ví dụ mẫu**: Cho $9,3\\text{ g}$ một alkylamine no, đơn chức tác dụng vừa đủ với dung dịch $\\text{HCl}$ thu được $20,25\\text{ g}$ muối. Xác định công thức phân tử của amine.\n\n**Lời giải chi tiết**: $n_{\\text{HCl}} = \\frac{20,25 - 9,3}{36,5} = 0,3\\text{ mol} \\implies M_{\\text{amine}} = \\frac{9,3}{0,3} = 31$ ($\\text{CH}_3\\text{NH}_2$)."
+    },
+    {
+      "label": "Phân dạng & Ví dụ mẫu — Dạng 2: Điều chế aniline từ benzene và phản ứng thế Br2",
+      "latex": "\\text{C}_6\\text{H}_6 \\xrightarrow{\\text{HNO}_3/\\text{H}_2\\text{SO}_4} \\text{C}_6\\text{H}_5\\text{NO}_2 \\xrightarrow{\\text{Fe}/\\text{HCl}} \\text{C}_6\\text{H}_5\\text{NH}_2 \\xrightarrow{3\\text{Br}_2} \\text{C}_6\\text{H}_2\\text{Br}_3\\text{NH}_2\\downarrow",
+      "note": "**Phương pháp 3 bước**:\n- Bước 1: Quy đổi số mol chất đầu theo sơ đồ $1\\text{ C}_6\\text{H}_6 \\rightarrow 1\\text{ C}_6\\text{H}_5\\text{NH}_2$ ($M = 93$).\n- Bước 2: Nếu phản ứng thế $\\text{Br}_2$, dùng tỉ lệ $1\\text{ aniline} : 3\\text{ Br}_2 : 1\\text{ kết tủa}$ ($M_{\\text{kết tủa}} = 330$).\n- Bước 3: Nhân tích hiệu suất các giai đoạn (nếu tính thuận) hoặc chia hiệu suất (nếu tính ngược).\n\n**Ví dụ mẫu**: Từ $39\\text{ kg}$ benzene điều chế aniline qua 2 giai đoạn với hiệu suất lần lượt $80\\%$ và $75\\%$. Tính khối lượng aniline thu được.\n\n**Lời giải chi tiết**: $n_{\\text{C}_6\\text{H}_6} = 0,5\\text{ kmol} \\implies n_{\\text{aniline}} = 0,5 \\times 0,8 \\times 0,75 = 0,3\\text{ kmol} \\implies m = 0,3 \\times 93 = 27,9\\text{ kg}$."
+    },
+    {
+      "label": "Phân dạng & Ví dụ mẫu — Dạng 3: So sánh lực base và nhận biết amine bằng thuốc thử",
+      "latex": "\\text{Arylamine } (\\text{C}_6\\text{H}_5\\text{NH}_2) < \\text{NH}_3 < \\text{Alkylamine bậc I/II}",
+      "note": "**Phương pháp 3 bước**:\n- Bước 1: Phân loại amine: nhóm hút electron (vòng benzene) làm giảm lực base; nhóm đẩy electron (alkyl) làm tăng lực base.\n- Bước 2: Dùng quỳ tím để tách nhóm alkylamine (hóa xanh) khỏi aniline (không đổi màu).\n- Bước 3: Dùng nước $\\text{Br}_2$ (aniline tạo kết tủa trắng) hoặc $\\text{HNO}_2$ ($0\\text{–}5\\ ^\\circ\\text{C}$ tạo muối diazonium với arylamine bậc I, sủi bọt $\\text{N}_2$ với alkylamine bậc I).\n\n**Ví dụ mẫu**: Phân biệt 3 dung dịch riêng biệt: methylamine, aniline và $\\text{NH}_3$.\n\n**Lời giải chi tiết**: Dùng nước $\\text{Br}_2$ nhận ra aniline (kết tủa trắng); hai chất còn lại đều làm xanh quỳ tím, dùng $\\text{HNO}_2$ ở nhiệt độ thường nhận ra methylamine (sủi bọt khí $\\text{N}_2$), còn lại là $\\text{NH}_3$."
     }
   ],
   "hsaStream": {
@@ -51,7 +66,7 @@
   "practice": [
     {
       "id": "hh12-c15-1-q1",
-      "question": "Amine nào sau đây phản ứng với nitrous acid ($\\text{HNO}_2$) ở nhiệt độ $0\\text{–}5\\ ^\\circ\\text{C}$ tạo thành muối diazonium?",
+      "question": "[M1] Amine nào sau đây phản ứng với nitrous acid ($\\text{HNO}_2$) ở nhiệt độ $0\\text{–}5\\ ^\\circ\\text{C}$ tạo thành muối diazonium?",
       "options": [
         "Methylamine.",
         "Dimethylamine.",
@@ -59,11 +74,11 @@
         "Aniline."
       ],
       "correctIndex": 3,
-      "explanation": "Arylamine bậc I như aniline ($\\text{C}_6\\text{H}_5\\text{NH}_2$) phản ứng với $\\text{HNO}_2/\\text{HCl}$ ở $0\\text{–}5\\ ^\\circ\\text{C}$ tạo muối diazonium $[\\text{C}_6\\text{H}_5\\text{N}_2]^+\\text{Cl}^-$ (dùng tổng hợp phẩm nhuộm azo).\n**Chốt từ khóa**: Arylamine bậc I + $\\text{HNO}_2$ ($0\\text{–}5\\ ^\\circ\\text{C}$) $\\rightarrow$ muối diazonium."
+      "explanation": "Arylamine bậc I như aniline ($\\text{C}_6\\text{H}_5\\text{NH}_2$) phản ứng với $\\text{HNO}_2/\\text{HCl}$ ở $0\\text{–}5\\ ^\\circ\\text{C}$ tạo muối diazonium $[\\text{C}_6\\text{H}_5\\text{N}_2]^+\\text{Cl}^-$ (dùng tổng hợp phẩm nhuộm azo). Methylamine là alkylamine bậc I nên sủi bọt khí $\\text{N}_2$; dimethylamine và trimethylamine là amine bậc II, III nên không tạo muối diazonium.\n**Chốt từ khóa**: Arylamine bậc I + $\\text{HNO}_2$ ($0\\text{–}5\\ ^\\circ\\text{C}$) $\\rightarrow$ muối diazonium."
     },
     {
       "id": "hh12-c15-1-q2",
-      "question": "Để làm sạch ống nghiệm có dính aniline lỏng (rất ít tan trong nước và độc), cách rửa đúng quy trình thực hành là tráng trước bằng dung dịch nào sau đây rồi mới rửa lại bằng nước sạch?",
+      "question": "[M1] Để làm sạch ống nghiệm có dính aniline lỏng (rất ít tan trong nước và độc), cách rửa đúng quy trình thực hành là tráng trước bằng dung dịch nào sau đây rồi mới rửa lại bằng nước sạch?",
       "options": [
         "Dung dịch $\\text{NaCl}$ bão hòa.",
         "Dung dịch $\\text{HCl}$ loãng.",
@@ -71,11 +86,11 @@
         "Nước cất nóng."
       ],
       "correctIndex": 1,
-      "explanation": "Aniline có tính base yếu nên tác dụng được với acid mạnh $\\text{HCl}$ tạo muối phenylammonium chloride ($\\text{C}_6\\text{H}_5\\text{NH}_3\\text{Cl}$) tan tốt trong nước, giúp rửa trôi hoàn toàn vết aniline.\n**Chốt từ khóa**: Rửa aniline bằng **$\\text{HCl}$ loãng** (tạo muối tan)."
+      "explanation": "Aniline có tính base yếu nên tác dụng được với acid mạnh $\\text{HCl}$ tạo muối phenylammonium chloride ($\\text{C}_6\\text{H}_5\\text{NH}_3\\text{Cl}$) tan tốt trong nước, giúp rửa trôi hoàn toàn vết aniline. Các dung dịch $\\text{NaCl}$, $\\text{NaOH}$ và nước cất nóng đều không hòa tan tốt aniline.\n**Chốt từ khóa**: Rửa aniline bằng **$\\text{HCl}$ loãng** (tạo muối tan)."
     },
     {
       "id": "hh12-c15-1-q3",
-      "question": "Cho các chất: $\\text{NH}_3$, $\\text{CH}_3\\text{NH}_2$, $\\text{C}_6\\text{H}_5\\text{NH}_2$ (aniline). Thứ tự tăng dần lực base của các chất trên là:",
+      "question": "[M1] Cho các chất: $\\text{NH}_3$, $\\text{CH}_3\\text{NH}_2$, $\\text{C}_6\\text{H}_5\\text{NH}_2$ (aniline). Thứ tự tăng dần lực base của các chất trên là:",
       "options": [
         "$\\text{C}_6\\text{H}_5\\text{NH}_2 < \\text{NH}_3 < \\text{CH}_3\\text{NH}_2$",
         "$\\text{CH}_3\\text{NH}_2 < \\text{NH}_3 < \\text{C}_6\\text{H}_5\\text{NH}_2$",
@@ -83,7 +98,91 @@
         "$\\text{C}_6\\text{H}_5\\text{NH}_2 < \\text{CH}_3\\text{NH}_2 < \\text{NH}_3$"
       ],
       "correctIndex": 0,
-      "explanation": "Gốc $-\\text{CH}_3$ đẩy electron làm tăng mật độ electron trên $\\text{N}$ nên $\\text{CH}_3\\text{NH}_2$ có tính base mạnh hơn $\\text{NH}_3$. Ngược lại, vòng benzene hút electron làm giảm mật độ electron trên $\\text{N}$ nên $\\text{C}_6\\text{H}_5\\text{NH}_2$ yếu hơn $\\text{NH}_3$.\n**Chốt từ khóa**: Aniline < $\\text{NH}_3$ < Alkylamine."
+      "explanation": "Gốc $-\\text{CH}_3$ đẩy electron làm tăng mật độ electron trên $\\text{N}$ nên $\\text{CH}_3\\text{NH}_2$ có tính base mạnh hơn $\\text{NH}_3$. Ngược lại, vòng benzene hút electron làm giảm mật độ electron trên $\\text{N}$ nên $\\text{C}_6\\text{H}_5\\text{NH}_2$ yếu hơn $\\text{NH}_3$. Các đáp án B, C, D sắp xếp sai chiều ảnh hưởng của nhóm thế.\n**Chốt từ khóa**: Aniline < $\\text{NH}_3$ < Alkylamine."
+    },
+    {
+      "id": "hh12-c15-1-q4",
+      "question": "[M2] Xét các phát biểu về cấu tạo, trạng thái và tính chất hóa học của amine:\n(a) Ở $25\\ ^\\circ\\text{C}$, bốn amine gồm methylamine, ethylamine, dimethylamine và trimethylamine đều tồn tại ở thể khí.\n(b) Amine $\\text{CH}_3-\\text{NH}-\\text{C}_2\\text{H}_5$ có bậc amine là bậc I.\n(c) Dung dịch methylamine có thể hòa tan kết tủa $\\text{Cu(OH)}_2$ tạo phức chất màu xanh lam.\n(d) Nhỏ dung dịch $\\text{FeCl}_3$ vào dung dịch ethylamine dư xuất hiện kết tủa nâu đỏ $\\text{Fe(OH)}_3$.\n\nTổ hợp nhận định Đúng/Sai theo thứ tự (a)–(b)–(c)–(d) là:",
+      "options": [
+        "Đúng – Sai – Đúng – Đúng",
+        "Đúng – Đúng – Đúng – Sai",
+        "Sai – Sai – Đúng – Đúng",
+        "Đúng – Sai – Sai – Đúng"
+      ],
+      "correctIndex": 0,
+      "explanation": "(a) **Đúng**: Đây là 4 amine nhẹ nhất, có nhiệt độ sôi thấp hơn $25\\ ^\\circ\\text{C}$.\n(b) **Sai**: Nguyên tử $\\text{N}$ liên kết trực tiếp với $2$ gốc hydrocarbon ($-\\text{CH}_3$ và $-\\text{C}_2\\text{H}_5$) nên là amine **bậc II**.\n(c) **Đúng**: Tạo phức $[\\text{Cu(CH}_3\\text{NH}_2)_4](\\text{OH})_2$ màu xanh lam.\n(d) **Đúng**: $\\text{C}_2\\text{H}_5\\text{NH}_2 + \\text{H}_2\\text{O} \\rightleftharpoons \\text{C}_2\\text{H}_5\\text{NH}_3^+ + \\text{OH}^-$, ion $\\text{OH}^-$ kết tủa $\\text{Fe}^{3+}$ thành $\\text{Fe(OH)}_3$ nâu đỏ."
+    },
+    {
+      "id": "hh12-c15-1-q5",
+      "question": "[M2] Cho $9,0\\text{ g}$ một alkylamine no, đơn chức, mạch hở $X$ tác dụng vừa đủ với dung dịch $\\text{HCl}$ thu được $16,3\\text{ g}$ muối khan. Công thức phân tử của $X$ là:",
+      "options": [
+        "$\\text{CH}_5\\text{N}$",
+        "$\\text{C}_2\\text{H}_7\\text{N}$",
+        "$\\text{C}_3\\text{H}_9\\text{N}$",
+        "$\\text{C}_4\\text{H}_{11}\\text{N}$"
+      ],
+      "correctIndex": 1,
+      "explanation": "Bước 1: Áp dụng tăng giảm khối lượng: $n_{\\text{HCl}} = \\frac{m_{\\text{muối}} - m_{\\text{amine}}}{36,5} = \\frac{16,3 - 9,0}{36,5} = 0,2\\text{ mol}$.\nBước 2: Vì $X$ đơn chức nên $n_X = n_{\\text{HCl}} = 0,2\\text{ mol} \\implies M_X = \\frac{9,0}{0,2} = 45$.\nBước 3: Đối chiếu $14n + 17 = 45 \\implies n = 2$, vậy $X$ là $\\text{C}_2\\text{H}_7\\text{N}$. Các phương án $\\text{CH}_5\\text{N}$ ($31$), $\\text{C}_3\\text{H}_9\\text{N}$ ($59$), $\\text{C}_4\\text{H}_{11}\\text{N}$ ($73$) không khớp $M = 45$."
+    },
+    {
+      "id": "hh12-c15-1-q6",
+      "question": "[M2] Cho $13,95\\text{ g}$ aniline ($M = 93$) tác dụng hoàn toàn với lượng dư nước bromine, thu được bao nhiêu gam kết tủa trắng 2,4,6-tribromoaniline ($M = 330$)?",
+      "options": [
+        "33,0 g",
+        "49,5 g",
+        "24,75 g",
+        "66,0 g"
+      ],
+      "correctIndex": 1,
+      "explanation": "Bước 1: $n_{\\text{aniline}} = \\frac{13,95}{93} = 0,15\\text{ mol}$.\nBước 2: Phương trình: $\\text{C}_6\\text{H}_5\\text{NH}_2 + 3\\text{Br}_2 \\rightarrow \\text{C}_6\\text{H}_2\\text{Br}_3\\text{NH}_2\\downarrow + 3\\text{HBr} \\implies n_{\\text{kết tủa}} = 0,15\\text{ mol}$.\nBước 3: $m_{\\text{kết tủa}} = 0,15 \\times 330 = 49,5\\text{ g}$.\nĐáp án 33,0 g ứng với $0,1\\text{ mol}$; 24,75 g sai do chia đôi; 66,0 g ứng với $0,2\\text{ mol}$."
+    },
+    {
+      "id": "hh12-c15-1-q7",
+      "question": "[M2] Mùi tanh của cá chủ yếu gây ra bởi hỗn hợp các amine bay hơi như trimethylamine ($(\\text{CH}_3)_3\\text{N}$). Khi chế biến cá, người nội trợ thường dùng giấm ăn (chứa $\\text{CH}_3\\text{COOH}$) hoặc nước cốt chanh để khử mùi tanh dựa trên cơ sở hóa học nào?",
+      "options": [
+        "Acid hữu cơ oxi hóa hoàn toàn trimethylamine thành khí $\\text{N}_2$ bay ra.",
+        "Acid hữu cơ phản ứng trung hòa với amine có tính base tạo thành muối ammonium không bay hơi và dễ bị nước rửa trôi.",
+        "Acid hữu cơ đóng vai trò xúc tác trùng hợp các amine thành polymer không mùi.",
+        "Acid hữu cơ làm đông tụ protein trên da cá để giữ lại amine bên trong."
+      ],
+      "correctIndex": 1,
+      "explanation": "Trimethylamine là amine có tính base nên phản ứng với acid yếu trong giấm/chanh tạo muối ammonium tan trong nước và không bay hơi: $(\\text{CH}_3)_3\\text{N} + \\text{CH}_3\\text{COOH} \\rightarrow (\\text{CH}_3)_3\\text{NH}^+\\text{CH}_3\\text{COO}^-$. A, C, D sai về bản chất hóa học."
+    },
+    {
+      "id": "hh12-c15-1-q8",
+      "question": "[M3] Trong công nghiệp, aniline được sản xuất từ benzene qua hai giai đoạn: nitro hóa benzene thành nitrobenzene (hiệu suất $85\\%$) và khử nitrobenzene thành aniline (hiệu suất $80\\%$). Từ $156\\text{ kg}$ benzene ($M = 78$), khối lượng aniline ($M = 93$) thu được là bao nhiêu kg (làm tròn đến hàng phần mười)?",
+      "options": [
+        "126,5",
+        "148,8",
+        "158,1",
+        "186,0"
+      ],
+      "correctIndex": 0,
+      "explanation": "Bước 1: $n_{\\text{C}_6\\text{H}_6} = \\frac{156}{78} = 2,0\\text{ kmol}$.\nBước 2: Theo sơ đồ $\\text{C}_6\\text{H}_6 \\xrightarrow{H_1=85\\%} \\text{C}_6\\text{H}_5\\text{NO}_2 \\xrightarrow{H_2=80\\%} \\text{C}_6\\text{H}_5\\text{NH}_2$, số mol aniline thu được là $n_{\\text{aniline}} = 2,0 \\times 0,85 \\times 0,80 = 1,36\\text{ kmol}$.\nBước 3: $m_{\\text{aniline}} = 1,36 \\times 93 = 126,48\\text{ kg} \\approx 126,5\\text{ kg}$.\nĐáp án 186,0 sai vì quên cả hai hiệu suất; 148,8 và 158,1 sai vì chỉ nhân một hiệu suất."
+    },
+    {
+      "id": "hh12-c15-1-q9",
+      "question": "[M3] Hỗn hợp $M$ gồm hai amine no, đơn chức, mạch hở đồng đẳng kế tiếp có khối lượng $10,4\\text{ g}$. Cho $M$ tác dụng vừa đủ với $200\\text{ mL}$ dung dịch $\\text{HCl } 1,0\\text{ M}$ thu được dung dịch muối. Khối lượng của amine có phân tử khối lớn hơn trong $10,4\\text{ g}$ hỗn hợp $M$ là bao nhiêu gam?",
+      "options": [
+        "4,5 g",
+        "5,9 g",
+        "6,2 g",
+        "8,85 g"
+      ],
+      "correctIndex": 1,
+      "explanation": "Bước 1: $n_{\\text{hh}} = n_{\\text{HCl}} = 0,2 \\times 1,0 = 0,2\\text{ mol} \\implies \\overline{M} = \\frac{10,4}{0,2} = 52$.\nBước 2: Hai amine no, đơn chức, mạch hở kế tiếp kẹp quanh $52$ là $\\text{C}_2\\text{H}_7\\text{N}$ ($M = 45$) và $\\text{C}_3\\text{H}_9\\text{N}$ ($M = 59$).\nBước 3: Đặt số mol lần lượt là $x$ và $y$: $x + y = 0,2$ và $45x + 59y = 10,4$. Giải hệ được $x = 0,10\\text{ mol}$ và $y = 0,10\\text{ mol} \\implies m_{\\text{C}_3\\text{H}_9\\text{N}} = 0,10 \\times 59 = 5,9\\text{ g}$.\nĐáp án 4,5 g là khối lượng của $\\text{C}_2\\text{H}_7\\text{N}$; 6,2 g và 8,85 g sai do tính nhầm số mol."
+    },
+    {
+      "id": "hh12-c15-1-q10",
+      "question": "[M3] Cho $11,6\\text{ g}$ hexamethylenediamine ($\\text{H}_2\\text{N}-(\\text{CH}_2)_6-\\text{NH}_2$, $M = 116$) tác dụng vừa đủ với dung dịch chứa $0,10\\text{ mol H}_2\\text{SO}_4$ loãng thu được dung dịch $Y$. Cô cạn dung dịch $Y$ thu được bao nhiêu gam muối ammonium sulfate khan?",
+      "options": [
+        "16,5 g",
+        "21,4 g",
+        "26,3 g",
+        "19,6 g"
+      ],
+      "correctIndex": 1,
+      "explanation": "Bước 1: $n_{\\text{diamine}} = \\frac{11,6}{116} = 0,10\\text{ mol}$. Vì diamine có 2 nhóm $-\\text{NH}_2$ nên phản ứng vừa đủ với $0,10\\text{ mol H}_2\\text{SO}_4$ theo tỉ lệ $1 : 1$.\nBước 2: Bảo toàn khối lượng: $m_{\\text{muối}} = m_{\\text{amine}} + m_{\\text{H}_2\\text{SO}_4} = 11,6 + 0,10 \\times 98 = 21,4\\text{ g}$.\nĐáp án 16,5 g sai vì chỉ cộng $0,05\\text{ mol H}_2\\text{SO}_4$; 26,3 g và 19,6 g sai do nhầm tỉ lệ $1 : 2$ hoặc nhầm $M_{\\text{H}_2\\text{SO}_4}$."
     }
   ]
 }

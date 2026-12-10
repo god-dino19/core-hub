@@ -69,6 +69,30 @@
       ],
       "correctIndex": 2,
       "explanation": "Bước 1: Tìm CTPT từ $M = 86$: $x = \\frac{86 \\times 69,77}{12 \\times 100} \\approx 5$; $y = \\frac{86 \\times 11,63}{1 \\times 100} \\approx 10$; $z = \\frac{86 \\times 18,60}{16 \\times 100} \\approx 1 \\Rightarrow \\text{C}_5\\text{H}_{10}\\text{O}$.\nBước 2: Tín hiệu $1\\ 725\\text{ cm}^{-1}$ ($\\text{C}=\\text{O}$) kết hợp cặp mũi $2\\ 720$ và $2\\ 820\\text{ cm}^{-1}$ ($\\text{C}-\\text{H}$ aldehyde) $\\Rightarrow Y$ là aldehyde no, đơn chức, mạch hở dạng $\\text{C}_4\\text{H}_9-\\text{CHO}$.\nBước 3: Gốc $-\\text{C}_4\\text{H}_9$ có 4 đồng phân cấu tạo $\\Rightarrow$ có 4 aldehyde phù hợp (pentanal, 2-methylbutanal, 3-methylbutanal, 2,2-dimethylpropanal). Chọn C."
+    },
+    {
+      "id": "hh11-c9b-q3",
+      "question": "[M1] Số lượng đồng phân cấu tạo mạch hở ứng với công thức phân tử $\\text{C}_4\\text{H}_{10}\\text{O}$ thuộc loại alcohol là:",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "correctIndex": 2,
+      "explanation": "Gốc $-\\text{C}_4\\text{H}_9$ có 4 đồng phân cấu tạo (butyl, sec-butyl, isobutyl, tert-butyl), tương ứng với 4 alcohol: butan-1-ol, butan-2-ol, 2-methylpropan-1-ol và 2-methylpropan-2-ol. Tổng $\\text{C}_4\\text{H}_{10}\\text{O}$ có 7 đồng phân (4 alcohol + 3 ether)."
+    },
+    {
+      "id": "hh11-c9b-q4",
+      "question": "[M2] Độ bất bão hòa $k$ (tổng số vòng và liên kết $\\pi$) của phân tử $\\text{C}_8\\text{H}_8\\text{O}_2$ bằng bao nhiêu?",
+      "options": [
+        "4",
+        "5",
+        "6",
+        "3"
+      ],
+      "correctIndex": 1,
+      "explanation": "Áp dụng công thức $k = \\frac{2C + 2 - H}{2} = \\frac{2(8) + 2 - 8}{2} = \\frac{10}{2} = 5$ (nguyên tử O không ảnh hưởng đến công thức tính $k$). Đáp án đúng là 5."
     }
   ]
 }

@@ -1,0 +1,149 @@
+{
+  "id": "ngu-van-hsa-02",
+  "subject": "ngu_van",
+  "grade": "12",
+  "scope": "HSA_ONLY",
+  "examScope": "HSA_ONLY",
+  "title": "Chuyên đề HSA 02: Phân biệt từ Hán Việt học thuật & hành chính dễ nhầm",
+  "estimatedMinutes": 15,
+  "visualModelId": "lit-hanviet-arena",
+  "tags": ["Ngữ văn 12", "HSA", "Từ Hán Việt", "Học thuật", "Hành chính"],
+  "essence3Min": "Trong đề thi HSA, nhóm câu hỏi kiểm tra năng lực dùng từ thường xoáy sâu vào **từ Hán Việt học thuật và hành chính dễ nhầm**. Nguyên nhân mất điểm phổ biến nhất là thí sinh quen dùng từ theo thói quen khẩu ngữ hoặc báo chí thiếu chuẩn mực (ví dụ: dùng *\"yếu điểm\"* để chỉ *\"nhược điểm\"*, dùng *\"cứu cánh\"* để chỉ *\"phương tiện cứu giúp\"*, hoặc viết sai chính tả thành *\"vô hình chung\"*, *\"tựu chung\"*).\n\nPhương pháp giải quyết tận gốc là **Chiết tự Hán Việt kết hợp đối chiếu ngữ cảnh**:\n1. **Tách yếu tố (Chiết tự):** Hầu hết từ Hán Việt song tiết gồm hai hình vị có nghĩa gốc rõ ràng. Ví dụ: *\"Cứu\"* (rốt cuộc, sau cùng) + *\"Cánh\"* (cuối cùng) $\\Rightarrow$ **Cứu cánh** là *mục đích cuối cùng*, hoàn toàn không liên quan đến *cứu vớt*.\n2. **Phân biệt cặp từ gần âm, khác nghĩa:** Nhiều cặp từ chỉ khác nhau một thanh điệu hoặc một chữ cái nhưng thuộc hai trường nghĩa đối lập hoặc khác biệt hoàn toàn: *Khuyến mãi* (kích thích người mua) vs. *Khuyến mại* (kích thích người bán/đại lý); *Chính kiến* (quan điểm cá nhân về vấn đề chung) vs. *Chứng kiến* (nhìn thấy trực tiếp); *Sát nhập* (sai) vs. *Sáp nhập* (đúng).\n3. **Nhận diện nghĩa tích cực / tiêu cực và sắc thái hành chính:** Một số từ như *\"Bàng quan\"* (đứng ngoài nhìn một cách thờ ơ), *\"Bảo thủ\"* (giữ khư khư cái cũ), *\"Độc đoán\"* (chuyên quyền) mang sắc thái trung tính đến phê phán; nếu đặt vào ngữ cảnh ca ngợi sẽ tạo ra lỗi dùng từ sai sắc thái.\n\n### Bảng đối chiếu 12 cặp từ Hán Việt học thuật & hành chính dễ nhầm trong HSA\n| Từ chuẩn | Nghĩa chiết tự chính xác | Lỗi sai / Từ hay bị nhầm | Cách dùng chuẩn xác |\n| --- | --- | --- | --- |\n| **Yếu điểm** | *Yếu* (trọng yếu) + *Điểm* = Điểm quan trọng nhất | Nhầm với *Điểm yếu* (nhược điểm) | *\"Yếu điểm của bản đề án là tính khả thi.\"* |\n| **Cứu cánh** | *Cứu* (rốt cuộc) + *Cánh* (cuối cùng) = Mục đích tối hậu | Nhầm với *Phương tiện cứu giúp / Phao cứu sinh* | *\"Hạnh phúc con người là cứu cánh của nghệ thuật.\"* |\n| **Khuyến mãi / Khuyến mại** | *Mãi* = Mua; *Mại* = Bán | Dùng lẫn lộn giữa khách hàng và đại lý | *\"Chương trình khuyến mãi cho khách hàng.\"* |\n| **Sáp nhập** | *Sáp* (gắn vào) + *Nhập* (gộp vào) = Gộp thành một | Viết sai thành *Sát nhập* | *\"Sáp nhập hai đơn vị hành chính.\"* |\n| **Vô hình trung** | *Trung* (ở trong) = Tự nhiên dẫn đến kết quả không chủ ý | Viết sai thành *Vô hình chung* | *\"Hành động đó vô hình trung gây hiểu lầm.\"* |\n| **Tựu trung** | *Tựu* (gom về) + *Trung* (ở trong) = Tóm lại cái chính | Viết sai thành *Tựu chung* | *\"Tựu trung, mọi ý kiến đều tán thành.\"* |\n| **Bàng quan** | *Bàng* (bên cạnh) + *Quan* (nhìn) = Thờ ơ, đứng ngoài | Nhầm với *Bàng quang* (cơ quan) hoặc *Quan sát* | *\"Không thể giữ thái độ bàng quan trước cái xấu.\"* |\n| **Kiến nghị** | *Kiến* (trình bày ý kiến) + *Nghị* (bàn bạc) | Nhầm với *Đề xuất* thiếu tính trang trọng hành chính | *\"Cử tri gửi kiến nghị lên cơ quan chức năng.\"* |\n| **Thẩm định** | *Thẩm* (xem xét kỹ) + *Định* (xác định giá trị) | Nhầm với *Kiểm tra* sơ sài | *\"Hội đồng thẩm định chất lượng công trình.\"* |\n| **Phổ cập** | *Phổ* (rộng khắp) + *Cập* (đến tới) = Làm cho mọi người đều có | Nhầm với *Phổ biến* (truyền đạt thông tin) | *\"Phổ cập giáo dục tiểu học.\"* |\n| **Chỉnh đốn** | *Chỉnh* (sửa cho ngay ngắn) + *Đốn* (sắp xếp lại) | Viết sai thành *Chỉnh đón* | *\"Chỉnh đốn kỷ luật hành chính.\"* |\n| **Lạm dụng** | *Lạm* (vượt quá giới hạn) + *Dụng* (dùng) = Dùng quá mức | Nhầm với *Sử dụng* thông thường | *\"Không nên lạm dụng thuốc kháng sinh.\"* |",
+  "coreFormulas": [
+    {
+      "label": "Công thức chiết tự nghĩa Hán Việt",
+      "latex": "\\text{Nghĩa từ ghép } AB = \\text{Nghĩa gốc}(A) + \\text{Nghĩa gốc}(B)",
+      "note": "Ví dụ: *Bàng* (bên) + *Quan* (nhìn) $\\Rightarrow$ Đứng bên ngoài nhìn, không tham gia."
+    },
+    {
+      "label": "Quy tắc phân biệt Mãi vs. Mại",
+      "latex": "\\text{Khuyến mãi (Mãi = Mua)} \\neq \\text{Khuyến mại (Mại = Bán)}",
+      "note": "Nhớ nhanh: *Thương mại* là buôn bán $\\Rightarrow$ *Mại* là bán; *Khuyến mãi* là khuyến khích người mua."
+    },
+    {
+      "label": "Quy tắc chính tả Trung vs. Chung",
+      "latex": "\\text{Vô hình trung, Tựu trung} \\;(\\text{Trung} = \\text{ở trong}) \\;\\neq\\; \\text{Tập trung, Chung quy}",
+      "note": "Cả *vô hình trung* và *tựu trung* đều dùng **tr** (*trung*), không bao giờ viết *chung*."
+    }
+  ],
+  "hsaStream": {
+    "focus": "Phát hiện từ Hán Việt dùng sai nghĩa, sai chính tả âm đầu/vần hoặc sai sắc thái hành chính trong câu đơn HSA.",
+    "tips": [
+      "Khi thấy từ Hán Việt lạ hoặc quen tai nhưng đặt trong ngữ cảnh hơi gượng, hãy chiết tự từng tiếng để kiểm tra nghĩa gốc.",
+      "Thuộc lòng các cặp từ hành chính hay bẫy: *sáp nhập* (không phải *sát nhập*), *chính sách* vs *chính thể*, *thẩm định* vs *kiểm định*."
+    ],
+    "miniExample": "Trong câu *\"Việc thiếu kỹ năng mềm là một yếu điểm lớn của sinh viên mới ra trường\"*, từ **yếu điểm** bị dùng sai nghĩa vì *yếu điểm* nghĩa là điểm trọng yếu; phải sửa thành **điểm yếu**."
+  },
+  "practice": [
+    {
+      "id": "ngu-van-hsa-02-q1",
+      "question": "[M1] Trong tiếng Việt, từ **\"yếu điểm\"** có nghĩa chính xác là gì?",
+      "options": [
+        "Nhược điểm, mặt hạn chế cần khắc phục.",
+        "Điểm quan trọng nhất, cốt lõi nhất.",
+        "Điểm số thấp trong bài kiểm tra.",
+        "Vị trí dễ bị tấn công nhất."
+      ],
+      "correctIndex": 1,
+      "explanation": "Đáp án B: *Yếu* trong Hán Việt nghĩa là trọng yếu, quan trọng (như *trọng yếu, cốt yếu*). Do đó *yếu điểm* là điểm quan trọng nhất, không phải điểm yếu."
+    },
+    {
+      "id": "ngu-van-hsa-02-q2",
+      "question": "[M1] Chọn từ viết **ĐÚNG** chính tả để điền vào chỗ trống: *\"Sau khi _______ hai phòng ban có chức năng tương đồng, bộ máy vận hành đã tinh gọn hơn hẳn.\"*",
+      "options": ["sát nhập", "sáp nhập", "xát nhập", "xáp nhập"],
+      "correctIndex": 1,
+      "explanation": "Đáp án B (sáp nhập): *Sáp* nghĩa là gắn vào, ghép vào; *sáp nhập* là gộp hai hay nhiều đơn vị thành một."
+    },
+    {
+      "id": "ngu-van-hsa-02-q3",
+      "question": "[M1] Chọn câu sử dụng đúng cặp từ **\"khuyến mãi\"** hoặc **\"khuyến mại\"**:",
+      "options": [
+        "Siêu thị tung ra chương trình khuyến mãi giảm giá 30% cho người tiêu dùng dịp cuối năm.",
+        "Công ty tổ chức đợt khuyến mại tặng quà trực tiếp cho khách hàng mua lẻ tại cửa hàng.",
+        "Chính sách khuyến mãi hoa hồng dành cho các đại lý phân phối cấp 1.",
+        "Khách hàng rất hào hứng với các dịch vụ khuyến mại mua một tặng một."
+      ],
+      "correctIndex": 0,
+      "explanation": "Đáp án A: *Mãi* là mua, nên *khuyến mãi* hướng tới người tiêu dùng/người mua lẻ. Các câu B, D dùng nhầm *khuyến mại* cho người mua, còn câu C dùng nhầm *khuyến mãi* cho đại lý bán hàng."
+    },
+    {
+      "id": "ngu-van-hsa-02-q4",
+      "question": "[M2] Câu văn nào dưới đây dùng **SAI** nghĩa của từ Hán Việt?",
+      "options": [
+        "Chúng ta không thể giữ thái độ bàng quan trước vấn nạn ô nhiễm nguồn nước.",
+        "Khoản học bổng toàn phần chính là cứu cánh giúp cậu học trò nghèo tiếp tục đến trường.",
+        "Các chuyên gia đang tiến hành thẩm định giá trị lịch sử của khu di tích.",
+        "Chính quyền địa phương đã tích cực phổ cập kỹ năng số cho người dân."
+      ],
+      "correctIndex": 1,
+      "explanation": "Đáp án B: *Cứu cánh* nghĩa là mục đích cuối cùng, không phải *phương tiện cứu giúp* hay *phao cứu sinh*. Trong câu B phải dùng *động lực* hoặc *nguồn hỗ trợ*."
+    },
+    {
+      "id": "ngu-van-hsa-02-q5",
+      "question": "[M2] Xác định câu chứa lỗi **chính tả** do nhầm lẫn âm đầu hoặc vần của từ Hán Việt:",
+      "options": [
+        "Những phát ngôn thiếu kiểm chứng đó vô hình trung đã làm tổn hại đến uy tín của tập thể.",
+        "Tựu chung lại, bản dự thảo quy chế mới đã đáp ứng được yêu cầu thực tiễn.",
+        "Mọi công tác chuẩn bị cho lễ khai mạc đã được hoàn tất chu đáo.",
+        "Hội đồng khoa học đánh giá cao tính sáng tạo của đề tài nghiên cứu."
+      ],
+      "correctIndex": 1,
+      "explanation": "Đáp án B: Từ đúng phải là **Tựu trung** (*trung* nghĩa là ở trong, gom về cái chính), không viết là *Tựu chung*."
+    },
+    {
+      "id": "ngu-van-hsa-02-q6",
+      "question": "[M2] Trong văn bản hành chính, từ nào phù hợp nhất để thay thế cho chỗ trống: *\"Cơ quan chức năng đã tiến hành _______ toàn diện hồ sơ năng lực của các nhà thầu trước khi công bố kết quả.\"*",
+      "options": ["thưởng thức", "thẩm định", "cảm nhận", "chiêm nghiệm"],
+      "correctIndex": 1,
+      "explanation": "Đáp án B (thẩm định): Mang sắc thái hành chính – chuyên môn, chỉ việc xem xét kỹ lưỡng để xác định giá trị, tính hợp lệ của hồ sơ."
+    },
+    {
+      "id": "ngu-van-hsa-02-q7",
+      "question": "[M2] Từ Hán Việt **\"kiến nghị\"** khác với **\"khiếu nại\"** ở điểm cốt lõi nào?",
+      "options": [
+        "Kiến nghị là trình bày ý kiến, đề xuất giải pháp xây dựng; khiếu nại là đề nghị xem xét lại quyết định hành chính bị cho là trái pháp luật, xâm phạm quyền lợi.",
+        "Kiến nghị chỉ dùng trong gia đình; khiếu nại chỉ dùng trong trường học.",
+        "Kiến nghị mang sắc thái gay gắt; khiếu nại mang sắc thái nhẹ nhàng.",
+        "Hai từ này hoàn toàn đồng nghĩa, có thể thay thế cho nhau trong mọi văn bản."
+      ],
+      "correctIndex": 0,
+      "explanation": "Đáp án A: Trong thuật ngữ hành chính – pháp lý, *kiến nghị* thiên về đề xuất, góp ý cải thiện; *khiếu nại* gắn với việc yêu cầu giải quyết khi quyền, lợi ích hợp pháp bị xâm phạm."
+    },
+    {
+      "id": "ngu-van-hsa-02-q8",
+      "question": "[M3] Chọn dòng chỉ gồm các từ Hán Việt viết **ĐÚNG** chính tả:",
+      "options": [
+        "Chỉnh đốn, sáp nhập, vô hình trung, trí mạng",
+        "Chỉnh đón, sát nhập, vô hình chung, chí mạng",
+        "Chỉnh đốn, sáp nhập, vô hình chung, chí mạng",
+        "Chỉnh đốn, sát nhập, vô hình trung, trí mạng"
+      ],
+      "correctIndex": 0,
+      "explanation": "Đáp án A: *Chỉnh đốn* (sắp xếp lại cho ngay ngắn), *sáp nhập* (gộp lại), *vô hình trung* (tự nhiên ở trong đó), *trí mạng* (*trí* = đưa đến chỗ chết, *chí* cũng có nghĩa tương tự nhưng *trí mạng* là chuẩn gốc Hán Việt phổ biến; các phương án còn lại đều sai *chỉnh đón / sát nhập / vô hình chung*)."
+    },
+    {
+      "id": "ngu-van-hsa-02-q9",
+      "question": "[M3] Câu văn nào dưới đây mắc lỗi dùng từ Hán Việt **không phù hợp sắc thái ngữ cảnh**?",
+      "options": [
+        "Tinh thần cầu thị giúp nhà nghiên cứu tiếp thu hiệu quả các ý kiến phản biện.",
+        "Nhờ thái độ độc đoán, quyết liệt của người trưởng nhóm mà tập thể luôn đoàn kết, dân chủ.",
+        "Các điều khoản trong hợp đồng cần được rà soát kỹ để tránh kẽ hở pháp lý.",
+        "Chính sách an sinh xã hội đã góp phần ổn định đời sống người lao động."
+      ],
+      "correctIndex": 1,
+      "explanation": "Đáp án B: *Độc đoán* mang nghĩa tiêu cực (chuyên quyền, tự ý quyết định không nghe ai), hoàn toàn mâu thuẫn với kết quả *\"đoàn kết, dân chủ\"* ở vế sau."
+    },
+    {
+      "id": "ngu-van-hsa-02-q10",
+      "question": "[M3] Xác định câu dùng từ **CHUẨN XÁC** nhất cả về nghĩa chiết tự, chính tả và phong cách hành chính – học thuật:",
+      "options": [
+        "Việc bảo vệ chủ quyền biển đảo là điểm yếu sống còn của mỗi quốc gia ven biển.",
+        "Trong công cuộc cải cách hành chính, việc tinh giản biên chế tựu chung là để nâng cao hiệu lực quản lý.",
+        "Bằng những lập luận sắc bén, bài nghiên cứu đã làm sáng tỏ yếu điểm cốt lõi của giả thuyết khoa học mới.",
+        "Sự bàng quan của ban tổ chức đã giúp chương trình diễn ra thành công rực rỡ."
+      ],
+      "correctIndex": 2,
+      "explanation": "Đáp án C: Dùng đúng *yếu điểm* (điểm trọng yếu, cốt lõi) và đủ nòng cốt câu. A dùng ngược *điểm yếu* thay cho *yếu điểm*; B sai chính tả *tựu chung* (phải là *tựu trung*); D dùng sai sắc thái từ *bàng quan* (thờ ơ)."
+    }
+  ]
+}

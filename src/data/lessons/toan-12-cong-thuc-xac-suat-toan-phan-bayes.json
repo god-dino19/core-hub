@@ -30,6 +30,21 @@
       "label": "Phân tách hợp biến cố qua điều kiện",
       "latex": "P(B \\cup C) = P(B) + P(\\overline{B})P(C|\\overline{B})",
       "note": "Tách $B \\cup C$ thành hai biến cố xung khắc $B$ và $\\overline{B} \\cap C$. **Lỗi sai kinh điển:** Dùng nhầm $P(C|B)$ thay cho $P(C|\\overline{B})$ hoặc áp dụng nhầm công thức xung khắc $P(B)+P(C)$."
+    },
+    {
+      "label": "Phân dạng & Ví dụ mẫu — Dạng 1: Xác suất toàn phần qua sơ đồ hình cây",
+      "latex": "P(B) = \\sum_{i=1}^{n} P(A_i)\\cdot P(B|A_i)",
+      "note": "**Phương pháp 3 bước:**\n- **Bước 1:** Xác định hệ biến cố đầy đủ $(A_1, A_2, \\dots, A_n)$ phân hoạch không gian mẫu và biến cố mục tiêu $B$.\n- **Bước 2:** Vẽ sơ đồ hình cây 2 tầng, điền $P(A_i)$ lên nhánh tầng 1 và $P(B|A_i)$ lên nhánh tầng 2.\n- **Bước 3:** Nhân xác suất dọc theo từng nhánh dẫn tới $B$ rồi cộng tất cả lại.\n\n**Ví dụ mẫu:** Một kho hàng nhập sản phẩm từ 2 xưởng: Xưởng I chiếm $70\\%$ (tỉ lệ lỗi $2\\%$), Xưởng II chiếm $30\\%$ (tỉ lệ lỗi $5\\%$). Tính xác suất chọn ngẫu nhiên 1 sản phẩm bị lỗi.\n\n**Lời giải chi tiết:** Gọi $A_1, A_2$ là biến cố sản phẩm từ Xưởng I, II; $B$ là biến cố sản phẩm bị lỗi. Ta có $P(A_1) = 0{,}7; P(A_2) = 0{,}3; P(B|A_1) = 0{,}02; P(B|A_2) = 0{,}05$. Áp dụng công thức xác suất toàn phần: $P(B) = 0{,}7\\cdot 0{,}02 + 0{,}3\\cdot 0{,}05 = 0{,}014 + 0{,}015 = 0{,}029$ ($2{,}9\\%$)."
+    },
+    {
+      "label": "Phân dạng & Ví dụ mẫu — Dạng 2: Công thức Bayes (lần ngược nguyên nhân & chuyển bi)",
+      "latex": "P(A_k|B) = \\frac{P(A_k)P(B|A_k)}{\\sum_{i=1}^{n} P(A_i)P(B|A_i)}",
+      "note": "**Phương pháp 3 bước:**\n- **Bước 1:** Tính xác suất toàn phần $P(B)$ ở mẫu số bằng cách cộng tất cả các nhánh dẫn đến $B$.\n- **Bước 2:** Xác định nhánh cụ thể ứng với nguyên nhân $A_k$ dẫn đến $B$, tính tử số $P(A_k \\cap B) = P(A_k)P(B|A_k)$.\n- **Bước 3:** Chia tử số cho mẫu số $P(B)$ và rút gọn phân số (hoặc làm tròn theo yêu cầu).\n\n**Ví dụ mẫu:** Hộp I có $3$ bi đỏ, $2$ bi xanh; Hộp II có $4$ bi đỏ, $4$ bi xanh. Lấy ngẫu nhiên $1$ bi từ Hộp I bỏ sang Hộp II, sau đó lấy ngẫu nhiên $1$ bi từ Hộp II thì được bi đỏ. Tính xác suất viên bi chuyển từ Hộp I sang là bi đỏ.\n\n**Lời giải chi tiết:** Gọi $A$ là biến cố chuyển được bi đỏ ($P(A) = \\frac{3}{5}$, $P(\\overline{A}) = \\frac{2}{5}$), $B$ là biến cố lấy được bi đỏ ở Hộp II. Khi $A$ xảy ra, Hộp II có $5$ đỏ, $4$ xanh nên $P(B|A) = \\frac{5}{9}$; khi $\\overline{A}$ xảy ra, Hộp II có $4$ đỏ, $5$ xanh nên $P(B|\\overline{A}) = \\frac{4}{9}$. Ta có $P(B) = \\frac{3}{5}\\cdot\\frac{5}{9} + \\frac{2}{5}\\cdot\\frac{4}{9} = \\frac{23}{45}$. Theo Bayes: $P(A|B) = \\frac{15/45}{23/45} = \\frac{15}{23}$."
+    },
+    {
+      "label": "Phân dạng & Ví dụ mẫu — Dạng 3: Nghịch lý xét nghiệm y khoa & biến cố hợp",
+      "latex": "P(\\text{Bệnh}|\\text{Dương}) = \\frac{P(\\text{Bệnh})\\cdot\\text{Độ nhạy}}{P(\\text{Bệnh})\\cdot\\text{Độ nhạy} + P(\\text{Không bệnh})\\cdot\\text{Dương giả}}",
+      "note": "**Phương pháp 3 bước:**\n- **Bước 1:** Chuẩn hóa ký hiệu: $A$ (mắc bệnh), $B$ (dương tính). Gán đúng $P(B|A)$ = độ nhạy, $P(B|\\overline{A})$ = tỉ lệ dương tính giả.\n- **Bước 2:** Tính xác suất toàn phần $P(B)$ (hoặc $P(B\\cup C) = P(B) + P(\\overline{B})P(C|\\overline{B})$ với bài 3 biến cố).\n- **Bước 3:** Áp dụng công thức Bayes để tính $P(A|B)$ và kiểm tra tính hợp lý (nếu tỉ lệ bệnh hiếm, $P(A|B)$ thường nhỏ hơn trực giác).\n\n**Ví dụ mẫu:** Tỉ lệ mắc bệnh là $1\\%$. Test có độ nhạy $90\\%$ và dương tính giả $5\\%$. Tính xác suất người có kết quả dương tính thực sự mắc bệnh.\n\n**Lời giải chi tiết:** $P(B) = 0{,}01\\cdot 0{,}9 + 0{,}99\\cdot 0{,}05 = 0{,}009 + 0{,}0495 = 0{,}0585$. Suy ra $P(A|B) = \\frac{0{,}009}{0{,}0585} = \\frac{2}{13} \\approx 15{,}38\\%$."
     }
   ],
   "hsaStream": {
@@ -51,7 +66,7 @@
   "practice": [
     {
       "id": "t12-cd22-2-q1",
-      "question": "Trong một cộng đồng, tỉ lệ người mắc bệnh $X$ là $2\\%$. Một loại xét nghiệm nhanh bệnh $X$ có đặc điểm: nếu người thực sự mắc bệnh thì xác suất cho kết quả dương tính là $95\\%$; nếu người không mắc bệnh thì xác suất cho kết quả dương tính giả là $5\\%$. Chọn ngẫu nhiên một người trong cộng đồng để xét nghiệm. Gọi $A$ là biến cố \"người đó mắc bệnh $X$\", $B$ là biến cố \"kết quả xét nghiệm dương tính\". Xét 4 khẳng định sau:\n(a) $P(B|A) = 0{,}95$.\n(b) $P(\\overline{B}|\\overline{A}) = 0{,}95$.\n(c) Tỉ lệ người trong cộng đồng có kết quả xét nghiệm dương tính là $6{,}8\\%$.\n(d) Nếu một người nhận kết quả xét nghiệm dương tính, xác suất người đó thực sự mắc bệnh $X$ lớn hơn $50\\%$.\nTổ hợp Đúng/Sai theo thứ tự (a)-(b)-(c)-(d) nào sau đây là chính xác?",
+      "question": "[M2] Trong một cộng đồng, tỉ lệ người mắc bệnh $X$ là $2\\%$. Một loại xét nghiệm nhanh bệnh $X$ có đặc điểm: nếu người thực sự mắc bệnh thì xác suất cho kết quả dương tính là $95\\%$; nếu người không mắc bệnh thì xác suất cho kết quả dương tính giả là $5\\%$. Chọn ngẫu nhiên một người trong cộng đồng để xét nghiệm. Gọi $A$ là biến cố \"người đó mắc bệnh $X$\", $B$ là biến cố \"kết quả xét nghiệm dương tính\". Xét 4 khẳng định sau:\n(a) $P(B|A) = 0{,}95$.\n(b) $P(\\overline{B}|\\overline{A}) = 0{,}95$.\n(c) Tỉ lệ người trong cộng đồng có kết quả xét nghiệm dương tính là $6{,}8\\%$.\n(d) Nếu một người nhận kết quả xét nghiệm dương tính, xác suất người đó thực sự mắc bệnh $X$ lớn hơn $50\\%$.\nTổ hợp Đúng/Sai theo thứ tự (a)-(b)-(c)-(d) nào sau đây là chính xác?",
       "options": [
         "Đúng – Đúng – Đúng – Sai",
         "Đúng – Đúng – Đúng – Đúng",
@@ -59,11 +74,11 @@
         "Đúng – Đúng – Sai – Sai"
       ],
       "correctIndex": 0,
-      "explanation": "Ý (a) đúng theo độ nhạy $95\\%$. Ý (b) đúng vì $P(\\overline{B}|\\overline{A}) = 1 - 0{,}05 = 0{,}95$. Ý (c) đúng theo xác suất toàn phần: $P(B) = 0{,}02(0{,}95) + 0{,}98(0{,}05) = 0{,}019 + 0{,}049 = 0{,}068 = 6{,}8\\%$. Ý (d) sai vì theo công thức Bayes, $P(A|B) = \\frac{0{,}019}{0{,}068} = \\frac{19}{68} \\approx 27{,}94\\% < 50\\%$."
+      "explanation": "Ý (a) đúng theo độ nhạy $95\\%$. Ý (b) đúng vì $P(\\overline{B}|\\overline{A}) = 1 - 0{,}05 = 0{,}95$. Ý (c) đúng theo xác suất toàn phần: $P(B) = 0{,}02(0{,}95) + 0{,}98(0{,}05) = 0{,}019 + 0{,}049 = 0{,}068 = 6{,}8\\%$. Ý (d) sai vì theo công thức Bayes, $P(A|B) = \\frac{0{,}019}{0{,}068} = \\frac{19}{68} \\approx 27{,}94\\% < 50\\%$. Các phương án nhiễu B, C, D sai do nhận định nhầm tính đúng/sai của (b), (c) hoặc (d)."
     },
     {
       "id": "t12-cd22-2-q2",
-      "question": "Một nhà máy có hai dây chuyền sản xuất cùng một loại linh kiện. Dây chuyền I sản xuất $60\\%$ tổng sản phẩm với tỉ lệ phế phẩm là $3\\%$; dây chuyền II sản xuất $40\\%$ tổng sản phẩm với tỉ lệ phế phẩm là $2\\%$. Lấy ngẫu nhiên một sản phẩm từ kho chung thì thấy đó là phế phẩm. Xác suất để phế phẩm đó do dây chuyền I sản xuất là:",
+      "question": "[M1] Một nhà máy có hai dây chuyền sản xuất cùng một loại linh kiện. Dây chuyền I sản xuất $60\\%$ tổng sản phẩm với tỉ lệ phế phẩm là $3\\%$; dây chuyền II sản xuất $40\\%$ tổng sản phẩm với tỉ lệ phế phẩm là $2\\%$. Lấy ngẫu nhiên một sản phẩm từ kho chung thì thấy đó là phế phẩm. Xác suất để phế phẩm đó do dây chuyền I sản xuất là:",
       "options": [
         "$\\frac{9}{13}$",
         "$\\frac{3}{5}$",
@@ -75,7 +90,7 @@
     },
     {
       "id": "t12-cd22-2-q3",
-      "question": "Cho ba biến cố $A, B, C$ thỏa mãn $P(B|A) = 0{,}8$; $P(B|\\overline{A}) = 0{,}3$; $P(C|B) = 0{,}4$; $P(C|\\overline{B}) = 0{,}1$ và $P(B \\cup C) = 0{,}47$. Biết rằng $P(A) = \\frac{a}{b}$ với $\\frac{a}{b}$ là phân số tối giản ($a, b \\in \\mathbb{N}^*$). Tính $a + b$.",
+      "question": "[M3] (Điền đáp án số) Cho ba biến cố $A, B, C$ thỏa mãn $P(B|A) = 0{,}8$; $P(B|\\overline{A}) = 0{,}3$; $P(C|B) = 0{,}4$; $P(C|\\overline{B}) = 0{,}1$ và $P(B \\cup C) = 0{,}47$. Biết rằng $P(A) = \\frac{a}{b}$ với $\\frac{a}{b}$ là phân số tối giản ($a, b \\in \\mathbb{N}^*$). Tính $a + b$.",
       "options": [
         "11",
         "9",
@@ -83,7 +98,91 @@
         "7"
       ],
       "correctIndex": 0,
-      "explanation": "Phân tách $B \\cup C$ thành hai biến cố xung khắc $B$ và $\\overline{B} \\cap C$ (nhận ra dữ kiện $P(C|B) = 0{,}4$ là dữ kiện thừa): $P(B \\cup C) = P(B) + (1 - P(B))\\cdot P(C|\\overline{B}) \\Leftrightarrow 0{,}47 = P(B) + 0{,}1(1 - P(B)) = 0{,}9 P(B) + 0{,}1$, suy ra $P(B) = \\frac{37}{90}$. Đặt $p = P(A)$, theo xác suất toàn phần có $P(B) = 0{,}8p + 0{,}3(1 - p) = 0{,}5p + 0{,}3 = \\frac{37}{90} \\Leftrightarrow 0{,}5p = \\frac{10}{90} = \\frac{1}{9} \\Leftrightarrow p = \\frac{2}{9}$. Do đó $a = 2, b = 9 \\Rightarrow a + b = 11$."
+      "explanation": "Phân tách $B \\cup C$ thành hai biến cố xung khắc $B$ và $\\overline{B} \\cap C$ (dữ kiện $P(C|B) = 0{,}4$ là dữ kiện nhiễu): $P(B \\cup C) = P(B) + (1 - P(B))\\cdot P(C|\\overline{B}) \\Leftrightarrow 0{,}47 = 0{,}9 P(B) + 0{,}1 \\Rightarrow P(B) = \\frac{37}{90}$. Đặt $p = P(A)$, theo xác suất toàn phần: $0{,}8p + 0{,}3(1 - p) = \\frac{37}{90} \\Leftrightarrow 0{,}5p = \\frac{1}{9} \\Leftrightarrow p = \\frac{2}{9}$. Vậy $a = 2, b = 9 \\Rightarrow a + b = 11$. Các phương án nhiễu 9, 13, 7 xuất hiện khi nhầm $P(C|B)$ vào công thức hợp hoặc tính sai phân số."
+    },
+    {
+      "id": "t12-cd22-2-q4",
+      "question": "[M1] Có hai hộp đựng bi: Hộp I có $4$ bi đỏ và $6$ bi trắng; Hộp II có $7$ bi đỏ và $3$ bi trắng. Chọn ngẫu nhiên một hộp rồi lấy ngẫu nhiên từ hộp đó ra $1$ viên bi. Xác suất để lấy được viên bi màu đỏ là:",
+      "options": [
+        "$0{,}55$",
+        "$0{,}50$",
+        "$0{,}40$",
+        "$0{,}70$"
+      ],
+      "correctIndex": 0,
+      "explanation": "Xác suất chọn mỗi hộp là $0{,}5$. Theo công thức xác suất toàn phần: $P(Đ) = 0{,}5 \\cdot \\frac{4}{10} + 0{,}5 \\cdot \\frac{7}{10} = 0{,}2 + 0{,}35 = 0{,}55$. Phương án B ($0{,}50$) nhầm đều xác suất; C ($0{,}40$) chỉ tính ở Hộp I; D ($0{,}70$) chỉ tính ở Hộp II."
+    },
+    {
+      "id": "t12-cd22-2-q5",
+      "question": "[M1] (Điền đáp án số) Cho hai biến cố $A$ và $B$ thỏa mãn $P(A) = 0{,}4$, $P(B|A) = 0{,}7$ và $P(B|\\overline{A}) = 0{,}2$. Tính giá trị $P(B)$ (nhập số thập phân chính xác đến hàng phần trăm).",
+      "options": [
+        "0,40",
+        "0,45",
+        "0,28",
+        "0,50"
+      ],
+      "correctIndex": 0,
+      "explanation": "Áp dụng công thức xác suất toàn phần: $P(B) = P(A)P(B|A) + P(\\overline{A})P(B|\\overline{A}) = 0{,}4 \\cdot 0{,}7 + (1 - 0{,}4)\\cdot 0{,}2 = 0{,}28 + 0{,}12 = 0{,}40$. Nhiễu $0{,}45$ do lấy trung bình cộng $(0{,}7+0{,}2)/2$; $0{,}28$ do quên cộng nhánh $\\overline{A}$; $0{,}50$ do nhầm $P(\\overline{A}) = 0{,}4$."
+    },
+    {
+      "id": "t12-cd22-2-q6",
+      "question": "[M2] Hộp I có $4$ bi đỏ và $6$ bi xanh; Hộp II có $5$ bi đỏ và $5$ bi xanh. Lấy ngẫu nhiên $1$ viên bi từ Hộp I bỏ sang Hộp II, sau đó lấy ngẫu nhiên $1$ viên bi từ Hộp II. Xác suất để viên bi lấy ra từ Hộp II là bi đỏ bằng:",
+      "options": [
+        "$\\frac{27}{55}$",
+        "$\\frac{1}{2}$",
+        "$\\frac{24}{55}$",
+        "$\\frac{3}{5}$"
+      ],
+      "correctIndex": 0,
+      "explanation": "Gọi $A$ là biến cố chuyển bi đỏ từ I sang II ($P(A) = \\frac{4}{10} = 0{,}4$, $P(\\overline{A}) = 0{,}6$). Khi $A$ xảy ra, Hộp II có $6$ đỏ, $5$ xanh nên $P(Đ_2|A) = \\frac{6}{11}$; khi $\\overline{A}$ xảy ra, Hộp II có $5$ đỏ, $6$ xanh nên $P(Đ_2|\\overline{A}) = \\frac{5}{11}$. Suy ra $P(Đ_2) = 0{,}4\\cdot\\frac{6}{11} + 0{,}6\\cdot\\frac{5}{11} = \\frac{5{,}4}{11} = \\frac{27}{55}$. Nhiễu B ($\\frac{1}{2}$) quên xét bi chuyển sang; C ($\\frac{24}{55}$) nhầm tỉ số $A$ và $\\overline{A}$; D ($\\frac{3}{5}$) là $P(\\overline{A})$."
+    },
+    {
+      "id": "t12-cd22-2-q7",
+      "question": "[M2] (Điền đáp án số) Một siêu thị nhập táo từ $3$ nguồn: $50\\%$ từ nông trại $A$ (tỉ lệ hỏng $2\\%$), $30\\%$ từ nông trại $B$ (tỉ lệ hỏng $4\\%$) và $20\\%$ từ nông trại $C$ (tỉ lệ hỏng $5\\%$). Chọn ngẫu nhiên $1$ quả táo từ kho thì thấy bị hỏng. Xác suất để quả táo đó xuất phát từ nông trại $B$ là bao nhiêu (làm tròn kết quả đến hàng phần trăm)?",
+      "options": [
+        "0,38",
+        "0,31",
+        "0,30",
+        "0,01"
+      ],
+      "correctIndex": 0,
+      "explanation": "Xác suất chọn được táo hỏng: $P(H) = 0{,}5\\cdot 0{,}02 + 0{,}3\\cdot 0{,}04 + 0{,}2\\cdot 0{,}05 = 0{,}010 + 0{,}012 + 0{,}010 = 0{,}032$. Theo công thức Bayes: $P(B|H) = \\frac{0{,}012}{0{,}032} = \\frac{3}{8} = 0{,}375 \\approx 0{,}38$. Phương án nhiễu $0{,}31$ là xác suất từ $A$ hoặc $C$; $0{,}30$ là $P(B)$ ban đầu; $0{,}01$ là $P(B \\cap H)$ chưa chia $P(H)$."
+    },
+    {
+      "id": "t12-cd22-2-q8",
+      "question": "[M2] Trong một bài kiểm tra trắc nghiệm $4$ lựa chọn (chỉ có $1$ đáp án đúng), một thí sinh nắm chắc kiến thức của $70\\%$ số câu hỏi; với $30\\%$ số câu còn lại, thí sinh chọn ngẫu nhiên một phương án. Xét một câu hỏi bất kỳ trong bài thi:\n(a) Xác suất thí sinh trả lời đúng khi nắm chắc kiến thức là $1$.\n(b) Xác suất thí sinh trả lời đúng khi chọn ngẫu nhiên là $0{,}25$.\n(c) Xác suất để thí sinh trả lời đúng câu hỏi đó là $0{,}775$.\n(d) Biết rằng thí sinh đã trả lời đúng câu hỏi đó, xác suất thí sinh thực sự nắm chắc kiến thức nhỏ hơn $0{,}9$.\nTổ hợp Đúng/Sai theo thứ tự (a)-(b)-(c)-(d) đúng là:",
+      "options": [
+        "Đúng – Đúng – Đúng – Sai",
+        "Đúng – Đúng – Sai – Sai",
+        "Đúng – Sai – Đúng – Sai",
+        "Đúng – Đúng – Đúng – Đúng"
+      ],
+      "correctIndex": 0,
+      "explanation": "(a) Đúng vì nắm chắc kiến thức thì trả lời đúng $100\\%$. (b) Đúng vì có $4$ lựa chọn nên đoán đúng với xác suất $\\frac{1}{4} = 0{,}25$. (c) Đúng vì $P(Đ) = 0{,}7\\cdot 1 + 0{,}3\\cdot 0{,}25 = 0{,}775$. (d) Sai vì $P(\\text{Biết}|Đ) = \\frac{0{,}7}{0{,}775} = \\frac{28}{31} \\approx 0{,}903 > 0{,}9$. Các phương án còn lại sai do nhận định nhầm ý (b), (c) hoặc (d)."
+    },
+    {
+      "id": "t12-cd22-2-q9",
+      "question": "[M3] Tỉ lệ người mắc một căn bệnh hiếm trong dân số là $10\\%$. Một xét nghiệm có độ nhạy $90\\%$ (dương tính nếu mắc bệnh) và tỉ lệ dương tính giả $10\\%$ (dương tính nếu không mắc bệnh). Một người làm xét nghiệm độc lập $2$ lần (trên cùng mẫu trạng thái bệnh) và cả $2$ lần đều cho kết quả dương tính. Xác suất để người này thực sự mắc bệnh là:",
+      "options": [
+        "$0{,}9$",
+        "$0{,}5$",
+        "$0{,}81$",
+        "$0{,}99$"
+      ],
+      "correctIndex": 0,
+      "explanation": "Gọi $A$ là biến cố mắc bệnh ($P(A) = 0{,}1$), $B_1, B_2$ là dương tính lần 1 và lần 2. Khi biết tình trạng bệnh, hai lần xét nghiệm độc lập nên $P(B_1 B_2|A) = 0{,}9^2 = 0{,}81$ và $P(B_1 B_2|\\overline{A}) = 0{,}1^2 = 0{,}01$. Theo công thức Bayes: $P(A|B_1 B_2) = \\frac{0{,}1\\cdot 0{,}81}{0{,}1\\cdot 0{,}81 + 0{,}9\\cdot 0{,}01} = \\frac{0{,}081}{0{,}090} = 0{,}9$. Nhiễu $0{,}5$ là kết quả chỉ xét nghiệm $1$ lần; $0{,}81$ là $0{,}9^2$ không qua Bayes; $0{,}99$ là ước lượng chủ quan."
+    },
+    {
+      "id": "t12-cd22-2-q10",
+      "question": "[M3] (Điền đáp án số) Trong một đợt dịch bệnh, $60\\%$ ca nhiễm thuộc biến thể $V_1$ và $40\\%$ ca nhiễm thuộc biến thể $V_2$. Một bộ test nhanh có xác suất phát hiện dương tính đối với $V_1$ là $85\\%$ và đối với $V_2$ là $70\\%$. Một bệnh nhân nhiễm virus nhưng kết quả test nhanh lại âm tính. Xác suất bệnh nhân này nhiễm biến thể $V_2$ là bao nhiêu (làm tròn đến hàng phần trăm)?",
+      "options": [
+        "0,57",
+        "0,43",
+        "0,40",
+        "0,30"
+      ],
+      "correctIndex": 0,
+      "explanation": "Xác suất âm tính giả với $V_1$ là $1 - 0{,}85 = 0{,}15$; với $V_2$ là $1 - 0{,}70 = 0{,}30$. Xác suất toàn phần âm tính: $P(\\text{Âm}) = 0{,}6\\cdot 0{,}15 + 0{,}4\\cdot 0{,}30 = 0{,}09 + 0{,}12 = 0{,}21$. Theo Bayes: $P(V_2|\\text{Âm}) = \\frac{0{,}12}{0{,}21} = \\frac{4}{7} \\approx 0{,}5714 \\approx 0{,}57$. Nhiễu $0{,}43$ là xác suất của $V_1$; $0{,}40$ là $P(V_2)$ ban đầu; $0{,}30$ là $P(\\text{Âm}|V_2)$."
     }
   ]
 }

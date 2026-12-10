@@ -24,6 +24,26 @@
       "label": "Máy biến áp lí tưởng & Sóng điện từ",
       "latex": "\\frac{U_1}{U_2} = \\frac{N_1}{N_2} = \\frac{I_2}{I_1}, \\quad \\vec{E} \\perp \\vec{B} \\perp \\vec{v} \\text{ (cùng pha)}",
       "note": "Máy biến áp chỉ hoạt động với dòng xoay chiều; đặt nguồn 1 chiều không đổi vào sơ cấp thì $U_2 = 0\\text{ V}$."
+    },
+    {
+      "label": "Phân dạng & Ví dụ mẫu — Dạng 1: Lực từ tác dụng lên đoạn dây dẫn & Cân dòng điện",
+      "latex": "F = B I L \\sin\\alpha, \\quad B = \\frac{m g}{N I L}",
+      "note": "**Phương pháp 3 bước:**\n- **Bước 1:** Xác định góc $\\alpha = (\\vec{I}, \\vec{B})$ (chú ý nếu dây vuông góc $\\vec{B}$ thì $\\sin\\alpha = 1$).\n- **Bước 2:** Dùng quy tắc bàn tay trái xác định chiều lực từ (ngón cái choãi $90^\\circ$ chỉ chiều $\\vec{F}$).\n- **Bước 3:** Lập điều kiện cân bằng lực (ví dụ cân dòng điện $N B I L = m g$) để tìm $B$ hoặc $I$.\n\n**Ví dụ mẫu:** Một đoạn dây dẫn thẳng dài $L = 20\\text{ cm}$ có khối lượng $m = 10\\text{ g}$ được treo nằm ngang bằng hai dây mảnh nhẹ trong từ trường đều $\\vec{B}$ nằm ngang vuông góc với dây dẫn. Cho $g = 10\\text{ m/s}^2$, $B = 0{,}25\\text{ T}$. Tìm cường độ dòng điện qua dây để lực căng hai dây treo bằng $0$.\n\n**Lời giải chi tiết:** Đổi $L = 0{,}2\\text{ m}$, $m = 0{,}01\\text{ kg}$. Để lực căng dây treo triệt tiêu, lực từ hướng thẳng đứng lên trên và cân bằng với trọng lực $P = mg$: $B I L = m g \\Rightarrow I = \\frac{mg}{BL} = \\frac{0{,}01 \\cdot 10}{0{,}25 \\cdot 0{,}2} = 2\\text{ A}$."
+    },
+    {
+      "label": "Phân dạng & Ví dụ mẫu — Dạng 2: Suất điện động cảm ứng & Định luật Faraday – Lenz",
+      "latex": "|e_c| = N \\left|\\frac{\\Delta \\Phi}{\\Delta t}\\right| = N \\frac{|\\Delta (B S \\cos\\alpha)|}{\\Delta t}, \\quad I_c = \\frac{|e_c|}{R}",
+      "note": "**Phương pháp 3 bước:**\n- **Bước 1:** Đổi diện tích $S$ sang $\\text{m}^2$ ($1\\text{ cm}^2 = 10^{-4}\\text{ m}^2$) và xác định góc $\\alpha = (\\vec{n}, \\vec{B}) = 90^\\circ - \\beta$ (nếu $\\beta$ là góc giữa $\\vec{B}$ và mặt phẳng khung).\n- **Bước 2:** Tính độ biến thiên từ thông qua 1 vòng $\\Delta\\Phi = \\Phi_2 - \\Phi_1$ và nhân số vòng $N$.\n- **Bước 3:** Tính $|e_c| = \\frac{|\\Delta\\Phi_{\\text{toàn phần}}|}{\\Delta t}$, dòng điện cảm ứng $I_c = \\frac{|e_c|}{R}$, và dùng Định luật Lenz xác định chiều dòng điện.\n\n**Ví dụ mẫu:** Một khung dây tròn gồm $N = 50$ vòng, diện tích mỗi vòng $S = 100\\text{ cm}^2$, điện trở tổng cộng $R = 2\\,\\Omega$ đặt trong từ trường đều có $\\vec{B}$ hợp với mặt phẳng khung góc $30^\\circ$. Trong $\\Delta t = 0{,}05\\text{ s}$, cảm ứng từ tăng đều từ $0{,}2\\text{ T}$ lên $0{,}6\\text{ T}$. Tính cường độ dòng điện cảm ứng trong khung.\n\n**Lời giải chi tiết:** Đổi $S = 0{,}01\\text{ m}^2$, góc với pháp tuyến $\\alpha = 90^\\circ - 30^\\circ = 60^\\circ$. Độ biến thiên từ thông toàn phần: $|\\Delta\\Phi| = 50 \\cdot 0{,}01 \\cdot \\cos 60^\\circ \\cdot (0{,}6 - 0{,}2) = 0{,}1\\text{ Wb}$. Suất điện động cảm ứng: $|e_c| = \\frac{0{,}1}{0{,}05} = 2\\text{ V} \\Rightarrow I_c = \\frac{2}{2} = 1\\text{ A}$."
+    },
+    {
+      "label": "Phân dạng & Ví dụ mẫu — Dạng 3: Dòng điện xoay chiều, Giá trị hiệu dụng & Máy phát điện",
+      "latex": "e = E_0 \\sin(\\omega t + \\varphi_0), \\quad E_0 = \\omega N B S, \\quad U = \\frac{U_0}{\\sqrt{2}}, \\quad I = \\frac{I_0}{\\sqrt{2}}",
+      "note": "**Phương pháp 3 bước:**\n- **Bước 1:** Đọc biên độ $E_0, U_0, I_0$ và tần số góc $\\omega = 2\\pi f = \\frac{2\\pi}{T}$ từ phương trình hoặc đồ thị.\n- **Bước 2:** Chuyển sang giá trị hiệu dụng $U = \\frac{U_0}{\\sqrt{2}}$, $I = \\frac{I_0}{\\sqrt{2}}$ (số chỉ vôn kế, ampe kế).\n- **Bước 3:** Tính công suất tỏa nhiệt $P = R I^2$ hoặc nhiệt lượng $Q = R I^2 t$.\n\n**Ví dụ mẫu:** Dòng điện xoay chiều chạy qua điện trở $R = 50\\,\\Omega$ có biểu thức $i = 2\\sqrt{2}\\cos(100\\pi t)\\text{ (A)}$. Tính nhiệt lượng tỏa ra trên điện trở trong thời gian $2\\text{ phút}$.\n\n**Lời giải chi tiết:** Cường độ hiệu dụng: $I = \\frac{I_0}{\\sqrt{2}} = 2\\text{ A}$. Thời gian $t = 120\\text{ s}$. Nhiệt lượng tỏa ra: $Q = R I^2 t = 50 \\cdot 2^2 \\cdot 120 = 24\\,000\\text{ J} = 24\\text{ kJ}$."
+    },
+    {
+      "label": "Phân dạng & Ví dụ mẫu — Dạng 4: Máy biến áp lí tưởng & Truyền tải điện năng đi xa",
+      "latex": "\\frac{U_1}{U_2} = \\frac{N_1}{N_2} = \\frac{I_2}{I_1}, \\quad \\mathcal{P}_{hp} = \\frac{\\mathcal{P}^2}{U^2} R",
+      "note": "**Phương pháp 3 bước:**\n- **Bước 1:** Xác định máy tăng áp ($N_2 > N_1$) hay hạ áp ($N_2 < N_1$), chú ý máy biến áp chỉ hoạt động với dòng xoay chiều.\n- **Bước 2:** Dùng tỉ số $\\frac{U_1}{U_2} = \\frac{N_1}{N_2}$ để tìm điện áp đầu ra $U_2$.\n- **Bước 3:** Với bài toán truyền tải, công suất hao phí $\\mathcal{P}_{hp}$ tỉ lệ nghịch với $U^2$: tăng điện áp $k$ lần thì hao phí giảm $k^2$ lần.\n\n**Ví dụ mẫu:** Truyền tải công suất điện $\\mathcal{P} = 100\\text{ kW}$ đi xa bằng đường dây có tổng điện trở $R = 10\\,\\Omega$ dưới điện áp hiệu dụng $U = 10\\text{ kV}$. Tính công suất hao phí trên đường dây và hiệu suất truyền tải.\n\n**Lời giải chi tiết:** Đổi $\\mathcal{P} = 10^5\\text{ W}$, $U = 10^4\\text{ V}$. Công suất hao phí: $\\mathcal{P}_{hp} = \\left(\\frac{10^5}{10^4}\\right)^2 \\cdot 10 = 1000\\text{ W} = 1\\text{ kW}$. Hiệu suất truyền tải: $H = 1 - \\frac{1}{100} = 99\\%$."
     }
   ],
   "hsaStream": {
@@ -48,21 +68,21 @@
       "question": "[M1] Đoạn dây dẫn dài $0{,}5\\text{ m}$ mang dòng $4\\text{ A}$ đặt trong từ trường đều $B = 0{,}2\\text{ T}$ hợp góc $30^\\circ$ với $\\vec{B}$. Độ lớn lực từ tác dụng lên dây là:",
       "options": ["$0{,}1\\text{ N}$", "$0{,}2\\text{ N}$", "$0{,}35\\text{ N}$", "$0{,}4\\text{ N}$"],
       "correctIndex": 1,
-      "explanation": "$F = 0{,}2\\cdot 4\\cdot 0{,}5\\cdot \\sin 30^\\circ = 0{,}2\\text{ N}$."
+      "explanation": "$F = BIL\\sin\\alpha = 0{,}2\\cdot 4\\cdot 0{,}5\\cdot \\sin 30^\\circ = 0{,}2\\text{ N}$. Phương án $0{,}4\\text{ N}$ quên nhân $\\sin 30^\\circ$; $0{,}35\\text{ N}$ nhầm thành $\\cos 30^\\circ$; $0{,}1\\text{ N}$ chia sai."
     },
     {
       "id": "vl12-c14-q2",
       "question": "[M1] Khung dây phẳng $N = 100$ vòng, diện tích $S = 200\\text{ cm}^2$, mặt phẳng khung vuông góc $\\vec{B}$. Trong $0{,}1\\text{ s}$, $B$ giảm đều từ $0{,}5\\text{ T}$ về $0$. Độ lớn suất điện động cảm ứng là:",
       "options": ["$1\\text{ V}$", "$5\\text{ V}$", "$10\\text{ V}$", "$100\\text{ V}$"],
       "correctIndex": 2,
-      "explanation": "$|e_c| = 100\\cdot 0{,}02\\cdot \\frac{0{,}5}{0{,}1} = 10\\text{ V}$."
+      "explanation": "Đổi $S = 0{,}02\\text{ m}^2 \\Rightarrow |e_c| = 100\\cdot 0{,}02\\cdot \\frac{0{,}5}{0{,}1} = 10\\text{ V}$. Phương án $1\\text{ V}$ quên nhân $\\Delta t$ hoặc sai hệ số $10$; $100\\text{ V}$ quên đổi $\\text{cm}^2$ sang $\\text{m}^2$."
     },
     {
       "id": "vl12-c14-q3",
       "question": "[M2] Máy biến áp lí tưởng có $N_1 = 2000$ vòng, $N_2 = 100$ vòng. Đặt điện áp xoay chiều $U_1 = 220\\text{ V}$ vào cuộn sơ cấp. Điện áp hiệu dụng thứ cấp khi để hở là:",
       "options": ["$0\\text{ V}$", "$11\\text{ V}$", "$22\\text{ V}$", "$4400\\text{ V}$"],
       "correctIndex": 1,
-      "explanation": "$U_2 = 220\\cdot \\frac{100}{2000} = 11\\text{ V}$."
+      "explanation": "Áp dụng $\\frac{U_2}{U_1} = \\frac{N_2}{N_1} \\Rightarrow U_2 = 220\\cdot \\frac{100}{2000} = 11\\text{ V}$. Phương án $0\\text{ V}$ nhầm với nguồn 1 chiều; $4400\\text{ V}$ nghịch đảo tỉ số vòng dây."
     },
     {
       "id": "vl12-c14-q4",
@@ -74,14 +94,64 @@
         "Máy biến áp có thể tăng áp cho nguồn điện một chiều không đổi từ pin."
       ],
       "correctIndex": 2,
-      "explanation": "Dây đàn ghi-ta điện làm bằng thép (sắt từ) để bị từ hóa và gây biến thiên từ thông khi rung; bếp từ đốt nóng trực tiếp đáy nồi; $\\vec{E}$ và $\\vec{B}$ đồng pha."
+      "explanation": "Dây đàn ghi-ta điện làm bằng thép (sắt từ) để bị từ hóa và gây biến thiên từ thông qua cuộn cảm ứng khi rung (C đúng). A sai vì bếp từ tạo dòng Foucault đốt nóng trực tiếp đáy nồi; B sai vì $\\vec{E}, \\vec{B}$ đồng pha; D sai vì máy biến áp không hoạt động với dòng 1 chiều không đổi."
     },
     {
       "id": "vl12-c14-q5",
       "question": "[M3 – Thực hành KNTT] Cân dòng điện có khung $N = 50$ vòng, cạnh dưới $L = 8\\text{ cm}$ vuông góc $\\vec{B}$. Khi cho $I = 0{,}5\\text{ A}$ chạy qua, phải đặt thêm quả cân $m = 4\\text{ g}$ ($g = 10\\text{ m/s}^2$) bên đĩa cân kia để cân bằng. Cảm ứng từ $B$ bằng:",
       "options": ["$2\\text{ mT}$", "$10\\text{ mT}$", "$20\\text{ mT}$", "$40\\text{ mT}$"],
       "correctIndex": 2,
-      "explanation": "$B = \\frac{mg}{NIL} = \\frac{0{,}004\\cdot 10}{50\\cdot 0{,}5\\cdot 0{,}08} = 0{,}02\\text{ T} = 20\\text{ mT}$."
+      "explanation": "Cân bằng lực: $N B I L = mg \\Rightarrow B = \\frac{mg}{NIL} = \\frac{0{,}004\\cdot 10}{50\\cdot 0{,}5\\cdot 0{,}08} = 0{,}02\\text{ T} = 20\\text{ mT}$. Phương án $2\\text{ mT}$ sai do nhầm $g = 1$ hoặc đổi sai $\\text{cm}$; $10\\text{ mT}$ và $40\\text{ mT}$ sai phép chia."
+    },
+    {
+      "id": "vl12-c14-q6",
+      "question": "[M1 – Điền đáp án số] Một dòng điện xoay chiều có biểu thức điện áp $u = 220\\sqrt{2}\\cos(100\\pi t)\\text{ (V)}$ được đặt vào mạch điện. Giá trị hiệu dụng của điện áp này bằng bao nhiêu $\\text{V}$? (Nhập kết quả là số nguyên).",
+      "options": ["110", "220", "311", "440"],
+      "correctIndex": 1,
+      "explanation": "Giá trị hiệu dụng $U = \\frac{U_0}{\\sqrt{2}} = \\frac{220\\sqrt{2}}{\\sqrt{2}} = 220\\text{ V}$. Phương án 311 là giá trị cực đại $U_0 \\approx 311\\text{ V}$; 110 và 440 sai hệ số $2$."
+    },
+    {
+      "id": "vl12-c14-q7",
+      "question": "[M2] Một đường dây tải điện có tổng điện trở $R$ truyền đi công suất không đổi $\\mathcal{P}$. Nếu tăng điện áp hiệu dụng ở nơi phát lên gấp $4$ lần thì công suất hao phí do tỏa nhiệt trên đường dây sẽ:",
+      "options": [
+        "giảm đi 4 lần.",
+        "giảm đi 16 lần.",
+        "tăng lên 4 lần.",
+        "tăng lên 16 lần."
+      ],
+      "correctIndex": 1,
+      "explanation": "Công suất hao phí $\\mathcal{P}_{hp} = \\frac{\\mathcal{P}^2}{U^2}R$ tỉ lệ nghịch với $U^2$. Khi $U$ tăng $4$ lần thì $\\mathcal{P}_{hp}$ giảm $4^2 = 16$ lần. Các phương án còn lại nhầm tỉ lệ bậc nhất hoặc nhầm thành tỉ lệ thuận."
+    },
+    {
+      "id": "vl12-c14-q8",
+      "question": "[M2 – Đúng/Sai 4 mệnh đề] Một khung dây dẫn phẳng gồm $N = 200$ vòng, diện tích mỗi vòng $S = 50\\text{ cm}^2$, quay đều với tốc độ $50\\text{ vòng/giây}$ quanh trục đối xứng nằm trong mặt phẳng khung và vuông góc với từ trường đều có $B = 0{,}1\\text{ T}$. Xét các mệnh đề sau:\n(a) Từ thông cực đại qua một vòng dây là $5\\cdot 10^{-4}\\text{ Wb}$.\n(b) Tần số góc quay của khung là $100\\pi\\text{ rad/s}$.\n(c) Suất điện động cực đại trong khung dây xấp xỉ $31{,}4\\text{ V}$.\n(d) Nếu nối hai đầu khung với vôn kế xoay chiều lí tưởng, vôn kế chỉ $31{,}4\\text{ V}$.",
+      "options": [
+        "a) Đúng, b) Đúng, c) Đúng, d) Sai",
+        "a) Đúng, b) Sai, c) Đúng, d) Đúng",
+        "a) Sai, b) Đúng, c) Đúng, d) Sai",
+        "a) Đúng, b) Đúng, c) Sai, d) Đúng"
+      ],
+      "correctIndex": 0,
+      "explanation": "(a) Đúng: $\\Phi_{0,1} = B S = 0{,}1\\cdot 50\\cdot 10^{-4} = 5\\cdot 10^{-4}\\text{ Wb}$. (b) Đúng: $\\omega = 2\\pi f = 2\\pi\\cdot 50 = 100\\pi\\text{ rad/s}$. (c) Đúng: $E_0 = \\omega N B S = 100\\pi\\cdot 200\\cdot 5\\cdot 10^{-4} = 10\\pi \\approx 31{,}4\\text{ V}$. (d) Sai: vôn kế xoay chiều đo giá trị hiệu dụng $E = \\frac{E_0}{\\sqrt{2}} \\approx 22{,}2\\text{ V}$, không phải $E_0$."
+    },
+    {
+      "id": "vl12-c14-q9",
+      "question": "[M3 – Điền đáp án số] Một bếp từ truyền công suất điện từ trường xuống đáy nồi bằng sắt từ có điện trở hiệu dụng $R = 25\\,\\Omega$. Dòng điện cảm ứng Foucault chạy trong đáy nồi có giá trị cực đại $I_0 = 8\\sqrt{2}\\text{ A}$. Nhiệt lượng tỏa ra trực tiếp ở đáy nồi để đun nước trong thời gian $1\\text{ phút}$ bằng bao nhiêu $\\text{kJ}$? (Nhập kết quả là số nguyên).",
+      "options": ["12", "48", "96", "192"],
+      "correctIndex": 2,
+      "explanation": "Cường độ hiệu dụng $I = \\frac{I_0}{\\sqrt{2}} = 8\\text{ A}$. Nhiệt lượng tỏa ra trong $t = 60\\text{ s}$: $Q = R I^2 t = 25\\cdot 8^2\\cdot 60 = 96\\,000\\text{ J} = 96\\text{ kJ}$. Phương án 192 sai do dùng $I_0$ thay vì $I$; 12 và 48 sai khi tính $I^2$."
+    },
+    {
+      "id": "vl12-c14-q10",
+      "question": "[M3 – Đúng/Sai 4 mệnh đề] Trong thí nghiệm đo cảm ứng từ của nam châm chữ U bằng cân dòng điện, một khung dây chữ nhật có $N = 100$ vòng, cạnh dưới nằm ngang dài $L = 10\\text{ cm}$ đặt vuông góc $\\vec{B}$. Khi cho dòng điện $I$ chạy qua khung, lực từ hướng thẳng đứng xuống dưới và cần đặt thêm quả cân khối lượng $m$ ở đĩa cân đối diện để lập lại thăng bằng ($g = 10\\text{ m/s}^2$). Kết quả đo 3 lần: lần 1 ($I = 0{,}20\\text{ A}, m = 3{,}0\\text{ g}$); lần 2 ($I = 0{,}40\\text{ A}, m = 6{,}0\\text{ g}$); lần 3 ($I = 0{,}60\\text{ A}, m = 9{,}0\\text{ g}$). Xét các mệnh đề sau:\n(a) Đồ thị biểu diễn trọng lực quả cân $P = mg$ theo cường độ dòng điện $I$ là đường thẳng đi qua gốc tọa độ.\n(b) Độ lớn cảm ứng từ $B$ đo được từ bộ số liệu trên là $15\\text{ mT}$.\n(c) Nếu đảo chiều dòng điện chạy qua khung dây, lực từ đổi chiều hướng lên trên và đĩa cân chứa khung dây bị nâng lên.\n(d) Nếu quay khung dây quanh trục thẳng đứng sao cho mặt phẳng khung song song với các đường sức từ thì lực từ tác dụng lên cạnh dưới $L$ đạt giá trị cực đại.",
+      "options": [
+        "a) Đúng, b) Đúng, c) Đúng, d) Sai",
+        "a) Đúng, b) Sai, c) Đúng, d) Đúng",
+        "a) Sai, b) Đúng, c) Đúng, d) Sai",
+        "a) Đúng, b) Đúng, c) Sai, d) Đúng"
+      ],
+      "correctIndex": 0,
+      "explanation": "(a) Đúng: $P = N B L I$ tỉ lệ thuận với $I$. (b) Đúng: $B = \\frac{mg}{NIL} = \\frac{0{,}003\\cdot 10}{100\\cdot 0{,}20\\cdot 0{,}10} = 0{,}015\\text{ T} = 15\\text{ mT}$. (c) Đúng: theo quy tắc bàn tay trái, đảo chiều $I$ làm lực từ đảo chiều hướng lên. (d) Sai: khi mặt phẳng khung song song với $\\vec{B}$, cạnh dưới $L$ nằm dọc theo đường sức từ ($\\alpha = 0^\\circ$) nên lực từ bằng $0$."
     }
   ]
 }

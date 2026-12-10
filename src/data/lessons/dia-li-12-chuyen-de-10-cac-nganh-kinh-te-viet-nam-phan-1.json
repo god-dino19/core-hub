@@ -1,0 +1,89 @@
+{
+  "id": "dia-li-12-chuyen-de-10-cac-nganh-kinh-te-viet-nam-phan-1",
+  "subject": "dia_li",
+  "grade": "12",
+  "title": "Chuyên đề 10: Địa lí các ngành kinh tế Việt Nam (Phần 1: Nông – Lâm – Thủy sản & Công nghiệp – Điện lực)",
+  "scope": "HSA_ONLY",
+  "examScope": "HSA_ONLY",
+  "estimatedMinutes": 15,
+  "visualModelId": "geo-chart-advisor",
+  "tags": [
+    "Địa lí",
+    "Lớp 12",
+    "Chuyên đề 10",
+    "Nông nghiệp",
+    "Công nghiệp",
+    "HSA Q03"
+  ],
+  "essence3Min": "### 1. Nông – Lâm – Thủy sản & Công nghiệp đang tái cấu trúc sâu sắc\n\n- **Nông – Lâm – Thủy sản (bệ đỡ ổn định):** Chuyển từ \"sản xuất chạy theo sản lượng\" sang \"kinh tế nông nghiệp xanh, sản xuất hàng hóa lớn gắn chế biến sâu và xuất khẩu\" (kim ngạch xuất khẩu NLTS đạt **70,1 tỉ USD** trong 11 tháng đầu năm 2026). Diện tích lúa giảm nhẹ do chuyển đổi đất lúa kém hiệu quả, song sản lượng vẫn giữ vững nhờ giống mới và thâm canh (**43,54 triệu tấn** năm 2025). Cây ăn quả bứt phá mạnh (xuất khẩu rau quả đạt **9,32 tỉ USD** trong 11T/2026); trong ngành thủy sản, **nuôi trồng (61,5%)** đã bỏ xa khai thác nhờ chủ động vùng nguyên liệu tôm – cá tra.\n- **Công nghiệp (động lực tăng trưởng GDP):** Chỉ số IIP năm 2025 tăng **9,2%**, riêng chế biến – chế tạo tăng **10,5%**. Cơ cấu chuyển mạnh từ khai khoáng (dầu thô suy giảm tự nhiên) sang chế biến – chế tạo và công nghệ cao, nổi bật là sản xuất sản phẩm điện tử, máy vi tính và linh kiện (xuất khẩu số 1 đạt **107,7 tỉ USD** năm 2025, dù tỉ lệ nội địa hóa linh kiện mới đạt **5–10%**). Trong **công nghiệp điện lực**, diễn ra chuyển dịch năng lượng kép: ngắn hạn nhiệt điện than vẫn chạy nền chủ lực (**49,7%** sản lượng điện 10T/2026 theo EVN) song hành với thủy điện (**24,7%**) và NLTT (**13,7%**); trung – dài hạn theo Quy hoạch điện VIII điều chỉnh năm 2025 (**Quyết định 768/QĐ-TTg**), chuyển mạnh sang điện gió ngoài khơi, điện mặt trời, nhiệt điện khí LNG và pin lưu trữ (**BESS**) nhằm đạt 28–36% NLTT (không gồm thủy điện) vào năm 2030 và 74–75% vào năm 2050.\n\n### 2. Bảng tổng hợp Nông – Lâm – Ngư & Công nghiệp (Cập nhật 34 tỉnh/TP)\n\n| Nhóm ngành & Phân ngành | Số liệu & Thực trạng 2025–2026 | Phân bố không gian trọng điểm (cập nhật 34 tỉnh/TP) |\n| --- | --- | --- |\n| **Nông nghiệp (Lúa, cây CN, cây ăn quả)** | Lúa 2025: 7,13 triệu ha, năng suất **61,1 tạ/ha**, sản lượng **43,54 triệu tấn**; XK rau quả 11T/2026 đạt 9,32 tỉ USD, hạt điều 4,77 tỉ USD, hồ tiêu 1,71 tỉ USD. Tổ chức lãnh thổ: trang trại, khu nông nghiệp CNC, vùng chuyên canh | Lúa lớn nhất: ĐBSCL (An Giang, Đồng Tháp, Cần Thơ) và ĐBSH (Hưng Yên, Ninh Bình, Hải Phòng). Cây CN lâu năm: cà phê, tiêu, cao su ở Tây Nguyên – Nam Trung Bộ (Đắk Lắk, Gia Lai, Lâm Đồng) và ĐNB (Đồng Nai, Tây Ninh); chè ở TD&MNPB (Thái Nguyên, Tuyên Quang, Phú Thọ) và Lâm Đồng. Cây ăn quả: ĐBSCL (Đồng Tháp, Vĩnh Long, Cần Thơ) và **Bắc Ninh mới** (nhập Bắc Giang), Sơn La |\n| **Lâm nghiệp & Thủy sản** | Năm 2025: trồng mới 323,3 nghìn ha, khai thác gỗ 25,6 triệu m³; XK lâm sản 11T/2026 đạt 18,07 tỉ USD. Thủy sản 2025: **9.947,5 nghìn tấn** (nuôi trồng 6.116,8 > khai thác 3.830,7 nghìn tấn) | Trồng rừng gỗ: TD&MNPB (Tuyên Quang, Lào Cai, Lạng Sơn) và BTB (Nghệ An, Thanh Hóa, Quảng Trị). Nuôi trồng thủy sản: ĐBSCL (tôm ở Cà Mau, Cần Thơ mới; cá tra ở Đồng Tháp, An Giang). Khai thác biển: Nam Trung Bộ (Khánh Hòa, Gia Lai, Quảng Ngãi, Lâm Đồng mới), An Giang (Phú Quốc – Kiên Hải), Cà Mau |\n| **Công nghiệp khai thác & Điện lực** | Than TKV 2025: 38,61 triệu tấn; dầu thô 6,8–12,5 triệu tấn/năm. Điện 10T/2026: 297,4 tỉ kWh (**than 49,7%**, **thủy điện 24,7%**, **NLTT 13,7%**, khí 7,8%, nhập khẩu 4,0%) | Than antraxit: Quảng Ninh; dầu khí thềm lục địa phía Nam (**TP.HCM mới** nhập BR-VT). Thủy điện lớn: TD&MNPB (Sơn La, Lai Châu, **Phú Thọ mới** nhập Hòa Bình) và Tây Nguyên (Gia Lai, Đắk Lắk, Lâm Đồng). Điện gió – mặt trời: Khánh Hòa (nhập Ninh Thuận), Lâm Đồng (nhập Bình Thuận), Gia Lai, Đắk Lắk và ven biển ĐBSCL (Cà Mau mới nhập Bạc Liêu) |\n| **CN điện tử, chế biến TP & Tổ chức lãnh thổ** | IIP 2025 tăng 9,2%, chế biến – chế tạo tăng 10,5%. Điện tử – máy tính – linh kiện XK đạt 107,7 tỉ USD (+48,4%). Hai hình thức tổ chức lãnh thổ CN trọng tâm (Thông tư 17/2025): **khu công nghiệp** và **khu công nghệ cao** | Điện tử tập trung ở ĐBSH – phụ cận Hà Nội (**Bắc Ninh mới** nhập Bắc Giang, Hải Phòng, Hà Nội, Thái Nguyên, **Phú Thọ mới** nhập Vĩnh Phúc) và ĐNB (**TP.HCM mới** nhập Bình Dương, Đồng Nai). Khu CNC: Hòa Lạc (Hà Nội), TP.HCM, Đà Nẵng. Chế biến thực phẩm mạnh nhất ở TP.HCM, ĐBSCL, Hà Nội |\n\n### 3. Lưu ý chống bẫy Tốt nghiệp THPT & HSA\n\n- **Bẫy thứ tự các nguồn điện:** Dù truyền thông nhấn mạnh điện gió – mặt trời và Quy hoạch điện VIII, thực tế 10T/2026 **nhiệt điện than vẫn cao nhất (49,7%)**, thứ hai là **thủy điện (24,7%)**, thứ ba là **NLTT (13,7%)**.\n- **Bẫy địa danh sau sáp nhập 34 tỉnh/TP:** Nhà máy thủy điện Hòa Bình nay thuộc **Phú Thọ mới**; vùng vải thiều Lục Ngạn (Bắc Giang cũ) nay thuộc **Bắc Ninh mới**; cụm dầu khí Bà Rịa – Vũng Tàu nay thuộc **TP. Hồ Chí Minh mới**.",
+  "coreFormulas": [
+    {
+      "label": "Năng suất lúa & Tỉ trọng thủy sản nuôi trồng 2025",
+      "latex": "\\text{Năng suất} = \\frac{43,54 \\times 10}{7,13} \\approx 61,1\\text{ tạ/ha} \\qquad \\text{Nuôi trồng} = \\frac{6.116,8}{9.947,5} \\times 100 \\approx 61,5\\%",
+      "note": "Nuôi trồng thủy sản vượt xa khai thác (61,5% so với 38,5%)."
+    },
+    {
+      "label": "Cơ cấu sản lượng điện 10T/2026 (EVN)",
+      "latex": "\\text{Than (49,7\\%)} > \\text{Thủy điện (24,7\\%)} > \\text{NLTT (13,7\\%)} > \\text{Khí (7,8\\%)}",
+      "note": "Theo QHĐ VIII điều chỉnh (QĐ 768/QĐ-TTg), mục tiêu NLTT (không gồm thủy điện) đạt 28–36% vào 2030."
+    }
+  ],
+  "hsaStream": {
+    "focus": "Nắm chắc chuyển dịch nông nghiệp xanh, bài toán nội địa hóa 5–10% ngành điện tử, cơ cấu nguồn điện 2026 và địa danh kinh tế mới.",
+    "tips": [
+      "Trong sản xuất lúa, diện tích giảm nhẹ nhưng sản lượng vẫn tăng nhờ thâm canh và giống mới nâng năng suất.",
+      "Nhiệt điện than vẫn chiếm tỉ trọng cao nhất (49,7%) để đảm bảo công suất nền ổn định và giá phát điện cạnh tranh."
+    ],
+    "miniExample": "Năm 2025, thủy sản nuôi trồng đạt 6.116,8 nghìn tấn trên tổng 9.947,5 nghìn tấn → chiếm (6.116,8 / 9.947,5) × 100 = 61,5%."
+  },
+  "practice": [
+    {
+      "id": "dia-cd10-p1-q1",
+      "question": "Trước thực trạng ngành điện tử có kim ngạch xuất khẩu dẫn đầu (107,7 tỉ USD năm 2025) nhưng tỉ lệ nội địa hóa linh kiện mới đạt 5–10%, giải pháp mang tính bền vững nhất để nâng cao giá trị gia tăng trong nước là gì?",
+      "options": [
+        "Hạn chế thu hút vốn đầu tư trực tiếp nước ngoài (FDI) vào lĩnh vực công nghiệp chế tạo.",
+        "Phát triển mạnh công nghiệp hỗ trợ, nâng cao năng lực công nghệ và kết nối doanh nghiệp nội địa vào chuỗi cung ứng linh kiện cho các tập đoàn đa quốc gia.",
+        "Chuyển toàn bộ lao động ngành điện tử sang khai thác khoáng sản xuất khẩu thô.",
+        "Ngừng nhập khẩu nguyên liệu và thiết bị từ các thị trường châu Á."
+      ],
+      "correctIndex": 1,
+      "explanation": "Muốn tăng giá trị giữ lại trong nước (nội địa hóa), cốt lõi là xây dựng hệ sinh thái công nghiệp hỗ trợ để doanh nghiệp Việt đủ chuẩn cung ứng linh kiện cho khối FDI."
+    },
+    {
+      "id": "dia-cd10-p1-q2",
+      "question": "[Đúng / Sai] Cho thông tin về tình hình sản xuất lúa và thủy sản Việt Nam năm 2025 (Nguồn: Cục Thống kê): Diện tích lúa ước đạt 7,13 triệu ha (giảm 1,1 nghìn ha so với 2024), năng suất đạt 61,1 tạ/ha, sản lượng đạt 43,54 triệu tấn. Tổng sản lượng thủy sản đạt 9.947,5 nghìn tấn (tăng 3,0%), trong đó nuôi trồng đạt 6.116,8 nghìn tấn (tăng 5,1%) và khai thác đạt 3.830,7 nghìn tấn (giảm 0,2%). Hãy xác định mỗi nhận định sau là Đúng hay Sai:\n- **a)** Dù diện tích gieo trồng lúa cả nước năm 2025 giảm nhẹ, sản lượng lúa vẫn tăng nhờ nâng cao năng suất thông qua thâm canh và sử dụng giống mới.\n- **b)** Sản lượng thủy sản nuôi trồng tăng nhanh hơn và hiện đã lớn hơn sản lượng thủy sản khai thác.\n- **c)** Nguyên nhân khiến sản lượng thủy sản khai thác năm 2025 giảm nhẹ chủ yếu là do nước ta không còn ngư trường đánh bắt xa bờ.\n- **d)** Đẩy mạnh nuôi trồng thủy sản gắn với chế biến sâu, truy xuất nguồn gốc và chống khai thác bất hợp pháp (IUU) là hướng đi tất yếu để phát triển bền vững ngành thủy sản.",
+      "options": [
+        "a) Đúng – b) Đúng – c) Sai – d) Đúng",
+        "a) Sai – b) Đúng – c) Sai – d) Đúng",
+        "a) Đúng – b) Sai – c) Sai – d) Đúng",
+        "a) Đúng – b) Đúng – c) Đúng – d) Đúng"
+      ],
+      "correctIndex": 0,
+      "explanation": "a) Đúng; b) Đúng (6.116,8 > 3.830,7 nghìn tấn); c) Sai (khai thác giảm nhẹ do thời tiết bất lợi và nguồn lợi ven bờ suy giảm, không phải mất ngư trường xa bờ); d) Đúng."
+    },
+    {
+      "id": "dia-cd10-p1-q3",
+      "question": "[Đúng / Sai] Cho thông tin về ngành công nghiệp năng lượng và hạ tầng giao thông Việt Nam giai đoạn 2025–2026: Đến cuối năm 2025, cả nước đã đưa vào khai thác/thông tuyến chính 3.345 km đường bộ cao tốc. Về điện lực, lũy kế 10 tháng năm 2026, nhiệt điện than chiếm 49,7% sản lượng điện toàn hệ thống, thủy điện chiếm 24,7%, năng lượng tái tạo chiếm 13,7%; theo Điều chỉnh Quy hoạch điện VIII năm 2025, tỉ lệ năng lượng tái tạo (không gồm thủy điện) định hướng đạt 28–36% vào năm 2030. Hãy xác định mỗi nhận định sau là Đúng hay Sai:\n- **a)** Hoàn thành vượt mốc 3.000 km đường bộ cao tốc vào cuối năm 2025 giúp rút ngắn thời gian vận tải Bắc – Nam, giảm chi phí logistics và mở rộng không gian phát triển cho các địa phương.\n- **b)** Trong cơ cấu sản lượng điện huy động 10 tháng đầu năm 2026, năng lượng tái tạo đã vượt qua thủy điện để trở thành nguồn cung điện lớn thứ hai cả nước.\n- **c)** Việc phát triển mạnh điện gió và điện mặt trời đòi hỏi phải đồng bộ lưới truyền tải thông minh và hệ thống pin lưu trữ năng lượng (BESS) do tính bất ổn định theo thời tiết của các nguồn điện này.\n- **d)** Nhiệt điện than vẫn chiếm tỉ trọng cao nhất hiện nay là do nguồn cung ổn định, chi phí phát điện cạnh tranh hơn điện khí và pin lưu trữ, đáp ứng nhu cầu phụ tải tăng nhanh cho tăng trưởng kinh tế.",
+      "options": [
+        "a) Đúng – b) Sai – c) Sai – d) Đúng",
+        "a) Đúng – b) Sai – c) Đúng – d) Đúng",
+        "a) Sai – b) Sai – c) Đúng – d) Đúng",
+        "a) Đúng – b) Đúng – c) Đúng – d) Đúng"
+      ],
+      "correctIndex": 1,
+      "explanation": "a) Đúng; b) Sai (thủy điện chiếm 24,7% đứng thứ hai, vẫn lớn gần gấp đôi NLTT 13,7%); c) Đúng; d) Đúng."
+    },
+    {
+      "id": "dia-cd10-p1-q4",
+      "question": "[Tính toán số liệu] Năm 2025, tổng sản lượng thủy sản cả nước ước đạt 9.947,5 nghìn tấn, trong đó sản lượng thủy sản nuôi trồng đạt 6.116,8 nghìn tấn. Hãy tính tỉ trọng sản lượng thủy sản nuôi trồng trong tổng sản lượng thủy sản của nước ta năm 2025 (đơn vị: %, làm tròn kết quả đến một chữ số thập phân).",
+      "options": [
+        "61,5",
+        "60,0",
+        "63,3",
+        "64,7"
+      ],
+      "correctIndex": 0,
+      "explanation": "Tỉ trọng nuôi trồng = (6.116,8 / 9.947,5) × 100 = 61,4908...% ≈ 61,5%."
+    }
+  ]
+}

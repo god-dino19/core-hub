@@ -74,6 +74,51 @@
       ],
       "correctIndex": 1,
       "explanation": "Đáp án B: \"Khiếm thính\" mang sắc thái nhã ngữ Hán Việt; \"yếu điểm\" bị dùng sai nghĩa (đáng lẽ dùng \"điểm yếu\"), còn \"xán lạn\" viết đúng."
+    },
+    {
+      "id": "van-c7-q6",
+      "question": "[M1] Chọn một từ mà nghĩa của nó **KHÔNG** cùng nhóm với các từ còn lại:",
+      "options": ["Bảo trợ", "Bảo hộ", "Bảo vệ", "Bảo thủ"],
+      "correctIndex": 3,
+      "explanation": "Đáp án D (Bảo thủ): 3 từ còn lại đều mang nghĩa tích cực là che chở, giúp đỡ, giữ gìn; \"Bảo thủ\" mang nghĩa giữ khư khư cái cũ, ngại đổi mới."
+    },
+    {
+      "id": "van-c7-q7",
+      "question": "[M2] Chọn câu chứa từ Hán Việt bị dùng **SAI** nghĩa so với chuẩn mực tiếng Việt:",
+      "options": [
+        "Anh ấy giữ thái độ bàng quan trước những biến động của thị trường.",
+        "Khoản tiền tài trợ chính là cứu cánh giúp gia đình vượt qua cơn hoạn nạn.",
+        "Các ý kiến thảo luận tựu trung đều hướng tới mục tiêu nâng cao chất lượng.",
+        "Chuyến tham quan bảo tàng lịch sử đã để lại nhiều ấn tượng sâu sắc."
+      ],
+      "correctIndex": 1,
+      "explanation": "Đáp án B: \"Cứu cánh\" nghĩa là mục đích cuối cùng, không phải \"phao cứu sinh\" hay \"phương tiện cứu giúp\". Câu B dùng sai nghĩa của \"cứu cánh\"."
+    },
+    {
+      "id": "van-c7-q8",
+      "question": "[M2] Chọn từ có cấu tạo ngữ pháp **KHÔNG** cùng nhóm với các từ còn lại:",
+      "options": ["Tân binh", "Cố nhân", "Ái quốc", "Đại dương"],
+      "correctIndex": 2,
+      "explanation": "Đáp án C (Ái quốc): Xét trật tự từ ghép Hán Việt, *Tân binh, Cố nhân, Đại dương* đều có cấu tạo Phụ trước – Chính sau (tính từ + danh từ); riêng *Ái quốc* có cấu tạo Chính trước – Phụ sau (động từ *ái* + danh từ *quốc*)."
+    },
+    {
+      "id": "van-c7-q9",
+      "question": "[M3] Chọn dòng chỉ gồm các từ viết **ĐÚNG** chính tả:",
+      "options": [
+        "Vô hình chung, tựu trung, xán lạn, trau dồi",
+        "Vô hình trung, tựu trung, xán lạn, trau dồi",
+        "Vô hình trung, tựu chung, sáng lạng, trao dồi",
+        "Vô hình chung, tựu chung, xáng lạn, trau dồi"
+      ],
+      "correctIndex": 1,
+      "explanation": "Đáp án B: Mọi từ đều chuẩn xác (*trung* trong *vô hình trung* và *tựu trung* nghĩa là \"ở trong\"; *xán lạn* nghĩa là rực rỡ; *trau dồi* là rèn giũa)."
+    },
+    {
+      "id": "van-c7-q10",
+      "question": "[M3] Xét dãy từ: *Khẩn trương, Cấp bách, Khẩn thiết, Khẩn khoản*. Từ nào **KHÔNG** cùng nhóm nghĩa cốt lõi với ba từ còn lại?",
+      "options": ["Khẩn trương", "Cấp bách", "Khẩn thiết", "Khẩn khoản"],
+      "correctIndex": 3,
+      "explanation": "Đáp án D (Khẩn khoản): Áp dụng Tầng 3 trường nghĩa — *Khẩn trương, Cấp bách, Khẩn thiết* đều chỉ tính chất gấp gáp về thời gian hoặc mức độ cần thiết; riêng *Khẩn khoản* chỉ thái độ nài nỉ, tha thiết khi đề nghị ai đó."
     }
   ]
 }

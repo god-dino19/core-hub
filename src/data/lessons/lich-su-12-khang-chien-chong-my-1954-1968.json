@@ -43,6 +43,102 @@
       ],
       "correctIndex": 1,
       "explanation": "Chốt từ khóa: Miền Bắc = hậu phương lớn, chi viện sức người, sức của quyết định cho miền Nam."
+    },
+    {
+      "id": "ls12-cd15p1-q2",
+      "question": "[Chùm tư liệu - Câu 1] Đọc đoạn tư liệu sau (Nghị quyết Hội nghị lần thứ 15 Ban Chấp hành Trung ương Đảng, 1/1959): \"Con đường phát triển cơ bản của cách mạng Việt Nam ở miền Nam là khởi nghĩa giành chính quyền về tay nhân dân... lấy sức mạnh của quần chúng, dựa vào lực lượng chính trị của quần chúng là chủ yếu, kết hợp với lực lượng vũ trang để đánh đổ quyền thống trị của đế quốc và phong kiến...\" — Theo đoạn trích, Hội nghị 15 xác định con đường phát triển cơ bản của cách mạng miền Nam là gì?",
+      "options": [
+        "Đấu tranh nghị trường và tổng tuyển cử hòa bình theo Hiệp định Giơ-ne-vơ.",
+        "Khởi nghĩa giành chính quyền về tay nhân dân bằng bạo lực cách mạng, kết hợp lực lượng chính trị với lực lượng vũ trang.",
+        "Chờ đợi sự chi viện trực tiếp bằng quân đội chính quy của các nước xã hội chủ nghĩa.",
+        "Chỉ sử dụng đấu tranh vũ trang thuần túy ở các đô thị lớn miền Nam."
+      ],
+      "correctIndex": 1,
+      "explanation": "Nghị quyết 15 (1/1959) nêu rõ con đường phát triển cơ bản là khởi nghĩa giành chính quyền, kết hợp lực lượng chính trị của quần chúng (chủ yếu) với lực lượng vũ trang."
+    },
+    {
+      "id": "ls12-cd15p1-q3",
+      "question": "[Chùm tư liệu - Câu 2] Từ chủ trương của Hội nghị Trung ương 15 (1/1959) nêu trong tư liệu trên, phong trào nào đã bùng nổ mạnh mẽ ở miền Nam (1959–1960), làm lung lay tận gốc chính quyền Ngô Đình Diệm?",
+      "options": [
+        "Phong trào Đồng khởi.",
+        "Phong trào Phá ấp chiến lược trên toàn quốc.",
+        "Cuộc Tổng tiến công và nổi dậy Tết Mậu Thân.",
+        "Phong trào Ba sẵn sàng và Năm xung phong."
+      ],
+      "correctIndex": 0,
+      "explanation": "Dưới ánh sáng Nghị quyết 15 (1/1959), phong trào Đồng khởi (1959–1960) bùng nổ tiêu biểu ở Bến Tre, làm tan rã từng mảng lớn bộ máy cai trị của chính quyền Ngô Đình Diệm."
+    },
+    {
+      "id": "ls12-cd15p1-q4",
+      "question": "[Chùm tư liệu - Câu 3] Ý nghĩa bước ngoặt lớn nhất của phong trào Đồng khởi (1959–1960) bắt nguồn từ đường lối của Hội nghị 15 là gì?",
+      "options": [
+        "Buộc Mỹ phải ký Hiệp định Pa-ri và rút hết quân viễn chinh về nước.",
+        "Đưa cách mạng miền Nam từ thế giữ gìn lực lượng chuyển sang thế tiến công.",
+        "Giải phóng hoàn toàn vùng đồng bằng sông Cửu Long và đô thị Sài Gòn.",
+        "Chấm dứt hoàn toàn chiến lược \"Chiến tranh đặc biệt\" của Mỹ."
+      ],
+      "correctIndex": 1,
+      "explanation": "Phong trào Đồng khởi (1959–1960) đánh dấu bước nhảy vọt: chuyển cách mạng miền Nam từ thế giữ gìn lực lượng (1954–1958) sang thế tiến công, đồng thời dẫn đến sự ra đời của Mặt trận Dân tộc giải phóng miền Nam Việt Nam (20/12/1960)."
+    },
+    {
+      "id": "ls12-cd15p1-q5",
+      "question": "Điểm khác biệt căn bản về lực lượng tham chiến trực tiếp của Mỹ trong chiến lược \"Chiến tranh cục bộ\" (1965–1968) so với \"Chiến tranh đặc biệt\" (1961–1965) là gì?",
+      "options": [
+        "Chỉ sử dụng quân đội Sài Gòn dưới sự chỉ huy của hệ thống cố vấn Mỹ.",
+        "Đưa ồ ạt quân viễn chinh Mỹ và quân các nước đồng minh Mỹ trực tiếp tham chiến trên chiến trường miền Nam.",
+        "Rút toàn bộ quân Mỹ về nước và giao hoàn toàn chiến trường cho quân đội Sài Gòn.",
+        "Chỉ sử dụng không quân và hải quân đánh phá miền Bắc, không đưa bộ binh vào miền Nam."
+      ],
+      "correctIndex": 1,
+      "explanation": "\"Chiến tranh đặc biệt\" dùng quân đội Sài Gòn + cố vấn Mỹ; còn \"Chiến tranh cục bộ\" (từ 1965) có quân viễn chinh Mỹ và quân đồng minh Mỹ trực tiếp tham chiến quy mô lớn."
+    },
+    {
+      "id": "ls12-cd15p1-q6",
+      "question": "Chiến thắng nào mở đầu cho cao trào \"Tìm Mỹ mà đánh, lùng ngụy mà diệt\" trên khắp miền Nam trong giai đoạn đầu chống chiến lược \"Chiến tranh cục bộ\" (1965–1968)?",
+      "options": [
+        "Chiến thắng Ấp Bắc (1/1963).",
+        "Chiến thắng Bình Giã (12/1964).",
+        "Chiến thắng Vạn Tường (8/1965).",
+        "Chiến thắng Ba Gia (5/1965)."
+      ],
+      "correctIndex": 2,
+      "explanation": "Chiến thắng Vạn Tường (Quảng Ngãi, 8/1965) chứng minh quân dân miền Nam hoàn toàn có khả năng đánh thắng quân viễn chinh Mỹ, mở đầu cao trào \"Tìm Mỹ mà đánh, lùng ngụy mà diệt\". (Ấp Bắc, Bình Giã, Ba Gia thuộc giai đoạn chống Chiến tranh đặc biệt)."
+    },
+    {
+      "id": "ls12-cd15p1-q7",
+      "question": "Chiến thắng Ấp Bắc (1/1963) có ý nghĩa lịch sử quan trọng như thế nào đối với cuộc kháng chiến chống Mỹ, cứu nước ở miền Nam?",
+      "options": [
+        "Mở đầu phong trào Đồng khởi trên toàn miền Nam.",
+        "Chứng minh quân dân miền Nam hoàn toàn có khả năng đánh bại chiến lược \"Chiến tranh đặc biệt\" của Mỹ với các chiến thuật \"trực thăng vận\", \"thiết xa vận\".",
+        "Đập tan hoàn toàn chiến lược \"Chiến tranh cục bộ\" và buộc Mỹ ngừng ném bom miền Bắc.",
+        "Buộc chính quyền Ngô Đình Diệm phải ký hiệp định đình chiến."
+      ],
+      "correctIndex": 1,
+      "explanation": "Ấp Bắc (1/1963) đánh bại chiến thuật \"trực thăng vận\", \"thiết xa vận\" của Mỹ – ngụy, mở ra phong trào \"Thi đua Ấp Bắc, giết giặc lập công\" làm phá sản \"Chiến tranh đặc biệt\"."
+    },
+    {
+      "id": "ls12-cd15p1-q8",
+      "question": "Nhận định nào sau đây phản ánh ĐÚNG kết quả và ý nghĩa lịch sử trực tiếp của cuộc Tổng tiến công và nổi dậy Tết Mậu Thân năm 1968?",
+      "options": [
+        "Buộc Mỹ phải ký ngay Hiệp định Pa-ri và rút toàn bộ quân đội về nước trong năm 1968.",
+        "Làm lung lay ý chí xâm lược của quân Mỹ, buộc Mỹ phải tuyên bố \"phi Mỹ hóa\" chiến tranh, ngừng ném bom miền Bắc và chấp nhận ngồi vào bàn đàm phán ở Pa-ri.",
+        "Giải phóng hoàn toàn các đô thị lớn như Sài Gòn, Huế, Đà Nẵng.",
+        "Đánh bại hoàn toàn chiến lược \"Việt Nam hóa chiến tranh\" của tổng thống R. Ních-xơn."
+      ],
+      "correctIndex": 1,
+      "explanation": "Tết Mậu Thân 1968 làm phá sản \"Chiến tranh cục bộ\", buộc Mỹ xuống thang, ngừng ném bom miền Bắc không điều kiện (11/1968) và chấp nhận đàm phán Pa-ri (chưa ký ngay Hiệp định Pa-ri, phải đến 1973 mới ký)."
+    },
+    {
+      "id": "ls12-cd15p1-q9",
+      "question": "Trong giai đoạn 1961–1965, xương sống của chiến lược \"Chiến tranh đặc biệt\" mà Mỹ và chính quyền Sài Gòn ráo riết thực hiện nhằm kìm kẹp nhân dân miền Nam là biện pháp nào?",
+      "options": [
+        "Lập \"Ấp chiến lược\" trên quy mô toàn miền Nam nhằm tách dân khỏi cách mạng.",
+        "Mở hai cuộc phản công chiến lược mùa khô đánh thẳng vào căn cứ Dương Minh Châu.",
+        "Thực hiện chiến dịch \"tố cộng, diệt cộng\" bằng Luật 10/59 dưới thời Ngô Đình Diệm (1959).",
+        "Tiến hành chiến tranh phá hoại miền Bắc bằng máy bay chiến lược B-52."
+      ],
+      "correctIndex": 0,
+      "explanation": "\"Ấp chiến lược\" được Mỹ – ngụy coi là \"xương sống\" của \"Chiến tranh đặc biệt\" (1961–1965) nhằm dồn dân, tách lực lượng cách mạng khỏi quần chúng."
     }
   ],
   "visualModelId": "hist-trap-comparator"

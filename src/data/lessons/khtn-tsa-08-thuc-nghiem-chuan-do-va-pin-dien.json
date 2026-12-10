@@ -96,6 +96,54 @@
       ],
       "correctIndex": 0,
       "explanation": "Ở Cathode: $\\text{Cu}^{2+} + 2e \\to \\text{Cu}$. Ở Anode: $2\\text{H}_2\\text{O} \\to \\text{O}_2 + 4\\text{H}^+ + 4e$. Do liên tục sinh thêm $\\text{H}^+$ nên nồng độ $\\text{H}^+$ tăng và pH dung dịch giảm dần."
+    },
+    {
+      "id": "khtn8-q6",
+      "question": "[Chùm thực nghiệm - Câu 1] Học sinh tiến hành chuẩn độ $25{,}0\\text{ mL}$ dung dịch acid yếu $\\text{HA}$ ($0{,}10\\text{ M}$) bằng dung dịch chuẩn $\\text{NaOH}\\;0{,}10\\text{ M}$ và theo dõi $\\text{pH}$ bằng máy đo pH:\n| Thể tích $\\text{NaOH}$ đã nhỏ ($\\text{mL}$) | $0{,}0$ | $12{,}5$ | $24{,}0$ | $25{,}0$ | $26{,}0$ | $30{,}0$ |\n| --- | --- | --- | --- | --- | --- | --- |\n| Giá trị $\\text{pH}$ đo được | $2{,}88$ | $4{,}76$ | $6{,}14$ | $8{,}72$ | $11{,}29$ | $11{,}96$ |\nTại thời điểm $V_{\\text{NaOH}} = 12{,}5\\text{ mL}$ (điểm nửa tương đương, $[\\text{HA}] = [\\text{A}^-]$), hằng số phân li acid $K_a$ (với $\\text{p}K_a = -\\log K_a$) của acid $\\text{HA}$ có giá trị bằng:",
+      "options": [
+        "$\\text{p}K_a = 2{,}88$",
+        "$\\text{p}K_a = 4{,}76$",
+        "$\\text{p}K_a = 6{,}14$",
+        "$\\text{p}K_a = 8{,}72$"
+      ],
+      "correctIndex": 1,
+      "explanation": "Theo phương trình Henderson–Hasselbalch $\\text{pH} = \\text{p}K_a + \\log\\frac{[\\text{A}^-]}{[\\text{HA}]}$. Tại điểm nửa tương đương ($12{,}5\\text{ mL}$), $[\\text{A}^-] = [\\text{HA}]$ nên $\\text{pH} = \\text{p}K_a = 4{,}76$."
+    },
+    {
+      "id": "khtn8-q7",
+      "question": "[Chùm thực nghiệm - Câu 2] Dựa vào bảng số liệu chuẩn độ trên, chất chỉ thị nào sau đây phù hợp nhất để xác định điểm tương đương của phép chuẩn độ này?",
+      "options": [
+        "Methyl da cam (đổi màu trong khoảng $\\text{pH} = 3{,}1 - 4{,}4$).",
+        "Methyl đỏ (đổi màu trong khoảng $\\text{pH} = 4{,}4 - 6{,}2$).",
+        "Phenolphthalein (đổi màu trong khoảng $\\text{pH} = 8{,}2 - 10{,}0$).",
+        "Quỳ tím (chuyển xanh rõ ở $\\text{pH} < 5{,}0$)."
+      ],
+      "correctIndex": 2,
+      "explanation": "Bước nhảy pH quanh điểm tương đương ($24{,}0 \\to 26{,}0\\text{ mL}$) trải từ $6{,}14$ đến $11{,}29$ và $\\text{pH}$ tại điểm tương đương là $8{,}72$, nằm gọn trong khoảng đổi màu của phenolphthalein ($8{,}2 - 10{,}0$)."
+    },
+    {
+      "id": "khtn8-q8",
+      "question": "[Chùm thực nghiệm - Câu 3] Trong khoảng thể tích $\\text{NaOH}$ từ $10{,}0\\text{ mL}$ đến $15{,}0\\text{ mL}$ (quanh $V = 12{,}5\\text{ mL}$), $\\text{pH}$ dung dịch thay đổi rất chậm dù vẫn đang nhỏ thêm kiềm $\\text{NaOH}$. Nguyên nhân hóa học của hiện tượng này là:",
+      "options": [
+        "Dung dịch đang ở trạng thái hệ đệm (chứa đồng thời acid yếu $\\text{HA}$ và base liên hợp $\\text{A}^-$).",
+        "Máy đo pH bị bão hòa không đọc được giá trị lớn hơn 5.",
+        "Acid $\\text{HA}$ không phản ứng với $\\text{NaOH}$ trong khoảng thể tích này.",
+        "Nước nguyên chất trung hòa hết $\\text{NaOH}$ nhỏ vào."
+      ],
+      "correctIndex": 0,
+      "explanation": "Trước điểm tương đương, dung dịch chứa hỗn hợp $\\text{HA}$ còn dư và muối $\\text{NaA}$ tạo thành $\\Rightarrow$ đóng vai trò dung dịch đệm chống lại sự thay đổi $\\text{pH}$ đột ngột."
+    },
+    {
+      "id": "khtn8-q9",
+      "question": "Xét pin điện hóa $\\text{Fe} - \\text{Ag}$ ở điều kiện chuẩn với $E^\\circ_{\\text{Fe}^{2+}/\\text{Fe}} = -0{,}44\\text{ V}$ và $E^\\circ_{\\text{Ag}^+/\\text{Ag}} = +0{,}80\\text{ V}$. Sức điện động chuẩn $E^\\circ_{\\text{pin}}$ và phản ứng xảy ra tại cực âm (Anode) là:",
+      "options": [
+        "$E^\\circ_{\\text{pin}} = 1{,}24\\text{ V}$; Anode: $\\text{Fe} \\to \\text{Fe}^{2+} + 2e$",
+        "$E^\\circ_{\\text{pin}} = 0{,}36\\text{ V}$; Anode: $\\text{Fe} \\to \\text{Fe}^{2+} + 2e$",
+        "$E^\\circ_{\\text{pin}} = 1{,}24\\text{ V}$; Anode: $\\text{Ag} \\to \\text{Ag}^+ + e$",
+        "$E^\\circ_{\\text{pin}} = 2{,}04\\text{ V}$; Anode: $\\text{Ag}^+ + e \\to \\text{Ag}$"
+      ],
+      "correctIndex": 0,
+      "explanation": "$E^\\circ_{\\text{pin}} = E^\\circ_{\\text{cathode}} - E^\\circ_{\\text{anode}} = +0{,}80 - (-0{,}44) = 1{,}24\\text{ V}$. Điện cực có thế khử nhỏ hơn ($\\text{Fe}$) làm Anode, xảy ra quá trình oxi hóa $\\text{Fe} \\to \\text{Fe}^{2+} + 2e$."
     }
   ]
 }

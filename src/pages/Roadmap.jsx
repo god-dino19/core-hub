@@ -9,6 +9,7 @@ import {
   Inbox,
   ArrowRight,
   Layers,
+  ShieldAlert,
 } from 'lucide-react';
 import { LESSONS, LESSON_ORDER_MAP, matchesFlowMode } from '../data/lessons';
 import { SUBJECTS, SUBJECT_MAP, GRADE_LEVELS } from '../data/subjects';
@@ -26,6 +27,8 @@ export default function Roadmap({
   selectedSubject: controlledSubject,
   onSelectSubject,
   onOpenLesson,
+  errorLog = [],
+  onOpenErrorStation,
 }) {
   const [localSubject, setLocalSubject] = useState('ALL');
   const selectedSubject = controlledSubject !== undefined ? controlledSubject : localSubject;
@@ -95,6 +98,11 @@ export default function Roadmap({
   const completedPct =
     totalCount > 0 ? Math.min(100, Math.max(0, Math.round((completedCount / totalCount) * 100))) : 0;
 
+  const unmasteredErrorsCount = useMemo(
+    () => errorLog.filter((e) => !e.mastered).length,
+    [errorLog]
+  );
+
   return (
     <div className="space-y-6">
       {/* Header Banner */}
@@ -124,6 +132,25 @@ export default function Roadmap({
           </div>
         </div>
       </div>
+
+      {unmasteredErrorsCount > 0 && onOpenErrorStation && (
+        <div className="bento-card p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-rose-500/30 bg-rose-500/5">
+          <div className="flex items-center gap-2.5 text-xs sm:text-sm text-slate-700 dark:text-slate-200">
+            <ShieldAlert className="w-4 h-4 text-rose-500 shrink-0" />
+            <span>
+              Bạn đang có <strong className="font-mono text-rose-500">{unmasteredErrorsCount}</strong> câu làm sai chưa vá trong{' '}
+              <strong>Trạm Vá Lỗ Hổng (Error Log)</strong>.
+            </span>
+          </div>
+          <button
+            type="button"
+            onClick={onOpenErrorStation}
+            className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl tsa-gradient text-white text-xs font-bold shrink-0 cursor-pointer"
+          >
+            Vá lỗ hổng ngay <ArrowRight className="w-3.5 h-3.5" />
+          </button>
+        </div>
+      )}
 
       {/* Bộ lọc 3 tầng: Môn học -> Khối lớp -> Phạm vi */}
       <div className="bento-card p-5 space-y-4">

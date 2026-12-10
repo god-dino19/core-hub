@@ -1,0 +1,101 @@
+{
+  "id": "dia-li-12-chuyen-de-09-dan-cu-lao-dong-do-thi-hoa-chuyen-dich-phan-1",
+  "subject": "dia_li",
+  "grade": "12",
+  "title": "Chuyên đề 9: Địa lí Dân cư, Lao động – Việc làm, Đô thị hóa và Chuyển dịch cơ cấu kinh tế (Phần 1: Dân cư, Lao động & Việc làm 2025)",
+  "scope": "HSA_ONLY",
+  "examScope": "HSA_ONLY",
+  "estimatedMinutes": 15,
+  "visualModelId": "geo-chart-advisor",
+  "tags": [
+    "Địa lí",
+    "Lớp 12",
+    "Chuyên đề 9",
+    "Dân cư",
+    "Lao động 2025",
+    "HSA Q03"
+  ],
+  "essence3Min": "### 1. Dân cư, Lao động và Năng suất lao động Việt Nam năm 2025\n\nViệt Nam bước vào giai đoạn phát triển mới với quy mô dân số trung bình năm 2025 đạt **102,3 triệu người** (đứng thứ 3 Đông Nam Á), tạo đồng thời thị trường tiêu thụ lớn và lực lượng lao động dồi dào (**53,5 triệu người**). Phân bố dân cư có mật độ cao (**308 người/km²** tại thời điểm 01/4/2025, đứng thứ 3 Đông Nam Á) nhưng cực kỳ không đồng đều giữa đồng bằng với miền núi và giữa thành thị (38,6%) với nông thôn (61,4%), tập trung dày đặc tại Đồng bằng sông Hồng và Đông Nam Bộ trong khi thưa thớt ở Trung du và miền núi phía Bắc và Tây Nguyên.\n\nVề cấu trúc tuổi, nước ta diễn ra hai xu hướng song song: vẫn nằm ở giai đoạn cuối của **cơ cấu dân số vàng** (bắt đầu từ 2007 và dự báo kết thúc vào **2036**, sớm hơn 3 năm so với dự báo 2019), nhưng đồng thời **già hóa rất nhanh** (chỉ số già hóa đạt **63,5%** tại 01/4/2025; dự báo bước vào thời kỳ **dân số già từ năm 2034** khi nhóm 65+ đạt 14,0%). Tổng tỷ suất sinh đã hạ xuống dưới mức sinh thay thế (**1,93 con/phụ nữ** năm 2025), trong khi mất cân bằng giới tính khi sinh vẫn cao (109,0 bé trai/100 bé gái).\n\nMối quan hệ giữa chất lượng lao động – năng suất – việc làm là nút thắt quyết định khả năng bứt phá kinh tế. Dù năng suất lao động năm 2025 tăng **6,75%** (giá so sánh) đạt **244,8 triệu đồng/lao động** (~9.802,2 USD), tỉ lệ lao động qua đào tạo có bằng, chứng chỉ vẫn khiêm tốn (**29,2%**) và lao động phi chính thức còn cao (**63,1%**). Chênh lệch năng suất giữa các khu vực rất lớn: công nghiệp – xây dựng (274,8 triệu đồng/LĐ) và dịch vụ (256,2 triệu đồng/LĐ) cao gấp 2,3–2,5 lần nông – lâm – thủy sản (111,3 triệu đồng/LĐ), còn khu vực ngoài Nhà nước (151,3 triệu đồng/LĐ) mới bằng ~1/3 khu vực FDI (455,5 triệu đồng/LĐ). Đáng chú ý, **91% động lực tăng năng suất năm 2025 đến từ tăng năng suất nội ngành** (nhờ tự động hóa, công nghệ và đào tạo lại).\n\n### 2. Bảng tổng hợp chỉ tiêu Dân cư & Lao động năm 2025 (Nguồn: Cục Thống kê)\n\n| Nhóm chỉ tiêu | Số liệu cập nhật năm 2025 | Nhận định địa lí – kinh tế cốt lõi |\n| --- | --- | --- |\n| **Quy mô & Cơ cấu dân số** | Dân số TB: 102,3 triệu người (+0,99%); Thành thị 38,6% – Nông thôn 61,4%; Nam 49,9% – Nữ 50,1%; TFR: 1,93 con/phụ nữ; Tuổi thọ TB: 74,7 tuổi. Thời điểm 01/4/2025: 102,1 triệu người, mật độ 308 người/km², chỉ số già hóa 63,5% | Tốc độ tăng dân số chậm lại; già hóa diễn ra rất nhanh, bước vào dân số già từ 2034 và kết thúc dân số vàng vào 2036 |\n| **Lực lượng lao động & Việc làm** | LLLĐ: 53,5 triệu; có việc làm: 52,4 triệu; Qua đào tạo có bằng/CC: 29,2%; Phi chính thức: 63,1%; Thất nghiệp chung: 2,22% (thành thị 2,51%, nông thôn 2,02%); Thất nghiệp thanh niên (15–24 tuổi): 8,64% (thành thị 11,23%); Thiếu việc làm: 1,65% (nông thôn 1,93% > thành thị 1,25%) | Thách thức trọng tâm không chỉ là tạo việc làm mà là nâng cao chất lượng việc làm, thu hẹp khu vực phi chính thức và giảm thất nghiệp thanh niên đô thị |\n| **Thu nhập & Năng suất lao động** | Thu nhập TB: 8,4 triệu đồng/tháng (thành thị 10,1 triệu; nông thôn 7,3 triệu); NSLĐ: 244,8 triệu đồng/LĐ (~9.802,2 USD), tăng 6,75% theo giá so sánh | Theo PPP năm 2024, NSLĐ Việt Nam đạt 25.850 USD/người, đứng thứ 6 ĐNA (vượt Philippines nhưng thấp hơn Singapore, Brunei, Malaysia, Thái Lan, Indonesia) |\n\n### 3. Lưu ý chống bẫy Tốt nghiệp THPT & HSA\n\n- **Bẫy đảo ngược thất nghiệp và thiếu việc làm:** Năm 2025, tỉ lệ **thất nghiệp ở thành thị cao hơn nông thôn** (2,51% > 2,02%), nhưng tỉ lệ **thiếu việc làm ở nông thôn lại cao hơn thành thị** (1,93% > 1,25%) do tính mùa vụ.\n- **Bẫy tách rời dân số vàng với già hóa dân số:** Việt Nam đang đồng thời trải qua cả hai (giai đoạn cuối dân số vàng kết thúc 2036 và già hóa nhanh chuyển sang dân số già từ 2034).\n- **Bẫy đổi đơn vị ‰ sang %:** Quên chia 10 trong công thức $T_g(\\%) = (S - C)/10$ sẽ làm đáp số phóng đại gấp 10 lần.",
+  "coreFormulas": [
+    {
+      "label": "Thông số dân cư – lao động Việt Nam 2025",
+      "latex": "\\text{Dân số 2025: } 102,3\\text{ triệu} \\quad | \\quad \\text{Thành thị: } 38,6\\% \\quad | \\quad T_g = \\frac{13,7 - 6,1}{10} = 0,76\\%",
+      "note": "Dân số vàng kết thúc năm 2036; bước vào dân số già từ năm 2034."
+    },
+    {
+      "label": "Đánh giá năng suất lao động qua cơ cấu",
+      "latex": "\\text{Chỉ số NSLĐ tương đối} = \\frac{\\text{\\% GDP ngành}}{\\text{\\% Lao động ngành}}",
+      "note": "Năm 2025: CN–XD (37,65/33,5 = 1,124) > Dịch vụ (42,75/40,8 = 1,048) > NLTS (11,64/25,7 = 0,453)."
+    }
+  ],
+  "hsaStream": {
+    "focus": "Nắm chắc nghịch lý \"chưa giàu đã già\" (2034–2036), động lực 91% tăng năng suất nội ngành và bẫy đảo ngược thất nghiệp vs. thiếu việc làm.",
+    "tips": [
+      "Không nhìn % GDP tuyệt đối để kết luận năng suất lao động: phải lấy (% GDP) / (% Lao động).",
+      "Đổi tỉ suất sinh/tử từ ‰ sang % bắt buộc phải chia cho 10."
+    ],
+    "miniExample": "Năm 2025, CN–XD chiếm 33,5% lao động và 37,65% GDP (NSLĐ 274,8 triệu đ/LĐ) cao hơn Dịch vụ (40,8% LĐ, 42,75% GDP, NSLĐ 256,2 triệu đ/LĐ)."
+  },
+  "practice": [
+    {
+      "id": "dia-cd9-p1-q1",
+      "question": "[Ngữ liệu] Theo báo cáo của Cục Thống kê năm 2025, dân số trung bình của Việt Nam đạt 102,3 triệu người, trong đó dân số thành thị chiếm 38,6%. Thời kỳ cơ cấu dân số vàng của nước ta (bắt đầu từ 2007) được dự báo sẽ kết thúc vào năm 2036; từ năm 2034 Việt Nam bắt đầu bước vào thời kỳ dân số già (nhóm từ 65 tuổi trở lên đạt 14,0%). Về lao động, tỉ lệ lao động qua đào tạo có bằng, chứng chỉ năm 2025 đạt 29,2%; năng suất lao động đạt 244,8 triệu đồng/lao động, trong đó tăng năng suất nội ngành đóng góp tới 91% mức tăng chung.\n\n**Câu hỏi 1:** Việc thời kỳ cơ cấu dân số vàng dự báo kết thúc vào năm 2036 và tốc độ già hóa diễn ra rất nhanh đặt ra thách thức chiến lược lớn nhất nào cho nền kinh tế Việt Nam?",
+      "options": [
+        "Thiếu hụt nghiêm trọng quỹ đất canh tác nông nghiệp ở đồng bằng.",
+        "Nguy cơ \"chưa giàu đã già\", thu hẹp nguồn cung lao động trẻ và gia tăng áp lực lên hệ thống an sinh xã hội, y tế, hưu trí.",
+        "Tỉ lệ dân số thành thị sẽ giảm mạnh do người cao tuổi di cư về nông thôn.",
+        "Tỉ lệ thất nghiệp thanh niên sẽ tự động tăng vượt mức 50%."
+      ],
+      "correctIndex": 1,
+      "explanation": "Tốc độ già hóa quá nhanh khi GDP bình quân đầu người mới vượt ngưỡng 5.000 USD tạo áp lực \"chưa giàu đã già\", đòi hỏi cải cách an sinh xã hội và tăng nhanh năng suất để bù đắp sụt giảm lao động trẻ."
+    },
+    {
+      "id": "dia-cd9-p1-q2",
+      "question": "[Ngữ liệu Cục Thống kê 2025 ở trên]\n\n**Câu hỏi 2:** Con số \"tăng năng suất nội ngành đóng góp tới 91% mức tăng năng suất lao động chung năm 2025\" cho thấy định hướng then chốt để bứt phá năng suất lao động của Việt Nam trong giai đoạn tới là gì?",
+      "options": [
+        "Chỉ cần tiếp tục chuyển dịch lao động thủ công từ nông nghiệp sang làm việc giản đơn ở các ngành khác.",
+        "Đẩy mạnh tự động hóa, ứng dụng khoa học công nghệ, chuyển đổi số và nâng cao tay nghề ngay trong từng ngành, từng doanh nghiệp.",
+        "Giảm tỉ trọng khu vực công nghiệp chế biến để mở rộng khu vực nông nghiệp truyền thống.",
+        "Gia tăng tỉ lệ lao động phi chính thức để tiết kiệm chi phí đào tạo."
+      ],
+      "correctIndex": 1,
+      "explanation": "Khi dư địa dịch chuyển lao động giản đơn từ nông nghiệp sang các ngành khác đã thu hẹp, muốn tăng năng suất phải đầu tư công nghệ, tự động hóa và nâng cao kỹ năng nội tại trong từng ngành."
+    },
+    {
+      "id": "dia-cd9-p1-q3",
+      "question": "[Đúng / Sai] Cho bảng số liệu về cơ cấu lao động có việc làm và cơ cấu GDP theo khu vực kinh tế của Việt Nam năm 2025 (Nguồn: Cục Thống kê): NLTS (25,7% LĐ; 11,64% GDP), CN–XD (33,5% LĐ; 37,65% GDP), Dịch vụ (40,8% LĐ; 42,75% GDP), Thuế SP trừ trợ cấp (7,96% GDP). Hãy xác định mỗi nhận định sau là Đúng hay Sai:\n- **a)** Năm 2025, khu vực dịch vụ chiếm tỉ trọng lớn nhất trong cả cơ cấu lao động có việc làm và cơ cấu GDP của nước ta.\n- **b)** Tỉ trọng lao động khu vực nông, lâm nghiệp và thủy sản cao hơn gấp đôi tỉ trọng đóng góp vào GDP của khu vực này, chứng tỏ năng suất lao động trong nông nghiệp còn thấp.\n- **c)** Khu vực công nghiệp và xây dựng có năng suất lao động thấp hơn khu vực dịch vụ vì tỉ trọng GDP thấp hơn dịch vụ.\n- **d)** Sự chuyển dịch mạnh tỉ trọng lao động sang khu vực công nghiệp – xây dựng và dịch vụ phản ánh rõ nét tiến trình công nghiệp hóa và đô thị hóa ở nước ta.",
+      "options": [
+        "a) Đúng – b) Đúng – c) Sai – d) Đúng",
+        "a) Sai – b) Đúng – c) Sai – d) Đúng",
+        "a) Đúng – b) Sai – c) Sai – d) Đúng",
+        "a) Đúng – b) Đúng – c) Đúng – d) Đúng"
+      ],
+      "correctIndex": 0,
+      "explanation": "a) Đúng; b) Đúng (25,7% > 2 × 11,64%); c) Sai (NSLĐ tỉ lệ thuận với tỉ số %GDP / %LĐ: CN–XD = 37,65/33,5 = 1,124 > Dịch vụ = 42,75/40,8 = 1,048); d) Đúng."
+    },
+    {
+      "id": "dia-cd9-p1-q4",
+      "question": "[Đúng / Sai] Cho thông tin về tình hình lao động, việc làm và đô thị hóa ở Việt Nam năm 2025: lực lượng lao động đạt 53,5 triệu người, tỉ lệ thất nghiệp chung là 2,22% (thành thị 2,51%, nông thôn 2,02%), tỉ lệ thiếu việc làm là 1,65% (thành thị 1,25%, nông thôn 1,93%), tỉ lệ dân thành thị đạt 38,6%. Hãy xác định mỗi nhận định sau là Đúng hay Sai:\n- **a)** Tỉ lệ thất nghiệp ở khu vực thành thị cao hơn khu vực nông thôn, trong khi tỉ lệ thiếu việc làm ở khu vực nông thôn lại cao hơn khu vực thành thị.\n- **b)** Quá trình đô thị hóa ở nước ta hiện nay có tỉ lệ dân thành thị đã vượt quá 50% tổng dân số cả nước.\n- **c)** Giải pháp quan trọng để giảm thiếu việc làm ở nông thôn là đa dạng hóa hoạt động kinh tế, phát triển ngành nghề tiểu thủ công nghiệp, du lịch nông thôn và nông nghiệp hàng hóa.\n- **d)** Tỉ lệ lao động phi chính thức còn cao (63,1%) và tỉ lệ qua đào tạo có bằng, chứng chỉ chưa đạt 30% là những điểm nghẽn lớn cần khắc phục để nâng cao chất lượng nguồn nhân lực.",
+      "options": [
+        "a) Đúng – b) Sai – c) Sai – d) Đúng",
+        "a) Đúng – b) Sai – c) Đúng – d) Đúng",
+        "a) Sai – b) Sai – c) Đúng – d) Đúng",
+        "a) Đúng – b) Đúng – c) Đúng – d) Đúng"
+      ],
+      "correctIndex": 1,
+      "explanation": "a) Đúng; b) Sai (tỉ lệ dân thành thị năm 2025 mới đạt 38,6%); c) Đúng; d) Đúng."
+    },
+    {
+      "id": "dia-cd9-p1-q5",
+      "question": "[Tính toán số liệu] Theo kết quả điều tra biến động dân số thời điểm 01/4/2025 của Cục Thống kê, Việt Nam có tỉ suất sinh thô là 13,7‰ và tỉ suất chết thô là 6,1‰. Hãy tính tỉ suất gia tăng dân số tự nhiên của nước ta năm 2025 theo đơn vị % (làm tròn kết quả đến hai chữ số thập phân).",
+      "options": [
+        "0,36",
+        "1,26",
+        "1,86",
+        "0,76"
+      ],
+      "correctIndex": 3,
+      "explanation": "$T_g(\\%) = (13,7 - 6,1)/10 = 7,6/10 = \\mathbf{0,76}\\%$."
+    }
+  ]
+}

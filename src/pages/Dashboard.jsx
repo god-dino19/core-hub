@@ -17,9 +17,11 @@ import {
   Sparkles,
   GraduationCap,
   ArrowUpRight,
+  ShieldAlert,
 } from 'lucide-react';
 import { LESSONS, LESSON_MAP, matchesFlowMode } from '../data/lessons';
 import { SUBJECTS, HSA_TARGETS, TSA_TARGETS } from '../data/subjects';
+import { getLocalDateString } from '../hooks/useProgress';
 
 const ICON_MAP = {
   Sigma,
@@ -49,6 +51,7 @@ export default function Dashboard({
   examDates,
   targets,
   roadmapStages = [],
+  errorLog = [],
   onSetTargets,
   onToggleRoadmapTask,
   onAddRoadmapTask,
@@ -78,6 +81,16 @@ export default function Dashboard({
 
   const tsaDaysLeft = calcDaysLeft(examDates?.tsaDate);
   const hsaDaysLeft = calcDaysLeft(examDates?.hsaDate);
+
+  const today = getLocalDateString();
+  const unmasteredErrors = useMemo(
+    () => errorLog.filter((e) => !e.mastered),
+    [errorLog]
+  );
+  const dueErrorsCount = useMemo(
+    () => unmasteredErrors.filter((e) => (e.nextReviewAt || today) <= today).length,
+    [unmasteredErrors, today]
+  );
 
   const flowLessons = useMemo(
     () => LESSONS.filter((l) => matchesFlowMode(l.scope, studyFlowMode)),
@@ -203,6 +216,40 @@ export default function Dashboard({
             </div>
           </div>
         </div>
+      </section>
+
+      {/* TRẠM VÁ LỖ HỔNG (SMART ERROR LOG) */}
+      <section className="bento-card p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-rose-500/25 bg-gradient-to-r from-rose-500/5 via-transparent to-violet-500/5">
+        <div className="flex items-start sm:items-center gap-3.5">
+          <div className="w-10 h-10 rounded-xl tsa-gradient text-white flex items-center justify-center shrink-0 shadow-md shadow-rose-500/20">
+            <ShieldAlert className="w-5 h-5" />
+          </div>
+          <div className="space-y-0.5">
+            <div className="text-sm font-extrabold text-slate-900 dark:text-white flex flex-wrap items-center gap-2">
+              <span>Trạm Vá Lỗ Hổng (Error Log)</span>
+              <span className="font-mono text-[11px] font-bold px-2 py-0.5 rounded-full bg-rose-500/15 text-rose-600 dark:text-rose-300 border border-rose-500/30">
+                {unmasteredErrors.length} câu cần vá
+              </span>
+              {dueErrorsCount > 0 && (
+                <span className="font-mono text-[11px] font-bold px-2 py-0.5 rounded-full bg-amber-500/15 text-amber-600 dark:text-amber-300 border border-amber-500/30">
+                  {dueErrorsCount} đến hạn ôn
+                </span>
+              )}
+            </div>
+            <p className="text-xs text-slate-600 dark:text-slate-400">
+              {unmasteredErrors.length > 0
+                ? 'Làm lại trực tiếp các câu sai không hiện đáp án; đúng 2 lần liên tiếp để đánh dấu Mastered.'
+                : 'Chưa có lỗ hổng nào cần vá. Mọi câu làm sai trong bài học & phòng thi sẽ tự động lưu tại đây.'}
+            </p>
+          </div>
+        </div>
+        <button
+          type="button"
+          onClick={() => onNavigate?.('mistakes')}
+          className="inline-flex items-center justify-center gap-1.5 px-4 py-2.5 rounded-xl tsa-gradient text-white text-xs font-bold shrink-0 cursor-pointer shadow-md shadow-rose-500/20"
+        >
+          Mở Trạm Vá Lỗ Hổng <ArrowUpRight className="w-4 h-4" />
+        </button>
       </section>
 
       {/* 2. UNIVERSITY TARGET TRACKER */}

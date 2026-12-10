@@ -14,6 +14,21 @@
       "label": "Kéo công thức Spreadsheet trên fx-880BTG",
       "latex": "\\text{A1} = u_1; \\quad \\text{A2} = f(\\text{A1}) \\xrightarrow{\\text{TOOLS} \\to \\text{Fill Formula}} \\text{A2:A45}",
       "note": "Ngoài dãy $u_{n+1} = f(u_n)$, cột B có thể lập thêm tổng riêng $S_n$: `B1 = A1`, `B2 = B1 + A2`!"
+    },
+    {
+      "label": "Phân dạng & Ví dụ mẫu — Dạng 1: Tính số hạng u_n và tổng S_n của dãy truy hồi (Ans / Spreadsheet)",
+      "latex": "u_{n+1} = f(u_n), \\quad S_n = S_{n-1} + u_n \\quad (\\text{580: } X = X+1 : A = f(A) : B = B+A)",
+      "note": "**Phương pháp 3 bước:** Bước 1: Trên 580VN X, gán giá trị đầu `1 → X`, `u₁ → A`, `u₁ → B` (tổng), rồi nhập biểu thức ghép bằng dấu hai chấm `:` là `X = X + 1 : A = f(A) : B = B + A` (hoặc dùng `Ans` nếu chỉ tính $u_n$). Trên 880BTG, mở `Spreadsheet` đặt `A1 = u₁`, `B1 = A1`, `A2 = f(A1)`, `B2 = B1 + A2`. Bước 2: Bấm `=` liên tiếp trên 580 đến khi `X` đạt $n$; hoặc dùng `TOOLS → Fill Formula` kéo xuống dòng $n$ trên 880. Bước 3: Đọc kết quả $u_n$ (biến `A` hoặc cột `A`) và tổng $S_n$ (biến `B` hoặc cột `B`).\\n\\n**Ví dụ mẫu:** Cho dãy $u_1 = 1$, $u_{n+1} = 2u_n + 3$. Tính $u_6$ và tổng $S_6 = u_1 + \\dots + u_6$.\\n\\n**Lời giải chi tiết:** Nhập `A1 = 1, B1 = 1`, `A2 = 2*A1 + 3`, `B2 = B1 + A2`, kéo công thức đến dòng 6 (`A6, B6`). Bảng cho $u_1=1, u_2=5, u_3=13, u_4=29, u_5=61, u_6=125$, và tổng $S_6 = 234$."
+    },
+    {
+      "label": "Phân dạng & Ví dụ mẫu — Dạng 2: Tìm chữ số tận cùng & số dư đồng dư bằng chu kỳ (÷R / Remainder)",
+      "latex": "a^n \\equiv r \\pmod m \\quad (\\text{lặp } \\text{Ans} \\times a \\bmod m \\text{ tìm chu kỳ } T)",
+      "note": "**Phương pháp 3 bước:** Bước 1: Dùng phép chia lấy dư `÷R` (580) hoặc `Remainder(x, m)` (880) để tính số dư của $a^1, a^2, a^3\\dots$ khi chia cho $m$ (hoặc $10, 100$ nếu tìm 1–2 chữ số tận cùng). Bước 2: Xác định chu kỳ lặp $T$ nhỏ nhất sao cho $a^T \\equiv 1 \\pmod m$ (hoặc lặp lại số dư ban đầu). Bước 3: Lấy số mũ $n$ chia có dư cho $T$: $n = qT + k$, từ đó suy ra $a^n \\equiv a^k \\pmod m$.\\n\\n**Ví dụ mẫu:** Tìm số dư của $2^{2026}$ khi chia cho $7$.\\n\\n**Lời giải chi tiết:** Thử $2^1 \\div 7$ dư $2$; $2^2 \\div 7$ dư $4$; $2^3 = 8 \\div 7$ dư $1$ (chu kỳ $T = 3$). Lấy `2026 ÷R 3` được thương `675` dư `1`. Vậy $2^{2026} \\equiv 2^1 = 2 \\pmod 7$."
+    },
+    {
+      "label": "Phân dạng & Ví dụ mẫu — Dạng 3: Phân tích thừa số nguyên tố (FACT) và tìm ƯCLN, BCNN (GCD, LCM)",
+      "latex": "N = p_1^{\\alpha_1} p_2^{\\alpha_2}\\cdots p_k^{\\alpha_k} \\implies \\text{Số ước dương } = (\\alpha_1+1)(\\alpha_2+1)\\cdots(\\alpha_k+1)",
+      "note": "**Phương pháp 3 bước:** Bước 1: Nhập số nguyên dương $N$, bấm `=` rồi `SHIFT + FACT` (580) hoặc `EXE → FORMAT → Prime Factor` (880) để phân tích ra thừa số nguyên tố. Bước 2: Khi cần tìm ƯCLN hoặc BCNN của hai số $a, b$, gọi `GCD(a, b)` hoặc `LCM(a, b)` trong `ALPHA × / ÷` (580) hoặc `CATALOG → Numeric Calc` (880). Bước 3: Từ các số mũ $\\alpha_i$ vừa phân tích, tính số ước dương hoặc ghép điều kiện chia hết.\\n\\n**Ví dụ mẫu:** Số $2026$ có bao nhiêu ước nguyên dương?\\n\\n**Lời giải chi tiết:** Bấm `2026 = SHIFT FACT` ra $2^1 \\times 1013^1$ ($1013$ là số nguyên tố). Vậy số ước nguyên dương là $(1 + 1)(1 + 1) = 4$ ước ($1, 2, 1013, 2026$)."
     }
   ],
   "hsaStream": {
@@ -33,17 +48,83 @@
   "practice": [
     {
       "id": "casio7-q1",
-      "question": "Cho dãy số $u_1 = 2$ và $u_{n+1} = 3u_n - 1$ ($n \\ge 1$). Giá trị của số hạng $u_5$ là:",
+      "question": "[M1] Cho dãy số $u_1 = 2$ và $u_{n+1} = 3u_n - 1$ ($n \\ge 1$). Giá trị của số hạng $u_5$ là:",
       "options": ["$41$", "$81$", "$122$", "$365$"],
       "correctIndex": 2,
-      "explanation": "$u_1 = 2 \\to u_2 = 5 \\to u_3 = 14 \\to u_4 = 41 \\to u_5 = 122$."
+      "explanation": "Bấm `2 =`, rồi nhập `3 Ans - 1 =` bấm 4 lần liên tiếp: $u_1 = 2 \\to u_2 = 5 \\to u_3 = 14 \\to u_4 = 41 \\to u_5 = 122$. Các giá trị $41$ là $u_4$, $365$ là $u_6$, và $81$ là sai."
     },
     {
       "id": "casio7-q2",
-      "question": "Ứng dụng độc quyền trên Casio fx-880BTG giúp kéo công thức tính cùng lúc 45 số hạng của dãy số và tổng dãy số là:",
+      "question": "[M1] Ứng dụng độc quyền trên Casio fx-880BTG giúp kéo công thức tính cùng lúc 45 số hạng của dãy số và tổng dãy số là:",
       "options": ["`Table`", "`Spreadsheet`", "`Distribution`", "`Verify`"],
       "correctIndex": 1,
-      "explanation": "`Spreadsheet` (Bảng tính) trên fx-880BTG cho phép nhập công thức `=3*A1-1` và dùng `Fill Formula` kéo 45 dòng."
+      "explanation": "`Spreadsheet` (Bảng tính) trên fx-880BTG cho phép nhập công thức `=3*A1-1` và dùng `Fill Formula` kéo 45 dòng. `Table` chỉ lập bảng hàm tường minh $f(x)$; `Distribution` dùng cho phân phối xác suất; `Verify` dùng kiểm tra đúng/sai."
+    },
+    {
+      "id": "casio7-q3",
+      "question": "[M1] Trên Casio fx-580VN X, để phân tích số $N = 360$ ra thừa số nguyên tố, ta thực hiện tổ hợp phím nào sau khi bấm `360 =`?",
+      "options": ["`[SHIFT] + [FACT]`", "`[ALPHA] + [÷R]`", "`[OPTN] + [2]`", "`[SHIFT] + [CALC]`"],
+      "correctIndex": 0,
+      "explanation": "Sau khi bấm `360 =`, bấm `[SHIFT] + [FACT]` (trên phím `° ' ''`) máy trả về $2^3 \\times 3^2 \\times 5$. `[ALPHA] + [÷R]` là chia có dư; `[OPTN] + [2]` là kết quả thống kê; `[SHIFT] + [CALC]` là `SOLVE`."
+    },
+    {
+      "id": "casio7-q4",
+      "question": "[M2] Điền đáp án số: Cho dãy số $u_1 = 1$, $u_{n+1} = 2u_n + 3$ ($n \\ge 1$). Tổng $6$ số hạng đầu tiên $S_6 = u_1 + u_2 + \\dots + u_6$ bằng bao nhiêu?",
+      "options": ["$234$", "$125$", "$109$", "$487$"],
+      "correctIndex": 0,
+      "explanation": "Lập `Spreadsheet` (`A1 = 1, B1 = 1`, `A2 = 2*A1+3`, `B2 = B1+A2`) hoặc bấm tay: $u_1=1, u_2=5, u_3=13, u_4=29, u_5=61, u_6=125$. Tổng $S_6 = 1 + 5 + 13 + 29 + 61 + 125 = 234$. Số $125$ là $u_6$ (quên tính tổng); $109$ là $S_5$; $487$ là $S_7$."
+    },
+    {
+      "id": "casio7-q5",
+      "question": "[M2] Dùng phép chia lấy dư (`÷R` hoặc `Remainder`) để tìm chu kỳ đồng dư, số dư của phép chia $2^{2026}$ cho $7$ bằng:",
+      "options": ["$2$", "$4$", "$1$", "$6$"],
+      "correctIndex": 0,
+      "explanation": "Ta có $2^1 \\equiv 2$, $2^2 \\equiv 4$, $2^3 = 8 \\equiv 1 \\pmod 7$, chu kỳ lặp $T = 3$. Bấm `2026 ÷R 3` được thương $675$ dư $1$. Do đó $2^{2026} \\equiv 2^1 = 2 \\pmod 7$. Các số $4, 1, 6$ đều sai."
+    },
+    {
+      "id": "casio7-q6",
+      "question": "[M2] Dùng phím `FACT` phân tích số $2520$ ra thừa số nguyên tố, số lượng ước nguyên dương của $2520$ là:",
+      "options": ["$48$", "$24$", "$36$", "$12$"],
+      "correctIndex": 0,
+      "explanation": "Bấm `2520 = SHIFT FACT` được $2520 = 2^3 \\times 3^2 \\times 5^1 \\times 7^1$. Số ước nguyên dương là $(3+1)(2+1)(1+1)(1+1) = 4 \\cdot 3 \\cdot 2 \\cdot 2 = 48$. Các đáp án $24, 36, 12$ đều đếm thiếu."
+    },
+    {
+      "id": "casio7-q7",
+      "question": "[M2] Đánh giá tính đúng/sai của 4 mệnh đề sau về kỹ thuật Số học và Dãy số trên Casio:\n(a) `GCD(48, 180)` trả về giá trị $12$.\n(b) `LCM(12, 18)` trả về giá trị $36$.\n(c) Trên fx-580VN X, phép chia `47 ÷R 5` hiển thị kết quả dạng `9, R=2`.\n(d) Phím `FACT` có thể phân tích trực tiếp một số có $20$ chữ số thành thừa số nguyên tố.",
+      "options": [
+        "(a) Đúng, (b) Đúng, (c) Đúng, (d) Sai",
+        "(a) Đúng, (b) Đúng, (c) Đúng, (d) Đúng",
+        "(a) Sai, (b) Đúng, (c) Đúng, (d) Sai",
+        "(a) Đúng, (b) Sai, (c) Đúng, (d) Sai"
+      ],
+      "correctIndex": 0,
+      "explanation": "(a) Đúng: $\\text{ƯCLN}(48, 180) = 12$. (b) Đúng: $\\text{BCNN}(12, 18) = 36$. (c) Đúng: $47 = 5 \\cdot 9 + 2$. (d) Sai: Casio chỉ hiển thị/tính chính xác số nguyên đến 10 chữ số (tối đa $9{,}999{,}999{,}999$) cho lệnh `FACT`; số 20 chữ số bị chuyển sang dạng khoa học $a\\times 10^{19}$ nên không `FACT` được."
+    },
+    {
+      "id": "casio7-q8",
+      "question": "[M3] Điền đáp án số: Cho dãy số xác định bởi $u_1 = 2$, $u_{n+1} = \\frac{u_n + 2}{u_n + 1}$ ($n \\ge 1$). Dùng Casio bấm lặp tìm $u_5$ dưới dạng phân số tối giản $\\frac{a}{b}$, giá trị $a + b$ bằng bao nhiêu?",
+      "options": ["$99$", "$70$", "$41$", "$58$"],
+      "correctIndex": 0,
+      "explanation": "Bấm `2 =`, rồi nhập `(Ans + 2) ÷ (Ans + 1) =` liên tiếp: $u_1 = 2$; $u_2 = \\frac{4}{3}$; $u_3 = \\frac{10}{7}$; $u_4 = \\frac{24}{17}$; $u_5 = \\frac{58}{41}$. Vì $\\text{ƯCLN}(58, 41) = 1$, phân số đã tối giản nên $a = 58, b = 41 \\Rightarrow a + b = 99$. Các số $41, 58$ là mẫu/tử riêng lẻ, $70$ sai."
+    },
+    {
+      "id": "casio7-q9",
+      "question": "[M3] Cho dãy số tuần hoàn theo chu kỳ đồng dư: $u_1 = 3$, $u_{n+1} = (2u_n + 1) \\bmod 11$. Bằng cách dùng `Ans` hoặc `Spreadsheet` tìm chu kỳ lặp, giá trị của $u_{2027}$ là:",
+      "options": ["$2$", "$7$", "$4$", "$3$"],
+      "correctIndex": 0,
+      "explanation": "Tính liên tiếp theo chu kỳ đồng dư $\\bmod 11$: $u_1 = 3$; $u_2 = 7$; $u_3 = 4$; $u_4 = 9$; $u_5 = 8$; $u_6 = 6$; $u_7 = 2$; $u_8 = 5$; $u_9 = 0$; $u_{10} = 1$; $u_{11} = 3 = u_1$. Chu kỳ lặp là $T = 10$. Bấm `2027 ÷R 10` được thương $202$ dư $7$, suy ra $u_{2027} = u_7 = 2$. Các số $7, 4, 3$ ứng với $u_2, u_3, u_1$ đều sai."
+    },
+    {
+      "id": "casio7-q10",
+      "question": "[M3] Đánh giá tính đúng/sai của 4 mệnh đề sau khi dùng Casio giải bài toán thực tế về phân công trực nhật: Đội A cứ $12$ ngày trực một lần, Đội B cứ $15$ ngày trực một lần, Đội C cứ $18$ ngày trực một lần. Hôm nay cả 3 đội cùng trực.\n(a) Số ngày ít nhất để cả 3 đội lại cùng trực là $\\text{LCM}(12, \\text{LCM}(15, 18))$.\n(b) Nếu bấm trên Casio từng cặp: `LCM(12, 15) = 60`, rồi `LCM(60, 18) = 180` ngày.\n(c) Nếu hôm nay là Thứ Hai, thì lần cùng trực tiếp theo của cả 3 đội là Thứ Sáu.\n(d) Trong vòng $365$ ngày tiếp theo (không tính hôm nay), có đúng $2$ lần cả 3 đội cùng trực.",
+      "options": [
+        "(a) Đúng, (b) Đúng, (c) Sai, (d) Đúng",
+        "(a) Đúng, (b) Đúng, (c) Đúng, (d) Đúng",
+        "(a) Đúng, (b) Sai, (c) Sai, (d) Đúng",
+        "(a) Sai, (b) Đúng, (c) Sai, (d) Sai"
+      ],
+      "correctIndex": 0,
+      "explanation": "(a) Đúng: $\\text{BCNN}(12, 15, 18) = \\text{LCM}(12, \\text{LCM}(15, 18))$. (b) Đúng: $\\text{LCM}(12, 15) = 60$ và $\\text{LCM}(60, 18) = 180$. (c) Sai: bấm `180 ÷R 7` được thương $25$ dư $5$; Thứ Hai cộng $5$ ngày là **Thứ Bảy**, không phải Thứ Sáu. (d) Đúng: trong $365$ ngày tiếp theo có ngày thứ $180$ và ngày thứ $360$ ($2$ lần)."
     }
   ]
 }

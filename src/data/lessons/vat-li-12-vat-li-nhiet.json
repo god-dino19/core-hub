@@ -24,6 +24,26 @@
       "label": "Nhiệt nóng chảy riêng & Nhiệt hóa hơi riêng",
       "latex": "Q_{nc} = \\lambda m, \\quad Q_{hh} = L m, \\quad L = \\frac{\\overline{\\mathcal{P}}(\\tau_Q - \\tau_P)}{m_P - m_Q}",
       "note": "Nước đá ($0^\\circ\\text{C}$): $\\lambda \\approx 3{,}34\\cdot 10^5\\text{ J/kg}$; Nước ($100^\\circ\\text{C}$): $L \\approx 2{,}26\\cdot 10^6\\text{ J/kg}$."
+    },
+    {
+      "label": "Phân dạng & Ví dụ mẫu — Dạng 1: Áp dụng Định luật I Nhiệt động lực học",
+      "latex": "\\Delta U = A + Q \\quad (Q > 0 \\text{ nhận nhiệt}; \\; A > 0 \\text{ nhận công}, \\; A < 0 \\text{ sinh công})",
+      "note": "**Phương pháp 3 bước:**\n- **Bước 1:** Xác định dấu của $Q$ (nhận nhiệt $Q > 0$, tỏa nhiệt $Q < 0$) và $A$ (bị nén/nhận công $A > 0$, dãn nở/sinh công $A < 0$).\n- **Bước 2:** Nếu đề cho quá trình đẳng áp có thể tích thay đổi $\\Delta V$, tính công $A = -p\\Delta V$.\n- **Bước 3:** Thay vào $\\Delta U = A + Q$ để tìm $\\Delta U$ (nội năng tăng nếu $\\Delta U > 0$, giảm nếu $\\Delta U < 0$).\n\n**Ví dụ mẫu:** Một khối khí trong xi-lanh nhận nhiệt lượng $Q = 1200\\text{ J}$ và dãn nở đẳng áp ở áp suất $p = 2\\cdot 10^5\\text{ Pa}$ làm thể tích tăng thêm $2{,}5\\text{ lít}$. Tính độ biến thiên nội năng $\\Delta U$ của khối khí.\n\n**Lời giải chi tiết:** Đổi $\\Delta V = 2{,}5\\text{ L} = 2{,}5\\cdot 10^{-3}\\text{ m}^3$. Khí dãn nở nên sinh công: $A = -p\\Delta V = -2\\cdot 10^5 \\cdot 2{,}5\\cdot 10^{-3} = -500\\text{ J}$. Khí nhận nhiệt nên $Q = +1200\\text{ J}$. Áp dụng Định luật I: $\\Delta U = A + Q = -500 + 1200 = 700\\text{ J}$ (nội năng tăng $700\\text{ J}$)."
+    },
+    {
+      "label": "Phân dạng & Ví dụ mẫu — Dạng 2: Đun nóng và chuyển thể nhiều giai đoạn",
+      "latex": "Q_{\\text{toàn phần}} = \\sum m c \\Delta T + \\lambda m_{nc} + L m_{hh} = H \\mathcal{P} t",
+      "note": "**Phương pháp 3 bước:**\n- **Bước 1:** Chia quá trình thành các giai đoạn nối tiếp (tăng nhiệt độ rắn $\\to$ nóng chảy $\\to$ tăng nhiệt độ lỏng $\\to$ hóa hơi) và liệt kê đúng hằng số $c, \\lambda, L$.\n- **Bước 2:** Tính tổng nhiệt lượng có ích $Q_{ci} = \\sum Q_i$.\n- **Bước 3:** Liên hệ với nguồn nhiệt $Q_{ci} = H \\mathcal{P} t$ (với $H$ là hiệu suất, $\\mathcal{P}$ là công suất) để suy ra thời gian $t$ hoặc khối lượng $m$.\n\n**Ví dụ mẫu:** Dùng bếp điện công suất $1000\\text{ W}$ hiệu suất $84\\%$ để đun $0{,}5\\text{ kg}$ nước đá ở $-10^\\circ\\text{C}$ đến khi tan chảy hoàn toàn thành nước ở $0^\\circ\\text{C}$. Cho $c_{\\text{đá}} = 2100\\text{ J/(kg}\\cdot\\text{K)}$, $\\lambda = 3{,}34\\cdot 10^5\\text{ J/kg}$. Tính thời gian đun.\n\n**Lời giải chi tiết:** Nhiệt lượng làm nóng đá từ $-10^\\circ\\text{C}$ lên $0^\\circ\\text{C}$: $Q_1 = 0{,}5\\cdot 2100\\cdot 10 = 10\\,500\\text{ J}$. Nhiệt lượng làm đá tan hoàn toàn ở $0^\\circ\\text{C}$: $Q_2 = 0{,}5\\cdot 3{,}34\\cdot 10^5 = 167\\,000\\text{ J}$. Tổng nhiệt có ích $Q_{ci} = 177\\,500\\text{ J}$. Công suất có ích $\\mathcal{P}_{ci} = 0{,}84\\cdot 1000 = 840\\text{ W} \\Rightarrow t = \\frac{177\\,500}{840} \\approx 211{,}3\\text{ s}$."
+    },
+    {
+      "label": "Phân dạng & Ví dụ mẫu — Dạng 3: Cân bằng nhiệt có chuyển thể (nước đá – nước nóng)",
+      "latex": "Q_{\\text{tỏa}} = Q_{\\text{thu}} \\quad (\\text{Kiểm tra điều kiện } Q_{\\text{tỏa max}} \\text{ so với } Q_{\\text{tan hết}})",
+      "note": "**Phương pháp 3 bước:**\n- **Bước 1:** Tính nhiệt lượng tối đa vật nóng tỏa ra khi hạ về $0^\\circ\\text{C}$ ($Q_{\\text{tỏa max}}$) và nhiệt lượng cần để đá tăng lên $0^\\circ\\text{C}$ rồi tan hết ($Q_{\\text{tan hết}}$).\n- **Bước 2:** So sánh: nếu $Q_{\\text{tỏa max}} < Q_{\\text{tan hết}}$ thì đá tan một phần, nhiệt độ cân bằng là $0^\\circ\\text{C}$; ngược lại đá tan hết và nhiệt độ cân bằng $t_{cb} > 0^\\circ\\text{C}$.\n- **Bước 3:** Lập phương trình cân bằng nhiệt $Q_{\\text{tỏa}} = Q_{\\text{thu}}$ để tìm $t_{cb}$ hoặc khối lượng đá còn lại.\n\n**Ví dụ mẫu:** Thả $0{,}2\\text{ kg}$ nước đá ở $0^\\circ\\text{C}$ vào $0{,}5\\text{ kg}$ nước ở $20^\\circ\\text{C}$ (bỏ qua trao đổi nhiệt với bình và môi trường). Cho $c = 4200\\text{ J/(kg}\\cdot\\text{K)}$, $\\lambda = 3{,}34\\cdot 10^5\\text{ J/kg}$. Tìm nhiệt độ cân bằng và khối lượng nước đá còn lại.\n\n**Lời giải chi tiết:** Nhiệt lượng tối đa nước $20^\\circ\\text{C}$ tỏa ra khi hạ về $0^\\circ\\text{C}$: $Q_{\\text{tỏa max}} = 0{,}5\\cdot 4200\\cdot 20 = 42\\,000\\text{ J}$. Nhiệt lượng để $0{,}2\\text{ kg}$ đá tan hết: $Q_{\\text{tan hết}} = 0{,}2\\cdot 3{,}34\\cdot 10^5 = 66\\,800\\text{ J}$. Vì $Q_{\\text{tỏa max}} < Q_{\\text{tan hết}}$ nên đá chỉ tan một phần, nhiệt độ cân bằng là $0^\\circ\\text{C}$. Lượng đá đã tan: $m_{\\text{tan}} = \\frac{42\\,000}{3{,}34\\cdot 10^5} \\approx 0{,}126\\text{ kg} \\Rightarrow$ đá còn lại $0{,}2 - 0{,}126 = 0{,}074\\text{ kg}$ ($74\\text{ g}$)."
+    },
+    {
+      "label": "Phân dạng & Ví dụ mẫu — Dạng 4: Xử lí số liệu thực hành đo c, λ, L và đồ thị nhiệt",
+      "latex": "c = \\frac{\\overline{\\mathcal{P}} \\Delta\\tau}{m \\Delta t}, \\quad \\lambda = \\frac{\\overline{\\mathcal{P}}(\\tau_N - \\tau_M)}{m}, \\quad L = \\frac{\\overline{\\mathcal{P}}(\\tau_Q - \\tau_P)}{m_P - m_Q}",
+      "note": "**Phương pháp 3 bước:**\n- **Bước 1:** Đọc đồ thị $t(\\tau)$ hoặc bảng số liệu: đoạn xiên ứng với tăng nhiệt độ ($\\Delta t/\\Delta\\tau$), đoạn nằm ngang ứng với chuyển thể (nóng chảy hoặc sôi).\n- **Bước 2:** Tính nhiệt lượng nguồn cung cấp $Q = \\overline{\\mathcal{P}}\\Delta\\tau$ và độ biến thiên nhiệt độ $\\Delta t$ hoặc khối lượng đã hóa hơi $\\Delta m = m_P - m_Q$.\n- **Bước 3:** Áp dụng công thức đo và đánh giá sai số hệ thống (do hao phí nhiệt ra môi trường nên giá trị đo được luôn lớn hơn giá trị lí thuyết).\n\n**Ví dụ mẫu:** Trong thí nghiệm đo nhiệt dung riêng của nước dùng bình nhiệt lượng kế, công suất trung bình $\\overline{\\mathcal{P}} = 18{,}0\\text{ W}$, khối lượng nước $m = 0{,}15\\text{ kg}$. Sau $\\Delta\\tau = 180\\text{ s}$, nhiệt độ nước tăng từ $25{,}0^\\circ\\text{C}$ lên $30{,}0^\\circ\\text{C}$. Tính nhiệt dung riêng đo được của nước.\n\n**Lời giải chi tiết:** Nhiệt lượng cung cấp: $Q = \\overline{\\mathcal{P}}\\Delta\\tau = 18{,}0 \\cdot 180 = 3240\\text{ J}$. Độ tăng nhiệt độ: $\\Delta t = 30{,}0 - 25{,}0 = 5{,}0\\text{ K}$. Suy ra $c = \\frac{3240}{0{,}15 \\cdot 5{,}0} = 4320\\text{ J/(kg}\\cdot\\text{K)}$."
     }
   ],
   "hsaStream": {
@@ -48,21 +68,21 @@
       "question": "[M1] Khi đun nóng một ấm nước, nhiệt độ nước tăng từ $20^\\circ\\text{C}$ lên $50^\\circ\\text{C}$. Trong thang Kelvin, độ tăng nhiệt độ là:",
       "options": ["$30\\text{ K}$", "$293\\text{ K}$", "$303\\text{ K}$", "$323\\text{ K}$"],
       "correctIndex": 0,
-      "explanation": "$\\Delta T(\\text{K}) = \\Delta t(^\\circ\\text{C}) = 50 - 20 = 30\\text{ K}$."
+      "explanation": "$\\Delta T(\\text{K}) = \\Delta t(^\\circ\\text{C}) = 50 - 20 = 30\\text{ K}$. Các phương án $293\\text{ K}, 303\\text{ K}, 323\\text{ K}$ sai vì nhầm sang nhiệt độ tuyệt đối $T = t + 273$ chứ không phải độ biến thiên $\\Delta T$."
     },
     {
       "id": "vl12-c12-q2",
       "question": "[M1] Truyền cho khối khí trong xi-lanh nhiệt lượng $500\\text{ J}$. Khối khí nở ra và thực hiện công $300\\text{ J}$ đẩy pít-tông. Độ biến thiên nội năng $\\Delta U$ là:",
       "options": ["$-800\\text{ J}$", "$-200\\text{ J}$", "$200\\text{ J}$", "$800\\text{ J}$"],
       "correctIndex": 2,
-      "explanation": "$Q = +500\\text{ J}$, $A = -300\\text{ J} \\Rightarrow \\Delta U = -300 + 500 = 200\\text{ J}$."
+      "explanation": "Khí nhận nhiệt nên $Q = +500\\text{ J}$, khí dãn nở thực hiện công nên $A = -300\\text{ J} \\Rightarrow \\Delta U = -300 + 500 = 200\\text{ J}$. Phương án $800\\text{ J}$ sai do lấy $A = +300\\text{ J}$; $-200\\text{ J}$ sai dấu $Q$ và $A$; $-800\\text{ J}$ sai dấu $Q$."
     },
     {
       "id": "vl12-c12-q3",
       "question": "[M2] Nhiệt lượng cần cung cấp để chuyển hoàn toàn $0{,}5\\text{ kg}$ nước đá ở $0^\\circ\\text{C}$ thành nước lỏng ở $20^\\circ\\text{C}$ ($\\lambda = 3{,}34\\cdot 10^5\\text{ J/kg}$, $c = 4200\\text{ J/(kg}\\cdot\\text{K)}$) là:",
       "options": ["$42\\text{ kJ}$", "$167\\text{ kJ}$", "$209\\text{ kJ}$", "$418\\text{ kJ}$"],
       "correctIndex": 2,
-      "explanation": "$Q = 0{,}5\\cdot 3{,}34\\cdot 10^5 + 0{,}5\\cdot 4200\\cdot 20 = 167 + 42 = 209\\text{ kJ}$."
+      "explanation": "$Q = 0{,}5\\cdot 3{,}34\\cdot 10^5 + 0{,}5\\cdot 4200\\cdot 20 = 167 + 42 = 209\\text{ kJ}$. Các phương án $42\\text{ kJ}$ và $167\\text{ kJ}$ thiếu một giai đoạn; $418\\text{ kJ}$ sai do quên nhân $m = 0{,}5\\text{ kg}$."
     },
     {
       "id": "vl12-c12-q4",
@@ -74,14 +94,59 @@
         "Khi bỏ qua hao phí ra môi trường, giá trị $L$ đo được theo công thức lí tưởng sẽ nhỏ hơn giá trị thực tế."
       ],
       "correctIndex": 3,
-      "explanation": "Do có hao phí ra môi trường, $L_{\\text{đo}} = \\frac{9600}{0{,}004} = 2{,}40\\cdot 10^6\\text{ J/kg} > L_{\\text{thực}} \\approx 2{,}26\\cdot 10^6\\text{ J/kg}$ (lớn hơn thực tế)."
+      "explanation": "Do có hao phí ra môi trường, $L_{\\text{đo}} = \\frac{9600}{0{,}004} = 2{,}40\\cdot 10^6\\text{ J/kg} > L_{\\text{thực}} \\approx 2{,}26\\cdot 10^6\\text{ J/kg}$ (lớn hơn thực tế, nên phát biểu D sai). Các phát biểu A, B, C đều đúng: $\\Delta m = 120 - 116 = 4{,}0\\text{ g}$ và $Q = 16\\cdot(720 - 120) = 9600\\text{ J}$."
     },
     {
       "id": "vl12-c12-q5",
       "question": "[M3] Ấm điện công suất $1250\\text{ W}$, hiệu suất $80\\%$ đun $1{,}0\\text{ kg}$ nước từ $20^\\circ\\text{C}$ đến sôi ở $100^\\circ\\text{C}$ rồi hóa hơi $100\\text{ g}$ nước ($c = 4200, L = 2{,}26\\cdot 10^6$). Tổng thời gian đun là:",
       "options": ["$336\\text{ s}$", "$450\\text{ s}$", "$562\\text{ s}$", "$702\\text{ s}$"],
       "correctIndex": 2,
-      "explanation": "$Q_{ci} = 1\\cdot 4200\\cdot 80 + 2{,}26\\cdot 10^6\\cdot 0{,}1 = 562\\,000\\text{ J}$; $\\mathcal{P}_{ci} = 1000\\text{ W} \\Rightarrow t = 562\\text{ s}$."
+      "explanation": "$Q_{ci} = 1\\cdot 4200\\cdot 80 + 2{,}26\\cdot 10^6\\cdot 0{,}1 = 562\\,000\\text{ J}$; $\\mathcal{P}_{ci} = 1250\\cdot 0{,}8 = 1000\\text{ W} \\Rightarrow t = 562\\text{ s}$. Phương án $336\\text{ s}$ bỏ sót giai đoạn hóa hơi; $450\\text{ s}$ quên chia hiệu suất; $702\\text{ s}$ chia hiệu suất hai lần."
+    },
+    {
+      "id": "vl12-c12-q6",
+      "question": "[M1 – Điền đáp án số] Một vật làm bằng đồng có khối lượng $2\\text{ kg}$ và nhiệt dung riêng $c = 380\\text{ J/(kg}\\cdot\\text{K)}$ nhận nhiệt lượng $15{,}2\\text{ kJ}$ thì nhiệt độ tăng thêm bao nhiêu $\\text{K}$? (Nhập kết quả là số nguyên).",
+      "options": ["10", "20", "38", "40"],
+      "correctIndex": 1,
+      "explanation": "Áp dụng $Q = mc\\Delta T \\Rightarrow \\Delta T = \\frac{15\\,200}{2 \\cdot 380} = 20\\text{ K}$. Phương án 40 sai do quên chia khối lượng $m = 2\\text{ kg}$; 10 sai do chia nhầm 2 lần; 38 nhầm với giá trị $380/10$."
+    },
+    {
+      "id": "vl12-c12-q7",
+      "question": "[M2 – Đúng/Sai 4 mệnh đề] Một học sinh nung nóng $0{,}4\\text{ kg}$ một chất rắn kết tinh từ $20^\\circ\\text{C}$ bằng bếp điện có công suất hữu ích không đổi $\\mathcal{P}_{ci} = 200\\text{ W}$. Sau $100\\text{ s}$ chất rắn bắt đầu nóng chảy ở $80^\\circ\\text{C}$ và đến giây thứ $250$ thì nóng chảy hoàn toàn. Xét các mệnh đề sau:\n(a) Trong $100\\text{ s}$ đầu tiên, nhiệt lượng chất rắn nhận được là $20\\text{ kJ}$.\n(b) Nhiệt dung riêng của chất rắn ở thể rắn xấp xỉ $833{,}3\\text{ J/(kg}\\cdot\\text{K)}$.\n(c) Trong khoảng thời gian từ $t = 100\\text{ s}$ đến $t = 250\\text{ s}$, nội năng của khối chất không đổi vì nhiệt độ không đổi.\n(d) Nhiệt nóng chảy riêng của chất này là $75\\,000\\text{ J/kg}$.",
+      "options": [
+        "a) Đúng, b) Đúng, c) Sai, d) Đúng",
+        "a) Đúng, b) Sai, c) Sai, d) Đúng",
+        "a) Sai, b) Đúng, c) Đúng, d) Sai",
+        "a) Đúng, b) Đúng, c) Đúng, d) Sai"
+      ],
+      "correctIndex": 0,
+      "explanation": "(a) Đúng: $Q_1 = 200\\cdot 100 = 20\\,000\\text{ J} = 20\\text{ kJ}$. (b) Đúng: $c = \\frac{20\\,000}{0{,}4\\cdot(80-20)} = 833{,}3\\text{ J/(kg}\\cdot\\text{K)}$. (c) Sai: khi nóng chảy, nhiệt độ không đổi nên động năng trung bình không đổi nhưng thế năng tương tác tăng để phá vỡ mạng tinh thể, do đó nội năng vẫn tăng ($\\Delta U > 0$). (d) Đúng: $Q_2 = 200\\cdot(250 - 100) = 30\\,000\\text{ J} \\Rightarrow \\lambda = \\frac{30\\,000}{0{,}4} = 75\\,000\\text{ J/kg}$. Các tổ hợp khác sai ở mệnh đề (b) hoặc (c), (d)."
+    },
+    {
+      "id": "vl12-c12-q8",
+      "question": "[M2] Một khối khí thực hiện quá trình đẳng áp ở áp suất $1{,}5\\cdot 10^5\\text{ Pa}$, thể tích tăng từ $2\\text{ L}$ lên $6\\text{ L}$ đồng thời nhận nhiệt lượng $1000\\text{ J}$. Độ biến thiên nội năng của khối khí là:",
+      "options": ["$-1600\\text{ J}$", "$400\\text{ J}$", "$600\\text{ J}$", "$1600\\text{ J}$"],
+      "correctIndex": 1,
+      "explanation": "Đổi $\\Delta V = 4\\text{ L} = 4\\cdot 10^{-3}\\text{ m}^3$. Khí dãn nở nên sinh công $A = -p\\Delta V = -1{,}5\\cdot 10^5 \\cdot 4\\cdot 10^{-3} = -600\\text{ J}$. Khí nhận nhiệt $Q = +1000\\text{ J} \\Rightarrow \\Delta U = -600 + 1000 = 400\\text{ J}$. Phương án $1600\\text{ J}$ sai do nhầm dấu công $A$; $600\\text{ J}$ là độ lớn công; $-1600\\text{ J}$ sai dấu cả $A$ và $Q$."
+    },
+    {
+      "id": "vl12-c12-q9",
+      "question": "[M3 – Điền đáp án số] Thả một cục nước đá khối lượng $150\\text{ g}$ ở $0^\\circ\\text{C}$ vào một bình cách nhiệt chứa $400\\text{ g}$ nước ở $25^\\circ\\text{C}$. Cho $c = 4200\\text{ J/(kg}\\cdot\\text{K)}$ và $\\lambda = 3{,}34\\cdot 10^5\\text{ J/kg}$. Khi hệ đạt cân bằng nhiệt, khối lượng nước đá còn lại chưa tan bằng bao nhiêu gam? (Làm tròn kết quả đến 1 chữ số thập phân).",
+      "options": ["0,0", "18,5", "24,3", "125,7"],
+      "correctIndex": 2,
+      "explanation": "Nhiệt lượng tối đa nước $25^\\circ\\text{C}$ tỏa ra khi hạ về $0^\\circ\\text{C}$: $Q_{\\text{tỏa max}} = 0{,}4\\cdot 4200\\cdot 25 = 42\\,000\\text{ J}$. Nhiệt lượng để đá tan hết: $Q_{\\text{tan hết}} = 0{,}15\\cdot 3{,}34\\cdot 10^5 = 50\\,100\\text{ J}$. Vì $42\\,000 < 50\\,100$ nên đá chỉ tan một phần: $m_{\\text{tan}} = \\frac{42\\,000}{3{,}34\\cdot 10^5} \\approx 0{,}12575\\text{ kg} = 125{,}7\\text{ g}$. Lượng đá còn lại: $150 - 125{,}75 = 24{,}25\\text{ g} \\approx 24{,}3\\text{ g}$. Phương án 125,7 là lượng đá đã tan; 0,0 sai vì cho rằng đá tan hết."
+    },
+    {
+      "id": "vl12-c12-q10",
+      "question": "[M3 – Đúng/Sai 4 mệnh đề] Trong thí nghiệm đo nhiệt nóng chảy riêng của nước đá ở $0^\\circ\\text{C}$ bằng nhiệt lượng kế điện, oát kế đo công suất trung bình $\\overline{\\mathcal{P}} = 15{,}0\\text{ W}$. Tại $\\tau_1 = 60\\text{ s}$, lượng nước đá tan chảy hứng được trên cân là $m_1 = 1{,}2\\text{ g}$; tại $\\tau_2 = 300\\text{ s}$, lượng nước hứng được là $m_2 = 12{,}8\\text{ g}$. Trong phép đo đối chứng không bật điện, lượng đá tự tan do nhiệt môi trường trong $240\\text{ s}$ là $0{,}8\\text{ g}$. Xét các mệnh đề sau:\n(a) Trong $240\\text{ s}$ theo dõi, tổng nhiệt lượng dây nung cung cấp cho nước đá là $3600\\text{ J}$.\n(b) Khối lượng nước đá tan chảy thực sự do dòng điện gây ra trong $240\\text{ s}$ là $11{,}6\\text{ g}$.\n(c) Nếu không trừ lượng đá tự tan do môi trường, giá trị $\\lambda$ tính được xấp xỉ $3{,}10\\cdot 10^5\\text{ J/kg}$.\n(d) Khi hiệu chỉnh trừ đi lượng đá tự tan do môi trường, giá trị $\\lambda$ thu được xấp xỉ $3{,}33\\cdot 10^5\\text{ J/kg}$, sát với giá trị chuẩn hơn.",
+      "options": [
+        "a) Đúng, b) Sai, c) Đúng, d) Đúng",
+        "a) Đúng, b) Đúng, c) Sai, d) Đúng",
+        "a) Sai, b) Sai, c) Đúng, d) Đúng",
+        "a) Đúng, b) Sai, c) Đúng, d) Sai"
+      ],
+      "correctIndex": 0,
+      "explanation": "(a) Đúng: $Q = 15{,}0\\cdot(300 - 60) = 3600\\text{ J}$. (b) Sai: tổng lượng đá tan là $12{,}8 - 1{,}2 = 11{,}6\\text{ g}$, nhưng phải trừ thêm $0{,}8\\text{ g}$ tự tan do môi trường nên lượng đá tan do dòng điện chỉ là $10{,}8\\text{ g}$. (c) Đúng: $\\lambda_{\\text{chưa hiệu chỉnh}} = \\frac{3600}{0{,}0116} \\approx 3{,}10\\cdot 10^5\\text{ J/kg}$. (d) Đúng: $\\lambda_{\\text{hiệu chỉnh}} = \\frac{3600}{0{,}0108} \\approx 3{,}33\\cdot 10^5\\text{ J/kg}$, rất gần chuẩn $3{,}34\\cdot 10^5\\text{ J/kg}$."
     }
   ]
 }
