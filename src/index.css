@@ -95,6 +95,48 @@
   .tsa-gradient {
     background: linear-gradient(135deg, #F43F5E 0%, #FB923C 100%);
   }
+
+  /* Stitch-aligned range sliders */
+  .slider-cyan,
+  .slider-coral {
+    -webkit-appearance: none;
+    appearance: none;
+    height: 6px;
+    border-radius: 9999px;
+    outline: none;
+  }
+
+  .slider-cyan::-webkit-slider-thumb,
+  .slider-coral::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 18px;
+    height: 18px;
+    border-radius: 9999px;
+    cursor: pointer;
+    border: 2px solid #ffffff;
+    box-shadow: 0 2px 8px rgba(15, 23, 42, 0.28);
+    transition: transform 150ms ease;
+  }
+
+  .dark .slider-cyan::-webkit-slider-thumb,
+  .dark .slider-coral::-webkit-slider-thumb {
+    border-color: #0f131d;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.55);
+  }
+
+  .slider-cyan::-webkit-slider-thumb {
+    background: #06B6D4;
+  }
+
+  .slider-coral::-webkit-slider-thumb {
+    background: #F43F5E;
+  }
+
+  .slider-cyan::-webkit-slider-thumb:hover,
+  .slider-coral::-webkit-slider-thumb:hover {
+    transform: scale(1.12);
+  }
 }
 
 /* Custom scrollbar for dark & light */
