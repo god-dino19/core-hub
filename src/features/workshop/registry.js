@@ -39,6 +39,10 @@ import TsaBioExperimentLab from '../../components/visuals/TsaBioExperimentLab';
 import LiteratureOutlineLab from '../../components/visuals/LiteratureOutlineLab';
 import HistoryMindmapLab from '../../components/visuals/HistoryMindmapLab';
 import GeographyAtlasLab from '../../components/visuals/GeographyAtlasLab';
+import MathMonteCarloLab from '../../components/visuals/MathMonteCarloLab';
+import PhysicsOpticsWaveLab from '../../components/visuals/PhysicsOpticsWaveLab';
+import ChemIsomerIupacLab from '../../components/visuals/ChemIsomerIupacLab';
+import ExamBlitz60sLab from '../../components/visuals/ExamBlitz60sLab';
 
 /**
  * Kiến trúc Plug-in mở: Mỗi công cụ môn học là một module độc lập.
@@ -508,6 +512,50 @@ export const WORKSHOP_PLUGINS = [
     description:
       'Máy chọn biểu đồ 5 giây, 10 công thức cảnh báo đổi đơn vị, cơ chế gió mùa–Phơn & Atlas 34 tỉnh/TP + 13 đặc khu.',
     component: GeographyAtlasLab,
+  },
+  {
+    id: 'math-monte-carlo-lab',
+    subjectId: 'toan',
+    subjectLabel: 'Toán học',
+    category: 'lab',
+    badge: 'Lab Pro • Xác suất',
+    title: 'Phòng Lab Xác Suất Thực Nghiệm & Monte Carlo',
+    description:
+      'Tung đồng xu/xúc xắc 1.000 lần kiểm chứng luật số lớn và kéo thanh trượt tính xác suất có điều kiện P(A|B).',
+    component: MathMonteCarloLab,
+  },
+  {
+    id: 'physics-optics-wave-lab',
+    subjectId: 'vat_li',
+    subjectLabel: 'Vật lí',
+    category: 'lab',
+    badge: 'Lab Pro • Quang học',
+    title: 'Phòng Lab Giao Thoa Ánh Sáng Khe Young',
+    description:
+      'Kéo bước sóng λ (380–760 nm) đổi màu quang phổ thật, chỉnh khoảng cách 2 khe a và màn D để đo khoảng vân i.',
+    component: PhysicsOpticsWaveLab,
+  },
+  {
+    id: 'chem-isomer-iupac-lab',
+    subjectId: 'hoa_hoc',
+    subjectLabel: 'Hóa học',
+    category: 'lab',
+    badge: 'Lab Pro • Hữu cơ IUPAC',
+    title: 'Phòng Lab Đồng Phân & Danh Pháp IUPAC',
+    description:
+      'Chọn cấu trúc hữu cơ để gọi tên thay thế IUPAC chuẩn và kiểm tra điều kiện có đồng phân hình học cis–trans.',
+    component: ChemIsomerIupacLab,
+  },
+  {
+    id: 'exam-blitz-60s-lab',
+    subjectId: 'khtn_tsa',
+    subjectLabel: 'Khoa học Thực nghiệm',
+    category: 'tool',
+    badge: 'Arena • 60s Né bẫy',
+    title: 'Đấu Trường Phản Xạ Bẫy 60s (HSA + TSA)',
+    description:
+      'Bấm giờ 60 giây luyện phản xạ nhận diện các bẫy kinh điển ở Toán, Lý, Hóa, Văn, Địa.',
+    component: ExamBlitz60sLab,
   },
 ];
 

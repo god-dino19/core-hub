@@ -16,7 +16,7 @@
     "HSA",
     "TSA"
   ],
-  "essence3Min": "Hãy tưởng tượng bạn thái một củ cà rốt thành hàng triệu lát cắt siêu mỏng dọc theo chiều dài rồi cộng tất cả lại — đó chính là bản chất hình học – vật lí của tích phân:\n\n• Cộng dồn các dải đứng cao $|f(x) - g(x)|$ từ $a$ đến $b$ cho **diện tích hình phẳng**.\n• Cộng dồn các lát cắt có diện tích $S(x)$ dọc trục $Ox$ cho **thể tích vật thể** ($V = \\int_a^b S(x)\\,dx$); riêng khi quay quanh $Ox$, mỗi lát là một hình tròn bán kính $|f(x)|$ nên có thêm $\\pi$: $V = \\pi\\int_a^b f^2(x)\\,dx$.\n• Cộng dồn độ lớn vận tốc $|v(t)|$ theo thời gian $dt$ cho **quãng đường đi được**.",
+  "essence3Min": "Hãy tưởng tượng bạn thái một củ cà rốt thành hàng triệu lát cắt siêu mỏng dọc theo chiều dài rồi cộng tất cả lại — đó chính là bản chất hình học – vật lí của tích phân:\n\n• Cộng dồn các dải đứng cao $|f(x) - g(x)|$ từ $a$ đến $b$ cho **diện tích hình phẳng**.\n• Cộng dồn các lát cắt có diện tích $S(x)$ dọc trục $Ox$ cho **thể tích vật thể** ($V = \\int_a^b S(x)\\,dx$); riêng khi quay quanh $Ox$, mỗi lát là một hình tròn bán kính $|f(x)|$ nên có thêm $\\pi$: $V = \\pi\\int_a^b f^2(x)\\,dx$.\n• Cộng dồn độ lớn vận tốc $|v(t)|$ theo thời gian $dt$ cho **quãng đường đi được**.\n\n**Ví dụ đời sống:** Khi dựng mái nhà dốc hoặc định vị máy bay bằng 3 tọa độ GPS (kinh độ, vĩ độ, độ cao), kỹ sư dùng đúng hệ trục Oxyz và góc nhị diện.",
   "coreFormulas": [
     {
       "label": "Diện tích hình phẳng",
@@ -41,17 +41,17 @@
     {
       "label": "Phân dạng & Ví dụ mẫu — Dạng 1: Diện tích hình phẳng giới hạn bởi các đường cong",
       "latex": "S = \\int_a^b |f(x) - g(x)|\\,dx",
-      "note": "**Phương pháp 3 bước:**\n- **Bước 1:** Giải phương trình hoành độ giao điểm $f(x) = g(x)$ để tìm hai cận $a < b$ (hoặc dùng các cận $x = a, x = b$ đề đã cho).\n- **Bước 2:** Xét dấu $f(x) - g(x)$ trên $[a; b]$ để phá dấu giá trị tuyệt đối (hoặc tách đoạn tại nghiệm trung gian).\n- **Bước 3:** Tính tích phân xác định (có thể bấm Casio với hàm `Abs(...)` để kiểm tra lại).\n\n**Ví dụ mẫu:** Tính diện tích hình phẳng giới hạn bởi $y = x^2 - 1$ và $y = x + 1$.\n\n**Lời giải chi tiết:** Hoành độ giao điểm: $x^2 - 1 = x + 1 \\Leftrightarrow x^2 - x - 2 = 0 \\Leftrightarrow x = -1$ hoặc $x = 2$. Trên $[-1; 2]$, $x + 1 \\ge x^2 - 1$, nên $S = \\int_{-1}^2 (x + 2 - x^2)\\,dx = \\left.\\left(\\frac{x^2}{2} + 2x - \\frac{x^3}{3}\\right)\\right|_{-1}^2 = \\frac{9}{2}$."
+      "note": "**Phương pháp 3 bước:**\n- **Bước 1:** Giải phương trình hoành độ giao điểm $f(x) = g(x)$ để tìm hai cận $a < b$ (hoặc dùng các cận $x = a, x = b$ đề đã cho).\n- **Bước 2:** Xét dấu $f(x) - g(x)$ trên $[a; b]$ để phá dấu giá trị tuyệt đối (hoặc tách đoạn tại nghiệm trung gian).\n- **Bước 3:** Tính tích phân xác định (có thể bấm Casio với hàm `Abs(...)` để kiểm tra lại)."
     },
     {
       "label": "Phân dạng & Ví dụ mẫu — Dạng 2: Thể tích vật thể theo thiết diện & Khối tròn xoay",
       "latex": "V_{\\text{thiết diện}} = \\int_a^b S(x)\\,dx; \\qquad V_{\\text{tròn xoay } Ox} = \\pi \\int_a^b |f^2(x) - g^2(x)|\\,dx",
-      "note": "**Phương pháp 3 bước:**\n- **Bước 1:** Phân biệt rõ: nếu cắt bởi thiết diện hình vuông/tam giác/chữ nhật thì dùng $S(x)$ (KHÔNG có $\\pi$); nếu quay quanh $Ox$ thì dùng công thức có $\\pi$.\n- **Bước 2:** Xác định đúng hai cận $a < b$ và thiết lập hàm $S(x)$ (hoặc $f^2(x)$).\n- **Bước 3:** Tính tích phân trên $[a; b]$ và giữ nguyên hằng số $\\pi$ nếu là khối tròn xoay.\n\n**Ví dụ mẫu:** Quay hình phẳng giới hạn bởi $y = \\sqrt{x^2 + 1}$, $Ox$, $x = 0$, $x = 1$ quanh $Ox$. Tính thể tích $V$.\n\n**Lời giải chi tiết:** $V = \\pi \\int_0^1 (\\sqrt{x^2 + 1})^2\\,dx = \\pi \\int_0^1 (x^2 + 1)\\,dx = \\pi\\left.\\left(\\frac{x^3}{3} + x\\right)\\right|_0^1 = \\frac{4\\pi}{3}$."
+      "note": "**Phương pháp 3 bước:**\n- **Bước 1:** Phân biệt rõ: nếu cắt bởi thiết diện hình vuông/tam giác/chữ nhật thì dùng $S(x)$ (KHÔNG có $\\pi$); nếu quay quanh $Ox$ thì dùng công thức có $\\pi$.\n- **Bước 2:** Xác định đúng hai cận $a < b$ và thiết lập hàm $S(x)$ (hoặc $f^2(x)$).\n- **Bước 3:** Tính tích phân trên $[a; b]$ và giữ nguyên hằng số $\\pi$ nếu là khối tròn xoay."
     },
     {
       "label": "Phân dạng & Ví dụ mẫu — Dạng 3: Bài toán thực tế cổng Parabol & Chuyển động thẳng",
       "latex": "y = h - kx^2; \\qquad s = \\int_{t_1}^{t_2} |v(t)|\\,dt = \\int_{t_1}^{t_2} \\left|\\int a(t)\\,dt\\right|\\,dt",
-      "note": "**Phương pháp 3 bước:**\n- **Bước 1:** Với cổng parabol, gắn hệ trục $Oxy$ tại trung điểm chân cổng để có $y = h - kx^2$; với chuyển động, tìm $v(t) = \\int a(t)\\,dt + C$ từ vận tốc ban đầu.\n- **Bước 2:** Tìm giao điểm với đường ngang (hoặc thời điểm dừng/đổi chiều $v(t) = 0$).\n- **Bước 3:** Lấy tích phân từng phần (hoặc tính chi phí $= \\text{Diện tích} \\times \\text{Đơn giá}$).\n\n**Ví dụ mẫu:** Một vật chuyển động với $v(t) = 6t - t^2\\;(\\text{m/s})$. Tính quãng đường đi được trong $3$ giây đầu.\n\n**Lời giải chi tiết:** Trên $[0; 3]$, $v(t) \\ge 0$ nên $s = \\int_0^3 (6t - t^2)\\,dt = \\left.\\left(3t^2 - \\frac{t^3}{3}\\right)\\right|_0^3 = 27 - 9 = 18\\text{ m}$."
+      "note": "**Phương pháp 3 bước:**\n- **Bước 1:** Với cổng parabol, gắn hệ trục $Oxy$ tại trung điểm chân cổng để có $y = h - kx^2$; với chuyển động, tìm $v(t) = \\int a(t)\\,dt + C$ từ vận tốc ban đầu.\n- **Bước 2:** Tìm giao điểm với đường ngang (hoặc thời điểm dừng/đổi chiều $v(t) = 0$).\n- **Bước 3:** Lấy tích phân từng phần (hoặc tính chi phí $= \\text{Diện tích} \\times \\text{Đơn giá}$)."
     }
   ],
   "hsaStream": {

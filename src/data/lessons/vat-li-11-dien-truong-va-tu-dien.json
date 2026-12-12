@@ -12,7 +12,7 @@
     "Điện trường đều",
     "Tụ điện"
   ],
-  "essence3Min": "Mùa đông hanh khô, tiếng lách tách khi cởi áo len xuất phát từ tương tác giữa các điện tích. Hai điện tích đứng cách xa nhau vẫn tương tác được là nhờ **điện trường** bao quanh, vẽ bằng các đường sức đi ra từ điện tích dương và đi vào điện tích âm.\n\n- **Điện trường đều & Quỹ đạo parabol:** Đặt một electron vào giữa hai bản kim loại song song tích điện trái dấu, nó chịu lực không đổi giống hệt quả bóng trong trọng trường, nên khi bắn ngang sẽ bay theo quỹ đạo **parabol** (ứng dụng trong máy in phun mực, ống phóng tia X).\n- **Tụ điện:** Gồm hai bản dẫn ngăn cách bởi điện môi, đóng vai trò \"bình tích điện siêu tốc\" nạp từ nguồn rồi phóng cực nhanh cho **đèn flash máy ảnh** hay **máy khử rung tim**.",
+  "essence3Min": "Mùa đông hanh khô, tiếng lách tách khi cởi áo len xuất phát từ tương tác giữa các điện tích. Hai điện tích đứng cách xa nhau vẫn tương tác được là nhờ **điện trường** bao quanh, vẽ bằng các đường sức đi ra từ điện tích dương và đi vào điện tích âm.\n\n- **Điện trường đều & Quỹ đạo parabol:** Đặt một electron vào giữa hai bản kim loại song song tích điện trái dấu, nó chịu lực không đổi giống hệt quả bóng trong trọng trường, nên khi bắn ngang sẽ bay theo quỹ đạo **parabol** (ứng dụng trong máy in phun mực, ống phóng tia X).\n- **Tụ điện:** Gồm hai bản dẫn ngăn cách bởi điện môi, đóng vai trò \"bình tích điện siêu tốc\" nạp từ nguồn rồi phóng cực nhanh cho **đèn flash máy ảnh** hay **máy khử rung tim**.\n\n**Ví dụ đời sống:** Bếp từ làm nóng đáy nồi mà mặt kính không nóng nhờ dòng điện cảm ứng (Foucault), còn sạc điện thoại không dây dùng cảm ứng điện từ.",
   "coreFormulas": [
     {
       "label": "Định luật Coulomb & Cường độ điện trường",

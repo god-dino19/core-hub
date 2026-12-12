@@ -13,7 +13,7 @@
     "HSA",
     "TSA"
   ],
-  "essence3Min": "Một dãy số là một chuỗi số sắp xếp theo thứ tự $1, 2, 3\\dots$ Trong thực tiễn có hai quy luật tăng trưởng phổ biến nhất: **Cấp số cộng (CSC)** tăng đều theo kiểu cộng thêm cùng một lượng cố định $d$ sau mỗi kỳ (như lương năm nay $120$ triệu, mỗi năm tăng đúng $15$ triệu); muốn tính tổng $n$ số hạng đầu chỉ cần lấy (số đầu + số cuối) nhân số lượng rồi chia đôi.\n\nNgược lại, **Cấp số nhân (CSN)** tăng bùng nổ theo kiểu nhân với cùng một tỉ lệ $q$ sau mỗi kỳ (như vi khuẩn nhân đôi mỗi giờ hay gửi tiết kiệm **lãi suất kép** để lãi đẻ ra lãi). Khi $|q| < 1$ (như quả bóng nảy lên giảm dần độ cao còn $0,8$ lần trước), các số hạng thu nhỏ dần về $0$ giúp ta cộng trọn tổng vô hạn bằng một công thức rất gọn.",
+  "essence3Min": "Một dãy số là một chuỗi số sắp xếp theo thứ tự $1, 2, 3\\dots$ Trong thực tiễn có hai quy luật tăng trưởng phổ biến nhất: **Cấp số cộng (CSC)** tăng đều theo kiểu cộng thêm cùng một lượng cố định $d$ sau mỗi kỳ (như lương năm nay $120$ triệu, mỗi năm tăng đúng $15$ triệu); muốn tính tổng $n$ số hạng đầu chỉ cần lấy (số đầu + số cuối) nhân số lượng rồi chia đôi.\n\nNgược lại, **Cấp số nhân (CSN)** tăng bùng nổ theo kiểu nhân với cùng một tỉ lệ $q$ sau mỗi kỳ (như vi khuẩn nhân đôi mỗi giờ hay gửi tiết kiệm **lãi suất kép** để lãi đẻ ra lãi). Khi $|q| < 1$ (như quả bóng nảy lên giảm dần độ cao còn $0,8$ lần trước), các số hạng thu nhỏ dần về $0$ giúp ta cộng trọn tổng vô hạn bằng một công thức rất gọn.\n\n**Ví dụ đời sống:** Chủ cửa hàng điều chỉnh giá bán để doanh thu đạt đỉnh (cực đại) hoặc cắt bìa làm hộp quà đựng nhiều kẹo nhất (tối ưu hóa) chính là ứng dụng khảo sát hàm số.",
   "coreFormulas": [
     {
       "label": "Cấp số cộng (công sai d)",

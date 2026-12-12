@@ -17,7 +17,7 @@
     "TSA",
     "IUPAC"
   ],
-  "essence3Min": "Khi kết hợp cả nhóm base ($-\\text{NH}_2$) và nhóm acid ($-\\text{COOH}$) trong cùng phân tử, ta có **amino acid**. Nhóm $-\\text{COOH}$ tự chuyển proton $\\text{H}^+$ sang nhóm $-\\text{NH}_2$, khiến amino acid tồn tại chủ yếu ở dạng **ion lưỡng cực** ($\\text{H}_3\\text{N}^+-\\text{R}-\\text{COO}^-$) giống muối ion: ở điều kiện thường chúng là chất rắn kết tinh, nhiệt độ nóng chảy cao, dễ tan trong nước và **có tính lưỡng tính**. Trong điện trường, chiều di chuyển của amino acid phụ thuộc vào tương quan giữa $\\text{pH}$ dung dịch và **điểm đẳng điện ($\\text{pI}$)**: nếu $\\text{pH} < \\text{pI}$ mang điện dương (về cực âm); nếu $\\text{pH} > \\text{pI}$ mang điện âm (về cực dương); nếu $\\text{pH} = \\text{pI}$ hầu như đứng yên.\n\nCác đơn vị $\\alpha$-amino acid ghép nối qua **liên kết peptide** ($-\\text{CO}-\\text{NH}-$) tạo thành **peptide** (2–50 gốc) và **protein**. **Phản ứng màu biuret** tạo **phức màu tím** với $\\text{Cu(OH)}_2/\\text{OH}^-$ đòi hỏi phân tử có từ **hai liên kết peptide trở lên** (từ tripeptide trở lên; dipeptide không có phản ứng này). Phần lớn **enzyme** có bản chất protein đóng vai trò chất xúc tác sinh học có tính chọn lọc cao và dễ mất hoạt tính khi protein bị **đông tụ/biến tính** bởi nhiệt độ cao hoặc acid, base, muối kim loại nặng.",
+  "essence3Min": "Khi kết hợp cả nhóm base ($-\\text{NH}_2$) và nhóm acid ($-\\text{COOH}$) trong cùng phân tử, ta có **amino acid**. Nhóm $-\\text{COOH}$ tự chuyển proton $\\text{H}^+$ sang nhóm $-\\text{NH}_2$, khiến amino acid tồn tại chủ yếu ở dạng **ion lưỡng cực** ($\\text{H}_3\\text{N}^+-\\text{R}-\\text{COO}^-$) giống muối ion: ở điều kiện thường chúng là chất rắn kết tinh, nhiệt độ nóng chảy cao, dễ tan trong nước và **có tính lưỡng tính**. Trong điện trường, chiều di chuyển của amino acid phụ thuộc vào tương quan giữa $\\text{pH}$ dung dịch và **điểm đẳng điện ($\\text{pI}$)**: nếu $\\text{pH} < \\text{pI}$ mang điện dương (về cực âm); nếu $\\text{pH} > \\text{pI}$ mang điện âm (về cực dương); nếu $\\text{pH} = \\text{pI}$ hầu như đứng yên.\n\nCác đơn vị $\\alpha$-amino acid ghép nối qua **liên kết peptide** ($-\\text{CO}-\\text{NH}-$) tạo thành **peptide** (2–50 gốc) và **protein**. **Phản ứng màu biuret** tạo **phức màu tím** với $\\text{Cu(OH)}_2/\\text{OH}^-$ đòi hỏi phân tử có từ **hai liên kết peptide trở lên** (từ tripeptide trở lên; dipeptide không có phản ứng này). Phần lớn **enzyme** có bản chất protein đóng vai trò chất xúc tác sinh học có tính chọn lọc cao và dễ mất hoạt tính khi protein bị **đông tụ/biến tính** bởi nhiệt độ cao hoặc acid, base, muối kim loại nặng.\n\n**Ví dụ đời sống:** Mùi thơm hoa quả chín (chuối, dứa) là các ester tự nhiên; còn nấu dầu ăn với kiềm tạo ra xà phòng và glycerol.",
   "coreFormulas": [
     {
       "label": "Năm α-amino acid trọng tâm",
@@ -195,6 +195,7 @@
   ],
   "visualModelId": "chem-lab-simulator",
   "visualModelIds": [
-    "chem-lab-simulator"
+    "chem-lab-simulator",
+    "chem-isomer-iupac-lab"
   ]
 }

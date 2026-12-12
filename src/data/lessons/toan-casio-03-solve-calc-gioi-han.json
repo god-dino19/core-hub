@@ -14,7 +14,7 @@
     "Giới hạn",
     "Cô lập m"
   ],
-  "essence3Min": "Khi gặp phương trình mũ – lôgarit – lượng giác phức tạp hoặc câu hỏi giới hạn, bộ đôi `SOLVE` và `CALC` giúp giải quyết trong vài giây:\n\n- **Dò nhiều nghiệm với `SHIFT + CALC` (`SOLVE`):** Sau khi tìm được nghiệm $x_1$ (lưu vào `A`), nhập biểu thức chia cho $(X - A)$ rồi `SOLVE` tiếp để tìm nghiệm $x_2$ (lưu vào `B`)...\n- **Cô lập tham số $m$:** Đưa PT về $m = g(x)$, dùng `TABLE` quét $g(x)$ để tìm điều kiện có $1, 2, 3$ nghiệm.\n- **Tính nhanh Giới hạn:** $\\lim_{x\\to a^\\pm} f(x)$ bấm `CALC` tại $a \\pm 10^{-6}$; $\\lim_{x\\to\\pm\\infty} f(x)$ bấm `CALC` tại $\\pm 10^9$.",
+  "essence3Min": "Khi gặp phương trình mũ – lôgarit – lượng giác phức tạp hoặc câu hỏi giới hạn, bộ đôi `SOLVE` và `CALC` giúp giải quyết trong vài giây:\n\n- **Dò nhiều nghiệm với `SHIFT + CALC` (`SOLVE`):** Sau khi tìm được nghiệm $x_1$ (lưu vào `A`), nhập biểu thức chia cho $(X - A)$ rồi `SOLVE` tiếp để tìm nghiệm $x_2$ (lưu vào `B`)...\n- **Cô lập tham số $m$:** Đưa PT về $m = g(x)$, dùng `TABLE` quét $g(x)$ để tìm điều kiện có $1, 2, 3$ nghiệm.\n- **Tính nhanh Giới hạn:** $\\lim_{x\\to a^\\pm} f(x)$ bấm `CALC` tại $a \\pm 10^{-6}$; $\\lim_{x\\to\\pm\\infty} f(x)$ bấm `CALC` tại $\\pm 10^9$.\n\n**Ví dụ đời sống:** Chủ cửa hàng điều chỉnh giá bán để doanh thu đạt đỉnh (cực đại) hoặc cắt bìa làm hộp quà đựng nhiều kẹo nhất (tối ưu hóa) chính là ứng dụng khảo sát hàm số.",
   "coreFormulas": [
     {
       "label": "Mẹo bấm Giới hạn bằng CALC",
@@ -24,17 +24,17 @@
     {
       "label": "Phân dạng & Ví dụ mẫu — Dạng 1: Dò nhiều nghiệm bằng SOLVE kết hợp chia nhân tử (X - A)",
       "latex": "\\frac{f(X)}{X - A} = 0 \\xrightarrow{\\text{SOLVE}} x_2 \\to B \\implies \\frac{f(X)}{(X - A)(X - B)} = 0",
-      "note": "**Phương pháp 3 bước:** Bước 1: Nhập phương trình $f(X) = 0$ (hoặc vế trái $-$ vế phải), bấm `SHIFT + CALC` (`SOLVE`), nhập giá trị khởi tạo `x0` trong tập xác định để tìm nghiệm $x_1$, lưu vào `A`. Bước 2: Sửa biểu thức thành `f(X) ÷ (X - A)` rồi bấm `SOLVE` lần 2 (thử `x0` khác) để tìm nghiệm $x_2$, lưu vào `B`. Bước 3: Lặp lại chia cho `(X - B)` đến khi máy báo `Can't Solve` (hết nghiệm thực).\\n\\n**Ví dụ mẫu:** Tìm tổng các nghiệm của phương trình $2^{x^2 - 3x} = 4$.\\n\\n**Lời giải chi tiết:** Nhập `2^(X^2 - 3X) - 4`, bấm `SOLVE` với `x0 = 5` ra $x_1 = 3{,}56155...$, lưu vào `A`. Sửa biểu thức thành `(2^(X^2 - 3X) - 4) ÷ (X - A)`, bấm `SOLVE` với `x0 = -2` ra $x_2 = -0{,}56155...$, lưu vào `B`. Tổng hai nghiệm `A + B = 3`."
+      "note": "**Phương pháp 3 bước:** Bước 1: Nhập phương trình $f(X) = 0$ (hoặc vế trái $-$ vế phải), bấm `SHIFT + CALC` (`SOLVE`), nhập giá trị khởi tạo `x0` trong tập xác định để tìm nghiệm $x_1$, lưu vào `A`. Bước 2: Sửa biểu thức thành `f(X) ÷ (X - A)` rồi bấm `SOLVE` lần 2 (thử `x0` khác) để tìm nghiệm $x_2$, lưu vào `B`. Bước 3: Lặp lại chia cho `(X - B)` đến khi máy báo `Can't Solve` (hết nghiệm thực).\\n\\n"
     },
     {
       "label": "Phân dạng & Ví dụ mẫu — Dạng 2: Cô lập tham số m bằng TABLE kết hợp CALC",
       "latex": "f(x, m) = 0 \\iff m = g(x) \\quad (\\text{quét } g(x) \\text{ trên miền xác định } D)",
-      "note": "**Phương pháp 3 bước:** Bước 1: Biến đổi phương trình về dạng cô lập $m = g(x)$. Bước 2: Vào `TABLE` nhập $g(x)$, quét trên tập xác định $D$ (với `Step = (End - Start)/44`) để vẽ phác bảng biến thiên của $g(x)$. Bước 3: Dựa vào các giá trị cực trị và giới hạn tại biên (kiểm tra thêm bằng `CALC` tại $\\pm 10^9$ hoặc $a \\pm 10^{-6}$) để chốt khoảng giá trị của $m$.\\n\\n**Ví dụ mẫu:** Tìm tất cả giá trị $m$ để phương trình $x^3 - 3x = m$ có $3$ nghiệm phân biệt.\\n\\n**Lời giải chi tiết:** Cô lập $m = g(x) = x^3 - 3x$. Quét `TABLE` từ `-3` đến `3` (`Step = 0,5`): thấy $g(x)$ tăng lên cực đại $g(-1) = 2$, giảm xuống cực tiểu $g(1) = -2$, rồi tăng lên $+\\infty$. Đường thẳng $y = m$ cắt đồ thị tại 3 điểm phân biệt khi $-2 < m < 2$."
+      "note": "**Phương pháp 3 bước:** Bước 1: Biến đổi phương trình về dạng cô lập $m = g(x)$. Bước 2: Vào `TABLE` nhập $g(x)$, quét trên tập xác định $D$ (với `Step = (End - Start)/44`) để vẽ phác bảng biến thiên của $g(x)$. Bước 3: Dựa vào các giá trị cực trị và giới hạn tại biên (kiểm tra thêm bằng `CALC` tại $\\pm 10^9$ hoặc $a \\pm 10^{-6}$) để chốt khoảng giá trị của $m$.\\n\\n"
     },
     {
       "label": "Phân dạng & Ví dụ mẫu — Dạng 3: Tính giới hạn hàm số dạng 0/0 và ∞/∞ bằng CALC",
       "latex": "x \\to a^\\pm \\implies x = a \\pm 10^{-6} \\quad | \\quad x \\to \\pm\\infty \\implies x = \\pm 10^9",
-      "note": "**Phương pháp 3 bước:** Bước 1: Nhập biểu thức hàm $f(x)$ vào màn hình tính toán (`Calculate`). Bước 2: Bấm phím `CALC`; nếu $x \\to a^+$ nhập $a + 10^{-6}$, nếu $x \\to a^-$ nhập $a - 10^{-6}$, nếu $x \\to \\pm\\infty$ nhập $\\pm 10^9$. Bước 3: Đọc kết quả: số hữu hạn đẹp thì làm tròn phân số; cỡ $10^{-8}$ trở xuống là $0$; cỡ $10^9$ trở lên là $\\pm\\infty$.\\n\\n**Ví dụ mẫu:** Tính $L = \\lim_{x \\to 1} \\frac{x^3 - 1}{\\sqrt{x + 3} - 2}$.\\n\\n**Lời giải chi tiết:** Nhập `(X^3 - 1) ÷ (√(X + 3) - 2)`. Bấm `CALC` nhập `X = 1 + 10^(-6)` (`1.000001`). Máy hiển thị `12.000006...`, suy ra $L = 12$."
+      "note": "**Phương pháp 3 bước:** Bước 1: Nhập biểu thức hàm $f(x)$ vào màn hình tính toán (`Calculate`). Bước 2: Bấm phím `CALC`; nếu $x \\to a^+$ nhập $a + 10^{-6}$, nếu $x \\to a^-$ nhập $a - 10^{-6}$, nếu $x \\to \\pm\\infty$ nhập $\\pm 10^9$. Bước 3: Đọc kết quả: số hữu hạn đẹp thì làm tròn phân số; cỡ $10^{-8}$ trở xuống là $0$; cỡ $10^9$ trở lên là $\\pm\\infty$.\\n\\n"
     }
   ],
   "hsaStream": {

@@ -16,7 +16,7 @@
     "TSA",
     "IUPAC"
   ],
-  "essence3Min": "Ester ($\\text{R}-\\text{COO}-\\text{R}'$) hình thành khi thay nhóm $-\\text{OH}$ của carboxylic acid bằng nhóm $-\\text{OR}'$. Vì không còn nguyên tử $\\text{H}$ linh động gắn trên oxygen, các phân tử ester **không tạo được liên kết hydrogen với nhau**, nên chúng có nhiệt độ sôi thấp hơn hẳn carboxylic acid và alcohol cùng phân tử khối, **hầu như không tan trong nước (tách lớp nổi lên trên)** và **thường có mùi thơm hoa quả đặc trưng** (isoamyl acetate có mùi chuối chín, ethyl butyrate có mùi dứa).\n\nPhản ứng đặc trưng nhất của ester là **thủy phân** (cắt đứt liên kết $\\text{C}-\\text{O}$ ở nhóm $-\\text{COO}-$):\n- Trong **môi trường acid** ($\\text{H}^+, t^\\circ$): phản ứng xảy ra **thuận nghịch**, tạo ra carboxylic acid và alcohol (vẫn còn lớp ester dư nổi trên bề mặt).\n- Trong **môi trường kiềm** ($\\text{NaOH}/\\text{KOH}, t^\\circ$, gọi là phản ứng **xà phòng hóa**): phản ứng xảy ra **một chiều hoàn toàn** vì muối carboxylate ($\\text{RCOO}^-$) sinh ra bền vững, không quay lại kết hợp với alcohol; hỗn hợp sau phản ứng trở nên đồng nhất nếu alcohol sinh ra tan tốt trong nước.",
+  "essence3Min": "Ester ($\\text{R}-\\text{COO}-\\text{R}'$) hình thành khi thay nhóm $-\\text{OH}$ của carboxylic acid bằng nhóm $-\\text{OR}'$. Vì không còn nguyên tử $\\text{H}$ linh động gắn trên oxygen, các phân tử ester **không tạo được liên kết hydrogen với nhau**, nên chúng có nhiệt độ sôi thấp hơn hẳn carboxylic acid và alcohol cùng phân tử khối, **hầu như không tan trong nước (tách lớp nổi lên trên)** và **thường có mùi thơm hoa quả đặc trưng** (isoamyl acetate có mùi chuối chín, ethyl butyrate có mùi dứa).\n\nPhản ứng đặc trưng nhất của ester là **thủy phân** (cắt đứt liên kết $\\text{C}-\\text{O}$ ở nhóm $-\\text{COO}-$):\n- Trong **môi trường acid** ($\\text{H}^+, t^\\circ$): phản ứng xảy ra **thuận nghịch**, tạo ra carboxylic acid và alcohol (vẫn còn lớp ester dư nổi trên bề mặt).\n- Trong **môi trường kiềm** ($\\text{NaOH}/\\text{KOH}, t^\\circ$, gọi là phản ứng **xà phòng hóa**): phản ứng xảy ra **một chiều hoàn toàn** vì muối carboxylate ($\\text{RCOO}^-$) sinh ra bền vững, không quay lại kết hợp với alcohol; hỗn hợp sau phản ứng trở nên đồng nhất nếu alcohol sinh ra tan tốt trong nước.\n\n**Ví dụ đời sống:** Mùi thơm hoa quả chín (chuối, dứa) là các ester tự nhiên; còn nấu dầu ăn với kiềm tạo ra xà phòng và glycerol.",
   "coreFormulas": [
     {
       "label": "Danh pháp IUPAC của Ester",
@@ -205,6 +205,7 @@
   ],
   "visualModelIds": [
     "chem-molecule-3d",
-    "chem-lab-simulator"
+    "chem-lab-simulator",
+    "chem-isomer-iupac-lab"
   ]
 }

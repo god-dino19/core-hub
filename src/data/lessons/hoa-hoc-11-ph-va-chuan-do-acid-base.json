@@ -16,7 +16,7 @@
     "TSA",
     "IUPAC"
   ],
-  "essence3Min": "Trong dung dịch nước, **thuyết Brønsted–Lowry** mở rộng khái niệm acid–base cực kỳ đơn giản: cứ **cho đi proton ($\\text{H}^+$) là acid**, **nhận proton ($\\text{H}^+$) là base**. Nhờ đó ta giải thích gọn gàng vì sao $\\text{Na}_2\\text{CO}_3$ không hề có nhóm $\\text{OH}$ mà vẫn làm **phenolphthalein hóa hồng** (ion $\\text{CO}_3^{2-}$ giật $\\text{H}^+$ của nước để lại $\\text{OH}^-$), hay phèn nhôm ($\\text{AlCl}_3$) có môi trường acid ($\\text{Al}^{3+}$ thủy phân nhả $\\text{H}^+$).\n\nTrong phòng thí nghiệm, **chuẩn độ acid–base** (nhỏ từ từ dung dịch $\\text{NaOH}$ từ burette vào bình tam giác chứa $\\text{HCl}$ và vài giọt phenolphthalein) giúp xác định chính xác nồng độ chưa biết khi **dung dịch xuất hiện màu hồng nhạt bền trong 10 giây** (điểm tương đương).",
+  "essence3Min": "Trong dung dịch nước, **thuyết Brønsted–Lowry** mở rộng khái niệm acid–base cực kỳ đơn giản: cứ **cho đi proton ($\\text{H}^+$) là acid**, **nhận proton ($\\text{H}^+$) là base**. Nhờ đó ta giải thích gọn gàng vì sao $\\text{Na}_2\\text{CO}_3$ không hề có nhóm $\\text{OH}$ mà vẫn làm **phenolphthalein hóa hồng** (ion $\\text{CO}_3^{2-}$ giật $\\text{H}^+$ của nước để lại $\\text{OH}^-$), hay phèn nhôm ($\\text{AlCl}_3$) có môi trường acid ($\\text{Al}^{3+}$ thủy phân nhả $\\text{H}^+$).\n\nTrong phòng thí nghiệm, **chuẩn độ acid–base** (nhỏ từ từ dung dịch $\\text{NaOH}$ từ burette vào bình tam giác chứa $\\text{HCl}$ và vài giọt phenolphthalein) giúp xác định chính xác nồng độ chưa biết khi **dung dịch xuất hiện màu hồng nhạt bền trong 10 giây** (điểm tương đương).\n\n**Ví dụ đời sống:** Vắt chanh vào nước trà hoa đậu biếc làm nước đổi từ xanh sang tím hồng vì acid citric làm giảm pH giống chất chỉ thị.",
   "coreFormulas": [
     {
       "label": "Công thức tính pH và tích số ion của nước (25 °C)",
@@ -95,6 +95,7 @@
   ],
   "visualModelIds": [
     "chem-titration-lab",
-    "chem-lab-simulator"
+    "chem-lab-simulator",
+    "chem-isomer-iupac-lab"
   ]
 }

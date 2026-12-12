@@ -16,7 +16,7 @@
     "TSA",
     "IUPAC"
   ],
-  "essence3Min": "**Alkane** (toàn liên kết đơn $\\sigma$ bền chặt) giống một người đã ăn no nê — cực kỳ trơ ở điều kiện thường (không làm mất màu nước bromine hay $\\text{KMnO}_4$). Muốn phản ứng phải chiếu sáng/đun nóng để thế $\\text{H}$ (nguyên tắc: carbon bậc cao ít $\\text{H}$ hơn lại dễ bị thế hơn), hoặc dùng nhiệt độ cao bẻ gãy mạch dài (**cracking**) và chuyển mạch thẳng thành mạch nhánh/vòng thơm (**reforming**) để nâng chỉ số octane.\n\nTrái ngược hoàn toàn, **Alkene** (nối đôi $\\text{C}=\\text{C}$) và **Alkyne** (nối ba $\\text{C}\\equiv\\text{C}$) chứa liên kết $\\pi$ lỏng lẻo nên cực dễ cộng $\\text{H}_2, \\text{Br}_2, \\text{HX}, \\text{H}_2\\text{O}$ (**làm mất màu ngay nước bromine và $\\text{KMnO}_4$ ở nhiệt độ thường**), hoặc trùng hợp tạo polymer. Khi cộng tác nhân bất đối xứng ($\\text{HBr}, \\text{H}_2\\text{O}$), nhớ quy tắc **Markovnikov**: \"Giàu càng giàu thêm\" — $\\text{H}$ ưu tiên gắn vào carbon nối đôi có nhiều $\\text{H}$ hơn. Riêng **alk-1-yne** ($\\text{R}-\\text{C}\\equiv\\text{CH}$) có $\\text{H}$ linh động đầu mạch tạo ngay **kết tủa vàng nhạt với $\\text{AgNO}_3/\\text{NH}_3$**.",
+  "essence3Min": "**Alkane** (toàn liên kết đơn $\\sigma$ bền chặt) giống một người đã ăn no nê — cực kỳ trơ ở điều kiện thường (không làm mất màu nước bromine hay $\\text{KMnO}_4$). Muốn phản ứng phải chiếu sáng/đun nóng để thế $\\text{H}$ (nguyên tắc: carbon bậc cao ít $\\text{H}$ hơn lại dễ bị thế hơn), hoặc dùng nhiệt độ cao bẻ gãy mạch dài (**cracking**) và chuyển mạch thẳng thành mạch nhánh/vòng thơm (**reforming**) để nâng chỉ số octane.\n\nTrái ngược hoàn toàn, **Alkene** (nối đôi $\\text{C}=\\text{C}$) và **Alkyne** (nối ba $\\text{C}\\equiv\\text{C}$) chứa liên kết $\\pi$ lỏng lẻo nên cực dễ cộng $\\text{H}_2, \\text{Br}_2, \\text{HX}, \\text{H}_2\\text{O}$ (**làm mất màu ngay nước bromine và $\\text{KMnO}_4$ ở nhiệt độ thường**), hoặc trùng hợp tạo polymer. Khi cộng tác nhân bất đối xứng ($\\text{HBr}, \\text{H}_2\\text{O}$), nhớ quy tắc **Markovnikov**: \"Giàu càng giàu thêm\" — $\\text{H}$ ưu tiên gắn vào carbon nối đôi có nhiều $\\text{H}$ hơn. Riêng **alk-1-yne** ($\\text{R}-\\text{C}\\equiv\\text{CH}$) có $\\text{H}$ linh động đầu mạch tạo ngay **kết tủa vàng nhạt với $\\text{AgNO}_3/\\text{NH}_3$**.\n\n**Ví dụ đời sống:** Bảo quản thực phẩm trong tủ lạnh làm chậm tốc độ phản ứng ôi thiu, còn dùng ấm siêu tốc đun nước cứng lâu ngày sẽ đóng cặn CaCO₃.",
   "coreFormulas": [
     {
       "label": "Phản ứng cộng H2 có điều khiển xúc tác của Alkyne",
@@ -95,6 +95,7 @@
   ],
   "visualModelIds": [
     "chem-molecule-3d",
-    "chem-lab-simulator"
+    "chem-lab-simulator",
+    "chem-isomer-iupac-lab"
   ]
 }

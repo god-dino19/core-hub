@@ -14,7 +14,7 @@
     "HSA",
     "TSA"
   ],
-  "essence3Min": "Hệ trục $Oxyz$ giống hệt một **căn phòng hình hộp chữ nhật**: bạn chọn một góc tường dưới sàn làm gốc $O(0;0;0)$, hai mép sàn vuông góc nhau là trục $Ox, Oy$, và mép tường dựng thẳng đứng lên trần nhà là trục $Oz$.\n\nNhờ bổ sung thêm cao độ $z$, mọi công thức vectơ ở mặt phẳng $Oxy$ lớp 10 đều mở rộng nguyên vẹn sang không gian $Oxyz$ chỉ bằng cách thêm thành phần thứ ba. Trong chương trình GDPT 2018, $Oxyz$ được ứng dụng mạnh để **định vị máy bay không người lái (drone)**, **tổng hợp lực căng dây 3 chiều**, và giải nhanh bài toán **cực trị khoảng cách** qua phép đối xứng mặt phẳng tọa độ.",
+  "essence3Min": "Hệ trục $Oxyz$ giống hệt một **căn phòng hình hộp chữ nhật**: bạn chọn một góc tường dưới sàn làm gốc $O(0;0;0)$, hai mép sàn vuông góc nhau là trục $Ox, Oy$, và mép tường dựng thẳng đứng lên trần nhà là trục $Oz$.\n\nNhờ bổ sung thêm cao độ $z$, mọi công thức vectơ ở mặt phẳng $Oxy$ lớp 10 đều mở rộng nguyên vẹn sang không gian $Oxyz$ chỉ bằng cách thêm thành phần thứ ba. Trong chương trình GDPT 2018, $Oxyz$ được ứng dụng mạnh để **định vị máy bay không người lái (drone)**, **tổng hợp lực căng dây 3 chiều**, và giải nhanh bài toán **cực trị khoảng cách** qua phép đối xứng mặt phẳng tọa độ.\n\n**Ví dụ đời sống:** Khi dựng mái nhà dốc hoặc định vị máy bay bằng 3 tọa độ GPS (kinh độ, vĩ độ, độ cao), kỹ sư dùng đúng hệ trục Oxyz và góc nhị diện.",
   "coreFormulas": [
     {
       "label": "Vectơ và Độ dài trong không gian Oxyz",
@@ -39,17 +39,17 @@
     {
       "label": "Phân dạng & Ví dụ mẫu — Dạng 1: Tọa độ điểm, vectơ, trung điểm, trọng tâm & hình bình hành",
       "latex": "\\overrightarrow{AB} = B - A; \\qquad G_{\\triangle ABC} = \\frac{A+B+C}{3}; \\qquad D = A + C - B",
-      "note": "**Phương pháp 3 bước:**\n- **Bước 1:** Xác định đúng thứ tự điểm đầu – điểm cuối khi lập $\\overrightarrow{AB} = (x_B - x_A; y_B - y_A; z_B - z_A)$.\n- **Bước 2:** Kiểm tra đúng thứ tự $4$ đỉnh hình bình hành $ABCD$ (đặt $\\overrightarrow{AB} = \\overrightarrow{DC} \\Rightarrow D = A + C - B$).\n- **Bước 3:** Thay tọa độ tính nhanh trung điểm, trọng tâm hoặc độ dài đoạn thẳng.\n\n**Ví dụ mẫu:** Cho $A(1; 2; -1)$, $B(3; 0; 2)$, $C(0; 4; 1)$. Tìm tọa độ đỉnh $D$ để $ABCD$ là hình bình hành.\n\n**Lời giải chi tiết:** Áp dụng quy tắc hình bình hành $ABCD$: $D = A + C - B = (1 + 0 - 3;\\; 2 + 4 - 0;\\; -1 + 1 - 2) = (-2; 6; -2)$."
+      "note": "**Phương pháp 3 bước:**\n- **Bước 1:** Xác định đúng thứ tự điểm đầu – điểm cuối khi lập $\\overrightarrow{AB} = (x_B - x_A; y_B - y_A; z_B - z_A)$.\n- **Bước 2:** Kiểm tra đúng thứ tự $4$ đỉnh hình bình hành $ABCD$ (đặt $\\overrightarrow{AB} = \\overrightarrow{DC} \\Rightarrow D = A + C - B$).\n- **Bước 3:** Thay tọa độ tính nhanh trung điểm, trọng tâm hoặc độ dài đoạn thẳng."
     },
     {
       "label": "Phân dạng & Ví dụ mẫu — Dạng 2: Hình chiếu, đối xứng lên trục/mặt tọa độ & cực trị MA + MB",
       "latex": "A \\xrightarrow{\\text{đối xứng }(Oxy)} A'(x_A; y_A; -z_A); \\qquad \\min_{M\\in(Oxy)}(MA + MB) = A'B",
-      "note": "**Phương pháp 3 bước:**\n- **Bước 1:** Áp dụng quy tắc **\"Chiếu giữ tên, xóa thiếu; Đối xứng giữ tên, đổi dấu thiếu\"**.\n- **Bước 2:** Với bài cực trị $MA + MB$ khi $M \\in (Oxy)$, kiểm tra dấu tích $z_A\\cdot z_B$: nếu $> 0$ ($A, B$ cùng phía), lấy $A'$ đối xứng $A$ qua $(Oxy)$; nếu $< 0$ (khác phía), tính thẳng $AB$.\n- **Bước 3:** Tính độ dài $A'B$ (hoặc $AB$) để kết luận giá trị nhỏ nhất.\n\n**Ví dụ mẫu:** Tìm điểm $M$ thuộc $(Oxy)$ sao cho $MA + MB$ nhỏ nhất với $A(1; 1; 2)$ và $B(4; 5; 10)$.\n\n**Lời giải chi tiết:** Vì $z_A z_B = 2\\cdot 10 > 0$ nên $A, B$ cùng phía. Lấy $A'(1; 1; -2)$ đối xứng $A$ qua $(Oxy)$. Khi đó $\\min(MA + MB) = A'B = \\sqrt{(4-1)^2 + (5-1)^2 + (10+2)^2} = \\sqrt{9 + 16 + 144} = 13$."
+      "note": "**Phương pháp 3 bước:**\n- **Bước 1:** Áp dụng quy tắc **\"Chiếu giữ tên, xóa thiếu; Đối xứng giữ tên, đổi dấu thiếu\"**.\n- **Bước 2:** Với bài cực trị $MA + MB$ khi $M \\in (Oxy)$, kiểm tra dấu tích $z_A\\cdot z_B$: nếu $> 0$ ($A, B$ cùng phía), lấy $A'$ đối xứng $A$ qua $(Oxy)$; nếu $< 0$ (khác phía), tính thẳng $AB$.\n- **Bước 3:** Tính độ dài $A'B$ (hoặc $AB$) để kết luận giá trị nhỏ nhất."
     },
     {
       "label": "Phân dạng & Ví dụ mẫu — Dạng 3: Tích vô hướng, tích có hướng & bài toán tổng hợp lực – drone",
       "latex": "\\vec{F} = \\sum \\vec{F}_i; \\qquad S_{\\triangle ABC} = \\frac{1}{2}|[\\overrightarrow{AB}, \\overrightarrow{AC}]|; \\qquad \\vec{v} = \\frac{\\overrightarrow{AB}}{\\Delta t}",
-      "note": "**Phương pháp 3 bước:**\n- **Bước 1:** Biểu diễn các đại lượng vật lí (lực $\\vec{F}_i$, vận tốc $\\vec{v}$) dưới dạng vectơ tọa độ 3 chiều.\n- **Bước 2:** Cộng tọa độ tương ứng để tìm hợp lực, hoặc dùng Casio Vector 3D tính tích có hướng $[\\overrightarrow{AB}, \\overrightarrow{AC}]$.\n- **Bước 3:** Tính độ lớn $|\\vec{F}| = \\sqrt{x^2+y^2+z^2}$ hoặc diện tích $S_{\\triangle} = \\frac{1}{2}|[\\overrightarrow{AB}, \\overrightarrow{AC}]|$.\n\n**Ví dụ mẫu:** Cho $\\overrightarrow{AB} = (2; 2; 0)$ và $\\overrightarrow{AC} = (0; 4; 2)$. Tính diện tích $\\triangle ABC$.\n\n**Lời giải chi tiết:** Tích có hướng $[\\overrightarrow{AB}, \\overrightarrow{AC}] = (4; -4; 8)$. Suy ra $S_{\\triangle ABC} = \\frac{1}{2}\\sqrt{4^2 + (-4)^2 + 8^2} = \\frac{1}{2}\\sqrt{96} = 2\\sqrt{6}$."
+      "note": "**Phương pháp 3 bước:**\n- **Bước 1:** Biểu diễn các đại lượng vật lí (lực $\\vec{F}_i$, vận tốc $\\vec{v}$) dưới dạng vectơ tọa độ 3 chiều.\n- **Bước 2:** Cộng tọa độ tương ứng để tìm hợp lực, hoặc dùng Casio Vector 3D tính tích có hướng $[\\overrightarrow{AB}, \\overrightarrow{AC}]$.\n- **Bước 3:** Tính độ lớn $|\\vec{F}| = \\sqrt{x^2+y^2+z^2}$ hoặc diện tích $S_{\\triangle} = \\frac{1}{2}|[\\overrightarrow{AB}, \\overrightarrow{AC}]|$."
     }
   ],
   "hsaStream": {

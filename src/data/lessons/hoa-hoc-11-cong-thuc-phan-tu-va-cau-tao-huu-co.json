@@ -15,7 +15,7 @@
     "TSA",
     "IUPAC"
   ],
-  "essence3Min": "Hóa học hữu cơ là câu chuyện về bộ khung carbon (hóa trị IV) ghép nối với nhau thành hàng triệu phân tử khác nhau, và điểm quyết định \"tính cách\" của mỗi phân tử chính là **nhóm chức** gắn trên bộ khung đó (như $-\\text{OH}$ là alcohol, $-\\text{CHO}$ là aldehyde, $-\\text{COOH}$ là carboxylic acid).\n\nCần phân biệt rạch ròi hai khái niệm hay bị đánh tráo: **đồng đẳng** gồm các chất hơn kém nhau một hay nhiều nhóm $-\\text{CH}_2-$ và **có tính chất hóa học tương tự nhau** (ví dụ $\\text{CH}_3\\text{OH}$ và $\\text{C}_2\\text{H}_5\\text{OH}$; cảnh giác $\\text{CH}_3\\text{OH}$ và $\\text{CH}_3\\text{OCH}_3$ hơn kém $-\\text{CH}_2-$ nhưng không phải đồng đẳng vì khác nhóm chức); còn **đồng phân cấu tạo** là các chất có cùng công thức phân tử nhưng khác trật tự liên kết (khác mạch carbon, vị trí nhóm chức/liên kết bội hoặc loại nhóm chức).",
+  "essence3Min": "Hóa học hữu cơ là câu chuyện về bộ khung carbon (hóa trị IV) ghép nối với nhau thành hàng triệu phân tử khác nhau, và điểm quyết định \"tính cách\" của mỗi phân tử chính là **nhóm chức** gắn trên bộ khung đó (như $-\\text{OH}$ là alcohol, $-\\text{CHO}$ là aldehyde, $-\\text{COOH}$ là carboxylic acid).\n\nCần phân biệt rạch ròi hai khái niệm hay bị đánh tráo: **đồng đẳng** gồm các chất hơn kém nhau một hay nhiều nhóm $-\\text{CH}_2-$ và **có tính chất hóa học tương tự nhau** (ví dụ $\\text{CH}_3\\text{OH}$ và $\\text{C}_2\\text{H}_5\\text{OH}$; cảnh giác $\\text{CH}_3\\text{OH}$ và $\\text{CH}_3\\text{OCH}_3$ hơn kém $-\\text{CH}_2-$ nhưng không phải đồng đẳng vì khác nhóm chức); còn **đồng phân cấu tạo** là các chất có cùng công thức phân tử nhưng khác trật tự liên kết (khác mạch carbon, vị trí nhóm chức/liên kết bội hoặc loại nhóm chức).\n\n**Ví dụ đời sống:** Mùi thơm hoa quả chín (chuối, dứa) là các ester tự nhiên; còn nấu dầu ăn với kiềm tạo ra xà phòng và glycerol.",
   "coreFormulas": [
     {
       "label": "Lập công thức đơn giản nhất từ % khối lượng",
@@ -102,6 +102,7 @@
   ],
   "visualModelId": "chem-lab-simulator",
   "visualModelIds": [
-    "chem-lab-simulator"
+    "chem-lab-simulator",
+    "chem-isomer-iupac-lab"
   ]
 }

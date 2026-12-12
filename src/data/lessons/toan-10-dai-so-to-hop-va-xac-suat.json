@@ -14,7 +14,7 @@
     "Nhị thức Newton",
     "Xác suất"
   ],
-  "essence3Min": "Sáng nay bạn mở tủ đồ: có 3 chiếc áo và 2 chiếc quần. Nếu chọn 1 áo **và** 1 quần để mặc đi học, bạn có $3 \\times 2 = 6$ bộ đồ (**Quy tắc Nhân** — làm nối tiếp nhiều công đoạn). Còn nếu đi học bằng xe buýt (2 tuyến) **hoặc** xe đạp (1 chiếc), bạn có $2 + 1 = 3$ lựa chọn (**Quy tắc Cộng** — chia trường hợp rời nhau).\n\nBa công cụ **Hoán vị ($P_n$)**, **Chỉnh hợp ($A_n^k$)**, **Tổ hợp ($C_n^k$)** phân biệt nhau trong một câu hỏi duy nhất: *\"Chọn xong rồi có XẾP THỨ TỰ không?\"*\n- Lấy tất cả $n$ người xếp hàng ngang: **Hoán vị** $P_n = n!$.\n- Lấy $k$ người từ $n$ người rồi phân vai hoặc xếp thứ tự (lớp trưởng – lớp phó, lập số có $k$ chữ số): **Chỉnh hợp** $A_n^k$.\n- Chỉ bốc ra một nhóm $k$ người vai trò như nhau (trực nhật, bốc bi đồng thời): **Tổ hợp** $C_n^k$.\n\nCòn **Nhị thức Newton** $(a+b)^n$ (GDPT 2018 lớp 10 nhấn mạnh khai triển trực tiếp $n = 4, 5$ theo tam giác Pascal cùng công thức tổ hợp tổng quát) giúp nhân tung lũy thừa mà không phải khai triển tay. Cuối cùng, **Xác suất cổ điển** $P(A) = \\frac{n(A)}{n(\\Omega)}$ đơn giản là tỉ lệ giữa số kết quả thuận lợi và tổng số kết quả đồng khả năng.",
+  "essence3Min": "Sáng nay bạn mở tủ đồ: có 3 chiếc áo và 2 chiếc quần. Nếu chọn 1 áo **và** 1 quần để mặc đi học, bạn có $3 \\times 2 = 6$ bộ đồ (**Quy tắc Nhân** — làm nối tiếp nhiều công đoạn). Còn nếu đi học bằng xe buýt (2 tuyến) **hoặc** xe đạp (1 chiếc), bạn có $2 + 1 = 3$ lựa chọn (**Quy tắc Cộng** — chia trường hợp rời nhau).\n\nBa công cụ **Hoán vị ($P_n$)**, **Chỉnh hợp ($A_n^k$)**, **Tổ hợp ($C_n^k$)** phân biệt nhau trong một câu hỏi duy nhất: *\"Chọn xong rồi có XẾP THỨ TỰ không?\"*\n- Lấy tất cả $n$ người xếp hàng ngang: **Hoán vị** $P_n = n!$.\n- Lấy $k$ người từ $n$ người rồi phân vai hoặc xếp thứ tự (lớp trưởng – lớp phó, lập số có $k$ chữ số): **Chỉnh hợp** $A_n^k$.\n- Chỉ bốc ra một nhóm $k$ người vai trò như nhau (trực nhật, bốc bi đồng thời): **Tổ hợp** $C_n^k$.\n\nCòn **Nhị thức Newton** $(a+b)^n$ (GDPT 2018 lớp 10 nhấn mạnh khai triển trực tiếp $n = 4, 5$ theo tam giác Pascal cùng công thức tổ hợp tổng quát) giúp nhân tung lũy thừa mà không phải khai triển tay. Cuối cùng, **Xác suất cổ điển** $P(A) = \\frac{n(A)}{n(\\Omega)}$ đơn giản là tỉ lệ giữa số kết quả thuận lợi và tổng số kết quả đồng khả năng.\n\n**Ví dụ đời sống:** Dự báo thời tiết báo 70% có mưa hay tính tỉ lệ dương tính thật khi xét nghiệm y khoa đều dùng trực tiếp xác suất có điều kiện và thống kê.",
   "coreFormulas": [
     {
       "label": "Hoán vị, Chỉnh hợp, Tổ hợp",
@@ -119,6 +119,7 @@
   ],
   "visualModelId": "math-graph-explorer",
   "visualModelIds": [
-    "math-graph-explorer"
+    "math-graph-explorer",
+    "math-monte-carlo-lab"
   ]
 }

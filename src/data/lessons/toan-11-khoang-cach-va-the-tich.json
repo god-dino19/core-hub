@@ -15,7 +15,7 @@
     "HSA",
     "TSA"
   ],
-  "essence3Min": "Hãy tưởng tượng bạn muốn đo **chiều cao thực tế** của một chiếc thang dựa vào tường hay **khoảng cách ngắn nhất** giữa hai thanh xà ngang không cắt nhau trên mái nhà — trong không gian, khoảng cách luôn phải đi theo **đường vuông góc ngắn nhất** chứ không thể đo xiên.\n\nVề **thể tích**, khối lăng trụ có cột thẳng đứng nên $V = S_{\\text{đáy}} \\cdot h$; khối chóp vót nhọn lên đỉnh chỉ chiếm đúng một phần ba: $V = \\frac{1}{3} S_{\\text{đáy}} \\cdot h$. Còn **khối chóp cụt đều** (như cái xô hay chậu cây cắt ngọn) có thể tích $V = \\frac{1}{3}h(S_1 + S_2 + \\sqrt{S_1 S_2})$, trong đó số hạng $\\sqrt{S_1 S_2}$ là **trung bình nhân** phản ánh tiết diện thu hẹp theo quy luật bậc hai chứ không phải trung bình cộng.",
+  "essence3Min": "Hãy tưởng tượng bạn muốn đo **chiều cao thực tế** của một chiếc thang dựa vào tường hay **khoảng cách ngắn nhất** giữa hai thanh xà ngang không cắt nhau trên mái nhà — trong không gian, khoảng cách luôn phải đi theo **đường vuông góc ngắn nhất** chứ không thể đo xiên.\n\nVề **thể tích**, khối lăng trụ có cột thẳng đứng nên $V = S_{\\text{đáy}} \\cdot h$; khối chóp vót nhọn lên đỉnh chỉ chiếm đúng một phần ba: $V = \\frac{1}{3} S_{\\text{đáy}} \\cdot h$. Còn **khối chóp cụt đều** (như cái xô hay chậu cây cắt ngọn) có thể tích $V = \\frac{1}{3}h(S_1 + S_2 + \\sqrt{S_1 S_2})$, trong đó số hạng $\\sqrt{S_1 S_2}$ là **trung bình nhân** phản ánh tiết diện thu hẹp theo quy luật bậc hai chứ không phải trung bình cộng.\n\n**Ví dụ đời sống:** Khi dựng mái nhà dốc hoặc định vị máy bay bằng 3 tọa độ GPS (kinh độ, vĩ độ, độ cao), kỹ sư dùng đúng hệ trục Oxyz và góc nhị diện.",
   "coreFormulas": [
     {
       "label": "Khoảng cách từ chân đường cao A đến mặt bên (SBC)",

@@ -14,7 +14,7 @@
     "Moment lực",
     "Đòn bẩy"
   ],
-  "essence3Min": "Khi xe buýt phanh gấp, người bạn chúi về trước vì có **quán tính** — tính chất giữ nguyên vận tốc đang có nếu hợp lực bằng $\\vec{0}$ (Định luật I Newton). Muốn thay đổi vận tốc phải có hợp lực khác $\\vec{0}$ (Định luật II). Khi bạn đập tay xuống bàn thấy đau, đó là do lực luôn xuất hiện từng cặp cùng phương, ngược chiều, cùng độ lớn nhưng **đặt lên hai vật khác nhau** (Định luật III — nên chúng không bao giờ triệt tiêu nhau).\n\n- **Ma sát nghỉ** giống \"người giữ cửa\": tự chỉnh độ lớn đúng bằng lực kéo ngang cho tới khi vượt ngưỡng cực đại mới chuyển sang **ma sát trượt**.\n- **Moment lực:** Đẩy cánh cửa ở tay nắm xa bản lề luôn nhẹ hơn vì cánh tay đòn $d$ lớn hơn.",
+  "essence3Min": "Khi xe buýt phanh gấp, người bạn chúi về trước vì có **quán tính** — tính chất giữ nguyên vận tốc đang có nếu hợp lực bằng $\\vec{0}$ (Định luật I Newton). Muốn thay đổi vận tốc phải có hợp lực khác $\\vec{0}$ (Định luật II). Khi bạn đập tay xuống bàn thấy đau, đó là do lực luôn xuất hiện từng cặp cùng phương, ngược chiều, cùng độ lớn nhưng **đặt lên hai vật khác nhau** (Định luật III — nên chúng không bao giờ triệt tiêu nhau).\n\n- **Ma sát nghỉ** giống \"người giữ cửa\": tự chỉnh độ lớn đúng bằng lực kéo ngang cho tới khi vượt ngưỡng cực đại mới chuyển sang **ma sát trượt**.\n- **Moment lực:** Đẩy cánh cửa ở tay nắm xa bản lề luôn nhẹ hơn vì cánh tay đòn $d$ lớn hơn.\n\n**Ví dụ đời sống:** Hệ thống phanh ABS giúp xe không bị trượt khi phanh gấp và dây an toàn giữ người theo quán tính đều dựa trên các định luật cơ học.",
   "coreFormulas": [
     {
       "label": "Hợp lực & Định luật II, III Newton",

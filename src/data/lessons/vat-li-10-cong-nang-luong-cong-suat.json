@@ -13,7 +13,7 @@
     "Công suất",
     "Hiệu suất"
   ],
-  "essence3Min": "Cầm một chồng sách nặng đứng yên 30 phút khiến tay rất mỏi, nhưng trong Vật lí bạn thực hiện **công cơ học bằng $0\\text{ J}$** vì chồng sách không dịch chuyển. Công cơ học $A$ chỉ xuất hiện khi có lực làm vật dịch chuyển theo phương không vuông góc với lực.\n\n- **Công phát động ($A > 0$)** làm tăng năng lượng; **công cản ($A < 0$)** như ma sát làm hao hụt cơ năng sang nhiệt.\n- **Bảo toàn cơ năng:** Khi bỏ qua ma sát và lực cản, tổng động năng và thế năng luôn không đổi — trượt xuống dốc thì thế năng chuyển trọn thành động năng giúp vật tăng tốc.\n- **Công suất** đo máy làm việc nhanh hay chậm; **hiệu suất** đo tỉ lệ phần trăm năng lượng bỏ ra thực sự sinh ích.",
+  "essence3Min": "Cầm một chồng sách nặng đứng yên 30 phút khiến tay rất mỏi, nhưng trong Vật lí bạn thực hiện **công cơ học bằng $0\\text{ J}$** vì chồng sách không dịch chuyển. Công cơ học $A$ chỉ xuất hiện khi có lực làm vật dịch chuyển theo phương không vuông góc với lực.\n\n- **Công phát động ($A > 0$)** làm tăng năng lượng; **công cản ($A < 0$)** như ma sát làm hao hụt cơ năng sang nhiệt.\n- **Bảo toàn cơ năng:** Khi bỏ qua ma sát và lực cản, tổng động năng và thế năng luôn không đổi — trượt xuống dốc thì thế năng chuyển trọn thành động năng giúp vật tăng tốc.\n- **Công suất** đo máy làm việc nhanh hay chậm; **hiệu suất** đo tỉ lệ phần trăm năng lượng bỏ ra thực sự sinh ích.\n\n**Ví dụ đời sống:** Hệ thống phanh ABS giúp xe không bị trượt khi phanh gấp và dây an toàn giữ người theo quán tính đều dựa trên các định luật cơ học.",
   "coreFormulas": [
     {
       "label": "Công cơ học & Công suất",

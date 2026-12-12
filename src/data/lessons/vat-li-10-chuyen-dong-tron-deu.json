@@ -12,7 +12,7 @@
     "Lực hướng tâm",
     "Vệ tinh"
   ],
-  "essence3Min": "Khi buộc viên tẩy vào dây rồi quay đều thành vòng tròn, độ lớn tốc độ không đổi nhưng vật vẫn có gia tốc bởi hướng của vectơ vận tốc tiếp tuyến luôn bị bẻ cong liên tục. Để bẻ cong quỹ đạo thẳng tự nhiên (do quán tính) thành đường tròn, phải có một hợp lực kéo liên tục vào tâm — chính là **lực hướng tâm**.\n\nNếu dây đột ngột đứt, mất lực hướng tâm, vật sẽ lao thẳng theo phương tiếp tuyến chứ không bay thẳng từ tâm ra ngoài. Lực hướng tâm không phải lực mới riêng biệt, mà là vai trò do lực ma sát nghỉ (ô tô vào cua), lực hấp dẫn (vệ tinh quay quanh Trái Đất), hay hợp lực trọng lực – phản lực (qua cầu vồng) đảm nhận.",
+  "essence3Min": "Khi buộc viên tẩy vào dây rồi quay đều thành vòng tròn, độ lớn tốc độ không đổi nhưng vật vẫn có gia tốc bởi hướng của vectơ vận tốc tiếp tuyến luôn bị bẻ cong liên tục. Để bẻ cong quỹ đạo thẳng tự nhiên (do quán tính) thành đường tròn, phải có một hợp lực kéo liên tục vào tâm — chính là **lực hướng tâm**.\n\nNếu dây đột ngột đứt, mất lực hướng tâm, vật sẽ lao thẳng theo phương tiếp tuyến chứ không bay thẳng từ tâm ra ngoài. Lực hướng tâm không phải lực mới riêng biệt, mà là vai trò do lực ma sát nghỉ (ô tô vào cua), lực hấp dẫn (vệ tinh quay quanh Trái Đất), hay hợp lực trọng lực – phản lực (qua cầu vồng) đảm nhận.\n\n**Ví dụ đời sống:** Hệ thống phanh ABS giúp xe không bị trượt khi phanh gấp và dây an toàn giữ người theo quán tính đều dựa trên các định luật cơ học.",
   "coreFormulas": [
     {
       "label": "Tốc độ góc, Chu kì, Tần số & Tốc độ dài",

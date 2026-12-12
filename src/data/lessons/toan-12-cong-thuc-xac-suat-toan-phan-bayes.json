@@ -14,7 +14,7 @@
     "HSA",
     "TSA"
   ],
-  "essence3Min": "Một nhà máy có 2 dây chuyền sản xuất khẩu trang, thỉnh thoảng bạn nhặt được một chiếc bị lỗi từ kho chung. Làm sao tính được tỉ lệ lỗi chung của cả nhà máy, và khi đã cầm chiếc khẩu trang lỗi trên tay, khả năng nó đến từ dây chuyền I là bao nhiêu?\n\nHai câu hỏi đó chính là ứng dụng của **Công thức Xác suất toàn phần** và **Công thức Bayes**:\n- **Xác suất toàn phần**: Cộng dồn mọi nhánh trên **sơ đồ hình cây** dẫn tới cùng một kết quả $B$ (ví dụ sản phẩm lỗi đến từ dây chuyền I cộng với sản phẩm lỗi đến từ dây chuyền II).\n- **Công thức Bayes**: Là phép **\"lần ngược từ kết quả tìm nguyên nhân\"**. Khi đã thấy kết quả $B$ xảy ra, muốn biết khả năng do nguyên nhân $A$ gây ra, ta lấy nhánh đi từ $A$ đến $B$ chia cho tổng mọi nhánh dẫn đến $B$ — giúp giải thích cả **nghịch lý xét nghiệm y khoa** mà trực giác thông thường rất dễ đoán sai.",
+  "essence3Min": "Một nhà máy có 2 dây chuyền sản xuất khẩu trang, thỉnh thoảng bạn nhặt được một chiếc bị lỗi từ kho chung. Làm sao tính được tỉ lệ lỗi chung của cả nhà máy, và khi đã cầm chiếc khẩu trang lỗi trên tay, khả năng nó đến từ dây chuyền I là bao nhiêu?\n\nHai câu hỏi đó chính là ứng dụng của **Công thức Xác suất toàn phần** và **Công thức Bayes**:\n- **Xác suất toàn phần**: Cộng dồn mọi nhánh trên **sơ đồ hình cây** dẫn tới cùng một kết quả $B$ (ví dụ sản phẩm lỗi đến từ dây chuyền I cộng với sản phẩm lỗi đến từ dây chuyền II).\n- **Công thức Bayes**: Là phép **\"lần ngược từ kết quả tìm nguyên nhân\"**. Khi đã thấy kết quả $B$ xảy ra, muốn biết khả năng do nguyên nhân $A$ gây ra, ta lấy nhánh đi từ $A$ đến $B$ chia cho tổng mọi nhánh dẫn đến $B$ — giúp giải thích cả **nghịch lý xét nghiệm y khoa** mà trực giác thông thường rất dễ đoán sai.\n\n**Ví dụ đời sống:** Dự báo thời tiết báo 70% có mưa hay tính tỉ lệ dương tính thật khi xét nghiệm y khoa đều dùng trực tiếp xác suất có điều kiện và thống kê.",
   "coreFormulas": [
     {
       "label": "Công thức Xác suất toàn phần",
@@ -34,17 +34,17 @@
     {
       "label": "Phân dạng & Ví dụ mẫu — Dạng 1: Xác suất toàn phần qua sơ đồ hình cây",
       "latex": "P(B) = \\sum_{i=1}^{n} P(A_i)\\cdot P(B|A_i)",
-      "note": "**Phương pháp 3 bước:**\n- **Bước 1:** Xác định hệ biến cố đầy đủ $(A_1, A_2, \\dots, A_n)$ phân hoạch không gian mẫu và biến cố mục tiêu $B$.\n- **Bước 2:** Vẽ sơ đồ hình cây 2 tầng, điền $P(A_i)$ lên nhánh tầng 1 và $P(B|A_i)$ lên nhánh tầng 2.\n- **Bước 3:** Nhân xác suất dọc theo từng nhánh dẫn tới $B$ rồi cộng tất cả lại.\n\n**Ví dụ mẫu:** Một kho hàng nhập sản phẩm từ 2 xưởng: Xưởng I chiếm $70\\%$ (tỉ lệ lỗi $2\\%$), Xưởng II chiếm $30\\%$ (tỉ lệ lỗi $5\\%$). Tính xác suất chọn ngẫu nhiên 1 sản phẩm bị lỗi.\n\n**Lời giải chi tiết:** Gọi $A_1, A_2$ là biến cố sản phẩm từ Xưởng I, II; $B$ là biến cố sản phẩm bị lỗi. Ta có $P(A_1) = 0{,}7; P(A_2) = 0{,}3; P(B|A_1) = 0{,}02; P(B|A_2) = 0{,}05$. Áp dụng công thức xác suất toàn phần: $P(B) = 0{,}7\\cdot 0{,}02 + 0{,}3\\cdot 0{,}05 = 0{,}014 + 0{,}015 = 0{,}029$ ($2{,}9\\%$)."
+      "note": "**Phương pháp 3 bước:**\n- **Bước 1:** Xác định hệ biến cố đầy đủ $(A_1, A_2, \\dots, A_n)$ phân hoạch không gian mẫu và biến cố mục tiêu $B$.\n- **Bước 2:** Vẽ sơ đồ hình cây 2 tầng, điền $P(A_i)$ lên nhánh tầng 1 và $P(B|A_i)$ lên nhánh tầng 2.\n- **Bước 3:** Nhân xác suất dọc theo từng nhánh dẫn tới $B$ rồi cộng tất cả lại."
     },
     {
       "label": "Phân dạng & Ví dụ mẫu — Dạng 2: Công thức Bayes (lần ngược nguyên nhân & chuyển bi)",
       "latex": "P(A_k|B) = \\frac{P(A_k)P(B|A_k)}{\\sum_{i=1}^{n} P(A_i)P(B|A_i)}",
-      "note": "**Phương pháp 3 bước:**\n- **Bước 1:** Tính xác suất toàn phần $P(B)$ ở mẫu số bằng cách cộng tất cả các nhánh dẫn đến $B$.\n- **Bước 2:** Xác định nhánh cụ thể ứng với nguyên nhân $A_k$ dẫn đến $B$, tính tử số $P(A_k \\cap B) = P(A_k)P(B|A_k)$.\n- **Bước 3:** Chia tử số cho mẫu số $P(B)$ và rút gọn phân số (hoặc làm tròn theo yêu cầu).\n\n**Ví dụ mẫu:** Hộp I có $3$ bi đỏ, $2$ bi xanh; Hộp II có $4$ bi đỏ, $4$ bi xanh. Lấy ngẫu nhiên $1$ bi từ Hộp I bỏ sang Hộp II, sau đó lấy ngẫu nhiên $1$ bi từ Hộp II thì được bi đỏ. Tính xác suất viên bi chuyển từ Hộp I sang là bi đỏ.\n\n**Lời giải chi tiết:** Gọi $A$ là biến cố chuyển được bi đỏ ($P(A) = \\frac{3}{5}$, $P(\\overline{A}) = \\frac{2}{5}$), $B$ là biến cố lấy được bi đỏ ở Hộp II. Khi $A$ xảy ra, Hộp II có $5$ đỏ, $4$ xanh nên $P(B|A) = \\frac{5}{9}$; khi $\\overline{A}$ xảy ra, Hộp II có $4$ đỏ, $5$ xanh nên $P(B|\\overline{A}) = \\frac{4}{9}$. Ta có $P(B) = \\frac{3}{5}\\cdot\\frac{5}{9} + \\frac{2}{5}\\cdot\\frac{4}{9} = \\frac{23}{45}$. Theo Bayes: $P(A|B) = \\frac{15/45}{23/45} = \\frac{15}{23}$."
+      "note": "**Phương pháp 3 bước:**\n- **Bước 1:** Tính xác suất toàn phần $P(B)$ ở mẫu số bằng cách cộng tất cả các nhánh dẫn đến $B$.\n- **Bước 2:** Xác định nhánh cụ thể ứng với nguyên nhân $A_k$ dẫn đến $B$, tính tử số $P(A_k \\cap B) = P(A_k)P(B|A_k)$.\n- **Bước 3:** Chia tử số cho mẫu số $P(B)$ và rút gọn phân số (hoặc làm tròn theo yêu cầu)."
     },
     {
       "label": "Phân dạng & Ví dụ mẫu — Dạng 3: Nghịch lý xét nghiệm y khoa & biến cố hợp",
       "latex": "P(\\text{Bệnh}|\\text{Dương}) = \\frac{P(\\text{Bệnh})\\cdot\\text{Độ nhạy}}{P(\\text{Bệnh})\\cdot\\text{Độ nhạy} + P(\\text{Không bệnh})\\cdot\\text{Dương giả}}",
-      "note": "**Phương pháp 3 bước:**\n- **Bước 1:** Chuẩn hóa ký hiệu: $A$ (mắc bệnh), $B$ (dương tính). Gán đúng $P(B|A)$ = độ nhạy, $P(B|\\overline{A})$ = tỉ lệ dương tính giả.\n- **Bước 2:** Tính xác suất toàn phần $P(B)$ (hoặc $P(B\\cup C) = P(B) + P(\\overline{B})P(C|\\overline{B})$ với bài 3 biến cố).\n- **Bước 3:** Áp dụng công thức Bayes để tính $P(A|B)$ và kiểm tra tính hợp lý (nếu tỉ lệ bệnh hiếm, $P(A|B)$ thường nhỏ hơn trực giác).\n\n**Ví dụ mẫu:** Tỉ lệ mắc bệnh là $1\\%$. Test có độ nhạy $90\\%$ và dương tính giả $5\\%$. Tính xác suất người có kết quả dương tính thực sự mắc bệnh.\n\n**Lời giải chi tiết:** $P(B) = 0{,}01\\cdot 0{,}9 + 0{,}99\\cdot 0{,}05 = 0{,}009 + 0{,}0495 = 0{,}0585$. Suy ra $P(A|B) = \\frac{0{,}009}{0{,}0585} = \\frac{2}{13} \\approx 15{,}38\\%$."
+      "note": "**Phương pháp 3 bước:**\n- **Bước 1:** Chuẩn hóa ký hiệu: $A$ (mắc bệnh), $B$ (dương tính). Gán đúng $P(B|A)$ = độ nhạy, $P(B|\\overline{A})$ = tỉ lệ dương tính giả.\n- **Bước 2:** Tính xác suất toàn phần $P(B)$ (hoặc $P(B\\cup C) = P(B) + P(\\overline{B})P(C|\\overline{B})$ với bài 3 biến cố).\n- **Bước 3:** Áp dụng công thức Bayes để tính $P(A|B)$ và kiểm tra tính hợp lý (nếu tỉ lệ bệnh hiếm, $P(A|B)$ thường nhỏ hơn trực giác)."
     }
   ],
   "hsaStream": {
@@ -194,6 +194,7 @@
   ],
   "visualModelIds": [
     "math-stats-bayes",
-    "math-graph-explorer"
+    "math-graph-explorer",
+    "math-monte-carlo-lab"
   ]
 }

@@ -13,7 +13,7 @@
     "Giao thoa",
     "Sóng dừng"
   ],
-  "essence3Min": "Hãy hình dung **\"làn sóng người\"** trên khán đài sân vận động: mỗi khán giả chỉ đứng lên rồi ngồi xuống tại chỗ chứ không chạy đi đâu, nhưng cả ngọn sóng vẫn lan truyền quanh sân. Sóng cơ hoạt động hệt như vậy: các phần tử vật chất chỉ dao động tại chỗ, còn thứ lan đi là trạng thái dao động và năng lượng.\n\n- **Sóng ngang vs Sóng dọc:** Phần tử dao động vuông góc phương truyền (mặt nước, dây đàn) là sóng ngang; nén – giãn dọc theo phương truyền (sóng âm trong không khí) là sóng dọc.\n- **Giao thoa & Sóng dừng:** Khi hai nguồn kết hợp gặp nhau, điểm cùng pha tăng cường nhau tạo **cực đại**, điểm ngược pha triệt tiêu tạo **cực tiểu**. Trên dây đàn hồi, sóng tới và sóng phản xạ giao thoa tạo ra các **bụng sóng** rung cực đại xen kẽ các **nút sóng** đứng yên.",
+  "essence3Min": "Hãy hình dung **\"làn sóng người\"** trên khán đài sân vận động: mỗi khán giả chỉ đứng lên rồi ngồi xuống tại chỗ chứ không chạy đi đâu, nhưng cả ngọn sóng vẫn lan truyền quanh sân. Sóng cơ hoạt động hệt như vậy: các phần tử vật chất chỉ dao động tại chỗ, còn thứ lan đi là trạng thái dao động và năng lượng.\n\n- **Sóng ngang vs Sóng dọc:** Phần tử dao động vuông góc phương truyền (mặt nước, dây đàn) là sóng ngang; nén – giãn dọc theo phương truyền (sóng âm trong không khí) là sóng dọc.\n- **Giao thoa & Sóng dừng:** Khi hai nguồn kết hợp gặp nhau, điểm cùng pha tăng cường nhau tạo **cực đại**, điểm ngược pha triệt tiêu tạo **cực tiểu**. Trên dây đàn hồi, sóng tới và sóng phản xạ giao thoa tạo ra các **bụng sóng** rung cực đại xen kẽ các **nút sóng** đứng yên.\n\n**Ví dụ đời sống:** Tai nghe chống ồn phát sóng ngược pha để triệt tiêu tiếng ồn, còn váng dầu loang 7 sắc trên mặt đường là giao thoa ánh sáng.",
   "coreFormulas": [
     {
       "label": "Bước sóng & Cường độ sóng",
@@ -117,6 +117,7 @@
   ],
   "visualModelIds": [
     "phys-wave-lab",
-    "phys12-modern-lab"
+    "phys12-modern-lab",
+    "physics-optics-wave-lab"
   ]
 }

@@ -12,7 +12,7 @@
     "Áp suất chất lỏng",
     "Pascal"
   ],
-  "essence3Min": "Kéo nhẹ sợi dây chun rồi thả tay, dây lập tức thu về kích thước ban đầu — đó là **biến dạng đàn hồi**. Trong giới hạn đàn hồi, lò xo tuân theo quy luật tuyến tính đơn giản: kéo dãn gấp đôi thì lực đàn hồi chống lại tăng gấp đôi (Định luật Hooke).\n\nVới chất lỏng đứng yên, càng lặn sâu ta càng thấy áp lực ép vào màng nhĩ mạnh hơn theo mọi hướng, vì toàn bộ cột nước phía trên cùng áp suất khí quyển trên mặt thoáng đang đè xuống. Nhờ chất lỏng hầu như không nén được, mọi độ tăng áp suất tại một điểm trong bình kín sẽ truyền nguyên vẹn đến mọi điểm khác (**Nguyên lí Pascal** — cơ sở của phanh và kích thủy lực).",
+  "essence3Min": "Kéo nhẹ sợi dây chun rồi thả tay, dây lập tức thu về kích thước ban đầu — đó là **biến dạng đàn hồi**. Trong giới hạn đàn hồi, lò xo tuân theo quy luật tuyến tính đơn giản: kéo dãn gấp đôi thì lực đàn hồi chống lại tăng gấp đôi (Định luật Hooke).\n\nVới chất lỏng đứng yên, càng lặn sâu ta càng thấy áp lực ép vào màng nhĩ mạnh hơn theo mọi hướng, vì toàn bộ cột nước phía trên cùng áp suất khí quyển trên mặt thoáng đang đè xuống. Nhờ chất lỏng hầu như không nén được, mọi độ tăng áp suất tại một điểm trong bình kín sẽ truyền nguyên vẹn đến mọi điểm khác (**Nguyên lí Pascal** — cơ sở của phanh và kích thủy lực).\n\n**Ví dụ đời sống:** Nồi áp suất hầm xương nhanh nhừ nhờ tăng áp suất làm nước sôi ở nhiệt độ cao hơn 100°C; lốp xe đạp để ngoài nắng dễ căng nổ do khí nóng lên.",
   "coreFormulas": [
     {
       "label": "Định luật Hooke & Khối lượng riêng",

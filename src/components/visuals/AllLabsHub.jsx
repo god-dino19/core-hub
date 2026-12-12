@@ -9,6 +9,8 @@ import {
   Landmark,
   LineChart,
   Sparkles,
+  Dices,
+  Zap,
 } from 'lucide-react';
 import MathGraphExplorer from '../../features/workshop/MathGraphExplorer';
 import Math3dGeometry from '../../features/workshop/Math3dGeometry';
@@ -18,6 +20,11 @@ import TsaBioExperimentLab from './TsaBioExperimentLab';
 import LiteratureOutlineLab from './LiteratureOutlineLab';
 import HistoryMindmapLab from './HistoryMindmapLab';
 import GeographyAtlasLab from './GeographyAtlasLab';
+import MathMonteCarloLab from './MathMonteCarloLab';
+import PhysicsOpticsWaveLab from './PhysicsOpticsWaveLab';
+import ChemIsomerIupacLab from './ChemIsomerIupacLab';
+import ExamBlitz60sLab from './ExamBlitz60sLab';
+import LabGuideBanner from './LabGuideBanner';
 
 const PRO_LABS = [
   {
@@ -100,6 +107,46 @@ const PRO_LABS = [
     Icon: Globe2,
     component: GeographyAtlasLab,
   },
+  {
+    id: 'math-monte-carlo-lab',
+    subject: 'Toán Xác suất',
+    badge: 'Monte Carlo',
+    title: 'Phòng Lab Xác Suất Thực Nghiệm & P(A|B)',
+    desc: 'Tung đồng xu/xúc xắc 1.000 lần kiểm chứng luật số lớn và kéo thanh trượt tính xác suất có điều kiện.',
+    accent: 'violet',
+    Icon: Dices,
+    component: MathMonteCarloLab,
+  },
+  {
+    id: 'physics-optics-wave-lab',
+    subject: 'Vật lí Quang học',
+    badge: 'Khe Young 380–760nm',
+    title: 'Phòng Lab Giao Thoa Ánh Sáng Khe Young',
+    desc: 'Kéo bước sóng λ đổi màu quang phổ thật, chỉnh khoảng cách 2 khe a và màn D để đo khoảng vân i.',
+    accent: 'cyan',
+    Icon: Sparkles,
+    component: PhysicsOpticsWaveLab,
+  },
+  {
+    id: 'chem-isomer-iupac-lab',
+    subject: 'Hóa Hữu cơ',
+    badge: 'IUPAC & Cis–Trans',
+    title: 'Phòng Lab Đồng Phân & Danh Pháp IUPAC',
+    desc: 'Chọn cấu trúc hữu cơ để gọi tên thay thế IUPAC chuẩn và kiểm tra điều kiện đồng phân hình học.',
+    accent: 'emerald',
+    Icon: FlaskConical,
+    component: ChemIsomerIupacLab,
+  },
+  {
+    id: 'exam-blitz-60s-lab',
+    subject: 'Tổng hợp HSA/TSA',
+    badge: 'Arena 60s',
+    title: 'Đấu Trường Phản Xạ Bẫy 60s (HSA + TSA)',
+    desc: 'Bấm giờ 60 giây rèn phản xạ né các bẫy kinh điển ở Toán, Lý, Hóa, Văn, Địa.',
+    accent: 'rose',
+    Icon: Zap,
+    component: ExamBlitz60sLab,
+  },
 ];
 
 export default function AllLabsHub() {
@@ -122,7 +169,7 @@ export default function AllLabsHub() {
       <div className="bento-card p-6 border-l-4 border-l-cyan-400 flex flex-col md:flex-row md:items-center justify-between gap-4">
         <div className="space-y-1.5">
           <div className="inline-flex items-center gap-1.5 text-xs font-mono font-bold uppercase tracking-wider text-cyan-400">
-            <Sparkles className="w-4 h-4" /> Trung tâm Phòng Lab Học Tập • 8 Bộ Lab Pro
+            <Sparkles className="w-4 h-4" /> Trung tâm Phòng Lab Học Tập • 12 Bộ Lab Pro
           </div>
           <h1 className="text-2xl font-extrabold tracking-tight text-slate-900 dark:text-white">
             Phòng Lab Tương Tác Toàn Diện (Toán – Lý – Hóa – Sinh – Văn – Sử – Địa)
@@ -178,6 +225,7 @@ export default function AllLabsHub() {
             </h2>
           </div>
         </div>
+        <LabGuideBanner labId={activeLab.id} />
         <ActiveComp />
       </div>
     </div>

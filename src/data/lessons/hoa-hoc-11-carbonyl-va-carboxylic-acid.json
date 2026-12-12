@@ -16,7 +16,7 @@
     "TSA",
     "IUPAC"
   ],
-  "essence3Min": "Cả aldehyde ($\\text{R}-\\text{CH}=\\text{O}$), ketone ($\\text{R}-\\text{CO}-\\text{R}'$) và carboxylic acid ($\\text{R}-\\text{COOH}$) đều sở hữu nhóm carbonyl ($>\\text{C}^{\\delta+}=\\text{O}^{\\delta-}$) nên dễ tham gia phản ứng cộng tác nhân giàu electron ($\\text{NaBH}_4/\\text{LiAlH}_4$, $\\text{HCN}$).\n\nKhác biệt mấu chốt: **aldehyde** có nguyên tử $\\text{H}$ gắn trực tiếp vào carbon carbonyl nên dễ bị oxi hóa bởi nước $\\text{Br}_2$, thuốc thử Tollens (**tạo lớp bạc sáng bóng**) và $\\text{Cu(OH)}_2/\\text{OH}^-$ đun nóng (**tạo kết tủa đỏ gạch $\\text{Cu}_2\\text{O}$**), trong khi **ketone không phản ứng** với cả ba thuốc thử này. Tuy nhiên, mọi aldehyde hay ketone có nhóm $\\text{CH}_3-\\text{CO}-$ đều tạo **kết tủa vàng iodoform ($\\text{CHI}_3$)** với $\\text{I}_2/\\text{NaOH}$.\n\nVới **carboxylic acid ($\\text{R}-\\text{COOH}$)**: tính acid mạnh hơn $\\text{H}_2\\text{CO}_3$ (**sủi bọt khí $\\text{CO}_2$ với $\\text{NaHCO}_3, \\text{CaCO}_3$**) và liên kết hydrogen dạng vòng dimer khiến nhiệt độ sôi của nó cao nhất trong các hợp chất hữu cơ cùng phân tử khối.",
+  "essence3Min": "Cả aldehyde ($\\text{R}-\\text{CH}=\\text{O}$), ketone ($\\text{R}-\\text{CO}-\\text{R}'$) và carboxylic acid ($\\text{R}-\\text{COOH}$) đều sở hữu nhóm carbonyl ($>\\text{C}^{\\delta+}=\\text{O}^{\\delta-}$) nên dễ tham gia phản ứng cộng tác nhân giàu electron ($\\text{NaBH}_4/\\text{LiAlH}_4$, $\\text{HCN}$).\n\nKhác biệt mấu chốt: **aldehyde** có nguyên tử $\\text{H}$ gắn trực tiếp vào carbon carbonyl nên dễ bị oxi hóa bởi nước $\\text{Br}_2$, thuốc thử Tollens (**tạo lớp bạc sáng bóng**) và $\\text{Cu(OH)}_2/\\text{OH}^-$ đun nóng (**tạo kết tủa đỏ gạch $\\text{Cu}_2\\text{O}$**), trong khi **ketone không phản ứng** với cả ba thuốc thử này. Tuy nhiên, mọi aldehyde hay ketone có nhóm $\\text{CH}_3-\\text{CO}-$ đều tạo **kết tủa vàng iodoform ($\\text{CHI}_3$)** với $\\text{I}_2/\\text{NaOH}$.\n\nVới **carboxylic acid ($\\text{R}-\\text{COOH}$)**: tính acid mạnh hơn $\\text{H}_2\\text{CO}_3$ (**sủi bọt khí $\\text{CO}_2$ với $\\text{NaHCO}_3, \\text{CaCO}_3$**) và liên kết hydrogen dạng vòng dimer khiến nhiệt độ sôi của nó cao nhất trong các hợp chất hữu cơ cùng phân tử khối.\n\n**Ví dụ đời sống:** Vắt chanh vào nước trà hoa đậu biếc làm nước đổi từ xanh sang tím hồng vì acid citric làm giảm pH giống chất chỉ thị.",
   "coreFormulas": [
     {
       "label": "Phản ứng khử hợp chất carbonyl (NaBH4 / LiAlH4)",
@@ -125,6 +125,7 @@
   ],
   "visualModelIds": [
     "chem-molecule-3d",
-    "chem-lab-simulator"
+    "chem-lab-simulator",
+    "chem-isomer-iupac-lab"
   ]
 }

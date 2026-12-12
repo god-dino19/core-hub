@@ -15,7 +15,7 @@
     "HSA",
     "TSA"
   ],
-  "essence3Min": "Lên lớp 11, thay vì đếm trực tiếp không gian mẫu khổng lồ như lớp 10, bạn học cách ghép xác suất từ các biến cố đơn giản dựa trên hai khái niệm cốt lõi rất dễ nhầm nhau: **Xung khắc** ($A \\cap B = \\emptyset$) nghĩa là hai sự kiện không thể xảy ra cùng lúc (như tung $1$ đồng xu không thể vừa Sấp vừa Ngửa), khi đó xác suất *\"A hoặc B\"* bằng tổng $P(A) + P(B)$; nếu chúng có thể xảy ra đồng thời thì phải trừ đi phần giao $P(AB)$ bị cộng đúp.\n\nCòn **Độc lập** nghĩa là việc $A$ xảy ra hay không không làm thay đổi xác suất xảy ra của $B$ (như hai xạ thủ bắn riêng biệt); khi $A, B$ độc lập, xác suất *\"cả A và B cùng xảy ra\"* tính thẳng bằng phép nhân $P(AB) = P(A) \\cdot P(B)$.",
+  "essence3Min": "Lên lớp 11, thay vì đếm trực tiếp không gian mẫu khổng lồ như lớp 10, bạn học cách ghép xác suất từ các biến cố đơn giản dựa trên hai khái niệm cốt lõi rất dễ nhầm nhau: **Xung khắc** ($A \\cap B = \\emptyset$) nghĩa là hai sự kiện không thể xảy ra cùng lúc (như tung $1$ đồng xu không thể vừa Sấp vừa Ngửa), khi đó xác suất *\"A hoặc B\"* bằng tổng $P(A) + P(B)$; nếu chúng có thể xảy ra đồng thời thì phải trừ đi phần giao $P(AB)$ bị cộng đúp.\n\nCòn **Độc lập** nghĩa là việc $A$ xảy ra hay không không làm thay đổi xác suất xảy ra của $B$ (như hai xạ thủ bắn riêng biệt); khi $A, B$ độc lập, xác suất *\"cả A và B cùng xảy ra\"* tính thẳng bằng phép nhân $P(AB) = P(A) \\cdot P(B)$.\n\n**Ví dụ đời sống:** Dự báo thời tiết báo 70% có mưa hay tính tỉ lệ dương tính thật khi xét nghiệm y khoa đều dùng trực tiếp xác suất có điều kiện và thống kê.",
   "coreFormulas": [
     {
       "label": "Quy tắc cộng tổng quát",
@@ -125,6 +125,7 @@
   ],
   "visualModelIds": [
     "math-stats-bayes",
-    "math-graph-explorer"
+    "math-graph-explorer",
+    "math-monte-carlo-lab"
   ]
 }

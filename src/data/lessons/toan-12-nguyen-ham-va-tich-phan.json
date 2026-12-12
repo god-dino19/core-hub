@@ -15,7 +15,7 @@
     "HSA",
     "TSA"
   ],
-  "essence3Min": "Nếu đạo hàm giống như đọc đồng hồ công-tơ-mét để biết tốc độ biến thiên $f(x)$ từ hàm vị trí $F(x)$, thì **Nguyên hàm** là phép **\"tua ngược\"**: biết tốc độ $f(x)$, tìm lại hàm gốc $F(x)$ sao cho $F'(x) = f(x)$. Vì đạo hàm mọi hằng số $C$ đều bằng $0$ nên họ nguyên hàm luôn có đuôi $+ C$ (ứng với vị trí xuất phát ban đầu có thể khác nhau).\n\nCòn **Tích phân xác định** $\\int_a^b f(x)\\,dx = F(b) - F(a)$ là phép đo **lượng thay đổi ròng** khi cộng dồn vô hạn các lát cắt siêu mỏng từ mốc $a$ đến mốc $b$.",
+  "essence3Min": "Nếu đạo hàm giống như đọc đồng hồ công-tơ-mét để biết tốc độ biến thiên $f(x)$ từ hàm vị trí $F(x)$, thì **Nguyên hàm** là phép **\"tua ngược\"**: biết tốc độ $f(x)$, tìm lại hàm gốc $F(x)$ sao cho $F'(x) = f(x)$. Vì đạo hàm mọi hằng số $C$ đều bằng $0$ nên họ nguyên hàm luôn có đuôi $+ C$ (ứng với vị trí xuất phát ban đầu có thể khác nhau).\n\nCòn **Tích phân xác định** $\\int_a^b f(x)\\,dx = F(b) - F(a)$ là phép đo **lượng thay đổi ròng** khi cộng dồn vô hạn các lát cắt siêu mỏng từ mốc $a$ đến mốc $b$.\n\n**Ví dụ đời sống:** Đo quãng đường xe đi được khi vận tốc thay đổi liên tục trên đồng hồ tốc độ chính là tính tích phân diện tích dưới đồ thị vận tốc.",
   "coreFormulas": [
     {
       "label": "Nguyên hàm hàm lũy thừa và phân thức cơ bản",
@@ -35,17 +35,17 @@
     {
       "label": "Phân dạng & Ví dụ mẫu — Dạng 1: Nguyên hàm cơ bản & điều kiện đầu F(x_0) = y_0",
       "latex": "F(x) = \\int f(x)\\,dx + C; \\qquad F(x_0) = y_0 \\Rightarrow C",
-      "note": "**Phương pháp 3 bước:**\n- **Bước 1:** Biến đổi $f(x)$ về tổng/hiệu các hàm sơ cấp cơ bản hoặc dạng hàm hợp bậc nhất $(ax+b)$.\n- **Bước 2:** Lấy nguyên hàm từng số hạng (nhớ hệ số $\\frac{1}{a}$ và dấu giá trị tuyệt đối $\\ln|x|$ nếu chưa biết dấu) rồi cộng $+C$.\n- **Bước 3:** Thay điều kiện đầu $F(x_0) = y_0$ để tìm hằng số $C$ duy nhất, rồi tính giá trị $F(x_1)$ theo yêu cầu.\n\n**Ví dụ mẫu:** Biết $F(x)$ là một nguyên hàm của $f(x) = 3x^2 - \\frac{2}{x}$ trên $(0; +\\infty)$ và $F(1) = 4$. Tính $F(e)$.\n\n**Lời giải chi tiết:** $F(x) = x^3 - 2\\ln x + C$ (do $x > 0$). Từ $F(1) = 1 - 0 + C = 4 \\Rightarrow C = 3$. Vậy $F(e) = e^3 - 2\\ln e + 3 = e^3 + 1$."
+      "note": "**Phương pháp 3 bước:**\n- **Bước 1:** Biến đổi $f(x)$ về tổng/hiệu các hàm sơ cấp cơ bản hoặc dạng hàm hợp bậc nhất $(ax+b)$.\n- **Bước 2:** Lấy nguyên hàm từng số hạng (nhớ hệ số $\\frac{1}{a}$ và dấu giá trị tuyệt đối $\\ln|x|$ nếu chưa biết dấu) rồi cộng $+C$.\n- **Bước 3:** Thay điều kiện đầu $F(x_0) = y_0$ để tìm hằng số $C$ duy nhất, rồi tính giá trị $F(x_1)$ theo yêu cầu."
     },
     {
       "label": "Phân dạng & Ví dụ mẫu — Dạng 2: Tích phân đổi biến số",
       "latex": "\\int_a^b f(u(x))\\,u'(x)\\,dx = \\int_{u(a)}^{u(b)} f(u)\\,du",
-      "note": "**Phương pháp 3 bước:**\n- **Bước 1:** Chọn ẩn phụ $u = u(x)$ (thường là biểu thức dưới căn, trong ngoặc lũy thừa cao, hoặc số mũ của $e$) và tính vi phân $du = u'(x)\\,dx$.\n- **Bước 2:** Đổi cận tương ứng: $x = a \\Rightarrow u = u(a)$ và $x = b \\Rightarrow u = u(b)$ (hoặc giữ cận $x$ nếu đổi ngược lại).\n- **Bước 3:** Thay toàn bộ theo biến $u$, tính nguyên hàm và thế cận $u$ mới để ra kết quả.\n\n**Ví dụ mẫu:** Tính $I = \\int_0^1 x(x^2 + 1)^3\\,dx$.\n\n**Lời giải chi tiết:** Đặt $u = x^2 + 1 \\Rightarrow du = 2x\\,dx \\Rightarrow x\\,dx = \\frac{1}{2}du$. Đổi cận: $x = 0 \\Rightarrow u = 1$; $x = 1 \\Rightarrow u = 2$. Khi đó $I = \\frac{1}{2}\\int_1^2 u^3\\,du = \\frac{1}{2}\\left.\\frac{u^4}{4}\\right|_1^2 = \\frac{1}{8}(16 - 1) = \\frac{15}{8}$."
+      "note": "**Phương pháp 3 bước:**\n- **Bước 1:** Chọn ẩn phụ $u = u(x)$ (thường là biểu thức dưới căn, trong ngoặc lũy thừa cao, hoặc số mũ của $e$) và tính vi phân $du = u'(x)\\,dx$.\n- **Bước 2:** Đổi cận tương ứng: $x = a \\Rightarrow u = u(a)$ và $x = b \\Rightarrow u = u(b)$ (hoặc giữ cận $x$ nếu đổi ngược lại).\n- **Bước 3:** Thay toàn bộ theo biến $u$, tính nguyên hàm và thế cận $u$ mới để ra kết quả."
     },
     {
       "label": "Phân dạng & Ví dụ mẫu — Dạng 3: Tích phân từng phần & tích phân hàm ẩn",
       "latex": "\\int_a^b u\\,dv = \\left.uv\\right|_a^b - \\int_a^b v\\,du",
-      "note": "**Phương pháp 3 bước:**\n- **Bước 1:** Đặt $u$ và $dv$ theo thứ tự ưu tiên **Nhất log – Nhì đa – Tam lượng – Tứ mũ** (với hàm ẩn $x f'(x)$, luôn đặt $u = x, dv = f'(x)\\,dx$).\n- **Bước 2:** Tính $du$ (lấy đạo hàm $u$) và $v$ (lấy nguyên hàm $dv$).\n- **Bước 3:** Ráp vào công thức từng phần $\\left.uv\\right|_a^b - \\int_a^b v\\,du$ và thay các giả thiết tích phân đề bài cho.\n\n**Ví dụ mẫu:** Tính $I = \\int_1^e x\\ln x\\,dx$.\n\n**Lời giải chi tiết:** Đặt $u = \\ln x \\Rightarrow du = \\frac{1}{x}dx$; $dv = x\\,dx \\Rightarrow v = \\frac{x^2}{2}$. Khi đó $I = \\left.\\frac{x^2}{2}\\ln x\\right|_1^e - \\int_1^e \\frac{x}{2}\\,dx = \\frac{e^2}{2} - \\left.\\frac{x^2}{4}\\right|_1^e = \\frac{e^2}{2} - \\frac{e^2 - 1}{4} = \\frac{e^2 + 1}{4}$."
+      "note": "**Phương pháp 3 bước:**\n- **Bước 1:** Đặt $u$ và $dv$ theo thứ tự ưu tiên **Nhất log – Nhì đa – Tam lượng – Tứ mũ** (với hàm ẩn $x f'(x)$, luôn đặt $u = x, dv = f'(x)\\,dx$).\n- **Bước 2:** Tính $du$ (lấy đạo hàm $u$) và $v$ (lấy nguyên hàm $dv$).\n- **Bước 3:** Ráp vào công thức từng phần $\\left.uv\\right|_a^b - \\int_a^b v\\,du$ và thay các giả thiết tích phân đề bài cho."
     }
   ],
   "hsaStream": {

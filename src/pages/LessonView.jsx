@@ -16,6 +16,7 @@ import MathMarkdown from '../components/MathMarkdown';
 import { LESSONS, LESSON_MAP, LESSON_ORDER_MAP } from '../data/lessons';
 import { SUBJECT_MAP } from '../data/subjects';
 import { WORKSHOP_PLUGIN_MAP } from '../features/workshop/registry';
+import LabGuideBanner from '../components/visuals/LabGuideBanner';
 
 const STATUS_OPTIONS = [
   { id: 'not_started', label: 'Chưa học', cls: 'bg-slate-500/15 text-slate-500 dark:text-slate-300 border-slate-500/30' },
@@ -251,6 +252,7 @@ export default function LessonView({
               ))}
             </div>
           )}
+          <LabGuideBanner labId={activeVisualPlugin.id} />
           <VisualModelComponent />
         </section>
       )}

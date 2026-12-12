@@ -13,7 +13,7 @@
     "Sóng điện từ",
     "Thang sóng"
   ],
-  "essence3Min": "Khác với sóng cơ cần môi trường vật chất (dây đàn, mặt nước, không khí), **sóng điện từ** là điện từ trường lan truyền được cả trong chân không với tốc độ ánh sáng $c = 3\\cdot 10^8\\text{ m/s}$.\n\nTrong đời sống, ta gặp dải sóng điện từ ở khắp nơi: **sóng vô tuyến** mang tín hiệu Wi-Fi/5G, **vi ba** làm nóng thức ăn trong **lò vi sóng**, **tia hồng ngoại** từ điều khiển TV, **ánh sáng nhìn thấy** giúp ta quan sát, **tia tử ngoại** khử trùng, **tia X** chụp X-quang y tế và **tia gamma** phát ra từ hạt nhân. Khi chiếu ánh sáng qua hai khe hẹp Young, các vạch sáng tối xen kẽ đều đặn trên màn chứng minh ánh sáng mang bản chất sóng.",
+  "essence3Min": "Khác với sóng cơ cần môi trường vật chất (dây đàn, mặt nước, không khí), **sóng điện từ** là điện từ trường lan truyền được cả trong chân không với tốc độ ánh sáng $c = 3\\cdot 10^8\\text{ m/s}$.\n\nTrong đời sống, ta gặp dải sóng điện từ ở khắp nơi: **sóng vô tuyến** mang tín hiệu Wi-Fi/5G, **vi ba** làm nóng thức ăn trong **lò vi sóng**, **tia hồng ngoại** từ điều khiển TV, **ánh sáng nhìn thấy** giúp ta quan sát, **tia tử ngoại** khử trùng, **tia X** chụp X-quang y tế và **tia gamma** phát ra từ hạt nhân. Khi chiếu ánh sáng qua hai khe hẹp Young, các vạch sáng tối xen kẽ đều đặn trên màn chứng minh ánh sáng mang bản chất sóng.\n\n**Ví dụ đời sống:** Tai nghe chống ồn phát sóng ngược pha để triệt tiêu tiếng ồn, còn váng dầu loang 7 sắc trên mặt đường là giao thoa ánh sáng.",
   "coreFormulas": [
     {
       "label": "Giao thoa ánh sáng Young",
@@ -112,6 +112,7 @@
   ],
   "visualModelIds": [
     "phys-wave-lab",
-    "phys12-modern-lab"
+    "phys12-modern-lab",
+    "physics-optics-wave-lab"
   ]
 }

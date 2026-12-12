@@ -15,7 +15,7 @@
     "HSA",
     "TSA"
   ],
-  "essence3Min": "Khi bác sĩ nhìn biểu đồ nhịp tim hay nhà phân tích nhìn biểu đồ chứng khoán, chỉ cần quan sát hướng đi ở nhánh cuối cùng, điểm cắt trục tung và \"tâm xoay\" của đường cong là đã nắm được cấu trúc tổng thể.\n\nVới **3 dạng đồ thị cốt lõi của Toán 12 GDPT 2018** (hàm bậc ba, hàm phân thức $1/1$ và hàm phân thức $2/1$), bạn chỉ cần nắm chắc 3 chìa khóa: **dấu hệ số cao nhất $a$** (quyết định nhánh phải cùng đi lên hay đi xuống), **giao điểm trục $Oy$** (cho ngay hệ số tự do), và **tâm đối xứng $I$** (là điểm uốn của hàm bậc 3, hoặc giao điểm hai đường tiệm cận của hàm phân thức).",
+  "essence3Min": "Khi bác sĩ nhìn biểu đồ nhịp tim hay nhà phân tích nhìn biểu đồ chứng khoán, chỉ cần quan sát hướng đi ở nhánh cuối cùng, điểm cắt trục tung và \"tâm xoay\" của đường cong là đã nắm được cấu trúc tổng thể.\n\nVới **3 dạng đồ thị cốt lõi của Toán 12 GDPT 2018** (hàm bậc ba, hàm phân thức $1/1$ và hàm phân thức $2/1$), bạn chỉ cần nắm chắc 3 chìa khóa: **dấu hệ số cao nhất $a$** (quyết định nhánh phải cùng đi lên hay đi xuống), **giao điểm trục $Oy$** (cho ngay hệ số tự do), và **tâm đối xứng $I$** (là điểm uốn của hàm bậc 3, hoặc giao điểm hai đường tiệm cận của hàm phân thức).\n\n**Ví dụ đời sống:** Chủ cửa hàng điều chỉnh giá bán để doanh thu đạt đỉnh (cực đại) hoặc cắt bìa làm hộp quà đựng nhiều kẹo nhất (tối ưu hóa) chính là ứng dụng khảo sát hàm số.",
   "coreFormulas": [
     {
       "label": "Nhận diện đồ thị hàm bậc ba",
@@ -35,17 +35,17 @@
     {
       "label": "Phân dạng & Ví dụ mẫu — Dạng 1: Nhận diện đồ thị & xác định dấu hệ số",
       "latex": "a > 0 \\text{ (nhánh phải đi lên)}; \\quad y(0) = d \\text{ (giao } Oy\\text{)}; \\quad x_1 + x_2 = -\\frac{2b}{3a}",
-      "note": "**Phương pháp 3 bước:**\n- **Bước 1:** Quan sát nhánh phải cùng của đồ thị để xác định dấu hệ số bậc cao nhất ($a > 0$ nếu đi lên, $a < 0$ nếu đi xuống) hoặc nhận diện TCĐ, TCN/TCX đối với hàm phân thức.\n- **Bước 2:** Đọc giao điểm với trục tung $Oy$ để chốt dấu hệ số tự do ($d$ hoặc $c/e$).\n- **Bước 3:** Dựa vào vị trí tâm đối xứng $I$ và dấu các điểm cực trị ($x_1 + x_2, x_1 x_2$) theo định lí Vi-ét cho $y' = 0$ để suy ra dấu của $b, c$.\n\n**Ví dụ mẫu:** Đồ thị hàm số $y = ax^3 + bx^2 + cx + d$ có nhánh phải đi lên, cắt $Oy$ tại điểm có tung độ âm và hai điểm cực trị $x_1 < 0 < x_2$ thỏa mãn $x_1 + x_2 < 0$. Xác định dấu của $a, b, c, d$.\n\n**Lời giải chi tiết:** Nhánh phải đi lên $\\Rightarrow a > 0$. Cắt $Oy$ dưới trục hoành $\\Rightarrow d < 0$. Hai cực trị trái dấu $\\Rightarrow x_1 x_2 = \\frac{c}{3a} < 0 \\Rightarrow c < 0$. Tổng hai cực trị $x_1 + x_2 = -\\frac{2b}{3a} < 0 \\Rightarrow b > 0$."
+      "note": "**Phương pháp 3 bước:**\n- **Bước 1:** Quan sát nhánh phải cùng của đồ thị để xác định dấu hệ số bậc cao nhất ($a > 0$ nếu đi lên, $a < 0$ nếu đi xuống) hoặc nhận diện TCĐ, TCN/TCX đối với hàm phân thức.\n- **Bước 2:** Đọc giao điểm với trục tung $Oy$ để chốt dấu hệ số tự do ($d$ hoặc $c/e$).\n- **Bước 3:** Dựa vào vị trí tâm đối xứng $I$ và dấu các điểm cực trị ($x_1 + x_2, x_1 x_2$) theo định lí Vi-ét cho $y' = 0$ để suy ra dấu của $b, c$."
     },
     {
       "label": "Phân dạng & Ví dụ mẫu — Dạng 2: Tương giao đồ thị & biện luận số nghiệm",
       "latex": "f(x) = g(x) \\quad \\text{hoặc} \\quad f(x) = m \\;\\text{(số giao điểm với đường ngang } y = m\\text{)}",
-      "note": "**Phương pháp 3 bước:**\n- **Bước 1:** Lập phương trình hoành độ giao điểm $f(x) = g(x)$ (đặt điều kiện mẫu khác $0$ nếu là hàm phân thức).\n- **Bước 2:** Nếu có tham số $m$, cô lập $m$ về một vế $h(x) = m$ và lập bảng biến thiên của $h(x)$.\n- **Bước 3:** Kẻ đường thẳng ngang $y = m$ cắt bảng biến thiên (hoặc giải phương trình bậc 2/bậc 3) để kết luận số giao điểm.\n\n**Ví dụ mẫu:** Tìm $m$ để phương trình $x^3 - 3x = m$ có đúng $3$ nghiệm phân biệt.\n\n**Lời giải chi tiết:** Xét $h(x) = x^3 - 3x \\Rightarrow h'(x) = 3x^2 - 3 = 0 \\Leftrightarrow x = \\pm 1$. Có $h(-1) = 2$ (cực đại) và $h(1) = -2$ (cực tiểu). Đường thẳng $y = m$ cắt đồ thị tại $3$ điểm phân biệt khi và chỉ khi $-2 < m < 2$."
+      "note": "**Phương pháp 3 bước:**\n- **Bước 1:** Lập phương trình hoành độ giao điểm $f(x) = g(x)$ (đặt điều kiện mẫu khác $0$ nếu là hàm phân thức).\n- **Bước 2:** Nếu có tham số $m$, cô lập $m$ về một vế $h(x) = m$ và lập bảng biến thiên của $h(x)$.\n- **Bước 3:** Kẻ đường thẳng ngang $y = m$ cắt bảng biến thiên (hoặc giải phương trình bậc 2/bậc 3) để kết luận số giao điểm."
     },
     {
       "label": "Phân dạng & Ví dụ mẫu — Dạng 3: Khảo sát toàn diện tính chất đồ thị & tâm đối xứng",
       "latex": "I = \\text{TCĐ} \\cap \\text{TCX} \\quad (\\text{hàm phân thức}); \\qquad x_I = -\\frac{b}{3a} \\quad (\\text{hàm bậc 3})",
-      "note": "**Phương pháp 3 bước:**\n- **Bước 1:** Tìm tập xác định $D$, tính $y'$, tìm cực trị và lập bảng biến thiên.\n- **Bước 2:** Tìm các đường tiệm cận (TCĐ, TCN, TCX bằng cách chia đa thức đối với hàm $2/1$).\n- **Bước 3:** Xác định tâm đối xứng $I$ (điểm uốn $y''=0$ với bậc 3, hoặc giao điểm hai tiệm cận với hàm phân thức) và điểm nguyên/tiếp tuyến nếu đề hỏi.\n\n**Ví dụ mẫu:** Tìm tâm đối xứng của đồ thị hàm số $y = \\frac{2x^2 - 3x + 3}{x - 1}$.\n\n**Lời giải chi tiết:** Chia đa thức: $y = 2x - 1 + \\frac{2}{x - 1}$. Đồ thị có TCĐ: $x = 1$ và TCX: $y = 2x - 1$. Giao điểm của chúng là $I(1; 2(1) - 1) = I(1; 1)$, chính là tâm đối xứng của đồ thị."
+      "note": "**Phương pháp 3 bước:**\n- **Bước 1:** Tìm tập xác định $D$, tính $y'$, tìm cực trị và lập bảng biến thiên.\n- **Bước 2:** Tìm các đường tiệm cận (TCĐ, TCN, TCX bằng cách chia đa thức đối với hàm $2/1$).\n- **Bước 3:** Xác định tâm đối xứng $I$ (điểm uốn $y''=0$ với bậc 3, hoặc giao điểm hai tiệm cận với hàm phân thức) và điểm nguyên/tiếp tuyến nếu đề hỏi."
     }
   ],
   "hsaStream": {

@@ -14,7 +14,7 @@
     "Nguyên hàm",
     "Gán biến"
   ],
-  "essence3Min": "Các câu Nguyên hàm – Tích phân trong HSA và TSA hoàn toàn có thể kiểm chứng hoặc giải ngược 100% bằng máy tính:\n\n- **Kiểm tra Nguyên hàm $F(x)$ của $f(x)$:** Tính $\\left.\\frac{d}{dx}[F(x)]\\right|_{x=2{,}3} - f(2{,}3)$. Nếu ra $\\approx 0$ (cỡ $10^{-9}$) thì $F(x)$ là nguyên hàm đúng.\n- **Tìm ẩn nguyên $a, b$ trong $I = a + b\\ln 2$:** Bấm tích phân $\\int_{\\alpha}^{\\beta} f(x)\\,dx$ rồi gán vào biến `A`. Vào `TABLE` nhập $f(X) = A - X\\ln 2$, quét $X$ nguyên từ $-10$ đến $10$ — dòng nào cho $f(X)$ là **số nguyên** thì chốt ngay $a = f(X), b = X$!",
+  "essence3Min": "Các câu Nguyên hàm – Tích phân trong HSA và TSA hoàn toàn có thể kiểm chứng hoặc giải ngược 100% bằng máy tính:\n\n- **Kiểm tra Nguyên hàm $F(x)$ của $f(x)$:** Tính $\\left.\\frac{d}{dx}[F(x)]\\right|_{x=2{,}3} - f(2{,}3)$. Nếu ra $\\approx 0$ (cỡ $10^{-9}$) thì $F(x)$ là nguyên hàm đúng.\n- **Tìm ẩn nguyên $a, b$ trong $I = a + b\\ln 2$:** Bấm tích phân $\\int_{\\alpha}^{\\beta} f(x)\\,dx$ rồi gán vào biến `A`. Vào `TABLE` nhập $f(X) = A - X\\ln 2$, quét $X$ nguyên từ $-10$ đến $10$ — dòng nào cho $f(X)$ là **số nguyên** thì chốt ngay $a = f(X), b = X$!\n\n**Ví dụ đời sống:** Đo quãng đường xe đi được khi vận tốc thay đổi liên tục trên đồng hồ tốc độ chính là tính tích phân diện tích dưới đồ thị vận tốc.",
   "coreFormulas": [
     {
       "label": "Kiểm tra nguyên hàm & Tìm ẩn nguyên a, b",
@@ -24,17 +24,17 @@
     {
       "label": "Phân dạng & Ví dụ mẫu — Dạng 1: Kiểm tra nguyên hàm F(x) của hàm số f(x) bằng d/dx",
       "latex": "\\left.\\frac{d}{dx}\\left[F(x)\\right]\\right|_{x=x_0} - f(x_0) \\approx 0 \\quad (| \\cdot | < 10^{-8})",
-      "note": "**Phương pháp 3 bước:** Bước 1: Chọn một điểm thử không đặc biệt $x_0$ thuộc tập xác định (ví dụ $x_0 = 2{,}3$, hoặc $x_0 = 0{,}7$ nếu có $\\sin, \\cos$ ở chế độ `R`). Bước 2: Nhập biểu thức $\\frac{d}{dx}[F(x)]|_{x=x_0} - f(x_0)$ cho từng đáp án $F(x)$. Bước 3: Đáp án nào cho kết quả xấp xỉ $0$ (dạng $10^{-9}$ đến $10^{-12}$) là nguyên hàm đúng.\\n\\n**Ví dụ mẫu:** Kiểm tra xem $F(x) = x\\ln x - x$ có phải nguyên hàm của $f(x) = \\ln x$ trên $(0; +\\infty)$ không.\\n\\n**Lời giải chi tiết:** Chọn $x_0 = 2{,}3 > 0$. Nhập `d/dx(X ln(X) - X)|_{x=2.3} - ln(2.3)`. Máy trả về `0` (hoặc `1.1×10^-11`), chứng tỏ $F'(2{,}3) = f(2{,}3)$ và $F(x)$ là nguyên hàm đúng."
+      "note": "**Phương pháp 3 bước:** Bước 1: Chọn một điểm thử không đặc biệt $x_0$ thuộc tập xác định (ví dụ $x_0 = 2{,}3$, hoặc $x_0 = 0{,}7$ nếu có $\\sin, \\cos$ ở chế độ `R`). Bước 2: Nhập biểu thức $\\frac{d}{dx}[F(x)]|_{x=x_0} - f(x_0)$ cho từng đáp án $F(x)$. Bước 3: Đáp án nào cho kết quả xấp xỉ $0$ (dạng $10^{-9}$ đến $10^{-12}$) là nguyên hàm đúng.\\n\\n"
     },
     {
       "label": "Phân dạng & Ví dụ mẫu — Dạng 2: Tìm tham số nguyên a, b trong tích phân I = a + b·ln(c)",
       "latex": "I = \\int_{\\alpha}^{\\beta} f(x)\\,dx \\to A \\implies \\text{TABLE: } Y = A - X\\ln c \\in \\mathbb{Z}",
-      "note": "**Phương pháp 3 bước:** Bước 1: Bấm tích phân $\\int_{\\alpha}^{\\beta} f(x)\\,dx$ và lưu kết quả vào biến nhớ `A`. Bước 2: Vào `TABLE` nhập hàm $f(X) = A - X\\ln c$ (nếu hệ số là phân số $\\frac{p}{q}$ thì nhân thêm mẫu dự kiến), quét $X$ nguyên từ `-10` đến `10` với `Step = 1`. Bước 3: Dòng nào cho giá trị $f(X)$ là **số nguyên** thì chốt ngay $b = X$ và $a = f(X)$.\\n\\n**Ví dụ mẫu:** Biết $\\int_0^1 \\frac{3x + 2}{x + 1}\\,dx = a + b\\ln 2$ ($a, b \\in \\mathbb{Z}$). Tính $S = a + b$.\\n\\n**Lời giải chi tiết:** Bấm $\\int_0^1 \\frac{3x+2}{x+1}\\,dx$ được $2{,}3068528...$, lưu vào `A`. Vào `TABLE` nhập `A - X ln(2)`, quét `Start = -5`, `End = 5`, `Step = 1`. Tại `X = -1`, máy cho `f(-1) = 3` (số nguyên). Suy ra $a = 3, b = -1 \\Rightarrow a + b = 2$."
+      "note": "**Phương pháp 3 bước:** Bước 1: Bấm tích phân $\\int_{\\alpha}^{\\beta} f(x)\\,dx$ và lưu kết quả vào biến nhớ `A`. Bước 2: Vào `TABLE` nhập hàm $f(X) = A - X\\ln c$ (nếu hệ số là phân số $\\frac{p}{q}$ thì nhân thêm mẫu dự kiến), quét $X$ nguyên từ `-10` đến `10` với `Step = 1`. Bước 3: Dòng nào cho giá trị $f(X)$ là **số nguyên** thì chốt ngay $b = X$ và $a = f(X)$.\\n\\n"
     },
     {
       "label": "Phân dạng & Ví dụ mẫu — Dạng 3: Diện tích hình phẳng & Thể tích tròn xoay (kết hợp tìm cận SOLVE)",
       "latex": "S = \\int_A^B |f(x) - g(x)|\\,dx \\qquad | \\qquad V = \\pi \\int_A^B [f(x)]^2\\,dx",
-      "note": "**Phương pháp 3 bước:** Bước 1: Nếu đề chưa cho cận, giải phương trình hoành độ giao điểm $f(x) - g(x) = 0$ bằng `MENU 9` / `Equation` hoặc `SOLVE`, lưu hai nghiệm ngoài cùng vào biến `A` và `B` ($A < B$). Bước 2: Nhập công thức tích phân $\\int_A^B |f(x) - g(x)|\\,dx$ (phím `Abs`) hoặc $\\pi\\int_A^B |f^2(x) - g^2(x)|\\,dx$. Bước 3: Bấm `=` / `EXE` (đợi 2–5 giây để máy tính tích phân số) và đổi sang phân số hoặc thập phân.\\n\\n**Ví dụ mẫu:** Tính diện tích hình phẳng giới hạn bởi $y = x^2 - 2x$ và $y = x$.\\n\\n**Lời giải chi tiết:** Giải $x^2 - 2x = x \\iff x^2 - 3x = 0$ được nghiệm $A = 0, B = 3$. Bấm $\\int_0^3 |X^2 - 3X|\\,dx$. Máy trả về $4{,}5 = \\frac{9}{2}$."
+      "note": "**Phương pháp 3 bước:** Bước 1: Nếu đề chưa cho cận, giải phương trình hoành độ giao điểm $f(x) - g(x) = 0$ bằng `MENU 9` / `Equation` hoặc `SOLVE`, lưu hai nghiệm ngoài cùng vào biến `A` và `B` ($A < B$). Bước 2: Nhập công thức tích phân $\\int_A^B |f(x) - g(x)|\\,dx$ (phím `Abs`) hoặc $\\pi\\int_A^B |f^2(x) - g^2(x)|\\,dx$. Bước 3: Bấm `=` / `EXE` (đợi 2–5 giây để máy tính tích phân số) và đổi sang phân số hoặc thập phân.\\n\\n"
     }
   ],
   "hsaStream": {
