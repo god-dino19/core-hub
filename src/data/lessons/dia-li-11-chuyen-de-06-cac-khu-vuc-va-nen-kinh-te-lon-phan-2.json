@@ -31,7 +31,8 @@
     "focus": "Khai thác bảng số liệu IMF 2026, nhận diện bẫy đảo ngược Đông – Tây (Trung Quốc vs. LB Nga) và bẫy cơ cấu GDP dịch vụ của Ô-xtrây-li-a & Nam Phi.",
     "tips": [
       "Luôn kiểm tra đơn vị tỉ USD vs. nghìn tỉ USD và triệu người khi tính GDP/người.",
-      "Nhật Bản có tỉ lệ người ≥ 65 tuổi đạt 29,6% (2026) → thiếu lao động, thúc đẩy rô-bốt và kinh tế bạc."
+      "Nhật Bản có tỉ lệ người ≥ 65 tuổi đạt 29,6% (2026) → thiếu lao động, thúc đẩy rô-bốt và kinh tế bạc.",
+      "**4 Bẫy từ khóa & Kỹ thuật ba-rem 0,25đ:** (1) Tỉ trọng $\\%$ giảm (vd nông nghiệp $18\\% \\to 12\\%$) không có nghĩa giá trị tuyệt đối giảm; (2) Tốc độ tăng trưởng cao nhất $\\neq$ quy mô lớn nhất; (3) *Thâm canh* (vốn/KHKT tăng năng suất) vs *Chuyên canh* (vùng hàng hóa) vs *Xen canh* (nhiều cây cùng lúc) vs *Tăng vụ* (nhiều vụ/năm); (4) Từ tuyệt đối (*hoàn toàn không mưa, duy nhất*) hầu như Sai. Tự luận 0,25đ: đặt từ khóa đầu dòng, chia gạch đầu dòng (`-` ý lớn, `+` ý nhỏ); giải mã đúng *Trình bày* / *Giải thích* (3 tầng) / *Phân tích* / *So sánh* (có cả giống & khác) / *Chứng minh* (dẫn chứng định danh)."
     ],
     "miniExample": "Ba trung tâm kinh tế lớn nhất năm 2026 theo IMF (Hoa Kỳ 32,64 + EU-27 22,81 + Trung Quốc 21,55 = 77,00 nghìn tỉ USD) chiếm 77/128 ≈ 60,2% GDP toàn cầu."
   },

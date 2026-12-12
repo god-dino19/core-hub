@@ -41,7 +41,11 @@
     "focus": "Nhận diện mệnh đề đúng/sai về phép chiếu song song, xác định giao tuyến và tính diện tích thiết diện song song với hai cạnh đối của tứ diện.",
     "tips": [
       "Thiết diện của tứ diện $ABCD$ song song với cặp cạnh đối $AB$ và $CD$ luôn là hình bình hành có hai cạnh tỉ lệ theo Thalès: $x = (1-k)AB$ và $y = k\\cdot CD$ (với $k = \\frac{AM}{AC}$).",
-      "Nếu đề cho thêm $AB \\perp CD$ thì thiết diện đó là hình chữ nhật, diện tích $S = xy = k(1-k)AB\\cdot CD$."
+      "Nếu đề cho thêm $AB \\perp CD$ thì thiết diện đó là hình chữ nhật, diện tích $S = xy = k(1-k)AB\\cdot CD$.",
+      "**Nguyên tắc điền số HSA:** Viết số âm liền dấu `-1` (không viết `- 1`), phân số tối giản `-3/4`, tuyệt đối không ghi đơn vị vào ô trả lời.",
+      "**Nhận diện 5 giây:** Phương trình $x = A\\cos(\\omega t + \\varphi)$, giao thoa/sóng dừng, thang sóng điện từ ($\\gamma$, X, tử ngoại, nhìn thấy, hồng ngoại, vi sóng, vô tuyến), lưỡng cực điện trong $\\vec{E}$.",
+      "**Bản chất & Mẹo:** Vuông pha $(\\frac{x}{A})^2 + (\\frac{v}{\\omega A})^2 = 1$; $v_{\\max} = \\omega A,\\; a_{\\max} = \\omega^2 A$. Sóng dừng: 2 nút liên tiếp cách $\\frac{\\lambda}{2}$, bụng–nút liên tiếp cách $\\frac{\\lambda}{4}$. Mức cường độ âm: $L(\\text{dB}) = 10\\log\\frac{I}{10^{-12}}$ ($L \\le 60\\text{ dB} \\Rightarrow I \\le 10^{-6}\\text{ W/m}^2$).",
+      "**Bẫy chết người:** Nhầm $\\omega$ ($\\text{rad/s}$) với $f$ ($\\text{Hz}$); nhầm $\\lambda$ với $\\frac{\\lambda}{2}$ ở khoảng cách hai cực đại giao thoa liên tiếp trên đoạn nối hai nguồn; nhầm giá trị cực đại $I_0, U_0$ với giá trị hiệu dụng $I, U$ trên ampe kế/vôn kế."
     ],
     "miniExample": "Khi $M$ di động trên $AC$, $S(k) = k(1-k)AB\\cdot CD$ đạt cực đại tại $k = \\frac{1}{2}$ (trung điểm $AC$)."
   },
@@ -49,7 +53,11 @@
     "focus": "Bảng Đúng/Sai kiểm tra bẫy từ khóa tuyệt đối trong hình không gian và phép chiếu song song.",
     "tips": [
       "Kiểm tra kỹ trường hợp \"hoặc trùng nhau\" khi nói về hình chiếu của hai đường thẳng song song qua phép chiếu song song.",
-      "Phân biệt rõ: $a \\parallel (P)$ và $b \\subset (P)$ thì $a$ và $b$ chỉ có thể song song hoặc chéo nhau."
+      "Phân biệt rõ: $a \\parallel (P)$ và $b \\subset (P)$ thì $a$ và $b$ chỉ có thể song song hoặc chéo nhau.",
+      "**Cơ chế chấm TSA (IRT 2 tham số & All-or-Nothing):** Câu khó mang trọng số cao hơn; câu nhiều ý (Đúng/Sai, Kéo-Thả, Chọn nhiều) sai 1 ý là mất trắng toàn bộ câu.",
+      "**Cơ chế thực nghiệm:** Lò vi sóng dùng điện trường cao tần cỡ $\\text{GHz}$ đảo chiều liên tục làm quay lưỡng cực điện phân tử nước $\\vec{p} = q\\vec{d}$.",
+      "**Mẹo nhớ nhanh:** $L(\\text{dB}) = 10\\log(I/I_0)$, sóng dừng nút–nút $= \\lambda/2$, nút–bụng $= \\lambda/4$.",
+      "**Bẫy Đúng/Sai:** Nhầm $\\omega$ với $f$, nhầm $\\lambda$ với $\\lambda/2$, hoặc nhầm $I_0, U_0$ với giá trị hiệu dụng."
     ],
     "miniExample": "Phép chiếu song song luôn biến hai đường song song thành hai đường song song? $\\rightarrow$ Sai vì có thể trùng nhau khi mặt phẳng chứa chúng song song với phương chiếu."
   },

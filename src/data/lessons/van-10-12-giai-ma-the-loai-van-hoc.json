@@ -6,7 +6,12 @@
   "scope": "BOTH",
   "examScope": "BOTH",
   "estimatedMinutes": 20,
-  "tags": ["Ngữ văn 10-12", "Thơ - Truyện", "Kí - Kịch", "GDPT 2018"],
+  "tags": [
+    "Ngữ văn 10-12",
+    "Thơ - Truyện",
+    "Kí - Kịch",
+    "GDPT 2018"
+  ],
   "essence3Min": "Chương trình GDPT 2018 không kiểm tra thuộc lòng tiểu sử tác giả, mà kiểm tra bạn có biết dùng **\"chiếc chìa khóa thể loại\"** để tự mở cánh cửa văn bản mới ngoài SGK hay không:\n\n- **Thơ:** Ai đang cảm nhận (**Chủ thể trữ tình** — xưng \"tôi/ta\" hoặc ẩn mình)? Nhạc điệu ra sao (**Vần và nhịp**)? Hình ảnh nào thành biểu tượng? Cảm xúc đi từ đâu đến đâu (**Mạch cảm xúc**)?\n- **Truyện:** Chuyện gì xảy ra (**Cốt truyện**)? Ai kể và quan sát (**Điểm nhìn trần thuật** — ngôi 1 *hạn tri* hay ngôi 3 *toàn trí*)? Giọng kể gồm những gì (**Lời trần thuật**: đối thoại, độc thoại, nửa trực tiếp)?\n- **Kí (tản văn, tùy bút) & Kịch:** Kí đề cao **cái tôi trữ tình chân thực** ghi chép người thật việc thật giàu chất suy tưởng; còn Kịch đặt trọng tâm vào **xung đột kịch** và **lời chỉ dẫn sân khấu** (hành động, cử chỉ, bối cảnh trong ngoặc đơn).\n\n### Bảng mã thể loại chuẩn GDPT 2018\n| Thể loại | Thành tố cốt lõi | Dấu hiệu nhận diện nhanh trên văn bản | Tác dụng nghệ thuật thường hỏi |\n| --- | --- | --- | --- |\n| **Thơ** | **Chủ thể trữ tình** | Đại từ (*tôi, anh, em, ta*) hoặc chủ thể ẩn sau bức tranh thiên nhiên | Xác định điểm tựa cảm xúc và góc nhìn cái tôi trữ tình |\n| **Thơ** | **Vần và Nhịp** | Cách ngắt nhịp chẵn/lẻ (2/2, 3/4, 4/3) và gieo vần chân/vần lưng | Tạo nhạc tính, thể hiện sự dồn nén hay khoan thai tâm trạng |\n| **Thơ** | **Hình ảnh thơ & Mạch cảm xúc** | Chi tiết chọn lọc gắn tu từ; sự chuyển biến tâm lý từ đầu đến cuối | Biểu tượng thẩm mỹ chuyên chở tư tưởng, chủ đề xuyên suốt |\n| **Truyện** | **Cốt truyện & Điểm nhìn** | Chuỗi sự kiện mở–thắt–cao trào–mở nút; ngôi thứ 1 (*hạn tri*) hoặc ngôi thứ 3 (*toàn trí*) | Quyết định độ tin cậy, chiều sâu tâm lý và góc quan sát |\n| **Truyện** | **Lời trần thuật** | Lời người kể, đối thoại (gạch đầu dòng/ngoặc kép), độc thoại, nửa trực tiếp | Thể hiện đa thanh, bộc lộ trực tiếp nội tâm hoặc xung đột |\n| **Kí** *(GDPT 2018)* | **Tản văn, Tùy bút** | Cái tôi trữ tình trực tiếp, kết hợp tự sự/quan sát đời sống với trữ tình – chính luận | Bộc lộ suy tư, cảm xúc cá nhân tinh tế trước hiện thực đời sống |\n| **Kịch** *(GDPT 2018)* | **Xung đột & Chỉ dẫn sân khấu** | Lời thoại nhân vật đối đáp trực tiếp + **lời chỉ dẫn sân khấu** (in nghiêng trong ngoặc) | Đẩy cao kịch tính, bộc lộ tính cách qua hành động và đối thoại |",
   "coreFormulas": [
     {
@@ -19,7 +24,10 @@
     "focus": "Trọng tâm HSA: Hỏi trực tiếp kỹ thuật thể loại trong chùm 5–10 câu Văn học (ngôi kể, điểm nhìn, chủ thể trữ tình, mạch cảm xúc, xung đột kịch).",
     "tips": [
       "Nếu bài thơ không có đại từ \"tôi/ta/em\", chủ thể trữ tình đang **ẩn mình** qua góc nhìn và giọng điệu quan sát.",
-      "Trong kịch, chú ý đọc cả **lời chỉ dẫn sân khấu** để hiểu tâm lý nhân vật."
+      "Trong kịch, chú ý đọc cả **lời chỉ dẫn sân khấu** để hiểu tâm lý nhân vật.",
+      "**Quy trình đọc tốc độ 3 giai đoạn (5 chùm đọc hiểu HSA):** (1) *Macro-Skimming* (60–90s): đọc tiêu đề, sapo, câu đầu & cuối mỗi đoạn dựng bản đồ đoạn; (2) *Đọc câu hỏi & phân loại từ khóa* (cố định: tên riêng, số liệu, năm vs linh hoạt: từ đồng nghĩa; chú ý **KHÔNG / NGOẠI TRỪ**); (3) *Micro-Scanning* ziczac vào đúng đoạn, tự dự đoán đáp án trước khi nhìn A/B/C/D.",
+      "**Mã thể loại 5 nhóm văn bản ngoài SGK:** Thơ (chủ thể trữ tình, vần–nhịp, biểu tượng, mạch cảm xúc); Truyện (tình huống, ngôi kể/điểm nhìn, nhân vật, chi tiết đắt); Kí/Kịch (cái tôi uyên bác + sự thật / chỉ dẫn sân khấu, xung đột, lời thoại); Nghị luận (luận đề, luận điểm, lý lẽ, bằng chứng); Thông tin (sapo, cấu trúc nhân–quả/thời gian, đa phương thức).",
+      "**Khuôn mẫu 4 câu Đọc hiểu & Dàn ý khung:** Câu 1–2 (Nhận biết): trả lời thẳng, trích nguyên văn; Câu 3 (Thông hiểu): Khái quát $\\to$ Giải thích từ khóa $\\to$ Thông điệp (Tu từ đủ 3 vế: gọi tên + nghệ thuật + nội dung); Câu 4 (Vận dụng): Quan điểm + 3 tầng Nhận thức – Thái độ – Hành động. NLXH: Mở – Giải thích – Phân tích & dẫn chứng 2025–2026 – Phản đề – Bài học."
     ],
     "miniExample": "Người kể ngôi thứ ba biết rõ mọi suy nghĩ thầm kín nhất của tất cả nhân vật $\\Rightarrow$ **Điểm nhìn ngôi thứ ba toàn trí**."
   },
@@ -27,7 +35,8 @@
     "focus": "Trọng tâm TSA: Ngữ liệu thường là tản văn đương đại hoặc truyện ngắn triết lý – xã hội; hỏi giải mã thông điệp nhân văn và mối liên hệ nhân – quả giữa các chi tiết.",
     "tips": [
       "Tập trung vào sự tương phản giữa các hình ảnh (vd: *vòm cửa cong thơ mộng* vs *tháp kính tối màu vô cảm*).",
-      "Không suy diễn ngoài ngữ liệu văn bản."
+      "Không suy diễn ngoài ngữ liệu văn bản.",
+      "**Mã thể loại văn bản Thông tin & Nghị luận:** Bóc tách sapo, cấu trúc trình bày (thời gian, nhân–quả, phân loại), yếu tố đa phương thức (bảng số liệu, biểu đồ) và thái độ khách quan của tác giả."
     ],
     "miniExample": "Cảm giác *\"mồ côi về mặt ký ức\"* của người trẻ nảy sinh do không gian sống bị đồng dạng hóa thành \"phi-nơi-chốn\" thiếu bản sắc."
   },

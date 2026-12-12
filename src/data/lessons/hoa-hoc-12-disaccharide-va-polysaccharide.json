@@ -54,7 +54,10 @@
     "focus": "Trọng tâm HSA Q02: Chuỗi hiệu suất tinh bột $\\rightarrow$ glucose $\\rightarrow$ ethanol; cellulose $\\rightarrow$ cellulose trinitrate; và bài toán thủy phân không hoàn toàn saccharose kết hợp phản ứng tráng bạc.",
     "tips": [
       "Thủy phân không hoàn toàn saccharose: chỉ phần saccharose bị thủy phân mới tạo glucose + fructose và sinh $4\\text{ Ag}$/mol; phần saccharose dư không tráng bạc.",
-      "Ghi nhớ nhanh $M$ mắt xích: cellulose $= 162$, cellulose trinitrate $= 297$."
+      "Ghi nhớ nhanh $M$ mắt xích: cellulose $= 162$, cellulose trinitrate $= 297$.",
+      "**Nhận diện 5 giây:** Thủy phân ester trong kiềm/acid, chỉ số xà phòng hóa chất béo, hoặc phân biệt Glucose, Fructose, Saccharose, Tinh bột, Cellulose.",
+      "**Mẹo giải nhanh:** (1) Chất rắn khan sau xà phòng hóa: $m_{\\text{rắn}} = m_{\\text{muối}} + m_{\\text{kiềm dư}}$ (không cộng alcohol bay hơi). (2) Ester của phenol $\\text{RCOOC}_6\\text{H}_4\\text{R}'$: $1\\text{ mol}$ phản ứng tối đa $2\\text{ mol NaOH}$ và sinh $1\\text{ mol H}_2\\text{O}$ (không tạo alcohol). (3) Glucose & Fructose đều tráng bạc trong $\\text{NH}_3$ (kiềm), nhưng dùng **nước $\\text{Br}_2$** phân biệt được vì chỉ Glucose làm mất màu $\\text{Br}_2$.",
+      "**Bẫy chết người:** (1) Nhầm Fructose làm mất màu nước $\\text{Br}_2$; (2) Quên cộng $m_{\\text{NaOH/KOH dư}}$ khi tính khối lượng chất rắn khan; (3) Nghĩ Tinh bột và Cellulose là đồng phân của nhau (chỉ số $n$ khác nhau nên **không** phải đồng phân)."
     ],
     "miniExample": "Thủy phân một phần $0,1\\text{ mol}$ saccharose rồi tráng bạc thu được $0,32\\text{ mol Ag}$ $\\implies n_{\\text{saccharose thủy phân}} = \\frac{0,32}{4} = 0,08\\text{ mol} \\implies H = 80\\%$."
   },
@@ -62,7 +65,9 @@
     "focus": "Trọng tâm TSA: Bẫy thao tác trung hòa acid sau thủy phân tinh bột/saccharose và phân tích số liệu thực nghiệm thủy phân tinh bột bằng enzyme.",
     "tips": [
       "Sau khi đun tinh bột/saccharose với $\\text{H}_2\\text{SO}_4$ loãng, bắt buộc phải trung hòa hết acid dư bằng $\\text{NaHCO}_3$ hoặc $\\text{NaOH}$ trước khi thử Tollens hay $\\text{Cu(OH)}_2$.",
-      "Phân biệt tác nhân sinh học (enzyme amylase, ví dụ Stargen 002 ở $\\text{pH} = 4,2$ đạt hiệu suất $89,6\\%$ ở $55\\ ^\\circ\\text{C}$) với xúc tác hóa học ($\\text{H}^+$)."
+      "Phân biệt tác nhân sinh học (enzyme amylase, ví dụ Stargen 002 ở $\\text{pH} = 4,2$ đạt hiệu suất $89,6\\%$ ở $55\\ ^\\circ\\text{C}$) với xúc tác hóa học ($\\text{H}^+$).",
+      "**Mẹo Ester & Carbohydrate:** Ester phenol ăn $2\\text{ NaOH}$ tạo $1\\text{ H}_2\\text{O}$; nước $\\text{Br}_2$ chỉ mất màu bởi Glucose (không mất màu bởi Fructose).",
+      "**Bẫy chết người:** Quên $m_{\\text{kiềm dư}}$ trong chất rắn khan sau cô cạn; nhầm Tinh bột và Cellulose là đồng phân."
     ],
     "miniExample": "Nhỏ vài giọt dung dịch $\\text{I}_2$ vào hồ tinh bột thấy xuất hiện màu xanh tím; đun nóng dung dịch mất màu xanh tím, để nguội màu xanh tím xuất hiện trở lại."
   },

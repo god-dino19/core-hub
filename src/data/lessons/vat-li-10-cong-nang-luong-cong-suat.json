@@ -6,7 +6,13 @@
   "scope": "BOTH",
   "examScope": "BOTH",
   "estimatedMinutes": 18,
-  "tags": ["Vật lí 10", "Công cơ học", "Cơ năng", "Công suất", "Hiệu suất"],
+  "tags": [
+    "Vật lí 10",
+    "Công cơ học",
+    "Cơ năng",
+    "Công suất",
+    "Hiệu suất"
+  ],
   "essence3Min": "Cầm một chồng sách nặng đứng yên 30 phút khiến tay rất mỏi, nhưng trong Vật lí bạn thực hiện **công cơ học bằng $0\\text{ J}$** vì chồng sách không dịch chuyển. Công cơ học $A$ chỉ xuất hiện khi có lực làm vật dịch chuyển theo phương không vuông góc với lực.\n\n- **Công phát động ($A > 0$)** làm tăng năng lượng; **công cản ($A < 0$)** như ma sát làm hao hụt cơ năng sang nhiệt.\n- **Bảo toàn cơ năng:** Khi bỏ qua ma sát và lực cản, tổng động năng và thế năng luôn không đổi — trượt xuống dốc thì thế năng chuyển trọn thành động năng giúp vật tăng tốc.\n- **Công suất** đo máy làm việc nhanh hay chậm; **hiệu suất** đo tỉ lệ phần trăm năng lượng bỏ ra thực sự sinh ích.",
   "coreFormulas": [
     {
@@ -29,7 +35,10 @@
     "focus": "Trọng tâm HSA Q02: Tính nhanh tỉ lệ động năng – thế năng và bài tính công lực ma sát bằng biến thiên cơ năng $A_{ms} = W_2 - W_1$.",
     "tips": [
       "Bẫy câu điền số: phân biệt \"công của lực ma sát\" (mang dấu **âm `-`**) và \"độ lớn công của lực ma sát\" (số dương).",
-      "Trọng lực vuông góc với độ dịch chuyển ngang ($\\alpha = 90^\\circ$) nên không sinh công."
+      "Trọng lực vuông góc với độ dịch chuyển ngang ($\\alpha = 90^\\circ$) nên không sinh công.",
+      "**Nhận diện 5 giây:** Hệ hai vật nối bằng dây cáp/lò xo cùng chuyển động (như xe tải kéo xe con), hoặc thanh rắn cân bằng có trục quay.",
+      "**Bản chất & Mẹo:** Tìm gia tốc chung $a$ qua $d = v_0 t + \\frac{1}{2}at^2$, rồi tách riêng vật bị kéo viết $F_{\\text{kéo}} - F_{\\text{cản}} = m a$. Khi dây cáp độ cứng $k$ kéo xe sau (bỏ qua cản): $F_{\\text{đh}} = k\\Delta l = m_{\\text{xe sau}}\\cdot a$. Cân bằng quay: $\\sum M_{\\text{cùng}} = \\sum M_{\\text{ngược}}$ ($M = F\\cdot d$).",
+      "**Bẫy chết người:** Quên đổi **tấn** sang **kg** ($2\\text{ tấn} = 2000\\text{ kg}$), hoặc lấy sai cánh tay đòn $d$ (phải là khoảng cách **vuông góc** từ trục quay đến giá của lực)."
     ],
     "miniExample": "Thả vật $m = 2\\text{ kg}$ từ đỉnh dốc cao $5\\text{ m}$ ($W_1 = 100\\text{ J}$) xuống chân dốc đạt $8\\text{ m/s}$ ($W_2 = 64\\text{ J}$). Công ma sát: $A_{ms} = 64 - 100 = -36\\text{ J}$."
   },
@@ -37,7 +46,9 @@
     "focus": "Trọng tâm TSA: Đọc đồ thị lực biến đổi theo độ dịch chuyển $F(d)$ (diện tích dưới đường là công $A$) và bài toán thực tiễn chuỗi hiệu suất động cơ/tua-bin.",
     "tips": [
       "Với lực đàn hồi biến thiên tuyến tính $F = kx$, diện tích tam giác dưới đồ thị cho công $A = \\frac{1}{2}kx^2$.",
-      "Chuỗi hiệu suất nhiều khâu: $H_{\\text{tổng}} = H_1 \\cdot H_2$."
+      "Chuỗi hiệu suất nhiều khâu: $H_{\\text{tổng}} = H_1 \\cdot H_2$.",
+      "**Tách vật & Moment:** Tách riêng vật bị kéo để tính lực căng/độ giãn lò xo $k\\Delta l = m_{\\text{sau}} a$; cân bằng quay dùng đúng cánh tay đòn vuông góc.",
+      "**Bẫy đơn vị:** Quên đổi khối lượng từ tấn sang kg hoặc lấy chiều dài thanh làm cánh tay đòn khi lực đặt xiên góc."
     ],
     "miniExample": "Xe máy chạy đều $10\\text{ m/s}$ chịu lực cản $120\\text{ N}$ có $\\mathcal{P}_{ci} = 1{,}2\\text{ kW}$; với $H = 25\\%$ thì công suất nhiên liệu toàn phần là $4{,}8\\text{ kW}$."
   },
@@ -45,21 +56,36 @@
     {
       "id": "vl10-c4-q1",
       "question": "[M1] Kéo chiếc vali trượt thẳng $10\\text{ m}$ trên sàn ngang bằng lực $F = 50\\text{ N}$ hợp góc $60^\\circ$ so với phương ngang. Công của lực kéo là:",
-      "options": ["$500\\text{ J}$", "$433\\text{ J}$", "$250\\text{ J}$", "$0\\text{ J}$"],
+      "options": [
+        "$500\\text{ J}$",
+        "$433\\text{ J}$",
+        "$250\\text{ J}$",
+        "$0\\text{ J}$"
+      ],
       "correctIndex": 2,
       "explanation": "$A = 50\\cdot 10\\cdot\\cos 60^\\circ = 250\\text{ J}$."
     },
     {
       "id": "vl10-c4-q2",
       "question": "[M1] Một cần cẩu nâng đều thùng hàng $500\\text{ kg}$ lên cao $12\\text{ m}$ trong $20\\text{ s}$ ($g = 10\\text{ m/s}^2$). Công suất tối thiểu của cần cẩu là:",
-      "options": ["$2\\text{ kW}$", "$3\\text{ kW}$", "$6\\text{ kW}$", "$30\\text{ kW}$"],
+      "options": [
+        "$2\\text{ kW}$",
+        "$3\\text{ kW}$",
+        "$6\\text{ kW}$",
+        "$30\\text{ kW}$"
+      ],
       "correctIndex": 1,
       "explanation": "$\\mathcal{P} = \\frac{mgh}{t} = \\frac{500\\cdot 10\\cdot 12}{20} = 3000\\text{ W} = 3\\text{ kW}$."
     },
     {
       "id": "vl10-c4-q3",
       "question": "[M2] Ném thẳng đứng một vật từ mặt đất lên với tốc độ $20\\text{ m/s}$ ($g = 10\\text{ m/s}^2$, mốc thế năng ở mặt đất). Độ cao mà tại đó thế năng bằng 3 lần động năng là:",
-      "options": ["$5\\text{ m}$", "$10\\text{ m}$", "$15\\text{ m}$", "$20\\text{ m}$"],
+      "options": [
+        "$5\\text{ m}$",
+        "$10\\text{ m}$",
+        "$15\\text{ m}$",
+        "$20\\text{ m}$"
+      ],
       "correctIndex": 2,
       "explanation": "$h_{\\max} = \\frac{20^2}{20} = 20\\text{ m}$. Khi $W_t = 3W_đ \\Rightarrow h = \\frac{3}{4}h_{\\max} = 15\\text{ m}$."
     },
@@ -78,7 +104,12 @@
     {
       "id": "vl10-c4-q5",
       "question": "[M3] Thả vật $m = 2\\text{ kg}$ trượt không vận tốc đầu từ đỉnh dốc cao $5\\text{ m}$ xuống chân dốc đạt tốc độ $8\\text{ m/s}$ ($g = 10\\text{ m/s}^2$). Công của lực ma sát trong quá trình trượt là:",
-      "options": ["$-36\\text{ J}$", "$36\\text{ J}$", "$-64\\text{ J}$", "$-100\\text{ J}$"],
+      "options": [
+        "$-36\\text{ J}$",
+        "$36\\text{ J}$",
+        "$-64\\text{ J}$",
+        "$-100\\text{ J}$"
+      ],
       "correctIndex": 0,
       "explanation": "$A_{ms} = W_2 - W_1 = \\frac{1}{2}\\cdot 2\\cdot 8^2 - 2\\cdot 10\\cdot 5 = 64 - 100 = -36\\text{ J}$."
     }

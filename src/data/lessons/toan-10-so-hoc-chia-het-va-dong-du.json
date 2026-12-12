@@ -40,7 +40,11 @@
     "tips": [
       "Phân tích thừa số nguyên tố trên Casio: fx-580VN X bấm số $\\to$ = $\\to$ SHIFT + °'\" (FACT); fx-880BTG bấm số $\\to$ EXE $\\to$ TOOLS $\\to$ [Prime Factor].",
       "Tìm ƯCLN (GCD), BCNN (LCM) và phép chia có dư (÷R / Remainder) trên Casio giúp kiểm tra nhanh thương (biến E) và số dư (biến F).",
-      "Luôn cảnh giác với 3 từ khóa bẫy kinh điển: \"số tự nhiên\" (có số 0), \"ước nguyên\" (có ước âm) và \"tích tất cả phần tử\" (bằng 0 nếu tập có số 0)."
+      "Luôn cảnh giác với 3 từ khóa bẫy kinh điển: \"số tự nhiên\" (có số 0), \"ước nguyên\" (có ước âm) và \"tích tất cả phần tử\" (bằng 0 nếu tập có số 0).",
+      "**Nhận diện 5 giây:** Lũy thừa cực lớn tìm số dư (như $3^{2026} + 5^{2026} \\bmod 8$), tìm số mũ của thừa số nguyên tố $p$ trong $n!$, đếm số chữ số $0$ tận cùng của $2024!$, hoặc tìm $n \\in \\mathbb{N}$ để $\\frac{3n+7}{n-1}$ nguyên.",
+      "**Bản chất dễ hiểu:** Đồng dư $a \\equiv r \\pmod m$ tìm chu kỳ lặp của số dư (đưa về $a^k \\equiv \\pm 1 \\pmod m$). Với $n!$, công thức Legendre đếm bội của $p, p^2, p^3, \\dots \\le n$.",
+      "**Mẹo giải nhanh:** (1) Lũy thừa lớn: $3^2 = 9 \\equiv 1 \\pmod 8,\\; 5^2 = 25 \\equiv 1 \\pmod 8 \\Rightarrow 3^{2026} + 5^{2026} = (3^2)^{1013} + (5^2)^{1013} \\equiv 2 \\pmod 8$. (2) Legendre: $v_p(n!) = \\sum_{k\\ge 1} \\lfloor \\frac{n}{p^k} \\rfloor$; số chữ số $0$ tận cùng của $n!$ bằng $v_5(n!)$ (với $2024!$: $404 + 80 + 16 + 3 = 503$). (3) Tách phần nguyên $\\frac{3n+7}{n-1} = 3 + \\frac{10}{n-1} \\Rightarrow n-1 \\in \\text{Ư}(10)$.",
+      "**Bẫy chết người:** (1) Quên $n = 0 \\in \\mathbb{N}$ khi $n - 1 = -1$ (sẽ đếm thiếu 1 nghiệm); (2) Khi dùng Fermat nhỏ $a^{p-1} \\equiv 1 \\pmod p$ phải kiểm tra $p$ nguyên tố và $\\gcd(a, p) = 1$."
     ],
     "miniExample": "Tìm 2 chữ số tận cùng của $2^{2026}$: do $2^{2026}\\vdots 4$ và $2^{10}\\equiv -1\\pmod{25}$, ta có $2^{2026} = (2^{10})^{202}\\cdot 2^6 \\equiv 64 \\pmod{25}$, kết hợp $\\gcd(4,25)=1$ suy ra tận cùng là $64$."
   },

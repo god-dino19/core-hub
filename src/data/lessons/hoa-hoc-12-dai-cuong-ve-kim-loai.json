@@ -51,7 +51,10 @@
     "focus": "Trọng tâm HSA: Bẫy đếm số cặp xảy ra ăn mòn điện hóa trong đó sắt bị ăn mòn, bài toán tăng giảm khối lượng thanh kim loại, nhiệt luyện bảo toàn nguyên tố và câu hỏi thực tế bảo vệ vỏ tàu biển bằng vật hi sinh.",
     "tips": [
       "Cặp $\\text{Fe}-\\text{Zn}$ hay $\\text{Fe}-\\text{Mg}$ vẫn xảy ra ăn mòn điện hóa nhưng $\\text{Zn}/\\text{Mg}$ bị ăn mòn còn $\\text{Fe}$ được bảo vệ; chỉ khi ghép với điện cực yếu hơn ($\\text{Fe}-\\text{Cu}, \\text{Fe}-\\text{C}, \\text{Fe}-\\text{Sn}$) thì $\\text{Fe}$ mới bị ăn mòn.",
-      "Nước biển chứa nhiều ion điện li mạnh ($\\text{Na}^+, \\text{Cl}^-$) làm tăng độ dẫn điện nên thép gỉ nhanh hơn nhiều so với nước cất."
+      "Nước biển chứa nhiều ion điện li mạnh ($\\text{Na}^+, \\text{Cl}^-$) làm tăng độ dẫn điện nên thép gỉ nhanh hơn nhiều so với nước cất.",
+      "**Nhận diện 5 giây:** Tính $E^\\circ_{\\text{pin}}$, điện phân Faraday, mạ điện, nước cứng, ăn mòn điện hóa và phức chất.",
+      "**Bản chất & Mẹo:** Pin Galvani: Anode ($-$) oxi hóa, Cathode ($+$) khử, $E^\\circ_{\\text{pin}} = E^\\circ_{\\text{cathode}} - E^\\circ_{\\text{anode}}$. Điện phân: $m = \\frac{A\\cdot I\\cdot t}{n\\cdot F}$ ($F = 96500$, $t$ giây). Mạ điện 4 bước: đổi $S(\\text{cm}^2), d(\\text{cm}) \\to V = S\\cdot d \\to m = V\\cdot D \\to t = \\frac{mnF}{AI}$. Nước cứng tạm thời ($\\text{HCO}_3^-$) mềm hóa bằng đun sôi hoặc $\\text{Ca(OH)}_2$ vừa đủ; vĩnh cửu ($\\text{Cl}^-, \\text{SO}_4^{2-}$) dùng $\\text{Na}_2\\text{CO}_3 / \\text{Na}_3\\text{PO}_4$.",
+      "**Bẫy chết người:** Đảo ngược cực Pin điện và Bình điện phân: Pin Galvani Anode là cực âm, Bình điện phân Anode nối cực dương nguồn — nhưng **bản chất không đổi**: Anode luôn là oxi hóa, Cathode luôn là khử!"
     ],
     "miniExample": "Nhúng thanh $\\text{Fe}$ dư vào dung dịch chứa $0,1\\text{ mol } \\text{CuSO}_4$ và $0,1\\text{ mol } \\text{AgNO}_3$: bảo toàn electron $2n_{\\text{Fe tan}} = 0,1 + 2 \\times 0,1 \\implies n_{\\text{Fe tan}} = 0,15\\text{ mol}$ ($8,4\\text{ g}$). Khối lượng kim loại bám vào là $0,1 \\times 108 + 0,1 \\times 64 = 17,2\\text{ g}$, thanh sắt tăng $17,2 - 8,4 = 8,8\\text{ g}$."
   },
@@ -60,7 +63,9 @@
     "tips": [
       "Thí nghiệm 3 ống nghiệm chứa nước muối loãng: (1) đinh sắt trần, (2) đinh sắt quấn dây đồng, (3) đinh sắt quấn dây kẽm. Phải dùng giấy nhám đánh sạch bề mặt kim loại trước khi quấn để đảm bảo tiếp xúc điện trực tiếp.",
       "Kết quả sau vài ngày: ống (2) tạo gỉ nâu đỏ nhiều nhất ($\\text{Fe}$ là anode bị ăn mòn), ống (1) gỉ ít hơn, ống (3) đinh sắt nguyên vẹn còn dây kẽm bị ăn mòn.",
-      "Chú ý trạng thái vật lý trong luyện thép ở nhiệt độ cao: sắt tồn tại ở trạng thái lỏng (nóng chảy), không phải thể rắn."
+      "Chú ý trạng thái vật lý trong luyện thép ở nhiệt độ cao: sắt tồn tại ở trạng thái lỏng (nóng chảy), không phải thể rắn.",
+      "**Mạ điện 4 bước & Faraday:** $V = S\\cdot d \\to m = V\\cdot D \\to t = \\frac{m\\cdot n\\cdot 96500}{A\\cdot I}$ (nhớ đổi $d$ từ mm sang cm và $t$ sang giây).",
+      "**Bẫy điện cực:** Pin Galvani (Anode âm, Cathode dương) vs Bình điện phân (Anode dương, Cathode âm), nhưng Anode luôn oxi hóa và Cathode luôn khử."
     ],
     "miniExample": "Nếu thay các khối kẽm bảo vệ vỏ tàu thép bằng khối thiếc ($E^\\circ_{\\text{Sn}^{2+}/\\text{Sn}} = -0,14\\text{ V} > E^\\circ_{\\text{Fe}^{2+}/\\text{Fe}} = -0,44\\text{ V}$), vỏ tàu thép sẽ đóng vai trò anode và bị ăn mòn điện hóa nhanh hơn."
   },

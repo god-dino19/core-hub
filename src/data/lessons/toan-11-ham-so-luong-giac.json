@@ -40,7 +40,8 @@
     "focus": "Đếm số nghiệm phương trình lượng giác trên đoạn $[a; b]$, tính giá trị biểu thức theo góc phần tư và bài toán thực tế dao động / tầm bắn đạn pháo.",
     "tips": [
       "Mẹo Casio (bắt buộc chuyển đơn vị Radian): nhập $f(x) = \\text{VT} - \\text{VP}$ vào Table với $\\text{Start}=a, \\text{End}=b, \\text{Step}=\\frac{b-a}{29}$, đếm số lần cột $f(x)$ bằng $0$ hoặc đổi dấu để kiểm chứng ngay số nghiệm.",
-      "Chú ý dấu của $\\sin\\alpha, \\cos\\alpha$ theo 4 góc phần tư: Nhất cả dương, Nhì $\\sin$ dương, Tam $\\tan$ dương, Tứ $\\cos$ dương."
+      "Chú ý dấu của $\\sin\\alpha, \\cos\\alpha$ theo 4 góc phần tư: Nhất cả dương, Nhì $\\sin$ dương, Tam $\\tan$ dương, Tứ $\\cos$ dương.",
+      "**Nguyên tắc điền số HSA:** Viết số âm liền dấu `-1` (không viết `- 1`), phân số tối giản `-3/4`, tuyệt đối không ghi đơn vị vào ô trả lời."
     ],
     "miniExample": "Tầm bắn $R(\\theta) = \\frac{v_0^2 \\sin 2\\theta}{g}$ đạt cực đại khi $\\sin 2\\theta = 1 \\Leftrightarrow \\theta = 45^\\circ$ (Câu 01 Đề tham khảo HSA 2025)."
   },
@@ -48,7 +49,8 @@
     "focus": "Cực trị hàm lượng giác có tham số $m$ trên một đoạn cụ thể và bảng Đúng/Sai kiểm tra tính chẵn/lẻ, chu kỳ, điểm biểu diễn nghiệm.",
     "tips": [
       "Khi tìm GTLN/GTNN của $y = a + m\\sin(u)$ trên đoạn $[\\alpha; \\beta]$, luôn xét đủ 2 trường hợp $m \\ge 0$ và $m < 0$ (bẫy hay quên $m$ âm).",
-      "Vẽ cung của góc $u$ trên đường tròn lượng giác để đọc chính xác $\\min \\sin u, \\max \\sin u$ thay vì chỉ thay hai đầu mút."
+      "Vẽ cung của góc $u$ trên đường tròn lượng giác để đọc chính xác $\\min \\sin u, \\max \\sin u$ thay vì chỉ thay hai đầu mút.",
+      "**Cơ chế chấm TSA (IRT 2 tham số & All-or-Nothing):** Câu khó mang trọng số cao hơn; câu nhiều ý (Đúng/Sai, Kéo-Thả, Chọn nhiều) sai 1 ý là mất trắng toàn bộ câu."
     ],
     "miniExample": "Tìm số nguyên $m$ để $\\max_{[0;\\frac{\\pi}{2}]} \\left(3 + m\\sin(2x+\\frac{\\pi}{6})\\right) < 10$ (Câu 7 Cẩm nang TSA)."
   },

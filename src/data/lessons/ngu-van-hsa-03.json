@@ -7,7 +7,13 @@
   "title": "Chuyên đề HSA 03: Chọn từ/cụm từ khác nhóm nghĩa (Phễu 3 tầng)",
   "estimatedMinutes": 15,
   "visualModelId": "lit-hanviet-arena",
-  "tags": ["Ngữ văn 12", "HSA", "Từ khác loại", "Phễu 3 tầng", "Ngữ nghĩa"],
+  "tags": [
+    "Ngữ văn 12",
+    "HSA",
+    "Từ khác loại",
+    "Phễu 3 tầng",
+    "Ngữ nghĩa"
+  ],
   "essence3Min": "Dạng bài **\"Chọn một từ/cụm từ mà nghĩa của nó KHÔNG cùng nhóm với các từ còn lại\"** thường xuất hiện 4–5 câu ngay đầu Phần Tư duy định tính HSA. Sai lầm phổ biến nhất của thí sinh là vội vàng xét trường nghĩa ngay từ đầu hoặc bị đánh lừa bởi các từ có **yếu tố đầu giống hệt nhau** (như *Cảm hàn, Cảm mạo, Cảm nghiệm, Cảm nhiễm*).\n\nĐể đạt độ chính xác tuyệt đối, hãy áp dụng **Thuật toán Phễu 3 Tầng** theo đúng thứ tự từ hình thức đến nội dung:\n\n1. **Tầng 1 — Xét Cấu tạo từ:** Phân biệt từ đơn, từ láy, từ ghép đẳng lập, từ ghép chính phụ. Đặc biệt với từ ghép Hán Việt, kiểm tra trật tự **Chính – Phụ** (*Ái quốc* = Động từ + Danh từ, khác với *Quốc kỳ, Quốc ca, Quốc hoa* = Danh từ phụ + Danh từ chính).\n2. **Tầng 2 — Xét Từ loại ngữ pháp:** Tách biệt nhóm **Thực từ** (Danh từ, Động từ, Tính từ, Số từ, Đại từ) với **Hư từ** (Quan hệ từ, Phó từ, Tình thái từ, Trợ từ); hoặc tách Danh từ với Động từ/Tính từ.\n3. **Tầng 3 — Xét Trường nghĩa & Sắc thái biểu cảm:** Nếu 4 từ cùng cấu tạo và cùng từ loại, hãy thu hẹp vào **nét nghĩa cốt lõi** (phạm trù y học vs tâm lý, hành động nhận thức vs hành động vật lý) hoặc **sắc thái phong cách** (Hán Việt trang trọng vs Thuần Việt khẩu ngữ; nghĩa tích cực vs tiêu cực).\n\n### Bảng quy trình lọc Phễu 3 Tầng trong 15 giây\n| Tầng lọc | Tiêu chí kiểm tra | Dấu hiệu nhận diện đáp án khác biệt | Ví dụ minh họa |\n| --- | --- | --- | --- |\n| **Tầng 1: Cấu tạo** | Từ láy vs Từ ghép; Đẳng lập vs Chính phụ; Trật tự Hán Việt | 3 từ là từ ghép chính phụ, 1 từ là từ ghép đẳng lập (hoặc 3 từ láy, 1 từ ghép) | *Xanh xao, Đỏ đắn, Vàng vọt, **Tươi tốt*** (3 từ láy vs 1 từ ghép) |\n| **Tầng 2: Từ loại** | Danh từ / Động từ / Tính từ / Hư từ | 3 từ là Tính từ chỉ tính chất, 1 từ là Động từ chỉ hoạt động | *Chăm chỉ, Cần cù, Kiên trì, **Học tập*** (3 Tính từ vs 1 Động từ) |\n| **Tầng 3a: Trường nghĩa** | Phạm trù sự vật, hiện tượng, trạng thái | 3 từ cùng trường nghĩa hẹp, 1 từ lạc sang lĩnh vực khác | *Cảm hàn, Cảm mạo, Cảm nhiễm, **Cảm nghiệm*** (Bệnh lý vs Tâm lý) |\n| **Tầng 3b: Sắc thái** | Trang trọng / Khẩu ngữ; Tích cực / Tiêu cực | 3 từ mang sắc thái trang trọng/tích cực, 1 từ khẩu ngữ/tiêu cực | *Hi sinh, Từ trần, Băng hà, **Chết tiệt*** (Nhã ngữ vs Khẩu ngữ) |",
   "coreFormulas": [
     {
@@ -30,7 +36,12 @@
     "focus": "Xác định nhanh 1 từ/cụm từ lạc nhóm trong 4 phương án ở phần câu đơn đầu đề thi HSA.",
     "tips": [
       "Khi gặp 4 từ có chữ đầu giống nhau (vd: *Bảo hộ, Bảo trợ, Bảo vệ, Bảo thủ*), hãy che chữ đầu đi và xét nghĩa của chữ thứ hai.",
-      "Đừng quên kiểm tra sắc thái biểu cảm (khen vs chê) và phong cách (Hán Việt trang trọng vs thuần Việt dân dã)."
+      "Đừng quên kiểm tra sắc thái biểu cảm (khen vs chê) và phong cách (Hán Việt trang trọng vs thuần Việt dân dã).",
+      "**Dạng 2 — Chiết tự 11 cặp Hán Việt dễ nhầm:** *Cứu cánh* (mục đích cuối cùng, ≠ phương tiện); *Yếu điểm* (điểm quan trọng nhất, ≠ điểm yếu/nhược điểm); *Bàng quan* (đứng ngoài thờ ơ, ≠ quan sát rộng); *Xán lạn* (≠ sáng lạng); *Vô hình trung* (≠ vô hình chung); *Tựu trung* (≠ tựu chung); *Khuyến mại* (cho đại lý BÁN) vs *Khuyến mãi* (cho khách MUA); *Tham quan* (≠ thăm quan); *Độc giả* (≠ đọc giả); *Chín muồi* (≠ chín mùi); *Trau dồi* (≠ trao dồi).",
+      "**Dạng 3 — Phễu lọc 3 tầng chọn từ khác loại:** Lọc từ trên xuống, dừng ngay ở tầng tách được 1 đáp án: **Tầng 1 (Cấu tạo từ):** Từ đơn / Ghép đẳng lập / Ghép chính phụ / Từ láy (vd: *mênh mông, bát ngát, bao la* là láy ≠ *rộng lớn* là ghép đẳng lập; Hán Việt chính–phụ *Học viện, Bạch mã* ≠ động–tân *Nhập gia*); **Tầng 2 (Từ loại):** Thực từ vs Hư từ (*với, mà, cơ* là tình thái từ ≠ *ra sao* đại từ nghi vấn); **Tầng 3 (Trường nghĩa & sắc thái):** *Cảm hàn, Cảm mạo, Cảm nhiễm* (bệnh lí) ≠ *Cảm nghiệm* (tâm lí); *Khiếm thính* (nhã ngữ Hán Việt) ≠ *lãng tai, điếc* (khẩu ngữ).",
+      "**Dạng 1 — Mẹo cắt Trạng ngữ kiểm tra CN–VN (10 giây):** Khi câu mở đầu bằng giới từ (*Qua..., Với..., Bằng..., Trong..., Thông qua..., Dưới...*) + cụm danh từ, hãy che phần TN đó lại; nếu sau dấu phẩy là động từ không có chủ thể $\\to$ **lỗi thiếu Chủ ngữ**.",
+      "**Lỗi thiếu Vị ngữ & Chập cấu trúc:** Soi cụm danh từ kéo dài chứa *\"mà...\"* hoặc cặp quan hệ từ (*Tuy... nhưng..., Vì... nên...*) xem có đủ nòng cốt CN–VN không. **Chập cấu trúc:** vừa có giới từ mở đầu (*Với, Trong, Ở...*), vừa nối trực tiếp động từ qua chữ *\"của\"* (vd: *\"Với tấm lòng nhân đạo của Nguyễn Du đã...\"*).",
+      "**Lỗi logic định lượng, bao hàm & quy chiếu:** Kiểm tra phép tính ẩn (diện tích $\\times \\frac{1}{2}$, năng suất $\\times 2 \\Rightarrow$ sản lượng giữ nguyên, không tăng gấp đôi; tổng các phần không vượt quá $1$); không xếp khác cấp độ ngang hàng (*\"báo in, phương tiện truyền thông\"*); tránh mơ hồ đại từ (*\"cậu ấy\"* khi có 2 tên người đứng trước)."
     ],
     "miniExample": "Trong nhóm *Lãng tai, Điếc, Nghễnh ngãng, Khiếm thính*, cả 4 từ đều chỉ tình trạng giảm thính lực (cùng trường nghĩa), nhưng **Khiếm thính** là từ Hán Việt mang sắc thái nhã ngữ, trang trọng, khác với 3 từ thuần Việt còn lại."
   },
@@ -38,56 +49,96 @@
     {
       "id": "ngu-van-hsa-03-q1",
       "question": "[M1] Chọn một từ **KHÔNG** cùng nhóm cấu tạo từ với các từ còn lại:",
-      "options": ["Xanh xao", "Đỏ đắn", "Tím tái", "Tươi tốt"],
+      "options": [
+        "Xanh xao",
+        "Đỏ đắn",
+        "Tím tái",
+        "Tươi tốt"
+      ],
       "correctIndex": 3,
       "explanation": "Đáp án D (Tươi tốt): Áp dụng Tầng 1 cấu tạo — *Xanh xao, Đỏ đắn, Tím tái* là các từ láy bộ phận; *Tươi tốt* là từ ghép đẳng lập (cả *tươi* và *tốt* đều có nghĩa độc lập)."
     },
     {
       "id": "ngu-van-hsa-03-q2",
       "question": "[M1] Chọn một từ mà nghĩa của nó **KHÔNG** cùng nhóm với các từ còn lại:",
-      "options": ["Thẩm định", "Đánh giá", "Nhận xét", "Sáng tác"],
+      "options": [
+        "Thẩm định",
+        "Đánh giá",
+        "Nhận xét",
+        "Sáng tác"
+      ],
       "correctIndex": 3,
       "explanation": "Đáp án D (Sáng tác): Áp dụng Tầng 3 trường nghĩa — 3 từ đầu chỉ hoạt động xem xét, đưa ra kết luận về giá trị của một sản phẩm có sẵn; *Sáng tác* là hoạt động tạo ra tác phẩm mới."
     },
     {
       "id": "ngu-van-hsa-03-q3",
       "question": "[M1] Chọn một từ **KHÔNG** cùng nhóm từ loại với các từ còn lại:",
-      "options": ["Kiên trì", "Nhẫn nại", "Cần mẫn", "Nỗ lực"],
+      "options": [
+        "Kiên trì",
+        "Nhẫn nại",
+        "Cần mẫn",
+        "Nỗ lực"
+      ],
       "correctIndex": 3,
       "explanation": "Đáp án D (Nỗ lực): Áp dụng Tầng 2 từ loại — *Kiên trì, Nhẫn nại, Cần mẫn* chủ yếu hoạt động như Tính từ chỉ phẩm chất; *Nỗ lực* thiên về Động từ/Danh từ chỉ sự cố gắng hành động (có thể dùng như *\"nỗ lực học tập\"*, không dùng *\"rất nỗ lực\"* tự nhiên bằng *\"rất kiên trì\"*)."
     },
     {
       "id": "ngu-van-hsa-03-q4",
       "question": "[M2] Chọn một từ mà nghĩa của nó **KHÔNG** cùng nhóm với các từ còn lại:",
-      "options": ["Khuyến khích", "Động viên", "Cổ vũ", "Cưỡng bức"],
+      "options": [
+        "Khuyến khích",
+        "Động viên",
+        "Cổ vũ",
+        "Cưỡng bức"
+      ],
       "correctIndex": 3,
       "explanation": "Đáp án D (Cưỡng bức): Áp dụng Tầng 3 sắc thái — 3 từ đầu mang nét nghĩa tác động tinh thần tích cực, tự nguyện; *Cưỡng bức* là ép buộc trái ý muốn."
     },
     {
       "id": "ngu-van-hsa-03-q5",
       "question": "[M2] Chọn từ có cấu tạo ngữ pháp **KHÔNG** cùng nhóm với các từ còn lại:",
-      "options": ["Quốc kỳ", "Quốc ca", "Quốc hoa", "Ái quốc"],
+      "options": [
+        "Quốc kỳ",
+        "Quốc ca",
+        "Quốc hoa",
+        "Ái quốc"
+      ],
       "correctIndex": 3,
       "explanation": "Đáp án D (Ái quốc): Áp dụng Tầng 1 cấu tạo Hán Việt — *Quốc kỳ, Quốc ca, Quốc hoa* có trật tự Phụ (*quốc*) + Chính (*kỳ, ca, hoa*); riêng *Ái quốc* có trật tự Chính (động từ *ái*) + Phụ (danh từ *quốc*)."
     },
     {
       "id": "ngu-van-hsa-03-q6",
       "question": "[M2] Chọn một từ **KHÔNG** cùng nhóm trường nghĩa với các từ còn lại:",
-      "options": ["Thị giác", "Thính giác", "Khứu giác", "Trực giác"],
+      "options": [
+        "Thị giác",
+        "Thính giác",
+        "Khứu giác",
+        "Trực giác"
+      ],
       "correctIndex": 3,
       "explanation": "Đáp án D (Trực giác): 3 từ đầu là các giác quan sinh học cụ thể (mắt, tai, mũi); *Trực giác* là khả năng nhận thức, phán đoán tức thời không qua suy luận logic."
     },
     {
       "id": "ngu-van-hsa-03-q7",
       "question": "[M2] Chọn một từ **KHÔNG** cùng nhóm sắc thái phong cách với các từ còn lại:",
-      "options": ["Phụ thân", "Thân mẫu", "Huynh trưởng", "Bố đẻ"],
+      "options": [
+        "Phụ thân",
+        "Thân mẫu",
+        "Huynh trưởng",
+        "Bố đẻ"
+      ],
       "correctIndex": 3,
       "explanation": "Đáp án D (Bố đẻ): 3 từ đầu là từ Hán Việt mang sắc thái trang trọng, cổ điển; *Bố đẻ* là từ thuần Việt mang sắc thái thông tục/hành chính đời thường."
     },
     {
       "id": "ngu-van-hsa-03-q8",
       "question": "[M3] Xét dãy từ: *Tham nhũng, Tham ô, Tham khảo, Tham lam*. Từ nào **KHÔNG** cùng nhóm nghĩa tiêu cực với các từ còn lại?",
-      "options": ["Tham nhũng", "Tham ô", "Tham khảo", "Tham lam"],
+      "options": [
+        "Tham nhũng",
+        "Tham ô",
+        "Tham khảo",
+        "Tham lam"
+      ],
       "correctIndex": 2,
       "explanation": "Đáp án C (Tham khảo): Trong *Tham nhũng, Tham ô, Tham lam*, yếu tố *tham* mang nghĩa ham muốn bất chính; trong *Tham khảo*, yếu tố *tham* nghĩa là tham gia, đối chiếu tìm hiểu (trung tính/tích cực)."
     },
@@ -106,7 +157,12 @@
     {
       "id": "ngu-van-hsa-03-q10",
       "question": "[M3] Xét dãy từ: *Bình minh, Hoàng hôn, Chạng vạng, Chập tối*. Từ nào **KHÔNG** cùng nhóm thời điểm trong ngày?",
-      "options": ["Bình minh", "Hoàng hôn", "Chạng vạng", "Chập tối"],
+      "options": [
+        "Bình minh",
+        "Hoàng hôn",
+        "Chạng vạng",
+        "Chập tối"
+      ],
       "correctIndex": 0,
       "explanation": "Đáp án A (Bình minh): Áp dụng Tầng 3 trường nghĩa — *Hoàng hôn, Chạng vạng, Chập tối* đều chỉ khoảng thời gian chuyển giao từ chiều sang tối; riêng *Bình minh* chỉ buổi sáng sớm khi mặt trời mọc."
     }

@@ -42,7 +42,11 @@
     "focus": "Hai xạ thủ bắn độc lập (đúng 1 người trúng, ít nhất 1 người trúng) và khảo sát hộ gia đình dùng công thức cộng $1 - P(A \\cup B)$ (Câu 41 & 42 Đề tham khảo HSA 2025).",
     "tips": [
       "Xác suất \"ít nhất 1 người trúng\" luôn tính bằng biến cố đối: $1 - P(\\overline{A})P(\\overline{B})$ cho nhanh và ít sai sót.",
-      "Khi điền đáp án HSA, đổi ngay xác suất thập phân về phân số tối giản (ví dụ $0,38 = \\frac{19}{50}$)."
+      "Khi điền đáp án HSA, đổi ngay xác suất thập phân về phân số tối giản (ví dụ $0,38 = \\frac{19}{50}$).",
+      "**Nhận diện 5 giây:** Quy trình nhiều giai đoạn hoặc phép thử y tế/sản xuất cho tỉ lệ nhiễm bệnh (phế phẩm) và tỉ lệ dương tính thật / dương tính giả, hỏi $P(A|B)$; hoặc cho $P(A), P(B), P(A \\cap \\overline{B})$ tìm $P(A|B)$.",
+      "**Bản chất dễ hiểu:** $P(A|B) = \\frac{P(A \\cap B)}{P(B)}$ là thu hẹp không gian mẫu xuống biến cố $B$. Dùng sơ đồ cây 2 tầng: tầng 1 là nguyên nhân, tầng 2 là kết quả xét nghiệm.",
+      "**Mẹo Casio lưu biến nhớ `A`:** Bước 1: tính xác suất toàn phần $P(B)$ (tổng tích xác suất các nhánh dẫn tới $B$) rồi lưu `STO -> A`. Bước 2: tính Bayes $P(A_k|B)$ bằng cách lấy tích xác suất nhánh $A_k$ chia cho `A`. Công thức tách nhanh: $P(A) = P(A \\cap B) + P(A \\cap \\overline{B})$. Trên `580` dùng `SHIFT ÷` ($nCr$), `MENU -> 7` (Binomial PD); trên `880` vào `CATALOG -> Probability` và `HOME -> Distribution`.",
+      "**Bẫy chết người:** (1) Đọc lướt số liệu bổ sung: đề cho \"âm tính với $99\\%$ ca không nhiễm\" thì dương tính giả là $1 - 0,99 = 1\\%$ (không bê nguyên $99\\%$); (2) Nhầm $P(A|B)$ với $P(B|A)$ và làm tròn sai chữ số thập phân."
     ],
     "miniExample": "60% thích bóng đá, 50% thích cầu lông, 25% thích cả hai $\\Rightarrow$ không thích môn nào là $1 - (0,6 + 0,5 - 0,25) = 0,15 = \\frac{3}{20}$."
   },
@@ -50,7 +54,10 @@
     "focus": "Mạch điện nối tiếp – song song và bảng Đúng/Sai kiểm tra sự khác biệt giữa xung khắc và độc lập.",
     "tips": [
       "Mạch nối tiếp sống khi TẤT CẢ linh kiện sống $\\rightarrow$ nhân xác suất sống; mạch song song sống khi ÍT NHẤT 1 linh kiện sống $\\rightarrow$ lấy $1$ trừ tích xác suất hỏng.",
-      "Muốn kiểm tra $A, B$ có độc lập không, tính trực tiếp $P(AB)$ rồi so với $P(A)\\cdot P(B)$."
+      "Muốn kiểm tra $A, B$ có độc lập không, tính trực tiếp $P(AB)$ rồi so với $P(A)\\cdot P(B)$.",
+      "**Sơ đồ cây 2 tầng & Casio:** Lưu xác suất toàn phần $P(B)$ vào biến nhớ `A` (`STO -> A`), sau đó chia xác suất nhánh mục tiêu cho `A` để ra xác suất Bayes chính xác tuyệt đối.",
+      "**Mẹo tách 2 biến cố:** Dùng $P(A \\cap B) = P(A) - P(A \\cap \\overline{B})$ khi đề cho phần bù.",
+      "**Bẫy chết người:** Nhầm tỉ lệ âm tính thật ($99\\%$) thành dương tính giả (thực chất là $1 - 99\\% = 1\\%$) hoặc đảo ngược $P(A|B)$ và $P(B|A)$."
     ],
     "miniExample": "Gieo xúc xắc: $A=\\{2;4;6\\}$ và $B=\\{3;6\\}$ có $P(AB)=\\frac{1}{6}=\\frac{1}{2}\\cdot\\frac{1}{3}$ nên độc lập, nhưng $A\\cap B=\\{6\\}\\ne\\emptyset$ nên không xung khắc."
   },

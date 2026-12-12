@@ -7,7 +7,14 @@
   "examScope": "BOTH",
   "visualModelId": "casio-master-academy",
   "estimatedMinutes": 15,
-  "tags": ["Casio", "Số học", "Dãy số", "Spreadsheet", "FACT", "GCD"],
+  "tags": [
+    "Casio",
+    "Số học",
+    "Dãy số",
+    "Spreadsheet",
+    "FACT",
+    "GCD"
+  ],
   "essence3Min": "Phần Tư duy Toán học TSA thường xuyên có các câu Số học (chia hết, đồng dư, ước chung) và Dãy số truy hồi. Đây là đất diễn của 2 kỹ thuật:\n\n- **Số học nhanh:**\n  - Chia có dư `÷R`: `580` bấm `[ALPHA] [÷R]`; `880` vào `[CATALOG] → Numeric Calc → Remainder`.\n  - Phân tích thừa số nguyên tố `FACT`: `580` bấm `số = [SHIFT] [FACT]`; `880` bấm `số [EXE] [FORMAT] → Prime Factor`.\n  - Tìm `GCD` / `LCM`: `580` bấm `[ALPHA] [×]` / `[ALPHA] [÷]`; `880` vào `[CATALOG] → Numeric Calc`.\n- **Dãy truy hồi $u_{n+1} = f(u_n)$:**\n  - `580VN X`: Gán $u_1$ bằng `u₁ =`, sau đó nhập `f(Ans)` và bấm `=` liên tiếp để đếm $u_2, u_3\\dots$\n  - `fx-880BTG` (**Độc quyền `Spreadsheet`**): Nhập `A1 = u₁`, `A2 = f(A1)`, dùng `[TOOLS] → Fill Formula` kéo xuống `A45` để xem trọn 45 số hạng trong 10 giây!",
   "coreFormulas": [
     {
@@ -41,7 +48,11 @@
   "tsaStream": {
     "focus": "Trọng tâm TSA: Tận dụng Spreadsheet trên fx-880BTG hoặc biến đếm trên 580 để kiểm tra quy luật chu kỳ đồng dư.",
     "tips": [
-      "Với câu tìm chữ số tận cùng hoặc số dư của $a^n$ khi chia $m$, dùng `Spreadsheet` hoặc `Ans` nhân lặp kết hợp `Remainder(..., m)` để thấy ngay chu kỳ lặp."
+      "Với câu tìm chữ số tận cùng hoặc số dư của $a^n$ khi chia $m$, dùng `Spreadsheet` hoặc `Ans` nhân lặp kết hợp `Remainder(..., m)` để thấy ngay chu kỳ lặp.",
+      "**Nhận diện 5 giây:** Lũy thừa cực lớn tìm số dư (như $3^{2026} + 5^{2026} \\bmod 8$), tìm số mũ của thừa số nguyên tố $p$ trong $n!$, đếm số chữ số $0$ tận cùng của $2024!$, hoặc tìm $n \\in \\mathbb{N}$ để $\\frac{3n+7}{n-1}$ nguyên.",
+      "**Bản chất dễ hiểu:** Đồng dư $a \\equiv r \\pmod m$ tìm chu kỳ lặp của số dư (đưa về $a^k \\equiv \\pm 1 \\pmod m$). Với $n!$, công thức Legendre đếm bội của $p, p^2, p^3, \\dots \\le n$.",
+      "**Mẹo giải nhanh:** (1) Lũy thừa lớn: $3^2 = 9 \\equiv 1 \\pmod 8,\\; 5^2 = 25 \\equiv 1 \\pmod 8 \\Rightarrow 3^{2026} + 5^{2026} = (3^2)^{1013} + (5^2)^{1013} \\equiv 2 \\pmod 8$. (2) Legendre: $v_p(n!) = \\sum_{k\\ge 1} \\lfloor \\frac{n}{p^k} \\rfloor$; số chữ số $0$ tận cùng của $n!$ bằng $v_5(n!)$ (với $2024!$: $404 + 80 + 16 + 3 = 503$). (3) Tách phần nguyên $\\frac{3n+7}{n-1} = 3 + \\frac{10}{n-1} \\Rightarrow n-1 \\in \\text{Ư}(10)$.",
+      "**Bẫy chết người:** (1) Quên $n = 0 \\in \\mathbb{N}$ khi $n - 1 = -1$ (sẽ đếm thiếu 1 nghiệm); (2) Khi dùng Fermat nhỏ $a^{p-1} \\equiv 1 \\pmod p$ phải kiểm tra $p$ nguyên tố và $\\gcd(a, p) = 1$."
     ],
     "miniExample": "Phân tích $2026 = 2 \\times 1013$ bằng phím `FACT` chỉ mất 1 giây."
   },
@@ -49,42 +60,72 @@
     {
       "id": "casio7-q1",
       "question": "[M1] Cho dãy số $u_1 = 2$ và $u_{n+1} = 3u_n - 1$ ($n \\ge 1$). Giá trị của số hạng $u_5$ là:",
-      "options": ["$41$", "$81$", "$122$", "$365$"],
+      "options": [
+        "$41$",
+        "$81$",
+        "$122$",
+        "$365$"
+      ],
       "correctIndex": 2,
       "explanation": "Bấm `2 =`, rồi nhập `3 Ans - 1 =` bấm 4 lần liên tiếp: $u_1 = 2 \\to u_2 = 5 \\to u_3 = 14 \\to u_4 = 41 \\to u_5 = 122$. Các giá trị $41$ là $u_4$, $365$ là $u_6$, và $81$ là sai."
     },
     {
       "id": "casio7-q2",
       "question": "[M1] Ứng dụng độc quyền trên Casio fx-880BTG giúp kéo công thức tính cùng lúc 45 số hạng của dãy số và tổng dãy số là:",
-      "options": ["`Table`", "`Spreadsheet`", "`Distribution`", "`Verify`"],
+      "options": [
+        "`Table`",
+        "`Spreadsheet`",
+        "`Distribution`",
+        "`Verify`"
+      ],
       "correctIndex": 1,
       "explanation": "`Spreadsheet` (Bảng tính) trên fx-880BTG cho phép nhập công thức `=3*A1-1` và dùng `Fill Formula` kéo 45 dòng. `Table` chỉ lập bảng hàm tường minh $f(x)$; `Distribution` dùng cho phân phối xác suất; `Verify` dùng kiểm tra đúng/sai."
     },
     {
       "id": "casio7-q3",
       "question": "[M1] Trên Casio fx-580VN X, để phân tích số $N = 360$ ra thừa số nguyên tố, ta thực hiện tổ hợp phím nào sau khi bấm `360 =`?",
-      "options": ["`[SHIFT] + [FACT]`", "`[ALPHA] + [÷R]`", "`[OPTN] + [2]`", "`[SHIFT] + [CALC]`"],
+      "options": [
+        "`[SHIFT] + [FACT]`",
+        "`[ALPHA] + [÷R]`",
+        "`[OPTN] + [2]`",
+        "`[SHIFT] + [CALC]`"
+      ],
       "correctIndex": 0,
       "explanation": "Sau khi bấm `360 =`, bấm `[SHIFT] + [FACT]` (trên phím `° ' ''`) máy trả về $2^3 \\times 3^2 \\times 5$. `[ALPHA] + [÷R]` là chia có dư; `[OPTN] + [2]` là kết quả thống kê; `[SHIFT] + [CALC]` là `SOLVE`."
     },
     {
       "id": "casio7-q4",
       "question": "[M2] Điền đáp án số: Cho dãy số $u_1 = 1$, $u_{n+1} = 2u_n + 3$ ($n \\ge 1$). Tổng $6$ số hạng đầu tiên $S_6 = u_1 + u_2 + \\dots + u_6$ bằng bao nhiêu?",
-      "options": ["$234$", "$125$", "$109$", "$487$"],
+      "options": [
+        "$234$",
+        "$125$",
+        "$109$",
+        "$487$"
+      ],
       "correctIndex": 0,
       "explanation": "Lập `Spreadsheet` (`A1 = 1, B1 = 1`, `A2 = 2*A1+3`, `B2 = B1+A2`) hoặc bấm tay: $u_1=1, u_2=5, u_3=13, u_4=29, u_5=61, u_6=125$. Tổng $S_6 = 1 + 5 + 13 + 29 + 61 + 125 = 234$. Số $125$ là $u_6$ (quên tính tổng); $109$ là $S_5$; $487$ là $S_7$."
     },
     {
       "id": "casio7-q5",
       "question": "[M2] Dùng phép chia lấy dư (`÷R` hoặc `Remainder`) để tìm chu kỳ đồng dư, số dư của phép chia $2^{2026}$ cho $7$ bằng:",
-      "options": ["$2$", "$4$", "$1$", "$6$"],
+      "options": [
+        "$2$",
+        "$4$",
+        "$1$",
+        "$6$"
+      ],
       "correctIndex": 0,
       "explanation": "Ta có $2^1 \\equiv 2$, $2^2 \\equiv 4$, $2^3 = 8 \\equiv 1 \\pmod 7$, chu kỳ lặp $T = 3$. Bấm `2026 ÷R 3` được thương $675$ dư $1$. Do đó $2^{2026} \\equiv 2^1 = 2 \\pmod 7$. Các số $4, 1, 6$ đều sai."
     },
     {
       "id": "casio7-q6",
       "question": "[M2] Dùng phím `FACT` phân tích số $2520$ ra thừa số nguyên tố, số lượng ước nguyên dương của $2520$ là:",
-      "options": ["$48$", "$24$", "$36$", "$12$"],
+      "options": [
+        "$48$",
+        "$24$",
+        "$36$",
+        "$12$"
+      ],
       "correctIndex": 0,
       "explanation": "Bấm `2520 = SHIFT FACT` được $2520 = 2^3 \\times 3^2 \\times 5^1 \\times 7^1$. Số ước nguyên dương là $(3+1)(2+1)(1+1)(1+1) = 4 \\cdot 3 \\cdot 2 \\cdot 2 = 48$. Các đáp án $24, 36, 12$ đều đếm thiếu."
     },
@@ -103,14 +144,24 @@
     {
       "id": "casio7-q8",
       "question": "[M3] Điền đáp án số: Cho dãy số xác định bởi $u_1 = 2$, $u_{n+1} = \\frac{u_n + 2}{u_n + 1}$ ($n \\ge 1$). Dùng Casio bấm lặp tìm $u_5$ dưới dạng phân số tối giản $\\frac{a}{b}$, giá trị $a + b$ bằng bao nhiêu?",
-      "options": ["$99$", "$70$", "$41$", "$58$"],
+      "options": [
+        "$99$",
+        "$70$",
+        "$41$",
+        "$58$"
+      ],
       "correctIndex": 0,
       "explanation": "Bấm `2 =`, rồi nhập `(Ans + 2) ÷ (Ans + 1) =` liên tiếp: $u_1 = 2$; $u_2 = \\frac{4}{3}$; $u_3 = \\frac{10}{7}$; $u_4 = \\frac{24}{17}$; $u_5 = \\frac{58}{41}$. Vì $\\text{ƯCLN}(58, 41) = 1$, phân số đã tối giản nên $a = 58, b = 41 \\Rightarrow a + b = 99$. Các số $41, 58$ là mẫu/tử riêng lẻ, $70$ sai."
     },
     {
       "id": "casio7-q9",
       "question": "[M3] Cho dãy số tuần hoàn theo chu kỳ đồng dư: $u_1 = 3$, $u_{n+1} = (2u_n + 1) \\bmod 11$. Bằng cách dùng `Ans` hoặc `Spreadsheet` tìm chu kỳ lặp, giá trị của $u_{2027}$ là:",
-      "options": ["$2$", "$7$", "$4$", "$3$"],
+      "options": [
+        "$2$",
+        "$7$",
+        "$4$",
+        "$3$"
+      ],
       "correctIndex": 0,
       "explanation": "Tính liên tiếp theo chu kỳ đồng dư $\\bmod 11$: $u_1 = 3$; $u_2 = 7$; $u_3 = 4$; $u_4 = 9$; $u_5 = 8$; $u_6 = 6$; $u_7 = 2$; $u_8 = 5$; $u_9 = 0$; $u_{10} = 1$; $u_{11} = 3 = u_1$. Chu kỳ lặp là $T = 10$. Bấm `2027 ÷R 10` được thương $202$ dư $7$, suy ra $u_{2027} = u_7 = 2$. Các số $7, 4, 3$ ứng với $u_2, u_3, u_1$ đều sai."
     },

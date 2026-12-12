@@ -6,7 +6,12 @@
   "scope": "BOTH",
   "examScope": "BOTH",
   "estimatedMinutes": 16,
-  "tags": ["Vật lí 10", "Tròn đều", "Lực hướng tâm", "Vệ tinh"],
+  "tags": [
+    "Vật lí 10",
+    "Tròn đều",
+    "Lực hướng tâm",
+    "Vệ tinh"
+  ],
   "essence3Min": "Khi buộc viên tẩy vào dây rồi quay đều thành vòng tròn, độ lớn tốc độ không đổi nhưng vật vẫn có gia tốc bởi hướng của vectơ vận tốc tiếp tuyến luôn bị bẻ cong liên tục. Để bẻ cong quỹ đạo thẳng tự nhiên (do quán tính) thành đường tròn, phải có một hợp lực kéo liên tục vào tâm — chính là **lực hướng tâm**.\n\nNếu dây đột ngột đứt, mất lực hướng tâm, vật sẽ lao thẳng theo phương tiếp tuyến chứ không bay thẳng từ tâm ra ngoài. Lực hướng tâm không phải lực mới riêng biệt, mà là vai trò do lực ma sát nghỉ (ô tô vào cua), lực hấp dẫn (vệ tinh quay quanh Trái Đất), hay hợp lực trọng lực – phản lực (qua cầu vồng) đảm nhận.",
   "coreFormulas": [
     {
@@ -24,7 +29,8 @@
     "focus": "Trọng tâm HSA Q02: Đổi tốc độ quay $\\text{vòng/phút} \\to \\omega, v, a_{ht}$, so sánh kim đồng hồ và tính nhanh lực ép ở đỉnh cầu vồng.",
     "tips": [
       "Bẫy đếm phát biểu: trong chuyển động tròn đều, cả $\\vec{v}$ và $\\vec{a}_{ht}$ có **độ lớn không đổi** nhưng **phương và chiều đổi liên tục**.",
-      "Kim giây ($T = 60\\text{ s}$), kim phút ($T = 3600\\text{ s}$), kim giờ ($T = 43\\,200\\text{ s}$)."
+      "Kim giây ($T = 60\\text{ s}$), kim phút ($T = 3600\\text{ s}$), kim giờ ($T = 43\\,200\\text{ s}$).",
+      "**Bẫy Đổi Đơn Vị SI & Quy ước Chết người:** (1) $T(\\text{K}) = t(^\\circ\\text{C}) + 273$; (2) $1\\text{ lít} = 10^{-3}\\text{ m}^3$, $1\\text{ cm}^2 = 10^{-4}\\text{ m}^2$, $1\\text{ atm} \\approx 1,013\\cdot 10^5\\text{ Pa}$; (3) Trong $\\Delta U = A + Q$: Hệ nhận ($Q > 0, A > 0$), Hệ tỏa/thực hiện công ($Q < 0, A < 0$); (4) Góc $\\alpha$ trong $\\Phi = BS\\cos\\alpha$ là góc giữa $\\vec{B}$ và **pháp tuyến $\\vec{n}$** (nếu cho góc $\\beta$ với mặt khung thì $\\alpha = 90^\\circ - \\beta$)."
     ],
     "miniExample": "Đĩa quay $120\\text{ vòng/phút} \\Rightarrow f = 2\\text{ Hz} \\Rightarrow \\omega = 4\\pi\\text{ rad/s}$."
   },
@@ -32,7 +38,8 @@
     "focus": "Trọng tâm TSA: Bối cảnh kỹ thuật & thiên văn (đường cua nghiêng cao tốc, vệ tinh quỹ đạo tròn $G\\frac{Mm}{r^2} = m\\omega^2 r$, máy li tâm tạo gia tốc gấp nghìn lần $g$).",
     "tips": [
       "Trên khúc cua đường phẳng, nếu trời mưa làm $\\mu_n$ giảm $4$ lần thì $v_{\\max} = \\sqrt{\\mu_n g r}$ giảm $2$ lần.",
-      "Vệ tinh quay quanh Trái Đất có lực hấp dẫn đóng vai trò lực hướng tâm."
+      "Vệ tinh quay quanh Trái Đất có lực hấp dẫn đóng vai trò lực hướng tâm.",
+      "**Bẫy Đổi Đơn Vị SI & Quy ước Chết người:** (1) $T(\\text{K}) = t(^\\circ\\text{C}) + 273$; (2) $1\\text{ lít} = 10^{-3}\\text{ m}^3$, $1\\text{ cm}^2 = 10^{-4}\\text{ m}^2$, $1\\text{ atm} \\approx 1,013\\cdot 10^5\\text{ Pa}$; (3) Trong $\\Delta U = A + Q$: Hệ nhận ($Q > 0, A > 0$), Hệ tỏa/thực hiện công ($Q < 0, A < 0$); (4) Góc $\\alpha$ trong $\\Phi = BS\\cos\\alpha$ là góc giữa $\\vec{B}$ và **pháp tuyến $\\vec{n}$** (nếu cho góc $\\beta$ với mặt khung thì $\\alpha = 90^\\circ - \\beta$)."
     ],
     "miniExample": "Ô tô $1000\\text{ kg}$ chạy $10\\text{ m/s}$ qua đỉnh cầu vồng bán kính $50\\text{ m}$ ($g = 10\\text{ m/s}^2$) nén lên cầu lực $N = 1000(10 - 2) = 8\\text{ kN}$."
   },
@@ -40,21 +47,36 @@
     {
       "id": "vl10-c6-q1",
       "question": "[M1] Một đĩa nhạc quay đều với tốc độ $120\\text{ vòng/phút}$. Tốc độ góc của đĩa bằng:",
-      "options": ["$2\\pi\\text{ rad/s}$", "$4\\pi\\text{ rad/s}$", "$120\\pi\\text{ rad/s}$", "$240\\pi\\text{ rad/s}$"],
+      "options": [
+        "$2\\pi\\text{ rad/s}$",
+        "$4\\pi\\text{ rad/s}$",
+        "$120\\pi\\text{ rad/s}$",
+        "$240\\pi\\text{ rad/s}$"
+      ],
       "correctIndex": 1,
       "explanation": "$f = \\frac{120}{60} = 2\\text{ Hz} \\Rightarrow \\omega = 2\\pi f = 4\\pi\\text{ rad/s}$."
     },
     {
       "id": "vl10-c6-q2",
       "question": "[M1] Ô tô $1000\\text{ kg}$ chạy đều qua khúc cua tròn phẳng bán kính $r = 50\\text{ m}$ với tốc độ $v = 10\\text{ m/s}$. Độ lớn lực hướng tâm tác dụng lên ô tô là:",
-      "options": ["$200\\text{ N}$", "$1000\\text{ N}$", "$2000\\text{ N}$", "$5000\\text{ N}$"],
+      "options": [
+        "$200\\text{ N}$",
+        "$1000\\text{ N}$",
+        "$2000\\text{ N}$",
+        "$5000\\text{ N}$"
+      ],
       "correctIndex": 2,
       "explanation": "$F_{ht} = m\\frac{v^2}{r} = 1000\\cdot \\frac{100}{50} = 2000\\text{ N}$."
     },
     {
       "id": "vl10-c6-q3",
       "question": "[M2] Trên đồng hồ treo tường, kim giây và kim phút có cùng chiều dài $6\\text{ cm}$. Tỉ số tốc độ dài đầu mút kim giây và kim phút là:",
-      "options": ["12", "24", "60", "3600"],
+      "options": [
+        "12",
+        "24",
+        "60",
+        "3600"
+      ],
       "correctIndex": 2,
       "explanation": "$\\frac{v_{\\text{giây}}}{v_{\\text{phút}}} = \\frac{T_{\\text{phút}}}{T_{\\text{giây}}} = \\frac{3600}{60} = 60$."
     },
@@ -73,7 +95,12 @@
     {
       "id": "vl10-c6-q5",
       "question": "[M3] Ô tô $m = 1000\\text{ kg}$ chạy tốc độ $v = 10\\text{ m/s}$ qua đỉnh cầu vồng lên dạng cung tròn bán kính $R = 50\\text{ m}$ ($g = 10\\text{ m/s}^2$). Áp lực ô tô nén lên mặt cầu tại đỉnh là:",
-      "options": ["$6\\text{ kN}$", "$8\\text{ kN}$", "$10\\text{ kN}$", "$12\\text{ kN}$"],
+      "options": [
+        "$6\\text{ kN}$",
+        "$8\\text{ kN}$",
+        "$10\\text{ kN}$",
+        "$12\\text{ kN}$"
+      ],
       "correctIndex": 1,
       "explanation": "$N = m\\left(g - \\frac{v^2}{R}\\right) = 1000(10 - 2) = 8000\\text{ N} = 8\\text{ kN}$."
     }

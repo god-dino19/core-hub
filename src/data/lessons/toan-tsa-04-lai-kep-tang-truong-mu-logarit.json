@@ -5,7 +5,12 @@
   "title": "Tư duy TSA: Lãi kép, Trả góp Ngân hàng & Mô hình Tăng trưởng Mũ",
   "scope": "TSA_ONLY",
   "estimatedMinutes": 15,
-  "tags": ["Toán TSA", "Lãi kép", "Mũ-Logarit", "Tài chính"],
+  "tags": [
+    "Toán TSA",
+    "Lãi kép",
+    "Mũ-Logarit",
+    "Tài chính"
+  ],
   "essence3Min": "Bài toán **Lãi kép, Trả góp, Khấu hao tài sản, Tăng trưởng dân số/vi khuẩn** xuất hiện với tần suất cực cao trong **Tư duy Toán học TSA** vì gắn trực tiếp với đời sống tài chính & khoa học.\n\nĐiểm cốt lõi cần phân biệt rạch ròi:\n1. **Gửi 1 lần (Lãi kép cơ bản):** Sau $n$ kì hạn, $T_n = A(1 + r)^n$.\n2. **Gửi đều đặn hằng kì (Tiết kiệm định kì):** Đầu mỗi kì gửi $A$, lãi suất $r$/kì: $T_n = \\frac{A(1+r)}{r}\\left[(1+r)^n - 1\\right]$.\n3. **Vay trả góp (Niên kim cố định):** Vay $A$, mỗi kì trả $X$: $X = \\frac{A \\cdot r(1+r)^n}{(1+r)^n - 1}$.\n4. **Tăng trưởng / Phân rã liên tục:** $N(t) = N_0 \\cdot e^{kt}$ hoặc $N_0 \\cdot 2^{-t/T}$.\n\n| Tình huống thực tế | Lỗi sai hay mất điểm oan |\n| --- | --- |\n| Lãi suất $6\\%/\\text{năm}$ ghép lãi **theo tháng** | Quên chia $r_{\\text{tháng}} = \\frac{6\\%}{12} = 0{,}5\\%$, và quên đổi $n$ sang **số tháng** |\n| \"Sau ít nhất bao nhiêu năm số tiền **vượt quá** $M$\" | Giải ra $n = 8{,}2$ rồi làm tròn xuống $8$ (đúng phải làm tròn lên $9$!) |\n| Gửi tiền **đầu tháng** vs **cuối tháng** | Gửi đầu tháng có thêm 1 lần nhân $(1+r)$ ở tử số |",
   "coreFormulas": [
     {
@@ -38,7 +43,11 @@
     "focus": "Đọc chính xác đơn vị kì hạn (tháng/quý/năm), phân biệt gửi 1 lần vs gửi định kì vs trả góp, bấm máy Casio nhanh trong 30 giây.",
     "tips": [
       "Luôn quy đổi **lãi suất $r$** và **số kì $n$** về cùng một đơn vị thời gian (thường là tháng hoặc quý) trước khi thay vào công thức.",
-      "Với câu trả góp, dùng công thức nghiệm $X = \\frac{A \\cdot r(1+r)^n}{(1+r)^n - 1}$ bấm thẳng trên Casio để tránh sai sót."
+      "Với câu trả góp, dùng công thức nghiệm $X = \\frac{A \\cdot r(1+r)^n}{(1+r)^n - 1}$ bấm thẳng trên Casio để tránh sai sót.",
+      "**Nhận diện 5 giây:** Mệnh đề kéo theo $P \\Rightarrow Q$, bài toán \"ít nhất bao nhiêu phần tử để chắc chắn có $k$ phần tử cùng tính chất\" (Dirichlet), hoặc gửi tiết kiệm / vay trả góp.",
+      "**Bản chất Logic & Dirichlet:** (1) $P \\Rightarrow Q$ chỉ **sai** duy nhất khi $P$ đúng và $Q$ sai; mệnh đề phản đảo $\\overline{Q} \\Rightarrow \\overline{P}$ tương đương logic với $P \\Rightarrow Q$ (còn đảo $Q \\Rightarrow P$ thì không). (2) Dirichlet: xét trường hợp xui xẻo nhất mỗi nhóm có tối đa $k-1$ phần tử rồi cộng 1 $\\Rightarrow m(k-1) + 1$.",
+      "**Mẹo Lãi kép & Trả góp:** Công thức trả góp $X = \\frac{A\\cdot r(1+r)^n}{(1+r)^n - 1}$; kiểm tra nhanh bằng vòng lặp $\\text{Ans}\\times(1+r) - X$ trên Casio.",
+      "**Bẫy chết người:** Đề cho lãi suất $6\\%$/năm nhưng ghép lãi theo tháng phải đổi $r_{\\text{tháng}} = 0,005$; đồng thời phân biệt gửi đầu kỳ vs trả cuối kỳ."
     ],
     "miniExample": "Gửi $100$ triệu lãi suất $0{,}5\\%/\\text{tháng}$. Sau 1 năm (12 tháng) thu được $100(1{,}005)^{12} \\approx 106{,}17$ triệu đồng."
   },
@@ -58,14 +67,24 @@
     {
       "id": "tsa-m04-q2",
       "question": "[M1] Một người gửi $100$ triệu đồng vào ngân hàng theo thể thức lãi kép với lãi suất $0{,}5\\%/\\text{tháng}$. Sau đúng $1$ năm ($12$ tháng), tổng số tiền người đó nhận được gần nhất với:",
-      "options": ["$106{,}17$ triệu đồng", "$106{,}00$ triệu đồng", "$160{,}00$ triệu đồng", "$105{,}12$ triệu đồng"],
+      "options": [
+        "$106{,}17$ triệu đồng",
+        "$106{,}00$ triệu đồng",
+        "$160{,}00$ triệu đồng",
+        "$105{,}12$ triệu đồng"
+      ],
       "correctIndex": 0,
       "explanation": "Áp dụng công thức lãi kép $T_{12} = 100(1 + 0{,}005)^{12} \\approx 106{,}16778 \\approx 106{,}17$ triệu đồng. $106{,}00$ là lỗi tính lãi đơn ($100 + 100\\cdot 0{,}5\\% \\cdot 12$); $160{,}00$ là lỗi nhập nhầm $r = 5\\%$; $105{,}12$ sai."
     },
     {
       "id": "tsa-m04-q3",
       "question": "[M1] Một đồng vị phóng xạ có chu kỳ bán rã $T = 10$ ngày. Ban đầu có $80\\text{ g}$ đồng vị này. Sau $30$ ngày, khối lượng đồng vị còn lại là:",
-      "options": ["$10\\text{ g}$", "$20\\text{ g}$", "$40\\text{ g}$", "$5\\text{ g}$"],
+      "options": [
+        "$10\\text{ g}$",
+        "$20\\text{ g}$",
+        "$40\\text{ g}$",
+        "$5\\text{ g}$"
+      ],
       "correctIndex": 0,
       "explanation": "Sau $t = 30$ ngày $= 3$ chu kỳ bán rã ($30/10 = 3$), khối lượng còn lại là $m = 80 \\cdot 2^{-3} = \\frac{80}{8} = 10\\text{ g}$. $40\\text{ g}$ và $20\\text{ g}$ ứng với $1$ và $2$ chu kỳ; $5\\text{ g}$ ứng với $4$ chu kỳ."
     },
@@ -96,7 +115,12 @@
     {
       "id": "tsa-m04-q6",
       "question": "[M2] Điền đáp án số: Một người gửi tiết kiệm đầu mỗi tháng $5$ triệu đồng vào ngân hàng với lãi suất $0{,}5\\%/\\text{tháng}$. Hỏi ngay sau $12$ tháng (trước lần gửi thứ 13), tổng số tiền người đó có được là bao nhiêu triệu đồng (làm tròn đến hàng phần trăm)?",
-      "options": ["$61{,}99$", "$60{,}00$", "$61{,}68$", "$63{,}41$"],
+      "options": [
+        "$61{,}99$",
+        "$60{,}00$",
+        "$61{,}68$",
+        "$63{,}41$"
+      ],
       "correctIndex": 0,
       "explanation": "Áp dụng công thức gửi định kì đầu mỗi tháng: $T_{12} = \\frac{5(1{,}005)}{0{,}005}\\left[(1{,}005)^{12} - 1\\right] \\approx 61{,}986... \\approx 61{,}99$ triệu đồng. $60{,}00$ là tiền gốc không lãi ($5\\times 12$); $61{,}68$ là công thức gửi **cuối** tháng (thiếu nhân $1{,}005$); $63{,}41$ sai."
     },

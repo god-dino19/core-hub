@@ -7,7 +7,12 @@
   "examScope": "HSA_ONLY",
   "visualModelId": "lit-sentence-xray",
   "estimatedMinutes": 18,
-  "tags": ["Ngữ văn 10-12", "Chỉ HSA", "Sửa lỗi câu", "Ngữ pháp - Logic"],
+  "tags": [
+    "Ngữ văn 10-12",
+    "Chỉ HSA",
+    "Sửa lỗi câu",
+    "Ngữ pháp - Logic"
+  ],
   "essence3Min": "Một câu Tiếng Việt chuẩn mực giống như một chiếc xe có đủ **đầu xe (Chủ ngữ)** và **động cơ (Vị ngữ)**. Có **4 nhóm bệnh kinh điển** khiến câu văn bị sai:\n\n1. **Cụt Chủ ngữ hoặc cụt Vị ngữ:** Mở đầu câu bằng *\"Qua...\", \"Bằng...\", \"Với...\"* biến cả cụm danh từ thành Trạng ngữ, rồi viết tiếp ngay động từ mà quên Chủ ngữ. Hoặc viết cụm danh từ dài có *\"mà...\"* ở giữa rồi chấm câu luôn mà quên Vị ngữ.\n2. **Chập cấu trúc:** Ghép gượng ép 2 câu đúng làm một.\n3. **Sai quan hệ từ & trật tự thời gian:** Dùng lệch cặp từ nối (*\"Tuy... nên...\"* thay vì *\"Tuy... nhưng...\"*).\n4. **Sai Logic & Mơ hồ quy chiếu:** Sai phép tính toán học (chia 3 phần mà phần nào cũng đòi *\"một nửa\"*), hoặc dùng *\"cậu ấy, anh ta\"* khi phía trước có 2 người cùng giới.\n\n### Bảng kít cấp cứu 6 lỗi sai câu Tiếng Việt\n| Loại lỗi sai | Dấu hiệu nhận diện ngay trên đề | Ví dụ câu sai kinh điển | Cách sửa chuẩn xác |\n| --- | --- | --- | --- |\n| **Thiếu Chủ ngữ (thừa Trạng ngữ)** | Đầu câu có *Qua, Bằng, Với, Thông qua, Dưới, Ở...* + Danh từ, sau đó là Động từ luôn | *\"Qua báo cáo khảo sát của nhóm đã cho thấy mức độ quan tâm...\"* | Bỏ *\"Qua\"* (biến *\"Báo cáo...\"* thành CN), hoặc thêm CN sau dấu phẩy |\n| **Thiếu Vị ngữ** | Câu rất dài nhưng chỉ là 1 Cụm danh từ chứa *\"mà...\"* hoặc thành phần chêm xen | *\"Những bức ảnh về làng nghề mà nhóm học sinh đã chụp.\"* | Bổ sung Vị ngữ chính ở cuối: *\"...được trưng bày tại thư viện.\"* |\n| **Thiếu vế câu ghép** | Đầu câu có *\"Mặc dù...\", \"Tuy...\", \"Vì...\"* nhưng sau dấu phẩy không có vế chính | *\"Mặc dù dịch bệnh phức tạp, gây ảnh hưởng nặng nề đến kinh tế.\"* | Bỏ *\"Mặc dù\"* hoặc thêm vế chính tương phản sau dấu phẩy |\n| **Sai quan hệ từ** | Phối hợp lệch cặp từ nối nhượng bộ với nguyên nhân – kết quả | *\"Tuy nhà nghèo nên Lan vẫn học rất giỏi.\"* | Sửa *\"nên\"* thành *\"nhưng\"* để đúng quan hệ tương phản |\n| **Sai trật tự / Logic** | Thứ tự hành động phi thực tế, hoặc số liệu tỉ lệ mâu thuẫn phép tính | *\"Anh ta đóng cửa xe ô tô lại, ngồi vào trước vô lăng và nổ máy.\"* | Đảo lại: ngồi vào vô lăng $\\to$ đóng cửa xe $\\to$ nổ máy |\n| **Mơ hồ quy chiếu** | Có 2 đối tượng cùng giới/ngôi ở vế trước, vế sau dùng *\"cậu ấy / anh ấy / nó\"* | *\"Khi Nam gặp Hùng ở thư viện, cậu ấy đang ôm chồng sách.\"* | Thay *\"cậu ấy\"* bằng tên riêng cụ thể (*Nam* hoặc *Hùng*) |",
   "coreFormulas": [
     {
@@ -20,20 +25,30 @@
     "focus": "Trọng tâm HSA (4–6 câu trong 25 câu đơn Phần 2): Nhận diện lỗi sai ngữ pháp/logic/quy chiếu hoặc chọn câu đúng chuẩn.",
     "tips": [
       "Bẫy phổ biến của HSA là **lỗi sai logic toán học** ẩn trong câu văn rất mượt về ngữ pháp: vd *\"diện tích giảm một nửa, năng suất tăng gấp đôi nên tổng sản lượng tăng gần gấp đôi\"* ($\\frac{1}{2} \\times 2 = 1$, sản lượng giữ nguyên!).",
-      "Với trạng ngữ rút gọn đầu câu (*\"Vừa đi học về, con Vện...\"*), chủ thể hành động mặc định trùng với Chủ ngữ đứng sau dấu phẩy."
+      "Với trạng ngữ rút gọn đầu câu (*\"Vừa đi học về, con Vện...\"*), chủ thể hành động mặc định trùng với Chủ ngữ đứng sau dấu phẩy.",
+      "**Dạng 1 — Mẹo cắt Trạng ngữ kiểm tra CN–VN (10 giây):** Khi câu mở đầu bằng giới từ (*Qua..., Với..., Bằng..., Trong..., Thông qua..., Dưới...*) + cụm danh từ, hãy che phần TN đó lại; nếu sau dấu phẩy là động từ không có chủ thể $\\to$ **lỗi thiếu Chủ ngữ**.",
+      "**Lỗi thiếu Vị ngữ & Chập cấu trúc:** Soi cụm danh từ kéo dài chứa *\"mà...\"* hoặc cặp quan hệ từ (*Tuy... nhưng..., Vì... nên...*) xem có đủ nòng cốt CN–VN không. **Chập cấu trúc:** vừa có giới từ mở đầu (*Với, Trong, Ở...*), vừa nối trực tiếp động từ qua chữ *\"của\"* (vd: *\"Với tấm lòng nhân đạo của Nguyễn Du đã...\"*).",
+      "**Lỗi logic định lượng, bao hàm & quy chiếu:** Kiểm tra phép tính ẩn (diện tích $\\times \\frac{1}{2}$, năng suất $\\times 2 \\Rightarrow$ sản lượng giữ nguyên, không tăng gấp đôi; tổng các phần không vượt quá $1$); không xếp khác cấp độ ngang hàng (*\"báo in, phương tiện truyền thông\"*); tránh mơ hồ đại từ (*\"cậu ấy\"* khi có 2 tên người đứng trước)."
     ],
     "miniExample": "Câu *\"Lục bát, một thể thơ có từ lâu đời của người Việt, đã được tác giả sử dụng hết sức nhuần nhuyễn\"* hoàn toàn chuẩn ngữ pháp (CN + chêm xen + VN)."
   },
   "tsaStream": {
     "focus": "Chuyên đề này CHỈ THI Ở HSA (TSA không kiểm tra sửa lỗi câu đơn lẻ).",
-    "tips": ["Chuyển sang tab Luồng HSA để luyện mẹo bắt lỗi 3 giây."],
+    "tips": [
+      "Chuyển sang tab Luồng HSA để luyện mẹo bắt lỗi 3 giây."
+    ],
     "miniExample": ""
   },
   "practice": [
     {
       "id": "van-c6-q1",
       "question": "[M1] Câu văn *\"Ý chí tự lập của anh trong mọi hoàn cảnh, dù là hoàn cảnh bình thường hay éo le\"* mắc lỗi gì?",
-      "options": ["Thiếu chủ ngữ", "Thiếu vị ngữ", "Sai quan hệ từ", "Mơ hồ quy chiếu"],
+      "options": [
+        "Thiếu chủ ngữ",
+        "Thiếu vị ngữ",
+        "Sai quan hệ từ",
+        "Mơ hồ quy chiếu"
+      ],
       "correctIndex": 1,
       "explanation": "Đáp án B (Thiếu vị ngữ): \"Ý chí tự lập của anh\" là Chủ ngữ, phần sau là trạng ngữ mở rộng; câu thiếu hẳn Vị ngữ."
     },

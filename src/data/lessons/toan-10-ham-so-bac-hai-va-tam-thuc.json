@@ -36,7 +36,8 @@
     "focus": "Rất hay xuất hiện câu tham số $m$ kiểu \"tìm số giá trị nguyên của $m$ để $mx^2 - 2(m-1)x + m - 2 \\le 0$ nghiệm đúng với mọi $x \\in \\mathbb{R}$\" (xuất hiện ngay Câu 02 Đề tham khảo HSA 2025).",
     "tips": [
       "Bấm giải nhanh BPT bậc hai bằng chế độ Inequality trên fx-580VN X (MENU -> A -> 2) hoặc fx-880BTG (HOME -> Inequality -> Polynomial -> bậc 2).",
-      "Khi giải phương trình bậc 2 trong chế độ Equation, cả hai máy Casio đều hiển thị luôn tọa độ đỉnh (Min/Max of x, y) ngay sau hai nghiệm, cực tiện để kiểm tra GTLN/GTNN."
+      "Khi giải phương trình bậc 2 trong chế độ Equation, cả hai máy Casio đều hiển thị luôn tọa độ đỉnh (Min/Max of x, y) ngay sau hai nghiệm, cực tiện để kiểm tra GTLN/GTNN.",
+      "**Nguyên tắc điền số HSA:** Viết số âm liền dấu `-1` (không viết `- 1`), phân số tối giản `-3/4`, tuyệt đối không ghi đơn vị vào ô trả lời."
     ],
     "miniExample": "Với $(m-1)x^2 - 2(m-1)x + 3 > 0, \\forall x \\in \\mathbb{R}$: kiểm tra ngay $m=1 \\Rightarrow 3>0$ (nhận!), sau đó mới giải $m-1>0$ và $\\Delta' < 0$ ra $1 < m < 4$, gộp lại được $m \\in \\{1; 2; 3\\}$."
   },
@@ -44,7 +45,8 @@
     "focus": "Ưa chuộng bài toán gắn hệ trục vào vòm hầm parabol (kiểm tra xe tải có kích thước cho trước có qua lọt hầm không) và bài toán tối ưu doanh thu – lợi nhuận (giảm giá $x$ đồng thì tăng thêm $kx$ khách hàng).",
     "tips": [
       "Khi lập phương trình parabol cho cổng vòm, hãy luôn đặt gốc tọa độ $O$ tại tâm mặt đường để phương trình gọn nhất thành $y = ax^2 + h$ (triệt tiêu hoàn toàn hệ số $b$).",
-      "Với xe tải rộng $W$ đi chính giữa cổng, kiểm tra chiều cao vòm tại hai mép xe $x = \\pm \\frac{W}{2}$ chứ không phải tại tâm $x = 0$."
+      "Với xe tải rộng $W$ đi chính giữa cổng, kiểm tra chiều cao vòm tại hai mép xe $x = \\pm \\frac{W}{2}$ chứ không phải tại tâm $x = 0$.",
+      "**Cơ chế chấm TSA (IRT 2 tham số & All-or-Nothing):** Câu khó mang trọng số cao hơn; câu nhiều ý (Đúng/Sai, Kéo-Thả, Chọn nhiều) sai 1 ý là mất trắng toàn bộ câu."
     ],
     "miniExample": "Cổng parabol rộng 8 m, cao 6 m: đặt $O$ giữa chân cổng $\\Rightarrow y = ax^2 + 6$, qua $(4;0)$ nên $a = -3/8$. Xe rộng 4 m đi chính giữa chạm mép $x = \\pm 2$ có chiều cao vòm $y(2) = -\\frac{3}{8}(4) + 6 = 4,5$ m."
   },

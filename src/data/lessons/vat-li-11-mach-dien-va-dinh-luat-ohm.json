@@ -7,7 +7,12 @@
   "examScope": "BOTH",
   "visualModelId": "phys-circuit-lever-lab",
   "estimatedMinutes": 20,
-  "tags": ["Vật lí 11", "Mạch điện", "Định luật Ohm", "Công suất cực đại"],
+  "tags": [
+    "Vật lí 11",
+    "Mạch điện",
+    "Định luật Ohm",
+    "Công suất cực đại"
+  ],
   "essence3Min": "Hãy hình dung mạch điện kín như một vòng ống nước tuần hoàn. Nguồn điện (pin, ắc quy) đóng vai trò **\"máy bơm\"** đưa hạt mang điện lên điện thế cao; khả năng bơm tối đa khi mạch hở là **suất điện động $\\mathcal{E}$**. Tuy nhiên, hóa chất bên trong pin cũng cản trở dòng điện bằng **điện trở trong $r$**, nên ngay khi có dòng $I$ chạy ra ngoài, một phần áp $Ir$ sụt ngay trong nguồn khiến hiệu điện thế mạch ngoài $U = \\mathcal{E} - Ir$ nhỏ hơn $\\mathcal{E}$.\n\nMột điểm thú vị: đèn sáng tức thì khi bấm công tắc vì điện trường lan truyền với tốc độ cỡ ánh sáng, nhưng bản thân từng electron tự do trong dây đồng lại trôi có hướng rất chậm (chỉ cỡ $0{,}1\\text{ mm/s}$, theo $I = Snve$) — giống nước ở đầu vòi chảy ra ngay dù giọt nước trong bể mới nhích đi chút xíu.",
   "coreFormulas": [
     {
@@ -30,7 +35,10 @@
     "focus": "Trọng tâm HSA Q02: Bài toán mạch kín tính $I, U_N, \\mathcal{P}, H$, tìm $R$ để công suất mạch ngoài cực đại ($R = r$), và phân biệt nhiệt điện trở NTC với quang điện trở LDR.",
     "tips": [
       "Nhiệt điện trở **NTC**: nhiệt độ tăng $\\Rightarrow$ điện trở giảm mạnh (ngược với dây tóc kim loại nóng lên thì $R$ tăng).",
-      "Quang điện trở **LDR**: ánh sáng chiếu vào càng mạnh $\\Rightarrow$ điện trở càng giảm."
+      "Quang điện trở **LDR**: ánh sáng chiếu vào càng mạnh $\\Rightarrow$ điện trở càng giảm.",
+      "**Nhận diện 5 giây:** Phương trình $x = A\\cos(\\omega t + \\varphi)$, giao thoa/sóng dừng, thang sóng điện từ ($\\gamma$, X, tử ngoại, nhìn thấy, hồng ngoại, vi sóng, vô tuyến), lưỡng cực điện trong $\\vec{E}$.",
+      "**Bản chất & Mẹo:** Vuông pha $(\\frac{x}{A})^2 + (\\frac{v}{\\omega A})^2 = 1$; $v_{\\max} = \\omega A,\\; a_{\\max} = \\omega^2 A$. Sóng dừng: 2 nút liên tiếp cách $\\frac{\\lambda}{2}$, bụng–nút liên tiếp cách $\\frac{\\lambda}{4}$. Mức cường độ âm: $L(\\text{dB}) = 10\\log\\frac{I}{10^{-12}}$ ($L \\le 60\\text{ dB} \\Rightarrow I \\le 10^{-6}\\text{ W/m}^2$).",
+      "**Bẫy chết người:** Nhầm $\\omega$ ($\\text{rad/s}$) với $f$ ($\\text{Hz}$); nhầm $\\lambda$ với $\\frac{\\lambda}{2}$ ở khoảng cách hai cực đại giao thoa liên tiếp trên đoạn nối hai nguồn; nhầm giá trị cực đại $I_0, U_0$ với giá trị hiệu dụng $I, U$ trên ampe kế/vôn kế."
     ],
     "miniExample": "Nguồn $\\mathcal{E} = 12\\text{ V}, r = 2\\ \\Omega$ cấp cho biến trở $R$. Công suất trên $R$ cực đại khi $R = r = 2\\ \\Omega$, giá trị $\\mathcal{P}_{\\max} = \\frac{12^2}{4\\cdot 2} = 18\\text{ W}$."
   },
@@ -38,7 +46,10 @@
     "focus": "Trọng tâm TSA: Đường đặc trưng Vôn–Ampe ($I-U$), bài thực hành đo $\\mathcal{E}$ và $r$ của pin điện hóa (Bài 26 KNTT), và ý nghĩa dung lượng pin ($\\text{A}\\cdot\\text{h}$).",
     "tips": [
       "Trên đồ thị $U(I) = \\mathcal{E} - I(r + R_0)$, giao điểm trục tung ($I=0$) là $\\mathcal{E}$ và độ lớn hệ số góc $|\\frac{\\Delta U}{\\Delta I}|$ là $r + R_0$.",
-      "Sử dụng **Phòng Lab Mạch điện thực hành** bên trên để kéo biến trở $R$ và quan sát kim Ampe kế, Vôn kế cùng đỉnh $\\mathcal{P}_{\\max}$."
+      "Sử dụng **Phòng Lab Mạch điện thực hành** bên trên để kéo biến trở $R$ và quan sát kim Ampe kế, Vôn kế cùng đỉnh $\\mathcal{P}_{\\max}$.",
+      "**Cơ chế thực nghiệm:** Lò vi sóng dùng điện trường cao tần cỡ $\\text{GHz}$ đảo chiều liên tục làm quay lưỡng cực điện phân tử nước $\\vec{p} = q\\vec{d}$.",
+      "**Mẹo nhớ nhanh:** $L(\\text{dB}) = 10\\log(I/I_0)$, sóng dừng nút–nút $= \\lambda/2$, nút–bụng $= \\lambda/4$.",
+      "**Bẫy Đúng/Sai:** Nhầm $\\omega$ với $f$, nhầm $\\lambda$ với $\\lambda/2$, hoặc nhầm $I_0, U_0$ với giá trị hiệu dụng."
     ],
     "miniExample": "Đồ thị $U(I)$ qua $(0; 1{,}50\\text{ V})$ và $(0{,}50\\text{ A}; 1{,}20\\text{ V})$ cho ngay $\\mathcal{E} = 1{,}50\\text{ V}$ và $r = \\frac{1{,}50 - 1{,}20}{0{,}50} = 0{,}60\\ \\Omega$."
   },
@@ -46,21 +57,36 @@
     {
       "id": "vl11-c11-q1",
       "question": "[M1] Trong $20\\text{ s}$, có điện lượng $\\Delta q = 5\\text{ C}$ chuyển qua tiết diện dây dẫn. Cường độ dòng điện là:",
-      "options": ["$0{,}25\\text{ A}$", "$4\\text{ A}$", "$25\\text{ A}$", "$100\\text{ A}$"],
+      "options": [
+        "$0{,}25\\text{ A}$",
+        "$4\\text{ A}$",
+        "$25\\text{ A}$",
+        "$100\\text{ A}$"
+      ],
       "correctIndex": 0,
       "explanation": "$I = \\frac{5}{20} = 0{,}25\\text{ A}$."
     },
     {
       "id": "vl11-c11-q2",
       "question": "[M1] Nguồn điện $\\mathcal{E} = 12\\text{ V}$, $r = 1\\ \\Omega$ nối kín với điện trở ngoài $R = 5\\ \\Omega$. Hiệu điện thế hai cực nguồn là:",
-      "options": ["$2\\text{ V}$", "$10\\text{ V}$", "$11\\text{ V}$", "$12\\text{ V}$"],
+      "options": [
+        "$2\\text{ V}$",
+        "$10\\text{ V}$",
+        "$11\\text{ V}$",
+        "$12\\text{ V}$"
+      ],
       "correctIndex": 1,
       "explanation": "$I = \\frac{12}{5 + 1} = 2\\text{ A} \\Rightarrow U = IR = 10\\text{ V}$."
     },
     {
       "id": "vl11-c11-q3",
       "question": "[M2] Dây đồng tiết diện $S = 1\\text{ mm}^2$, mật độ electron tự do $n = 8{,}5\\cdot 10^{28}\\text{ m}^{-3}$ có dòng $I = 1{,}36\\text{ A}$ ($|e| = 1{,}6\\cdot 10^{-19}\\text{ C}$). Tốc độ trôi của electron là:",
-      "options": ["$10^{-3}\\text{ m/s}$", "$10^{-4}\\text{ m/s}$", "$10^{-5}\\text{ m/s}$", "$10^4\\text{ m/s}$"],
+      "options": [
+        "$10^{-3}\\text{ m/s}$",
+        "$10^{-4}\\text{ m/s}$",
+        "$10^{-5}\\text{ m/s}$",
+        "$10^4\\text{ m/s}$"
+      ],
       "correctIndex": 1,
       "explanation": "$v = \\frac{1{,}36}{10^{-6}\\cdot 8{,}5\\cdot 10^{28}\\cdot 1{,}6\\cdot 10^{-19}} = 10^{-4}\\text{ m/s}$."
     },
@@ -79,7 +105,12 @@
     {
       "id": "vl11-c11-q5",
       "question": "[M3] Nguồn điện $\\mathcal{E} = 12\\text{ V}$, $r = 2\\ \\Omega$ mắc với biến trở $R$. Công suất tiêu thụ cực đại trên biến trở bằng:",
-      "options": ["$12\\text{ W}$", "$18\\text{ W}$", "$24\\text{ W}$", "$36\\text{ W}$"],
+      "options": [
+        "$12\\text{ W}$",
+        "$18\\text{ W}$",
+        "$24\\text{ W}$",
+        "$36\\text{ W}$"
+      ],
       "correctIndex": 1,
       "explanation": "Khi $R = r = 2\\ \\Omega$, $\\mathcal{P}_{\\max} = \\frac{12^2}{4\\cdot 2} = 18\\text{ W}$."
     }

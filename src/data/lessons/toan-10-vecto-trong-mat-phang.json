@@ -40,7 +40,8 @@
     "focus": "Chủ yếu kiểm tra tích vô hướng, góc giữa hai vectơ, biểu thức tọa độ và bài toán tổng hợp lực hoặc công cơ học.",
     "tips": [
       "Bấm Casio nhanh: nhập vectơ 2 chiều trên fx-580VN X (MENU -> 5 -> chọn 2 chiều) hoặc fx-880BTG (HOME -> Vector -> TOOLS -> Confirm mặc định 2D) rồi gọi Dot Product và Angle để tính nhanh tránh nhầm dấu.",
-      "Với bài hình phẳng không có sẵn tọa độ (như tam giác đều, hình vuông), có thể gắn nhanh hệ trục $Oxy$ vào hai cạnh vuông góc để đưa toàn bộ phép tính về tọa độ."
+      "Với bài hình phẳng không có sẵn tọa độ (như tam giác đều, hình vuông), có thể gắn nhanh hệ trục $Oxy$ vào hai cạnh vuông góc để đưa toàn bộ phép tính về tọa độ.",
+      "**Nguyên tắc điền số HSA:** Viết số âm liền dấu `-1` (không viết `- 1`), phân số tối giản `-3/4`, tuyệt đối không ghi đơn vị vào ô trả lời."
     ],
     "miniExample": "Cho $\\vec{a}=(3;-4), \\vec{b}=(2;5)$: bấm hoặc nhẩm nhanh $\\vec{a}\\cdot\\vec{b} = 3\\cdot 2 + (-4)\\cdot 5 = -14$."
   },
@@ -48,7 +49,8 @@
     "focus": "Hay kết hợp vectơ với bài toán Vật lí (cân bằng lực, công cơ học) và câu hỏi Đúng/Sai gài bẫy góc giữa hai vectơ chưa chung gốc.",
     "tips": [
       "Luôn vẽ mũi tên tịnh tiến hai vectơ về chung một gốc trước khi đọc góc giữa chúng (ví dụ $(\\overrightarrow{AB}, \\overrightarrow{BC}) = 180^\\circ - \\widehat{B}$).",
-      "Với bài cực trị dạng $|\\alpha\\overrightarrow{MA} + \\beta\\overrightarrow{MB}|$ nhỏ nhất, luôn dùng kỹ thuật tâm tỉ cự (tìm điểm $I$ thỏa $\\alpha\\overrightarrow{IA}+\\beta\\overrightarrow{IB}=\\vec{0}$)."
+      "Với bài cực trị dạng $|\\alpha\\overrightarrow{MA} + \\beta\\overrightarrow{MB}|$ nhỏ nhất, luôn dùng kỹ thuật tâm tỉ cự (tìm điểm $I$ thỏa $\\alpha\\overrightarrow{IA}+\\beta\\overrightarrow{IB}=\\vec{0}$).",
+      "**Cơ chế chấm TSA (IRT 2 tham số & All-or-Nothing):** Câu khó mang trọng số cao hơn; câu nhiều ý (Đúng/Sai, Kéo-Thả, Chọn nhiều) sai 1 ý là mất trắng toàn bộ câu."
     ],
     "miniExample": "Trong tam giác đều $ABC$ cạnh 4, $\\overrightarrow{AB}\\cdot\\overrightarrow{BC}$ mang dấu âm vì góc giữa $\\overrightarrow{AB}$ và $\\overrightarrow{BC}$ là $120^\\circ$, suy ra kết quả là $4\\cdot 4\\cdot \\cos 120^\\circ = -8$."
   },

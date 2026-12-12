@@ -47,7 +47,10 @@
     "focus": "Trọng tâm HSA: Nhận diện cấu hình electron nguyên tử/ion dãy chuyển tiếp thứ nhất, màu sắc dung dịch/kết tủa đặc trưng và giải nhanh bài toán chuẩn độ $\\text{Fe}^{2+}$ bằng $\\text{KMnO}_4$ qua 3 bước.",
     "tips": [
       "Bước 1: Tính $V_{\\text{tb}}(\\text{KMnO}_4)$ sau 3 lần chuẩn độ. Bước 2: Tính $n_{\\text{KMnO}_4}$. Bước 3: Nhân 5 theo bảo toàn electron ($n_{\\text{Fe}^{2+}} = 5n_{\\text{KMnO}_4}$).",
-      "Nếu mẫu $\\text{FeSO}_4\\cdot 7\\text{H}_2\\text{O}$ được định mức thành $250\\text{ mL}$ rồi lấy $25,0\\text{ mL}$ đi chuẩn độ thì nhớ nhân hệ số pha loãng ($10$ lần) khi tính khối lượng mẫu ban đầu."
+      "Nếu mẫu $\\text{FeSO}_4\\cdot 7\\text{H}_2\\text{O}$ được định mức thành $250\\text{ mL}$ rồi lấy $25,0\\text{ mL}$ đi chuẩn độ thì nhớ nhân hệ số pha loãng ($10$ lần) khi tính khối lượng mẫu ban đầu.",
+      "**Nhận diện 5 giây:** Tính $E^\\circ_{\\text{pin}}$, điện phân Faraday, mạ điện, nước cứng, ăn mòn điện hóa và phức chất.",
+      "**Bản chất & Mẹo:** Pin Galvani: Anode ($-$) oxi hóa, Cathode ($+$) khử, $E^\\circ_{\\text{pin}} = E^\\circ_{\\text{cathode}} - E^\\circ_{\\text{anode}}$. Điện phân: $m = \\frac{A\\cdot I\\cdot t}{n\\cdot F}$ ($F = 96500$, $t$ giây). Mạ điện 4 bước: đổi $S(\\text{cm}^2), d(\\text{cm}) \\to V = S\\cdot d \\to m = V\\cdot D \\to t = \\frac{mnF}{AI}$. Nước cứng tạm thời ($\\text{HCO}_3^-$) mềm hóa bằng đun sôi hoặc $\\text{Ca(OH)}_2$ vừa đủ; vĩnh cửu ($\\text{Cl}^-, \\text{SO}_4^{2-}$) dùng $\\text{Na}_2\\text{CO}_3 / \\text{Na}_3\\text{PO}_4$.",
+      "**Bẫy chết người:** Đảo ngược cực Pin điện và Bình điện phân: Pin Galvani Anode là cực âm, Bình điện phân Anode nối cực dương nguồn — nhưng **bản chất không đổi**: Anode luôn là oxi hóa, Cathode luôn là khử!"
     ],
     "miniExample": "Chuẩn độ $5,0\\text{ mL}$ $\\text{FeSO}_4$ (thêm $5\\text{ mL}$ $\\text{H}_2\\text{SO}_4\\ 10\\%$) bằng $\\text{KMnO}_4\\ 0,02\\text{ M}$ qua 3 lần thu được $4,95; 5,00; 5,05\\text{ mL}$. $V_{\\text{tb}} = 5,00\\text{ mL} \\implies n_{\\text{KMnO}_4} = 10^{-4}\\text{ mol} \\implies n_{\\text{Fe}^{2+}} = 5 \\times 10^{-4}\\text{ mol} \\implies C_M = 0,10\\text{ M}$."
   },
@@ -55,7 +58,9 @@
     "focus": "Trọng tâm TSA: Quy chuẩn tráng dụng cụ thủy tinh, bố trí burette khóa thủy tinh, cách đọc vạch chất lỏng đậm màu $\\text{KMnO}_4$ và an toàn hóa chất.",
     "tips": [
       "Tráng pipette bằng chính dung dịch $\\text{FeSO}_4$, tráng burette bằng chính dung dịch $\\text{KMnO}_4$; riêng bình tam giác chỉ tráng bằng nước cất (không tráng bằng $\\text{FeSO}_4$ vì làm sai lệch số mol chất cần chuẩn độ).",
-      "Nạp $\\text{KMnO}_4$ vào burette khóa thủy tinh (không dùng khóa cao su vì $\\text{KMnO}_4$ oxi hóa cao su). Đuổi sạch bọt khí ở đầu vuốt burette trước khi chỉnh vạch 0; đọc vạch $\\text{KMnO}_4$ tại mép trên của chất lỏng."
+      "Nạp $\\text{KMnO}_4$ vào burette khóa thủy tinh (không dùng khóa cao su vì $\\text{KMnO}_4$ oxi hóa cao su). Đuổi sạch bọt khí ở đầu vuốt burette trước khi chỉnh vạch 0; đọc vạch $\\text{KMnO}_4$ tại mép trên của chất lỏng.",
+      "**Mạ điện 4 bước & Faraday:** $V = S\\cdot d \\to m = V\\cdot D \\to t = \\frac{m\\cdot n\\cdot 96500}{A\\cdot I}$ (nhớ đổi $d$ từ mm sang cm và $t$ sang giây).",
+      "**Bẫy điện cực:** Pin Galvani (Anode âm, Cathode dương) vs Bình điện phân (Anode dương, Cathode âm), nhưng Anode luôn oxi hóa và Cathode luôn khử."
     ],
     "miniExample": "Trong thí nghiệm chuẩn độ $\\text{FeSO}_4$ bằng $\\text{KMnO}_4$, nếu thay $\\text{H}_2\\text{SO}_4\\ 10\\%$ bằng $\\text{HCl}\\ 10\\%$, thể tích $\\text{KMnO}_4$ tiêu tốn sẽ lớn hơn thực tế vì $\\text{MnO}_4^-$ oxi hóa thêm ion $\\text{Cl}^-$ thành khí $\\text{Cl}_2$."
   },

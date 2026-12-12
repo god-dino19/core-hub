@@ -7,7 +7,14 @@
   "examScope": "BOTH",
   "visualModelId": "casio-master-academy",
   "estimatedMinutes": 15,
-  "tags": ["Casio", "Vật lí", "Hóa học", "CONST", "CONV", "5 lỗi chết người"],
+  "tags": [
+    "Casio",
+    "Vật lí",
+    "Hóa học",
+    "CONST",
+    "CONV",
+    "5 lỗi chết người"
+  ],
   "essence3Min": "Không chỉ cho Toán, máy tính Casio còn giải quyết cực nhanh phần Vật lí – Hóa học (HSA Q02 & TSA Khoa học):\n\n- **Giải hệ bảo toàn 3–4 ẩn (`Equation`):** `580` bấm `[MENU] [9] [1] [3/4]`; `880` bấm `[HOME] → Equation → Simul Equation → 3/4 Unknowns` để giải thẳng hệ bảo toàn khối lượng, mol e, điện tích.\n- **Hằng số Vật lí (`CONST`) & Đổi đơn vị (`CONV`):** `580` dùng `[SHIFT] [7]` (`CONST`) và `[SHIFT] [8]` (`CONV`); `880` vào `[CATALOG] → Scientific Const / Unit Conversion` để gọi chuẩn $h, c, e, N_A, R, k$ và đổi $\\text{eV} \\leftrightarrow \\text{J}$, $\\text{atm} \\leftrightarrow \\text{Pa}$.\n- **5 Lỗi bấm máy chết người:**\n  1. Quên chuyển `Rad` khi bấm tích phân/đạo hàm lượng giác.\n  2. Bấm `SOLVE` gặp mẫu số bằng 0 hoặc nghiệm kép dẫn đến tràn/treo.\n  3. Làm tròn số trung gian quá sớm (phải lưu vào biến `A, B, C`).\n  4. Quên bật `Frequency: ON` khi bấm thống kê ghép nhóm.\n  5. Chia `Step` trong `TABLE` quá thô nên nhảy qua mất cực trị hoặc khoảng nghiệm hẹp.",
   "coreFormulas": [
     {
@@ -34,14 +41,18 @@
   "hsaStream": {
     "focus": "Trọng tâm HSA Q02: Giải hệ 3 ẩn hỗn hợp kim loại/este trong 15 giây và tra hằng số `CONST` không sợ sai số.",
     "tips": [
-      "Trong bài toán điện phân hoặc hỗn hợp kim loại, lập 3 phương trình (số mol hỗn hợp, khối lượng, bảo toàn electron) rồi nạp thẳng vào hệ 3 ẩn."
+      "Trong bài toán điện phân hoặc hỗn hợp kim loại, lập 3 phương trình (số mol hỗn hợp, khối lượng, bảo toàn electron) rồi nạp thẳng vào hệ 3 ẩn.",
+      "**Nguyên tắc điền số HSA:** Viết số âm liền dấu `-1` (không viết `- 1`), phân số tối giản `-3/4`, tuyệt đối không ghi đơn vị vào ô trả lời.",
+      "**5 Lỗi Casio chết người:** (1) Quên chuyển đơn vị góc `Deg`/`Rad` khi bấm lượng giác hoặc đạo hàm/tích phân hàm lượng giác; (2) Dùng nhầm $s_x$ thay cho $\\sigma_x$ trong Thống kê ghép nhóm; (3) Quên dấu trừ ở $\\sqrt{x^2} = -x$ khi `CALC` $x = -10^6$; (4) Bấm $\\frac{d}{dx}$ tại điểm không khả vi/biên; (5) Nhập sai thứ tự `PreAns` và `Ans` khi trượt dãy truy hồi."
     ],
     "miniExample": "Hệ $x + y + z = 0{,}5$; $27x + 56y + 64z = 26{,}6$; $3x + 2y + 2z = 1{,}1 \\Rightarrow x = 0{,}1; y = 0{,}1; z = 0{,}3$."
   },
   "tsaStream": {
     "focus": "Trọng tâm TSA: Quy đổi đơn vị chuẩn SI bằng `CONV` và giữ đúng chữ số có nghĩa (CSCN).",
     "tips": [
-      "Khi tính động năng/bước sóng de Broglie hay năng lượng photon, gọi trực tiếp $h, c, e$ từ `CONST` để đảm bảo độ chính xác đến 4–5 CSCN."
+      "Khi tính động năng/bước sóng de Broglie hay năng lượng photon, gọi trực tiếp $h, c, e$ từ `CONST` để đảm bảo độ chính xác đến 4–5 CSCN.",
+      "**Cơ chế chấm TSA (IRT 2 tham số & All-or-Nothing):** Câu khó mang trọng số cao hơn; câu nhiều ý (Đúng/Sai, Kéo-Thả, Chọn nhiều) sai 1 ý là mất trắng toàn bộ câu.",
+      "**Tối ưu Casio 580VN X ↔ 880BTG:** Thành thạo `TABLE` quét nghiệm/tích phân khuyết tham số, `STO -> A` cho xác suất Bayes, `Vector` cho $Oxyz$, `Statistics` ($sigma_x$) cho mẫu ghép nhóm, và `PreAns` cho dãy truy hồi."
     ],
     "miniExample": "Đổi $1\\text{ atm} = 101325\\text{ Pa}$ hoặc $1\\text{ eV} = 1{,}602176634\\times 10^{-19}\\text{ J}$ trực tiếp qua `CONV`."
   },
@@ -49,7 +60,12 @@
     {
       "id": "casio8-q1",
       "question": "[M1] Giải hệ phương trình bảo toàn 3 ẩn: $x + y + z = 0{,}5$; $27x + 56y + 64z = 26{,}6$; $3x + 2y + 2z = 1{,}1$. Giá trị của $x$ bằng:",
-      "options": ["$0{,}1$", "$0{,}2$", "$0{,}3$", "$0{,}4$"],
+      "options": [
+        "$0{,}1$",
+        "$0{,}2$",
+        "$0{,}3$",
+        "$0{,}4$"
+      ],
       "correctIndex": 0,
       "explanation": "Nhập hệ số vào `Simul Equation (3 Unknowns)` thu được $x = 0{,}1; y = 0{,}1; z = 0{,}3$. Các giá trị $0{,}2; 0{,}3; 0{,}4$ đều không thỏa mãn đồng thời cả 3 phương trình."
     },
@@ -80,7 +96,12 @@
     {
       "id": "casio8-q4",
       "question": "[M2] Điền đáp án số: Dùng hằng số `h`, `c` và `e` trong `CONST` của Casio để tính năng lượng photon ứng với bước sóng $\\lambda = 500\\text{ nm} = 500\\times 10^{-9}\\text{ m}$ theo đơn vị $\\text{eV}$ (làm tròn kết quả đến hàng phần trăm).",
-      "options": ["$2{,}48$", "$3{,}97$", "$1{,}24$", "$4{,}96$"],
+      "options": [
+        "$2{,}48$",
+        "$3{,}97$",
+        "$1{,}24$",
+        "$4{,}96$"
+      ],
       "correctIndex": 0,
       "explanation": "Áp dụng $E = \\frac{hc}{\\lambda}$, bấm `(h × c) ÷ (500 × 10^-9)` ra $\\approx 3{,}9729\\times 10^{-19}\\text{ J}$. Chia tiếp cho `e` (hoặc dùng `CONV: J → eV`) được $2{,}47969... \\approx 2{,}48\\text{ eV}$. $3{,}97$ là phần hệ số của năng lượng theo Jun ($\\times 10^{-19}$); $1{,}24$ và $4{,}96$ sai bước sóng gấp đôi/một nửa."
     },
@@ -99,7 +120,12 @@
     {
       "id": "casio8-q6",
       "question": "[M2] Trong một câu điền đáp án số của đề thi HSA, kết quả trên màn hình Casio là $x = 12{,}3456\\text{ g/mol}$ và đề bài yêu cầu: *\"Làm tròn kết quả đến hàng phần mười\"*. Thí sinh cần gõ gì vào ô trả lời?",
-      "options": ["`12,3` (hoặc `12.3` tùy quy chuẩn dấu thập phân của hệ thống)", "`12,3 g/mol`", "`12,35`", "`12`"],
+      "options": [
+        "`12,3` (hoặc `12.3` tùy quy chuẩn dấu thập phân của hệ thống)",
+        "`12,3 g/mol`",
+        "`12,35`",
+        "`12`"
+      ],
       "correctIndex": 0,
       "explanation": "Quy chuẩn điền số HSA chỉ nhập giá trị số, KHÔNG nhập đơn vị (`g/mol`) hay ký hiệu `%`. Làm tròn đến hàng phần mười (1 chữ số sau dấu phẩy) của $12{,}3456$ là $12{,}3$ (vì chữ số hàng phần trăm là $4 < 5$). `12,35` là làm tròn hàng phần trăm; `12` là hàng đơn vị."
     },
@@ -118,14 +144,24 @@
     {
       "id": "casio8-q8",
       "question": "[M3] Điền đáp án số: Hòa tan hoàn toàn $17{,}5\\text{ g}$ hỗn hợp gồm $\\text{Al}, \\text{Fe}, \\text{Cu}$ có tổng số mol $0{,}35\\text{ mol}$ vào dung dịch axit (biết quá trình oxi hóa $\\text{Al} \\to \\text{Al}^{3+}, \\text{Fe} \\to \\text{Fe}^{2+}, \\text{Cu} \\to \\text{Cu}^{2+}$ nhường tổng cộng $0{,}8\\text{ mol}$ electron). Dùng `Equation` giải hệ 3 ẩn để tính phần trăm khối lượng của $\\text{Fe}$ trong hỗn hợp (làm tròn đến hàng đơn vị).",
-      "options": ["$48$", "$15$", "$37$", "$56$"],
+      "options": [
+        "$48$",
+        "$15$",
+        "$37$",
+        "$56$"
+      ],
       "correctIndex": 0,
       "explanation": "Lập hệ 3 ẩn ($x = n_{\\text{Al}}, y = n_{\\text{Fe}}, z = n_{\\text{Cu}}$): $x + y + z = 0{,}35$; $27x + 56y + 64z = 17{,}5$; $3x + 2y + 2z = 0{,}8$. Bấm `Simul Equation (3 Unknowns)` ra $x = 0{,}1; y = 0{,}15; z = 0{,}1$. Phần trăm khối lượng Fe là $\\frac{0{,}15 \\times 56}{17{,}5} \\times 100\\% = \\frac{8{,}4}{17{,}5} \\times 100\\% = 48\\%$. Số $15$ là của Al ($2{,}7/17{,}5$), $37$ là của Cu ($6{,}4/17{,}5$), $56$ là $M_{\\text{Fe}}$."
     },
     {
       "id": "casio8-q9",
       "question": "[M3] Trong một bài toán Lý – Toán liên môn, áp suất khí lí tưởng trong bình kín thể tích $V = 10\\text{ lít} = 0{,}01\\text{ m}^3$ chứa $n = 0{,}5\\text{ mol}$ khí ở nhiệt độ $T = 300\\text{ K}$ được tính theo công thức $p = \\frac{nRT}{V}$ (gọi hằng số khí $R$ từ `CONST`). Quy đổi áp suất $p$ sang đơn vị $\\text{atm}$ bằng `CONV`, kết quả gần nhất với:",
-      "options": ["$1{,}23\\text{ atm}$", "$124{,}7\\text{ atm}$", "$1{,}00\\text{ atm}$", "$2{,}46\\text{ atm}$"],
+      "options": [
+        "$1{,}23\\text{ atm}$",
+        "$124{,}7\\text{ atm}$",
+        "$1{,}00\\text{ atm}$",
+        "$2{,}46\\text{ atm}$"
+      ],
       "correctIndex": 0,
       "explanation": "Gọi `R` ($\\approx 8{,}31446\\text{ J/(mol}\\cdot\\text{K)}$) từ `CONST`. Bấm `(0.5 × R × 300) ÷ 0.01` được $124716{,}9\\text{ Pa}$. Dùng `CONV` đổi `Pa → atm` (hoặc chia cho $101325$) được $1{,}23086... \\approx 1{,}23\\text{ atm}$. Số $124{,}7$ là giá trị theo $\\text{kPa}$; $1{,}00$ và $2{,}46$ sai."
     },

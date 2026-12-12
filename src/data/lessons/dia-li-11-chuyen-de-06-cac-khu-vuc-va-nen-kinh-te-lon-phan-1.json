@@ -31,7 +31,8 @@
     "focus": "Nắm chắc các mốc thời sự 2025–2026 của EU (CBAM, Bun-ga-ri-a vào Eurozone) và ASEAN (11 thành viên), cùng cơ chế chuyển dịch phi dầu mỏ ở Tây Nam Á.",
     "tips": [
       "Bẫy EU: nhiều nước EU không dùng đồng Euro; nhưng CBAM áp dụng trên toàn lãnh thổ hải quan EU-27.",
-      "Mỹ La-tinh có tỉ lệ dân đô thị rất cao nhưng mang tính tự phát, gây áp lực hạ tầng và bất bình đẳng."
+      "Mỹ La-tinh có tỉ lệ dân đô thị rất cao nhưng mang tính tự phát, gây áp lực hạ tầng và bất bình đẳng.",
+      "**4 Bẫy từ khóa & Kỹ thuật ba-rem 0,25đ:** (1) Tỉ trọng $\\%$ giảm (vd nông nghiệp $18\\% \\to 12\\%$) không có nghĩa giá trị tuyệt đối giảm; (2) Tốc độ tăng trưởng cao nhất $\\neq$ quy mô lớn nhất; (3) *Thâm canh* (vốn/KHKT tăng năng suất) vs *Chuyên canh* (vùng hàng hóa) vs *Xen canh* (nhiều cây cùng lúc) vs *Tăng vụ* (nhiều vụ/năm); (4) Từ tuyệt đối (*hoàn toàn không mưa, duy nhất*) hầu như Sai. Tự luận 0,25đ: đặt từ khóa đầu dòng, chia gạch đầu dòng (`-` ý lớn, `+` ý nhỏ); giải mã đúng *Trình bày* / *Giải thích* (3 tầng) / *Phân tích* / *So sánh* (có cả giống & khác) / *Chứng minh* (dẫn chứng định danh)."
     ],
     "miniExample": "EU vận hành đầy đủ CBAM từ 01/01/2026 buộc doanh nghiệp xuất khẩu thép, nhôm, xi măng, phân bón vào EU phải xanh hóa quy trình và giảm phát thải carbon."
   },

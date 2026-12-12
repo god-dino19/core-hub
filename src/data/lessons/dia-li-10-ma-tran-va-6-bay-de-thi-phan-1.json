@@ -30,7 +30,8 @@
     "focus": "Bài thi HSA chấm tuyến tính 1 điểm/câu; 40% dung lượng nằm ở lớp 10–11 và sử dụng chùm ngữ liệu mới ngoài SGK.",
     "tips": [
       "Với chùm câu hỏi dài trong HSA: đọc lướt 3 câu hỏi trước rồi mới quét ngược vào đoạn văn/bảng số liệu để khoanh vùng từ khóa.",
-      "Trong đề THPT, dành 18–20 phút cho 4 câu Đúng/Sai vì sai 1 ý mất ngay 0,50 điểm."
+      "Trong đề THPT, dành 18–20 phút cho 4 câu Đúng/Sai vì sai 1 ý mất ngay 0,50 điểm.",
+      "**4 Bẫy từ khóa & Kỹ thuật ba-rem 0,25đ:** (1) Tỉ trọng $\\%$ giảm (vd nông nghiệp $18\\% \\to 12\\%$) không có nghĩa giá trị tuyệt đối giảm; (2) Tốc độ tăng trưởng cao nhất $\\neq$ quy mô lớn nhất; (3) *Thâm canh* (vốn/KHKT tăng năng suất) vs *Chuyên canh* (vùng hàng hóa) vs *Xen canh* (nhiều cây cùng lúc) vs *Tăng vụ* (nhiều vụ/năm); (4) Từ tuyệt đối (*hoàn toàn không mưa, duy nhất*) hầu như Sai. Tự luận 0,25đ: đặt từ khóa đầu dòng, chia gạch đầu dòng (`-` ý lớn, `+` ý nhỏ); giải mã đúng *Trình bày* / *Giải thích* (3 tầng) / *Phân tích* / *So sánh* (có cả giống & khác) / *Chứng minh* (dẫn chứng định danh)."
     ],
     "miniExample": "Thí sinh làm đúng 3/4 ý của một câu Phần II chỉ được 0,50 điểm, mất 0,50 điểm — bằng đúng 2 câu Phần I hoặc 2 câu Phần III."
   },

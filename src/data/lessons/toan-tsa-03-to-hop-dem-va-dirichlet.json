@@ -5,7 +5,12 @@
   "title": "Tư duy TSA: Đếm nâng cao, Bao hàm–Loại trừ & Nguyên lý Dirichlet",
   "scope": "TSA_ONLY",
   "estimatedMinutes": 15,
-  "tags": ["Toán TSA", "Tổ hợp", "Dirichlet", "Bao hàm loại trừ"],
+  "tags": [
+    "Toán TSA",
+    "Tổ hợp",
+    "Dirichlet",
+    "Bao hàm loại trừ"
+  ],
   "essence3Min": "Khác với bài tổ hợp tính $C_n^k$ thuần túy, **Toán TSA** thường hỏi các bài đếm thực tế không dùng công thức đơn lẻ mà đòi hỏi tư duy phân hoạch:\n\n1. **Nguyên lý Bao hàm – Loại trừ:** Khi đếm hợp của nhiều tập có giao nhau, phải cộng từng tập rồi trừ giao đôi, cộng lại giao ba.\n2. **Bài toán Chia kẹo Euler (Nghiệm nguyên không âm):** Số nghiệm nguyên không âm của $x_1 + x_2 + \\dots + x_k = n$ là $C_{n+k-1}^{k-1}$; nếu mỗi biến $\\ge 1$ thì là $C_{n-1}^{k-1}$.\n3. **Nguyên lý Dirichlet (Chuồng bồ câu):** Nếu nhốt $n$ chú thỏ vào $k$ chuồng thì tồn tại ít nhất một chuồng chứa tối thiểu $\\lceil n/k \\rceil$ chú thỏ.\n\n| Bài toán đếm TSA | Công thức lõi | Điều kiện nhớ nhanh |\n| --- | --- | --- |\n| Chia $n$ vật giống nhau vào $k$ hộp (có thể rỗng) | $C_{n+k-1}^{k-1}$ | Dùng kỹ thuật vách ngăn *\"sao và gạch\"* |\n| Chia $n$ vật giống nhau vào $k$ hộp (mỗi hộp $\\ge 1$) | $C_{n-1}^{k-1}$ | Đặt trước 1 vật vào mỗi hộp rồi chia phần dư |\n| Ít nhất $m$ vật cùng nhóm trong $k$ nhóm | Cần tối thiểu $k(m-1) + 1$ vật | Trường hợp xấu nhất mỗi nhóm lấy $m-1$ vật |",
   "coreFormulas": [
     {
@@ -38,7 +43,11 @@
     "focus": "Nhận diện đúng mô hình đếm (vật giống nhau vs khác nhau, lặp vs không lặp) và tìm giá trị tối thiểu theo Dirichlet trong 60 giây.",
     "tips": [
       "Với bài Dirichlet 'Lấy ra ít nhất bao nhiêu viên bi để chắc chắn có $m$ viên cùng màu', luôn xét tình huống xui xẻo nhất (lấy tối đa mỗi màu $m-1$ viên, cộng hết bi của các màu có ít hơn $m$ viên) rồi cộng thêm $1$.",
-      "Khi đếm số lượng số không chia hết cho $2, 3, 5$, hãy lấy tổng trừ đi $|A \\cup B \\cup C|$ bằng Bao hàm – Loại trừ."
+      "Khi đếm số lượng số không chia hết cho $2, 3, 5$, hãy lấy tổng trừ đi $|A \\cup B \\cup C|$ bằng Bao hàm – Loại trừ.",
+      "**Nhận diện 5 giây:** Mệnh đề kéo theo $P \\Rightarrow Q$, bài toán \"ít nhất bao nhiêu phần tử để chắc chắn có $k$ phần tử cùng tính chất\" (Dirichlet), hoặc gửi tiết kiệm / vay trả góp.",
+      "**Bản chất Logic & Dirichlet:** (1) $P \\Rightarrow Q$ chỉ **sai** duy nhất khi $P$ đúng và $Q$ sai; mệnh đề phản đảo $\\overline{Q} \\Rightarrow \\overline{P}$ tương đương logic với $P \\Rightarrow Q$ (còn đảo $Q \\Rightarrow P$ thì không). (2) Dirichlet: xét trường hợp xui xẻo nhất mỗi nhóm có tối đa $k-1$ phần tử rồi cộng 1 $\\Rightarrow m(k-1) + 1$.",
+      "**Mẹo Lãi kép & Trả góp:** Công thức trả góp $X = \\frac{A\\cdot r(1+r)^n}{(1+r)^n - 1}$; kiểm tra nhanh bằng vòng lặp $\\text{Ans}\\times(1+r) - X$ trên Casio.",
+      "**Bẫy chết người:** Đề cho lãi suất $6\\%$/năm nhưng ghép lãi theo tháng phải đổi $r_{\\text{tháng}} = 0,005$; đồng thời phân biệt gửi đầu kỳ vs trả cuối kỳ."
     ],
     "miniExample": "Trong hộp có 5 bi đỏ, 4 bi xanh, 3 bi vàng. Để chắc chắn lấy được ít nhất 3 bi cùng màu, trường hợp xui nhất là lấy 2 đỏ + 2 xanh + 2 vàng = 6 bi; lấy thêm 1 bi nữa là 7 bi chắc chắn thỏa mãn."
   },
@@ -58,14 +67,24 @@
     {
       "id": "tsa-m03-q2",
       "question": "[M1] Một lớp có $35$ học sinh. Theo nguyên lý Dirichlet, chắc chắn tồn tại một tháng trong năm (gồm $12$ tháng) có ít nhất bao nhiêu học sinh cùng sinh nhật trong tháng đó?",
-      "options": ["$3$ học sinh", "$2$ học sinh", "$4$ học sinh", "$5$ học sinh"],
+      "options": [
+        "$3$ học sinh",
+        "$2$ học sinh",
+        "$4$ học sinh",
+        "$5$ học sinh"
+      ],
       "correctIndex": 0,
       "explanation": "Chia $35$ học sinh vào $12$ tháng: $\\lceil 35 / 12 \\rceil = \\lceil 2{,}916... \\rceil = 3$ học sinh (vì nếu mỗi tháng chỉ có tối đa 2 bạn thì tổng chỉ là $2\\times 12 = 24 < 35$). $2$ chưa đủ tối đa, $4$ và $5$ không chắc chắn xảy ra."
     },
     {
       "id": "tsa-m03-q3",
       "question": "[M1] Số cách chia $8$ quả táo giống nhau vào $3$ giỏ khác nhau (có thể có giỏ trống) là:",
-      "options": ["$45$", "$21$", "$36$", "$56$"],
+      "options": [
+        "$45$",
+        "$21$",
+        "$36$",
+        "$56$"
+      ],
       "correctIndex": 0,
       "explanation": "Số nghiệm nguyên không âm của $x_1 + x_2 + x_3 = 8$ là $\\binom{8 + 3 - 1}{3 - 1} = \\binom{10}{2} = 45$. $21 = \\binom{7}{2}$ là trường hợp mỗi giỏ $\\ge 1$; $36$ và $56$ đều sai."
     },
@@ -96,7 +115,12 @@
     {
       "id": "tsa-m03-q6",
       "question": "[M2] Điền đáp án số: Trong một hộp có $10$ bi đỏ, $7$ bi xanh, $5$ bi vàng và $2$ bi trắng. Cần lấy ngẫu nhiên ít nhất bao nhiêu viên bi (không nhìn) để **chắc chắn** có ít nhất $5$ viên bi cùng màu?",
-      "options": ["$15$", "$17$", "$13$", "$14$"],
+      "options": [
+        "$15$",
+        "$17$",
+        "$13$",
+        "$14$"
+      ],
       "correctIndex": 0,
       "explanation": "Trường hợp xấu nhất: lấy tối đa $4$ bi đỏ + $4$ bi xanh + $4$ bi vàng + lấy hết $2$ bi trắng (vì màu trắng chỉ có 2 bi $< 5$) $= 4 + 4 + 4 + 2 = 14$ viên mà chưa có màu nào đủ 5 bi. Lấy thêm $1$ viên nữa là $15$ viên chắc chắn thỏa mãn. $17 = 4\\cdot 4 + 1$ sai vì bi trắng chỉ có 2 viên; $13, 14$ chưa chắc chắn."
     },

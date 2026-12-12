@@ -7,7 +7,12 @@
   "examScope": "TSA_ONLY",
   "visualModelId": "chem-electro-ir",
   "estimatedMinutes": 20,
-  "tags": ["KHTN TSA", "Sơ đồ quy trình", "Tuần hoàn", "Chuỗi chuyển hóa"],
+  "tags": [
+    "KHTN TSA",
+    "Sơ đồ quy trình",
+    "Tuần hoàn",
+    "Chuỗi chuyển hóa"
+  ],
   "essence3Min": "Mô-đun 3 ánh xạ **Chủ đề 6 (Phân tích sơ đồ phản ứng hóa học)** và **Chủ đề 9 (Nguyên lý khoa học)** trong Cẩm nang TSA:\n\n- **Bước 1 — Đánh dấu biên hệ thống (Đầu vào – Đầu ra – Dòng tuần hoàn):** Tách rõ nguyên liệu nạp mới, sản phẩm chính thu hồi, dòng thải phụ và đặc biệt là **vòng tuần hoàn ngược (recycle loop)** đưa chất chưa phản ứng quay lại thiết bị trung tâm.\n- **Bước 2 — Đọc kỹ điều kiện đặt trên từng mũi tên:** Nhiệt độ, áp suất, xúc tác, enzyme, ATP/NADH hay khâu tách pha làm lạnh đều là dữ kiện trực tiếp cho câu hỏi Đúng/Sai mức M2–M3.\n- **Bước 3 — Bảo toàn vật chất qua nhiều chặng:** Nhân dồn hệ số tỷ lượng từ đầu vào đến sản phẩm cuối. Nếu một bước bị tắc nghẽn, chất đứng **ngay trước** nút tắc tích tụ tăng lên, chất đứng **sau** nút tắc sụt giảm.",
   "coreFormulas": [
     {
@@ -25,7 +30,8 @@
     "focus": "2 Bài tập minh họa chuẩn TSA kèm lời giải từng bước (Ánh xạ Chủ đề 6 & 9):",
     "tips": [
       "**Bài tập minh họa 3.1 (Quy trình Haber–Bosch có vòng tuần hoàn):** $\\text{N}_2 + 3\\text{H}_2 \\rightleftharpoons 2\\text{NH}_3$ ($450\\ ^\\circ\\text{C}$, $200\\text{ atm}$, xúc tác Fe, $\\Delta_r H < 0$), hiệu suất mỗi lượt $15\\%$. Qua tháp làm lạnh chỉ $\\text{NH}_3$ hóa lỏng, $\\text{N}_2, \\text{H}_2$ tuần hoàn lại.\n  - *(a) Đúng/Sai:* (1) Chỉ $\\text{NH}_3$ hóa lỏng chứng tỏ $\\text{NH}_3$ có nhiệt độ hóa lỏng cao hơn $\\text{N}_2, \\text{H}_2$ (**Đúng**). (2) Xúc tác Fe làm tăng hiệu suất cân bằng (**Sai**, xúc tác chỉ tăng tốc độ đạt cân bằng, không dịch chuyển cân bằng).\n  - *(b) Tính hiệu suất tích lũy 3 lượt:* Mỗi lượt còn lại $1 - 0{,}15 = 0{,}85$. Sau 3 lượt còn $0{,}85^3 = 0{,}614125 \\Rightarrow H_3 = (1 - 0{,}85^3)\\times 100\\% = \\mathbf{38{,}59\\%}$.",
-      "**Bài tập minh họa 3.2 (Chuỗi lên men lactic đồng hình):**\n  - (1) $\\text{Maltose} + \\text{H}_2\\text{O} \\to 2\\text{ Glucose}$\n  - (2) $1\\text{ Glucose} + 2\\text{ ADP} + 2\\text{ P}_i + 2\\text{ NAD}^+ \\to 2\\text{ Pyruvate} + 2\\text{ ATP} + 2\\text{ NADH} + 2\\text{ H}^+$\n  - (3) $1\\text{ Pyruvate} + 1\\text{ NADH} + 1\\text{ H}^+ \\to 1\\text{ Acid lactic} + 1\\text{ NAD}^+$\n  - *Giải cho $1{,}5\\text{ mol}$ maltose:* (a) Tạo $1{,}5\\times 2 = 3{,}0\\text{ mol}$ glucose $\\to 6{,}0\\text{ mol}$ pyruvate $\\to \\mathbf{6{,}0\\text{ mol}}$ acid lactic. (b) Tiêu thụ $\\mathbf{6{,}0\\text{ mol}}$ NADH ở bước 3. (c) Bước 3 tái sinh $\\text{NAD}^+$ cho bước 2; thiếu $\\text{NAD}^+$ thì đường phân ngưng trệ và tế bào mất nguồn tổng hợp $2\\text{ ATP/glucose}$."
+      "**Bài tập minh họa 3.2 (Chuỗi lên men lactic đồng hình):**\n  - (1) $\\text{Maltose} + \\text{H}_2\\text{O} \\to 2\\text{ Glucose}$\n  - (2) $1\\text{ Glucose} + 2\\text{ ADP} + 2\\text{ P}_i + 2\\text{ NAD}^+ \\to 2\\text{ Pyruvate} + 2\\text{ ATP} + 2\\text{ NADH} + 2\\text{ H}^+$\n  - (3) $1\\text{ Pyruvate} + 1\\text{ NADH} + 1\\text{ H}^+ \\to 1\\text{ Acid lactic} + 1\\text{ NAD}^+$\n  - *Giải cho $1{,}5\\text{ mol}$ maltose:* (a) Tạo $1{,}5\\times 2 = 3{,}0\\text{ mol}$ glucose $\\to 6{,}0\\text{ mol}$ pyruvate $\\to \\mathbf{6{,}0\\text{ mol}}$ acid lactic. (b) Tiêu thụ $\\mathbf{6{,}0\\text{ mol}}$ NADH ở bước 3. (c) Bước 3 tái sinh $\\text{NAD}^+$ cho bước 2; thiếu $\\text{NAD}^+$ thì đường phân ngưng trệ và tế bào mất nguồn tổng hợp $2\\text{ ATP/glucose}$.",
+      "**Kỹ năng TSA #6 & #9 (Sơ đồ phản ứng & Mô hình hóa):** Lần theo mũi tên: mũi tên đi vào là chất phản ứng/nguyên liệu, mũi tên đi ra là sản phẩm chính/phụ, mũi tên quay vòng là chất tuần hoàn tái sử dụng (như $\\text{H}_2, \\text{N}_2$ dư trong tổng hợp $\\text{NH}_3$). Áp dụng bảo toàn và cơ chế vật lí–hóa học nêu ngay trong đoạn đọc."
     ],
     "miniExample": "Lỗi kinh điển: cho rằng chất xúc tác làm tăng hiệu suất cân bằng. Thực tế xúc tác chỉ rút ngắn thời gian đạt cân bằng!"
   },
@@ -33,7 +39,12 @@
     {
       "id": "khtn3-q1",
       "question": "Trong quy trình Haber–Bosch có vòng tuần hoàn (hiệu suất một lượt $15\\%$), nếu đưa một mẻ kín ban đầu gồm $100\\text{ mol N}_2$ và $300\\text{ mol H}_2$ tuần hoàn đúng $3$ lượt không nạp thêm khí mới, hiệu suất chuyển hóa tích lũy đạt:",
-      "options": ["$33{,}75\\%$", "$38{,}59\\%$", "$45{,}00\\%$", "$61{,}41\\%$"],
+      "options": [
+        "$33{,}75\\%$",
+        "$38{,}59\\%$",
+        "$45{,}00\\%$",
+        "$61{,}41\\%$"
+      ],
       "correctIndex": 1,
       "explanation": "$H_3 = (1 - 0{,}85^3) \\times 100\\% = 38{,}59\\%$."
     },
@@ -52,7 +63,12 @@
     {
       "id": "khtn3-q3",
       "question": "Theo sơ đồ lên men lactic đồng hình, nếu vi khuẩn tiêu thụ hoàn toàn $1{,}5\\text{ mol}$ maltose thì tổng số mol acid lactic tạo thành là:",
-      "options": ["$1{,}5\\text{ mol}$", "$3{,}0\\text{ mol}$", "$6{,}0\\text{ mol}$", "$12{,}0\\text{ mol}$"],
+      "options": [
+        "$1{,}5\\text{ mol}$",
+        "$3{,}0\\text{ mol}$",
+        "$6{,}0\\text{ mol}$",
+        "$12{,}0\\text{ mol}$"
+      ],
       "correctIndex": 2,
       "explanation": "$1{,}5\\text{ mol Maltose} \\to 3{,}0\\text{ mol Glucose} \\to 6{,}0\\text{ mol Pyruvate} \\to 6{,}0\\text{ mol Acid lactic}$."
     },

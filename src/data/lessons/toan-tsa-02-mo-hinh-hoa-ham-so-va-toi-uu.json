@@ -6,7 +6,12 @@
   "scope": "TSA_ONLY",
   "estimatedMinutes": 15,
   "visualModelId": "math-optimization-sim",
-  "tags": ["Toán TSA", "Mô hình hóa", "Tối ưu hóa", "GTLN-GTNN"],
+  "tags": [
+    "Toán TSA",
+    "Mô hình hóa",
+    "Tối ưu hóa",
+    "GTLN-GTNN"
+  ],
   "essence3Min": "Đề **Tư duy Toán học TSA** rất chuộng các bài toán mô hình hóa thực tế: cắt bìa làm hộp, rào đất, tối ưu chi phí vận tải, tăng giá vé để tối đa doanh thu, hoặc đặt trạm phát sóng/đường ống.\n\nQuy trình 4 bước giải mọi bài toán tối ưu TSA trong 90 giây:\n1. **Chọn biến độc lập $x$** hợp lý (thường là kích thước cắt, số lần tăng giá, hoặc vị trí điểm $M$).\n2. **Chặn miền xác định chặt của $x$** (kích thước hình học $> 0$, lượng hàng $\\ge 0$).\n3. **Lập hàm mục tiêu $f(x)$** (thể tích, diện tích, doanh thu, chi phí, thời gian).\n4. **Tìm cực trị bằng đạo hàm $f'(x) = 0$** (hoặc dùng `TABLE` / đồ thị Parabol đỉnh $x = -\\frac{b}{2a}$ nếu $f(x)$ bậc 2).",
   "coreFormulas": [
     {
@@ -39,7 +44,8 @@
     "focus": "Mô hình hóa nhanh tình huống thực tế thành hàm 1 biến, thử mô phỏng trực quan ở Phòng Lab Cắt hộp & Rào vườn ngay phía trên.",
     "tips": [
       "Nếu bài toán có hai ẩn $x, y$ liên hệ bởi ràng buộc (ví dụ $xy = 100$ hoặc $2x + y = 120$), hãy rút ngay $y$ theo $x$ để đưa về hàm 1 biến.",
-      "Với câu điền đáp án TSA, kiểm tra kỹ đề hỏi giá trị của $x$ tối ưu hay giá trị $f(x)_{\\max}/f(x)_{\\min}$!"
+      "Với câu điền đáp án TSA, kiểm tra kỹ đề hỏi giá trị của $x$ tối ưu hay giá trị $f(x)_{\\max}/f(x)_{\\min}$!",
+      "**Cơ chế chấm TSA (IRT 2 tham số & All-or-Nothing):** Câu khó mang trọng số cao hơn; câu nhiều ý (Đúng/Sai, Kéo-Thả, Chọn nhiều) sai 1 ý là mất trắng toàn bộ câu."
     ],
     "miniExample": "Một rạp chiếu phim bán vé $100\\text{ nghìn}$ được $200\\text{ khách}$. Cứ giảm $5\\text{ nghìn}$ thì thêm $20\\text{ khách}$. Gọi số lần giảm là $x$: $R(x) = (100 - 5x)(200 + 20x) = -100x^2 + 1000x + 20000$, đạt max tại $x = 5$ (giá vé $75\\text{ nghìn}$)."
   },
@@ -59,14 +65,24 @@
     {
       "id": "tsa-m02-q2",
       "question": "[M1] Một vật được ném thẳng đứng lên cao với độ cao $h(t) = -5t^2 + 20t + 1{,}5$ (mét, $t \\ge 0$ tính bằng giây). Độ cao lớn nhất vật đạt được là:",
-      "options": ["$21{,}5\\text{ m}$", "$20{,}0\\text{ m}$", "$16{,}5\\text{ m}$", "$25{,}0\\text{ m}$"],
+      "options": [
+        "$21{,}5\\text{ m}$",
+        "$20{,}0\\text{ m}$",
+        "$16{,}5\\text{ m}$",
+        "$25{,}0\\text{ m}$"
+      ],
       "correctIndex": 0,
       "explanation": "Hàm bậc 2 có $a = -5 < 0$, đạt cực đại tại $t = -\\frac{20}{2(-5)} = 2\\text{ s}$. Khi đó $h_{\\max} = h(2) = -5(4) + 20(2) + 1{,}5 = 21{,}5\\text{ m}$. $20{,}0\\text{ m}$ là lỗi quên cộng $1{,}5$; $16{,}5$ và $25{,}0$ đều sai."
     },
     {
       "id": "tsa-m02-q3",
       "question": "[M1] Một hình chữ nhật có chu vi không đổi bằng $40\\text{ cm}$. Diện tích lớn nhất của hình chữ nhật đó bằng:",
-      "options": ["$100\\text{ cm}^2$", "$80\\text{ cm}^2$", "$400\\text{ cm}^2$", "$96\\text{ cm}^2$"],
+      "options": [
+        "$100\\text{ cm}^2$",
+        "$80\\text{ cm}^2$",
+        "$400\\text{ cm}^2$",
+        "$96\\text{ cm}^2$"
+      ],
       "correctIndex": 0,
       "explanation": "Nửa chu vi $x + y = 20 \\implies S(x) = x(20 - x) = -x^2 + 20x$, đạt cực đại tại $x = 10\\text{ cm}$ (hình vuông), cho $S_{\\max} = 10\\cdot 10 = 100\\text{ cm}^2$. $400$ là $20^2$; $80$ và $96$ là diện tích khi hai cạnh không bằng nhau."
     },
@@ -97,7 +113,12 @@
     {
       "id": "tsa-m02-q6",
       "question": "[M2] Điền đáp án số: Một bể nước hình hộp chữ nhật có đáy là hình vuông cạnh $x$ (m), không có nắp, thể tích chứa đúng $32\\text{ m}^3$. Tổng diện tích các mặt trong của bể đạt giá trị nhỏ nhất bằng bao nhiêu $\\text{m}^2$ (làm tròn đến hàng đơn vị)?",
-      "options": ["$48$", "$32$", "$64$", "$40$"],
+      "options": [
+        "$48$",
+        "$32$",
+        "$64$",
+        "$40$"
+      ],
       "correctIndex": 0,
       "explanation": "Chiều cao $h = \\frac{32}{x^2}$. Diện tích toàn phần không nắp: $S(x) = x^2 + 4xh = x^2 + \\frac{128}{x}$. Đạo hàm $S'(x) = 2x - \\frac{128}{x^2} = 0 \\iff x^3 = 64 \\iff x = 4\\text{ m}$. Khi đó $S_{\\min} = 4^2 + \\frac{128}{4} = 16 + 32 = 48\\text{ m}^2$. Các số $32, 64, 40$ đều sai."
     },

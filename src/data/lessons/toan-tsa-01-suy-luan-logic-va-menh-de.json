@@ -5,7 +5,12 @@
   "title": "Tư duy TSA: Suy luận Logic, Mệnh đề Điều kiện & Bài toán Xếp lịch",
   "scope": "TSA_ONLY",
   "estimatedMinutes": 15,
-  "tags": ["Toán TSA", "Logic", "Mệnh đề", "Xếp lịch"],
+  "tags": [
+    "Toán TSA",
+    "Logic",
+    "Mệnh đề",
+    "Xếp lịch"
+  ],
   "essence3Min": "Trong phần **Tư duy Toán học TSA**, nhiều câu hỏi không yêu cầu tính tích phân hay giải phương trình dài mà kiểm tra trực tiếp khả năng **suy luận logic chặt chẽ**:\n\n- **Mệnh đề kéo theo $P \\Rightarrow Q$** chỉ sai khi $P$ đúng và $Q$ sai. Phép biến đổi tương đương quan trọng nhất là **mệnh đề phản đảo**: $(P \\Rightarrow Q) \\Leftrightarrow (\\overline{Q} \\Rightarrow \\overline{P})$.\n- **Phủ định mệnh đề có lượng từ:** $\\overline{\\forall x, P(x)} \\equiv \\exists x, \\overline{P(x)}$ và $\\overline{\\exists x, P(x)} \\equiv \\forall x, \\overline{P(x)}$.\n- **Bài toán xếp lịch & nói thật/nói dối:** Dùng **bảng chân trị** hoặc **phản chứng giả sử** (giả sử một người nói thật/giả rồi kiểm tra xem có mâu thuẫn điều kiện đề bài hay không).\n\n| Dạng câu logic TSA | Chiến thuật xử lý nhanh | Bẫy hay gặp |\n| --- | --- | --- |\n| Điều kiện cần / đủ | Nhớ: $P \\Rightarrow Q$ thì $P$ là đủ, $Q$ là cần | Đảo ngược chiều kéo theo khi thấy từ *\"chỉ khi\"* |\n| Nói thật / nói dối | Tìm cặp phát biểu mâu thuẫn nhau để khoanh vùng | Quên xét trường hợp cả hai cùng sai (nếu không đối lập hoàn toàn) |\n| Xếp thứ tự / lịch | Kẻ bảng ô, điền ràng buộc cố định trước | Bỏ sót điều kiện *\"kề nhau\"* hoặc *\"không ở đầu/cuối\"* |",
   "coreFormulas": [
     {
@@ -38,7 +43,11 @@
     "focus": "Xử lý nhanh câu Đúng/Sai nhiều ý và câu Kéo thả xếp lịch trình trong 60 giây bằng bảng loại trừ và mệnh đề phản đảo.",
     "tips": [
       "Gặp cụm 'A chỉ khi B' phải dịch thành $A \\Rightarrow B$ (A là điều kiện đủ, B là điều kiện cần).",
-      "Khi gặp bài toán có đúng 1 người nói thật, hãy tìm 2 câu khẳng định mâu thuẫn trực tiếp (một đúng, một sai) — tất cả các câu còn lại chắc chắn đều sai!"
+      "Khi gặp bài toán có đúng 1 người nói thật, hãy tìm 2 câu khẳng định mâu thuẫn trực tiếp (một đúng, một sai) — tất cả các câu còn lại chắc chắn đều sai!",
+      "**Nhận diện 5 giây:** Mệnh đề kéo theo $P \\Rightarrow Q$, bài toán \"ít nhất bao nhiêu phần tử để chắc chắn có $k$ phần tử cùng tính chất\" (Dirichlet), hoặc gửi tiết kiệm / vay trả góp.",
+      "**Bản chất Logic & Dirichlet:** (1) $P \\Rightarrow Q$ chỉ **sai** duy nhất khi $P$ đúng và $Q$ sai; mệnh đề phản đảo $\\overline{Q} \\Rightarrow \\overline{P}$ tương đương logic với $P \\Rightarrow Q$ (còn đảo $Q \\Rightarrow P$ thì không). (2) Dirichlet: xét trường hợp xui xẻo nhất mỗi nhóm có tối đa $k-1$ phần tử rồi cộng 1 $\\Rightarrow m(k-1) + 1$.",
+      "**Mẹo Lãi kép & Trả góp:** Công thức trả góp $X = \\frac{A\\cdot r(1+r)^n}{(1+r)^n - 1}$; kiểm tra nhanh bằng vòng lặp $\\text{Ans}\\times(1+r) - X$ trên Casio.",
+      "**Bẫy chết người:** Đề cho lãi suất $6\\%$/năm nhưng ghép lãi theo tháng phải đổi $r_{\\text{tháng}} = 0,005$; đồng thời phân biệt gửi đầu kỳ vs trả cuối kỳ."
     ],
     "miniExample": "Phát biểu: 'Nếu trời mưa ($P$) thì đường ướt ($Q$)'. Kết luận tương đương chắc chắn đúng là: 'Nếu đường không ướt ($\\overline{Q}$) thì trời không mưa ($\\overline{P}$)'."
   },
@@ -118,7 +127,12 @@
     {
       "id": "tsa-m01-q7",
       "question": "[M2] Điền đáp án số: Trong một buổi họp mặt có $4$ người: An, Bình, Chi, Dũng. An nói: *\"Có đúng $1$ người trong chúng tôi nói dối\"*. Bình nói: *\"Có đúng $2$ người nói dối\"*. Chi nói: *\"Có đúng $3$ người nói dối\"*. Dũng nói: *\"Cả $4$ chúng tôi đều nói dối\"*. Hỏi có bao nhiêu người **nói thật** trong nhóm?",
-      "options": ["$1$", "$0$", "$2$", "$3$"],
+      "options": [
+        "$1$",
+        "$0$",
+        "$2$",
+        "$3$"
+      ],
       "correctIndex": 0,
       "explanation": "Cả 4 câu đều mô tả số người nói dối khác nhau ($1, 2, 3, 4$), nên tối đa chỉ có **1 người nói thật** (không thể 2 người cùng đúng). Câu của Dũng (\"cả 4 đều nói dối\") tự mâu thuẫn nếu Dũng nói thật, nên Dũng chắc chắn nói dối. Nếu có đúng 1 người nói thật thì có $4 - 1 = 3$ người nói dối — khớp hoàn toàn với câu của Chi! Khi đó Chi nói thật; An, Bình, Dũng nói dối. Vậy có $1$ người nói thật."
     },
@@ -137,7 +151,12 @@
     {
       "id": "tsa-m01-q9",
       "question": "[M3] Điền đáp án số: Trong một giải đấu có 4 đội bóng thi đấu vòng tròn 1 lượt (mỗi cặp gặp nhau đúng 1 lần; thắng 3 điểm, hòa 1 điểm, thua 0 điểm). Kết thúc giải, tổng điểm của cả 4 đội là 16 điểm. Có tất cả bao nhiêu trận hòa trong giải?",
-      "options": ["$2$", "$1$", "$3$", "$4$"],
+      "options": [
+        "$2$",
+        "$1$",
+        "$3$",
+        "$4$"
+      ],
       "correctIndex": 0,
       "explanation": "Tổng số trận đấu là $\\binom{4}{2} = 6$ trận. Mỗi trận thắng–thua đóng góp $3 + 0 = 3$ điểm; mỗi trận hòa đóng góp $1 + 1 = 2$ điểm. Gọi số trận thắng–thua là $x$ và số trận hòa là $y$: $x + y = 6$ và $3x + 2y = 16 \\Rightarrow x = 4, y = 2$ trận hòa. Nếu $y=1, 3, 4$ thì tổng điểm lần lượt là $17, 15, 14$ (sai)."
     },

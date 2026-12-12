@@ -42,7 +42,11 @@
     "focus": "Tính thể tích chóp, lăng trụ, chóp cụt đều, khoảng cách từ điểm đến mặt phẳng và khoảng cách hai đường thẳng chéo nhau.",
     "tips": [
       "Nếu $SA \\perp$ đáy và đáy là hình vuông/chữ nhật/tam giác vuông, có thể gắn hệ trục $Oxyz$ (lớp 12) để tính $d(SC, BD) = \\frac{|[\\vec{u}_1, \\vec{u}_2] \\cdot \\vec{M_1 M_2}|}{|[\\vec{u}_1, \\vec{u}_2]|}$ kiểm chứng cực nhanh.",
-      "Bài toán chóp cụt đều luôn tính diện tích hai đáy $S_1, S_2$ trước rồi mới lắp vào công thức $\\frac{1}{3}h(S_1 + S_2 + \\sqrt{S_1 S_2})$."
+      "Bài toán chóp cụt đều luôn tính diện tích hai đáy $S_1, S_2$ trước rồi mới lắp vào công thức $\\frac{1}{3}h(S_1 + S_2 + \\sqrt{S_1 S_2})$.",
+      "**Nhận diện 5 giây:** Tính góc giữa 2 đường thẳng/mặt phẳng, khoảng cách từ điểm đến mặt phẳng, khoảng cách 2 đường chéo nhau, hoặc phương trình mặt cầu $Oxyz$.",
+      "**Bản chất dễ hiểu:** Mọi đại lượng không gian quy về 3 phép toán vectơ: tích vô hướng $\\vec{u}\\cdot\\vec{v}$ (vuông góc, góc), tích có hướng $[\\vec{u}, \\vec{v}]$ (pháp tuyến, diện tích, thể tích), và công thức hình chiếu.",
+      "**Mẹo tọa độ hóa & Casio Vector:** Nếu hình chóp/lăng trụ có góc vuông ở đáy và cạnh bên vuông góc đáy (như $SA \\perp (ABCD)$), đặt gốc $O$ tại chân đường vuông góc để chuyển về $Oxyz$. Trên `fx-580VN X`: `MENU -> 5` (Vector) nhập `VctA, VctB, VctC`, bấm `OPTN` gọi tích có hướng/vô hướng. Trên `fx-880BTG`: `HOME -> Vector`, dùng `TOOLS / CATALOG` lấy `Dot Product` và `Abs`.",
+      "**Bẫy chết người:** (1) Nhầm $\\cos$ và $\\sin$: góc giữa 2 đường thẳng hoặc 2 mặt phẳng dùng $\\cos\\varphi = \\frac{|\\vec{n}_1 \\cdot \\vec{n}_2|}{|\\vec{n}_1||\\vec{n}_2|}$, nhưng góc giữa **đường thẳng và mặt phẳng** phải dùng $\\sin\\varphi = \\frac{|\\vec{u} \\cdot \\vec{n}|}{|\\vec{u}||\\vec{n}|}$; (2) Quên trị tuyệt đối ở tử số khiến góc ra tù (góc đường–đường, đường–mặt luôn thuộc $[0^\\circ; 90^\\circ]$)."
     ],
     "miniExample": "Chóp cụt tứ giác đều cạnh đáy $6\\text{ cm}, 3\\text{ cm}$, cao $4\\text{ cm}$ có $S_1 = 36, S_2 = 9 \\Rightarrow V = \\frac{4}{3}(36 + 9 + 18) = 84\\text{ cm}^3$."
   },
@@ -50,7 +54,10 @@
     "focus": "Tỉ số thể tích khối tứ diện cắt ra từ hình lập phương hoặc hình lăng trụ và dựng đoạn vuông góc chung của hai đường chéo nhau vuông góc.",
     "tips": [
       "Ghi nhớ tỉ số thể tích kinh điển trong hình hộp/lăng trụ $ABCD.A'B'C'D'$: $V_{A'.ABD} = \\frac{V}{6}$, $V_{A'BC'D} = \\frac{V}{3}$.",
-      "Khi $BD \\perp AC$ và $BD \\perp SA \\Rightarrow BD \\perp (SAC)$ tại $O$, chỉ cần kẻ $OK \\perp SC$ trong $(SAC)$ thì $OK$ chính là đoạn vuông góc chung của $BD$ và $SC$."
+      "Khi $BD \\perp AC$ và $BD \\perp SA \\Rightarrow BD \\perp (SAC)$ tại $O$, chỉ cần kẻ $OK \\perp SC$ trong $(SAC)$ thì $OK$ chính là đoạn vuông góc chung của $BD$ và $SC$.",
+      "**Nhận diện & Tọa độ hóa:** Gắn hệ trục $Oxyz$ tại chân đường cao khi đáy có góc vuông để giải nhanh khoảng cách, góc và thể tích bằng Vector.",
+      "**Thao tác Casio 580/880:** Dùng chế độ Vector (`MENU 5` trên 580; `HOME -> Vector` trên 880) để tính nhanh tích có hướng, `Dot Product` và độ dài `Abs`.",
+      "**Bẫy Đúng/Sai kinh điển:** Nhầm $\\sin\\varphi$ thành $\\cos\\varphi$ khi tính góc giữa đường thẳng và mặt phẳng, hoặc quên trị tuyệt đối trên tử số."
     ],
     "miniExample": "Trong hình chóp $S.ABCD$ đáy vuông $ABCD$ tâm $O$, $SA \\perp (ABCD)$, $d(SC, BD) = OK = OC \\cdot \\frac{SA}{SC}$."
   },

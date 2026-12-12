@@ -57,7 +57,11 @@
     "focus": "Trọng tâm HSA là câu hỏi tìm khoảng đơn điệu, cực trị từ biểu thức $f(x)$ hoặc $f'(x)$, và câu tham số $m$ trên hàm bậc 3 / phân thức 1/1.",
     "tips": [
       "Với bài toán tìm $m$ để hàm phân thức $y = \\frac{ax+b}{cx+d}$ đơn điệu trên khoảng $(p; q)$, nhớ đủ 2 điều kiện: tử số $y'$ dương/âm hẳn VÀ nghiệm mẫu $-\\frac{d}{c} \\notin (p; q)$.",
-      "Có thể dùng phím CALC trên Casio fx-580VN X / fx-880BTG để thử nhanh các giá trị $m$ ở đáp án vào đạo hàm $y'$."
+      "Có thể dùng phím CALC trên Casio fx-580VN X / fx-880BTG để thử nhanh các giá trị $m$ ở đáp án vào đạo hàm $y'$.",
+      "**Nhận diện 5 giây:** Gặp hàm phân thức bậc hai trên bậc nhất $y = \\frac{ax^2 + bx + c}{mx + n}$ ($a \\neq 0, m \\neq 0$) hoặc đồ thị có 1 tiệm cận đứng và 1 đường thẳng nghiêng làm tiệm cận xiên, yêu cầu tìm tham số $a, b, c, d$ hoặc tính tổng $a + b + c + d$.",
+      "**Bản chất dễ hiểu:** Khi $x \\to \\pm\\infty$, phần dư $\\frac{r}{mx + n} \\to 0$ nên đồ thị bám sát tiệm cận xiên $y = Ax + B$, với $A = \\lim_{x \\to \\pm\\infty} \\frac{f(x)}{x}$ và $B = \\lim_{x \\to \\pm\\infty} (f(x) - Ax)$.",
+      "**Mẹo giải nhanh & Casio (fx-580VN X / fx-880BTG):** Chia đa thức đưa về $y = Ax + B + \\frac{R}{mx + n}$ để đọc ngay TCX $y = Ax + B$ và TCĐ $x = -\\frac{n}{m}$. Trên Casio: nhập $\\frac{f(x)}{x}$ bấm `CALC` tại $x = 10^6$ để ra $A$, rồi tính $f(x) - A\\cdot x$ tại $x = 10^6$ để ra $B$ (kiểm tra thêm $x = -10^6$ nếu có căn $\\sqrt{x^2 + px + q}$).",
+      "**Bẫy Đúng/Sai & Cú pháp HSA:** (1) Hàm chứa căn đưa $x$ ra ngoài khi $x \\to -\\infty$ phải nhớ $\\sqrt{x^2} = |x| = -x$, quên dấu trừ sẽ mất 1 tiệm cận xiên; (2) TCĐ $x = x_0$ bị mất nếu $x_0$ đồng thời là nghiệm của tử thức triệt tiêu hết mẫu thức; (3) Điền số HSA viết số âm liền dấu `-1` (không viết `- 1`), phân số tối giản `-3/4`, không ghi đơn vị."
     ],
     "miniExample": "Hàm số $y = \\frac{mx - 4}{x - m}$ có $y' = \\frac{-m^2 + 4}{(x-m)^2}$. Đồng biến trên từng khoảng xác định $\\Leftrightarrow -m^2 + 4 > 0 \\Leftrightarrow -2 < m < 2$."
   },
@@ -65,7 +69,10 @@
     "focus": "Trọng tâm TSA là đọc bảng biến thiên hàm hợp $g(x) = f(u(x))$ và câu Đúng/Sai kiểm tra bẫy khoảng xác định chứa điểm gián đoạn.",
     "tips": [
       "Khi xét đơn điệu hàm hợp $g(x) = f(u(x))$, lập bảng biến thiên bằng cách tính $g'(x) = u'(x)\\cdot f'(u(x))$, tìm nghiệm của $u'(x) = 0$ và $u(x) = x_i$ (với $x_i$ là điểm làm $f'$ đổi dấu).",
-      "Luôn kiểm tra điểm gián đoạn trong câu Đúng/Sai: nếu hàm không xác định tại $x = 2$, khẳng định nghịch biến trên $(0; 4)$ là **Sai**."
+      "Luôn kiểm tra điểm gián đoạn trong câu Đúng/Sai: nếu hàm không xác định tại $x = 2$, khẳng định nghịch biến trên $(0; 4)$ là **Sai**.",
+      "**Nhận diện 5 giây & Bản chất:** Phân thức $2/1$ $y = \\frac{ax^2 + bx + c}{mx + n}$ có TCX $y = Ax + B$ khi $x \\to \\pm\\infty$; đọc ngược đồ thị từ TCĐ $x = -1$ và TCX $y = x + 1$ suy ngay $d = 1$ và $y = x + 1 + \\frac{R}{x + 1}$, dùng 1 điểm thuộc đồ thị chốt $R$.",
+      "**Thao tác Casio 580/880:** Tính $\\frac{f(x)}{x}$ tại $x = \\pm 10^6$ để tìm $A$, sau đó tính $f(x) - Ax$ tại $x = \\pm 10^6$ để tìm $B$.",
+      "**Bẫy All-or-Nothing TSA:** Đề Đúng/Sai thường bẫy ở hai nhánh $\\pm\\infty$ của hàm chứa $\\sqrt{x^2 + px + q}$ (cho hai tiệm cận xiên đối xứng nhau) và nghiệm trùng tử-mẫu làm triệt tiêu tiệm cận đứng."
     ],
     "miniExample": "Cho $f'(x)$ đổi dấu từ $+$ sang $-$ tại $x = 1$. Hàm $g(x) = f(2x - 1)$ đạt cực đại tại $2x - 1 = 1 \\Leftrightarrow x = 1$ (do $u'(x) = 2 > 0$ giữ nguyên chiều đổi dấu)."
   },

@@ -1,0 +1,108 @@
+{
+  "id": "khtn-tsa-11-meo-sinh-hoc-thuc-nghiem",
+  "subject": "khtn_tsa",
+  "grade": "12",
+  "title": "TSA Thực chiến: 5 Mẹo Tư duy Sinh học Thực nghiệm & Phả hệ 20 giây",
+  "scope": "TSA_ONLY",
+  "examScope": "TSA_ONLY",
+  "estimatedMinutes": 16,
+  "visualModelId": "science-chart-blitz",
+  "tags": [
+    "TSA Khoa học",
+    "Sinh học thực nghiệm",
+    "Thẩm thấu",
+    "Enzyme",
+    "PCR & Điện di",
+    "Phả hệ",
+    "Hardy-Weinberg"
+  ],
+  "essence3Min": "Khác với lối thi khối B truyền thống bắt học thuộc lòng SGK Sinh học, phần **Tư duy Khoa học TSA** kiểm tra trực tiếp năng lực đọc đồ thị, phân tích bản gel điện di, giải mã phả hệ và thiết kế thí nghiệm đối chứng qua **5 mũi nhọn thực chiến**:\n\n### 1. Tế bào, Vận chuyển qua màng & Thẩm thấu\n- **Mẹo nhớ 5 giây:** Nước luôn chạy về nơi có **nồng độ chất tan cao hơn** (nơi \"khát nước\" hơn).\n- **Môi trường ưu trương** (ngoài cao hơn trong tế bào): nước thoát ra $\\to$ tế bào động vật teo lại, tế bào thực vật bị **co nguyên sinh**.\n- **Môi trường nhược trương** (ngoài thấp hơn): nước tràn vào $\\to$ hồng cầu phồng lên và vỡ (**tan máu**), tế bào thực vật trương nước nhưng không vỡ nhờ thành cellulose.\n- **Thụ động vs. Chủ động:** Khuếch tán đơn giản (phân tử nhỏ kị nước qua lớp kép phospholipid) và khuếch tán tăng cường (ion/chất ưa nước qua protein kênh/mang) đều **xuôi gradient nồng độ, không tốn ATP**. Vận chuyển chủ động đi **ngược gradient** và **cần ATP**.\n\n### 2. Động học Enzyme & Chất ức chế (Michaelis–Menten)\n| Loại chất ức chế | Cơ chế tác động | Ảnh hưởng lên $V_{\\max}$ | Ảnh hưởng lên $K_M$ |\n| --- | --- | --- | --- |\n| **Ức chế cạnh tranh** | Giành trung tâm hoạt động với cơ chất | **Giữ nguyên** $V_{\\max}$ (dư cơ chất vẫn thắng) | **Tăng** $K_M$ (cần nhiều cơ chất hơn để đạt $V_{\\max}/2$) |\n| **Ức chế không cạnh tranh** | Gắn vị trí khác làm biến dạng enzyme | **Giảm** $V_{\\max}$ | **Giữ nguyên** $K_M$ |\n\n### 3. Di truyền phân tử, PCR & Điện di Gel DNA\n- Trong DNA mạch kép: $A=T$, $G=C$, $N=2(A+G)$, $H=2A+3G$, $L=\\frac{N}{2}\\cdot 3,4\\text{ \\AA}$. Đoạn DNA giàu cặp $G\\equiv C$ (3 liên kết H) có **nhiệt độ biến tính (tách mạch) cao hơn**.\n- **Điện di Gel DNA:** DNA tích điện âm nên chạy từ cực âm sang cực dương; **đoạn càng ngắn (ít bp) chạy càng nhanh và càng xa giếng tra mẫu** (nằm gần cực dương nhất). Phản ứng PCR qua $k$ chu kỳ từ $N_0$ bản sao ban đầu tạo ra $N_0 \\cdot 2^k$ bản sao.\n\n### 4. Phả hệ 3 bước trong 20 giây & 5. Quần thể Hardy–Weinberg\n- **Phả hệ:** (1) Chốt Trội/Lặn (bố mẹ bình thường sinh con bệnh $\\to$ Lặn; bố mẹ bệnh sinh con bình thường $\\to$ Trội); (2) Chốt NST thường/X (Lặn: mẹ bệnh sinh con trai bình thường hoặc bố bình thường sinh con gái bệnh $\\to$ NST thường; Trội: bố bệnh sinh con gái bình thường hoặc mẹ bình thường sinh con trai bệnh $\\to$ NST thường); (3) Tính xác suất có điều kiện.\n- **Hardy–Weinberg:** $p^2 AA + 2pq Aa + q^2 aa = 1$ ($p+q=1$).",
+  "coreFormulas": [
+    {
+      "label": "Phương trình động học Enzyme Michaelis–Menten",
+      "latex": "v(x) = \\frac{V_{\\max} \\cdot x}{K_M + x} \\quad \\Longrightarrow \\quad v(K_M) = \\frac{V_{\\max}}{2}",
+      "note": "Tiệm cận ngang là $y = V_{\\max}$. Tại $x = K_M$, tốc độ đạt một nửa $V_{\\max}$ (chú ý bẫy hay nhầm $v(K_M) = V_{\\max}$)."
+    },
+    {
+      "label": "Thông số DNA mạch kép & Khuếch đại PCR",
+      "latex": "N = 2(A + G), \\quad H = 2A + 3G, \\quad N_{\\text{PCR}} = N_0 \\cdot 2^k",
+      "note": "DNA giàu $G\\equiv C$ bền nhiệt hơn; trên gel điện di, băng nằm gần cực dương nhất có kích thước (bp) nhỏ nhất."
+    },
+    {
+      "label": "Xác suất người bình thường mang gen dị hợp (Hardy–Weinberg)",
+      "latex": "P(Aa \\mid \\text{bình thường}) = \\frac{2pq}{p^2 + 2pq} = \\frac{2q}{1 + q}",
+      "note": "Từ tỉ lệ kiểu hình lặn $q^2$ suy ra $q = \\sqrt{q^2}$, $p = 1 - q$. Không lấy trực tiếp $2pq$ khi đề đã thu hẹp không gian mẫu vào nhóm bình thường."
+    }
+  ],
+  "tsaStream": {
+    "focus": "Áp dụng trọn vẹn 5 mẹo tư duy Sinh học thực nghiệm TSA mà không cần học vẹt SGK, kết hợp tránh 4 bẫy All-or-Nothing kinh điển.",
+    "tips": [
+      "**Bẫy Enzyme:** Ở nhiệt độ quá thấp, enzyme chỉ bị **ức chế thuận nghịch** (tăng nhiệt độ sẽ hoạt động lại); ở nhiệt độ quá cao hoặc $\\text{pH}$ cực đoan, protein enzyme bị **biến tính vĩnh viễn**.",
+      "**Bẫy Đột biến điểm:** Thay thế 1 cặp nu có thể gây đồng nghĩa, sai nghĩa hoặc vô nghĩa (kết thúc sớm); thêm/mất 1 cặp nu gây **dịch khung** toàn bộ trình tự phía sau.",
+      "**Bẫy Phả hệ & Hardy–Weinberg:** Nếu đề hỏi *\"biết người này bình thường, xác suất mang kiểu gen dị hợp là bao nhiêu\"*, phải chia cho tổng xác suất nhóm bình thường ($\\frac{1}{3}AA : \\frac{2}{3}Aa$ với $Aa \\times Aa$, hoặc $\\frac{2q}{1+q}$ trong quần thể cân bằng)."
+    ],
+    "miniExample": "Một mẫu DNA ban đầu có $N_0 = 500$ bản sao, chạy PCR qua $k = 6$ chu kỳ thu được $500 \\cdot 2^6 = 32\\,000$ bản sao. Khi điện di hai đoạn $250\\text{ bp}$ và $900\\text{ bp}$, đoạn $250\\text{ bp}$ di chuyển xa giếng tra mẫu (gần cực dương) hơn."
+  },
+  "practice": [
+    {
+      "id": "khtn11-q1",
+      "question": "[M1] Ngâm hai mẫu mô sống vào dung dịch muối nồng độ cao hơn hẳn dịch bào bên trong tế bào (môi trường ưu trương): mẫu 1 là hồng cầu người, mẫu 2 là tế bào biểu bì vảy hành. Hiện tượng quan sát được dưới kính hiển vi là:",
+      "options": [
+        "Hồng cầu teo nhỏ nhăn nheo; tế bào vảy hành bị co nguyên sinh (màng sinh chất tách khỏi thành tế bào).",
+        "Hồng cầu phồng to rồi vỡ (tan máu); tế bào vảy hành trương nước căng tròn.",
+        "Cả hai tế bào đều vỡ tung do nước tràn vào bên trong.",
+        "Không có sự di chuyển nước vì muối ngăn cản quá trình thẩm thấu."
+      ],
+      "correctIndex": 0,
+      "explanation": "Nước luôn di chuyển từ nơi nồng độ chất tan thấp (bên trong tế bào) sang nơi nồng độ chất tan cao (môi trường ưu trương bên ngoài). Do đó cả hai tế bào đều mất nước: hồng cầu teo lại, còn tế bào thực vật có thành cellulose cứng nên chỉ co màng sinh chất lại (co nguyên sinh)."
+    },
+    {
+      "id": "khtn11-q2",
+      "question": "[M2] Trong thí nghiệm đo động học của enzyme Catalase, khi bổ sung một hợp chất X vào ống nghiệm thì nhận thấy tốc độ phản ứng cực đại $V_{\\max}$ giảm đi $40\\%$, nhưng hằng số Michaelis $K_M$ (nồng độ cơ chất cần để đạt $V_{\\max}/2$) hoàn toàn không đổi so với mẫu đối chứng. Hợp chất X đóng vai trò là:",
+      "options": [
+        "Chất ức chế không cạnh tranh.",
+        "Chất ức chế cạnh tranh.",
+        "Chất hoạt hóa dị lập thể.",
+        "Cơ chất bổ sung của Catalase."
+      ],
+      "correctIndex": 0,
+      "explanation": "Chất ức chế không cạnh tranh gắn vào vị trí khác trung tâm hoạt động làm biến đổi cấu hình không gian của một số phân tử enzyme (nên làm giảm $V_{\\max}$), nhưng không cạnh tranh trực tiếp với cơ chất ở các phân tử enzyme còn nguyên vẹn (nên $K_M$ giữ nguyên)."
+    },
+    {
+      "id": "khtn11-q3",
+      "question": "[M2] Hai đoạn DNA mạch kép có cùng tổng số $1\\,200$ cặp nucleotide. Đoạn DNA thứ nhất có $35\\%$ số nucleotide loại $G$; đoạn DNA thứ hai có $20\\%$ số nucleotide loại $G$. Khi tăng dần nhiệt độ để tách hai mạch đơn, nhận định nào sau đây đúng?",
+      "options": [
+        "Đoạn DNA thứ nhất có nhiệt độ biến tính cao hơn đoạn thứ hai và tổng số liên kết hydrogen của nó là $3\\,240$.",
+        "Đoạn DNA thứ hai có nhiệt độ biến tính cao hơn đoạn thứ nhất vì giàu cặp $A=T$.",
+        "Hai đoạn có nhiệt độ biến tính bằng nhau vì có cùng chiều dài $1\\,200$ cặp nucleotide.",
+        "Đoạn DNA thứ nhất có $1\\,680$ liên kết hydrogen."
+      ],
+      "correctIndex": 0,
+      "explanation": "Tổng số nu của mỗi đoạn là $N = 2\\,400$. Đoạn 1 có $G = C = 35\\% \\cdot 2\\,400 = 840$, $A = T = 15\\% \\cdot 2\\,400 = 360 \\Rightarrow H_1 = 2(360) + 3(840) = 720 + 2\\,520 = 3\\,240$ liên kết hydrogen. Đoạn 2 chỉ có $20\\%$ $G$ nên ít liên kết $G\\equiv C$ hơn, dễ tách mạch ở nhiệt độ thấp hơn."
+    },
+    {
+      "id": "khtn11-q4",
+      "question": "[M3] Khi phân tích kết quả điện di gel agarose một sản phẩm PCR gồm 3 băng DNA có kích thước $180\\text{ bp}$, $450\\text{ bp}$ và $1\\,200\\text{ bp}$, nhận xét nào đúng về vị trí các băng trên bản gel?",
+      "options": [
+        "Băng $180\\text{ bp}$ nằm xa giếng tra mẫu (gần cực dương) nhất; băng $1\\,200\\text{ bp}$ nằm gần giếng tra mẫu (cực âm) nhất.",
+        "Băng $1\\,200\\text{ bp}$ chạy nhanh nhất nên nằm sát cực dương.",
+        "DNA tích điện dương nên cả 3 băng chạy từ cực dương về cực âm.",
+        "Cả 3 băng dừng tại cùng một vị trí nếu cùng được khuếch đại bằng PCR."
+      ],
+      "correctIndex": 0,
+      "explanation": "Nhóm phosphate làm DNA tích điện âm, do đó trong điện trường các đoạn DNA chạy từ cực âm (nơi đặt giếng tra mẫu) sang cực dương. Các đoạn kích thước nhỏ ($180\\text{ bp}$) ít bị cản trở bởi mạng lưới gel agarose nên chạy nhanh nhất và xa giếng nhất."
+    },
+    {
+      "id": "khtn11-q5",
+      "question": "[M3] Khảo sát một phả hệ bệnh di truyền hiếm gặp: cặp vợ chồng (I.1, I.2) đều bị bệnh nhưng sinh ra người con gái (II.1) hoàn toàn bình thường. Người con gái II.1 kết hôn với một người đàn ông bình thường khác. Nhận định chắc chắn đúng về quy luật di truyền và xác suất sinh con của cặp II.1 là:",
+      "options": [
+        "Bệnh do alen trội nằm trên nhiễm sắc thể thường quy định; cặp vợ chồng II.1 có xác suất $100\\%$ sinh con bình thường.",
+        "Bệnh do alen lặn trên NST thường; xác suất sinh con bị bệnh của II.1 là $25\\%$.",
+        "Bệnh do alen trội trên NST giới tính X; bố I.1 truyền gen bình thường cho con gái II.1.",
+        "Bệnh do alen lặn trên NST giới tính X."
+      ],
+      "correctIndex": 0,
+      "explanation": "Bố mẹ đều bị bệnh sinh con bình thường $\\Rightarrow$ bệnh do gen **Trội** quy định (bố mẹ dị hợp). Nếu gen trội nằm trên X thì bố bị bệnh ($X^A Y$) luôn truyền $X^A$ cho con gái, suy ra mọi con gái đều phải bị bệnh — mâu thuẫn với II.1 bình thường! Vậy gen trội nằm trên **NST thường**. Vì II.1 và chồng đều bình thường nên cả hai đều mang kiểu gen đồng hợp lặn $aa$, xác suất sinh con bình thường ($aa$) là $100\\%$."
+    }
+  ]
+}

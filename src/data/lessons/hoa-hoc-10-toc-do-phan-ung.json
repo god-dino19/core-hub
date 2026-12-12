@@ -37,7 +37,10 @@
     "tips": [
       "Khi nén thể tích bình khí giảm $n$ lần ở nhiệt độ không đổi, nồng độ mỗi khí tăng $n$ lần $\\Rightarrow$ thay $n$ vào đúng số mũ của từng chất khí.",
       "Trong công thức Van 't Hoff, kiểm tra kỹ đề hỏi tốc độ ($v_2/v_1$) hay thời gian ($t_2 = t_1 / \\text{hệ số tăng}$) để tránh chia ngược.",
-      "Nhớ: hằng số tốc độ $k$ không đổi khi thay đổi nồng độ."
+      "Nhớ: hằng số tốc độ $k$ không đổi khi thay đổi nồng độ.",
+      "**Nhận diện 5 giây:** Hệ số Van't Hoff ($\\gamma$), định luật tác dụng khối lượng $v = k C_A^a C_B^b$, tính chất halogen và nhận biết ion halide.",
+      "**Bản chất & Mẹo:** $\\frac{v_2}{v_1} = \\gamma^{\\frac{T_2 - T_1}{10}}$. Tính oxi hóa giảm $\\text{F}_2 \\to \\text{Cl}_2 \\to \\text{Br}_2 \\to \\text{I}_2$. Kết tủa $\\text{AgNO}_3$: $\\text{F}^-$ không tủa, $\\text{AgCl}$ trắng, $\\text{AgBr}$ vàng nhạt, $\\text{AgI}$ vàng đậm. $\\text{Cl}_2 + \\text{NaOH}$ thường ra nước Javel ($\\text{NaClO}$), đun nóng ra $\\text{NaClO}_3$.",
+      "**Bẫy chết người:** Cho $\\text{F}_2$ tác dụng dung dịch $\\text{NaCl}$ để đẩy $\\text{Cl}_2$ — sai hoàn toàn vì $\\text{F}_2$ phản ứng mãnh liệt với $\\text{H}_2\\text{O}$ tạo $\\text{HF} + \\text{O}_2$."
     ],
     "miniExample": "Phản ứng đơn giản $2\\text{NO}(g) + \\text{O}_2(g) \\rightarrow 2\\text{NO}_2(g)$: tăng $C_{\\text{NO}}$ gấp 2 lần và $C_{\\text{O}_2}$ gấp 3 lần thì tốc độ mới tăng $2^2 \\times 3 = 12$ lần."
   },
@@ -46,7 +49,9 @@
     "tips": [
       "Trên đồ thị $V_{\\text{khí}}$ theo thời gian $t$: đường càng dốc thì tốc độ càng nhanh; độ cao đường nằm ngang cuối cùng phụ thuộc vào **lượng chất đầu giới hạn**, không phụ thuộc xúc tác hay kích thước hạt.",
       "Áp suất chỉ ảnh hưởng đến phản ứng có **chất khí ở vế chất đầu** (không ảnh hưởng phản ứng chỉ gồm dung dịch như $\\text{Na}_2\\text{S}_2\\text{O}_3 + \\text{H}_2\\text{SO}_4$).",
-      "Diện tích bề mặt chỉ áp dụng cho phản ứng có **chất rắn** tham gia."
+      "Diện tích bề mặt chỉ áp dụng cho phản ứng có **chất rắn** tham gia.",
+      "**Quy tắc Van't Hoff & Halogen:** $\\frac{v_2}{v_1} = \\gamma^{(T_2-T_1)/10}$; $\\text{Cl}_2 + \\text{NaOH}$ phụ thuộc nhiệt độ ($\\text{NaClO}$ vs $\\text{NaClO}_3$).",
+      "**Bẫy Đúng/Sai:** $\\text{F}_2$ không đẩy được $\\text{Cl}_2$ khỏi dung dịch muối vì phản ứng ngay với nước."
     ],
     "miniExample": "Phân hủy cùng lượng $\\text{H}_2\\text{O}_2$ 10%: bình có $\\text{MnO}_2$ sinh $\\text{O}_2$ nhanh hơn (đường đồ thị dốc hơn, chạm trần sớm hơn), nhưng tổng thể tích $\\text{O}_2$ cuối cùng ở hai bình bằng nhau."
   },

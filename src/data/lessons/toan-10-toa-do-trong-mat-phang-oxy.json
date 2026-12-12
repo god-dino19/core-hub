@@ -51,7 +51,8 @@
     "focus": "Tập trung vào khoảng cách điểm đến đường thẳng, tiếp tuyến đường tròn (điều kiện $d(I, \\Delta) = R$), dây cung cắt đường tròn ($AB = 2\\sqrt{R^2 - d^2}$), và đọc nhanh tiêu cự/tiêu điểm của 3 đường conic.",
     "tips": [
       "Trên máy tính Casio, dùng phím `Abs` và phân số để tính nhanh $d(M,\\Delta)$, đồng thời kiểm tra hai đường song song hay vuông góc ngay từ tỉ số hệ số.",
-      "Với bài toán độ dài dây cung nối hai tiếp điểm $AB$ kẻ từ $M$ đến đường tròn $(C)$, dùng ngay hệ thức lượng tam giác vuông $AB = 2\\cdot \\frac{R\\cdot MA}{IM}$ thay vì viết phương trình tiếp tuyến."
+      "Với bài toán độ dài dây cung nối hai tiếp điểm $AB$ kẻ từ $M$ đến đường tròn $(C)$, dùng ngay hệ thức lượng tam giác vuông $AB = 2\\cdot \\frac{R\\cdot MA}{IM}$ thay vì viết phương trình tiếp tuyến.",
+      "**Nguyên tắc điền số HSA:** Viết số âm liền dấu `-1` (không viết `- 1`), phân số tối giản `-3/4`, tuyệt đối không ghi đơn vị vào ô trả lời."
     ],
     "miniExample": "Từ $M(6;14)$ kẻ 2 tiếp tuyến đến $(C): (x-1)^2+(y-2)^2=25$: tính nhanh $IM = 13, R = 5 \\Rightarrow MA = 12 \\Rightarrow AB = 2\\cdot \\frac{5\\cdot 12}{13} = \\frac{120}{13}$."
   },
@@ -59,7 +60,8 @@
     "focus": "Hay ra bài toán thực tiễn của đường conic: định vị nguồn âm thanh hay sóng vô tuyến dựa vào chênh lệch thời gian nhận tín hiệu $\\Delta t$, tính chiều cao vòm cửa hình nửa elip, và bài toán kéo thả phương trình chính tắc của $(E), (H), (P)$.",
     "tips": [
       "Bài toán định vị sóng âm/vô tuyến: chênh lệch thời gian $\\Delta t$ suy ra $|MF_1 - MF_2| = v \\cdot \\Delta t = 2a$, dẫn ngay tới phương trình Hypebol.",
-      "Phân biệt rõ nửa trục lớn $a$, trục lớn $2a$, tiêu cự $2c$ (rất hay bị gài bẫy hỏi tiêu cự lại trả lời $c$)."
+      "Phân biệt rõ nửa trục lớn $a$, trục lớn $2a$, tiêu cự $2c$ (rất hay bị gài bẫy hỏi tiêu cự lại trả lời $c$).",
+      "**Cơ chế chấm TSA (IRT 2 tham số & All-or-Nothing):** Câu khó mang trọng số cao hơn; câu nhiều ý (Đúng/Sai, Kéo-Thả, Chọn nhiều) sai 1 ý là mất trắng toàn bộ câu."
     ],
     "miniExample": "Elip $\\frac{x^2}{25} + \\frac{y^2}{9} = 1$: $a=5, b=3 \\Rightarrow c = 4$, nên tiêu cự phải là $2c = 8$ (chứ không phải 4), tâm sai $e = \\frac{4}{5}$."
   },

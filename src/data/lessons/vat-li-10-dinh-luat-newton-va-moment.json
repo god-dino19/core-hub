@@ -7,7 +7,13 @@
   "examScope": "BOTH",
   "visualModelId": "phys-circuit-lever-lab",
   "estimatedMinutes": 20,
-  "tags": ["Vật lí 10", "Newton", "Ma sát", "Moment lực", "Đòn bẩy"],
+  "tags": [
+    "Vật lí 10",
+    "Newton",
+    "Ma sát",
+    "Moment lực",
+    "Đòn bẩy"
+  ],
   "essence3Min": "Khi xe buýt phanh gấp, người bạn chúi về trước vì có **quán tính** — tính chất giữ nguyên vận tốc đang có nếu hợp lực bằng $\\vec{0}$ (Định luật I Newton). Muốn thay đổi vận tốc phải có hợp lực khác $\\vec{0}$ (Định luật II). Khi bạn đập tay xuống bàn thấy đau, đó là do lực luôn xuất hiện từng cặp cùng phương, ngược chiều, cùng độ lớn nhưng **đặt lên hai vật khác nhau** (Định luật III — nên chúng không bao giờ triệt tiêu nhau).\n\n- **Ma sát nghỉ** giống \"người giữ cửa\": tự chỉnh độ lớn đúng bằng lực kéo ngang cho tới khi vượt ngưỡng cực đại mới chuyển sang **ma sát trượt**.\n- **Moment lực:** Đẩy cánh cửa ở tay nắm xa bản lề luôn nhẹ hơn vì cánh tay đòn $d$ lớn hơn.",
   "coreFormulas": [
     {
@@ -30,7 +36,10 @@
     "focus": "Trọng tâm HSA Q02: Tính nhanh gia tốc trượt trên mặt ngang/nghiêng, cân bằng đòn bẩy theo quy tắc moment, và bẫy phân biệt ma sát nghỉ với ma sát trượt.",
     "tips": [
       "Khi lực kéo $F < F_{msn,\\max}$, vật đứng yên nên $F_{ms} = F$ (tuyệt đối không lấy $\\mu_n N$).",
-      "Cặp lực trực đối Định luật III Newton đặt lên **2 vật khác nhau** nên không cân bằng nhau."
+      "Cặp lực trực đối Định luật III Newton đặt lên **2 vật khác nhau** nên không cân bằng nhau.",
+      "**Nhận diện 5 giây:** Hệ hai vật nối bằng dây cáp/lò xo cùng chuyển động (như xe tải kéo xe con), hoặc thanh rắn cân bằng có trục quay.",
+      "**Bản chất & Mẹo:** Tìm gia tốc chung $a$ qua $d = v_0 t + \\frac{1}{2}at^2$, rồi tách riêng vật bị kéo viết $F_{\\text{kéo}} - F_{\\text{cản}} = m a$. Khi dây cáp độ cứng $k$ kéo xe sau (bỏ qua cản): $F_{\\text{đh}} = k\\Delta l = m_{\\text{xe sau}}\\cdot a$. Cân bằng quay: $\\sum M_{\\text{cùng}} = \\sum M_{\\text{ngược}}$ ($M = F\\cdot d$).",
+      "**Bẫy chết người:** Quên đổi **tấn** sang **kg** ($2\\text{ tấn} = 2000\\text{ kg}$), hoặc lấy sai cánh tay đòn $d$ (phải là khoảng cách **vuông góc** từ trục quay đến giá của lực)."
     ],
     "miniExample": "Thanh $AB$ dài $2\\text{ m}$ ($m = 4\\text{ kg}$) tựa tại $O$ cách $A$ $0{,}5\\text{ m}$, đầu $A$ treo $10\\text{ kg}$. Quy tắc moment: $100\\cdot 0{,}5 = 40\\cdot 0{,}5 + F\\cdot 1{,}5 \\Rightarrow F = 20\\text{ N}$."
   },
@@ -38,7 +47,9 @@
     "focus": "Trọng tâm TSA: Tình huống kỹ thuật (tính lực cắt mũi khoan pin từ moment xoắn ngẫu lực $F = M/d$), thí nghiệm đòn bẩy thước chia vạch $0{,}1 - 0{,}9\\text{ m}$, và đồ thị $v-t$ của vật rơi trong chất lưu có vận tốc giới hạn.",
     "tips": [
       "Sử dụng ngay **Phòng Lab Đòn bẩy Moment** bên trên (chuyển sang tab *Thí nghiệm Đòn bẩy*) để thực hành cân bằng thước chia vạch $0{,}1 - 0{,}9\\text{ m}$.",
-      "Khi lực cản chất lưu tăng bằng trọng lực ($F_c = P$), vật rơi đạt vận tốc giới hạn không đổi."
+      "Khi lực cản chất lưu tăng bằng trọng lực ($F_c = P$), vật rơi đạt vận tốc giới hạn không đổi.",
+      "**Tách vật & Moment:** Tách riêng vật bị kéo để tính lực căng/độ giãn lò xo $k\\Delta l = m_{\\text{sau}} a$; cân bằng quay dùng đúng cánh tay đòn vuông góc.",
+      "**Bẫy đơn vị:** Quên đổi khối lượng từ tấn sang kg hoặc lấy chiều dài thanh làm cánh tay đòn khi lực đặt xiên góc."
     ],
     "miniExample": "Mũi khoan đường kính $d = 15\\text{ mm} = 0{,}015\\text{ m}$ có moment xoắn $M = 16\\text{ N}\\cdot\\text{m}$ tạo lực cắt $F = \\frac{16}{0{,}015} \\approx 1{,}1\\cdot 10^3\\text{ N}$."
   },
@@ -46,21 +57,36 @@
     {
       "id": "vl10-c3-q1",
       "question": "[M1] Hai lực đồng quy có độ lớn $F_1 = 6\\text{ N}$ và $F_2 = 8\\text{ N}$ hợp với nhau một góc $90^\\circ$. Độ lớn hợp lực của chúng là:",
-      "options": ["$2\\text{ N}$", "$10\\text{ N}$", "$14\\text{ N}$", "$48\\text{ N}$"],
+      "options": [
+        "$2\\text{ N}$",
+        "$10\\text{ N}$",
+        "$14\\text{ N}$",
+        "$48\\text{ N}$"
+      ],
       "correctIndex": 1,
       "explanation": "$F = \\sqrt{6^2 + 8^2} = 10\\text{ N}$."
     },
     {
       "id": "vl10-c3-q2",
       "question": "[M1] Kéo thùng hàng $m = 4\\text{ kg}$ trượt trên sàn ngang bằng lực nằm ngang $F = 20\\text{ N}$ ($\\mu = 0{,}25; g = 10\\text{ m/s}^2$). Gia tốc của thùng hàng là:",
-      "options": ["$1{,}5\\text{ m/s}^2$", "$2{,}5\\text{ m/s}^2$", "$5{,}0\\text{ m/s}^2$", "$7{,}5\\text{ m/s}^2$"],
+      "options": [
+        "$1{,}5\\text{ m/s}^2$",
+        "$2{,}5\\text{ m/s}^2$",
+        "$5{,}0\\text{ m/s}^2$",
+        "$7{,}5\\text{ m/s}^2$"
+      ],
       "correctIndex": 1,
       "explanation": "$F_{mst} = 0{,}25\\cdot 40 = 10\\text{ N} \\Rightarrow a = \\frac{20 - 10}{4} = 2{,}5\\text{ m/s}^2$."
     },
     {
       "id": "vl10-c3-q3",
       "question": "[M2 – Thực tiễn TSA] Một máy khoan pin đang khoan lỗ đường kính $d = 15\\text{ mm}$ với moment xoắn của ngẫu lực cắt là $M = 16\\text{ N}\\cdot\\text{m}$. Độ lớn lực cắt tác dụng lên mỗi mép cắt xấp xỉ:",
-      "options": ["$1{,}1\\cdot 10^3\\text{ N}$", "$240\\text{ N}$", "$1{,}1\\text{ N}$", "$0{,}24\\text{ N}$"],
+      "options": [
+        "$1{,}1\\cdot 10^3\\text{ N}$",
+        "$240\\text{ N}$",
+        "$1{,}1\\text{ N}$",
+        "$0{,}24\\text{ N}$"
+      ],
       "correctIndex": 0,
       "explanation": "Đổi $d = 0{,}015\\text{ m} \\Rightarrow F = \\frac{M}{d} = \\frac{16}{0{,}015} \\approx 1066{,}7\\text{ N} \\approx 1{,}1\\cdot 10^3\\text{ N}$."
     },
@@ -79,7 +105,12 @@
     {
       "id": "vl10-c3-q5",
       "question": "[M3] Thanh cứng đồng chất $AB$ dài $2\\text{ m}$, khối lượng $4\\text{ kg}$, đặt trên giá đỡ tại $O$ cách $A$ $0{,}5\\text{ m}$. Tại $A$ treo vật $10\\text{ kg}$ ($g = 10\\text{ m/s}^2$). Lực thẳng đứng hướng xuống đặt tại $B$ để thanh cân bằng nằm ngang là:",
-      "options": ["$10\\text{ N}$", "$20\\text{ N}$", "$30\\text{ N}$", "$40\\text{ N}$"],
+      "options": [
+        "$10\\text{ N}$",
+        "$20\\text{ N}$",
+        "$30\\text{ N}$",
+        "$40\\text{ N}$"
+      ],
       "correctIndex": 1,
       "explanation": "Trọng tâm $G$ cách $O$ đoạn $0{,}5\\text{ m}$ về phía $B$, $OB = 1{,}5\\text{ m}$. $100\\cdot 0{,}5 = 40\\cdot 0{,}5 + F\\cdot 1{,}5 \\Rightarrow F = 20\\text{ N}$."
     }

@@ -7,7 +7,13 @@
   "examScope": "TSA_ONLY",
   "visualModelId": "math-stats-bayes",
   "estimatedMinutes": 22,
-  "tags": ["KHTN TSA", "Vi sinh", "Miễn dịch", "Hardy-Weinberg", "Xác suất"],
+  "tags": [
+    "KHTN TSA",
+    "Vi sinh",
+    "Miễn dịch",
+    "Hardy-Weinberg",
+    "Xác suất"
+  ],
   "essence3Min": "Học sinh khối A/A1 **không cần học thuộc lòng SGK Sinh học** để làm phần Sinh học – Công nghệ vi sinh của TSA. Chỉ cần áp dụng quy trình 3 bước:\n\n- **Bước 1 — Giải mã thuật ngữ dài bằng ký hiệu chữ cái và sơ đồ mũi tên:** Gặp tên phức tạp (*EpiGalloCatechin Gallate*, tế bào tua, *Lactobacillus plantarum*), quy ước ngay thành `X, T, B, P` và chép lại chuỗi quan hệ tác động theo đúng câu chữ trong đề.\n- **Bước 2 — Đưa động học vi sinh & miễn dịch về đồ thị Vật lí – Toán:** Pha tiềm phát (lag), pha lũy thừa (log), pha cân bằng hay độ trễ đáp ứng kháng thể sơ cấp/thứ cấp thực chất là đọc thời gian trễ, độ dốc tăng trưởng và cực đại hàm số.\n- **Bước 3 — Chuyển Di truyền quần thể thành Hằng đẳng thức & Xác suất có điều kiện Toán 12:** Quần thể cân bằng Hardy–Weinberg là khai triển $(p + q)^2 = p^2 + 2pq + q^2 = 1$, kết hợp xác suất có điều kiện khi thu hẹp không gian mẫu sang nhóm kiểu hình bình thường.",
   "coreFormulas": [
     {
@@ -20,7 +26,9 @@
     "focus": "2 Bài tập minh họa chuẩn TSA kèm lời giải từng bước (Ánh xạ Chủ đề 3, 9, 10 & Ôn luyện 4, 11, 12, 13):",
     "tips": [
       "**Bài tập minh họa 6.1 (Miễn dịch thích ứng — Đáp ứng sơ cấp vs. Thứ cấp):** Ngày 0 tiếp xúc Kháng nguyên X lần đầu (đáp ứng sơ cấp): cần 4–7 ngày tiềm tàng, IgM trội sớm ở mức thấp rồi giảm, tạo tế bào B nhớ sống lâu dài. Ngày 28 tái tiếp xúc Kháng nguyên X (thứ cấp) đồng thời gặp Kháng nguyên Y lần đầu.\n  - *(1) Thời gian tiềm tàng chống X sau Ngày 28 ngắn hơn (1–3 ngày):* **Đúng**.\n  - *(2) Trong đáp ứng thứ cấp chống X, IgG tăng vọt lên đỉnh cao hơn nhiều và duy trì lâu hơn IgM:* **Đúng**.\n  - *(3) Nhờ có tế bào B nhớ từ X, đáp ứng chống Y cũng tăng vọt như thứ cấp:* **Sai** (miễn dịch thích ứng có tính đặc hiệu cao: B nhớ của X không nhận diện Y; với Y vẫn là đáp ứng sơ cấp chậm và yếu).\n  - *(4) Tiêm vaccine nhắc lại (booster) khai thác tế bào nhớ của đáp ứng thứ cấp:* **Đúng**.",
-      "**Bài tập minh họa 6.2 (Di truyền quần thể quy về Toán xác suất):** Bệnh di truyền do allele lặn $a$ quy định ($aa$ bị bệnh; $AA, Aa$ bình thường). Trong quần thể cân bằng Hardy–Weinberg, tỷ lệ người mắc bệnh là $4\\%$. Tính xác suất chọn ngẫu nhiên 1 người bình thường lại mang allele $a$.\n  - *Giải:* $q^2 = 0{,}04 \\Rightarrow q = 0{,}2 \\Rightarrow p = 0{,}8$. Cấu trúc quần thể: $AA = p^2 = 0{,}64$; $Aa = 2pq = 0{,}32$; $aa = 0{,}04$. Tổng tỷ lệ người bình thường: $0{,}64 + 0{,}32 = 0{,}96$.\n  - *Xác suất có điều kiện:* $P(Aa \\mid \\text{bình thường}) = \\frac{0{,}32}{0{,}96} = \\frac{1}{3} \\approx \\mathbf{33{,}3\\%}$."
+      "**Bài tập minh họa 6.2 (Di truyền quần thể quy về Toán xác suất):** Bệnh di truyền do allele lặn $a$ quy định ($aa$ bị bệnh; $AA, Aa$ bình thường). Trong quần thể cân bằng Hardy–Weinberg, tỷ lệ người mắc bệnh là $4\\%$. Tính xác suất chọn ngẫu nhiên 1 người bình thường lại mang allele $a$.\n  - *Giải:* $q^2 = 0{,}04 \\Rightarrow q = 0{,}2 \\Rightarrow p = 0{,}8$. Cấu trúc quần thể: $AA = p^2 = 0{,}64$; $Aa = 2pq = 0{,}32$; $aa = 0{,}04$. Tổng tỷ lệ người bình thường: $0{,}64 + 0{,}32 = 0{,}96$.\n  - *Xác suất có điều kiện:* $P(Aa \\mid \\text{bình thường}) = \\frac{0{,}32}{0{,}96} = \\frac{1}{3} \\approx \\mathbf{33{,}3\\%}$.",
+      "**Mẹo Sinh học TSA #1 & #5 (Thẩm thấu & Hardy–Weinberg):** Nước luôn chạy về nơi có nồng độ chất tan cao hơn (ưu trương $\\to$ co nguyên sinh/teo; nhược trương $\\to$ tan máu/trương nước). Khuếch tán đơn giản & tăng cường là thụ động (không ATP); chủ động ngược gradient (cần ATP). Hardy–Weinberg: từ $q^2$ lấy $q = \\sqrt{q^2} \\to p = 1-q \\to 2pq$.",
+      "**Bẫy chết người:** Hỏi xác suất người **bình thường** có kiểu gen dị hợp $Aa$ phải chia cho tổng người bình thường: $\\frac{2pq}{p^2 + 2pq} = \\frac{2q}{1+q}$, không lấy trực tiếp $2pq$."
     ],
     "miniExample": "Luôn đọc kỹ giới hạn không gian mẫu trong câu hỏi xác suất di truyền: \"chọn ngẫu nhiên một người *có biểu hiện bình thường*\" nghĩa là mẫu số bằng $p^2 + 2pq$, không phải $1$."
   },
@@ -28,7 +36,12 @@
     {
       "id": "khtn6-q1",
       "question": "Một quần thể cân bằng Hardy–Weinberg có tỷ lệ người mắc bệnh di truyền lặn ($aa$) là $4\\%$. Chọn ngẫu nhiên một người **biểu hiện bình thường** trong quần thể, xác suất để người đó mang allele bệnh $a$ (tức kiểu gene $Aa$) là:",
-      "options": ["$16{,}0\\%$", "$32{,}0\\%$", "$33{,}3\\%$", "$66{,}7\\%$"],
+      "options": [
+        "$16{,}0\\%$",
+        "$32{,}0\\%$",
+        "$33{,}3\\%$",
+        "$66{,}7\\%$"
+      ],
       "correctIndex": 2,
       "explanation": "$q = 0{,}2, p = 0{,}8 \\Rightarrow AA = 0{,}64, Aa = 0{,}32$. $P(Aa \\mid \\text{bình thường}) = 0{,}32 / (0{,}64 + 0{,}32) = 1/3 \\approx 33{,}3\\%$."
     },

@@ -41,7 +41,10 @@
     "focus": "Rút gọn biểu thức mũ/lôgarit, đếm nghiệm nguyên bất phương trình tích mũ – lôgarit và bài toán thực tế (phóng xạ, tăng trưởng vi khuẩn, cường độ âm).",
     "tips": [
       "Với câu rút gọn chứa biến $a, b$, gán thử $a = 2, b = 3$ trên Casio để đối chiếu $4$ đáp án.",
-      "Với BPT đếm nghiệm nguyên, nhập vế trái vào `Table` với `Step = 1` để đếm trực tiếp số nguyên thỏa mãn (các dòng báo `ERROR` là nằm ngoài tập xác định)."
+      "Với BPT đếm nghiệm nguyên, nhập vế trái vào `Table` với `Step = 1` để đếm trực tiếp số nguyên thỏa mãn (các dòng báo `ERROR` là nằm ngoài tập xác định).",
+      "**Bản chất Lãi kép & Mũ-Logarit:** Gửi một lần $P_0$ lãi suất $r$/kỳ sau $n$ kỳ thu $T_n = P_0(1+r)^n$. Vay $A$ trả góp đều $X$ cuối mỗi kỳ trong $n$ kỳ: $X = \\frac{A\\cdot r(1+r)^n}{(1+r)^n - 1}$.",
+      "**Mẹo Casio vòng lặp Ans:** Nhập $A$ bấm `=`, nhập $\\text{Ans}\\times(1+r) - X$ bấm `=` đến khi về $0$ để kiểm tra nhanh số tháng trả nợ.",
+      "**Bẫy chết người:** Lệch đơn vị kỳ hạn lãi suất! Đề cho lãi suất **năm** (ví dụ $6\\%$/năm) nhưng ghép lãi theo **tháng/quý** thì phải chia $r_{\\text{tháng}} = \\frac{6\\%}{12} = 0,5\\% = 0,005$ trước khi thay vào $(1 + 0,005)^{24}$. Nhầm giữa gửi đầu kỳ và trả cuối kỳ."
     ],
     "miniExample": "Phân rã phóng xạ $m(t) = 64\\cdot 2^{-t/8}$ còn $2\\text{ g}$ khi $2^{-t/8} = 2^{-5} \\Leftrightarrow t = 40$ ngày."
   },
@@ -49,7 +52,11 @@
     "focus": "Bài toán liên môn Vật lí – Hóa học – Sinh học dùng thang lôgarit (decibel, độ pH $= -\\log[H^+]$, thang Richter) và so sánh cơ số $a, b, c$ từ đồ thị.",
     "tips": [
       "Khi giải BPT tích $(2^{x^2-4x}-1)(\\log_{1/2}(x+2)+2) \\ge 0$, luôn đặt điều kiện xác định $x + 2 > 0$ trước tiên rồi lập bảng xét dấu từng nhân tử.",
-      "Nhớ kỹ: cơ số $\\frac{1}{2} < 1$ làm hàm $\\log_{1/2}(u)$ nghịch biến (dương khi $0 < u < 1$, âm khi $u > 1$)."
+      "Nhớ kỹ: cơ số $\\frac{1}{2} < 1$ làm hàm $\\log_{1/2}(u)$ nghịch biến (dương khi $0 < u < 1$, âm khi $u > 1$).",
+      "**Nhận diện 5 giây:** Mệnh đề kéo theo $P \\Rightarrow Q$, bài toán \"ít nhất bao nhiêu phần tử để chắc chắn có $k$ phần tử cùng tính chất\" (Dirichlet), hoặc gửi tiết kiệm / vay trả góp.",
+      "**Bản chất Logic & Dirichlet:** (1) $P \\Rightarrow Q$ chỉ **sai** duy nhất khi $P$ đúng và $Q$ sai; mệnh đề phản đảo $\\overline{Q} \\Rightarrow \\overline{P}$ tương đương logic với $P \\Rightarrow Q$ (còn đảo $Q \\Rightarrow P$ thì không). (2) Dirichlet: xét trường hợp xui xẻo nhất mỗi nhóm có tối đa $k-1$ phần tử rồi cộng 1 $\\Rightarrow m(k-1) + 1$.",
+      "**Mẹo Lãi kép & Trả góp:** Công thức trả góp $X = \\frac{A\\cdot r(1+r)^n}{(1+r)^n - 1}$; kiểm tra nhanh bằng vòng lặp $\\text{Ans}\\times(1+r) - X$ trên Casio.",
+      "**Bẫy chết người:** Đề cho lãi suất $6\\%$/năm nhưng ghép lãi theo tháng phải đổi $r_{\\text{tháng}} = 0,005$; đồng thời phân biệt gửi đầu kỳ vs trả cuối kỳ."
     ],
     "miniExample": "Kẻ $x = 1$ cắt các đồ thị hàm mũ để xếp thứ tự cơ số từ dưới lên trên."
   },

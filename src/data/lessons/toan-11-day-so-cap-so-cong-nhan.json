@@ -40,7 +40,11 @@
     "focus": "Bài toán thực tế tăng lương theo CSC và bài toán lãi suất kép tìm số năm tối thiểu để tài sản vượt mốc cho trước.",
     "tips": [
       "Tính tổng nhanh bằng phím tổng $\\Sigma$ trên Casio (trên phím biến $x$ ở fx-580VN X; `CATALOG -> Func Analysis -> Summation` ở fx-880BTG).",
-      "Với dãy truy hồi tuyến tính ($u_{n+1} = 3u_n - 2$), dùng vòng lặp `Ans`: nhập $u_1$ bấm `=`, gõ `3Ans - 2` rồi bấm `=` liên tiếp đúng số bước."
+      "Với dãy truy hồi tuyến tính ($u_{n+1} = 3u_n - 2$), dùng vòng lặp `Ans`: nhập $u_1$ bấm `=`, gõ `3Ans - 2` rồi bấm `=` liên tiếp đúng số bước.",
+      "**Nhận diện 5 giây:** Cho $u_1$ (hoặc $u_1, u_2$) và hệ thức truy hồi $u_{n+1} = a u_n + b$ hoặc $u_{n+2} = a u_{n+1} + b u_n$, hỏi $u_{10}, u_{20}$ hoặc $u_n$.",
+      "**Bản chất dễ hiểu:** Mọi dãy tuyến tính bậc nhất $u_{n+1} = a u_n + b$ ($a \\neq 1$) đều quy về cấp số nhân bằng điểm bất động $c = \\frac{b}{1 - a}$: đặt $v_n = u_n - c \\Rightarrow v_{n+1} = a v_n \\Rightarrow v_n = v_1 a^{n-1}$.",
+      "**Mẹo giải nhanh & Casio PreAns:** Ví dụ $u_{n+1} = 2u_n - 1,\\; u_1 = 3 \\Rightarrow c = 1 \\Rightarrow u_n - 1 = 2\\cdot 2^{n-1} = 2^n \\Rightarrow u_{10} = 1025$. Trên `fx-880BTG` với dãy 2 bước: nhập $T_1$ bấm `EXE` (`Ans`), nhập $T_2$ bấm `EXE` (`Ans=T_2, PreAns=T_1`), rồi nhập $a\\cdot\\text{Ans} + b\\cdot\\text{PreAns}$ và bấm `EXE` liên tiếp. Trên `fx-580VN X` (1 bước): nhập $u_1$ bấm `=`, nhập $f(\\text{Ans})$ và bấm `=` liên tiếp.",
+      "**Bẫy chết người:** Đếm nhầm chỉ số khi bấm `EXE`/`=` liên tiếp trên máy tính — luôn ghi ra nháp $u_2, u_3, u_4, \\dots$ tương ứng từng lần bấm để không lệch 1 số hạng."
     ],
     "miniExample": "Tìm số năm tối thiểu để $100(1,08)^n > 200 \\Leftrightarrow n > \\log_{1,08} 2 \\approx 9,0065 \\Rightarrow n = 10$ năm."
   },
@@ -48,7 +52,10 @@
     "focus": "Dãy truy hồi $u_{n+1} = a u_n + b$, xác suất chọn các số lập thành CSC và bảng Đúng/Sai kiểm tra mốc vượt ngưỡng.",
     "tips": [
       "Với dãy $u_{n+1} = au_n + b$, tìm hằng số $c = ac + b \\Rightarrow c = \\frac{b}{1-a}$ rồi đặt dãy phụ $v_n = u_n - c$ để đưa ngay về CSN công bội $a$.",
-      "Phân biệt cực kỹ câu chữ \"sau $n$ năm\" và \"ở năm thứ $n$\" khi đọc bảng Đúng/Sai."
+      "Phân biệt cực kỹ câu chữ \"sau $n$ năm\" và \"ở năm thứ $n$\" khi đọc bảng Đúng/Sai.",
+      "**Biến đổi 10 giây:** Giải điểm bất động $c = ac + b \\Rightarrow v_n = u_n - c$ là cấp số nhân công bội $a$.",
+      "**Casio PreAns (880BTG) / Ans (580VN X):** Trượt trực tiếp $a\\cdot\\text{Ans} + b\\cdot\\text{PreAns}$ bằng phím `EXE` để tìm $u_n$ với $n$ nhỏ/vừa trong vài giây.",
+      "**Bẫy chết người:** Lệch 1 chỉ số khi đếm số lần bấm `EXE`/`=`."
     ],
     "miniExample": "Cho $u_1 = 2, u_{n+1} = 3u_n - 2$. Đặt $v_n = u_n - 1 \\Rightarrow v_{n+1} = 3v_n$, suy ra $u_n = 3^{n-1} + 1$."
   },

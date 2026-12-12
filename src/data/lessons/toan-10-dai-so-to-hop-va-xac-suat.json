@@ -36,7 +36,11 @@
     "focus": "Hay ra bài tìm hệ số khai triển $(ax+b)^n$ ($n=4, 5$ hoặc số mũ lớn hơn ở mức suy luận), đếm số tự nhiên thỏa điều kiện chẵn/lẻ/chia hết cho 5, và tính xác suất rút bi/rút thẻ chia hết cho 3.",
     "tips": [
       "Trên Casio, bấm `nPr` (`SHIFT + ×` trên fx-580VN X; `CATALOG -> Probability -> Permutation` trên fx-880BTG) và `nCr` (`SHIFT + ÷` trên fx-580VN X; `Combination` trên fx-880BTG).",
-      "Luôn rút gọn phân số xác suất về dạng tối giản trước khi nhập ô điền số HSA."
+      "Luôn rút gọn phân số xác suất về dạng tối giản trước khi nhập ô điền số HSA.",
+      "**Nhận diện 5 giây:** Quy trình nhiều giai đoạn hoặc phép thử y tế/sản xuất cho tỉ lệ nhiễm bệnh (phế phẩm) và tỉ lệ dương tính thật / dương tính giả, hỏi $P(A|B)$; hoặc cho $P(A), P(B), P(A \\cap \\overline{B})$ tìm $P(A|B)$.",
+      "**Bản chất dễ hiểu:** $P(A|B) = \\frac{P(A \\cap B)}{P(B)}$ là thu hẹp không gian mẫu xuống biến cố $B$. Dùng sơ đồ cây 2 tầng: tầng 1 là nguyên nhân, tầng 2 là kết quả xét nghiệm.",
+      "**Mẹo Casio lưu biến nhớ `A`:** Bước 1: tính xác suất toàn phần $P(B)$ (tổng tích xác suất các nhánh dẫn tới $B$) rồi lưu `STO -> A`. Bước 2: tính Bayes $P(A_k|B)$ bằng cách lấy tích xác suất nhánh $A_k$ chia cho `A`. Công thức tách nhanh: $P(A) = P(A \\cap B) + P(A \\cap \\overline{B})$. Trên `580` dùng `SHIFT ÷` ($nCr$), `MENU -> 7` (Binomial PD); trên `880` vào `CATALOG -> Probability` và `HOME -> Distribution`.",
+      "**Bẫy chết người:** (1) Đọc lướt số liệu bổ sung: đề cho \"âm tính với $99\\%$ ca không nhiễm\" thì dương tính giả là $1 - 0,99 = 1\\%$ (không bê nguyên $99\\%$); (2) Nhầm $P(A|B)$ với $P(B|A)$ và làm tròn sai chữ số thập phân."
     ],
     "miniExample": "Tìm hệ số của $x^2$ trong $(2x-3)^5$: số hạng tổng quát $C_5^k (2x)^{5-k}(-3)^k$, cho $5-k=2 \\Rightarrow k=3$, bấm $C_5^3 \\cdot 2^2 \\cdot (-3)^3 = -1080$."
   },
@@ -44,7 +48,10 @@
     "focus": "Rất thích kết hợp tổ hợp với số học (chia hết cho 3 bằng cách phân hoạch tập theo số dư $\\bmod 3$, hoặc đếm số có ít nhất hai chữ số 5) và tính tổng các hệ số trong khai triển.",
     "tips": [
       "Tính tổng các hệ số trong khai triển $P(x)$ bằng mẹo thay $x = 1$ (kết hợp $P(1)$ và $P(-1)$ để tách tổng hệ số chẵn/lẻ).",
-      "Với bài lập số chẵn có chữ số $0$ trong tập chữ số, bắt buộc tách làm 2 trường hợp riêng: tận cùng bằng $0$ và tận cùng khác $0$."
+      "Với bài lập số chẵn có chữ số $0$ trong tập chữ số, bắt buộc tách làm 2 trường hợp riêng: tận cùng bằng $0$ và tận cùng khác $0$.",
+      "**Sơ đồ cây 2 tầng & Casio:** Lưu xác suất toàn phần $P(B)$ vào biến nhớ `A` (`STO -> A`), sau đó chia xác suất nhánh mục tiêu cho `A` để ra xác suất Bayes chính xác tuyệt đối.",
+      "**Mẹo tách 2 biến cố:** Dùng $P(A \\cap B) = P(A) - P(A \\cap \\overline{B})$ khi đề cho phần bù.",
+      "**Bẫy chết người:** Nhầm tỉ lệ âm tính thật ($99\\%$) thành dương tính giả (thực chất là $1 - 99\\% = 1\\%$) hoặc đảo ngược $P(A|B)$ và $P(B|A)$."
     ],
     "miniExample": "Chọn 3 số từ $\\{1..9\\}$ có tổng chia hết cho 3: chia thành 3 nhóm dư $0, 1, 2$ (mỗi nhóm 3 số). Số cách thuận lợi $= C_3^3 + C_3^3 + C_3^3 + 3\\cdot 3\\cdot 3 = 30$, xác suất $= \\frac{30}{C_9^3} = \\frac{5}{14}$."
   },

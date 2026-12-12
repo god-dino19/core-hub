@@ -7,7 +7,13 @@
   "title": "Chuyên đề HSA 05: Đọc hiểu Thơ trữ tình & Thơ hiện đại ngoài SGK",
   "estimatedMinutes": 15,
   "visualModelId": "lit-rhetoric-decoder",
-  "tags": ["Ngữ văn 12", "HSA", "Đọc hiểu thơ", "Thơ hiện đại", "Ngoài SGK"],
+  "tags": [
+    "Ngữ văn 12",
+    "HSA",
+    "Đọc hiểu thơ",
+    "Thơ hiện đại",
+    "Ngoài SGK"
+  ],
   "essence3Min": "Trong đề thi HSA (chùm 5 câu đọc hiểu văn bản văn học), **Thơ trữ tình và Thơ hiện đại ngoài sách giáo khoa** là dạng ngữ liệu đòi hỏi thí sinh không học tủ mà phải biết **giải mã trực tiếp từ văn bản**. Khác với thơ trung đại hay thơ cách mạng quen thuộc trong SGK, thơ hiện đại thường sử dụng **hình ảnh tượng trưng, cấu trúc tự do, giọng điệu đa thanh** và những khoảng lặng liên tưởng.\n\nĐể làm chủ chùm câu hỏi đọc hiểu thơ ngoài SGK, cần thực hiện **quy trình 4 bước giải mã thi phẩm**:\n\n1. **Xác định Thể thơ & Nhân vật trữ tình:** Đếm số tiếng mỗi dòng để phân biệt *lục bát, thất ngôn, năm chữ, tự do* hay *thơ văn xuôi*. Nhận diện chủ thể phát ngôn (*tôi, anh, em, chúng ta* hoặc *chủ thể ẩn*) để nắm đúng góc nhìn cảm xúc.\n2. **Bóc tách Hệ thống hình ảnh & Biện pháp tu từ:** Thơ hiện đại ít kể lể trực tiếp mà gửi tư tưởng qua các **từ khóa thị giác/thính giác** và phép chuyển nghĩa (*ẩn dụ, hoán dụ, nhân hóa, nghịch ngữ, vắt dòng*). Cần phân biệt rõ *hình ảnh thực* với *ý nghĩa biểu tượng*.\n3. **Theo dõi Mạch vận động cảm xúc (Tứ thơ):** Đọc từ khổ đầu đến khổ cuối để thấy sự dịch chuyển của thời gian, không gian và tâm trạng (ví dụ: từ *bối rối, cô đơn* chuyển sang *tỉnh thức, hi vọng*).\n4. **Khái quát Chủ đề & Thông điệp tư tưởng:** Tổng hợp hai lớp nghĩa: **nghĩa bề mặt** (cảnh vật, sự việc được nhắc tới) và **nghĩa hàm ẩn** (triết lý nhân sinh, thái độ sống của tác giả). Tuyệt đối tránh suy diễn quá xa hoặc gán ghép thông điệp chính trị – xã hội không có cơ sở trong văn bản.\n\n### Bảng bản đồ giải mã 5 dạng câu hỏi Đọc hiểu Thơ HSA\n| Dạng câu hỏi HSA | Trọng tâm kiểm tra | Thao tác xử lý chuẩn | Bẫy phương án nhiễu thường gặp |\n| --- | --- | --- | --- |\n| **Nhận biết thể thơ / vần / nhịp** | Đếm chữ, quy luật gieo vần, ngắt nhịp | Kiểm tra 4–6 dòng liên tiếp; nếu số chữ biến thiên không đều là **Thơ tự do** | Nhầm thơ 7 chữ hiện đại với thất ngôn bát cú Đường luật |\n| **Xác định từ ngữ / hình ảnh trung tâm** | Chi tiết đắt giá xuất hiện trực tiếp | Khoanh tròn danh từ/động từ lặp lại hoặc đứng ở vị trí kết khổ | Chọn chi tiết có nghĩa suy diễn thay vì chi tiết hiện diện nguyên văn |\n| **Phân tích biện pháp tu từ** | Gọi tên đúng + nêu đúng **tác dụng biểu cảm** | Đặt biện pháp vào mạch cảm xúc chung của khổ thơ | Đúng tên biện pháp nhưng **sai sắc thái thái độ** (ca ngợi vs phê phán) |\n| **Giải mã ý nghĩa biểu tượng** | Ý nghĩa hàm ẩn của hình ảnh nghệ thuật | Tìm các tính từ, động từ đi kèm hình ảnh đó để suy ra trường nghĩa | Hiểu máy móc theo nghĩa đen từ điển |\n| **Thông điệp / Giọng điệu chủ đạo** | Thái độ, tư tưởng xuyên suốt bài thơ | Tổng hợp từ kết cấu đầu – cuối và các từ cảm thán | Chọn đáp án nói quá, sáo rỗng không bám sát câu chữ |",
   "coreFormulas": [
     {
@@ -31,7 +37,10 @@
     "tips": [
       "Đọc lướt câu hỏi trước khi đọc bài thơ để xác định vùng dòng thơ cần tập trung.",
       "Chú ý hiện tượng **vắt dòng (enjambment)** trong thơ hiện đại: một câu ngữ pháp bị ngắt qua hai dòng thơ liên tiếp; phải nối liền hai dòng mới hiểu đúng nghĩa.",
-      "Loại trừ ngay các phương án mang tính áp đặt đạo lý chung chung nếu trong bài thơ không có từ ngữ gợi ý."
+      "Loại trừ ngay các phương án mang tính áp đặt đạo lý chung chung nếu trong bài thơ không có từ ngữ gợi ý.",
+      "**Quy trình đọc tốc độ 3 giai đoạn (5 chùm đọc hiểu HSA):** (1) *Macro-Skimming* (60–90s): đọc tiêu đề, sapo, câu đầu & cuối mỗi đoạn dựng bản đồ đoạn; (2) *Đọc câu hỏi & phân loại từ khóa* (cố định: tên riêng, số liệu, năm vs linh hoạt: từ đồng nghĩa; chú ý **KHÔNG / NGOẠI TRỪ**); (3) *Micro-Scanning* ziczac vào đúng đoạn, tự dự đoán đáp án trước khi nhìn A/B/C/D.",
+      "**Mã thể loại 5 nhóm văn bản ngoài SGK:** Thơ (chủ thể trữ tình, vần–nhịp, biểu tượng, mạch cảm xúc); Truyện (tình huống, ngôi kể/điểm nhìn, nhân vật, chi tiết đắt); Kí/Kịch (cái tôi uyên bác + sự thật / chỉ dẫn sân khấu, xung đột, lời thoại); Nghị luận (luận đề, luận điểm, lý lẽ, bằng chứng); Thông tin (sapo, cấu trúc nhân–quả/thời gian, đa phương thức).",
+      "**Khuôn mẫu 4 câu Đọc hiểu & Dàn ý khung:** Câu 1–2 (Nhận biết): trả lời thẳng, trích nguyên văn; Câu 3 (Thông hiểu): Khái quát $\\to$ Giải thích từ khóa $\\to$ Thông điệp (Tu từ đủ 3 vế: gọi tên + nghệ thuật + nội dung); Câu 4 (Vận dụng): Quan điểm + 3 tầng Nhận thức – Thái độ – Hành động. NLXH: Mở – Giải thích – Phân tích & dẫn chứng 2025–2026 – Phản đề – Bài học."
     ],
     "miniExample": "Với hai dòng thơ *\"Mùa đông đi qua những ô cửa hẹp / Để lại trên cành khô một nụ mầm xanh\"*, hình ảnh *\"nụ mầm xanh trên cành khô\"* không chỉ tả thực thiên nhiên mà biểu tượng cho **sức sống âm thầm và hi vọng tái sinh sau thử thách**."
   },

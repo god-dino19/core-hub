@@ -7,7 +7,13 @@
   "examScope": "BOTH",
   "visualModelId": "casio-master-academy",
   "estimatedMinutes": 15,
-  "tags": ["Casio", "Oxyz", "Vectơ", "Tích có hướng", "Thể tích"],
+  "tags": [
+    "Casio",
+    "Oxyz",
+    "Vectơ",
+    "Tích có hướng",
+    "Thể tích"
+  ],
   "essence3Min": "Chế độ Vector (`MENU 5` trên 580VN X; `HOME → Vector` trên 880BTG) biến mọi bài toán tọa độ không gian `Oxyz` thành vài phím bấm không sai dấu:\n\n- **Nhập nhanh 3 vectơ `VctA`, `VctB`, `VctC` (3 chiều):** Dùng để chứa $\\overrightarrow{AB}, \\overrightarrow{AC}, \\overrightarrow{AD}$ hoặc các vectơ chỉ phương/pháp tuyến.\n- **Tích có hướng $[\\vec{u}, \\vec{v}]$:** Chỉ cần bấm `VctA × VctB` (dấu nhân `×` thông thường), máy xuất ngay tọa độ vectơ pháp tuyến.\n- **Tích vô hướng & Góc:** Gọi `DotP(VctA, VctB)` hoặc `Angle(VctA, VctB)` trong `OPTN` (580) / `CATALOG → Vector` (880).\n- **Thể tích tứ diện & Diện tích tam giác:** $S_{\\triangle ABC} = \\frac{1}{2}\\text{Abs}(\\text{VctA} \\times \\text{VctB})$; $V_{ABCD} = \\frac{1}{6}\\text{Abs}(\\text{DotP}(\\text{VctA} \\times \\text{VctB}, \\text{VctC}))$.",
   "coreFormulas": [
     {
@@ -34,14 +40,21 @@
   "hsaStream": {
     "focus": "Trọng tâm HSA: Tính nhanh khoảng cách điểm đến đường thẳng, diện tích tam giác và thể tích khối chóp Oxyz.",
     "tips": [
-      "Khi lưu kết quả `[VctA × VctB]` vào `VctAns`, bạn có thể gọi tiếp `VctAns` để nhân vô hướng với `VctC` mà không cần gõ lại."
+      "Khi lưu kết quả `[VctA × VctB]` vào `VctAns`, bạn có thể gọi tiếp `VctAns` để nhân vô hướng với `VctC` mà không cần gõ lại.",
+      "**Nhận diện 5 giây:** Tính góc giữa 2 đường thẳng/mặt phẳng, khoảng cách từ điểm đến mặt phẳng, khoảng cách 2 đường chéo nhau, hoặc phương trình mặt cầu $Oxyz$.",
+      "**Bản chất dễ hiểu:** Mọi đại lượng không gian quy về 3 phép toán vectơ: tích vô hướng $\\vec{u}\\cdot\\vec{v}$ (vuông góc, góc), tích có hướng $[\\vec{u}, \\vec{v}]$ (pháp tuyến, diện tích, thể tích), và công thức hình chiếu.",
+      "**Mẹo tọa độ hóa & Casio Vector:** Nếu hình chóp/lăng trụ có góc vuông ở đáy và cạnh bên vuông góc đáy (như $SA \\perp (ABCD)$), đặt gốc $O$ tại chân đường vuông góc để chuyển về $Oxyz$. Trên `fx-580VN X`: `MENU -> 5` (Vector) nhập `VctA, VctB, VctC`, bấm `OPTN` gọi tích có hướng/vô hướng. Trên `fx-880BTG`: `HOME -> Vector`, dùng `TOOLS / CATALOG` lấy `Dot Product` và `Abs`.",
+      "**Bẫy chết người:** (1) Nhầm $\\cos$ và $\\sin$: góc giữa 2 đường thẳng hoặc 2 mặt phẳng dùng $\\cos\\varphi = \\frac{|\\vec{n}_1 \\cdot \\vec{n}_2|}{|\\vec{n}_1||\\vec{n}_2|}$, nhưng góc giữa **đường thẳng và mặt phẳng** phải dùng $\\sin\\varphi = \\frac{|\\vec{u} \\cdot \\vec{n}|}{|\\vec{u}||\\vec{n}|}$; (2) Quên trị tuyệt đối ở tử số khiến góc ra tù (góc đường–đường, đường–mặt luôn thuộc $[0^\\circ; 90^\\circ]$)."
     ],
     "miniExample": "Với $\\vec{u} = (1; 2; -1)$ và $\\vec{v} = (2; -1; 3)$, bấm `VctA × VctB` ra ngay $(5; -5; -5)$."
   },
   "tsaStream": {
     "focus": "Trọng tâm TSA: Kiểm tra đồng phẳng, vuông góc, góc giữa hai đường thẳng/mặt phẳng cho câu Đúng/Sai.",
     "tips": [
-      "Ba vectơ đồng phẳng $\\iff \\text{DotP}(\\text{VctA} \\times \\text{VctB}, \\text{VctC}) = 0$."
+      "Ba vectơ đồng phẳng $\\iff \\text{DotP}(\\text{VctA} \\times \\text{VctB}, \\text{VctC}) = 0$.",
+      "**Nhận diện & Tọa độ hóa:** Gắn hệ trục $Oxyz$ tại chân đường cao khi đáy có góc vuông để giải nhanh khoảng cách, góc và thể tích bằng Vector.",
+      "**Thao tác Casio 580/880:** Dùng chế độ Vector (`MENU 5` trên 580; `HOME -> Vector` trên 880) để tính nhanh tích có hướng, `Dot Product` và độ dài `Abs`.",
+      "**Bẫy Đúng/Sai kinh điển:** Nhầm $\\sin\\varphi$ thành $\\cos\\varphi$ khi tính góc giữa đường thẳng và mặt phẳng, hoặc quên trị tuyệt đối trên tử số."
     ],
     "miniExample": "Bấm `Angle(VctA, VctB)` nhớ kiểm tra đơn vị góc `Deg` hay `Rad` đúng theo yêu cầu đề."
   },
@@ -49,14 +62,24 @@
     {
       "id": "casio5-q1",
       "question": "[M1] Trên Casio fx-580VN X và fx-880BTG, để tính tích có hướng $[\\text{VctA}, \\text{VctB}]$ trong chế độ Vector, ta sử dụng phép toán nào?",
-      "options": ["`VctA × VctB` (phím nhân)", "`DotP(VctA, VctB)`", "`VctA + VctB`", "`Angle(VctA, VctB)`"],
+      "options": [
+        "`VctA × VctB` (phím nhân)",
+        "`DotP(VctA, VctB)`",
+        "`VctA + VctB`",
+        "`Angle(VctA, VctB)`"
+      ],
       "correctIndex": 0,
       "explanation": "Phép nhân `×` giữa hai vectơ trong Vector App thực hiện tích có hướng; còn `DotP` là tích vô hướng (trả về một số thực), `VctA + VctB` là phép cộng vectơ, và `Angle` tính góc giữa hai vectơ."
     },
     {
       "id": "casio5-q2",
       "question": "[M1] Cho $\\vec{u} = (1; 2; -1)$ và $\\vec{v} = (2; -1; 3)$. Tích có hướng $[\\vec{u}, \\vec{v}]$ có tọa độ là:",
-      "options": ["$(5; -5; -5)$", "$(5; 5; -5)$", "$(-5; -5; 5)$", "$(3; 1; 2)$"],
+      "options": [
+        "$(5; -5; -5)$",
+        "$(5; 5; -5)$",
+        "$(-5; -5; 5)$",
+        "$(3; 1; 2)$"
+      ],
       "correctIndex": 0,
       "explanation": "Nhập `VctA = (1; 2; -1)`, `VctB = (2; -1; 3)`, bấm `VctA × VctB` ra $(5; -5; -5)$. Phương án B và C sai dấu thành phần; phương án D là tổng $\\vec{u} + \\vec{v}$."
     },
@@ -75,21 +98,36 @@
     {
       "id": "casio5-q4",
       "question": "[M2] Cho ba điểm $A(1; 0; 2), B(2; 1; 0), C(0; 2; 1)$. Diện tích tam giác $ABC$ bằng:",
-      "options": ["$\\dfrac{3\\sqrt{3}}{2}$", "$3\\sqrt{3}$", "$\\dfrac{\\sqrt{3}}{2}$", "$\\dfrac{9}{2}$"],
+      "options": [
+        "$\\dfrac{3\\sqrt{3}}{2}$",
+        "$3\\sqrt{3}$",
+        "$\\dfrac{\\sqrt{3}}{2}$",
+        "$\\dfrac{9}{2}$"
+      ],
       "correctIndex": 0,
       "explanation": "Ta có $\\overrightarrow{AB} = (1; 1; -2)$ (`VctA`) và $\\overrightarrow{AC} = (-1; 2; -1)$ (`VctB`). Bấm `0.5 × Abs(VctA × VctB)` được $\\approx 2{,}598076$, bình phương kết quả là $6{,}75 = \\frac{27}{4}$, suy ra $S = \\frac{3\\sqrt{3}}{2}$. $3\\sqrt{3}$ là lỗi quên nhân $\\frac{1}{2}$; hai đáp án còn lại sai."
     },
     {
       "id": "casio5-q5",
       "question": "[M2] Điền đáp án số: Cho đường thẳng $d$ đi qua $A(1; 0; 2)$ có vectơ chỉ phương $\\vec{u} = (1; -1; 2)$ và điểm $M(2; 3; 1)$. Khoảng cách từ $M$ đến $d$ (làm tròn đến hàng phần trăm) là:",
-      "options": ["$2{,}89$", "$5{,}00$", "$2{,}45$", "$1{,}73$"],
+      "options": [
+        "$2{,}89$",
+        "$5{,}00$",
+        "$2{,}45$",
+        "$1{,}73$"
+      ],
       "correctIndex": 0,
       "explanation": "Nhập `VctA` $= \\overrightarrow{AM} = (1; 3; -1)$ và `VctB` $= \\vec{u} = (1; -1; 2)$. Bấm `Abs(VctA × VctB) ÷ Abs(VctB)` được $\\frac{5}{\\sqrt{3}} \\approx 2{,}88675... \\approx 2{,}89$. Các số $5{,}00$ (quên chia $|\\vec{u}|$), $2{,}45$ ($\\sqrt{6}$) và $1{,}73$ ($\\sqrt{3}$) đều sai."
     },
     {
       "id": "casio5-q6",
       "question": "[M2] Khi bấm `Angle(VctA, VctB)` để tìm góc giữa hai đường thẳng $d_1, d_2$ (lấy theo đơn vị độ), máy tính hiển thị kết quả `120`. Góc giữa hai đường thẳng $d_1$ và $d_2$ bằng:",
-      "options": ["$60^\\circ$", "$120^\\circ$", "$30^\\circ$", "$45^\\circ$"],
+      "options": [
+        "$60^\\circ$",
+        "$120^\\circ$",
+        "$30^\\circ$",
+        "$45^\\circ$"
+      ],
       "correctIndex": 0,
       "explanation": "Góc giữa hai đường thẳng luôn nằm trong đoạn $[0^\\circ; 90^\\circ]$. Vì góc giữa hai vectơ chỉ phương là $120^\\circ > 90^\\circ$, góc giữa hai đường thẳng là $180^\\circ - 120^\\circ = 60^\\circ$. Các đáp án $120^\\circ, 30^\\circ, 45^\\circ$ đều sai."
     },
@@ -108,14 +146,24 @@
     {
       "id": "casio5-q8",
       "question": "[M3] Điền đáp án số: Cho tứ diện $ABCD$ với $A(1; 0; 2), B(2; 1; 0), C(0; 2; 1), D(3; 2; 2)$. Chiều cao $h$ hạ từ đỉnh $D$ xuống mặt phẳng $(ABC)$ bằng bao nhiêu (làm tròn đến hàng phần trăm)?",
-      "options": ["$2{,}31$", "$2{,}00$", "$1{,}15$", "$3{,}46$"],
+      "options": [
+        "$2{,}31$",
+        "$2{,}00$",
+        "$1{,}15$",
+        "$3{,}46$"
+      ],
       "correctIndex": 0,
       "explanation": "Ta có $V_{ABCD} = \\frac{1}{3} S_{\\triangle ABC} \\cdot h \\implies h = \\frac{3V_{ABCD}}{S_{\\triangle ABC}} = \\frac{\\text{Abs}(\\text{DotP}(\\text{VctA} \\times \\text{VctB}, \\text{VctC}))}{\\text{Abs}(\\text{VctA} \\times \\text{VctB})}$. Với `VctA` $= \\overrightarrow{AB} = (1; 1; -2)$, `VctB` $= \\overrightarrow{AC} = (-1; 2; -1)$, `VctC` $= \\overrightarrow{AD} = (2; 2; 0)$, ta bấm `Abs(DotP(VctA × VctB, VctC)) ÷ Abs(VctA × VctB)` được $\\frac{12}{3\\sqrt{3}} = \\frac{4}{\\sqrt{3}} \\approx 2{,}3094... \\approx 2{,}31$. $2{,}00$ là thể tích $V$; $1{,}15$ và $3{,}46$ đều sai."
     },
     {
       "id": "casio5-q9",
       "question": "[M3] Trong không gian $Oxyz$, cho hai đường thẳng chéo nhau $d_1$ đi qua $M_1(1; 0; 0)$ có VTCP $\\vec{u}_1 = (1; 1; 0)$ và $d_2$ đi qua $M_2(0; 1; 4)$ có VTCP $\\vec{u}_2 = (0; 1; 1)$. Khoảng cách giữa $d_1$ và $d_2$ là:",
-      "options": ["$\\dfrac{2\\sqrt{3}}{3}$", "$\\dfrac{\\sqrt{3}}{3}$", "$2$", "$\\sqrt{3}$"],
+      "options": [
+        "$\\dfrac{2\\sqrt{3}}{3}$",
+        "$\\dfrac{\\sqrt{3}}{3}$",
+        "$2$",
+        "$\\sqrt{3}$"
+      ],
       "correctIndex": 0,
       "explanation": "Nhập `VctA` $= (1; 1; 0)$, `VctB` $= (0; 1; 1)$, `VctC` $= \\overrightarrow{M_1M_2} = (-1; 1; 4)$. Bấm `Abs(DotP(VctA × VctB, VctC)) ÷ Abs(VctA × VctB)`. Ta có `VctA × VctB` $= (1; -1; 1)$ có độ dài $\\sqrt{3}$, và tích vô hướng với $(-1; 1; 4)$ bằng $-1 - 1 + 4 = 2$. Do đó $d(d_1, d_2) = \\frac{2}{\\sqrt{3}} = \\frac{2\\sqrt{3}}{3} \\approx 1{,}1547$. Các đáp án còn lại đều sai."
     },

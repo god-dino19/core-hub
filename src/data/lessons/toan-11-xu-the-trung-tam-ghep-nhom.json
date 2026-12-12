@@ -41,7 +41,11 @@
     "focus": "Tính nhanh số trung bình, trung vị, tứ phân vị và mốt của bảng tần số ghép nhóm thực tế (đã xuất hiện ở Câu 40 Đề tham khảo HSA 2025).",
     "tips": [
       "Để tính nhanh $\\bar{x}$ trên Casio, bật cột tần số (`Frequency: On`) trong `Statistics -> 1-Variable`, nhập giá trị đại diện vào cột `x` và tần số vào cột `Freq`.",
-      "Cảnh báo sống còn: Các số `Q1, Med, Q3` hiển thị trên Casio là tính cho mẫu rời rạc gán tại các điểm giữa, KHÔNG phải công thức nội suy ghép nhóm SGK — tuyệt đối phải bấm theo công thức nội suy!"
+      "Cảnh báo sống còn: Các số `Q1, Med, Q3` hiển thị trên Casio là tính cho mẫu rời rạc gán tại các điểm giữa, KHÔNG phải công thức nội suy ghép nhóm SGK — tuyệt đối phải bấm theo công thức nội suy!",
+      "**Nhận diện 5 giây:** Bảng tần số ghép nhóm $[a_i; a_{i+1})$ với tần số $n_i$, yêu cầu tính $\\overline{x}$, phương sai $\\sigma^2$, độ lệch chuẩn $\\sigma$, khoảng tứ phân vị $\\Delta Q = Q_3 - Q_1$ hoặc đọc Box-Plot.",
+      "**Bản chất dễ hiểu:** Đại diện mỗi khoảng bằng $c_i = \\frac{a_i + a_{i+1}}{2}$. Tứ phân vị $Q_1, Q_2, Q_3$ chia mẫu thành 4 phần $25\\%$, giúp đo độ trải $50\\%$ dữ liệu trung tâm ($\\Delta Q = Q_3 - Q_1$) không bị nhiễu bởi ngoại lai.",
+      "**Mẹo Casio (bật cột Freq):** Trên `fx-580VN X`: `SHIFT -> MENU -> xuống -> 3 (Statistics) -> 1 (On)`, vào `MENU -> 6 -> 1 (1-Variable)` nhập $c_i$ vào X, $n_i$ vào Freq, bấm `OPTN -> 2`. Trên `fx-880BTG`: `HOME -> Statistics -> 1-Variable -> TOOLS -> Frequency -> On`, nhập xong bấm `EXE -> 1-Var Results`. Công thức tứ phân vị: $Q_1 = a_p + \\frac{\\frac{n}{4} - cf_{p-1}}{n_p}(a_{p+1} - a_p)$ (tương tự $Q_3$ thay $\\frac{n}{4}$ bằng $\\frac{3n}{4}$).",
+      "**Bẫy chí mạng $\\sigma_x$ vs $s_x$:** Casio tính $\\sigma_x$ chia cho $N$, còn $s_x$ chia cho $N - 1$. SGK GDPT 2018 định nghĩa phương sai và độ lệch chuẩn ghép nhóm chia cho $N$ $\\Rightarrow$ **LUÔN CHỌN $\\sigma_x^2$ và $\\sigma_x$**, chọn $s_x$ là sai ngay! Cẩn thận không nhầm $\\sigma_x$ (cùng đơn vị) với $\\sigma_x^2$ (bình phương đơn vị)."
     ],
     "miniExample": "Lập cột tần số tích lũy $cf_i$ ngay dưới mỗi cột để xác định nhóm chứa $Q_1, M_e, Q_3$ trong 5 giây."
   },
@@ -49,7 +53,10 @@
     "focus": "Bảng dữ liệu khuyết hai tần số $x, y$ kèm $\\bar{x}$ cho trước, bài toán hiệu chỉnh nhóm rời rạc và bẫy khái niệm đa mốt / không có mốt.",
     "tips": [
       "Từ $n = \\sum m_i$ và $\\sum m_i x_i = n\\bar{x}$ lập hệ 2 phương trình tìm $x, y$, sau đó mới tính $M_o$ hoặc $M_e$.",
-      "Nếu bảng cho nhóm nguyên rời rạc $[11; 15], [16; 20]$ thì độ dài nhóm sau hiệu chỉnh là $h = 5$ (không phải $15-11=4$)."
+      "Nếu bảng cho nhóm nguyên rời rạc $[11; 15], [16; 20]$ thì độ dài nhóm sau hiệu chỉnh là $h = 5$ (không phải $15-11=4$).",
+      "**Đọc nhanh Box-Plot & Ngoại lai:** Hai mép hộp là $Q_1$ và $Q_3$, vạch giữa hộp là trung vị $Q_2$, độ dài hộp là $\\Delta Q = Q_3 - Q_1$. Giá trị nằm ngoài $[Q_1 - 1,5\\Delta Q;\\; Q_3 + 1,5\\Delta Q]$ là **giá trị ngoại lai**.",
+      "**Thao tác Casio 580/880:** Bật `Frequency On`, nhập giá trị đại diện $c_i = \\frac{a_i+a_{i+1}}{2}$ và tần số $n_i$.",
+      "**Bẫy chí mạng:** Luôn lấy $\\sigma_x$ (chia $N$) theo chuẩn GDPT 2018, tuyệt đối không lấy $s_x$ (chia $N-1$)."
     ],
     "miniExample": "Mẫu số liệu có tất cả các nhóm cùng tần số thì không có mốt; mẫu có nhiều nhóm đạt tần số lớn nhất có thể có nhiều mốt."
   },

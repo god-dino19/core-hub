@@ -36,7 +36,8 @@
     "focus": "Thường ra bài toán tối ưu sản xuất hoặc lợi nhuận dạng điền số và trắc nghiệm 1/4.",
     "tips": [
       "Sau khi lập hệ bất phương trình, phác thảo nhanh để biết cặp đường thẳng nào tạo thành đỉnh miền nghiệm, rồi bấm ngay hệ phương trình bậc nhất 2 ẩn trên Casio fx-580VN X (MENU -> 9 -> 1 -> 2) hoặc fx-880BTG (HOME -> Equation -> Simul Equation -> 2 Unknowns) để lấy tọa độ đỉnh trong vài giây.",
-      "Luôn kiểm tra lại tọa độ đỉnh vừa bấm với các ràng buộc còn lại trước khi thế vào $F(x; y)$."
+      "Luôn kiểm tra lại tọa độ đỉnh vừa bấm với các ràng buộc còn lại trước khi thế vào $F(x; y)$.",
+      "**Nguyên tắc điền số HSA:** Viết số âm liền dấu `-1` (không viết `- 1`), phân số tối giản `-3/4`, tuyệt đối không ghi đơn vị vào ô trả lời."
     ],
     "miniExample": "Tìm GTNN của $C = 20x + 24y$ với $3x+2y \\ge 18, x+2y \\ge 12, x,y \\ge 0$: bấm giao điểm của 2 đường được $(3; 4,5)$, kiểm tra hai đầu trục là $(0; 9)$ và $(12; 0)$ (loại $(0;6)$ và $(6;0)$ vì vi phạm bất phương trình còn lại), rồi thay vào $C$ tìm được Min $= 168$."
   },
@@ -44,7 +45,8 @@
     "focus": "Rất ưa chuộng bài toán mô hình hóa dinh dưỡng hoặc sản xuất 3 phân xưởng gắn với bảng Đúng/Sai 3–4 mệnh đề.",
     "tips": [
       "Luôn cảnh giác với bẫy đổi đơn vị (đề cho định lượng theo gram nhưng giá bán theo kilôgam).",
-      "Cảnh giác bẫy từ ngữ hình học như \"miền trong của một tam giác\" (sai nếu miền nghiệm lấy cả biên hoặc thực chất là một tứ giác)."
+      "Cảnh giác bẫy từ ngữ hình học như \"miền trong của một tam giác\" (sai nếu miền nghiệm lấy cả biên hoặc thực chất là một tứ giác).",
+      "**Cơ chế chấm TSA (IRT 2 tham số & All-or-Nothing):** Câu khó mang trọng số cao hơn; câu nhiều ý (Đúng/Sai, Kéo-Thả, Chọn nhiều) sai 1 ý là mất trắng toàn bộ câu."
     ],
     "miniExample": "Xưởng cơ khí có ràng buộc $2x+y \\le 10, x+2y \\le 11, x \\ge 0, y \\ge 0$: miền nghiệm là tứ giác có 4 đỉnh $O(0;0), A(5;0), B(3;4), C(0; 5,5)$ chứ không phải tam giác!"
   },

@@ -34,7 +34,10 @@
     "focus": "Phát hiện chu kỳ dãy truy hồi theo mod 10 bằng bảng tính Spreadsheet trên fx-880BTG hoặc nháp 6–10 số hạng đầu, xử lý chính xác phép toán định nghĩa mới.",
     "tips": [
       "Khi tính chu kỳ dãy $(a_n, b_n)$ theo $\\bmod 10$, chỉ giữ lại chữ số tận cùng ở mỗi bước nhân để nhẩm cực nhanh và không bị tràn số.",
-      "Với phép toán mới có lũy thừa âm như $A \\perp B = A^{-B}$, viết ngay thành phân số $\\frac{1}{A^B}$ trước khi tính."
+      "Với phép toán mới có lũy thừa âm như $A \\perp B = A^{-B}$, viết ngay thành phân số $\\frac{1}{A^B}$ trước khi tính.",
+      "**Biến đổi 10 giây:** Giải điểm bất động $c = ac + b \\Rightarrow v_n = u_n - c$ là cấp số nhân công bội $a$.",
+      "**Casio PreAns (880BTG) / Ans (580VN X):** Trượt trực tiếp $a\\cdot\\text{Ans} + b\\cdot\\text{PreAns}$ bằng phím `EXE` để tìm $u_n$ với $n$ nhỏ/vừa trong vài giây.",
+      "**Bẫy chết người:** Lệch 1 chỉ số khi đếm số lần bấm `EXE`/`=`."
     ],
     "miniExample": "Với $a_{n+1} \\equiv 2a_n + 3b_n \\pmod{10}$ và $b_{n+1} \\equiv a_n + 2b_n \\pmod{10}$, chuỗi cặp số dư từ $n=1$ là $(2;1)\\to(7;4)\\to(6;5)\\to(7;6)\\to(2;9)\\to(1;0)\\to(2;1)$, chu kỳ đúng là $6$."
   },

@@ -10,6 +10,7 @@ import {
   Moon,
   CalendarClock,
   Hexagon,
+  Compass,
 } from 'lucide-react';
 import { useProgress } from './hooks/useProgress';
 import { STUDY_FLOW_MODES } from './data/subjects';
@@ -19,12 +20,14 @@ import LessonView from './pages/LessonView';
 import SubjectWorkshop from './pages/SubjectWorkshop';
 import MockExamRoom from './pages/MockExamRoom';
 import MistakeLog from './pages/MistakeLog';
+import ExamPlaybook from './pages/ExamPlaybook';
 import Settings from './pages/Settings';
 
 const NAV_TABS = [
   { id: 'dashboard', label: 'Tổng quan', Icon: LayoutDashboard },
   { id: 'roadmap', label: 'Lộ trình & Bài học', Icon: Map },
   { id: 'workshop', label: 'Xưởng Môn Học', Icon: Wrench },
+  { id: 'playbook', label: 'Cẩm Nang', Icon: Compass },
   { id: 'exam', label: 'Phòng Thi Thử', Icon: MonitorCheck },
   { id: 'mistakes', label: 'Sổ Tay Lỗi Sai', Icon: BookMarked },
   { id: 'settings', label: 'Cài đặt', Icon: SettingsIcon },
@@ -276,6 +279,8 @@ export default function App() {
           ))}
 
         {activeTab === 'workshop' && <SubjectWorkshop />}
+
+        {activeTab === 'playbook' && <ExamPlaybook />}
 
         {activeTab === 'exam' && (
           <MockExamRoom

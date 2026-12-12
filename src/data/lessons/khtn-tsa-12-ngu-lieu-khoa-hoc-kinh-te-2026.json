@@ -1,0 +1,103 @@
+{
+  "id": "khtn-tsa-12-ngu-lieu-khoa-hoc-kinh-te-2026",
+  "subject": "khtn_tsa",
+  "grade": "12",
+  "title": "TSA Thực chiến: Phân tích Ngữ liệu Khoa học – Công nghệ & Kinh tế Xanh (2025–2026)",
+  "scope": "TSA_ONLY",
+  "examScope": "TSA_ONLY",
+  "estimatedMinutes": 18,
+  "visualModelId": "science-chart-blitz",
+  "tags": [
+    "TSA Khoa học",
+    "Ngữ liệu 2026",
+    "Bán dẫn C=SET+1",
+    "Năng lượng AI",
+    "PUE & Water Footprint",
+    "Pin thể rắn SSB",
+    "CBAM & Net Zero"
+  ],
+  "essence3Min": "Đề thi **Tư duy Khoa học & Đọc hiểu TSA** ngày càng ưu tiên các ngữ liệu thời sự khoa học – kinh tế thực tiễn dài 800–1.000 từ. Chuyên đề này tổng hợp 3 trụ cột công nghệ – năng lượng giai đoạn 2025–2026 làm ngữ liệu luyện phản xạ:\n\n### 1. Công nghiệp Bán dẫn Việt Nam ($C = \\text{SET} + 1$)\n- **Chuỗi giá trị:** Thượng nguồn (Thiết kế IC, EDA, IP lõi — tạo **$53\\%$ giá trị gia tăng**, $65\\%$ R&D) $\\to$ Trung nguồn (Chế tạo wafer/Fab) $\\to$ Hạ nguồn (Đóng gói – kiểm thử ATP/OSAT).\n- **Chiến lược $C = \\text{SET} + 1$ (QĐ 1018/QĐ-TTg):** $C$ (Chip chuyên dụng ASIC/AI/IoT), $S$ & $E$ (Bán dẫn – Điện tử), $T$ (Nhân lực: **$>50.000$ kỹ sư** đến 2030), $+1$ (Điểm đến an toàn đa dạng hóa chuỗi cung ứng). Mục tiêu 2030: $\\ge 100$ doanh nghiệp thiết kế, $1$ nhà máy chế tạo nhỏ, $10$ nhà máy ATP, doanh thu $>25\\text{ tỷ USD/năm}$.\n\n### 2. Cơn khát điện & Dấu chân nước của Trung tâm dữ liệu AI\n- **Điện năng (IEA):** Trung tâm dữ liệu toàn cầu tăng từ $415\\text{ TWh}$ (2024) lên **$485\\text{ TWh}$** (2025, $\\sim 1,5\\%$ điện thế giới) và dự kiến **$945\\text{–}950\\text{ TWh}$** (2030, $\\sim 3\\%$). Riêng tải AI tăng từ **$155\\text{ TWh}$** (2025) lên **$430\\text{ TWh}$** (2030, chiếm $46\\%$ ngành DC).\n- **Nghịch lý Huấn luyện vs. Suy luận:** Giai đoạn **suy luận (inference)** chiếm tới **$80\\text{–}90\\%$** tổng điện năng AI ($0,3\\text{–}3\\text{ Wh}$/prompt, gấp $3\\text{–}10$ lần tìm kiếm Google $0,3\\text{ Wh}$; tác vụ agentic có thể tốn $50\\text{ Wh}$).\n- **Dấu chân nước & PUE:** Nước gián tiếp qua phát điện tại Mỹ ($800\\text{ tỷ lít}$) cao gấp gần **12 lần** nước làm mát trực tiếp ($66\\text{ tỷ lít}$). Giảm **PUE** từ $1,54$ xuống $1,10$ cắt giảm **$28,6\\%$** tổng điện tiêu thụ; làm mát chất lỏng vòng kín giảm **$70\\text{–}90\\%$** nước trực tiếp.\n\n### 3. Pin Thể Rắn (SSB), Điện hạt nhân Ninh Thuận & CBAM\n| Tiêu chí kỹ thuật | Pin Lithium-ion truyền thống | Pin Thể Rắn (SSB) |\n| --- | --- | --- |\n| Điện phân & Anode | Dung môi lỏng dễ cháy + Graphite | Chất điện phân rắn + **Kim loại Lithium** (dung lượng gấp ~10 lần) |\n| Rủi ro Dendrite | Dễ xuyên màng ngăn gây đoản mạch | Vách rắn cơ học triệt tiêu sợi nhánh dendrite |\n| Mật độ & Chu kỳ | $250\\text{–}300\\text{ Wh/kg}$; $1.000\\text{–}1.500$ chu kỳ | **$400\\text{–}500\\text{ Wh/kg}$**; $>3.000$ chu kỳ; sạc $10\\text{–}15$ phút |\n\n- **Rào cản SSB:** Khe hở vi mô rắn–rắn khi giãn nở và điện phân sulfide phản ứng ẩm tạo khí độc $\\text{H}_2\\text{S}$ $\\to$ dùng bước đệm **pin bán thể rắn** (thêm gel).\n- **Năng lượng nền & CBAM:** Tái khởi động Điện hạt nhân Ninh Thuận 1 & 2 ($4.000\\text{–}6.400\\text{ MW}$, hệ số công suất $>90\\%$) + Điện gió ngoài khơi ($6,0\\text{ GW}$ năm 2030). **CBAM (EU)** vận hành đầy đủ từ **01/01/2026** cho 6 ngành (thép, xi măng, phân bón, nhôm, điện, hydro) chống rò rỉ carbon; Việt Nam thí điểm sàn tín chỉ carbon từ tháng 6/2026.",
+  "coreFormulas": [
+    {
+      "label": "Chỉ số hiệu quả sử dụng điện năng trung tâm dữ liệu (PUE)",
+      "latex": "\\text{PUE} = \\frac{E_{\\text{tổng trung tâm dữ liệu}}}{E_{\\text{thiết bị IT}}} \\ge 1,0 \\quad \\Longrightarrow \\quad \\%\\Delta E = \\frac{1,54 - 1,10}{1,54} \\approx 28,6\\%",
+      "note": "PUE càng tiến gần $1,0$ thì phần điện hao phí cho làm mát và hạ tầng phụ trợ càng thấp."
+    },
+    {
+      "label": "Công thức Chiến lược Bán dẫn Việt Nam",
+      "latex": "C = \\text{SET} + 1 \\quad (C\\text{: Chip chuyên dụng},\\; S\\text{: Bán dẫn},\\; E\\text{: Điện tử},\\; T\\text{: >50.000 nhân lực},\\; +1\\text{: Chuỗi cung ứng})",
+      "note": "Trọng tâm dịch chuyển từ hạ nguồn ATP ($28,4\\text{–}35,2\\%$ DVA) lên thượng nguồn thiết kế IC ($53\\%$ giá trị gia tăng)."
+    }
+  ],
+  "tsaStream": {
+    "focus": "Nhận diện nhanh bẫy số liệu (tổng DC vs. tải AI; nước rút về vs. nước tiêu thụ; tỷ trọng trực tiếp vs. gián tiếp) và quan hệ nhân–quả trong văn bản khoa học – kinh tế 2026.",
+    "tips": [
+      "**Bẫy Điện năng AI:** Không đánh đồng tổng điện năng toàn bộ trung tâm dữ liệu ($485\\text{ TWh}$ năm 2025) với điện năng riêng cho tải AI ($155\\text{ TWh}$), và không nhầm giai đoạn *huấn luyện* tốn nhiều điện hơn *suy luận* (thực tế suy luận chiếm $80\\text{–}90\\%$).",
+      "**Bẫy Dấu chân nước:** Phân biệt *withdrawal* (nước rút về rồi trả lại nguồn) với *consumption* (nước bay hơi mất đi), và chú ý nước gián tiếp tại nhà máy phát điện lớn gấp gần 12 lần nước làm mát tại chỗ.",
+      "**Bẫy Pin Thể Rắn & CBAM:** Pin thể rắn không thể thương mại hóa ồ ạt ngay lập tức vì khe hở tiếp xúc rắn–rắn và nhạy ẩm sinh $\\text{H}_2\\text{S}$ của điện phân sulfide; CBAM có 6 ngành giai đoạn đầu (thép chịu nặng nhất) và hướng tới 100% ngành EU ETS vào năm 2034."
+    ],
+    "miniExample": "Một cụm máy chủ IT tiêu thụ $100\\text{ MW}$ ổn định. Khi cải thiện $\\text{PUE}$ từ $1,54$ xuống $1,10$, tổng công suất tiêu thụ giảm từ $154\\text{ MW}$ xuống $110\\text{ MW}$, tiết kiệm $44\\text{ MW}$ tương đương $44/154 \\approx 28,6\\%$."
+  },
+  "practice": [
+    {
+      "id": "khtn12-q1",
+      "question": "[M1] Trong chuỗi giá trị ngành công nghiệp bán dẫn toàn cầu, công đoạn nào tạo ra tới $53\\%$ giá trị gia tăng và chiếm $65\\%$ chi phí nghiên cứu – phát triển (R&D)?",
+      "options": [
+        "Thượng nguồn: Thiết kế vi mạch (IC Design), tự động hóa thiết kế điện tử (EDA) và sở hữu trí tuệ (IP lõi).",
+        "Trung nguồn: Chế tạo tấm wafer (Foundry/Fab).",
+        "Hạ nguồn: Lắp ráp, đóng gói và kiểm thử (ATP/OSAT).",
+        "Khai thác và tinh luyện cát thạch anh thô."
+      ],
+      "correctIndex": 0,
+      "explanation": "Khâu thượng nguồn (IC Design, EDA, IP lõi) tuy không cần nhà máy tỷ đô như Fab nhưng nắm giữ hàm lượng chất xám cao nhất, chiếm $53\\%$ giá trị gia tăng và $65\\%$ chi phí R&D toàn ngành."
+    },
+    {
+      "id": "khtn12-q2",
+      "question": "[M2] Theo số liệu của Cơ quan Năng lượng Quốc tế (IEA), nhận định nào sau đây ĐÚNG về mức tiêu thụ điện của AI và các trung tâm dữ liệu?",
+      "options": [
+        "Giai đoạn suy luận (inference) khi người dùng gửi truy vấn hằng ngày chiếm tới $80\\text{–}90\\%$ tổng điện năng tính toán AI.",
+        "Giai đoạn huấn luyện mô hình chiếm $80\\text{–}90\\%$ tổng điện năng của AI trong suốt vòng đời vận hành.",
+        "Năm 2025, riêng tải tính toán AI đã tiêu thụ $485\\text{ TWh}$, chiếm $1,5\\%$ sản lượng điện toàn cầu.",
+        "Một câu lệnh AI văn bản tiêu tốn ít điện năng hơn một lượt tìm kiếm Google truyền thống."
+      ],
+      "correctIndex": 0,
+      "explanation": "Huấn luyện chỉ là chi phí một lần, còn suy luận phục vụ hàng tỷ truy vấn mỗi ngày mới chiếm $80\\text{–}90\\%$ tổng điện năng AI. Bẫy ở phương án C: $485\\text{ TWh}$ là tổng điện năng của **toàn bộ** trung tâm dữ liệu năm 2025, trong đó riêng tải AI là $155\\text{ TWh}$."
+    },
+    {
+      "id": "khtn12-q3",
+      "question": "[M2] Một trung tâm dữ liệu AI có phụ tải thiết bị IT cố định là $100\\text{ MW}$. Nếu nâng cấp hệ thống làm mát giúp chỉ số PUE giảm từ $1,50$ xuống $1,15$, tỉ lệ phần trăm tổng điện năng tiêu thụ tiết kiệm được của cơ sở này là bao nhiêu (làm tròn đến 1 chữ số thập phân)?",
+      "options": [
+        "$23,3\\%$",
+        "$35,0\\%$",
+        "$15,0\\%$",
+        "$30,4\\%$"
+      ],
+      "correctIndex": 0,
+      "explanation": "Tổng công suất trước cải tiến là $1,50 \\times 100 = 150\\text{ MW}$; sau cải tiến là $1,15 \\times 100 = 115\\text{ MW}$. Tỉ lệ tiết kiệm: $\\frac{150 - 115}{150} \\times 100\\% = \\frac{35}{150} \\times 100\\% \\approx 23,3\\%$."
+    },
+    {
+      "id": "khtn12-q4",
+      "question": "[M3] Vì sao nhóm chất điện phân rắn gốc sulfide trên pin thể rắn (SSB) — dù có độ dẫn ion cao nhất — vẫn chưa thể thương mại hóa đại trà ngay lập tức ở quy mô giá rẻ?",
+      "options": [
+        "Rất nhạy cảm với độ ẩm không khí, phản ứng với hơi nước sinh khí độc $\\text{H}_2\\text{S}$ nên đòi hỏi dây chuyền phòng siêu khô đắt đỏ, đồng thời dễ phát sinh khe hở tiếp xúc rắn–rắn.",
+        "Chất điện phân gốc sulfide làm tăng sự phát triển sợi nhánh dendrite xuyên thủng cực dương.",
+        "Pin thể rắn có mật độ năng lượng thấp hơn pin Lithium-ion ($< 200\\text{ Wh/kg}$).",
+        "Không thể sử dụng kim loại Lithium làm cực âm ở trạng thái rắn."
+      ],
+      "correctIndex": 0,
+      "explanation": "Hai rào cản công nghiệp lớn nhất của SSB gốc sulfide là: (1) phản ứng với hơi ẩm tạo khí độc $\\text{H}_2\\text{S}$ buộc phải sản xuất trong phòng siêu khô chi phí cao; (2) khe hở vi mô tại bề mặt tiếp xúc rắn–rắn khi vật liệu giãn nở lúc sạc–xả."
+    },
+    {
+      "id": "khtn12-q5",
+      "question": "[M3] Theo lộ trình Cơ chế Điều chỉnh Biên giới Carbon (CBAM) của Liên minh Châu Âu (EU), phát biểu nào sau đây SAI?",
+      "options": [
+        "Từ ngày 01/01/2026, CBAM áp dụng bắt buộc nghĩa vụ tài chính ngay lập tức cho $100\\%$ tất cả các ngành công nghiệp và nông nghiệp xuất khẩu sang EU.",
+        "Mục tiêu cốt lõi của CBAM là ngăn chặn hiện tượng \"rò rỉ carbon\" (carbon leakage).",
+        "Sáu nhóm ngành chịu tác động trực tiếp trong giai đoạn đầu gồm sắt thép, xi măng, phân bón, nhôm, điện và hydro.",
+        "Việt Nam đã khởi động thí điểm sàn giao dịch tín chỉ carbon trong nước từ tháng 6/2026 để chủ động thích ứng."
+      ],
+      "correctIndex": 0,
+      "explanation": "Từ 01/01/2026, CBAM bước vào giai đoạn vận hành đầy đủ đối với **6 nhóm ngành** cường độ phát thải cao (sắt thép, xi măng, phân bón, nhôm, điện, hydro) và dự kiến mở rộng dần trước khi áp dụng toàn diện $100\\%$ các ngành thuộc EU ETS vào năm 2034 — không phải áp dụng ngay $100\\%$ mọi ngành từ 2026."
+    }
+  ]
+}

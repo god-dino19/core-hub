@@ -50,7 +50,10 @@
     "focus": "Tập trung vào bài toán biểu đồ Ven (2 hoặc 3 tập hợp trong câu hỏi thực tế hay câu hỏi chùm xử lý số liệu) và tìm số giá trị nguyên của tham số $m$ để hai tập hợp giao nhau bằng rỗng hoặc là tập con của nhau.",
     "tips": [
       "Với bài liệt kê phần tử nguyên trên Casio fx-580VN X (MENU -> 8) hoặc fx-880BTG (HOME -> Table), nhập hàm điều kiện để quét nhanh các giá trị $x \\in \\mathbb{Z}$.",
-      "Khi gặp câu tìm số lượng giá trị nguyên $m$, luôn vẽ trục số ra giấy nháp và kiểm tra trực tiếp hai đầu mút $a = b$ xem dấu bằng có xảy ra không trước khi đếm."
+      "Khi gặp câu tìm số lượng giá trị nguyên $m$, luôn vẽ trục số ra giấy nháp và kiểm tra trực tiếp hai đầu mút $a = b$ xem dấu bằng có xảy ra không trước khi đếm.",
+      "**Bản chất Lãi kép & Mũ-Logarit:** Gửi một lần $P_0$ lãi suất $r$/kỳ sau $n$ kỳ thu $T_n = P_0(1+r)^n$. Vay $A$ trả góp đều $X$ cuối mỗi kỳ trong $n$ kỳ: $X = \\frac{A\\cdot r(1+r)^n}{(1+r)^n - 1}$.",
+      "**Mẹo Casio vòng lặp Ans:** Nhập $A$ bấm `=`, nhập $\\text{Ans}\\times(1+r) - X$ bấm `=` đến khi về $0$ để kiểm tra nhanh số tháng trả nợ.",
+      "**Bẫy chết người:** Lệch đơn vị kỳ hạn lãi suất! Đề cho lãi suất **năm** (ví dụ $6\\%$/năm) nhưng ghép lãi theo **tháng/quý** thì phải chia $r_{\\text{tháng}} = \\frac{6\\%}{12} = 0,5\\% = 0,005$ trước khi thay vào $(1 + 0,005)^{24}$. Nhầm giữa gửi đầu kỳ và trả cuối kỳ."
     ],
     "miniExample": "Lớp 10A có 45 học sinh: 25 giỏi Toán, 20 giỏi Lí, 18 giỏi Hóa; 10 giỏi Toán-Lí, 8 giỏi Lí-Hóa, 9 giỏi Toán-Hóa; 5 giỏi cả 3 môn. Dùng công thức bù trừ tính ngay số học sinh giỏi ít nhất 1 môn là $25+20+18-10-8-9+5 = 41$, suy ra $45 - 41 = 4$ bạn không giỏi môn nào."
   },
@@ -58,7 +61,11 @@
     "focus": "Rất hay khai thác bảng Đúng/Sai 4 ý kiểm tra tinh tế về phủ định, điều kiện cần – đủ, và quan hệ bao hàm trên tập bội số $n\\mathbb{Z}$ (như $4\\mathbb{Z} \\subset 2\\mathbb{Z}$ hay $4\\mathbb{Z} \\cap 6\\mathbb{Z} = 12\\mathbb{Z}$).",
     "tips": [
       "Do câu Đúng/Sai của TSA yêu cầu đúng toàn bộ các ý mới có điểm tối đa, chiến thuật hiệu quả nhất là luôn thử tìm một phản ví dụ nhỏ nhất (như thử $x = 0, \\pm 1, 2$) để bác bỏ ngay các mệnh đề chứa $\\forall$.",
-      "Nhớ quy tắc bội số: $a\\mathbb{Z} \\subset b\\mathbb{Z} \\Leftrightarrow a \\vdots b$, và $a\\mathbb{Z} \\cap b\\mathbb{Z} = \\text{BCNN}(a, b)\\mathbb{Z}$."
+      "Nhớ quy tắc bội số: $a\\mathbb{Z} \\subset b\\mathbb{Z} \\Leftrightarrow a \\vdots b$, và $a\\mathbb{Z} \\cap b\\mathbb{Z} = \\text{BCNN}(a, b)\\mathbb{Z}$.",
+      "**Nhận diện 5 giây:** Mệnh đề kéo theo $P \\Rightarrow Q$, bài toán \"ít nhất bao nhiêu phần tử để chắc chắn có $k$ phần tử cùng tính chất\" (Dirichlet), hoặc gửi tiết kiệm / vay trả góp.",
+      "**Bản chất Logic & Dirichlet:** (1) $P \\Rightarrow Q$ chỉ **sai** duy nhất khi $P$ đúng và $Q$ sai; mệnh đề phản đảo $\\overline{Q} \\Rightarrow \\overline{P}$ tương đương logic với $P \\Rightarrow Q$ (còn đảo $Q \\Rightarrow P$ thì không). (2) Dirichlet: xét trường hợp xui xẻo nhất mỗi nhóm có tối đa $k-1$ phần tử rồi cộng 1 $\\Rightarrow m(k-1) + 1$.",
+      "**Mẹo Lãi kép & Trả góp:** Công thức trả góp $X = \\frac{A\\cdot r(1+r)^n}{(1+r)^n - 1}$; kiểm tra nhanh bằng vòng lặp $\\text{Ans}\\times(1+r) - X$ trên Casio.",
+      "**Bẫy chết người:** Đề cho lãi suất $6\\%$/năm nhưng ghép lãi theo tháng phải đổi $r_{\\text{tháng}} = 0,005$; đồng thời phân biệt gửi đầu kỳ vs trả cuối kỳ."
     ],
     "miniExample": "Kiểm tra nhanh mệnh đề $4\\mathbb{Z} \\cap 6\\mathbb{Z} = 24\\mathbb{Z}$: lấy ngay phản ví dụ $12 \\in 4\\mathbb{Z} \\cap 6\\mathbb{Z}$ nhưng $12 \\notin 24\\mathbb{Z} \\Rightarrow$ Sai (đúng phải là $12\\mathbb{Z}$)."
   },

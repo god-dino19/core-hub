@@ -7,7 +7,12 @@
   "examScope": "TSA_ONLY",
   "visualModelId": "lit-text-highlighter",
   "estimatedMinutes": 18,
-  "tags": ["TSA", "Điền từ giới hạn tiếng", "Kéo thả tóm tắt", "Kỹ năng làm bài"],
+  "tags": [
+    "TSA",
+    "Điền từ giới hạn tiếng",
+    "Kéo thả tóm tắt",
+    "Kỹ năng làm bài"
+  ],
   "essence3Min": "Bên cạnh trắc nghiệm 1/4 và Đúng/Sai All-or-Nothing, phần Đọc hiểu TSA có hai dạng câu hỏi tương tác đặc thù khiến nhiều thí sinh mất điểm đáng tiếc dù đã hiểu bài: **Điền từ/cụm từ giới hạn số tiếng** và **Kéo – thả hoàn thành đoạn tóm tắt/sơ đồ**.\n\n### Bảng 1: Quy tắc vàng cho câu hỏi Điền từ giới hạn số tiếng\n| Quy tắc | Giải thích chi tiết | Ví dụ Đúng vs. Sai |\n| --- | --- | --- |\n| **1. Đếm chính xác số \"tiếng\" (âm tiết)** | Trong tiếng Việt, mỗi âm tiết tách nhau bởi khoảng trắng tính là **1 tiếng** (từ ghép 2 âm tiết = 2 tiếng). | *\"năng lượng\"* = 2 tiếng; *\"năng lượng tái tạo\"* = 4 tiếng. Nếu đề yêu cầu **không quá 2 tiếng**, điền *\"tái tạo\"* (Đúng), điền *\"năng lượng tái tạo\"* (Sai). |\n| **2. Trích nguyên văn 100%** | Hệ thống chấm tự động đối chiếu chính tả trực tiếp với văn bản gốc. **Tuyệt đối không** tự thêm từ nối, không đổi từ loại, không viết tắt nếu bài không viết tắt. | Bài gốc: *\"tạo ra sự biến đổi\"*. Ô trống: *\"gây nên sự _______\"* $\\Rightarrow$ điền **biến đổi** (không tự sửa thành *thay đổi*). |\n| **3. Khớp từ loại & ngữ pháp** | Đọc kỹ 2–3 từ đứng ngay trước và ngay sau chỗ trống để khóa chặt từ loại cần điền (Danh từ / Động từ / Tính từ). | Sau *\"mang tính...\"* thường là **Tính từ** (*chập chờn, bền vững*); sau *\"nhằm...\"* thường là **Động từ** (*giảm thiểu, tối ưu*). |\n| **4. Sạch ký tự thừa** | Không gõ dấu chấm, dấu phẩy, dấu ngoặc kép hoặc khoảng trắng thừa ở đầu/cuối ô nhập liệu. | Gõ `chập chờn` (Đúng); gõ `\"chập chờn\".` (Sai). |\n\n### Bảng 2: Chiến thuật 3 bước giải câu Kéo – Thả tóm tắt / sơ đồ logic\n| Bước | Kỹ thuật thực hiện | Mẹo loại trừ nhanh |\n| --- | --- | --- |\n| **1. Đọc khung & Từ nối** | Đọc liền mạch đoạn tóm tắt có ô trống, khoanh tròn các từ nối: *Tuy nhiên, Do đó, Mặc dù, Ngược lại, Trước hết*. | Từ nối quyết định chiều logic: *Tuy nhiên* báo hiệu ý đối lập với vế trước; *Do đó* báo hiệu hệ quả. |\n| **2. Khóa ngữ pháp ô trống** | Xác định mỗi ô trống cần một **Cụm danh từ**, **Cụm động từ** hay **Mệnh đề**. | Các thẻ kéo thả thường dư 2–3 thẻ gây nhiễu; loại ngay thẻ sai từ loại khi lắp vào câu. |\n| **3. Điền ô dễ trước (Neo cứng)** | Xử lý các ô chứa số liệu, tên riêng hoặc thuật ngữ chuyên biệt trước để thu hẹp tập thẻ còn lại. | Luôn đọc lại toàn bộ đoạn tóm tắt sau khi kéo xong để kiểm tra độ trôi chảy về nghĩa và ngữ pháp. |",
   "coreFormulas": [
     {
@@ -30,7 +35,11 @@
     "focus": "Nắm chắc quy tắc đếm tiếng, khớp từ loại và đọc tín hiệu từ nối logic để đạt điểm tối đa ở hai dạng câu hỏi tương tác đặc thù của TSA.",
     "tips": [
       "Lỗi mất điểm phổ biến nhất ở câu Điền từ là **lặp từ**: ví dụ đề cho sẵn *\"mang tính _______\"* và bài gốc viết *\"mang tính chập chờn\"*, nhiều bạn gõ cả *\"tính chập chờn\"* thành thừa chữ *tính* và lố số tiếng.",
-      "Với câu Kéo – Thả nhiều ô trống (thường 3–5 ô, dư 2 thẻ nhiễu), chỉ cần sai 1 ô là mất điểm All-or-Nothing, nên hãy kiểm tra chéo cả ngữ pháp lẫn logic nhân – quả."
+      "Với câu Kéo – Thả nhiều ô trống (thường 3–5 ô, dư 2 thẻ nhiễu), chỉ cần sai 1 ô là mất điểm All-or-Nothing, nên hãy kiểm tra chéo cả ngữ pháp lẫn logic nhân – quả.",
+      "**Ma trận TSA Phần 2:** 30 phút / 20 câu (2 bài dài 800–1.000 từ × 10 câu), chấm **All-or-Nothing** cho Đúng/Sai, Kéo-Thả & IRT theo độ khó.",
+      "**Quy trình đọc tốc độ 3 giai đoạn:** (1) *Macro-Skimming* 60–90s (tiêu đề, sapo, câu đầu/cuối từng đoạn); (2) Đọc câu hỏi tách *từ khóa cố định* (tên riêng, số liệu) & *từ khóa linh hoạt*; (3) *Micro-Scanning* ziczac đối chiếu nguyên văn, tự dự đoán trước khi nhìn phương án.",
+      "**Phá 3 bẫy All-or-Nothing Đúng/Sai:** (1) *Từ tuyệt đối* (*hoàn toàn, luôn luôn, duy nhất, tất cả*) thường **Sai**; (2) *Tráo nhân–quả / Râu ông nọ cắm cằm bà kia*: tách Chủ thể + Hành động đối chiếu câu gốc; (3) *Out-of-Scope*: đúng ngoài đời nhưng văn bản không nêu $\\to$ **Sai**.",
+      "**Mẹo Kéo-Thả & Điền từ giới hạn số tiếng:** Kéo-Thả soi từ loại và từ nối (*tuy nhiên, do đó, mặt khác*), điền ô chắc chắn trước. Điền từ giới hạn tiếng (*không quá 2–3 tiếng*) phải **trích nguyên văn** từ bài đọc, không đổi từ loại, không dư dấu câu/khoảng trắng."
     ],
     "miniExample": "Đoạn gốc: *\"Cơ chế này giúp doanh nghiệp tránh bị đánh thuế hai lần.\"* $\\rightarrow$ Ô trống (không quá 3 tiếng): *\"Doanh nghiệp áp dụng cơ chế nhằm tránh bị _______.\"* $\\rightarrow$ Đáp án: **đánh thuế hai**? Không, \"đánh thuế\" (2 tiếng) hoặc \"đánh thuế hai lần\" (4 tiếng — quá 3 tiếng!). Lúc này phải đọc kỹ ngữ cảnh xem câu hỏi giới hạn mấy tiếng để chọn đúng cụm từ không bị cụt nghĩa."
   },

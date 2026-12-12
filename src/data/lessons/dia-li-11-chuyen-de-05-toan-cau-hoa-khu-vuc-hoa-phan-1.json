@@ -31,7 +31,8 @@
     "focus": "Phân biệt chính xác chức năng WTO vs. IMF, mốc Việt Nam gia nhập các tổ chức và bản chất bổ trợ – thách thức giữa khu vực hóa và toàn cầu hóa.",
     "tips": [
       "Lưu ý mốc cập nhật số thành viên: WTO (166 nước từ 8/2024), IMF (191 nước từ 10/2024), APEC (21 nền kinh tế).",
-      "Tránh bẫy từ tuyệt đối hóa: toàn cầu hóa không xóa bỏ hoàn toàn khoảng cách giàu – nghèo và khu vực hóa không hoàn toàn cản trở toàn cầu hóa."
+      "Tránh bẫy từ tuyệt đối hóa: toàn cầu hóa không xóa bỏ hoàn toàn khoảng cách giàu – nghèo và khu vực hóa không hoàn toàn cản trở toàn cầu hóa.",
+      "**4 Bẫy từ khóa & Kỹ thuật ba-rem 0,25đ:** (1) Tỉ trọng $\\%$ giảm (vd nông nghiệp $18\\% \\to 12\\%$) không có nghĩa giá trị tuyệt đối giảm; (2) Tốc độ tăng trưởng cao nhất $\\neq$ quy mô lớn nhất; (3) *Thâm canh* (vốn/KHKT tăng năng suất) vs *Chuyên canh* (vùng hàng hóa) vs *Xen canh* (nhiều cây cùng lúc) vs *Tăng vụ* (nhiều vụ/năm); (4) Từ tuyệt đối (*hoàn toàn không mưa, duy nhất*) hầu như Sai. Tự luận 0,25đ: đặt từ khóa đầu dòng, chia gạch đầu dòng (`-` ý lớn, `+` ý nhỏ); giải mã đúng *Trình bày* / *Giải thích* (3 tầng) / *Phân tích* / *So sánh* (có cả giống & khác) / *Chứng minh* (dẫn chứng định danh)."
     ],
     "miniExample": "UNCTAD dự báo tổng thương mại toàn cầu năm 2026 đạt 41 nghìn tỉ USD (hàng hóa 31 nghìn tỉ, dịch vụ 10 nghìn tỉ) → dịch vụ chiếm (10/41)×100 ≈ 24,4%."
   },

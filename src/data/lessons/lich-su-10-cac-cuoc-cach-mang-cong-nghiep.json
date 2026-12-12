@@ -29,7 +29,11 @@
     "focus": "Trọng tâm HSA Q02: Phân biệt chính xác thành tựu đặc trưng của từng cuộc CMCN (tránh nhầm lẫn Lần 1 vs Lần 2 và Lần 3 vs Lần 4); tác động của CMCN 4.0 đến lao động và kinh tế.",
     "tips": [
       "Nhớ cặp đôi chống bẫy: Lần 1 = Hơi nước (Giêm Oát); Lần 2 = Điện + Đốt trong + Dây chuyền (Pho); Lần 3 = Máy tính + Internet; Lần 4 = AI + IoT + Big Data.",
-      "Câu hỏi vận dụng về CMCN 4.0 tại Việt Nam luôn nhấn mạnh nâng cao kĩ năng số, trình độ chuyên môn và năng lực sáng tạo của người lao động."
+      "Câu hỏi vận dụng về CMCN 4.0 tại Việt Nam luôn nhấn mạnh nâng cao kĩ năng số, trình độ chuyên môn và năng lực sáng tạo của người lao động.",
+      "**Bẫy CMCN 1.0–4.0:** Nhớ từ khóa lõi: 1.0 (hơi nước, cơ khí hóa – Anh); 2.0 (điện khí hóa, động cơ đốt trong, dây chuyền); 3.0 (máy tính, internet, tự động hóa); 4.0 (AI, IoT, dữ liệu lớn). Không nhầm thành tựu 2.0 với 3.0.",
+      "**Ma trận Lịch sử HSA Q02 (~20 phút / 17 câu: 60% Lớp 12, 30% Lớp 11, 10% Lớp 10) & THPT (50 phút / 28 câu; Phần II Đúng/Sai chấm phi tuyến: đúng 1 ý = 0,1đ; 2 ý = 0,25đ; 3 ý = 0,5đ; 4 ý = 1,0đ — ý thứ 4 quyết định gấp đôi điểm).**",
+      "**Thuật toán 5 bước loại trừ MCQ:** (1) Khoanh vùng Thời gian & Không gian (gạch sự kiện ngoài khung, vd đưa *\"Cộng đồng ASEAN\"* vào năm 1967); (2) Giải mã từ khóa bản chất (*Mở đầu* / *Bước ngoặt* xoay chuyển cục diện / *Quyết định–Cơ bản nhất* là nhân tố nội tại chủ quan / *Trực tiếp nhất* kích nổ ngay trước sự kiện); (3) Soi phủ định (*KHÔNG PHẢI, NGOẠI TRỪ*); (4) Săn bẫy tuyệt đối hóa (*hoàn toàn, duy nhất*) & đảo chiều nhân–quả (*Chiến tranh lạnh chấm dứt $\\to$ I-an-ta sụp đổ*); (5) Độ khớp kép (đúng sử + trúng câu hỏi).",
+      "**Khai thác tư liệu gốc (4 bước) & Kiểm định Đúng/Sai (4 cửa):** Đọc câu hỏi trước $\\to$ gạch chủ thể, năm, địa danh $\\to$ định vị ngữ cảnh (*\"đặt giải phóng dân tộc lên tối cao\"* = 1939–1945) $\\to$ kiểm tra không suy diễn ngoài văn bản. Mỗi ý Đúng/Sai phải qua 4 cửa: Dữ kiện (số, năm, tên) $\\to$ Ngữ cảnh tư liệu $\\to$ Logic nhân–quả $\\to$ Khái quát hóa (tránh bẫy *\"vế đầu đúng + vế sau quy kết sai\"* hoặc sửa *\"góp phần\"* thành *\"quyết định duy nhất\"*)."
     ],
     "miniExample": "**Tư liệu bối cảnh (Cách mạng công nghiệp lần thứ tư, WEF 2016):** «Cách mạng công nghiệp lần thứ tư diễn ra với tốc độ hàm mũ, hội tụ các công nghệ như trí tuệ nhân tạo (AI), Internet vạn vật (IoT), dữ liệu lớn (Big Data) và công nghệ sinh học... đồng thời đặt ra thách thức lớn về nguy cơ thất nghiệp đối với lao động giản đơn, rủi ro an ninh mạng và bất bình đẳng số.»"
   },

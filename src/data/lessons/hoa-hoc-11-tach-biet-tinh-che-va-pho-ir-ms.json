@@ -34,7 +34,10 @@
     "tips": [
       "Làm muối từ nước biển / tinh chế đường phèn $\\rightarrow$ Kết tinh.",
       "Nấu rượu thủ công (tách ethanol $78,3\\ ^\\circ\\text{C}$ khỏi nước $100\\ ^\\circ\\text{C}$) / tách tinh dầu $\\rightarrow$ Chưng cất.",
-      "Ngâm rượu thuốc $\\rightarrow$ Chiết lỏng–rắn; tách nhũ tương dầu–nước $\\rightarrow$ Chiết lỏng–lỏng."
+      "Ngâm rượu thuốc $\\rightarrow$ Chiết lỏng–rắn; tách nhũ tương dầu–nước $\\rightarrow$ Chiết lỏng–lỏng.",
+      "**Nhận diện 5 giây:** Cho phổ IR (số sóng $\\text{cm}^{-1}$) và phổ MS ($m/z$, peak $M^+$) tìm công thức cấu tạo chất hữu cơ.",
+      "**Bản chất & Mẹo \"Quét 2 điểm vàng 1700 và 3000\":** Phổ MS lấy peak $M^+$ lớn nhất (bỏ peak đồng vị nhỏ $M+1^+$) để chốt $M$. Phổ IR: (1) Quanh $1850-1650\\text{ cm}^{-1}$ (gần $1700$) nhọn mạnh là $\\text{C=O}$; (2) $3700-3200\\text{ cm}^{-1}$ bầu rộng đỉnh tù là $-\\text{OH}$ alcohol (hoặc $\\text{N-H}$); (3) $3200-2700\\text{ cm}^{-1}$ chân rất rộng phủ trùm $\\text{C-H}$ + có $\\text{C=O}$ là $-\\text{COOH}$; (4) 2 vạch nhọn nhỏ $2720-2820\\text{ cm}^{-1}$ là $\\text{C-H}$ của $-\\text{CHO}$; (5) $2300-2000\\text{ cm}^{-1}$ là $\\text{C}\\equiv\\text{C}$ / $\\text{C}\\equiv\\text{N}$.",
+      "**Bẫy chết người:** Nhầm peak nhọn $\\text{C-H}$ ($\\sim 2980\\text{ cm}^{-1}$) với $-\\text{OH}$ acid. Nhớ: $-\\text{OH}$ luôn có **chân rộng, đỉnh tù**; nếu chỉ có $\\text{C=O}$ ở $1750$ mà không có chân rộng $3000-3500$ thì là **ester** hoặc **ketone**."
     ],
     "miniExample": "Tách ethanol ($t^\\circ_s = 78,3\\ ^\\circ\\text{C}$) khỏi nước ($100\\ ^\\circ\\text{C}$) dùng phương pháp chưng cất."
   },
@@ -42,7 +45,9 @@
     "focus": "Trọng tâm TSA: Đọc đồ thị phổ MS/IR thật và đánh giá quy trình thí nghiệm tách biệt tinh chế (Đúng/Sai).",
     "tips": [
       "Trên phổ MS của ethane ($\\text{C}_2\\text{H}_6, M = 30$), peak $[\\text{M}^+]$ nằm ở $m/z = 30$, còn peak cao nhất 100% lại ở $m/z = 28$ ($[\\text{C}_2\\text{H}_4]^+$).",
-      "Trên phổ IR, trục hoành chạy ngược từ trái sang phải ($4000 \\rightarrow 400\\text{ cm}^{-1}$)."
+      "Trên phổ IR, trục hoành chạy ngược từ trái sang phải ($4000 \\rightarrow 400\\text{ cm}^{-1}$).",
+      "**Quy tắc 2 điểm vàng IR (1700 & 3000) + MS ($M^+$):** Soi $M^+$ trên MS, kiểm tra $1700\\text{ cm}^{-1}$ ($\\text{C=O}$) và $3000\\text{ cm}^{-1}$ ($-\\text{OH}$ tù rộng vs $\\text{C-H}$ nhọn vs 2 vạch $2720-2820$ của $-\\text{CHO}$).",
+      "**Bẫy chết người:** Nhầm peak nhọn $\\text{C-H}$ quanh $2980\\text{ cm}^{-1}$ với peak $-\\text{OH}$ chân rộng của acid/alcohol."
     ],
     "miniExample": "Kết tinh đúng quy trình: hòa tan bão hòa ở nhiệt độ cao $\\rightarrow$ lọc nóng $\\rightarrow$ làm lạnh kết tinh (không hòa tan ở nhiệt độ thấp rồi đun cạn)."
   },

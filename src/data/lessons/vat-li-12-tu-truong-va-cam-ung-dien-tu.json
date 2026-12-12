@@ -7,7 +7,13 @@
   "examScope": "BOTH",
   "visualModelId": "phys-em-nuclear-lab",
   "estimatedMinutes": 22,
-  "tags": ["Vật lí 12", "Từ trường", "Cảm ứng điện từ", "Bếp từ", "Đàn ghi-ta điện"],
+  "tags": [
+    "Vật lí 12",
+    "Từ trường",
+    "Cảm ứng điện từ",
+    "Bếp từ",
+    "Đàn ghi-ta điện"
+  ],
   "essence3Min": "Xung quanh nam châm và dây dẫn mang dòng điện luôn tồn tại **từ trường** $\\vec{B}$. Đặt dây dẫn mang dòng điện vào từ trường, dây chịu **lực từ** tuân theo quy tắc bàn tay trái (cơ chế động cơ điện).\n\nNền tảng phát điện toàn cầu là **cảm ứng điện từ**: hãy xem từ thông $\\Phi$ như lượng đường sức từ xuyên qua khung cửa sổ. Hễ $\\Phi$ thay đổi theo thời gian, trong khung lập tức xuất hiện suất điện động cảm ứng $e_c$ với chiều dòng điện tuân theo **Định luật Lenz** (chống lại sự thay đổi: tăng thì chống giảm, giảm thì bù thêm). Đây chính là nguyên lí của **bếp từ** (tạo dòng điện cảm ứng Foucault đốt nóng trực tiếp đáy nồi nhiễm từ), **đàn ghi-ta điện** và **sạc không dây**.",
   "coreFormulas": [
     {
@@ -50,7 +56,10 @@
     "focus": "Trọng tâm HSA Q02: Tính lực từ $F = BIL\\sin\\alpha$, suất điện động cảm ứng $|e_c| = N|\\frac{\\Delta\\Phi}{\\Delta t}|$, đọc giá trị hiệu dụng xoay chiều và giảm hao phí truyền tải $\\mathcal{P}_{hp} = \\frac{\\mathcal{P}^2}{U^2}R$.",
     "tips": [
       "Bẫy điền số: **quên nhân số vòng $N$** hoặc **quên đổi $S$** từ $\\text{cm}^2 \\to 10^{-4}\\text{ m}^2$.",
-      "Tăng điện áp truyền tải $k$ lần giúp giảm hao phí tỏa nhiệt trên dây $k^2$ lần."
+      "Tăng điện áp truyền tải $k$ lần giúp giảm hao phí tỏa nhiệt trên dây $k^2$ lần.",
+      "**Nhận diện 5 giây:** Khung dây quay đều trong từ trường hoặc từ thông $\\Phi(t)$ biến thiên, tính $e_c$, $I_c$ hoặc lực từ $F = BIL\\sin\\theta$.",
+      "**Bản chất & Mẹo:** $e_c = -\\frac{\\Delta\\Phi}{\\Delta t}$ (Lenz: chống lại sự biến thiên). Khung $N$ vòng quay $\\omega$: $\\Phi_0 = NBS$, $E_0 = \\omega NBS$. Trên đồ thị $\\Phi(t)$ là đoạn thẳng, $|e_c|$ chính là trị tuyệt đối **độ dốc** đoạn thẳng đó.",
+      "**Bẫy chết người:** Nhầm góc giữa $\\vec{B}$ và **mặt phẳng khung** ($\\beta$) với góc $\\alpha$ giữa $\\vec{B}$ và **pháp tuyến $\\vec{n}$** ($\\alpha = 90^\\circ - \\beta$); nhầm giá trị hiệu dụng $I, U$ (trên ampe kế/vôn kế) với cực đại $I_0, U_0$ (lệch $\\sqrt{2}$ lần)."
     ],
     "miniExample": "Khung $N = 100$ vòng, $S = 200\\text{ cm}^2 = 0{,}02\\text{ m}^2$ có $B$ giảm đều từ $0{,}5\\text{ T}$ về $0$ trong $0{,}1\\text{ s}$ sinh $|e_c| = 100\\cdot 0{,}02\\cdot \\frac{0{,}5}{0{,}1} = 10\\text{ V}$."
   },
@@ -58,7 +67,9 @@
     "focus": "Trọng tâm TSA: 3 bối cảnh công nghệ SGK KNTT (Bài 15, 17, 18): Thí nghiệm cân dòng điện đo $B$, Đàn ghi-ta điện, Bếp từ & Sạc không dây.",
     "tips": [
       "**Đàn ghi-ta điện:** dây đàn bắt buộc làm bằng vật liệu sắt từ (thép) để bị nam châm từ hóa; rung động làm biến thiên từ thông qua cuộn cảm ứng.",
-      "**Bếp từ:** sinh dòng Foucault đốt nóng **trực tiếp đáy nồi nhiễm từ** (khác bức xạ nhiệt của bếp hồng ngoại)."
+      "**Bếp từ:** sinh dòng Foucault đốt nóng **trực tiếp đáy nồi nhiễm từ** (khác bức xạ nhiệt của bếp hồng ngoại).",
+      "**Đọc đồ thị $\\Phi(t)$:** $|e_c|$ chính là trị tuyệt đối độ dốc $\\left|\\frac{\\Delta\\Phi}{\\Delta t}\\right|$ của đoạn thẳng trên đồ thị.",
+      "**Bẫy chết người:** Nhầm góc mặt khung với góc pháp tuyến trong $\\Phi = BS\\cos\\alpha$ và nhầm giá trị hiệu dụng với giá trị cực đại."
     ],
     "miniExample": "Thí nghiệm cân dòng điện: khung $N = 50$ vòng, cạnh dưới $L = 8\\text{ cm}$ mang dòng $I = 0{,}5\\text{ A}$ cân bằng với quả cân $4\\text{ g}$ ($0{,}04\\text{ N}$) $\\Rightarrow B = \\frac{0{,}04}{50\\cdot 0{,}5\\cdot 0{,}08} = 20\\text{ mT}$."
   },
@@ -66,21 +77,36 @@
     {
       "id": "vl12-c14-q1",
       "question": "[M1] Đoạn dây dẫn dài $0{,}5\\text{ m}$ mang dòng $4\\text{ A}$ đặt trong từ trường đều $B = 0{,}2\\text{ T}$ hợp góc $30^\\circ$ với $\\vec{B}$. Độ lớn lực từ tác dụng lên dây là:",
-      "options": ["$0{,}1\\text{ N}$", "$0{,}2\\text{ N}$", "$0{,}35\\text{ N}$", "$0{,}4\\text{ N}$"],
+      "options": [
+        "$0{,}1\\text{ N}$",
+        "$0{,}2\\text{ N}$",
+        "$0{,}35\\text{ N}$",
+        "$0{,}4\\text{ N}$"
+      ],
       "correctIndex": 1,
       "explanation": "$F = BIL\\sin\\alpha = 0{,}2\\cdot 4\\cdot 0{,}5\\cdot \\sin 30^\\circ = 0{,}2\\text{ N}$. Phương án $0{,}4\\text{ N}$ quên nhân $\\sin 30^\\circ$; $0{,}35\\text{ N}$ nhầm thành $\\cos 30^\\circ$; $0{,}1\\text{ N}$ chia sai."
     },
     {
       "id": "vl12-c14-q2",
       "question": "[M1] Khung dây phẳng $N = 100$ vòng, diện tích $S = 200\\text{ cm}^2$, mặt phẳng khung vuông góc $\\vec{B}$. Trong $0{,}1\\text{ s}$, $B$ giảm đều từ $0{,}5\\text{ T}$ về $0$. Độ lớn suất điện động cảm ứng là:",
-      "options": ["$1\\text{ V}$", "$5\\text{ V}$", "$10\\text{ V}$", "$100\\text{ V}$"],
+      "options": [
+        "$1\\text{ V}$",
+        "$5\\text{ V}$",
+        "$10\\text{ V}$",
+        "$100\\text{ V}$"
+      ],
       "correctIndex": 2,
       "explanation": "Đổi $S = 0{,}02\\text{ m}^2 \\Rightarrow |e_c| = 100\\cdot 0{,}02\\cdot \\frac{0{,}5}{0{,}1} = 10\\text{ V}$. Phương án $1\\text{ V}$ quên nhân $\\Delta t$ hoặc sai hệ số $10$; $100\\text{ V}$ quên đổi $\\text{cm}^2$ sang $\\text{m}^2$."
     },
     {
       "id": "vl12-c14-q3",
       "question": "[M2] Máy biến áp lí tưởng có $N_1 = 2000$ vòng, $N_2 = 100$ vòng. Đặt điện áp xoay chiều $U_1 = 220\\text{ V}$ vào cuộn sơ cấp. Điện áp hiệu dụng thứ cấp khi để hở là:",
-      "options": ["$0\\text{ V}$", "$11\\text{ V}$", "$22\\text{ V}$", "$4400\\text{ V}$"],
+      "options": [
+        "$0\\text{ V}$",
+        "$11\\text{ V}$",
+        "$22\\text{ V}$",
+        "$4400\\text{ V}$"
+      ],
       "correctIndex": 1,
       "explanation": "Áp dụng $\\frac{U_2}{U_1} = \\frac{N_2}{N_1} \\Rightarrow U_2 = 220\\cdot \\frac{100}{2000} = 11\\text{ V}$. Phương án $0\\text{ V}$ nhầm với nguồn 1 chiều; $4400\\text{ V}$ nghịch đảo tỉ số vòng dây."
     },
@@ -99,14 +125,24 @@
     {
       "id": "vl12-c14-q5",
       "question": "[M3 – Thực hành KNTT] Cân dòng điện có khung $N = 50$ vòng, cạnh dưới $L = 8\\text{ cm}$ vuông góc $\\vec{B}$. Khi cho $I = 0{,}5\\text{ A}$ chạy qua, phải đặt thêm quả cân $m = 4\\text{ g}$ ($g = 10\\text{ m/s}^2$) bên đĩa cân kia để cân bằng. Cảm ứng từ $B$ bằng:",
-      "options": ["$2\\text{ mT}$", "$10\\text{ mT}$", "$20\\text{ mT}$", "$40\\text{ mT}$"],
+      "options": [
+        "$2\\text{ mT}$",
+        "$10\\text{ mT}$",
+        "$20\\text{ mT}$",
+        "$40\\text{ mT}$"
+      ],
       "correctIndex": 2,
       "explanation": "Cân bằng lực: $N B I L = mg \\Rightarrow B = \\frac{mg}{NIL} = \\frac{0{,}004\\cdot 10}{50\\cdot 0{,}5\\cdot 0{,}08} = 0{,}02\\text{ T} = 20\\text{ mT}$. Phương án $2\\text{ mT}$ sai do nhầm $g = 1$ hoặc đổi sai $\\text{cm}$; $10\\text{ mT}$ và $40\\text{ mT}$ sai phép chia."
     },
     {
       "id": "vl12-c14-q6",
       "question": "[M1 – Điền đáp án số] Một dòng điện xoay chiều có biểu thức điện áp $u = 220\\sqrt{2}\\cos(100\\pi t)\\text{ (V)}$ được đặt vào mạch điện. Giá trị hiệu dụng của điện áp này bằng bao nhiêu $\\text{V}$? (Nhập kết quả là số nguyên).",
-      "options": ["110", "220", "311", "440"],
+      "options": [
+        "110",
+        "220",
+        "311",
+        "440"
+      ],
       "correctIndex": 1,
       "explanation": "Giá trị hiệu dụng $U = \\frac{U_0}{\\sqrt{2}} = \\frac{220\\sqrt{2}}{\\sqrt{2}} = 220\\text{ V}$. Phương án 311 là giá trị cực đại $U_0 \\approx 311\\text{ V}$; 110 và 440 sai hệ số $2$."
     },
@@ -137,7 +173,12 @@
     {
       "id": "vl12-c14-q9",
       "question": "[M3 – Điền đáp án số] Một bếp từ truyền công suất điện từ trường xuống đáy nồi bằng sắt từ có điện trở hiệu dụng $R = 25\\,\\Omega$. Dòng điện cảm ứng Foucault chạy trong đáy nồi có giá trị cực đại $I_0 = 8\\sqrt{2}\\text{ A}$. Nhiệt lượng tỏa ra trực tiếp ở đáy nồi để đun nước trong thời gian $1\\text{ phút}$ bằng bao nhiêu $\\text{kJ}$? (Nhập kết quả là số nguyên).",
-      "options": ["12", "48", "96", "192"],
+      "options": [
+        "12",
+        "48",
+        "96",
+        "192"
+      ],
       "correctIndex": 2,
       "explanation": "Cường độ hiệu dụng $I = \\frac{I_0}{\\sqrt{2}} = 8\\text{ A}$. Nhiệt lượng tỏa ra trong $t = 60\\text{ s}$: $Q = R I^2 t = 25\\cdot 8^2\\cdot 60 = 96\\,000\\text{ J} = 96\\text{ kJ}$. Phương án 192 sai do dùng $I_0$ thay vì $I$; 12 và 48 sai khi tính $I^2$."
     },

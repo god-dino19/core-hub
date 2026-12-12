@@ -6,7 +6,12 @@
   "scope": "BOTH",
   "examScope": "BOTH",
   "estimatedMinutes": 18,
-  "tags": ["Vật lí 10", "Định luật Hooke", "Áp suất chất lỏng", "Pascal"],
+  "tags": [
+    "Vật lí 10",
+    "Định luật Hooke",
+    "Áp suất chất lỏng",
+    "Pascal"
+  ],
   "essence3Min": "Kéo nhẹ sợi dây chun rồi thả tay, dây lập tức thu về kích thước ban đầu — đó là **biến dạng đàn hồi**. Trong giới hạn đàn hồi, lò xo tuân theo quy luật tuyến tính đơn giản: kéo dãn gấp đôi thì lực đàn hồi chống lại tăng gấp đôi (Định luật Hooke).\n\nVới chất lỏng đứng yên, càng lặn sâu ta càng thấy áp lực ép vào màng nhĩ mạnh hơn theo mọi hướng, vì toàn bộ cột nước phía trên cùng áp suất khí quyển trên mặt thoáng đang đè xuống. Nhờ chất lỏng hầu như không nén được, mọi độ tăng áp suất tại một điểm trong bình kín sẽ truyền nguyên vẹn đến mọi điểm khác (**Nguyên lí Pascal** — cơ sở của phanh và kích thủy lực).",
   "coreFormulas": [
     {
@@ -29,7 +34,8 @@
     "focus": "Trọng tâm HSA Q02: Treo vật lò xo thẳng đứng ($mg = k|l - l_0|$) tìm $k, l_0$, và bẫy áp suất toàn phần vs độ chênh lệch áp suất.",
     "tips": [
       "Bẫy kinh điển: quên cộng áp suất khí quyển $p_a$ khi đề hỏi áp suất **toàn phần** ở độ sâu $h$, hoặc cộng thừa $p_a$ khi chỉ hỏi $\\Delta p$.",
-      "Đổi diện tích: $1\\text{ cm}^2 = 10^{-4}\\text{ m}^2$."
+      "Đổi diện tích: $1\\text{ cm}^2 = 10^{-4}\\text{ m}^2$.",
+      "**Bẫy Đổi Đơn Vị SI & Quy ước Chết người:** (1) $T(\\text{K}) = t(^\\circ\\text{C}) + 273$; (2) $1\\text{ lít} = 10^{-3}\\text{ m}^3$, $1\\text{ cm}^2 = 10^{-4}\\text{ m}^2$, $1\\text{ atm} \\approx 1,013\\cdot 10^5\\text{ Pa}$; (3) Trong $\\Delta U = A + Q$: Hệ nhận ($Q > 0, A > 0$), Hệ tỏa/thực hiện công ($Q < 0, A < 0$); (4) Góc $\\alpha$ trong $\\Phi = BS\\cos\\alpha$ là góc giữa $\\vec{B}$ và **pháp tuyến $\\vec{n}$** (nếu cho góc $\\beta$ với mặt khung thì $\\alpha = 90^\\circ - \\beta$)."
     ],
     "miniExample": "Lò xo $l_0 = 25\\text{ cm}$ treo $200\\text{ g}$ dài $27\\text{ cm} \\Rightarrow k = \\frac{2}{0{,}02} = 100\\text{ N/m}$."
   },
@@ -37,7 +43,8 @@
     "focus": "Trọng tâm TSA: Đọc đồ thị thực nghiệm $F_{đh}(\\Delta l)$ (đoạn thẳng miền đàn hồi có hệ số góc $k$ nối sang đoạn cong vượt giới hạn), và bài toán tàu ngầm / ống chữ U.",
     "tips": [
       "Trên đồ thị $F_{đh} - \\Delta l$, độ dốc đoạn tuyến tính qua gốc $O$ chính là độ cứng $k$.",
-      "Liên hệ độ sâu lặn an toàn tàu ngầm qua $p_{\\max} = p_a + \\rho g h_{\\max}$."
+      "Liên hệ độ sâu lặn an toàn tàu ngầm qua $p_{\\max} = p_a + \\rho g h_{\\max}$.",
+      "**Bẫy Đổi Đơn Vị SI & Quy ước Chết người:** (1) $T(\\text{K}) = t(^\\circ\\text{C}) + 273$; (2) $1\\text{ lít} = 10^{-3}\\text{ m}^3$, $1\\text{ cm}^2 = 10^{-4}\\text{ m}^2$, $1\\text{ atm} \\approx 1,013\\cdot 10^5\\text{ Pa}$; (3) Trong $\\Delta U = A + Q$: Hệ nhận ($Q > 0, A > 0$), Hệ tỏa/thực hiện công ($Q < 0, A < 0$); (4) Góc $\\alpha$ trong $\\Phi = BS\\cos\\alpha$ là góc giữa $\\vec{B}$ và **pháp tuyến $\\vec{n}$** (nếu cho góc $\\beta$ với mặt khung thì $\\alpha = 90^\\circ - \\beta$)."
     ],
     "miniExample": "Tàu ngầm chịu $p_{\\max} = 2{,}161\\cdot 10^6\\text{ Pa}$ ($p_a = 1{,}01\\cdot 10^5\\text{ Pa}$, $\\rho = 1030\\text{ kg/m}^3$) lặn sâu tối đa $200\\text{ m}$."
   },
@@ -45,21 +52,36 @@
     {
       "id": "vl10-c7-q1",
       "question": "[M1] Lò xo có độ cứng $k = 50\\text{ N/m}$, $l_0 = 20\\text{ cm}$. Khi kéo dãn đến chiều dài $24\\text{ cm}$ (trong giới hạn đàn hồi), độ lớn lực đàn hồi là:",
-      "options": ["$2\\text{ N}$", "$10\\text{ N}$", "$12\\text{ N}$", "$200\\text{ N}$"],
+      "options": [
+        "$2\\text{ N}$",
+        "$10\\text{ N}$",
+        "$12\\text{ N}$",
+        "$200\\text{ N}$"
+      ],
       "correctIndex": 0,
       "explanation": "$F_{đh} = 50\\cdot 0{,}04 = 2\\text{ N}$."
     },
     {
       "id": "vl10-c7-q2",
       "question": "[M1] Độ chênh lệch áp suất giữa đáy và mặt thoáng một bể nước ngọt sâu $3\\text{ m}$ ($\\rho = 1000\\text{ kg/m}^3, g = 10\\text{ m/s}^2$) là:",
-      "options": ["$3\\text{ kPa}$", "$10\\text{ kPa}$", "$30\\text{ kPa}$", "$131\\text{ kPa}$"],
+      "options": [
+        "$3\\text{ kPa}$",
+        "$10\\text{ kPa}$",
+        "$30\\text{ kPa}$",
+        "$131\\text{ kPa}$"
+      ],
       "correctIndex": 2,
       "explanation": "$\\Delta p = 1000\\cdot 10\\cdot 3 = 30\\,000\\text{ Pa} = 30\\text{ kPa}$."
     },
     {
       "id": "vl10-c7-q3",
       "question": "[M2] Máy nén thủy lực có tiết diện pít-tông $S_1 = 2\\text{ cm}^2$ và $S_2 = 100\\text{ cm}^2$. Để nâng vật $2000\\text{ N}$ trên pít-tông lớn cần lực tối thiểu lên pít-tông nhỏ là:",
-      "options": ["$20\\text{ N}$", "$40\\text{ N}$", "$100\\text{ N}$", "$400\\text{ N}$"],
+      "options": [
+        "$20\\text{ N}$",
+        "$40\\text{ N}$",
+        "$100\\text{ N}$",
+        "$400\\text{ N}$"
+      ],
       "correctIndex": 1,
       "explanation": "$F_1 = 2000\\cdot \\frac{2}{100} = 40\\text{ N}$."
     },
@@ -78,7 +100,12 @@
     {
       "id": "vl10-c7-q5",
       "question": "[M3] Vỏ tàu ngầm chịu áp suất tối đa $p_{\\max} = 2{,}161\\cdot 10^6\\text{ Pa}$ ($p_a = 1{,}01\\cdot 10^5\\text{ Pa}$, $\\rho = 1030\\text{ kg/m}^3$, $g = 10\\text{ m/s}^2$). Độ sâu lặn tối đa của tàu là:",
-      "options": ["$180\\text{ m}$", "$200\\text{ m}$", "$210\\text{ m}$", "$250\\text{ m}$"],
+      "options": [
+        "$180\\text{ m}$",
+        "$200\\text{ m}$",
+        "$210\\text{ m}$",
+        "$250\\text{ m}$"
+      ],
       "correctIndex": 1,
       "explanation": "$h_{\\max} = \\frac{2\\,161\\,000 - 101\\,000}{1030\\cdot 10} = 200\\text{ m}$."
     }

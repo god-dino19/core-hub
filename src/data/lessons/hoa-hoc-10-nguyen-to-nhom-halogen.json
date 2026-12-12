@@ -42,7 +42,10 @@
     "tips": [
       "Thuộc tỉ lệ bảo toàn e: $n_{\\text{Cl}_2} = n_{\\text{MnO}_2}$ và $n_{\\text{Cl}_2} = 2,5\\, n_{\\text{KMnO}_4}$.",
       "3 bẫy kinh điển: $\\text{F}_2$ không đẩy được $\\text{Cl}_2$ khỏi dung dịch muối; $\\text{F}$ không có số oxi hóa dương; $\\text{AgF}$ tan nên không tạo kết tủa.",
-      "Nước biển chứa $65\\text{ g Br}^-/\\text{tấn}$: dùng bảo toàn nguyên tố Br kết hợp chia hiệu suất $H\\%$ để tính lượng nước biển."
+      "Nước biển chứa $65\\text{ g Br}^-/\\text{tấn}$: dùng bảo toàn nguyên tố Br kết hợp chia hiệu suất $H\\%$ để tính lượng nước biển.",
+      "**Nhận diện 5 giây:** Hệ số Van't Hoff ($\\gamma$), định luật tác dụng khối lượng $v = k C_A^a C_B^b$, tính chất halogen và nhận biết ion halide.",
+      "**Bản chất & Mẹo:** $\\frac{v_2}{v_1} = \\gamma^{\\frac{T_2 - T_1}{10}}$. Tính oxi hóa giảm $\\text{F}_2 \\to \\text{Cl}_2 \\to \\text{Br}_2 \\to \\text{I}_2$. Kết tủa $\\text{AgNO}_3$: $\\text{F}^-$ không tủa, $\\text{AgCl}$ trắng, $\\text{AgBr}$ vàng nhạt, $\\text{AgI}$ vàng đậm. $\\text{Cl}_2 + \\text{NaOH}$ thường ra nước Javel ($\\text{NaClO}$), đun nóng ra $\\text{NaClO}_3$.",
+      "**Bẫy chết người:** Cho $\\text{F}_2$ tác dụng dung dịch $\\text{NaCl}$ để đẩy $\\text{Cl}_2$ — sai hoàn toàn vì $\\text{F}_2$ phản ứng mãnh liệt với $\\text{H}_2\\text{O}$ tạo $\\text{HF} + \\text{O}_2$."
     ],
     "miniExample": "Cho $15,8\\text{ g } \\text{KMnO}_4$ ($0,1\\text{ mol}$) tác dụng $\\text{HCl}$ đặc dư: $n_{\\text{Cl}_2} = 0,1 \\times \\frac{5}{2} = 0,25\\text{ mol} \\Rightarrow V = 0,25 \\times 24,79 \\approx 6,198\\text{ L}$ (đkc)."
   },
@@ -51,7 +54,9 @@
     "tips": [
       "Thứ tự bình rửa khí điều chế $\\text{Cl}_2$: Bình 1 chứa dung dịch **$\\text{NaCl}$ bão hòa** (giữ khí $\\text{HCl}$ lẫn theo) $\\rightarrow$ Bình 2 chứa **$\\text{H}_2\\text{SO}_4$ đặc** (hút hơi nước). Tuyệt đối không đảo ngược thứ tự!",
       "Trên miệng bình thu khí $\\text{Cl}_2$ đặt bông tẩm dung dịch $\\text{NaOH}$ để hấp thụ khí $\\text{Cl}_2$ độc dư.",
-      "Không điều chế $\\text{HBr}, \\text{HI}$ bằng $\\text{NaX} + \\text{H}_2\\text{SO}_4$ đặc vì $\\text{Br}^-, \\text{I}^-$ khử mạnh $\\text{H}_2\\text{SO}_4$ đặc tạo tạp chất $\\text{SO}_2, \\text{H}_2\\text{S}$ và $\\text{Br}_2, \\text{I}_2$."
+      "Không điều chế $\\text{HBr}, \\text{HI}$ bằng $\\text{NaX} + \\text{H}_2\\text{SO}_4$ đặc vì $\\text{Br}^-, \\text{I}^-$ khử mạnh $\\text{H}_2\\text{SO}_4$ đặc tạo tạp chất $\\text{SO}_2, \\text{H}_2\\text{S}$ và $\\text{Br}_2, \\text{I}_2$.",
+      "**Quy tắc Van't Hoff & Halogen:** $\\frac{v_2}{v_1} = \\gamma^{(T_2-T_1)/10}$; $\\text{Cl}_2 + \\text{NaOH}$ phụ thuộc nhiệt độ ($\\text{NaClO}$ vs $\\text{NaClO}_3$).",
+      "**Bẫy Đúng/Sai:** $\\text{F}_2$ không đẩy được $\\text{Cl}_2$ khỏi dung dịch muối vì phản ứng ngay với nước."
     ],
     "miniExample": "Trong sơ đồ điều chế $\\text{Cl}_2$ khô, nếu đưa $\\text{Cl}_2$ qua $\\text{H}_2\\text{SO}_4$ đặc trước rồi mới qua $\\text{NaCl}$ bão hòa thì khí thu được vẫn bị ẩm do đi qua dung dịch nước sau cùng."
   },

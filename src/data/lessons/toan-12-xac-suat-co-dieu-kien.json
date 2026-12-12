@@ -50,7 +50,11 @@
     "focus": "Xuất hiện ở dạng điền số và câu hỏi từ bảng thống kê chéo 2×2 hoặc rút bi không hoàn lại.",
     "tips": [
       "Với bảng thống kê chéo 2×2, khoanh tròn ngay dòng/cột của biến cố điều kiện (sau chữ \"biết rằng\") để dùng làm mẫu số.",
-      "Khi rút không hoàn lại, ghi rõ phân số ở từng lượt rút (ví dụ $\\frac{7}{10} \\cdot \\frac{6}{9}$) rồi rút gọn phân số tối giản bằng Casio."
+      "Khi rút không hoàn lại, ghi rõ phân số ở từng lượt rút (ví dụ $\\frac{7}{10} \\cdot \\frac{6}{9}$) rồi rút gọn phân số tối giản bằng Casio.",
+      "**Nhận diện 5 giây:** Quy trình nhiều giai đoạn hoặc phép thử y tế/sản xuất cho tỉ lệ nhiễm bệnh (phế phẩm) và tỉ lệ dương tính thật / dương tính giả, hỏi $P(A|B)$; hoặc cho $P(A), P(B), P(A \\cap \\overline{B})$ tìm $P(A|B)$.",
+      "**Bản chất dễ hiểu:** $P(A|B) = \\frac{P(A \\cap B)}{P(B)}$ là thu hẹp không gian mẫu xuống biến cố $B$. Dùng sơ đồ cây 2 tầng: tầng 1 là nguyên nhân, tầng 2 là kết quả xét nghiệm.",
+      "**Mẹo Casio lưu biến nhớ `A`:** Bước 1: tính xác suất toàn phần $P(B)$ (tổng tích xác suất các nhánh dẫn tới $B$) rồi lưu `STO -> A`. Bước 2: tính Bayes $P(A_k|B)$ bằng cách lấy tích xác suất nhánh $A_k$ chia cho `A`. Công thức tách nhanh: $P(A) = P(A \\cap B) + P(A \\cap \\overline{B})$. Trên `580` dùng `SHIFT ÷` ($nCr$), `MENU -> 7` (Binomial PD); trên `880` vào `CATALOG -> Probability` và `HOME -> Distribution`.",
+      "**Bẫy chết người:** (1) Đọc lướt số liệu bổ sung: đề cho \"âm tính với $99\\%$ ca không nhiễm\" thì dương tính giả là $1 - 0,99 = 1\\%$ (không bê nguyên $99\\%$); (2) Nhầm $P(A|B)$ với $P(B|A)$ và làm tròn sai chữ số thập phân."
     ],
     "miniExample": "Lớp có 40 học sinh, 25 bạn thích Toán, 15 bạn thích cả Toán và Lý. Chọn 1 bạn biết rằng bạn đó thích Toán, xác suất bạn đó thích Lý là $\\frac{15}{25} = \\frac{3}{5}$."
   },
@@ -58,7 +62,10 @@
     "focus": "Kiểm tra tính độc lập của hai biến cố và biến đổi công thức xác suất có điều kiện qua $P(A\\cup B)$, $P(\\overline{A}|B)$.",
     "tips": [
       "Nhớ nhanh quy tắc bù trên cùng một điều kiện: $P(\\overline{A}|B) = 1 - P(A|B)$, nhưng $P(A|\\overline{B})$ không bằng $1 - P(A|B)$.",
-      "Kiểm tra nhanh giá trị xác suất tính ra luôn phải nằm trong đoạn $[0; 1]$."
+      "Kiểm tra nhanh giá trị xác suất tính ra luôn phải nằm trong đoạn $[0; 1]$.",
+      "**Sơ đồ cây 2 tầng & Casio:** Lưu xác suất toàn phần $P(B)$ vào biến nhớ `A` (`STO -> A`), sau đó chia xác suất nhánh mục tiêu cho `A` để ra xác suất Bayes chính xác tuyệt đối.",
+      "**Mẹo tách 2 biến cố:** Dùng $P(A \\cap B) = P(A) - P(A \\cap \\overline{B})$ khi đề cho phần bù.",
+      "**Bẫy chết người:** Nhầm tỉ lệ âm tính thật ($99\\%$) thành dương tính giả (thực chất là $1 - 99\\% = 1\\%$) hoặc đảo ngược $P(A|B)$ và $P(B|A)$."
     ],
     "miniExample": "Nếu $P(A)=0{,}4$, $P(B)=0{,}5$, $P(AB)=0{,}25$ thì $P(A|B)=0{,}5 \\ne P(A)$, chứng tỏ $A$ và $B$ không độc lập."
   },

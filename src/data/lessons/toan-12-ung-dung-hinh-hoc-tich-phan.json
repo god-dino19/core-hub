@@ -58,7 +58,11 @@
     "focus": "Tính nhanh diện tích hình phẳng, thể tích khối tròn xoay và bài toán vận tốc – quãng đường bằng Casio.",
     "tips": [
       "Khi bấm Casio tính diện tích hình phẳng, nhớ thêm `Abs(...)` (`SHIFT + (`) bên trong dấu tích phân để không cần xét dấu phá trị tuyệt đối.",
-      "Khi tính thể tích khối tròn xoay, bấm $\\int_a^b (f(x))^2\\,dx$ rồi giữ nguyên $\\pi$ ở đáp án (hoặc nhân $\\pi$ nếu đáp án là số thập phân)."
+      "Khi tính thể tích khối tròn xoay, bấm $\\int_a^b (f(x))^2\\,dx$ rồi giữ nguyên $\\pi$ ở đáp án (hoặc nhân $\\pi$ nếu đáp án là số thập phân).",
+      "**Nhận diện 5 giây:** Tìm nguyên hàm $F(x)$ của $f(x)$, hoặc câu điền số cho $\\int_a^b f(x)\\,dx = A\\ln 2 + B\\ln 3 + C$ ($A, B, C \\in \\mathbb{Z}$ hoặc $\\mathbb{Q}$) hỏi $S = mA + nB + pC$.",
+      "**Bản chất dễ hiểu:** $F(x)$ là nguyên hàm của $f(x)$ khi $F'(x) = f(x)$ trên khoảng xác định. Tích phân khuyết tham số $I = A\\ln 2 + B\\ln 3 + C$ là biểu diễn số thực $I$ thành tổ hợp tuyến tính của các hằng số vô tỉ độc lập.",
+      "**Mẹo Casio (fx-580VN X & fx-880BTG):** (1) Thử nguyên hàm: bấm `SHIFT` + $\\int_\\square^\\square$ gọi $\\frac{d}{dx}$ (trên 880 vào `CATALOG -> Calculus -> Derivative`), nhập $F(X) - f(x_0)$ tại $x_0$ thuộc TXĐ (tránh $0, 1, \\pi/2$), đáp án đúng cho kết quả $\\approx 0$ ($10^{-9}$ đến $10^{-12}$). (2) Quét `TABLE` giải tích phân khuyết tham số: lưu $\\int_a^b f(x)\\,dx$ vào biến `M` (`STO -> M`), rút $B = M - X\\ln 2$ hoặc $g(X) = \\frac{e^M}{2^X}$ chạy `TABLE` với $X \\in [-10; 10]$, `Step = 1` tìm cặp $(A, B)$ đẹp.",
+      "**Bẫy chết người:** (1) Hàm trị tuyệt đối $\\int_a^b |g(x)|\\,dx$ bị đổi dấu khi qua nghiệm của $g(x)$ trong $(a; b)$; (2) Câu nguyên hàm thỏa mãn $F(x_0) = y_0$: phải kiểm tra CẢ đạo hàm $F'(x) = f(x)$ lẫn giá trị $F(x_0) = y_0$ vì phương án nhiễu thường cùng đạo hàm nhưng sai hằng số $C$."
     ],
     "miniExample": "Quay hình phẳng $y = x^2 - 2x, Ox, x = 0, x = 2$ quanh $Ox$: bấm $\\pi\\int_0^2 (x^2-2x)^2 dx$ cho ngay $\\frac{16\\pi}{15}$."
   },
@@ -66,7 +70,10 @@
     "focus": "Rất chuộng bài toán thực tế thiết kế cổng hoa/mái vòm parabol, tính chi phí trang trí theo diện tích hình phẳng và bài toán chuyển động.",
     "tips": [
       "Với bài toán cổng parabol, hãy chủ động gắn hệ trục tọa độ $Oxy$ sao cho gốc $O$ tại trung điểm chân cổng để phương trình parabol có dạng đối xứng đơn giản nhất: $y = h - kx^2$.",
-      "Nếu chia mặt cổng bằng đường ngang $y = y_0$, nhớ trừ đường dưới $y_0$ khi tích phân phần phía trên: $S_{\\text{trên}} = \\int_{-x_0}^{x_0} [(h - kx^2) - y_0]\\,dx$."
+      "Nếu chia mặt cổng bằng đường ngang $y = y_0$, nhớ trừ đường dưới $y_0$ khi tích phân phần phía trên: $S_{\\text{trên}} = \\int_{-x_0}^{x_0} [(h - kx^2) - y_0]\\,dx$.",
+      "**Nhận diện & Bản chất:** Tích phân khuyết tham số $I = A\\ln 2 + B\\ln 3 + C$ quy về tìm cặp $(A, B)$ nguyên/hữu tỉ qua quét `TABLE` hoặc tính $e^M = 2^A \\cdot 3^B \\cdot e^C$.",
+      "**Mẹo Casio TABLE:** Lưu tích phân $I$ vào `M`, quét $B = M - X\\ln 2$ (hoặc $\\frac{e^M}{2^X}$) trên $[-10; 10]$ bước `1` để chốt nghiệm nguyên trong 15 giây.",
+      "**Bẫy All-or-Nothing TSA:** Quên tách cận tại nghiệm của $g(x)$ trong $\\int_a^b |g(x)|\\,dx$ hoặc quên kiểm tra điều kiện đầu $F(x_0) = y_0$."
     ],
     "miniExample": "Cổng parabol rộng $6$ m, cao $4{,}5$ m có phương trình $y = 4{,}5 - 0{,}5x^2$, diện tích toàn cổng là $\\int_{-3}^3 (4{,}5 - 0{,}5x^2)\\,dx = 18\\text{ m}^2$."
   },

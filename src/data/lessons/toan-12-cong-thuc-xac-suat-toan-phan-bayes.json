@@ -51,7 +51,11 @@
     "focus": "Rất hay ra ở dạng điền số và câu chùm thực tế (kiểm định phế phẩm từ 2–3 phân xưởng, xét nghiệm y khoa, chuyển bi giữa hai hộp).",
     "tips": [
       "Vẽ thẳng sơ đồ cây 2 tầng ra giấy nháp, ghi xác suất lên từng nhánh, nhân dọc từng nhánh rồi bấm phân số (nhánh mục tiêu chia tổng các nhánh đích) trên Casio.",
-      "Trong bài xét nghiệm y khoa, phân biệt rõ: độ nhạy là $P(\\text{Dương tính}|\\text{Bệnh})$ và dương tính giả là $P(\\text{Dương tính}|\\text{Không bệnh})$."
+      "Trong bài xét nghiệm y khoa, phân biệt rõ: độ nhạy là $P(\\text{Dương tính}|\\text{Bệnh})$ và dương tính giả là $P(\\text{Dương tính}|\\text{Không bệnh})$.",
+      "**Nhận diện 5 giây:** Quy trình nhiều giai đoạn hoặc phép thử y tế/sản xuất cho tỉ lệ nhiễm bệnh (phế phẩm) và tỉ lệ dương tính thật / dương tính giả, hỏi $P(A|B)$; hoặc cho $P(A), P(B), P(A \\cap \\overline{B})$ tìm $P(A|B)$.",
+      "**Bản chất dễ hiểu:** $P(A|B) = \\frac{P(A \\cap B)}{P(B)}$ là thu hẹp không gian mẫu xuống biến cố $B$. Dùng sơ đồ cây 2 tầng: tầng 1 là nguyên nhân, tầng 2 là kết quả xét nghiệm.",
+      "**Mẹo Casio lưu biến nhớ `A`:** Bước 1: tính xác suất toàn phần $P(B)$ (tổng tích xác suất các nhánh dẫn tới $B$) rồi lưu `STO -> A`. Bước 2: tính Bayes $P(A_k|B)$ bằng cách lấy tích xác suất nhánh $A_k$ chia cho `A`. Công thức tách nhanh: $P(A) = P(A \\cap B) + P(A \\cap \\overline{B})$. Trên `580` dùng `SHIFT ÷` ($nCr$), `MENU -> 7` (Binomial PD); trên `880` vào `CATALOG -> Probability` và `HOME -> Distribution`.",
+      "**Bẫy chết người:** (1) Đọc lướt số liệu bổ sung: đề cho \"âm tính với $99\\%$ ca không nhiễm\" thì dương tính giả là $1 - 0,99 = 1\\%$ (không bê nguyên $99\\%$); (2) Nhầm $P(A|B)$ với $P(B|A)$ và làm tròn sai chữ số thập phân."
     ],
     "miniExample": "Dây chuyền I chiếm $60\\%$ sản lượng (lỗi $3\\%$), dây chuyền II chiếm $40\\%$ (lỗi $2\\%$). Xác suất phế phẩm thuộc dây chuyền I là $\\frac{0{,}6\\cdot 0{,}03}{0{,}6\\cdot 0{,}03 + 0{,}4\\cdot 0{,}02} = \\frac{9}{13}$."
   },
@@ -59,7 +63,10 @@
     "focus": "Bài toán xác suất có điều kiện trừu tượng với 3 biến cố $A, B, C$ và cài dữ kiện thừa để thử tư duy biến đổi xác suất.",
     "tips": [
       "Khi đề cho nhiều xác suất điều kiện giữa 3 biến cố, hãy viết biểu thức mục tiêu trước để nhận diện dữ kiện nào là dữ kiện thừa (bẫy nhiễu).",
-      "Với câu Đúng/Sai về xét nghiệm y khoa, luôn kiểm tra lại kết quả Bayes vì tỉ lệ dương tính thật thường thấp hơn trực giác khi tỉ lệ bệnh trong cộng đồng nhỏ."
+      "Với câu Đúng/Sai về xét nghiệm y khoa, luôn kiểm tra lại kết quả Bayes vì tỉ lệ dương tính thật thường thấp hơn trực giác khi tỉ lệ bệnh trong cộng đồng nhỏ.",
+      "**Sơ đồ cây 2 tầng & Casio:** Lưu xác suất toàn phần $P(B)$ vào biến nhớ `A` (`STO -> A`), sau đó chia xác suất nhánh mục tiêu cho `A` để ra xác suất Bayes chính xác tuyệt đối.",
+      "**Mẹo tách 2 biến cố:** Dùng $P(A \\cap B) = P(A) - P(A \\cap \\overline{B})$ khi đề cho phần bù.",
+      "**Bẫy chết người:** Nhầm tỉ lệ âm tính thật ($99\\%$) thành dương tính giả (thực chất là $1 - 99\\% = 1\\%$) hoặc đảo ngược $P(A|B)$ và $P(B|A)$."
     ],
     "miniExample": "Khi tính $P(B\\cup C) = P(B) + (1-P(B))P(C|\\overline{B})$, dữ kiện $P(C|B)$ không hề được sử dụng."
   },

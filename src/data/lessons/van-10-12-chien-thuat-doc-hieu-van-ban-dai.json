@@ -7,7 +7,12 @@
   "examScope": "BOTH",
   "visualModelId": "lit-text-highlighter",
   "estimatedMinutes": 22,
-  "tags": ["Ngữ văn 10-12", "Skimming", "Scanning", "All-or-Nothing TSA"],
+  "tags": [
+    "Ngữ văn 10-12",
+    "Skimming",
+    "Scanning",
+    "All-or-Nothing TSA"
+  ],
   "essence3Min": "Đọc một bài văn bản dài gần 1.000 từ trên màn hình máy tính dưới áp lực 15 phút/bài (TSA) hoặc 1,2 phút/câu (HSA) mà đọc từ chữ đầu đến chữ cuối giống như đi siêu thị đẩy xe hết mọi dãy hàng chỉ để mua 3 món đồ: **chắc chắn hết giờ**.\n\nQuy trình chuẩn của người thi điểm cao là **3 bước Đọc Tốc Độ**:\n1. **Skimming vĩ mô (60–90 giây):** Đọc lướt tiêu đề, sa-pô, **câu đầu và câu cuối mỗi đoạn** để vẽ \"bản đồ vị trí\" trong đầu.\n2. **Bắt từ khóa câu hỏi:** Tách **Từ khóa cứng** (tên riêng *IEA, CBAM, Virginia*, con số *2,9 Wh, 2026*) và **Từ khóa mềm** (động/tính từ có thể bị diễn đạt lại bằng từ đồng nghĩa).\n3. **Micro-Scanning (Đọc quét vi mô):** Nhảy thẳng đến đoạn chứa từ khóa, đối chiếu từng chữ và **tuyệt đối không suy diễn kiến thức ngoài bài**.\n\n### Bảng tổng hợp các loại bẫy đọc hiểu dài & Cách hóa giải\n| Dạng câu hỏi | Loại bẫy thường gặp | Dấu hiệu nhận diện bẫy | Quy tắc bóc bẫy |\n| --- | --- | --- | --- |\n| **Chọn 1/4 đáp án** | Bẫy quá rộng hoặc quá hẹp (câu Ý chính); đánh tráo chi tiết nhỏ | Đáp án chỉ đúng cho 1 đoạn nhỏ nhưng lại nhận là ý chính toàn bài | Đáp án ý chính phải bao trùm từ Mở bài đến Kết bài |\n| **Đúng / Sai nhiều mệnh đề** | **Bẫy từ tuyệt đối hóa**; Bẫy đảo ngược nhân – quả; Bẫy ngoài phạm vi | Mệnh đề chứa từ *luôn luôn, tất cả, hoàn toàn, duy nhất, không thể*; hoặc đảo nguyên nhân thành hệ quả | Tách mệnh đề thành Chủ thể + Hành động, soi đối chiếu từng từ chỉ mức độ với bài gốc |\n| **Kéo – Thả tóm tắt** | Bẫy sai trật tự thời gian/logic; khớp từ khóa nhưng lệch ngữ pháp | Ghép vào thấy câu bị cụt nghĩa hoặc sai quan hệ từ (*tuy nhiên, do đó*) | Xác định trước từ loại ô trống và đọc kỹ từ nối logic; điền ô dễ trước để loại trừ |\n| **Điền từ giới hạn số tiếng** | Tự đổi dạng từ; vượt quá số tiếng quy định; thừa dấu câu/khoảng trắng | Đề yêu cầu *\"không quá HAI tiếng\"* nhưng gõ 3 tiếng hoặc đổi danh từ thành động từ | Đoán từ loại ô trống, trích **nguyên văn** từ bài đọc và đếm kỹ số tiếng |",
   "coreFormulas": [
     {
@@ -20,7 +25,8 @@
     "focus": "Trọng tâm HSA (5 chùm × 5 câu): Toàn bộ 25 câu đọc hiểu đều là trắc nghiệm 1/4 và tính điểm độc lập từng câu.",
     "tips": [
       "Đánh nhanh câu nhận biết/chi tiết trong 30–40 giây để dành thời gian cho câu suy luận ý chính, thái độ tác giả.",
-      "Ngữ liệu HSA trải rộng cả thơ, truyện, sử học, nghệ thuật (500–1.000 từ)."
+      "Ngữ liệu HSA trải rộng cả thơ, truyện, sử học, nghệ thuật (500–1.000 từ).",
+      "**Quy trình đọc tốc độ 3 giai đoạn (5 chùm đọc hiểu HSA):** (1) *Macro-Skimming* (60–90s): đọc tiêu đề, sapo, câu đầu & cuối mỗi đoạn dựng bản đồ đoạn; (2) *Đọc câu hỏi & phân loại từ khóa* (cố định: tên riêng, số liệu, năm vs linh hoạt: từ đồng nghĩa; chú ý **KHÔNG / NGOẠI TRỪ**); (3) *Micro-Scanning* ziczac vào đúng đoạn, tự dự đoán đáp án trước khi nhìn A/B/C/D."
     ],
     "miniExample": "Dựa vào Đoạn 2 bài AI & Năng lượng, câu hỏi chi tiết mức tiêu thụ điện truy vấn AI (2,9 Wh so với 0,3 Wh) giải trong chưa đầy 20 giây."
   },
@@ -28,7 +34,11 @@
     "focus": "Trọng tâm TSA (2 bài × 10 câu): Chia đôi màn hình trái/phải với 5 dạng câu hỏi và chấm điểm IRT 2 tham số theo luật All-or-Nothing.",
     "tips": [
       "Với câu **Điền từ giới hạn số tiếng**, trích nguyên văn 100% từ trong bài đọc, không tự biến đổi từ loại và đếm kỹ số tiếng.",
-      "Sử dụng **Trạm Đọc Hiểu & Bóc Tách Văn Bản** bên trên để luyện tô màu từ khóa tuyệt đối hóa bẫy Đúng/Sai."
+      "Sử dụng **Trạm Đọc Hiểu & Bóc Tách Văn Bản** bên trên để luyện tô màu từ khóa tuyệt đối hóa bẫy Đúng/Sai.",
+      "**Ma trận TSA Phần 2:** 30 phút / 20 câu (2 bài dài 800–1.000 từ × 10 câu), chấm **All-or-Nothing** cho Đúng/Sai, Kéo-Thả & IRT theo độ khó.",
+      "**Quy trình đọc tốc độ 3 giai đoạn:** (1) *Macro-Skimming* 60–90s (tiêu đề, sapo, câu đầu/cuối từng đoạn); (2) Đọc câu hỏi tách *từ khóa cố định* (tên riêng, số liệu) & *từ khóa linh hoạt*; (3) *Micro-Scanning* ziczac đối chiếu nguyên văn, tự dự đoán trước khi nhìn phương án.",
+      "**Phá 3 bẫy All-or-Nothing Đúng/Sai:** (1) *Từ tuyệt đối* (*hoàn toàn, luôn luôn, duy nhất, tất cả*) thường **Sai**; (2) *Tráo nhân–quả / Râu ông nọ cắm cằm bà kia*: tách Chủ thể + Hành động đối chiếu câu gốc; (3) *Out-of-Scope*: đúng ngoài đời nhưng văn bản không nêu $\\to$ **Sai**.",
+      "**Mẹo Kéo-Thả & Điền từ giới hạn số tiếng:** Kéo-Thả soi từ loại và từ nối (*tuy nhiên, do đó, mặt khác*), điền ô chắc chắn trước. Điền từ giới hạn tiếng (*không quá 2–3 tiếng*) phải **trích nguyên văn** từ bài đọc, không đổi từ loại, không dư dấu câu/khoảng trắng."
     ],
     "miniExample": "Mệnh đề *\"Tất cả các trung tâm dữ liệu AI đều có thể vận hành 24/7 chỉ bằng năng lượng mặt trời\"* mắc bẫy từ tuyệt đối hóa (*\"Tất cả\", \"chỉ bằng\"*) $\\Rightarrow$ **Sai**."
   },
@@ -36,7 +46,12 @@
     {
       "id": "van-c5-q1",
       "question": "[M1 – Điền từ TSA] Đoạn 4 bài AI & Năng lượng viết: *\"Các nguồn năng lượng tái tạo như năng lượng mặt trời và năng lượng gió lại mang tính chập chờn, phụ thuộc hoàn toàn vào điều kiện thời tiết.\"* Từ **không quá HAI tiếng** trích nguyên văn điền vào chỗ trống *\"Điểm yếu cố hữu của năng lượng tái tạo là mang tính _______\"* là:",
-      "options": ["chập chờn", "ổn định", "phụ thuộc hoàn toàn", "thiếu hụt đắt đỏ"],
+      "options": [
+        "chập chờn",
+        "ổn định",
+        "phụ thuộc hoàn toàn",
+        "thiếu hụt đắt đỏ"
+      ],
       "correctIndex": 0,
       "explanation": "Đáp án A (\"chập chờn\"): Gồm đúng 2 tiếng, trích nguyên văn từ Đoạn 4 và khớp ngữ pháp sau \"mang tính...\"."
     },
@@ -67,7 +82,12 @@
     {
       "id": "van-c5-q4",
       "question": "[M2 – Kéo thả TSA] Ghép đúng 3 cụm từ vào sơ đồ giải pháp hạ tầng AI: (1) Giải pháp Phần cứng | (2) Giải pháp Phần mềm | (3) Giải pháp Nguồn cấp điện — với (a) *Tối ưu hóa kiến trúc vi chip GPU*, (b) *Lò phản ứng hạt nhân mô-đun nhỏ (SMRs)*, (c) *Thuật toán Pruning và Quantization*.",
-      "options": ["1-(a), 2-(c), 3-(b)", "1-(c), 2-(a), 3-(b)", "1-(b), 2-(c), 3-(a)", "1-(a), 2-(b), 3-(c)"],
+      "options": [
+        "1-(a), 2-(c), 3-(b)",
+        "1-(c), 2-(a), 3-(b)",
+        "1-(b), 2-(c), 3-(a)",
+        "1-(a), 2-(b), 3-(c)"
+      ],
       "correctIndex": 0,
       "explanation": "Đáp án A: Vi chip GPU thuộc Phần cứng (a); thuật toán Pruning/Quantization thuộc Phần mềm (c); lò SMRs thuộc Nguồn cấp điện (b)."
     },

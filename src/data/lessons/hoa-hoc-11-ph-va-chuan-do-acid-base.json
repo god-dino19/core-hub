@@ -38,7 +38,10 @@
     "focus": "Trọng tâm HSA Q02: Tính pH sau khi pha loãng hoặc trộn dung dịch acid mạnh với base mạnh.",
     "tips": [
       "Tính số mol $\\text{H}^+$ và $\\text{OH}^-$, lấy lượng lớn trừ lượng nhỏ để tìm ion dư.",
-      "Chia số mol ion dư cho TỔNG thể tích sau trộn ($V_{\\text{sau}} = V_1 + V_2$) rồi mới bấm $-\\lg$."
+      "Chia số mol ion dư cho TỔNG thể tích sau trộn ($V_{\\text{sau}} = V_1 + V_2$) rồi mới bấm $-\\lg$.",
+      "**Nhận diện 5 giây:** Dự đoán chuyển dịch cân bằng Le Chatelier (tổng hợp $\\text{NH}_3$), tính $\\text{pH}$ hoặc đọc đồ thị **bước nhảy chuẩn độ**.",
+      "**Bản chất & Mẹo:** Tăng $T \\to$ chiều thu nhiệt ($\\Delta H > 0$); tăng $p \\to$ chiều giảm mol khí. Chất xúc tác **không làm chuyển dịch cân bằng**. Chọn chỉ thị chuẩn độ: khoảng đổi màu nằm gọn trong bước nhảy $\\text{pH}$ (chuẩn độ $\\text{HCl}$ bằng $\\text{NaOH}$ bước nhảy $\\text{pH} \\approx 4-10$ nên dùng phenolphthalein hay methyl da cam đều được).",
+      "**Bẫy chết người:** Thay đổi áp suất lên hệ không có khí hoặc có $\\Delta n_{\\text{khí}} = 0$ sẽ **không làm chuyển dịch cân bằng**."
     ],
     "miniExample": "Dung dịch $\\text{NaOH}$ 0,01 M là chất điện li mạnh $\\Rightarrow [\\text{OH}^-] = 10^{-2}\\text{ M} \\Rightarrow \\text{pOH} = 2 \\Rightarrow \\text{pH} = 14 - 2 = 12$."
   },
@@ -46,7 +49,9 @@
     "focus": "Trọng tâm TSA: Phân tích sai số thao tác dụng cụ chuẩn độ (burette, pipette, bình tam giác) và chọn chất chỉ thị.",
     "tips": [
       "Chỉ tráng pipette và burette bằng chính dung dịch sẽ lấy; bình tam giác chỉ tráng bằng nước cất.",
-      "Nếu quên đuổi bọt khí ở đuôi burette (rồi bọt khí trôi mất lúc chuẩn độ) hoặc nhỏ quá tay sang màu hồng đậm, thể tích đọc trên burette sẽ lớn hơn thực tế $\\Rightarrow C_{\\text{NaOH}}$ tính được thấp hơn thực tế."
+      "Nếu quên đuổi bọt khí ở đuôi burette (rồi bọt khí trôi mất lúc chuẩn độ) hoặc nhỏ quá tay sang màu hồng đậm, thể tích đọc trên burette sẽ lớn hơn thực tế $\\Rightarrow C_{\\text{NaOH}}$ tính được thấp hơn thực tế.",
+      "**Đọc đồ thị chuẩn độ & Le Chatelier:** Điểm tương đương ($n_{\\text{H}^+} = n_{\\text{OH}^-}$) nằm giữa bước nhảy $\\text{pH}$ thẳng đứng; xúc tác chỉ giúp nhanh đạt cân bằng.",
+      "**Bẫy All-or-Nothing:** Thay đổi áp suất khi $\\Delta n_{\\text{khí}} = 0$ không làm dịch chuyển cân bằng."
     ],
     "miniExample": "Tráng bình tam giác bằng $\\text{HCl}$ sẽ gây dư $\\text{HCl}$, làm tốn thêm $\\text{NaOH}$ từ burette."
   },

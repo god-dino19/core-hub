@@ -57,7 +57,10 @@
     "focus": "Trọng tâm HSA: Giải nhanh bài toán điện phân 3 bước bằng bảo toàn electron và câu hỏi chùm thực tế về sản xuất nhôm (quặng bauxite, anode than chì bị mòn dần do khí $\\text{O}_2$ đốt cháy tạo $\\text{CO}_2, \\text{CO}$) hoặc tinh luyện đồng/mạ điện.",
     "tips": [
       "Bước 1: Tính $n_e = \\frac{I \\cdot t}{96\\,500}$. Bước 2: Xác định thứ tự phản ứng tại cathode và anode. Bước 3: Bảo toàn mol electron suy ra khối lượng kim loại bám hoặc thể tích khí.",
-      "Trong tinh luyện đồng và mạ điện (anode tan): vật cần mạ nối vào cathode ($-$), kim loại dùng để mạ (hoặc đồng thô) nối vào anode ($+$)."
+      "Trong tinh luyện đồng và mạ điện (anode tan): vật cần mạ nối vào cathode ($-$), kim loại dùng để mạ (hoặc đồng thô) nối vào anode ($+$).",
+      "**Nhận diện 5 giây:** Tính $E^\\circ_{\\text{pin}}$, điện phân Faraday, mạ điện, nước cứng, ăn mòn điện hóa và phức chất.",
+      "**Bản chất & Mẹo:** Pin Galvani: Anode ($-$) oxi hóa, Cathode ($+$) khử, $E^\\circ_{\\text{pin}} = E^\\circ_{\\text{cathode}} - E^\\circ_{\\text{anode}}$. Điện phân: $m = \\frac{A\\cdot I\\cdot t}{n\\cdot F}$ ($F = 96500$, $t$ giây). Mạ điện 4 bước: đổi $S(\\text{cm}^2), d(\\text{cm}) \\to V = S\\cdot d \\to m = V\\cdot D \\to t = \\frac{mnF}{AI}$. Nước cứng tạm thời ($\\text{HCO}_3^-$) mềm hóa bằng đun sôi hoặc $\\text{Ca(OH)}_2$ vừa đủ; vĩnh cửu ($\\text{Cl}^-, \\text{SO}_4^{2-}$) dùng $\\text{Na}_2\\text{CO}_3 / \\text{Na}_3\\text{PO}_4$.",
+      "**Bẫy chết người:** Đảo ngược cực Pin điện và Bình điện phân: Pin Galvani Anode là cực âm, Bình điện phân Anode nối cực dương nguồn — nhưng **bản chất không đổi**: Anode luôn là oxi hóa, Cathode luôn là khử!"
     ],
     "miniExample": "Sản xuất $5,4\\text{ tấn}$ $\\text{Al}$ ($n_{\\text{Al}} = 0,2\\text{ Mmol}$) cần $n_{\\text{Al}_2\\text{O}_3\\text{ lý thuyết}} = 0,1\\text{ Mmol}$. Nếu quặng bauxite chứa $60\\%$ $\\text{Al}_2\\text{O}_3$ và hiệu suất $85\\%$, khối lượng quặng cần dùng là $m_{\\text{quặng}} = \\frac{0,1 \\times 102}{0,6 \\times 0,85} = 20,0\\text{ tấn}$."
   },
@@ -65,7 +68,9 @@
     "focus": "Trọng tâm TSA: Thao tác thí nghiệm điện phân dung dịch $\\text{NaCl}$ tự điều chế nước Javel, điện phân $\\text{CuSO}_4$ và quy chuẩn an toàn điện – khí độc $\\text{Cl}_2$.",
     "tips": [
       "Dùng nguồn điện một chiều điện áp thấp ($6-12\\text{ V}$), cố định kẹp cá sấu chắc chắn vào hai điện cực graphite và luôn ngắt nguồn điện trước khi lắp/tháo điện cực, không chạm tay vào dung dịch đang điện phân.",
-      "Khi điện phân dung dịch $\\text{NaCl}$, khí $\\text{Cl}_2$ thoát ra ở anode có mùi xốc và độc, nên chỉ tiến hành quy mô nhỏ trong tủ hút hoặc nơi thông thoáng; thử tính tẩy màu của nước Javel bằng mẫu giấy màu hoặc cánh hoa."
+      "Khi điện phân dung dịch $\\text{NaCl}$, khí $\\text{Cl}_2$ thoát ra ở anode có mùi xốc và độc, nên chỉ tiến hành quy mô nhỏ trong tủ hút hoặc nơi thông thoáng; thử tính tẩy màu của nước Javel bằng mẫu giấy màu hoặc cánh hoa.",
+      "**Mạ điện 4 bước & Faraday:** $V = S\\cdot d \\to m = V\\cdot D \\to t = \\frac{m\\cdot n\\cdot 96500}{A\\cdot I}$ (nhớ đổi $d$ từ mm sang cm và $t$ sang giây).",
+      "**Bẫy điện cực:** Pin Galvani (Anode âm, Cathode dương) vs Bình điện phân (Anode dương, Cathode âm), nhưng Anode luôn oxi hóa và Cathode luôn khử."
     ],
     "miniExample": "Khi tiến hành điện phân dung dịch $\\text{NaCl}$ không màng ngăn trong phòng thí nghiệm, để kiểm chứng sự tạo thành nước Javel ($\\text{NaClO}$), học sinh nhỏ dung dịch sau điện phân lên cánh hoa màu hoặc giấy quỳ tím thấy mất màu nhanh."
   },

@@ -42,7 +42,11 @@
     "focus": "Tính góc giữa đường thẳng và mặt phẳng, xác định số đo góc nhị diện trong hình chóp có cạnh bên vuông góc với đáy.",
     "tips": [
       "Khi đã thành thạo Hình học tọa độ lớp 12 ($Oxyz$), mọi khối chóp có $SA \\perp$ đáy vuông, chữ nhật, tam giác vuông đều có thể gắn hệ trục $Oxyz$ để kiểm chứng góc nhanh chóng.",
-      "Luôn kiểm tra kỹ ký hiệu góc nhị diện $[M, d, N]$ xem hai nửa mặt phẳng mở về phía nào để biết góc nhọn hay góc tù."
+      "Luôn kiểm tra kỹ ký hiệu góc nhị diện $[M, d, N]$ xem hai nửa mặt phẳng mở về phía nào để biết góc nhọn hay góc tù.",
+      "**Nhận diện 5 giây:** Tính góc giữa 2 đường thẳng/mặt phẳng, khoảng cách từ điểm đến mặt phẳng, khoảng cách 2 đường chéo nhau, hoặc phương trình mặt cầu $Oxyz$.",
+      "**Bản chất dễ hiểu:** Mọi đại lượng không gian quy về 3 phép toán vectơ: tích vô hướng $\\vec{u}\\cdot\\vec{v}$ (vuông góc, góc), tích có hướng $[\\vec{u}, \\vec{v}]$ (pháp tuyến, diện tích, thể tích), và công thức hình chiếu.",
+      "**Mẹo tọa độ hóa & Casio Vector:** Nếu hình chóp/lăng trụ có góc vuông ở đáy và cạnh bên vuông góc đáy (như $SA \\perp (ABCD)$), đặt gốc $O$ tại chân đường vuông góc để chuyển về $Oxyz$. Trên `fx-580VN X`: `MENU -> 5` (Vector) nhập `VctA, VctB, VctC`, bấm `OPTN` gọi tích có hướng/vô hướng. Trên `fx-880BTG`: `HOME -> Vector`, dùng `TOOLS / CATALOG` lấy `Dot Product` và `Abs`.",
+      "**Bẫy chết người:** (1) Nhầm $\\cos$ và $\\sin$: góc giữa 2 đường thẳng hoặc 2 mặt phẳng dùng $\\cos\\varphi = \\frac{|\\vec{n}_1 \\cdot \\vec{n}_2|}{|\\vec{n}_1||\\vec{n}_2|}$, nhưng góc giữa **đường thẳng và mặt phẳng** phải dùng $\\sin\\varphi = \\frac{|\\vec{u} \\cdot \\vec{n}|}{|\\vec{u}||\\vec{n}|}$; (2) Quên trị tuyệt đối ở tử số khiến góc ra tù (góc đường–đường, đường–mặt luôn thuộc $[0^\\circ; 90^\\circ]$)."
     ],
     "miniExample": "Trong hình chóp $S.ABCD$ đáy hình thoi $ABCD$ có $\\widehat{ABC}=60^\\circ, SA \\perp (ABCD)$, góc nhị diện $[B, SA, D]$ chính là $\\widehat{BAD} = 120^\\circ$."
   },
@@ -50,7 +54,10 @@
     "focus": "Câu chọn nhiều đáp án nhận diện các tam giác vuông trong hình chóp và bảng Đúng/Sai kiểm tra chính xác số đo góc nhị diện nhọn hay tù.",
     "tips": [
       "Nếu $SA \\perp (ABCD)$ và $AB \\perp BC$ thì $BC \\perp (SAB) \\Rightarrow BC \\perp SB$, do đó $\\triangle SBC$ vuông tại $B$.",
-      "Hai góc nhị diện $[S, BD, A]$ và $[S, BD, C]$ (với $O = AC \\cap BD$) là hai góc kề bù: $\\widehat{SOA} + \\widehat{SOC} = 180^\\circ$."
+      "Hai góc nhị diện $[S, BD, A]$ và $[S, BD, C]$ (với $O = AC \\cap BD$) là hai góc kề bù: $\\widehat{SOA} + \\widehat{SOC} = 180^\\circ$.",
+      "**Nhận diện & Tọa độ hóa:** Gắn hệ trục $Oxyz$ tại chân đường cao khi đáy có góc vuông để giải nhanh khoảng cách, góc và thể tích bằng Vector.",
+      "**Thao tác Casio 580/880:** Dùng chế độ Vector (`MENU 5` trên 580; `HOME -> Vector` trên 880) để tính nhanh tích có hướng, `Dot Product` và độ dài `Abs`.",
+      "**Bẫy Đúng/Sai kinh điển:** Nhầm $\\sin\\varphi$ thành $\\cos\\varphi$ khi tính góc giữa đường thẳng và mặt phẳng, hoặc quên trị tuyệt đối trên tử số."
     ],
     "miniExample": "Nếu $[S, BD, A] = 45^\\circ$ thì $[S, BD, C] = 180^\\circ - 45^\\circ = 135^\\circ$."
   },

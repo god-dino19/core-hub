@@ -58,7 +58,11 @@
     "focus": "Trọng tâm HSA là bấm máy nhanh GTLN–GTNN trên $[a; b]$ và xác định số đường tiệm cận của hàm phân thức / hàm chứa căn.",
     "tips": [
       "Tìm GTLN–GTNN trên $[a; b]$ bằng Table trên Casio: nhập $f(x)$, `Start = a`, `End = b`, `Step = (b - a)/29` để khoanh vùng nhanh kết quả.",
-      "Kiểm tra tiệm cận bằng CALC: nhập $x = \\pm 10^6$ để đọc TCN (hoặc kiểm tra $f(x) - (ax+b) \\to 0$ cho TCX), và $x = x_0 \\pm 10^{-7}$ để kiểm tra TCĐ."
+      "Kiểm tra tiệm cận bằng CALC: nhập $x = \\pm 10^6$ để đọc TCN (hoặc kiểm tra $f(x) - (ax+b) \\to 0$ cho TCX), và $x = x_0 \\pm 10^{-7}$ để kiểm tra TCĐ.",
+      "**Nhận diện 5 giây:** Gặp hàm phân thức bậc hai trên bậc nhất $y = \\frac{ax^2 + bx + c}{mx + n}$ ($a \\neq 0, m \\neq 0$) hoặc đồ thị có 1 tiệm cận đứng và 1 đường thẳng nghiêng làm tiệm cận xiên, yêu cầu tìm tham số $a, b, c, d$ hoặc tính tổng $a + b + c + d$.",
+      "**Bản chất dễ hiểu:** Khi $x \\to \\pm\\infty$, phần dư $\\frac{r}{mx + n} \\to 0$ nên đồ thị bám sát tiệm cận xiên $y = Ax + B$, với $A = \\lim_{x \\to \\pm\\infty} \\frac{f(x)}{x}$ và $B = \\lim_{x \\to \\pm\\infty} (f(x) - Ax)$.",
+      "**Mẹo giải nhanh & Casio (fx-580VN X / fx-880BTG):** Chia đa thức đưa về $y = Ax + B + \\frac{R}{mx + n}$ để đọc ngay TCX $y = Ax + B$ và TCĐ $x = -\\frac{n}{m}$. Trên Casio: nhập $\\frac{f(x)}{x}$ bấm `CALC` tại $x = 10^6$ để ra $A$, rồi tính $f(x) - A\\cdot x$ tại $x = 10^6$ để ra $B$ (kiểm tra thêm $x = -10^6$ nếu có căn $\\sqrt{x^2 + px + q}$).",
+      "**Bẫy Đúng/Sai & Cú pháp HSA:** (1) Hàm chứa căn đưa $x$ ra ngoài khi $x \\to -\\infty$ phải nhớ $\\sqrt{x^2} = |x| = -x$, quên dấu trừ sẽ mất 1 tiệm cận xiên; (2) TCĐ $x = x_0$ bị mất nếu $x_0$ đồng thời là nghiệm của tử thức triệt tiêu hết mẫu thức; (3) Điền số HSA viết số âm liền dấu `-1` (không viết `- 1`), phân số tối giản `-3/4`, không ghi đơn vị."
     ],
     "miniExample": "Tìm GTLN của $y = x^3 - 3x + 2$ trên $[0; 3]$: giải $y' = 3x^2 - 3 = 0 \\Rightarrow x = 1 \\in (0;3)$ (loại $x = -1$). So sánh $y(0)=2, y(1)=0, y(3)=20 \\Rightarrow M = 20$."
   },
@@ -66,7 +70,10 @@
     "focus": "TSA cực kỳ ưa chuộng bài toán tối ưu hóa thực tế gắn với chi phí kéo cáp qua sông, thiết kế hộp tiết kiệm nguyên liệu, hoặc tối ưu thuế và lợi nhuận.",
     "tips": [
       "Vẽ hình phác thảo, đặt ẩn $x$ là độ dài đoạn biến thiên và xác định chặt chẽ điều kiện $x \\in [a; b]$.",
-      "Luôn kiểm tra lại câu hỏi cuối cùng của đề xem hỏi $x$ hay hỏi $Q(x)$ để tránh mất điểm oan."
+      "Luôn kiểm tra lại câu hỏi cuối cùng của đề xem hỏi $x$ hay hỏi $Q(x)$ để tránh mất điểm oan.",
+      "**Nhận diện 5 giây & Bản chất:** Phân thức $2/1$ $y = \\frac{ax^2 + bx + c}{mx + n}$ có TCX $y = Ax + B$ khi $x \\to \\pm\\infty$; đọc ngược đồ thị từ TCĐ $x = -1$ và TCX $y = x + 1$ suy ngay $d = 1$ và $y = x + 1 + \\frac{R}{x + 1}$, dùng 1 điểm thuộc đồ thị chốt $R$.",
+      "**Thao tác Casio 580/880:** Tính $\\frac{f(x)}{x}$ tại $x = \\pm 10^6$ để tìm $A$, sau đó tính $f(x) - Ax$ tại $x = \\pm 10^6$ để tìm $B$.",
+      "**Bẫy All-or-Nothing TSA:** Đề Đúng/Sai thường bẫy ở hai nhánh $\\pm\\infty$ của hàm chứa $\\sqrt{x^2 + px + q}$ (cho hai tiệm cận xiên đối xứng nhau) và nghiệm trùng tử-mẫu làm triệt tiêu tiệm cận đứng."
     ],
     "miniExample": "Kéo cáp dưới nước chi phí $5$ tỉ/km và trên cạn $3$ tỉ/km: lập hàm $C(x) = 5\\sqrt{16 + x^2} + 3(8 - x)$ trên $[0; 8]$, giải $C'(x) = 0 \\Rightarrow x = 3 \\Rightarrow C_{\\min} = 40$ tỉ."
   },

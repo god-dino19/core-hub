@@ -7,7 +7,12 @@
   "examScope": "BOTH",
   "visualModelId": "phys-wave-lab",
   "estimatedMinutes": 15,
-  "tags": ["Vật lí 11", "Giao thoa Young", "Sóng điện từ", "Thang sóng"],
+  "tags": [
+    "Vật lí 11",
+    "Giao thoa Young",
+    "Sóng điện từ",
+    "Thang sóng"
+  ],
   "essence3Min": "Khác với sóng cơ cần môi trường vật chất (dây đàn, mặt nước, không khí), **sóng điện từ** là điện từ trường lan truyền được cả trong chân không với tốc độ ánh sáng $c = 3\\cdot 10^8\\text{ m/s}$.\n\nTrong đời sống, ta gặp dải sóng điện từ ở khắp nơi: **sóng vô tuyến** mang tín hiệu Wi-Fi/5G, **vi ba** làm nóng thức ăn trong **lò vi sóng**, **tia hồng ngoại** từ điều khiển TV, **ánh sáng nhìn thấy** giúp ta quan sát, **tia tử ngoại** khử trùng, **tia X** chụp X-quang y tế và **tia gamma** phát ra từ hạt nhân. Khi chiếu ánh sáng qua hai khe hẹp Young, các vạch sáng tối xen kẽ đều đặn trên màn chứng minh ánh sáng mang bản chất sóng.",
   "coreFormulas": [
     {
@@ -25,7 +30,10 @@
     "focus": "Trọng tâm HSA Q02: Tính khoảng vân Young $i = \\frac{\\lambda D}{a}$, tìm vị trí vân sáng/tối và nhận biết nguồn phát – ứng dụng thang sóng điện từ.",
     "tips": [
       "Mọi vật có nhiệt độ lớn hơn môi trường ($> 0\\text{ K}$) đều phát tia hồng ngoại; vật nung nóng trên $2000^\\circ\\text{C}$ mới phát mạnh tia tử ngoại.",
-      "Dùng bộ đơn vị $\\lambda(\\mu\\text{m}), D(\\text{m}), a(\\text{mm})$ cho ngay $i(\\text{mm})$ không cần đổi ra mét."
+      "Dùng bộ đơn vị $\\lambda(\\mu\\text{m}), D(\\text{m}), a(\\text{mm})$ cho ngay $i(\\text{mm})$ không cần đổi ra mét.",
+      "**Nhận diện 5 giây:** Phương trình $x = A\\cos(\\omega t + \\varphi)$, giao thoa/sóng dừng, thang sóng điện từ ($\\gamma$, X, tử ngoại, nhìn thấy, hồng ngoại, vi sóng, vô tuyến), lưỡng cực điện trong $\\vec{E}$.",
+      "**Bản chất & Mẹo:** Vuông pha $(\\frac{x}{A})^2 + (\\frac{v}{\\omega A})^2 = 1$; $v_{\\max} = \\omega A,\\; a_{\\max} = \\omega^2 A$. Sóng dừng: 2 nút liên tiếp cách $\\frac{\\lambda}{2}$, bụng–nút liên tiếp cách $\\frac{\\lambda}{4}$. Mức cường độ âm: $L(\\text{dB}) = 10\\log\\frac{I}{10^{-12}}$ ($L \\le 60\\text{ dB} \\Rightarrow I \\le 10^{-6}\\text{ W/m}^2$).",
+      "**Bẫy chết người:** Nhầm $\\omega$ ($\\text{rad/s}$) với $f$ ($\\text{Hz}$); nhầm $\\lambda$ với $\\frac{\\lambda}{2}$ ở khoảng cách hai cực đại giao thoa liên tiếp trên đoạn nối hai nguồn; nhầm giá trị cực đại $I_0, U_0$ với giá trị hiệu dụng $I, U$ trên ampe kế/vôn kế."
     ],
     "miniExample": "Thí nghiệm Young có $\\lambda = 0{,}6\\ \\mu\\text{m}$, $a = 1\\text{ mm}$, $D = 2\\text{ m}$ cho khoảng vân $i = \\frac{0{,}6\\cdot 2}{1} = 1{,}2\\text{ mm}$."
   },
@@ -33,7 +41,10 @@
     "focus": "Trọng tâm TSA: Phân biệt sóng vô tuyến truyền thẳng xuyên tầng điện li (VHF, UHF, vi ba cho vệ tinh/di động) với sóng bị phản xạ bởi tầng điện li, và thiết bị công nghệ.",
     "tips": [
       "Sóng cực ngắn (VHF/UHF) và vi ba đi xuyên qua tầng điện li nên dùng liên lạc vệ tinh, GPS, điện thoại di động.",
-      "Tia X và tia gamma có bước sóng cực ngắn nên đâm xuyên mạnh, ứng dụng chụp X-quang và xạ trị."
+      "Tia X và tia gamma có bước sóng cực ngắn nên đâm xuyên mạnh, ứng dụng chụp X-quang và xạ trị.",
+      "**Cơ chế thực nghiệm:** Lò vi sóng dùng điện trường cao tần cỡ $\\text{GHz}$ đảo chiều liên tục làm quay lưỡng cực điện phân tử nước $\\vec{p} = q\\vec{d}$.",
+      "**Mẹo nhớ nhanh:** $L(\\text{dB}) = 10\\log(I/I_0)$, sóng dừng nút–nút $= \\lambda/2$, nút–bụng $= \\lambda/4$.",
+      "**Bẫy Đúng/Sai:** Nhầm $\\omega$ với $f$, nhầm $\\lambda$ với $\\lambda/2$, hoặc nhầm $I_0, U_0$ với giá trị hiệu dụng."
     ],
     "miniExample": "Sóng Wi-Fi $2{,}4\\text{ GHz}$ có bước sóng trong chân không $\\lambda = \\frac{3\\cdot 10^8}{2{,}4\\cdot 10^9} = 0{,}125\\text{ m} = 12{,}5\\text{ cm}$."
   },
@@ -41,7 +52,12 @@
     {
       "id": "vl11-c9b-q1",
       "question": "[M1] Trong thí nghiệm Young với $\\lambda = 0{,}6\\ \\mu\\text{m}$, $a = 1\\text{ mm}$, $D = 2\\text{ m}$. Khoảng vân giao thoa $i$ bằng:",
-      "options": ["$0{,}6\\text{ mm}$", "$1{,}2\\text{ mm}$", "$1{,}8\\text{ mm}$", "$2{,}4\\text{ mm}$"],
+      "options": [
+        "$0{,}6\\text{ mm}$",
+        "$1{,}2\\text{ mm}$",
+        "$1{,}8\\text{ mm}$",
+        "$2{,}4\\text{ mm}$"
+      ],
       "correctIndex": 1,
       "explanation": "$i = \\frac{0{,}6\\cdot 2}{1} = 1{,}2\\text{ mm}$."
     },
@@ -60,14 +76,24 @@
     {
       "id": "vl11-c9b-q3",
       "question": "[M2] Thí nghiệm Young có $i = 1{,}2\\text{ mm}$. Khoảng cách từ vân sáng trung tâm đến vân tối thứ 3 là:",
-      "options": ["$2{,}4\\text{ mm}$", "$3{,}0\\text{ mm}$", "$3{,}6\\text{ mm}$", "$4{,}2\\text{ mm}$"],
+      "options": [
+        "$2{,}4\\text{ mm}$",
+        "$3{,}0\\text{ mm}$",
+        "$3{,}6\\text{ mm}$",
+        "$4{,}2\\text{ mm}$"
+      ],
       "correctIndex": 1,
       "explanation": "Vân tối thứ 3 ứng với $k = 2$: $x_{t3} = 2{,}5 i = 2{,}5\\cdot 1{,}2 = 3{,}0\\text{ mm}$."
     },
     {
       "id": "vl11-c9b-q4",
       "question": "[M2] Một đài phát thanh phát sóng điện từ có tần số $100\\text{ MHz}$ trong chân không ($c = 3\\cdot 10^8\\text{ m/s}$). Bước sóng của sóng này là:",
-      "options": ["$0{,}3\\text{ m}$", "$3\\text{ m}$", "$30\\text{ m}$", "$300\\text{ m}$"],
+      "options": [
+        "$0{,}3\\text{ m}$",
+        "$3\\text{ m}$",
+        "$30\\text{ m}$",
+        "$300\\text{ m}$"
+      ],
       "correctIndex": 1,
       "explanation": "$\\lambda = \\frac{3\\cdot 10^8}{100\\cdot 10^6} = 3\\text{ m}$."
     },

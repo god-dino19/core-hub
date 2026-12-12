@@ -39,7 +39,10 @@
     "focus": "Trọng tâm HSA Q02: Tính khối lượng TNT điều chế từ toluene (kèm hiệu suất) và nhận biết Benzene – Toluene – Styrene – Phenylacetylene.",
     "tips": [
       "Thuốc thử duy nhất phân biệt Benzene – Toluene – Styrene là dung dịch $\\text{KMnO}_4$.",
-      "Phân biệt Styrene và Phenylacetylene ($\\text{C}_6\\text{H}_5\\text{C}\\equiv\\text{CH}$) dùng $\\text{AgNO}_3/\\text{NH}_3$ (phenylacetylene tạo kết tủa vàng nhạt)."
+      "Phân biệt Styrene và Phenylacetylene ($\\text{C}_6\\text{H}_5\\text{C}\\equiv\\text{CH}$) dùng $\\text{AgNO}_3/\\text{NH}_3$ (phenylacetylene tạo kết tủa vàng nhạt).",
+      "**Nhận diện 5 giây:** Cộng $\\text{Br}_2/\\text{H}_2$, thế Markovnikov, hoặc đếm số nhóm $-\\text{OH}$ alcohol, $-\\text{OH}$ phenol, $-\\text{COOH}$ qua tỉ lệ phản ứng với $\\text{Na}$ và $\\text{NaOH}$ (như Salbutamol, EGCG).",
+      "**Bản chất & Mẹo:** $\\text{Na}$ tác dụng mọi nhóm có H linh động ($-\\text{OH}$ alcohol, $-\\text{OH}$ phenol, $-\\text{COOH}$). $\\text{NaOH}$ chỉ tác dụng $-\\text{OH}$ phenol, $-\\text{COOH}$, và ester $-\\text{COO}-$ (**không** tác dụng $-\\text{OH}$ alcohol). Phenol sản xuất công nghiệp từ cumene và tạo tủa trắng $2,4,6$-tribromophenol với nước $\\text{Br}_2$.",
+      "**Bẫy chết người:** Nhầm alcohol có $-\\text{OH}$ gắn carbon no với phenol gắn trực tiếp vòng benzene; phenol **không** làm đổi màu quỳ tím dù có tính acid yếu."
     ],
     "miniExample": "Từ $460\\text{ kg}$ toluene ($5\\text{ kmol}$), hiệu suất 80% thu $4\\text{ kmol}$ TNT $\\Rightarrow m_{\\text{TNT}} = 4 \\times 227 = 908\\text{ kg}$."
   },
@@ -47,7 +50,9 @@
     "focus": "Trọng tâm TSA: Phân tích quy luật định hướng thế trên vòng thơm và điều kiện phản ứng thế vòng/thế nhánh.",
     "tips": [
       "Kiểm tra kỹ điều kiện mũi tên: có $\\text{FeBr}_3$ hay $as$ để không chọn nhầm sản phẩm thế vòng và thế nhánh.",
-      "Toluene tác dụng $\\text{KMnO}_4$ đun nóng tạo muối $\\text{C}_6\\text{H}_5\\text{COOK}$ (không phải acid tự do vì môi trường có $\\text{KOH}$ sinh ra)."
+      "Toluene tác dụng $\\text{KMnO}_4$ đun nóng tạo muối $\\text{C}_6\\text{H}_5\\text{COOK}$ (không phải acid tự do vì môi trường có $\\text{KOH}$ sinh ra).",
+      "**Đếm nhóm chức đa chức (như EGCG):** $1\\text{ mol EGCG}$ (8 nhóm $-\\text{OH}$ phenol + 1 ester của carboxylic acid với alcohol) phản ứng tối đa $8 + 1 = 9\\text{ mol NaOH}$.",
+      "**Bẫy Đúng/Sai:** Phenol không làm đổi màu quỳ tím; $\\text{NaOH}$ không phản ứng với $-\\text{OH}$ alcohol."
     ],
     "miniExample": "Monobromine hóa propane ($127\\ ^\\circ\\text{C}, as$) thu 96% 2-bromopropane chứng tỏ H ở C bậc II dễ thế hơn C bậc I."
   },

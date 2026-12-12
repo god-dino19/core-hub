@@ -52,7 +52,11 @@
     "focus": "Tính nhanh tích phân số bằng phím tích phân trên Casio và kiểm tra ngược câu trắc nghiệm tìm nguyên hàm.",
     "tips": [
       "Trên Casio fx-580VN X và fx-880BTG (`CATALOG -> Func Analysis -> Integration`), bấm trực tiếp $\\int_a^b f(x)\\,dx$ cho kết quả ngay.",
-      "Với câu tìm nguyên hàm $F(x)$ của $f(x)$, kiểm tra ngược nhanh bằng đạo hàm: bấm $\\left.\\frac{d}{dx}F(x)\\right|_{x=1{,}5} - f(1{,}5) \\approx 0$ (chú ý bật chế độ Radian nếu có hàm lượng giác)."
+      "Với câu tìm nguyên hàm $F(x)$ của $f(x)$, kiểm tra ngược nhanh bằng đạo hàm: bấm $\\left.\\frac{d}{dx}F(x)\\right|_{x=1{,}5} - f(1{,}5) \\approx 0$ (chú ý bật chế độ Radian nếu có hàm lượng giác).",
+      "**Nhận diện 5 giây:** Tìm nguyên hàm $F(x)$ của $f(x)$, hoặc câu điền số cho $\\int_a^b f(x)\\,dx = A\\ln 2 + B\\ln 3 + C$ ($A, B, C \\in \\mathbb{Z}$ hoặc $\\mathbb{Q}$) hỏi $S = mA + nB + pC$.",
+      "**Bản chất dễ hiểu:** $F(x)$ là nguyên hàm của $f(x)$ khi $F'(x) = f(x)$ trên khoảng xác định. Tích phân khuyết tham số $I = A\\ln 2 + B\\ln 3 + C$ là biểu diễn số thực $I$ thành tổ hợp tuyến tính của các hằng số vô tỉ độc lập.",
+      "**Mẹo Casio (fx-580VN X & fx-880BTG):** (1) Thử nguyên hàm: bấm `SHIFT` + $\\int_\\square^\\square$ gọi $\\frac{d}{dx}$ (trên 880 vào `CATALOG -> Calculus -> Derivative`), nhập $F(X) - f(x_0)$ tại $x_0$ thuộc TXĐ (tránh $0, 1, \\pi/2$), đáp án đúng cho kết quả $\\approx 0$ ($10^{-9}$ đến $10^{-12}$). (2) Quét `TABLE` giải tích phân khuyết tham số: lưu $\\int_a^b f(x)\\,dx$ vào biến `M` (`STO -> M`), rút $B = M - X\\ln 2$ hoặc $g(X) = \\frac{e^M}{2^X}$ chạy `TABLE` với $X \\in [-10; 10]$, `Step = 1` tìm cặp $(A, B)$ đẹp.",
+      "**Bẫy chết người:** (1) Hàm trị tuyệt đối $\\int_a^b |g(x)|\\,dx$ bị đổi dấu khi qua nghiệm của $g(x)$ trong $(a; b)$; (2) Câu nguyên hàm thỏa mãn $F(x_0) = y_0$: phải kiểm tra CẢ đạo hàm $F'(x) = f(x)$ lẫn giá trị $F(x_0) = y_0$ vì phương án nhiễu thường cùng đạo hàm nhưng sai hằng số $C$."
     ],
     "miniExample": "Kiểm tra nguyên hàm $F(x) = \\ln x + \\frac{1}{2}e^{2x} + \\cos x$ của $f(x) = \\frac{1}{x} + e^{2x} - \\sin x$ bằng cách tính $\\frac{d}{dx}F(x) - f(x)$ tại $x = 1{,}5$ cho ra $0$."
   },
@@ -60,7 +64,10 @@
     "focus": "Thường hạn chế bấm máy trực tiếp bằng cách hỏi tích phân ẩn hàm, tính chất tuyến tính, và câu Đúng/Sai kiểm tra hiểu sâu bản chất định nghĩa.",
     "tips": [
       "Phân biệt rõ: mọi hàm liên tục trên $[a; b]$ đều có nguyên hàm trên $[a; b]$, nhưng KHÔNG nhất thiết có đạo hàm trên $[a; b]$ (ví dụ kinh điển $f(x) = |x|$ liên tục tại $0$ nên có nguyên hàm, nhưng không có đạo hàm tại $0$).",
-      "Tách tích phân tuyến tính cẩn thận từng hệ số và chú ý tích phân hằng số $k(b-a)$."
+      "Tách tích phân tuyến tính cẩn thận từng hệ số và chú ý tích phân hằng số $k(b-a)$.",
+      "**Nhận diện & Bản chất:** Tích phân khuyết tham số $I = A\\ln 2 + B\\ln 3 + C$ quy về tìm cặp $(A, B)$ nguyên/hữu tỉ qua quét `TABLE` hoặc tính $e^M = 2^A \\cdot 3^B \\cdot e^C$.",
+      "**Mẹo Casio TABLE:** Lưu tích phân $I$ vào `M`, quét $B = M - X\\ln 2$ (hoặc $\\frac{e^M}{2^X}$) trên $[-10; 10]$ bước `1` để chốt nghiệm nguyên trong 15 giây.",
+      "**Bẫy All-or-Nothing TSA:** Quên tách cận tại nghiệm của $g(x)$ trong $\\int_a^b |g(x)|\\,dx$ hoặc quên kiểm tra điều kiện đầu $F(x_0) = y_0$."
     ],
     "miniExample": "Biết $\\int_1^3 f(x)dx = 5, \\int_1^3 g(x)dx = -2 \\Rightarrow \\int_1^3 [2f(x)-3g(x)+4]dx = 2(5)-3(-2)+4(3-1) = 24$."
   },

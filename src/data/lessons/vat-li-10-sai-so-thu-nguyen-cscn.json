@@ -35,7 +35,10 @@
     "focus": "Trọng tâm HSA Q02: Bài tính nhanh 2–3 bước ($δv = δs + δt$ hoặc $\\delta g = \\delta s + 2\\delta t$) và câu lý thuyết đếm phân loại phép đo trực tiếp so với gián tiếp.",
     "tips": [
       "Bẫy phổ biến ở câu điền đáp án số HSA là **quên nhân số mũ $2$** trước $\\delta t$ khi tính sai số gia tốc $g = \\frac{2s}{t^2}$.",
-      "Tuyệt đối không gõ thêm ký hiệu $\\%$ hay đơn vị đo vào ô trả lời điền số."
+      "Tuyệt đối không gõ thêm ký hiệu $\\%$ hay đơn vị đo vào ô trả lời điền số.",
+      "**Nhận diện 5 giây:** Xác định đơn vị cơ bản SI của hằng số (như $\\mu_0 = \\frac{1}{c^2\\varepsilon_0}$ hoặc hệ số lực cản $\\eta$ trong $F_c = k r^x \\eta^y v^z$) hoặc tính sai số tuyệt đối/tỉ đối $\\Delta\\rho$ theo đúng CSCN.",
+      "**Mẹo cân bằng thứ nguyên 15 giây:** Đưa về 7 đơn vị cơ bản SI ($\\text{kg, m, s, A, K, mol}$) rồi đồng nhất số mũ hai vế. Với tích/thương $Z = X^a Y^b$, sai số tỉ đối cộng lại: $\\frac{\\Delta Z}{Z} = |a|\\frac{\\Delta X}{X} + |b|\\frac{\\Delta Y}{Y}$.",
+      "**Quy tắc làm tròn & Bẫy CSCN:** $\\Delta X$ lấy 1 hoặc 2 CSCN theo quy ước đề, $\\overline{X}$ làm tròn đến **cùng hàng thập phân** với $\\Delta X$ (ví dụ $(7,86 \\pm 0,22)\\cdot 10^{-3}$). Tránh đếm nhầm các số $0$ đứng đầu (như $0,0022$ chỉ có 2 CSCN)."
     ],
     "miniExample": "Với $s = (1{,}25 \\pm 0{,}01)\\text{ m}$ ($\\delta s = 0{,}8\\%$) và $t = (0{,}50 \\pm 0{,}01)\\text{ s}$ ($\\delta t = 2{,}0\\%$), sai số của $g = \\frac{2s}{t^2}$ là $\\delta g = 0{,}8\\% + 2\\cdot 2{,}0\\% = 4{,}8\\%$."
   },
@@ -43,7 +46,10 @@
     "focus": "Trọng tâm TSA: Xác định thứ nguyên của biểu thức vật lí lạ ngoài SGK và tính toán chuẩn theo chữ số có nghĩa (CSCN).",
     "tips": [
       "Cân bằng số mũ của $M, L, T$ hai vế để suy ra thứ nguyên hoặc đơn vị SI tương đương (ví dụ hệ số độ nhớt $\\eta$).",
-      "Phân biệt rạch ròi: phép **cộng/trừ** giữ theo số *chữ số thập phân ít nhất*; phép **nhân/chia** giữ theo *số CSCN ít nhất*."
+      "Phân biệt rạch ròi: phép **cộng/trừ** giữ theo số *chữ số thập phân ít nhất*; phép **nhân/chia** giữ theo *số CSCN ít nhất*.",
+      "**Nhận diện 5 giây:** Câu hỏi TSA xác định thứ nguyên SI của hằng số vật lí hoặc làm tròn kết quả đo $\\overline{X} \\pm \\Delta X$ đúng CSCN.",
+      "**Bản chất & Mẹo 15 giây:** Quy đổi về $\\text{kg, m, s, A, K, mol}$, đồng nhất số mũ hai vế (ví dụ $F_c = k r^x \\eta^y v^z$ với $\\eta$ đơn vị $\\text{kg}\\cdot\\text{m}^{-1}\\cdot\\text{s}^{-1} \\Rightarrow x=y=z=1$).",
+      "**Bẫy All-or-Nothing:** Viết sai số có 3 chữ số thập phân trong khi giá trị trung bình chỉ có 2 chữ số thập phân, hoặc đếm nhầm số $0$ đứng đầu là CSCN."
     ],
     "miniExample": "Từ công thức Stokes $F = 6\\pi\\eta rv$, cân bằng thứ nguyên cho $[\\eta] = \\frac{MLT^{-2}}{L\\cdot LT^{-1}} = ML^{-1}T^{-1}$."
   },

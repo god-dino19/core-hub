@@ -7,7 +7,12 @@
   "examScope": "HSA_ONLY",
   "visualModelId": "lit-hanviet-arena",
   "estimatedMinutes": 20,
-  "tags": ["Ngữ văn 10-12", "Chỉ HSA", "Hán Việt", "Tìm từ khác loại"],
+  "tags": [
+    "Ngữ văn 10-12",
+    "Chỉ HSA",
+    "Hán Việt",
+    "Tìm từ khác loại"
+  ],
   "essence3Min": "Hơn 70% vốn từ Tiếng Việt học thuật là từ Hán Việt. Người mất gốc hay mất điểm oan vì làm theo cảm giác \"nghe quen tai\", trong khi khẩu ngữ đời thường hay dùng sai (vd: nói *\"yếu điểm\"* để chê khuyết điểm). Bí quyết là **Chiết tự**: bóc từng chữ Hán Việt ra nghĩa gốc (*Yếu* = trọng yếu $\\Rightarrow$ *Yếu điểm* là điểm quan trọng nhất!).\n\nVới dạng bài **Tìm từ KHÔNG cùng nhóm**, áp dụng đúng **Phễu 3 tầng** (tuyệt đối không nhảy cóc):\n- **Tầng 1 (Cấu tạo từ):** Từ đơn, từ ghép đẳng lập, chính phụ hay từ láy (đặc biệt trật tự Chính–Phụ trong Hán Việt).\n- **Tầng 2 (Từ loại ngữ pháp):** Thực từ (Danh, Động, Tính) vs Hư từ (Tình thái từ, Lượng từ, Quan hệ từ).\n- **Tầng 3 (Trường nghĩa & Sắc thái):** Phạm trù nghĩa hoặc sắc thái trang trọng vs khẩu ngữ.\n\n### Bảng 11 từ Hán Việt & Chính tả kinh điển hay thi HSA\n| Từ chuẩn mực | Nghĩa chiết tự chính xác | Lỗi hiểu sai / Viết sai hay gặp | Ví dụ phân biệt nhanh |\n| --- | --- | --- | --- |\n| **Cứu cánh** | *Cứu* (rốt cuộc) + *Cánh* (cuối cùng) = **Mục đích cuối cùng** | Nhầm thành \"phao cứu sinh\", phương tiện | Sai: *\"Tiền là cứu cánh giúp anh vượt khó.\"* (Phải dùng *phương tiện*) |\n| **Bàng quan** | *Bàng* (bên cạnh) + *Quan* (nhìn) = **Đứng ngoài thờ ơ** | Nhầm thành \"bàng hoàng\" hoặc \"ánh mắt bàng quan\" | Đúng: *\"Thái độ bàng quan\"* |\n| **Yếu điểm** | *Yếu* (trọng yếu) + *Điểm* = **Điểm quan trọng nhất** | Nhầm thành \"điểm yếu, nhược điểm\" | Sai: *\"Thiếu kiên trì là yếu điểm của Minh.\"* (Phải dùng *điểm yếu*) |\n| **Xán lạn** | *Xán* (sáng rực) + *Lạn* (rực rỡ) = **Tươi sáng, rực rỡ** | Viết sai thành \"sáng lạng\" hoặc \"xáng lạn\" | Đúng: *\"Tương lai xán lạn\"* |\n| **Vô hình trung** | *Trung* (ở trong) = **Tự nhiên dẫn đến kết quả không cố ý** | Viết sai thành \"vô hình chung\" | Đúng: *\"Vô hình trung đã để lộ thông tin\"* |\n| **Tựu trung** | *Tựu* (gom về) + *Trung* (ở trong) = **Tóm lại cái chính** | Viết sai thành \"tựu chung\" | Đúng: *\"Các ý kiến tựu trung đều nhất trí\"* |\n| **Khuyến mại vs Khuyến mãi** | *Mại* = BÁN (kích thích bán); *Mãi* = MUA (kích thích mua) | Dùng lẫn lộn đại lý bán hàng và người mua | *Khuyến mãi* giảm giá khách mua; *Khuyến mại* thưởng đại lý |\n| **Tham quan** | *Tham* (tham gia) + *Quan* (xem xét) = **Xem xét, học hỏi** | Viết sai thành \"thăm quan\" | Đúng: *\"Học sinh đi tham quan bảo tàng\"* |\n| **Độc giả** | *Độc* (đọc) + *Giả* (người) = **Người đọc sách báo** | Viết sai thành \"đọc giả\" | Đúng: *\"Cuốn sách thu hút nhiều độc giả\"* |\n| **Chín muồi** | Đạt đến độ phát triển hoàn hảo nhất | Viết sai thành \"chín mùi\" | Đúng: *\"Thời cơ đã chín muồi\"* |\n| **Trau dồi** | Rèn luyện, làm cho tốt đẹp hơn | Viết sai thành \"trao dồi\" | Đúng: *\"Trau dồi kiến thức\"* |",
   "coreFormulas": [
     {
@@ -20,34 +25,53 @@
     "focus": "Trọng tâm HSA (8–10 câu ngay đầu Phần 2, Câu 51–60): Tìm từ khác loại và nhận diện từ Hán Việt / chính tả dùng sai.",
     "tips": [
       "Bẫy tinh vi của HSA: cho 4 từ nhìn giống nhau về âm đầu (*Cảm hàn, Cảm mạo, Cảm nghiệm, Cảm nhiễm*) để đánh lừa mắt.",
-      "Nhớ đối chiếu trật tự Chính–Phụ: *Bạch mã* (Phụ trước – Chính sau) khác *Nhập gia* (Chính trước – Phụ sau)."
+      "Nhớ đối chiếu trật tự Chính–Phụ: *Bạch mã* (Phụ trước – Chính sau) khác *Nhập gia* (Chính trước – Phụ sau).",
+      "**Dạng 2 — Chiết tự 11 cặp Hán Việt dễ nhầm:** *Cứu cánh* (mục đích cuối cùng, ≠ phương tiện); *Yếu điểm* (điểm quan trọng nhất, ≠ điểm yếu/nhược điểm); *Bàng quan* (đứng ngoài thờ ơ, ≠ quan sát rộng); *Xán lạn* (≠ sáng lạng); *Vô hình trung* (≠ vô hình chung); *Tựu trung* (≠ tựu chung); *Khuyến mại* (cho đại lý BÁN) vs *Khuyến mãi* (cho khách MUA); *Tham quan* (≠ thăm quan); *Độc giả* (≠ đọc giả); *Chín muồi* (≠ chín mùi); *Trau dồi* (≠ trao dồi).",
+      "**Dạng 3 — Phễu lọc 3 tầng chọn từ khác loại:** Lọc từ trên xuống, dừng ngay ở tầng tách được 1 đáp án: **Tầng 1 (Cấu tạo từ):** Từ đơn / Ghép đẳng lập / Ghép chính phụ / Từ láy (vd: *mênh mông, bát ngát, bao la* là láy ≠ *rộng lớn* là ghép đẳng lập; Hán Việt chính–phụ *Học viện, Bạch mã* ≠ động–tân *Nhập gia*); **Tầng 2 (Từ loại):** Thực từ vs Hư từ (*với, mà, cơ* là tình thái từ ≠ *ra sao* đại từ nghi vấn); **Tầng 3 (Trường nghĩa & sắc thái):** *Cảm hàn, Cảm mạo, Cảm nhiễm* (bệnh lí) ≠ *Cảm nghiệm* (tâm lí); *Khiếm thính* (nhã ngữ Hán Việt) ≠ *lãng tai, điếc* (khẩu ngữ)."
     ],
     "miniExample": "Trong dãy *Lãng tai, Khiếm thính, Điếc, Nghễnh ngãng*, từ khác nhóm là **Khiếm thính** (Hán Việt trang trọng, nhã ngữ; 3 từ kia là thuần Việt khẩu ngữ)."
   },
   "tsaStream": {
     "focus": "Chuyên đề này CHỈ THI Ở HSA (TSA không kiểm tra từ Hán Việt đơn lẻ).",
-    "tips": ["Chuyển sang tab Luồng HSA để luyện Đấu trường Hán Việt."],
+    "tips": [
+      "Chuyển sang tab Luồng HSA để luyện Đấu trường Hán Việt."
+    ],
     "miniExample": ""
   },
   "practice": [
     {
       "id": "van-c7-q1",
       "question": "[M1] Chọn một từ mà nghĩa của nó **KHÔNG** cùng nhóm với các từ còn lại:",
-      "options": ["Cảm hàn", "Cảm mạo", "Cảm nghiệm", "Cảm nhiễm"],
+      "options": [
+        "Cảm hàn",
+        "Cảm mạo",
+        "Cảm nghiệm",
+        "Cảm nhiễm"
+      ],
       "correctIndex": 2,
       "explanation": "Đáp án C (Cảm nghiệm): Tầng 3 trường nghĩa — 3 từ kia thuộc bệnh lý y học, riêng \"Cảm nghiệm\" thuộc tâm lý – nhận thức."
     },
     {
       "id": "van-c7-q2",
       "question": "[M1] Chọn một từ mà nghĩa của nó **KHÔNG** cùng nhóm với các từ còn lại:",
-      "options": ["Tham vấn", "Tư vấn", "Tham khảo", "Tham gia"],
+      "options": [
+        "Tham vấn",
+        "Tư vấn",
+        "Tham khảo",
+        "Tham gia"
+      ],
       "correctIndex": 3,
       "explanation": "Đáp án D (Tham gia): 3 từ kia thuộc trường nghĩa hỏi ý kiến, tìm hiểu thông tin; \"Tham gia\" là góp mặt vào hoạt động."
     },
     {
       "id": "van-c7-q3",
       "question": "[M2] Chọn từ có cấu tạo ngữ pháp **KHÔNG** cùng nhóm (xét trật tự yếu tố chính – phụ trong từ ghép Hán Việt):",
-      "options": ["Học viện", "Bạch mã", "Góa phụ", "Nhập gia"],
+      "options": [
+        "Học viện",
+        "Bạch mã",
+        "Góa phụ",
+        "Nhập gia"
+      ],
       "correctIndex": 3,
       "explanation": "Đáp án D (Nhập gia): Tầng 1 cấu tạo — Học viện, Bạch mã, Góa phụ là Phụ trước – Chính sau; Nhập gia là Chính (động từ) trước – Phụ sau."
     },
@@ -78,7 +102,12 @@
     {
       "id": "van-c7-q6",
       "question": "[M1] Chọn một từ mà nghĩa của nó **KHÔNG** cùng nhóm với các từ còn lại:",
-      "options": ["Bảo trợ", "Bảo hộ", "Bảo vệ", "Bảo thủ"],
+      "options": [
+        "Bảo trợ",
+        "Bảo hộ",
+        "Bảo vệ",
+        "Bảo thủ"
+      ],
       "correctIndex": 3,
       "explanation": "Đáp án D (Bảo thủ): 3 từ còn lại đều mang nghĩa tích cực là che chở, giúp đỡ, giữ gìn; \"Bảo thủ\" mang nghĩa giữ khư khư cái cũ, ngại đổi mới."
     },
@@ -97,7 +126,12 @@
     {
       "id": "van-c7-q8",
       "question": "[M2] Chọn từ có cấu tạo ngữ pháp **KHÔNG** cùng nhóm với các từ còn lại:",
-      "options": ["Tân binh", "Cố nhân", "Ái quốc", "Đại dương"],
+      "options": [
+        "Tân binh",
+        "Cố nhân",
+        "Ái quốc",
+        "Đại dương"
+      ],
       "correctIndex": 2,
       "explanation": "Đáp án C (Ái quốc): Xét trật tự từ ghép Hán Việt, *Tân binh, Cố nhân, Đại dương* đều có cấu tạo Phụ trước – Chính sau (tính từ + danh từ); riêng *Ái quốc* có cấu tạo Chính trước – Phụ sau (động từ *ái* + danh từ *quốc*)."
     },
@@ -116,7 +150,12 @@
     {
       "id": "van-c7-q10",
       "question": "[M3] Xét dãy từ: *Khẩn trương, Cấp bách, Khẩn thiết, Khẩn khoản*. Từ nào **KHÔNG** cùng nhóm nghĩa cốt lõi với ba từ còn lại?",
-      "options": ["Khẩn trương", "Cấp bách", "Khẩn thiết", "Khẩn khoản"],
+      "options": [
+        "Khẩn trương",
+        "Cấp bách",
+        "Khẩn thiết",
+        "Khẩn khoản"
+      ],
       "correctIndex": 3,
       "explanation": "Đáp án D (Khẩn khoản): Áp dụng Tầng 3 trường nghĩa — *Khẩn trương, Cấp bách, Khẩn thiết* đều chỉ tính chất gấp gáp về thời gian hoặc mức độ cần thiết; riêng *Khẩn khoản* chỉ thái độ nài nỉ, tha thiết khi đề nghị ai đó."
     }

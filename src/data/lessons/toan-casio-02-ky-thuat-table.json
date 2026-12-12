@@ -7,7 +7,13 @@
   "examScope": "BOTH",
   "visualModelId": "casio-master-academy",
   "estimatedMinutes": 15,
-  "tags": ["Casio", "TABLE", "GTLN-GTNN", "Tiệm cận", "Số nghiệm"],
+  "tags": [
+    "Casio",
+    "TABLE",
+    "GTLN-GTNN",
+    "Tiệm cận",
+    "Số nghiệm"
+  ],
   "essence3Min": "`TABLE` (`MENU 8` trên 580; `HOME → Table` trên 880) là vũ khí số 1 cho cả HSA và TSA:\n\n- **Tắt hàm $g(x)$ trên 580VN X:** Vào `[SHIFT] [MENU] → Table → f(x)` để mở khóa tối đa **45 dòng** thay vì 30 dòng.\n- **Công thức vàng chia Step:** Đặt $\\text{Step} = \\frac{\\text{End} - \\text{Start}}{44}$ để quét kín đoạn $[\\text{Start}; \\text{End}]$ không bị tràn bộ nhớ `Insufficient Memory`.\n- **Ứng dụng 5 trong 1:** Tìm GTLN–GTNN trên đoạn, nhận diện khoảng đồng biến/nghịch biến, đếm số nghiệm qua số lần đổi dấu, dò tiệm cận ngang ($x = \\pm 10^9$) và tiệm cận đứng ($x_0 \\pm 10^{-4}$), chọn hàm số từ đồ thị đề bài.",
   "coreFormulas": [
     {
@@ -34,14 +40,18 @@
   "hsaStream": {
     "focus": "Trọng tâm HSA: Tìm GTLN/GTNN hàm lạ và đếm số nghiệm phương trình $f(x) = m$ trong 30 giây.",
     "tips": [
-      "Khi quét thấy giá trị nhỏ nhất/lớn nhất quanh một điểm $x_0$, thu hẹp $[x_0 - \\text{Step}; x_0 + \\text{Step}]$ và chia tiếp cho 44 để lấy 4–5 chữ số thập phân chính xác."
+      "Khi quét thấy giá trị nhỏ nhất/lớn nhất quanh một điểm $x_0$, thu hẹp $[x_0 - \\text{Step}; x_0 + \\text{Step}]$ và chia tiếp cho 44 để lấy 4–5 chữ số thập phân chính xác.",
+      "**Nguyên tắc điền số HSA:** Viết số âm liền dấu `-1` (không viết `- 1`), phân số tối giản `-3/4`, tuyệt đối không ghi đơn vị vào ô trả lời.",
+      "**5 Lỗi Casio chết người:** (1) Quên chuyển đơn vị góc `Deg`/`Rad` khi bấm lượng giác hoặc đạo hàm/tích phân hàm lượng giác; (2) Dùng nhầm $s_x$ thay cho $\\sigma_x$ trong Thống kê ghép nhóm; (3) Quên dấu trừ ở $\\sqrt{x^2} = -x$ khi `CALC` $x = -10^6$; (4) Bấm $\\frac{d}{dx}$ tại điểm không khả vi/biên; (5) Nhập sai thứ tự `PreAns` và `Ans` khi trượt dãy truy hồi."
     ],
     "miniExample": "Quét $f(x) = x^3 - 3x^2 - 9x + 5$ trên $[-2; 4]$ thấy cực đại tại $x = -1$ cho $\\max = 10$."
   },
   "tsaStream": {
     "focus": "Trọng tâm TSA: Soi đồ thị đối chiếu điểm đi qua, tiệm cận và bảng biến thiên cho câu Đúng/Sai nhiều ý.",
     "tips": [
-      "Với câu nhận diện đồ thị, thay $x = 0, x = 1, x = -1$ vào `TABLE` đối chiếu 3 điểm đặc biệt trên hình là loại được ngay 3 đáp án sai."
+      "Với câu nhận diện đồ thị, thay $x = 0, x = 1, x = -1$ vào `TABLE` đối chiếu 3 điểm đặc biệt trên hình là loại được ngay 3 đáp án sai.",
+      "**Cơ chế chấm TSA (IRT 2 tham số & All-or-Nothing):** Câu khó mang trọng số cao hơn; câu nhiều ý (Đúng/Sai, Kéo-Thả, Chọn nhiều) sai 1 ý là mất trắng toàn bộ câu.",
+      "**Tối ưu Casio 580VN X ↔ 880BTG:** Thành thạo `TABLE` quét nghiệm/tích phân khuyết tham số, `STO -> A` cho xác suất Bayes, `Vector` cho $Oxyz$, `Statistics` ($sigma_x$) cho mẫu ghép nhóm, và `PreAns` cho dãy truy hồi."
     ],
     "miniExample": "Kiểm tra tiệm cận ngang: nhập `CALC` tại $x = 10^9$ và $x = -10^9$."
   },
@@ -49,14 +59,24 @@
     {
       "id": "casio2-q1",
       "question": "[M1] Khi dùng `TABLE` trên Casio fx-580VN X (chế độ 1 hàm $f(x)$ tối đa 45 dòng) để quét đoạn $[a; b]$, công thức chia `Step` tối ưu nhất là:",
-      "options": ["$(b - a) / 29$", "$(b - a) / 44$", "$(b - a) / 45$", "$(b - a) / 100$"],
+      "options": [
+        "$(b - a) / 29$",
+        "$(b - a) / 44$",
+        "$(b - a) / 45$",
+        "$(b - a) / 100$"
+      ],
       "correctIndex": 1,
       "explanation": "Bảng 45 dòng gồm điểm đầu $a$, điểm cuối $b$ và 44 khoảng chia đều nhau nên $\\text{Step} = (b - a)/44$. Dùng $(b-a)/29$ chỉ quét 30 dòng (chế độ 2 hàm); chia $45$ làm thiếu 1 khoảng hoặc thừa dòng; chia $100$ gây lỗi `Insufficient Memory`."
     },
     {
       "id": "casio2-q2",
       "question": "[M1] Dùng `TABLE` quét hàm $f(x) = x^3 - 3x^2 - 9x + 5$ trên $[-2; 4]$. Giá trị lớn nhất của $f(x)$ trên đoạn này bằng:",
-      "options": ["$3$", "$5$", "$10$", "$15$"],
+      "options": [
+        "$3$",
+        "$5$",
+        "$10$",
+        "$15$"
+      ],
       "correctIndex": 2,
       "explanation": "Quét `TABLE` với `Start = -2`, `End = 4`, `Step = 0,5`: tại $x = -2$ có $f(-2) = 3$; tại $x = -1$ có $f(-1) = -1 - 3 + 9 + 5 = 10$; tại $x = 0$ có $f(0) = 5$; tại $x = 3$ có $f(3) = -22$; tại $x = 4$ có $f(4) = -15$. Vậy GTLN là $10$. Các số $3, 5$ là giá trị tại $x=-2, x=0$; $15$ không đạt được trên $[-2; 4]$."
     },
@@ -75,14 +95,24 @@
     {
       "id": "casio2-q4",
       "question": "[M2] Dùng `TABLE` quét $f(x) = x^4 - 4x^2 + 3$ trên $[-2; 2]$ với `Step = 0,2`. Số lần $f(x)$ bằng $0$ hoặc đổi dấu trên bảng cho biết phương trình $x^4 - 4x^2 + 3 = 0$ có bao nhiêu nghiệm thực?",
-      "options": ["$2$ nghiệm", "$3$ nghiệm", "$4$ nghiệm", "Vô nghiệm"],
+      "options": [
+        "$2$ nghiệm",
+        "$3$ nghiệm",
+        "$4$ nghiệm",
+        "Vô nghiệm"
+      ],
       "correctIndex": 2,
       "explanation": "Khi quét `TABLE` từ $-2$ đến $2$, ta thấy $f(x) = 0$ tại $x = -1, x = 1$, và $f(x)$ đổi dấu quanh $\\pm\\sqrt{3} \\approx \\pm 1{,}732$ (tại $x = \\pm 1{,}6$ thì $f < 0$, tại $x = \\pm 1{,}8$ thì $f > 0$). Tổng cộng có $4$ nghiệm thực ($\\pm 1, \\pm\\sqrt{3}$). Chọn $2$ hoặc $3$ là do bỏ sót nghiệm vô tỉ $\\pm\\sqrt{3}$."
     },
     {
       "id": "casio2-q5",
       "question": "[M2] Điền đáp án số: Dùng `TABLE` thu hẹp nhiều lần để tìm giá trị nhỏ nhất của hàm số $f(x) = x^2 + \\frac{16}{x}$ trên khoảng $(0; +\\infty)$ (làm tròn kết quả đến hàng đơn vị).",
-      "options": ["$12$", "$10$", "$17$", "$8$"],
+      "options": [
+        "$12$",
+        "$10$",
+        "$17$",
+        "$8$"
+      ],
       "correctIndex": 0,
       "explanation": "Quét `TABLE` trên `[0,5; 5]` với `Step = 0,5`: thấy tại $x = 1$ có $f(1) = 17$; tại $x = 2$ có $f(2) = 4 + 8 = 12$; tại $x = 2{,}5$ có $f(2{,}5) = 12{,}65$. Thu hẹp quanh `[1,5; 2,5]` với `Step = 1/44` thấy cực tiểu đạt chính xác tại $x = 2$ với $\\min f(x) = 12$. Các đáp án $10, 17, 8$ đều sai."
     },
@@ -113,7 +143,12 @@
     {
       "id": "casio2-q8",
       "question": "[M3] Điền đáp án số: Một tấm tôn hình chữ nhật kích thước $20\\text{ cm} \\times 30\\text{ cm}$ được cắt 4 hình vuông cạnh $x$ (cm) ở 4 góc rồi gập thành hộp không nắp có thể tích $V(x) = x(20 - 2x)(30 - 2x)$. Dùng `TABLE` quét và thu hẹp trên $(0; 10)$, thể tích lớn nhất của hộp bằng bao nhiêu $\\text{cm}^3$ (làm tròn đến hàng đơn vị)?",
-      "options": ["$1056$", "$1000$", "$960$", "$1125$"],
+      "options": [
+        "$1056$",
+        "$1000$",
+        "$960$",
+        "$1125$"
+      ],
       "correctIndex": 0,
       "explanation": "Nhập $f(x) = X(20-2X)(30-2X)$ vào `TABLE`, quét `[0; 10]` với `Step = 10/44` thấy cực đại quanh $x \\approx 3{,}9$. Thu hẹp `[3,5; 4,5]` với `Step = 1/44` thấy tại $x \\approx 3{,}923$ cho $V_{\\max} \\approx 1056{,}3 \\approx 1056\\text{ cm}^3$ (chính xác là $\\frac{4000 + 1400\\sqrt{7}}{...} \\approx 1056{,}3$). Các số $1000$ (tại $x=5$), $960$ (tại $x=3$) và $1125$ đều không phải cực đại."
     },

@@ -7,7 +7,13 @@
   "examScope": "BOTH",
   "visualModelId": "casio-master-academy",
   "estimatedMinutes": 15,
-  "tags": ["Casio", "SOLVE", "CALC", "Giới hạn", "Cô lập m"],
+  "tags": [
+    "Casio",
+    "SOLVE",
+    "CALC",
+    "Giới hạn",
+    "Cô lập m"
+  ],
   "essence3Min": "Khi gặp phương trình mũ – lôgarit – lượng giác phức tạp hoặc câu hỏi giới hạn, bộ đôi `SOLVE` và `CALC` giúp giải quyết trong vài giây:\n\n- **Dò nhiều nghiệm với `SHIFT + CALC` (`SOLVE`):** Sau khi tìm được nghiệm $x_1$ (lưu vào `A`), nhập biểu thức chia cho $(X - A)$ rồi `SOLVE` tiếp để tìm nghiệm $x_2$ (lưu vào `B`)...\n- **Cô lập tham số $m$:** Đưa PT về $m = g(x)$, dùng `TABLE` quét $g(x)$ để tìm điều kiện có $1, 2, 3$ nghiệm.\n- **Tính nhanh Giới hạn:** $\\lim_{x\\to a^\\pm} f(x)$ bấm `CALC` tại $a \\pm 10^{-6}$; $\\lim_{x\\to\\pm\\infty} f(x)$ bấm `CALC` tại $\\pm 10^9$.",
   "coreFormulas": [
     {
@@ -34,14 +40,18 @@
   "hsaStream": {
     "focus": "Trọng tâm HSA: Giải nhanh PT mũ/lôgarit không đẹp và tìm số nghiệm bằng chia nghiệm cũ $(X - A)$.",
     "tips": [
-      "Với phương trình chứa $\\log_a(u)$, luôn đặt giá trị khởi tạo `x₀` nằm trong tập xác định $u > 0$ khi bấm `SOLVE`."
+      "Với phương trình chứa $\\log_a(u)$, luôn đặt giá trị khởi tạo `x₀` nằm trong tập xác định $u > 0$ khi bấm `SOLVE`.",
+      "**Nguyên tắc điền số HSA:** Viết số âm liền dấu `-1` (không viết `- 1`), phân số tối giản `-3/4`, tuyệt đối không ghi đơn vị vào ô trả lời.",
+      "**5 Lỗi Casio chết người:** (1) Quên chuyển đơn vị góc `Deg`/`Rad` khi bấm lượng giác hoặc đạo hàm/tích phân hàm lượng giác; (2) Dùng nhầm $s_x$ thay cho $\\sigma_x$ trong Thống kê ghép nhóm; (3) Quên dấu trừ ở $\\sqrt{x^2} = -x$ khi `CALC` $x = -10^6$; (4) Bấm $\\frac{d}{dx}$ tại điểm không khả vi/biên; (5) Nhập sai thứ tự `PreAns` và `Ans` khi trượt dãy truy hồi."
     ],
     "miniExample": "Tính $\\lim_{x\\to 2} \\frac{x^2 - 4}{x - 2}$: bấm `CALC` tại $x = 2{,}000001$ ra ngay $4{,}000001 \\Rightarrow L = 4$."
   },
   "tsaStream": {
     "focus": "Trọng tâm TSA: Thử đáp án ngược bằng `CALC` và loại trừ hàm số không thỏa mãn.",
     "tips": [
-      "Khi `SOLVE` báo `Can't Solve`, kiểm tra xem phương trình có mẫu số gây chia cho $0$ hoặc vô nghiệm thực hay không."
+      "Khi `SOLVE` báo `Can't Solve`, kiểm tra xem phương trình có mẫu số gây chia cho $0$ hoặc vô nghiệm thực hay không.",
+      "**Cơ chế chấm TSA (IRT 2 tham số & All-or-Nothing):** Câu khó mang trọng số cao hơn; câu nhiều ý (Đúng/Sai, Kéo-Thả, Chọn nhiều) sai 1 ý là mất trắng toàn bộ câu.",
+      "**Tối ưu Casio 580VN X ↔ 880BTG:** Thành thạo `TABLE` quét nghiệm/tích phân khuyết tham số, `STO -> A` cho xác suất Bayes, `Vector` cho $Oxyz$, `Statistics` ($sigma_x$) cho mẫu ghép nhóm, và `PreAns` cho dãy truy hồi."
     ],
     "miniExample": "Tìm nghiệm $\\log_2(x+1) + \\log_2(x-1) = 3$: thử `x₀ = 3` ra ngay $x = 3$."
   },
@@ -49,35 +59,60 @@
     {
       "id": "casio3-q1",
       "question": "[M1] Để tính nhanh giới hạn $\\lim_{x \\to 2^+} \\frac{\\sqrt{x+2} - 2}{x - 2}$ bằng phím `CALC`, giá trị $x$ hợp lý nhất cần nhập là:",
-      "options": ["$x = 2$", "$x = 2 + 10^{-6}$", "$x = 2 - 10^{-6}$", "$x = 10^9$"],
+      "options": [
+        "$x = 2$",
+        "$x = 2 + 10^{-6}$",
+        "$x = 2 - 10^{-6}$",
+        "$x = 10^9$"
+      ],
       "correctIndex": 1,
       "explanation": "Giới hạn phải $x \\to 2^+$ nhập $x = 2 + 10^{-6} = 2{,}000001$ (kết quả $\\approx 0{,}25 = 1/4$). Nhập $x = 2$ gây lỗi `Math ERROR` (chia cho 0); $2 - 10^{-6}$ là giới hạn trái $2^-$; $10^9$ dùng cho $x \\to +\\infty$."
     },
     {
       "id": "casio3-q2",
       "question": "[M1] Khi bấm `CALC` tại $x = 10^9$ cho một phân thức hữu tỉ và máy hiển thị `3.000000001`, điều đó chứng tỏ:",
-      "options": ["Hàm số có tiệm cận đứng $x = 3$", "Hàm số có tiệm cận ngang $y = 3$ khi $x \\to +\\infty$", "Hàm số không có giới hạn", "Giới hạn bằng $0$"],
+      "options": [
+        "Hàm số có tiệm cận đứng $x = 3$",
+        "Hàm số có tiệm cận ngang $y = 3$ khi $x \\to +\\infty$",
+        "Hàm số không có giới hạn",
+        "Giới hạn bằng $0$"
+      ],
       "correctIndex": 1,
       "explanation": "Khi $x = 10^9$ (đại diện $x \\to +\\infty$), giá trị hàm số tiến sát về $3$, tức $\\lim_{x\\to +\\infty} f(x) = 3$ nên đường thẳng $y = 3$ là tiệm cận ngang. Tiệm cận đứng phải là $x = x_0$ làm mẫu bằng 0; hai phương án còn lại đều sai với kết quả hiển thị."
     },
     {
       "id": "casio3-q3",
       "question": "[M1] Sau khi dùng `SOLVE` tìm được nghiệm thứ nhất $x_1$ của phương trình $f(x) = 0$ và lưu vào biến `A`, để dò tiếp nghiệm thứ hai $x_2 \\neq x_1$, ta sửa biểu thức trên màn hình thành:",
-      "options": ["$f(X) \\cdot (X - A)$", "$\\dfrac{f(X)}{X - A}$", "$f(X) + A$", "$f(X - A)$"],
+      "options": [
+        "$f(X) \\cdot (X - A)$",
+        "$\\dfrac{f(X)}{X - A}$",
+        "$f(X) + A$",
+        "$f(X - A)$"
+      ],
       "correctIndex": 1,
       "explanation": "Chia $f(X)$ cho $(X - A)$ giúp triệt tiêu nghiệm $x_1 = A$ (tại $X = A$ biểu thức không xác định nên thuật toán Newton của `SOLVE` sẽ né $A$ và hội tụ về nghiệm khác). Nhân $(X - A)$ làm $A$ thành nghiệm kép; cộng $A$ hay dịch $f(X - A)$ làm thay đổi tập nghiệm."
     },
     {
       "id": "casio3-q4",
       "question": "[M2] Dùng `CALC` để tính giới hạn $L = \\lim_{x \\to 0} \\frac{e^{2x} - 1}{\\sin(3x)}$ (máy tính ở chế độ Radian). Giá trị của $L$ là:",
-      "options": ["$\\dfrac{2}{3}$", "$\\dfrac{3}{2}$", "$1$", "$0$"],
+      "options": [
+        "$\\dfrac{2}{3}$",
+        "$\\dfrac{3}{2}$",
+        "$1$",
+        "$0$"
+      ],
       "correctIndex": 0,
       "explanation": "Đặt máy ở chế độ `R`. Nhập `(e^(2X) - 1) ÷ sin(3X)`, bấm `CALC` tại `X = 10^(-6)`. Máy hiển thị `0.666667...` $= \\frac{2}{3}$. Các đáp án $\\frac{3}{2}$ (lộn tử mẫu), $1$ và $0$ đều sai."
     },
     {
       "id": "casio3-q5",
       "question": "[M2] Điền đáp án số: Dùng `SOLVE` tìm nghiệm dương của phương trình $\\log_2(x + 3) + x = 5$, sau đó tính giá trị $P = x^2 + 1$ (làm tròn kết quả đến hàng phần trăm).",
-      "options": ["$7{,}41$", "$6{,}41$", "$8{,}28$", "$5{,}53$"],
+      "options": [
+        "$7{,}41$",
+        "$6{,}41$",
+        "$8{,}28$",
+        "$5{,}53$"
+      ],
       "correctIndex": 0,
       "explanation": "Nhập `log_2(X + 3) + X - 5`, bấm `SOLVE` với `x0 = 2`. Máy trả về nghiệm $x \\approx 2{,}532158$ (lưu vào `A`). Tính `A^2 + 1` được $7{,}4118... \\approx 7{,}41$. Các đáp án $6{,}41$ (quên $+1$), $8{,}28$ và $5{,}53$ đều sai."
     },
@@ -108,14 +143,24 @@
     {
       "id": "casio3-q8",
       "question": "[M3] Điền đáp án số: Biết phương trình $e^x + x = 4$ có nghiệm duy nhất $x_0$. Dùng `SOLVE` tìm $x_0$, lưu vào biến `A`, rồi tính giá trị $T = x_0^3 + 2x_0$ (làm tròn kết quả đến hàng phần trăm).",
-      "options": ["$3{,}39$", "$2{,}15$", "$4{,}00$", "$3{,}24$"],
+      "options": [
+        "$3{,}39$",
+        "$2{,}15$",
+        "$4{,}00$",
+        "$3{,}24$"
+      ],
       "correctIndex": 0,
       "explanation": "Nhập `e^X + X - 4`, bấm `SOLVE` với `x0 = 1` thu được $x_0 \\approx 1{,}073729$, lưu vào `A`. Tính `A^3 + 2A` được $3{,}3854... \\approx 3{,}39$. Các số $2{,}15$ (gần $2x_0$), $4{,}00$ và $3{,}24$ đều sai."
     },
     {
       "id": "casio3-q9",
       "question": "[M3] Cho phương trình $2\\sqrt{x^2 + 1} - x = m$. Bằng cách cô lập $m$ và dùng `TABLE` kết hợp `CALC` tại $\\pm 10^9$, giá trị nhỏ nhất của $m$ để phương trình có nghiệm thực là:",
-      "options": ["$\\sqrt{3}$", "$2$", "$1$", "$0$"],
+      "options": [
+        "$\\sqrt{3}$",
+        "$2$",
+        "$1$",
+        "$0$"
+      ],
       "correctIndex": 0,
       "explanation": "Đặt $g(x) = 2\\sqrt{x^2 + 1} - x$. Quét `TABLE` trên $[-5; 5]$ thấy $g(x)$ giảm rồi tăng, đạt cực tiểu quanh $x \\approx 0{,}577$ ($= \\frac{1}{\\sqrt{3}}$). Thu hẹp quanh $[0{,}5; 0{,}7]$ thấy $\\min g(x) = g\\left(\\frac{1}{\\sqrt{3}}\\right) = 2\\sqrt{\\frac{4}{3}} - \\frac{1}{\\sqrt{3}} = \\frac{3}{\\sqrt{3}} = \\sqrt{3} \\approx 1{,}732$. Khi $x \\to \\pm\\infty$, $g(x) \\to +\\infty$. Vậy PT có nghiệm khi $m \\ge \\sqrt{3}$. Các giá trị $2$ ($=g(0)$), $1$, $0$ đều sai."
     },

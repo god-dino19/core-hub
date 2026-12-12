@@ -7,7 +7,13 @@
   "title": "Chuyên đề HSA 04: Điền từ đúng sắc thái phong cách & ngữ cảnh",
   "estimatedMinutes": 15,
   "visualModelId": "lit-hanviet-arena",
-  "tags": ["Ngữ văn 12", "HSA", "Điền từ", "Sắc thái phong cách", "Collocation"],
+  "tags": [
+    "Ngữ văn 12",
+    "HSA",
+    "Điền từ",
+    "Sắc thái phong cách",
+    "Collocation"
+  ],
   "essence3Min": "Ở dạng bài **Điền từ/cặp từ vào chỗ trống** (Câu 56–60 trong đề HSA), nhiều phương án nhiễu có nghĩa từ điển gần giống với đáp án đúng, nhưng lại **sai sắc thái phong cách** hoặc **lệch kết hợp từ tự nhiên (Collocation)**. Ví dụ, cả *\"nhìn nhận\"* và *\"chiêm ngưỡng\"* đều chỉ hành động quan sát, nhưng trước một *\"vấn đề kinh tế\"* ta phải dùng *\"nhìn nhận\"*, còn trước một *\"kiệt tác nghệ thuật\"* ta mới dùng *\"chiêm ngưỡng\"*.\n\nĐể chọn đúng 100%, cần kết hợp **3 bộ lọc ngữ cảnh**:\n\n1. **Bộ lọc Phong cách ngôn ngữ:** Xác định câu văn thuộc phong cách **Khoa học** (thuật ngữ chuẩn, khách quan), **Chính luận – Báo chí** (lập luận sắc sảo, từ ngữ xã hội), **Hành chính** (khuôn mẫu, trang trọng) hay **Nghệ thuật** (giàu hình ảnh, gợi cảm).\n2. **Bộ lọc Kết hợp từ (Collocation):** Kiểm tra xem từ điền vào có đi tự nhiên với danh từ/động từ/giới từ đứng ngay cạnh nó không (ví dụ: *phát huy + thế mạnh*, *khắc phục + hạn chế*, *nâng cao + nhận thức*, *bảo tồn + di sản*).\n3. **Bộ lọc Quan hệ logic giữa hai vế:** Nếu câu có 2 ô trống, phải xác định mối quan hệ giữa hai vế (đồng thuận bổ sung, tương phản đối lập, hay nguyên nhân – kết quả) trước khi chốt phương án.\n\n### Bảng đối chiếu Sắc thái phong cách & Kết hợp từ chuẩn trong HSA\n| Phong cách ngữ cảnh | Đặc trưng từ vựng cần chọn | Cặp kết hợp từ (Collocation) chuẩn | Lỗi lệch phong cách cần tránh |\n| --- | --- | --- | --- |\n| **Khoa học – Kỹ thuật** | Thuật ngữ chính xác, đơn nghĩa, trung tính | *Kiểm chứng giả thuyết, tối ưu hóa quy trình, luân canh cây trồng* | Dùng từ cảm tính, văn hoa (*tô vẽ giả thuyết, xoay vòng cây*) |\n| **Chính luận – Xã hội** | Từ Hán Việt giàu sức khái quát, lập luận | *Đảm bảo an ninh năng lượng, bình đẳng giới, tư duy phản biện* | Dùng khẩu ngữ suồng sã (*chắc cú năng lượng, cãi lại*) |\n| **Hành chính – Công vụ** | Khuôn mẫu, trang trọng, rõ trách nhiệm | *Ban hành nghị quyết, thẩm định hồ sơ, chỉnh đốn kỷ cương* | Dùng từ biểu cảm cá nhân (*khen ngợi hồ sơ, sửa lưng*) |\n| **Nghệ thuật – Tản văn** | Từ láy, từ gợi hình, gợi cảm, giàu nhạc điệu | *Lắng đọng ký ức, xao xuyến bâng khuâng, ánh sáng dịu êm* | Dùng thuật ngữ khô khan (*lưu trữ dữ liệu ký ức*) |",
   "coreFormulas": [
     {
@@ -30,7 +36,12 @@
     "focus": "Chọn từ hoặc cặp từ thích hợp nhất về ngữ nghĩa, kết hợp từ và sắc thái phong cách để hoàn chỉnh câu đơn HSA.",
     "tips": [
       "Khi phân vân giữa hai từ đồng nghĩa, hãy thử ghép từng từ với giới từ hoặc danh từ đi kèm ngay sau ô trống.",
-      "Chú ý các cặp từ hay bị đánh tráo sắc thái khen/chê (ví dụ: *kiên định* vs *bảo thủ*; *phóng khoáng* vs *buông thả*; *tự tin* vs *tự phụ*)."
+      "Chú ý các cặp từ hay bị đánh tráo sắc thái khen/chê (ví dụ: *kiên định* vs *bảo thủ*; *phóng khoáng* vs *buông thả*; *tự tin* vs *tự phụ*).",
+      "**Dạng 2 — Chiết tự 11 cặp Hán Việt dễ nhầm:** *Cứu cánh* (mục đích cuối cùng, ≠ phương tiện); *Yếu điểm* (điểm quan trọng nhất, ≠ điểm yếu/nhược điểm); *Bàng quan* (đứng ngoài thờ ơ, ≠ quan sát rộng); *Xán lạn* (≠ sáng lạng); *Vô hình trung* (≠ vô hình chung); *Tựu trung* (≠ tựu chung); *Khuyến mại* (cho đại lý BÁN) vs *Khuyến mãi* (cho khách MUA); *Tham quan* (≠ thăm quan); *Độc giả* (≠ đọc giả); *Chín muồi* (≠ chín mùi); *Trau dồi* (≠ trao dồi).",
+      "**Dạng 3 — Phễu lọc 3 tầng chọn từ khác loại:** Lọc từ trên xuống, dừng ngay ở tầng tách được 1 đáp án: **Tầng 1 (Cấu tạo từ):** Từ đơn / Ghép đẳng lập / Ghép chính phụ / Từ láy (vd: *mênh mông, bát ngát, bao la* là láy ≠ *rộng lớn* là ghép đẳng lập; Hán Việt chính–phụ *Học viện, Bạch mã* ≠ động–tân *Nhập gia*); **Tầng 2 (Từ loại):** Thực từ vs Hư từ (*với, mà, cơ* là tình thái từ ≠ *ra sao* đại từ nghi vấn); **Tầng 3 (Trường nghĩa & sắc thái):** *Cảm hàn, Cảm mạo, Cảm nhiễm* (bệnh lí) ≠ *Cảm nghiệm* (tâm lí); *Khiếm thính* (nhã ngữ Hán Việt) ≠ *lãng tai, điếc* (khẩu ngữ).",
+      "**Dạng 1 — Mẹo cắt Trạng ngữ kiểm tra CN–VN (10 giây):** Khi câu mở đầu bằng giới từ (*Qua..., Với..., Bằng..., Trong..., Thông qua..., Dưới...*) + cụm danh từ, hãy che phần TN đó lại; nếu sau dấu phẩy là động từ không có chủ thể $\\to$ **lỗi thiếu Chủ ngữ**.",
+      "**Lỗi thiếu Vị ngữ & Chập cấu trúc:** Soi cụm danh từ kéo dài chứa *\"mà...\"* hoặc cặp quan hệ từ (*Tuy... nhưng..., Vì... nên...*) xem có đủ nòng cốt CN–VN không. **Chập cấu trúc:** vừa có giới từ mở đầu (*Với, Trong, Ở...*), vừa nối trực tiếp động từ qua chữ *\"của\"* (vd: *\"Với tấm lòng nhân đạo của Nguyễn Du đã...\"*).",
+      "**Lỗi logic định lượng, bao hàm & quy chiếu:** Kiểm tra phép tính ẩn (diện tích $\\times \\frac{1}{2}$, năng suất $\\times 2 \\Rightarrow$ sản lượng giữ nguyên, không tăng gấp đôi; tổng các phần không vượt quá $1$); không xếp khác cấp độ ngang hàng (*\"báo in, phương tiện truyền thông\"*); tránh mơ hồ đại từ (*\"cậu ấy\"* khi có 2 tên người đứng trước)."
     ],
     "miniExample": "Trong câu *\"Nhà nghiên cứu cần giữ thái độ _______ khi đánh giá các tư liệu lịch sử gây tranh cãi\"*, từ đúng là **khách quan** (phong cách khoa học), loại bỏ *vô tư* (khẩu ngữ) hay *thờ ơ* (tiêu cực)."
   },
@@ -50,7 +61,12 @@
     {
       "id": "ngu-van-hsa-04-q2",
       "question": "[M1] Chọn từ thích hợp nhất điền vào chỗ trống trong câu văn miêu tả: *\"Mỗi độ thu về, hương hoa sữa dịu nhẹ lại khiến lòng người _______ nhớ về những con phố cũ.\"*",
-      "options": ["xao xuyến", "náo loạn", "hoảng hốt", "căng thẳng"],
+      "options": [
+        "xao xuyến",
+        "náo loạn",
+        "hoảng hốt",
+        "căng thẳng"
+      ],
       "correctIndex": 0,
       "explanation": "Đáp án A (xao xuyến): Phù hợp với sắc thái trữ tình, nhẹ nhàng của nỗi nhớ trong ngữ cảnh mùa thu."
     },
@@ -69,7 +85,12 @@
     {
       "id": "ngu-van-hsa-04-q4",
       "question": "[M2] Chọn từ có sắc thái phong cách phù hợp nhất với văn bản khoa học: *\"Trước khi đưa ra kết luận chính thức, nhóm tác giả đã tiến hành _______ mô hình dự báo trên ba bộ dữ liệu độc lập.\"*",
-      "options": ["ngắm nghía", "kiểm chứng", "tưởng tượng", "bàn tán"],
+      "options": [
+        "ngắm nghía",
+        "kiểm chứng",
+        "tưởng tượng",
+        "bàn tán"
+      ],
       "correctIndex": 1,
       "explanation": "Đáp án B (kiểm chứng): Là thuật ngữ khoa học chuẩn xác chỉ thao tác đối chiếu mô hình với dữ liệu thực tế."
     },
@@ -88,7 +109,12 @@
     {
       "id": "ngu-van-hsa-04-q6",
       "question": "[M2] Chọn từ thích hợp nhất điền vào chỗ trống: *\"Dù trải qua nhiều thăng trầm của lịch sử, những làn điệu dân ca vẫn giữ được sức sống _______ trong đời sống tinh thần của cộng đồng.\"*",
-      "options": ["bền bỉ", "mong manh", "nhất thời", "lạnh lẽo"],
+      "options": [
+        "bền bỉ",
+        "mong manh",
+        "nhất thời",
+        "lạnh lẽo"
+      ],
       "correctIndex": 0,
       "explanation": "Đáp án A (bền bỉ): Vế trước có *\"Dù trải qua nhiều thăng trầm\"*, nên vế sau cần tính từ khẳng định sự tồn tại lâu dài, dẻo dai (*sức sống bền bỉ*)."
     },
@@ -119,7 +145,12 @@
     {
       "id": "ngu-van-hsa-04-q9",
       "question": "[M3] Chọn từ thích hợp nhất điền vào chỗ trống trong văn bản hành chính: *\"Các đơn vị trực thuộc cần nghiêm túc _______ nguyên nhân chậm tiến độ và đề xuất biện pháp khắc phục trước ngày 15.\"*",
-      "options": ["tâm sự", "kiểm điểm", "kể lể", "than phiền"],
+      "options": [
+        "tâm sự",
+        "kiểm điểm",
+        "kể lể",
+        "than phiền"
+      ],
       "correctIndex": 1,
       "explanation": "Đáp án B (kiểm điểm): Mang sắc thái hành chính – công vụ trang trọng, chỉ việc tự xem xét trách nhiệm và nguyên nhân sai sót."
     },

@@ -39,7 +39,10 @@
     "tips": [
       "Kiểm tra liên kết hydrogen cùng loại: chỉ giữ lại các chất có nhóm $-\\text{OH}$, $-\\text{NH}-$, hoặc $\\text{H}-\\text{F}$.",
       "Khi đếm cặp electron chưa liên kết, vẽ nhanh công thức Lewis để không bỏ sót cặp electron tự do trên nguyên tử $\\text{O}$ (còn 2 cặp), $\\text{N}$ (còn 1 cặp), halogen (còn 3 cặp).",
-      "Trong ion $\\text{NH}_4^+$, cả 4 liên kết $\\text{N}-\\text{H}$ (gồm 3 liên kết cộng hóa trị thường và 1 liên kết cho – nhận) hoàn toàn tương đương nhau."
+      "Trong ion $\\text{NH}_4^+$, cả 4 liên kết $\\text{N}-\\text{H}$ (gồm 3 liên kết cộng hóa trị thường và 1 liên kết cho – nhận) hoàn toàn tương đương nhau.",
+      "**Nhận diện 5 giây:** Xác định vị trí bảng tuần hoàn từ cấu hình electron, so sánh bán kính/độ âm điện/tính acid-base hydroxide, hoặc giải thích nhiệt độ sôi, độ tan qua **liên kết hydrogen** và **tương tác Van der Waals**.",
+      "**Bản chất & Mẹo:** Liên kết hydrogen (H gắn F, O, N) làm tăng vọt nhiệt độ sôi ($\\text{HF}$ $19,5^\\circ\\text{C}$). Van der Waals tồn tại giữa mọi phân tử và **tăng theo $M$** (nên $\\text{HCl} < \\text{HBr} < \\text{HI}$).",
+      "**Bẫy chết người:** Nghĩ $\\text{HF}$ có tính acid mạnh nhất nhóm halogen — thực tế trong nước, $\\text{HF}$ là **acid yếu** do năng lượng liên kết $\\text{H-F}$ quá lớn ($565\\text{ kJ/mol}$), trong khi $\\text{HCl, HBr, HI}$ là acid mạnh."
     ],
     "miniExample": "Xét $0,1\\text{ mol } \\text{CO}_2$ ($:\\ddot{\\text{O}}=\\text{C}=\\ddot{\\text{O}}:$ có 4 cặp e tự do/phân tử) và $0,2\\text{ mol } \\text{NH}_3$ ($\\text{H}_3\\text{N}:$ có 1 cặp e tự do/phân tử). Tổng số mol cặp e chưa liên kết $= 0,1\\times 4 + 0,2\\times 1 = 0,6\\text{ mol}$."
   },
@@ -48,7 +51,9 @@
     "tips": [
       "Nếu phân tử khối tăng mà nhiệt độ sôi tăng đều: giải thích bằng **tương tác Van der Waals** tăng theo khối lượng phân tử và diện tích tiếp xúc.",
       "Nếu phân tử nhẹ nhất ($\\text{HF}, \\text{H}_2\\text{O}, \\text{NH}_3$) lại sôi cao vọt bất thường: giải thích bằng **liên kết hydrogen liên phân tử**.",
-      "Ngoại lệ quy tắc octet hay gặp trong đề Đúng/Sai: $\\text{BF}_3$ (quanh $\\text{B}$ chỉ có 6e) và $\\text{NO}$ (tổng 11e hóa trị lẻ, quanh $\\text{N}$ có 7e)."
+      "Ngoại lệ quy tắc octet hay gặp trong đề Đúng/Sai: $\\text{BF}_3$ (quanh $\\text{B}$ chỉ có 6e) và $\\text{NO}$ (tổng 11e hóa trị lẻ, quanh $\\text{N}$ có 7e).",
+      "**Bản chất (Cẩm nang TSA):** Hydrogen bond tăng mạnh nhiệt độ sôi ($\\text{HF}$ bất thường); Van der Waals tăng theo phân tử khối $M$ và kích thước phân tử.",
+      "**Bẫy Đúng/Sai:** $\\text{HF}$ là acid **yếu** trong nước dù $F$ có độ âm điện lớn nhất."
     ],
     "miniExample": "Pentane ($\\text{CH}_3(\\text{CH}_2)_3\\text{CH}_3$, sôi $36\\ ^\\circ\\text{C}$) sôi cao hơn neopentane ($\\text{C(CH}_3)_4$, sôi $9,5\\ ^\\circ\\text{C}$) dù cùng $M = 72$, vì mạch thẳng trải dài có diện tích tiếp xúc lớn hơn, tăng tương tác Van der Waals."
   },

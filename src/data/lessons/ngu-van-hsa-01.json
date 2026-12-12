@@ -7,7 +7,14 @@
   "title": "Chuyên đề HSA 01: Bắt lỗi ngữ pháp – logic – quy chiếu câu đơn",
   "estimatedMinutes": 15,
   "visualModelId": "lit-sentence-xray",
-  "tags": ["Ngữ văn 12", "HSA", "Sửa lỗi câu", "Ngữ pháp", "Logic", "Quy chiếu"],
+  "tags": [
+    "Ngữ văn 12",
+    "HSA",
+    "Sửa lỗi câu",
+    "Ngữ pháp",
+    "Logic",
+    "Quy chiếu"
+  ],
   "essence3Min": "Trong phần Tư duy định tính (Ngữ văn) của đề thi Đánh giá năng lực ĐHQGHN (HSA), nhóm câu hỏi **nhận diện lỗi sai và sửa lỗi câu đơn** chiếm tỷ trọng ổn định từ 4–6 câu. Điểm đặc trưng của HSA là các câu sai thường được viết rất mượt về mặt ngữ âm, khiến thí sinh đọc lướt theo cảm tính dễ bỏ qua lỗi cấu trúc hoặc lỗi tư duy.\n\nĐể xử lý triệt để dạng bài này, cần nắm vững **4 nhóm lỗi nền tảng**:\n\n1. **Lỗi thiếu nòng cốt câu (thiếu Chủ ngữ hoặc thiếu Vị ngữ):** Lỗi thiếu Chủ ngữ xảy ra khi người viết đặt các giới từ *Qua, Bằng, Với, Thông qua, Từ, Ở, Trong* trước một cụm danh từ làm nó biến thành Trạng ngữ, rồi viết tiếp ngay động từ chính. Lỗi thiếu Vị ngữ xảy ra khi câu chỉ là một cụm danh từ rất dài có chứa thành phần phụ chú hoặc mệnh đề quan hệ bắt đầu bằng *mà, cái mà, người mà*.\n2. **Lỗi chập cấu trúc và sai quan hệ từ:** Ghép gượng ép hai mô hình câu đúng lại với nhau (ví dụ vừa dùng *Vì...* vừa dùng *...đã khiến cho...*), hoặc phối hợp sai cặp quan hệ từ (*Tuy... nhưng...* bị viết nhầm thành *Tuy... nên...*).\n3. **Lỗi sai logic ngữ nghĩa và logic định lượng:** Chủ ngữ của trạng ngữ rút gọn không tương thích với chủ ngữ vế chính (ví dụ: *\"Đang ngủ say, tiếng chuông báo thức vang lên\"* khiến tiếng chuông trở thành đối tượng đang ngủ), hoặc mâu thuẫn số liệu, trình tự thời gian, quan hệ bao hàm (ví dụ: *\"sinh viên và thanh niên\"* khi sinh viên đã nằm trong thanh niên).\n4. **Lỗi mơ hồ quy chiếu:** Sử dụng đại từ thay thế (*anh ấy, cô ấy, họ, nó, việc đó*) khi phía trước có từ hai đối tượng cùng ngôi, cùng giới hoặc cùng cấp độ trở lên, khiến người đọc không thể xác định đại từ quy chiếu về đối tượng nào.\n\n### Bảng phân loại và thao tác kiểm tra nhanh 4 nhóm lỗi HSA\n| Nhóm lỗi | Dấu hiệu nhận diện nhanh | Thao tác kiểm tra 5 giây | Ví dụ lỗi thường gặp |\n| --- | --- | --- | --- |\n| **Thiếu Chủ ngữ** | Đầu câu có *Qua, Bằng, Với, Theo, Tại...* + Cụm DT | Che phần trước dấu phẩy; nếu phần sau bắt đầu bằng *đã, đang, sẽ, là, giúp...* thì thiếu CN | *\"Thông qua hội thảo đã giúp sinh viên định hướng nghề nghiệp.\"* |\n| **Thiếu Vị ngữ** | Câu dài nhưng chỉ gồm Danh từ trung tâm + *mà...* | Rút gọn toàn bộ định ngữ sau danh từ chính để xem còn động/tính từ vị ngữ không | *\"Những giá trị văn hóa truyền thống mà cha ông ta đã dày công vun đắp.\"* |\n| **Sai Logic** | Có trạng ngữ rút gọn đầu câu hoặc số liệu %, tỉ lệ, phân loại | Kiểm tra chủ thể hành động của trạng ngữ; kiểm tra phép tính $\\text{tổng} = 100\\%$ | *\"Bước ra khỏi phòng thi, nụ cười rạng rỡ hiện lên trên khuôn mặt thí sinh.\"* |\n| **Mơ hồ quy chiếu** | Vế sau có *anh ta, cô ấy, nó, điều này* sau 2+ danh từ | Thay đại từ bằng từng danh từ đứng trước; nếu cả 2 đều hợp lý thì câu bị mơ hồ | *\"Hùng mượn sách của Minh vì cậu ấy sắp thi cuối kỳ.\"* |\n\nKhi gặp câu yêu cầu tìm **câu chuẩn xác nhất**, hãy ưu tiên loại trừ theo thứ tự: **Đủ C–V $\\rightarrow$ Đúng quan hệ từ $\\rightarrow$ Hợp logic chủ thể & số liệu $\\rightarrow$ Rõ quy chiếu**.",
   "coreFormulas": [
     {
@@ -36,7 +43,10 @@
     "tips": [
       "Đừng chỉ đọc bằng tai; hãy dùng bút chì gạch chân ranh giới giữa Trạng ngữ, Chủ ngữ và Vị ngữ.",
       "Cảnh giác với các câu văn dài có dấu gạch ngang chêm xen hoặc mệnh đề *mà...* vì chúng rất hay giấu lỗi thiếu Vị ngữ.",
-      "Với câu có số liệu tăng/giảm phần trăm, luôn nhẩm nhanh phép tính tỷ lệ trước khi kết luận câu đúng."
+      "Với câu có số liệu tăng/giảm phần trăm, luôn nhẩm nhanh phép tính tỷ lệ trước khi kết luận câu đúng.",
+      "**Dạng 1 — Mẹo cắt Trạng ngữ kiểm tra CN–VN (10 giây):** Khi câu mở đầu bằng giới từ (*Qua..., Với..., Bằng..., Trong..., Thông qua..., Dưới...*) + cụm danh từ, hãy che phần TN đó lại; nếu sau dấu phẩy là động từ không có chủ thể $\\to$ **lỗi thiếu Chủ ngữ**.",
+      "**Lỗi thiếu Vị ngữ & Chập cấu trúc:** Soi cụm danh từ kéo dài chứa *\"mà...\"* hoặc cặp quan hệ từ (*Tuy... nhưng..., Vì... nên...*) xem có đủ nòng cốt CN–VN không. **Chập cấu trúc:** vừa có giới từ mở đầu (*Với, Trong, Ở...*), vừa nối trực tiếp động từ qua chữ *\"của\"* (vd: *\"Với tấm lòng nhân đạo của Nguyễn Du đã...\"*).",
+      "**Lỗi logic định lượng, bao hàm & quy chiếu:** Kiểm tra phép tính ẩn (diện tích $\\times \\frac{1}{2}$, năng suất $\\times 2 \\Rightarrow$ sản lượng giữ nguyên, không tăng gấp đôi; tổng các phần không vượt quá $1$); không xếp khác cấp độ ngang hàng (*\"báo in, phương tiện truyền thông\"*); tránh mơ hồ đại từ (*\"cậu ấy\"* khi có 2 tên người đứng trước)."
     ],
     "miniExample": "Câu *\"Nhờ sự hỗ trợ kịp thời của các tình nguyện viên đã giúp bà con vùng lũ sớm ổn định cuộc sống\"* sai vì thiếu Chủ ngữ (chỉ cần bỏ *\"Nhờ\"* hoặc bỏ *\"đã giúp\"* thay bằng *\"mà bà con... đã sớm ổn định\"*)."
   },

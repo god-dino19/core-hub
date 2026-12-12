@@ -42,7 +42,10 @@
     "tips": [
       "Cộng vế với vế $2Z + N = S$ và $2Z - N = D$ để ra ngay $4Z = S + D$, không mất thời gian thế ẩn.",
       "Phân biệt kỹ 'electron lớp ngoài cùng' (chỉ tính lớp $n$ lớn nhất) và 'electron hóa trị' (với nguyên tố nhóm B phải tính cả phân lớp $d$ chưa bão hòa).",
-      "Với bài oxide cao nhất $R_2\\text{O}_n$: lập thẳng tỉ lệ $\\%\\text{O} = \\frac{16n}{2R + 16n}$ (hoặc $\\frac{16(n/2)}{R + 16(n/2)}$ khi $n$ chẵn)."
+      "Với bài oxide cao nhất $R_2\\text{O}_n$: lập thẳng tỉ lệ $\\%\\text{O} = \\frac{16n}{2R + 16n}$ (hoặc $\\frac{16(n/2)}{R + 16(n/2)}$ khi $n$ chẵn).",
+      "**Nhận diện 5 giây:** Xác định vị trí bảng tuần hoàn từ cấu hình electron, so sánh bán kính/độ âm điện/tính acid-base hydroxide, hoặc giải thích nhiệt độ sôi, độ tan qua **liên kết hydrogen** và **tương tác Van der Waals**.",
+      "**Bản chất & Mẹo:** Liên kết hydrogen (H gắn F, O, N) làm tăng vọt nhiệt độ sôi ($\\text{HF}$ $19,5^\\circ\\text{C}$). Van der Waals tồn tại giữa mọi phân tử và **tăng theo $M$** (nên $\\text{HCl} < \\text{HBr} < \\text{HI}$).",
+      "**Bẫy chết người:** Nghĩ $\\text{HF}$ có tính acid mạnh nhất nhóm halogen — thực tế trong nước, $\\text{HF}$ là **acid yếu** do năng lượng liên kết $\\text{H-F}$ quá lớn ($565\\text{ kJ/mol}$), trong khi $\\text{HCl, HBr, HI}$ là acid mạnh."
     ],
     "miniExample": "Nguyên tử X có tổng số hạt là 52, hạt mang điện nhiều hơn không mang điện là 16. Ta có $4Z = 52 + 16 = 68 \\Rightarrow Z = 17$ (Chlorine, $[\\text{Ne}]3s^2 3p^5$): Chu kì 3, nhóm VIIA, chỉ có 1 electron độc thân ở $3p^5$."
   },
@@ -51,7 +54,9 @@
     "tips": [
       "Luôn đối chiếu trực tiếp xu hướng trên bảng số liệu đề bài cung cấp trước khi kết luận.",
       "Cảnh giác các từ tuyệt đối hóa như 'tất cả', 'luôn luôn' (ví dụ: Fluorine thuộc nhóm VIIA nhưng không có hóa trị VII với oxygen).",
-      "Khi đếm electron độc thân của phân lớp $p$ hay $d$, vẽ nháp nhanh 3 ô lượng tử ($p$) hoặc 5 ô ($d$) theo quy tắc Hund."
+      "Khi đếm electron độc thân của phân lớp $p$ hay $d$, vẽ nháp nhanh 3 ô lượng tử ($p$) hoặc 5 ô ($d$) theo quy tắc Hund.",
+      "**Bản chất (Cẩm nang TSA):** Hydrogen bond tăng mạnh nhiệt độ sôi ($\\text{HF}$ bất thường); Van der Waals tăng theo phân tử khối $M$ và kích thước phân tử.",
+      "**Bẫy Đúng/Sai:** $\\text{HF}$ là acid **yếu** trong nước dù $F$ có độ âm điện lớn nhất."
     ],
     "miniExample": "Cho dãy độ âm điện Chu kì 3: $\\text{Na}(0,93), \\text{Mg}(1,31), \\text{Al}(1,61), \\text{Si}(1,90), \\text{P}(2,19), \\text{S}(2,58), \\text{Cl}(3,16)$. Độ âm điện tăng đều từ trái sang phải $\\Rightarrow$ bán kính giảm, tính phi kim tăng, $\\text{HClO}_4$ là acid mạnh nhất dãy."
   },

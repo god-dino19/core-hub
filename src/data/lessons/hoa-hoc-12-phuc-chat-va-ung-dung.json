@@ -47,7 +47,10 @@
     "focus": "Trọng tâm HSA: Xác định nguyên tử trung tâm, số phối tử, điện tích phức chất, dạng hình học và giải thích hiện tượng đổi màu trong phản ứng thế phối tử.",
     "tips": [
       "Cách tính nhanh điện tích nguyên tử trung tâm: Tổng điện tích phức = (Số oxi hóa nguyên tử trung tâm) + (Tổng điện tích các phối tử).",
-      "Ví dụ: $[\\text{PtCl}_4]^{2-}$ có $4\\text{Cl}^-$ (tổng $-4$) mà ion phức là $-2$ nên nguyên tử trung tâm là $\\text{Pt}^{2+}$; $[\\text{Fe(CO)}_5]$ có phối tử $\\text{CO}$ trung hòa nên nguyên tử trung tâm là $\\text{Fe}$ (số oxi hóa $0$)."
+      "Ví dụ: $[\\text{PtCl}_4]^{2-}$ có $4\\text{Cl}^-$ (tổng $-4$) mà ion phức là $-2$ nên nguyên tử trung tâm là $\\text{Pt}^{2+}$; $[\\text{Fe(CO)}_5]$ có phối tử $\\text{CO}$ trung hòa nên nguyên tử trung tâm là $\\text{Fe}$ (số oxi hóa $0$).",
+      "**Nhận diện 5 giây:** Tính $E^\\circ_{\\text{pin}}$, điện phân Faraday, mạ điện, nước cứng, ăn mòn điện hóa và phức chất.",
+      "**Bản chất & Mẹo:** Pin Galvani: Anode ($-$) oxi hóa, Cathode ($+$) khử, $E^\\circ_{\\text{pin}} = E^\\circ_{\\text{cathode}} - E^\\circ_{\\text{anode}}$. Điện phân: $m = \\frac{A\\cdot I\\cdot t}{n\\cdot F}$ ($F = 96500$, $t$ giây). Mạ điện 4 bước: đổi $S(\\text{cm}^2), d(\\text{cm}) \\to V = S\\cdot d \\to m = V\\cdot D \\to t = \\frac{mnF}{AI}$. Nước cứng tạm thời ($\\text{HCO}_3^-$) mềm hóa bằng đun sôi hoặc $\\text{Ca(OH)}_2$ vừa đủ; vĩnh cửu ($\\text{Cl}^-, \\text{SO}_4^{2-}$) dùng $\\text{Na}_2\\text{CO}_3 / \\text{Na}_3\\text{PO}_4$.",
+      "**Bẫy chết người:** Đảo ngược cực Pin điện và Bình điện phân: Pin Galvani Anode là cực âm, Bình điện phân Anode nối cực dương nguồn — nhưng **bản chất không đổi**: Anode luôn là oxi hóa, Cathode luôn là khử!"
     ],
     "miniExample": "Ba phức $[\\text{Cu(H}_2\\text{O)}_6]^{2+}$ (xanh), $[\\text{Cu(NH}_3)_4(\\text{H}_2\\text{O)}_2]^{2+}$ (xanh lam đậm) và $[\\text{CuCl}_4]^{2-}$ (vàng) đều có chung nguyên tử trung tâm $\\text{Cu}^{2+}$, màu sắc khác nhau là do khác nhau về phối tử."
   },
@@ -55,7 +58,9 @@
     "focus": "Trọng tâm TSA: Thao tác thí nghiệm thế phối tử với $\\text{HCl}$ đặc, $\\text{NH}_3$ đặc và quy chuẩn an toàn tủ hút.",
     "tips": [
       "Khi làm thí nghiệm thế phối tử với dung dịch $\\text{HCl}$ đặc và $\\text{NH}_3$ đặc (bốc hơi độc, mùi khai xốc), bắt buộc thao tác trong tủ hút bằng ống nhỏ giọt cẩn thận.",
-      "Quan sát sự hòa tan kết tủa $[\\text{Cu(OH)}_2(\\text{H}_2\\text{O)}_4]$ khi thêm từng giọt $\\text{NH}_3$ dư để phân biệt phức trung hòa kết tủa với ion phức tan."
+      "Quan sát sự hòa tan kết tủa $[\\text{Cu(OH)}_2(\\text{H}_2\\text{O)}_4]$ khi thêm từng giọt $\\text{NH}_3$ dư để phân biệt phức trung hòa kết tủa với ion phức tan.",
+      "**Mạ điện 4 bước & Faraday:** $V = S\\cdot d \\to m = V\\cdot D \\to t = \\frac{m\\cdot n\\cdot 96500}{A\\cdot I}$ (nhớ đổi $d$ từ mm sang cm và $t$ sang giây).",
+      "**Bẫy điện cực:** Pin Galvani (Anode âm, Cathode dương) vs Bình điện phân (Anode dương, Cathode âm), nhưng Anode luôn oxi hóa và Cathode luôn khử."
     ],
     "miniExample": "Nhỏ từng giọt dung dịch $\\text{HCl}$ đặc vào ống nghiệm chứa $2\\text{ mL}$ dung dịch $\\text{CuSO}_4\\ 5\\%$ trong tủ hút: màu dung dịch chuyển dần từ xanh nhạt sang xanh lục rồi vàng do cân bằng thế phối tử tạo $[\\text{CuCl}_4]^{2-}$."
   },

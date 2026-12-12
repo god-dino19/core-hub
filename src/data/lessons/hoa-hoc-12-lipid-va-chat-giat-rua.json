@@ -54,7 +54,10 @@
     "focus": "Trọng tâm HSA Q02: Bài toán bảo toàn khối lượng xà phòng hóa 3 bước ($n_{\\text{NaOH}} = 3n_{\\text{glycerol}}$), bài toán tính chỉ số xà phòng hóa, và nhận diện acid béo omega-3 / omega-6.",
     "tips": [
       "Thuộc nhanh $M$ của 5 triglyceride: Tripalmitin (806), Trilinolenin (872), Trilinolein (878), Triolein (884), Tristearin (890).",
-      "Chỉ số xà phòng hóa = số mg $\\text{KOH}$ cần để xà phòng hóa hết triglyceride và trung hòa hết acid béo tự do trong 1 g chất béo (nhớ đổi đơn vị g sang mg: $\\times 1000$)."
+      "Chỉ số xà phòng hóa = số mg $\\text{KOH}$ cần để xà phòng hóa hết triglyceride và trung hòa hết acid béo tự do trong 1 g chất béo (nhớ đổi đơn vị g sang mg: $\\times 1000$).",
+      "**Nhận diện 5 giây:** Thủy phân ester trong kiềm/acid, chỉ số xà phòng hóa chất béo, hoặc phân biệt Glucose, Fructose, Saccharose, Tinh bột, Cellulose.",
+      "**Mẹo giải nhanh:** (1) Chất rắn khan sau xà phòng hóa: $m_{\\text{rắn}} = m_{\\text{muối}} + m_{\\text{kiềm dư}}$ (không cộng alcohol bay hơi). (2) Ester của phenol $\\text{RCOOC}_6\\text{H}_4\\text{R}'$: $1\\text{ mol}$ phản ứng tối đa $2\\text{ mol NaOH}$ và sinh $1\\text{ mol H}_2\\text{O}$ (không tạo alcohol). (3) Glucose & Fructose đều tráng bạc trong $\\text{NH}_3$ (kiềm), nhưng dùng **nước $\\text{Br}_2$** phân biệt được vì chỉ Glucose làm mất màu $\\text{Br}_2$.",
+      "**Bẫy chết người:** (1) Nhầm Fructose làm mất màu nước $\\text{Br}_2$; (2) Quên cộng $m_{\\text{NaOH/KOH dư}}$ khi tính khối lượng chất rắn khan; (3) Nghĩ Tinh bột và Cellulose là đồng phân của nhau (chỉ số $n$ khác nhau nên **không** phải đồng phân)."
     ],
     "miniExample": "Trong 1 g chất béo có $0,89\\text{ g}$ tristearin ($M = 890$) và $0,0568\\text{ g}$ stearic acid ($M = 284$). Tổng $n_{\\text{KOH}} = 3 \\times 0,001 + 0,0002 = 0,0032\\text{ mol} \\implies m_{\\text{KOH}} = 0,0032 \\times 56 \\times 1000 = 179,2\\text{ mg}$."
   },
@@ -63,7 +66,9 @@
     "tips": [
       "Đun sôi nhẹ và khuấy liên tục giúp tăng diện tích tiếp xúc giữa dầu ăn và dung dịch kiềm, đẩy nhanh tốc độ phản ứng; thêm vài giọt nước cất định kỳ để giữ thể tích hỗn hợp không đổi (tránh cháy khét).",
       "Rót $\\text{NaCl}$ bão hòa nóng nhằm làm giảm độ tan của muối acid béo (xà phòng) và tăng khối lượng riêng lớp nước, giúp lớp xà phòng rắn màu trắng nổi lên trên.",
-      "Chất giặt rửa tổng hợp mạch không phân nhánh dễ bị vi sinh vật phân hủy sinh học nên thân thiện môi trường hơn loại mạch phân nhánh."
+      "Chất giặt rửa tổng hợp mạch không phân nhánh dễ bị vi sinh vật phân hủy sinh học nên thân thiện môi trường hơn loại mạch phân nhánh.",
+      "**Mẹo Ester & Carbohydrate:** Ester phenol ăn $2\\text{ NaOH}$ tạo $1\\text{ H}_2\\text{O}$; nước $\\text{Br}_2$ chỉ mất màu bởi Glucose (không mất màu bởi Fructose).",
+      "**Bẫy chết người:** Quên $m_{\\text{kiềm dư}}$ trong chất rắn khan sau cô cạn; nhầm Tinh bột và Cellulose là đồng phân."
     ],
     "miniExample": "Nếu thay dầu thực vật bằng dầu bôi trơn máy (hydrocarbon) trong thí nghiệm xà phòng hóa, sẽ không thu được lớp xà phòng nổi lên vì hydrocarbon không có nhóm chức ester."
   },

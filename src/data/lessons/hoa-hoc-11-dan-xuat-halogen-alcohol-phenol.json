@@ -38,7 +38,10 @@
     "focus": "Trọng tâm HSA Q02: Câu lý thuyết đếm (số chất tác dụng $\\text{Na}, \\text{NaOH}, \\text{Br}_2$), bảo toàn khối lượng tách nước và bài toán độ cồn.",
     "tips": [
       "Phản ứng với $\\text{Na}$: $n_{-\\text{OH}} = 2n_{\\text{H}_2}$. Phản ứng tách nước: $m_{\\text{alcohol}} = m_{\\text{sp hữu cơ}} + m_{\\text{H}_2\\text{O}}$.",
-      "Ngữ liệu chùm thực tế: sản xuất phenol từ cumene ($M=120 \\rightarrow M_{\\text{phenol}}=94$ và acetone)."
+      "Ngữ liệu chùm thực tế: sản xuất phenol từ cumene ($M=120 \\rightarrow M_{\\text{phenol}}=94$ và acetone).",
+      "**Nhận diện 5 giây:** Cộng $\\text{Br}_2/\\text{H}_2$, thế Markovnikov, hoặc đếm số nhóm $-\\text{OH}$ alcohol, $-\\text{OH}$ phenol, $-\\text{COOH}$ qua tỉ lệ phản ứng với $\\text{Na}$ và $\\text{NaOH}$ (như Salbutamol, EGCG).",
+      "**Bản chất & Mẹo:** $\\text{Na}$ tác dụng mọi nhóm có H linh động ($-\\text{OH}$ alcohol, $-\\text{OH}$ phenol, $-\\text{COOH}$). $\\text{NaOH}$ chỉ tác dụng $-\\text{OH}$ phenol, $-\\text{COOH}$, và ester $-\\text{COO}-$ (**không** tác dụng $-\\text{OH}$ alcohol). Phenol sản xuất công nghiệp từ cumene và tạo tủa trắng $2,4,6$-tribromophenol với nước $\\text{Br}_2$.",
+      "**Bẫy chết người:** Nhầm alcohol có $-\\text{OH}$ gắn carbon no với phenol gắn trực tiếp vòng benzene; phenol **không** làm đổi màu quỳ tím dù có tính acid yếu."
     ],
     "miniExample": "Từ $120\\text{ kg}$ cumene ($1\\text{ kmol}$), hiệu suất 80% thu được $1 \\times 94 \\times 0,8 = 75,2\\text{ kg}$ phenol."
   },
@@ -46,7 +49,9 @@
     "focus": "Trọng tâm TSA: Đọc phổ khối lượng MS (ethanol có $m/z$ lớn nhất $= 46$, peak cao nhất $= 31$ ứng với $[\\text{CH}_2\\text{OH}]^+$) và an toàn thí nghiệm hữu cơ.",
     "tips": [
       "Bỏng phenol: rửa nhiều lần bằng glycerol cho đến khi da bình thường, rồi rửa nước sạch và băng bằng bông tẩm glycerol.",
-      "Nitro hóa phenol tạo picric acid: làm trong tủ hút, làm lạnh trong nước đá trước khi nhỏ từ từ $\\text{HNO}_3$ đặc, nút bông tẩm $\\text{NaOH}$."
+      "Nitro hóa phenol tạo picric acid: làm trong tủ hút, làm lạnh trong nước đá trước khi nhỏ từ từ $\\text{HNO}_3$ đặc, nút bông tẩm $\\text{NaOH}$.",
+      "**Đếm nhóm chức đa chức (như EGCG):** $1\\text{ mol EGCG}$ (8 nhóm $-\\text{OH}$ phenol + 1 ester của carboxylic acid với alcohol) phản ứng tối đa $8 + 1 = 9\\text{ mol NaOH}$.",
+      "**Bẫy Đúng/Sai:** Phenol không làm đổi màu quỳ tím; $\\text{NaOH}$ không phản ứng với $-\\text{OH}$ alcohol."
     ],
     "miniExample": "Đốt cháy ethanol chỉ lấy tối đa 1 mL cồn vào bát sứ, dùng que đóm dài châm lửa và tuyệt đối không rót thêm cồn khi đang có ngọn lửa."
   },

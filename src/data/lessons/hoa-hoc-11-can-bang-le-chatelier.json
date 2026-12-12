@@ -32,7 +32,10 @@
     "tips": [
       "Bước 1: Luôn quy đổi hết về nồng độ mol/L ($C = n/V$), rất hay quên chia thể tích bình $V$.",
       "Bước 2: Trừ/cộng dòng phản ứng theo đúng hệ số phương trình hóa học.",
-      "Bước 3: Thay nồng độ ở dòng cân bằng vào biểu thức $K_C$."
+      "Bước 3: Thay nồng độ ở dòng cân bằng vào biểu thức $K_C$.",
+      "**Nhận diện 5 giây:** Dự đoán chuyển dịch cân bằng Le Chatelier (tổng hợp $\\text{NH}_3$), tính $\\text{pH}$ hoặc đọc đồ thị **bước nhảy chuẩn độ**.",
+      "**Bản chất & Mẹo:** Tăng $T \\to$ chiều thu nhiệt ($\\Delta H > 0$); tăng $p \\to$ chiều giảm mol khí. Chất xúc tác **không làm chuyển dịch cân bằng**. Chọn chỉ thị chuẩn độ: khoảng đổi màu nằm gọn trong bước nhảy $\\text{pH}$ (chuẩn độ $\\text{HCl}$ bằng $\\text{NaOH}$ bước nhảy $\\text{pH} \\approx 4-10$ nên dùng phenolphthalein hay methyl da cam đều được).",
+      "**Bẫy chết người:** Thay đổi áp suất lên hệ không có khí hoặc có $\\Delta n_{\\text{khí}} = 0$ sẽ **không làm chuyển dịch cân bằng**."
     ],
     "miniExample": "Nạp 1,0 mol $\\text{H}_2$ và 1,0 mol $\\text{I}_2$ vào bình 2 L ($C_0 = 0,5\\text{ M}$). Khi đạt cân bằng với hiệu suất 80%: $[\\text{H}_2] = [\\text{I}_2] = 0,1\\text{ M}$; $[\\text{HI}] = 0,8\\text{ M} \\Rightarrow K_C = 0,8^2 / (0,1 \\times 0,1) = 64$."
   },
@@ -40,7 +43,9 @@
     "focus": "Trọng tâm TSA: Phân tích hiện tượng thí nghiệm bình khí $\\text{NO}_2/\\text{N}_2\\text{O}_4$ khi thay đổi nhiệt độ, áp suất và phân biệt yếu tố làm đổi $K_C$ với yếu tố chỉ làm chuyển dịch cân bằng.",
     "tips": [
       "Tăng áp suất chỉ làm chuyển dịch cân bằng khi tổng hệ số khí hai vế khác nhau ($\\Delta n_{\\text{khí}} \\ne 0$).",
-      "Thay đổi áp suất hoặc nồng độ làm chuyển dịch cân bằng nhưng hằng số $K_C$ KHÔNG đổi nếu nhiệt độ giữ nguyên."
+      "Thay đổi áp suất hoặc nồng độ làm chuyển dịch cân bằng nhưng hằng số $K_C$ KHÔNG đổi nếu nhiệt độ giữ nguyên.",
+      "**Đọc đồ thị chuẩn độ & Le Chatelier:** Điểm tương đương ($n_{\\text{H}^+} = n_{\\text{OH}^-}$) nằm giữa bước nhảy $\\text{pH}$ thẳng đứng; xúc tác chỉ giúp nhanh đạt cân bằng.",
+      "**Bẫy All-or-Nothing:** Thay đổi áp suất khi $\\Delta n_{\\text{khí}} = 0$ không làm dịch chuyển cân bằng."
     ],
     "miniExample": "Khi nén pit-tông bình chứa $2\\text{NO}_2 \\rightleftharpoons \\text{N}_2\\text{O}_4$ ở nhiệt độ không đổi: màu khí nhạt dần (chiều giảm mol khí) nhưng $K_C$ không đổi."
   },

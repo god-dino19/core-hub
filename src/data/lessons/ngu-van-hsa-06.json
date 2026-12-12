@@ -6,7 +6,13 @@
   "examScope": "HSA_ONLY",
   "title": "Chuyên đề HSA 06: Đọc hiểu Truyện ngắn & Kí văn học ngoài SGK",
   "estimatedMinutes": 15,
-  "tags": ["Ngữ văn 12", "HSA", "Đọc hiểu truyện ngắn", "Kí văn học", "Ngoài SGK"],
+  "tags": [
+    "Ngữ văn 12",
+    "HSA",
+    "Đọc hiểu truyện ngắn",
+    "Kí văn học",
+    "Ngoài SGK"
+  ],
   "essence3Min": "Ngữ liệu văn xuôi nghệ thuật trong đề HSA thường là một **đoạn trích truyện ngắn hiện đại** hoặc **tản văn, bút kí, hồi kí văn học ngoài SGK** (khoảng 350–600 chữ). Do không được học trước nội dung toàn tác phẩm, thí sinh dễ bị mất điểm ở các câu hỏi về **ngôi kể, điểm nhìn trần thuật, tâm lý nhân vật** và **ý nghĩa chi tiết nghệ thuật**.\n\nĐể đọc hiểu nhanh và chính xác văn bản tự sự – kí, hãy bám sát **4 trục phân tích cốt lõi**:\n\n1. **Ngôi kể & Điểm nhìn trần thuật:** Phân biệt **ngôi thứ nhất** (*tôi, chúng tôi* — tạo độ chân thực, trực tiếp bộc lộ nội tâm nhưng giới hạn hiểu biết) và **ngôi thứ ba** (người kể giấu mặt). Đặc biệt theo chuẩn GDPT 2018, đề HSA rất hay hỏi về **sự dịch chuyển điểm nhìn** (từ điểm nhìn bên ngoài quan sát hành động sang điểm nhìn bên trong thấu thị tâm lý nhân vật).\n2. **Tình huống & Xung đột:** Tìm xem đoạn trích xoay quanh *tình huống nhận thức*, *tình huống hành động* hay *tình huống tâm lý* nào. Xung đột có thể diễn ra giữa người với người, hoặc ngay trong nội tâm một nhân vật.\n3. **Chi tiết nghệ thuật đắt giá (Điểm sáng):** Trong truyện ngắn và kí, một chi tiết nhỏ (ánh mắt, đồ vật kỷ niệm, câu nói bỏ lửng, tiếng động trong đêm) thường mang sức nặng khái quát tính cách hoặc chủ đề. Cần đọc kỹ câu văn ngay trước và sau chi tiết đó.\n4. **Phân biệt Truyện ngắn vs. Kí văn học:** Truyện ngắn dựa trên **hư cấu nghệ thuật**, có cốt truyện và nhân vật; Kí văn học (bút kí, tùy bút, tản văn) dựa trên **người thật, việc thật** kết hợp cảm xúc, suy ngẫm trực tiếp của cái tôi tác giả.\n\n### Bảng đối chiếu kỹ năng xử lý câu hỏi Truyện ngắn & Kí HSA\n| Khía cạnh hỏi | Dấu hiệu nhận diện trong đoạn trích | Cách xác định đáp án chính xác | Bẫy thường gặp |\n| --- | --- | --- | --- |\n| **Ngôi kể & Điểm nhìn** | Đại từ xưng hô (*tôi* vs tên riêng); động từ tâm lý (*nghĩ thầm, cảm thấy*) | Xác định ai đang quan sát và suy nghĩ ở đoạn văn được hỏi | Nhầm lời độc thoại nội tâm của nhân vật thành lời người kể chuyện |\n| **Tính cách / Tâm lý nhân vật** | Lời thoại, cử chỉ, hành động lặp lại, phản ứng trước biến cố | Kết hợp hành động bề ngoài với suy nghĩ bên trong (nếu có) | Đánh giá phiến diện theo một câu nói mỉa mai hoặc lúc nóng giận |\n| **Ý nghĩa chi tiết** | Chi tiết được miêu tả kỹ, đặt ở đầu/cuối đoạn hoặc gây bước ngoặt | Xem chi tiết đó làm thay đổi nhận thức/cảm xúc nhân vật thế nào | Chỉ giải thích nghĩa đen vật lý của đồ vật/hành động |\n| **Đặc trưng thể loại Kí** | Ghi chép sự việc thực, có địa danh/thời gian, xen bình luận trữ tình | Chú ý sự kết hợp giữa **tính xác thực** và **cái tôi trữ tình** | Nhầm tản văn giàu cảm xúc với truyện ngắn có cốt truyện hư cấu |",
   "coreFormulas": [
     {
@@ -29,7 +35,10 @@
     "focus": "Xác định ngôi kể, điểm nhìn, tâm lý nhân vật, ý nghĩa chi tiết và đặc trưng thể loại trong đoạn trích truyện ngắn hoặc kí ngoài SGK.",
     "tips": [
       "Khi câu hỏi hỏi về *\"lời nửa trực tiếp\"* hoặc *\"độc thoại nội tâm\"*, hãy tìm các câu không có dấu ngoặc kép nhưng mang giọng điệu, suy nghĩ riêng của nhân vật.",
-      "Với đoạn trích tản văn/bút kí, luôn tìm câu văn chốt lại suy ngẫm triết lý của tác giả ở cuối đoạn."
+      "Với đoạn trích tản văn/bút kí, luôn tìm câu văn chốt lại suy ngẫm triết lý của tác giả ở cuối đoạn.",
+      "**Quy trình đọc tốc độ 3 giai đoạn (5 chùm đọc hiểu HSA):** (1) *Macro-Skimming* (60–90s): đọc tiêu đề, sapo, câu đầu & cuối mỗi đoạn dựng bản đồ đoạn; (2) *Đọc câu hỏi & phân loại từ khóa* (cố định: tên riêng, số liệu, năm vs linh hoạt: từ đồng nghĩa; chú ý **KHÔNG / NGOẠI TRỪ**); (3) *Micro-Scanning* ziczac vào đúng đoạn, tự dự đoán đáp án trước khi nhìn A/B/C/D.",
+      "**Mã thể loại 5 nhóm văn bản ngoài SGK:** Thơ (chủ thể trữ tình, vần–nhịp, biểu tượng, mạch cảm xúc); Truyện (tình huống, ngôi kể/điểm nhìn, nhân vật, chi tiết đắt); Kí/Kịch (cái tôi uyên bác + sự thật / chỉ dẫn sân khấu, xung đột, lời thoại); Nghị luận (luận đề, luận điểm, lý lẽ, bằng chứng); Thông tin (sapo, cấu trúc nhân–quả/thời gian, đa phương thức).",
+      "**Khuôn mẫu 4 câu Đọc hiểu & Dàn ý khung:** Câu 1–2 (Nhận biết): trả lời thẳng, trích nguyên văn; Câu 3 (Thông hiểu): Khái quát $\\to$ Giải thích từ khóa $\\to$ Thông điệp (Tu từ đủ 3 vế: gọi tên + nghệ thuật + nội dung); Câu 4 (Vận dụng): Quan điểm + 3 tầng Nhận thức – Thái độ – Hành động. NLXH: Mở – Giải thích – Phân tích & dẫn chứng 2025–2026 – Phản đề – Bài học."
     ],
     "miniExample": "Trong đoạn truyện ngắn ngôi thứ ba: *\"Bà cụ lặng lẽ nhìn theo bóng chiếc xe khuất dần cuối ngõ. Trong lồng ngực, một khoảng trống quen thuộc lại ùa về\"*, người kể chuyện ngôi thứ ba đã **dịch chuyển từ điểm nhìn bên ngoài (nhìn theo) vào điểm nhìn bên trong (cảm nhận khoảng trống trong lồng ngực)**."
   },

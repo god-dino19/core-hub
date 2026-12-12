@@ -30,7 +30,8 @@
     "focus": "Nhận diện nhanh 6 bẫy từ khóa (tỉ trọng vs. tuyệt đối, tăng chung vs. liên tục, 5 thuật ngữ nông nghiệp, từ tuyệt đối hóa).",
     "tips": [
       "Cảnh giác tuyệt đối với bẫy \"tỉ trọng giảm\" ≠ \"giá trị tuyệt đối giảm\" và \"tăng chung\" ≠ \"tăng liên tục\".",
-      "Gặp mệnh đề dài trong câu Đúng/Sai: gạch chéo tách từng vế kiểm chứng độc lập, soi kỹ các từ tuyệt đối hóa."
+      "Gặp mệnh đề dài trong câu Đúng/Sai: gạch chéo tách từng vế kiểm chứng độc lập, soi kỹ các từ tuyệt đối hóa.",
+      "**4 Bẫy từ khóa & Kỹ thuật ba-rem 0,25đ:** (1) Tỉ trọng $\\%$ giảm (vd nông nghiệp $18\\% \\to 12\\%$) không có nghĩa giá trị tuyệt đối giảm; (2) Tốc độ tăng trưởng cao nhất $\\neq$ quy mô lớn nhất; (3) *Thâm canh* (vốn/KHKT tăng năng suất) vs *Chuyên canh* (vùng hàng hóa) vs *Xen canh* (nhiều cây cùng lúc) vs *Tăng vụ* (nhiều vụ/năm); (4) Từ tuyệt đối (*hoàn toàn không mưa, duy nhất*) hầu như Sai. Tự luận 0,25đ: đặt từ khóa đầu dòng, chia gạch đầu dòng (`-` ý lớn, `+` ý nhỏ); giải mã đúng *Trình bày* / *Giải thích* (3 tầng) / *Phân tích* / *So sánh* (có cả giống & khác) / *Chứng minh* (dẫn chứng định danh)."
     ],
     "miniExample": "Tỉ trọng nông nghiệp trong GDP giảm từ 14% xuống 11,5% nhưng giá trị sản xuất nông nghiệp vẫn tăng trưởng dương do công nghiệp – dịch vụ tăng nhanh hơn."
   },

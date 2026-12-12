@@ -7,7 +7,12 @@
   "examScope": "TSA_ONLY",
   "visualModelId": "phys-circuit-lever-lab",
   "estimatedMinutes": 20,
-  "tags": ["KHTN TSA", "Thiết kế thí nghiệm", "Đối chứng", "Biến gây nhiễu"],
+  "tags": [
+    "KHTN TSA",
+    "Thiết kế thí nghiệm",
+    "Đối chứng",
+    "Biến gây nhiễu"
+  ],
   "essence3Min": "Mô-đun 4 ánh xạ trọn vẹn **Chủ đề 8 (Phân tích thí nghiệm)** trong Cẩm nang TSA:\n\n- **Bước 1 — Phân tách \"Bộ ba biến số\":**\n  1. **Biến độc lập:** Yếu tố nguyên nhân nhà nghiên cứu chủ động thay đổi giữa các lô (mỗi phép so sánh cặp hợp lệ chỉ thay đổi **duy nhất 1 biến độc lập**).\n  2. **Biến phụ thuộc:** Đại lượng kết quả đem đi đo và ghi vào bảng/đồ thị.\n  3. **Biến kiểm soát:** Toàn bộ thông số nền (nhiệt độ, pH, thể tích, ánh sáng) phải khóa cố định như nhau ở mọi lô.\n- **Bước 2 — Nhóm đối chứng (Control Group):** Đối chứng âm (không tác động biến độc lập $\\to$ chứng minh hiệu ứng không tự phát/tạp nhiễm) vs. Đối chứng dương (dùng tác nhân đã biết chắc gây hiệu ứng $\\to$ xác nhận hệ đo chuẩn).\n- **Bước 3 — Phát hiện biến gây nhiễu:** Nếu hai lô khác nhau đồng thời ở 2 thông số trở lên, kết luận quy nguyên nhân cho một yếu tố đơn lẻ lập tức vô hiệu.",
   "coreFormulas": [
     {
@@ -20,7 +25,8 @@
     "focus": "2 Bài tập minh họa chuẩn TSA kèm lời giải từng bước (Ánh xạ Chủ đề 8):",
     "tips": [
       "**Bài tập minh họa 4.1 (Phơi nhiễm từ trường lên vi khuẩn):** 2 chủng vi khuẩn (*S. aureus* và *E. coli*), cùng $10\\text{ mL}$ môi trường pH $7{,}0$, cấy $10^6\\text{ CFU/mL}$, giữ $37\\ ^\\circ\\text{C}$, chia 4 lô: $0\\text{ mT}$ (Lô 1), $50, 150, 300\\text{ mT}$ (Lô 2–4) trong $8\\text{ giờ}$.\n  - *(a) Bộ ba biến số:* Biến độc lập: cường độ từ trường ($0, 50, 150, 300\\text{ mT}$) và chủng vi khuẩn. Biến phụ thuộc: mật độ tế bào sống sau 8h (CFU/mL). Biến kiểm soát: thể tích $10\\text{ mL}$, pH $7{,}0$, mật độ cấy $10^6$, nhiệt độ $37\\ ^\\circ\\text{C}$, thời gian 8h. Đối chứng âm: Lô 1 ($0\\text{ mT}$).\n  - *(b) Biến gây nhiễu:* Nếu Lô 4 ($300\\text{ mT}$) tỏa nhiệt làm ống tăng lên $43\\ ^\\circ\\text{C}$ còn Lô 1 ở $37\\ ^\\circ\\text{C}$ thì kết luận \"từ trường $300\\text{ mT}$ ức chế vi khuẩn\" **không hợp lệ**, vì nhiệt độ $43\\ ^\\circ\\text{C}$ là biến gây nhiễu (không tách bạch được tác động từ trường khỏi sốc nhiệt).",
-      "**Bài tập minh họa 4.2 (Miễn dịch ấu trùng san hô với lợi khuẩn):** 3 nghiệm thức ($n = 5$ đĩa, 100 ấu trùng/đĩa): (1) Đối chứng (nước biển sạch); (2) Gây bệnh (thêm *Vibrio coralliilyticus* $\\to$ 100% chết sau 24h); (3) Lợi khuẩn (thêm chủng S4 $\\to$ sống bình thường).\n  - *Bổ sung cần thiết:* Muốn chứng minh lợi khuẩn S4 bảo vệ ấu trùng khi bị *V. coralliilyticus* tấn công, bắt buộc bổ sung **Lô (4): Lợi khuẩn S4 + tác nhân gây bệnh *V. coralliilyticus***, sau đó đối chiếu tỷ lệ sống của Lô (4) với **Lô (2) làm đối chứng dương** (khẳng định độc lực mầm bệnh) và **Lô (1) làm đối chứng âm**."
+      "**Bài tập minh họa 4.2 (Miễn dịch ấu trùng san hô với lợi khuẩn):** 3 nghiệm thức ($n = 5$ đĩa, 100 ấu trùng/đĩa): (1) Đối chứng (nước biển sạch); (2) Gây bệnh (thêm *Vibrio coralliilyticus* $\\to$ 100% chết sau 24h); (3) Lợi khuẩn (thêm chủng S4 $\\to$ sống bình thường).\n  - *Bổ sung cần thiết:* Muốn chứng minh lợi khuẩn S4 bảo vệ ấu trùng khi bị *V. coralliilyticus* tấn công, bắt buộc bổ sung **Lô (4): Lợi khuẩn S4 + tác nhân gây bệnh *V. coralliilyticus***, sau đó đối chiếu tỷ lệ sống của Lô (4) với **Lô (2) làm đối chứng dương** (khẳng định độc lực mầm bệnh) và **Lô (1) làm đối chứng âm**.",
+      "**Kỹ năng TSA #8 (Thiết kế thí nghiệm Biến & Đối chứng):** Chỉ thay đổi **duy nhất 1 biến độc lập**, giữ cố định toàn bộ biến kiểm soát ($T, \\text{pH}$, thể tích, nồng độ), đo kết quả ở biến phụ thuộc. Mẫu đối chứng âm thay enzyme/tác nhân bằng **nước cất** hoặc **enzyme đã đun sôi mất hoạt tính** để chứng minh phản ứng không tự xảy ra."
     ],
     "miniExample": "Phân biệt: Biến kiểm soát là *thông số giữ không đổi* (như $37\\ ^\\circ\\text{C}$, pH $7{,}0$), còn Nhóm đối chứng là *một lô mẫu vật lý* để đối chiếu nền."
   },

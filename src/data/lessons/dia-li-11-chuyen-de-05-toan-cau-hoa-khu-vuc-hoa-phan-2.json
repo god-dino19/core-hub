@@ -31,7 +31,8 @@
     "focus": "Mảng nội dung giàu ngữ liệu mới nhất cho chùm 3 câu hỏi HSA (trích báo cáo FAO, IEA, UN-Water, WEF và sự kiện Công ước Hà Nội 2025).",
     "tips": [
       "Khi đọc ngữ liệu IEA 2025, chú ý hai điểm: động lực tăng nhu cầu điện (xe điện, làm mát, trung tâm dữ liệu AI) và điểm nghẽn tinh chế 19/20 khoáng sản chiến lược.",
-      "Công ước Hà Nội (10/2025) là công ước toàn cầu đầu tiên của LHQ về chống tội phạm mạng sau hơn hai thập kỷ."
+      "Công ước Hà Nội (10/2025) là công ước toàn cầu đầu tiên của LHQ về chống tội phạm mạng sau hơn hai thập kỷ.",
+      "**4 Bẫy từ khóa & Kỹ thuật ba-rem 0,25đ:** (1) Tỉ trọng $\\%$ giảm (vd nông nghiệp $18\\% \\to 12\\%$) không có nghĩa giá trị tuyệt đối giảm; (2) Tốc độ tăng trưởng cao nhất $\\neq$ quy mô lớn nhất; (3) *Thâm canh* (vốn/KHKT tăng năng suất) vs *Chuyên canh* (vùng hàng hóa) vs *Xen canh* (nhiều cây cùng lúc) vs *Tăng vụ* (nhiều vụ/năm); (4) Từ tuyệt đối (*hoàn toàn không mưa, duy nhất*) hầu như Sai. Tự luận 0,25đ: đặt từ khóa đầu dòng, chia gạch đầu dòng (`-` ý lớn, `+` ý nhỏ); giải mã đúng *Trình bày* / *Giải thích* (3 tầng) / *Phân tích* / *So sánh* (có cả giống & khác) / *Chứng minh* (dẫn chứng định danh)."
     ],
     "miniExample": "Số người đối mặt nạn đói giảm từ 673 triệu (2024) xuống 645 triệu (2025) → Tỉ lệ giảm = [(673 − 645) / 673] × 100 ≈ 4,2%."
   },

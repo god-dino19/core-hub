@@ -41,7 +41,8 @@
     "focus": "Hay hỏi bài toán đo đạc thực tế (khoảng cách hai tàu rời cảng theo hai hướng lệch góc, đo chiều cao tháp từ hai vị trí quan sát) và tính nhanh $R, r, h_a$ khi biết 3 cạnh.",
     "tips": [
       "Mẹo bấm máy Heron: lưu nửa chu vi $p$ vào biến A, nhập một mạch `sqrt(A(A-a)(A-b)(A-c))` ra diện tích $S$, chia $p$ ra $r$, lấy $abc/(4S)$ ra $R$.",
-      "Trước khi bấm lượng giác luôn liếc thanh trạng thái máy tính xem đang để Degree (D) hay Radian (R)."
+      "Trước khi bấm lượng giác luôn liếc thanh trạng thái máy tính xem đang để Degree (D) hay Radian (R).",
+      "**Nguyên tắc điền số HSA:** Viết số âm liền dấu `-1` (không viết `- 1`), phân số tối giản `-3/4`, tuyệt đối không ghi đơn vị vào ô trả lời."
     ],
     "miniExample": "Tam giác có 3 cạnh $13, 14, 15$: lưu $A = (13+14+15)/2 = 21$, bấm Heron ra $S = 84$, từ đó $R = (13\\cdot 14\\cdot 15)/(4\\cdot 84) = 65/8$."
   },
@@ -49,7 +50,8 @@
     "focus": "Thường cho bài toán hình phẳng gắn bối cảnh hàng hải, bản đồ địa chính hoặc bảng Đúng/Sai kiểm tra đồng thời 4 đại lượng ($BC, S, R, h_a$).",
     "tips": [
       "Chú ý góc phương vị (ví dụ \"hướng Bắc $30^\\circ$ Đông\" là tia lệch về phía Đông $30^\\circ$ so với trục Bắc) để xác định chính xác góc xen giữa hai hướng chuyển động.",
-      "Kiểm tra chéo bằng bất đẳng thức tam giác và quan hệ $h_a = \\frac{2S}{a}$ để loại nhanh đáp án vô lý."
+      "Kiểm tra chéo bằng bất đẳng thức tam giác và quan hệ $h_a = \\frac{2S}{a}$ để loại nhanh đáp án vô lý.",
+      "**Cơ chế chấm TSA (IRT 2 tham số & All-or-Nothing):** Câu khó mang trọng số cao hơn; câu nhiều ý (Đúng/Sai, Kéo-Thả, Chọn nhiều) sai 1 ý là mất trắng toàn bộ câu."
     ],
     "miniExample": "Tam giác $ABC$ có $AB=5, AC=8, \\widehat{A}=120^\\circ$: nhớ $\\cos 120^\\circ = -\\frac{1}{2}$ nên $BC^2 = 25 + 64 + 40 = 129$, còn $S = \\frac{1}{2}\\cdot 5\\cdot 8\\cdot \\frac{\\sqrt{3}}{2} = 10\\sqrt{3}$."
   },

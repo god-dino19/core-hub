@@ -6,7 +6,13 @@
   "examScope": "HSA_ONLY",
   "title": "Chuyên đề HSA 08: Đọc hiểu Văn bản thông tin tổng hợp & Chùm 5 câu HSA",
   "estimatedMinutes": 15,
-  "tags": ["Ngữ văn 12", "HSA", "Văn bản thông tin", "Chùm 5 câu", "Đọc hiểu tổng hợp"],
+  "tags": [
+    "Ngữ văn 12",
+    "HSA",
+    "Văn bản thông tin",
+    "Chùm 5 câu",
+    "Đọc hiểu tổng hợp"
+  ],
   "essence3Min": "Theo định hướng chương trình GDPT 2018 và cấu trúc đề thi HSA, **Văn bản thông tin tổng hợp** (thường viết về khoa học, công nghệ, môi trường, di sản văn hóa, xã hội học) đi kèm **chùm 5 câu hỏi liên hoàn** là phần phân hóa rõ rệt năng lực đọc hiểu thực tế. Văn bản có thể là văn bản thông tin đơn thuần hoặc **văn bản đa phương thức** (kết hợp đoạn văn với số liệu thống kê, bảng biểu, mốc thời gian).\n\nĐể tối ưu tốc độ và độ chính xác khi xử lý chùm 5 câu HSA, hãy áp dụng **Chiến thuật Đọc Quét – Định Vị – Đối Chiếu**:\n\n1. **Bước 1 — Đọc lướt cấu trúc (30 giây):** Đọc nhan đề, câu đầu mỗi đoạn và các con số/thuật ngữ in đậm để lập \"bản đồ vị trí\" (Đoạn 1: khái niệm/bối cảnh; Đoạn 2: nguyên nhân/cơ chế; Đoạn 3: số liệu tác động; Đoạn 4: giải pháp/triển vọng).\n2. **Bước 2 — Giải quyết chùm 5 câu theo đúng cấp độ tư duy:**\n   - **Câu 1–2 (Nhận biết thông tin tường minh):** Tìm từ khóa trong câu hỏi, quay lại đúng đoạn chứa từ khóa và đối chiếu nguyên văn. Không tự suy diễn.\n   - **Câu 3 (Mục đích / Phương thức biểu đạt / Cách trình bày dữ liệu):** Xác định văn bản dùng trình tự *thời gian, nhân quả, phân loại* hay *so sánh*; nhận diện phương thức **Thuyết minh** là chủ đạo (có thể kết hợp nghị luận hoặc tự sự).\n   - **Câu 4 (Suy luận logic từ văn bản):** Tìm mối liên hệ giữa hai thông tin nằm ở hai đoạn khác nhau, kiểm tra tính chính xác của phép so sánh tăng/giảm số liệu.\n   - **Câu 5 (Ý chính toàn bài / Thông điệp mở rộng):** Tổng hợp câu chủ đề các đoạn; loại trừ phương án chỉ đúng cho 1 đoạn nhỏ hoặc nói quá phạm vi văn bản.\n\n### Bảng phân tích cấu trúc Chùm 5 câu Văn bản thông tin HSA\n| Thứ tự câu | Cấp độ tư duy | Mục tiêu kiểm tra điển hình | Mẹo tránh bẫy HSA |\n| --- | --- | --- | --- |\n| **Câu 1** | Nhận biết (M1) | Phương thức biểu đạt chính / Mục đích văn bản / Thông tin chi tiết | Văn bản cung cấp tri thức khách quan luôn lấy **Thuyết minh** làm chính |\n| **Câu 2** | Nhận biết (M1) | Xác định chi tiết đúng/sai theo văn bản | Cẩn thận bẫy **đánh tráo con số, đơn vị** hoặc đổi *\"có thể\"* thành *\"chắc chắn\"* |\n| **Câu 3** | Thông hiểu (M2) | Ý nghĩa thuật ngữ / Tác dụng của việc dẫn số liệu hoặc trích dẫn chuyên gia | Trích dẫn số liệu/chuyên gia luôn nhằm **tăng tính khách quan, độ tin cậy** |\n| **Câu 4** | Thông hiểu – Vận dụng (M2–M3) | Suy luận nguyên nhân – kết quả hoặc đối chiếu dữ liệu | Không chọn đáp án đúng theo kiến thức ngoài đời nhưng **không có trong bài** |\n| **Câu 5** | Vận dụng (M3) | Nhan đề phù hợp nhất / Ý tưởng trung tâm toàn văn bản | Nhan đề chuẩn phải bao quát được **cả đối tượng và khía cạnh trọng tâm** |",
   "coreFormulas": [
     {
@@ -29,7 +35,10 @@
     "focus": "Xử lý trọn vẹn chùm 5 câu đọc hiểu văn bản thông tin tổng hợp (nhận diện chi tiết, kiểm tra số liệu, giải mã vai trò trích dẫn, suy luận logic và xác định ý chính toàn văn bản).",
     "tips": [
       "Luôn kiểm tra kỹ các câu hỏi phủ định (*\"Thông tin nào KHÔNG được đề cập...\"* hoặc *\"Nhận định nào SAI...\"*).",
-      "Nếu văn bản có nhiều mốc thời gian hoặc số liệu %, hãy gạch chân ngay khi đọc lần đầu để không mất thời gian tìm lại."
+      "Nếu văn bản có nhiều mốc thời gian hoặc số liệu %, hãy gạch chân ngay khi đọc lần đầu để không mất thời gian tìm lại.",
+      "**Quy trình đọc tốc độ 3 giai đoạn (5 chùm đọc hiểu HSA):** (1) *Macro-Skimming* (60–90s): đọc tiêu đề, sapo, câu đầu & cuối mỗi đoạn dựng bản đồ đoạn; (2) *Đọc câu hỏi & phân loại từ khóa* (cố định: tên riêng, số liệu, năm vs linh hoạt: từ đồng nghĩa; chú ý **KHÔNG / NGOẠI TRỪ**); (3) *Micro-Scanning* ziczac vào đúng đoạn, tự dự đoán đáp án trước khi nhìn A/B/C/D.",
+      "**Mã thể loại 5 nhóm văn bản ngoài SGK:** Thơ (chủ thể trữ tình, vần–nhịp, biểu tượng, mạch cảm xúc); Truyện (tình huống, ngôi kể/điểm nhìn, nhân vật, chi tiết đắt); Kí/Kịch (cái tôi uyên bác + sự thật / chỉ dẫn sân khấu, xung đột, lời thoại); Nghị luận (luận đề, luận điểm, lý lẽ, bằng chứng); Thông tin (sapo, cấu trúc nhân–quả/thời gian, đa phương thức).",
+      "**Khuôn mẫu 4 câu Đọc hiểu & Dàn ý khung:** Câu 1–2 (Nhận biết): trả lời thẳng, trích nguyên văn; Câu 3 (Thông hiểu): Khái quát $\\to$ Giải thích từ khóa $\\to$ Thông điệp (Tu từ đủ 3 vế: gọi tên + nghệ thuật + nội dung); Câu 4 (Vận dụng): Quan điểm + 3 tầng Nhận thức – Thái độ – Hành động. NLXH: Mở – Giải thích – Phân tích & dẫn chứng 2025–2026 – Phản đề – Bài học."
     ],
     "miniExample": "Trong câu hỏi chùm 5 câu: nếu Đoạn 1 nêu *\"Rác thải nhựa đại dương tăng 15%\"* và Đoạn 2 nêu *\"Giải pháp nhựa sinh học mới chỉ thay thế được 3%\"*, đáp án đúng phải phản ánh đúng khoảng cách thực tế, loại bỏ phương án nói *\"nhựa sinh học đã giải quyết triệt để ô nhiễm\"*."
   },
@@ -37,7 +46,12 @@
     {
       "id": "ngu-van-hsa-08-q1",
       "question": "[M1] Phương thức biểu đạt chính của một văn bản thông tin trình bày về *cơ chế hình thành hiện tượng El Nino và tác động của nó đến nông nghiệp Việt Nam* là gì?",
-      "options": ["Biểu cảm", "Thuyết minh", "Tự sự", "Nghị luận"],
+      "options": [
+        "Biểu cảm",
+        "Thuyết minh",
+        "Tự sự",
+        "Nghị luận"
+      ],
       "correctIndex": 1,
       "explanation": "Đáp án B (Thuyết minh): Văn bản nhằm cung cấp tri thức khoa học khách quan về bản chất, cơ chế và tác động của một hiện tượng tự nhiên nên phương thức biểu đạt chính là Thuyết minh."
     },

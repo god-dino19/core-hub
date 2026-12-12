@@ -7,7 +7,12 @@
   "examScope": "BOTH",
   "visualModelId": "casio-master-academy",
   "estimatedMinutes": 12,
-  "tags": ["Casio", "fx-580VN X", "fx-880BTG", "Kỹ năng phòng máy"],
+  "tags": [
+    "Casio",
+    "fx-580VN X",
+    "fx-880BTG",
+    "Kỹ năng phòng máy"
+  ],
   "essence3Min": "Khi bước vào phòng thi HSA & TSA, tốc độ bấm máy quyết định trực tiếp 3–5 câu ăn điểm nhanh. Sự khác biệt lớn nhất giữa hai dòng máy phổ biến nhất hiện nay:\n\n- **Mở ứng dụng:** `580` dùng `[MENU] + số (1..9)`, trong khi `880` dùng `[HOME]` rồi chọn icon App (`Calculate`, `Table`, `Equation`, `Vector`, `Statistics`, `Spreadsheet`).\n- **Đổi phân số ↔ thập phân:** `580` dùng phím `[S⇔D]`; `880` dùng `[FORMAT] → Decimal` hoặc bấm nhanh `[SHIFT] + [EXE]` để ra ngay số thập phân.\n- **Menu hàm nâng cao:** `580` gộp vào `[OPTN]`; `880` tách thành `[CATALOG]` (chèn công thức, hằng số, đổi đơn vị) và `[TOOLS]` (cấu hình trong App).\n- **Lưu biến nhớ:** `580` dùng `[STO] [A]`; `880` dùng `[VARIABLE]` chọn `A..F`.\n- **Đổi đơn vị góc Deg ↔ Rad:** `580` bấm `[SHIFT] [MENU] [2] [2]`; `880` bấm `[SETTINGS] → Calc Settings → Angle Unit → Radian`.",
   "coreFormulas": [
     {
@@ -34,14 +39,18 @@
   "hsaStream": {
     "focus": "Trọng tâm HSA: Câu điền đáp án số yêu cầu làm tròn thập phân — trên 880BTG bấm SHIFT + EXE để xuất thập phân tức thì.",
     "tips": [
-      "Luôn lưu các giá trị trung gian dài vào biến `A, B, C` để không mất độ chính xác 10 chữ số khi điền số HSA."
+      "Luôn lưu các giá trị trung gian dài vào biến `A, B, C` để không mất độ chính xác 10 chữ số khi điền số HSA.",
+      "**Nguyên tắc điền số HSA:** Viết số âm liền dấu `-1` (không viết `- 1`), phân số tối giản `-3/4`, tuyệt đối không ghi đơn vị vào ô trả lời.",
+      "**5 Lỗi Casio chết người:** (1) Quên chuyển đơn vị góc `Deg`/`Rad` khi bấm lượng giác hoặc đạo hàm/tích phân hàm lượng giác; (2) Dùng nhầm $s_x$ thay cho $\\sigma_x$ trong Thống kê ghép nhóm; (3) Quên dấu trừ ở $\\sqrt{x^2} = -x$ khi `CALC` $x = -10^6$; (4) Bấm $\\frac{d}{dx}$ tại điểm không khả vi/biên; (5) Nhập sai thứ tự `PreAns` và `Ans` khi trượt dãy truy hồi."
     ],
     "miniExample": "Chuyển Radian (`R`), tính $\\sin(\\pi/6) + \\cos(\\pi/3) = 1$, lưu vào `A`, tính $A^2 + 3A = 4$."
   },
   "tsaStream": {
     "focus": "Trọng tâm TSA: Chuyển đổi mượt giữa các App Calculate, Table, Equation và Spreadsheet trên 880BTG.",
     "tips": [
-      "Nếu câu hỏi vừa có Lượng giác (cần Rad) vừa có Vật lí góc pha (độ/rad), kiểm tra `Angle Unit` ngay trước khi bấm `EXE`."
+      "Nếu câu hỏi vừa có Lượng giác (cần Rad) vừa có Vật lí góc pha (độ/rad), kiểm tra `Angle Unit` ngay trước khi bấm `EXE`.",
+      "**Cơ chế chấm TSA (IRT 2 tham số & All-or-Nothing):** Câu khó mang trọng số cao hơn; câu nhiều ý (Đúng/Sai, Kéo-Thả, Chọn nhiều) sai 1 ý là mất trắng toàn bộ câu.",
+      "**Tối ưu Casio 580VN X ↔ 880BTG:** Thành thạo `TABLE` quét nghiệm/tích phân khuyết tham số, `STO -> A` cho xác suất Bayes, `Vector` cho $Oxyz$, `Statistics` ($sigma_x$) cho mẫu ghép nhóm, và `PreAns` cho dãy truy hồi."
     ],
     "miniExample": "Bấm nhầm `Deg` khi tính $\\int_0^{\\pi/2} \\sin x\\,dx$ là lỗi mất điểm phổ biến nhất phòng thi."
   },
@@ -49,21 +58,36 @@
     {
       "id": "casio1-q1",
       "question": "[M1] Trên máy tính Casio fx-880BTG, tổ hợp phím nào cho phép xuất ngay kết quả dạng số thập phân thay cho phân số/căn thức?",
-      "options": ["`[SHIFT]` + `[EXE]`", "`[ALPHA]` + `[EXE]`", "`[MENU]` + `[1]`", "`[STO]` + `[A]`"],
+      "options": [
+        "`[SHIFT]` + `[EXE]`",
+        "`[ALPHA]` + `[EXE]`",
+        "`[MENU]` + `[1]`",
+        "`[STO]` + `[A]`"
+      ],
       "correctIndex": 0,
       "explanation": "Trên fx-880BTG, `[SHIFT] + [EXE]` tương đương thao tác xấp xỉ thập phân nhanh (thay cho `[S⇔D]` trên 580VN X). Các phương án còn lại sai vì: `[ALPHA] + [EXE]` không có chức năng ép thập phân; `[MENU]` và `[STO]` là phím của dòng 580VN X, không dùng để xuất thập phân trên 880BTG."
     },
     {
       "id": "casio1-q2",
       "question": "[M1] Khi bấm đạo hàm hoặc tích phân chứa hàm lượng giác $\\sin x, \\cos x$, màn hình máy tính BẮT BUỘC phải hiển thị ký hiệu đơn vị góc nào?",
-      "options": ["`D` (Degree)", "`R` (Radian)", "`G` (Gradian)", "Không ảnh hưởng"],
+      "options": [
+        "`D` (Degree)",
+        "`R` (Radian)",
+        "`G` (Gradian)",
+        "Không ảnh hưởng"
+      ],
       "correctIndex": 1,
       "explanation": "Công thức $\\frac{d}{dx}(\\sin x) = \\cos x$ và $\\int \\sin x\\,dx = -\\cos x + C$ chỉ đúng khi $x$ đo bằng Radian (`R`). Nếu để `D` hoặc `G`, kết quả bị sai lệch theo hệ số $\\frac{\\pi}{180}$ hoặc $\\frac{\\pi}{200}$; do đó phương án không ảnh hưởng cũng sai."
     },
     {
       "id": "casio1-q3",
       "question": "[M1] Trên Casio fx-880BTG, để mở danh sách các ứng dụng (Calculate, Table, Equation, Vector, Spreadsheet...), người dùng bấm phím nào?",
-      "options": ["`[HOME]`", "`[CATALOG]`", "`[TOOLS]`", "`[FORMAT]`"],
+      "options": [
+        "`[HOME]`",
+        "`[CATALOG]`",
+        "`[TOOLS]`",
+        "`[FORMAT]`"
+      ],
       "correctIndex": 0,
       "explanation": "Trên fx-880BTG, `[HOME]` mở màn hình chính chứa toàn bộ các App (tương đương `[MENU]` trên 580VN X). `[CATALOG]` dùng chèn hàm/hằng số, `[TOOLS]` cấu hình trong App hiện tại, còn `[FORMAT]` dùng đổi định dạng hiển thị kết quả."
     },
@@ -82,14 +106,24 @@
     {
       "id": "casio1-q5",
       "question": "[M2] Khi tính giá trị biểu thức $T = \\int_0^{\\pi/2} \\sin x\\,dx$ nhưng quên chuyển máy từ chế độ `D` (Degree) sang `R` (Radian), kết quả máy tính hiển thị xấp xỉ bao nhiêu (làm tròn đến 4 chữ số thập phân)?",
-      "options": ["$1{,}0000$", "$0{,}0215$", "$0{,}5000$", "$1{,}5708$"],
+      "options": [
+        "$1{,}0000$",
+        "$0{,}0215$",
+        "$0{,}5000$",
+        "$1{,}5708$"
+      ],
       "correctIndex": 1,
       "explanation": "Ở chế độ `D`, máy tính hiểu $\\sin(x^\\circ) = \\sin\\left(\\frac{\\pi x}{180}\\right)$, nên $\\int_0^{\\pi/2} \\sin(x^\\circ)\\,dx = \\frac{180}{\\pi}\\left[1 - \\cos\\left(\\frac{\\pi^2}{360}\\right)\\right] \\approx 0{,}0215$. Giá trị $1{,}0000$ là kết quả đúng khi để chế độ `R`; $0{,}5000$ và $1{,}5708$ ($\\pi/2$) là các giá trị gây nhiễu."
     },
     {
       "id": "casio1-q6",
       "question": "[M2] Điền đáp án số: Cho $a = \\frac{\\sqrt{5} + 1}{2}$ và $b = \\ln(3)$. Lưu $a$ vào biến `A`, $b$ vào biến `B` rồi tính giá trị của $P = A^3 - B^2$ (làm tròn kết quả đến hàng phần trăm).",
-      "options": ["$3{,}03$", "$4{,}24$", "$1{,}21$", "$2{,}85$"],
+      "options": [
+        "$3{,}03$",
+        "$4{,}24$",
+        "$1{,}21$",
+        "$2{,}85$"
+      ],
       "correctIndex": 0,
       "explanation": "Ta có $A = \\frac{\\sqrt{5}+1}{2} \\approx 1{,}618033989$, suy ra $A^3 \\approx 4{,}236067977$. Với $B = \\ln(3) \\approx 1{,}098612289$, ta có $B^2 \\approx 1{,}206948961$. Vậy $P = A^3 - B^2 \\approx 3{,}029119... \\approx 3{,}03$. Các phương án $4{,}24$ ($\\approx A^3$), $1{,}21$ ($\\approx B^2$) và $2{,}85$ là các kết quả sai do tính thiếu hạng tử hoặc làm tròn thô."
     },
@@ -120,7 +154,12 @@
     {
       "id": "casio1-q9",
       "question": "[M3] Điền đáp án số: Trong một bài toán Vật lí – Toán liên môn, một chất điểm dao động điều hòa với li độ $x(t) = 4\\cos\\left(2\\pi t - \\frac{\\pi}{3}\\right)$ (cm). Một bạn bấm `x(0,25)` trên máy tính ở chế độ `R` nhưng sau đó quên đổi lại `D` khi tính $\\cos(60^\\circ)$ và nhập $\\cos(60)$ vào biểu thức $S = x(0{,}25) + 10\\cos(60)$. Giá trị $S$ sai lệch mà máy hiển thị (làm tròn đến 2 chữ số thập phân) là:",
-      "options": ["$-6{,}06$", "$8{,}46$", "$-9{,}52$", "$3{,}46$"],
+      "options": [
+        "$-6{,}06$",
+        "$8{,}46$",
+        "$-9{,}52$",
+        "$3{,}46$"
+      ],
       "correctIndex": 0,
       "explanation": "Ở chế độ `R`: $x(0{,}25) = 4\\cos\\left(\\frac{\\pi}{2} - \\frac{\\pi}{3}\\right) = 4\\cos\\left(\\frac{\\pi}{6}\\right) = 2\\sqrt{3} \\approx 3{,}4641016$. Khi bấm tiếp $\\cos(60)$ vẫn ở chế độ `R`, máy tính $\\cos(60\\text{ rad}) \\approx -0{,}95241298$. Do đó $S \\approx 3{,}4641016 + 10\\cdot(-0{,}95241298) = -6{,}060028... \\approx -6{,}06$. Giá trị $8{,}46$ là kết quả đúng khi dùng $\\cos(60^\\circ) = 0{,}5$; $-9{,}52$ là $10\\cos(60\\text{ rad})$; $3{,}46$ là $x(0{,}25)$."
     },

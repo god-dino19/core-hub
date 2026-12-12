@@ -64,7 +64,10 @@
     "tips": [
       "Phổ IR của ester: có đỉnh $\\text{C}=\\text{O}$ sắc nhọn vùng $1750\\text{–}1715\\text{ cm}^{-1}$ và hoàn toàn vắng mặt dải rộng $\\text{O}-\\text{H}$ vùng $3600\\text{–}2500\\text{ cm}^{-1}$.",
       "Nếu thấy $n_{\\text{NaOH phản ứng}} = 2 n_{\\text{ester đơn chức}}$ (hoặc $3 n_{\\text{hợp chất}}$ với aspirin), nghĩ ngay đến ester của phenol tạo muối + $\\text{H}_2\\text{O}$.",
-      "Tính khối lượng chất rắn khan: dùng thẳng $m_{\\text{rắn}} = m_{\\text{ester}} + m_{\\text{NaOH ban đầu}} - m_{\\text{alcohol}}$ (hoặc $- m_{\\text{H}_2\\text{O}}$ nếu là ester của phenol)."
+      "Tính khối lượng chất rắn khan: dùng thẳng $m_{\\text{rắn}} = m_{\\text{ester}} + m_{\\text{NaOH ban đầu}} - m_{\\text{alcohol}}$ (hoặc $- m_{\\text{H}_2\\text{O}}$ nếu là ester của phenol).",
+      "**Nhận diện 5 giây:** Thủy phân ester trong kiềm/acid, chỉ số xà phòng hóa chất béo, hoặc phân biệt Glucose, Fructose, Saccharose, Tinh bột, Cellulose.",
+      "**Mẹo giải nhanh:** (1) Chất rắn khan sau xà phòng hóa: $m_{\\text{rắn}} = m_{\\text{muối}} + m_{\\text{kiềm dư}}$ (không cộng alcohol bay hơi). (2) Ester của phenol $\\text{RCOOC}_6\\text{H}_4\\text{R}'$: $1\\text{ mol}$ phản ứng tối đa $2\\text{ mol NaOH}$ và sinh $1\\text{ mol H}_2\\text{O}$ (không tạo alcohol). (3) Glucose & Fructose đều tráng bạc trong $\\text{NH}_3$ (kiềm), nhưng dùng **nước $\\text{Br}_2$** phân biệt được vì chỉ Glucose làm mất màu $\\text{Br}_2$.",
+      "**Bẫy chết người:** (1) Nhầm Fructose làm mất màu nước $\\text{Br}_2$; (2) Quên cộng $m_{\\text{NaOH/KOH dư}}$ khi tính khối lượng chất rắn khan; (3) Nghĩ Tinh bột và Cellulose là đồng phân của nhau (chỉ số $n$ khác nhau nên **không** phải đồng phân)."
     ],
     "miniExample": "**Ngữ liệu Aspirin**: Aspirin (acetylsalicylic acid, $\\text{CH}_3\\text{COO}-\\text{C}_6\\text{H}_4-\\text{COOH}$, $M = 180$) là hợp chất tạp chức (chứa $-\\text{COOH}$ và ester của phenol). Khi đun nóng 1 mol aspirin với $\\text{NaOH}$ dư, phản ứng cần tối đa **3 mol** $\\text{NaOH}$ (1 mol trung hòa $-\\text{COOH}$ và 2 mol thủy phân nhóm ester của phenol)."
   },
@@ -72,7 +75,9 @@
     "focus": "Trọng tâm TSA: Phân tích phổ IR nhận diện nhóm chức ester so với carboxylic acid/alcohol, an toàn hóa chất với kiềm đặc và quy trình thủy phân ester.",
     "tips": [
       "Phân biệt phổ IR: Ester có $\\text{C}=\\text{O}$ ($1750\\text{–}1715\\text{ cm}^{-1}$) nhưng không có $\\text{O}-\\text{H}$ ($3600\\text{–}2500\\text{ cm}^{-1}$); Acid có cả $\\text{C}=\\text{O}$ lẫn dải rộng $\\text{O}-\\text{H}$ tù; Alcohol chỉ có $\\text{O}-\\text{H}$ ($3600\\text{–}3200\\text{ cm}^{-1}$).",
-      "Khi dùng $\\text{NaOH}$ đặc (40%) cần đeo kính bảo hộ, găng tay; nếu dính kiềm lên da phải xả ngay dưới vòi nước sạch tối thiểu 15 phút."
+      "Khi dùng $\\text{NaOH}$ đặc (40%) cần đeo kính bảo hộ, găng tay; nếu dính kiềm lên da phải xả ngay dưới vòi nước sạch tối thiểu 15 phút.",
+      "**Mẹo Ester & Carbohydrate:** Ester phenol ăn $2\\text{ NaOH}$ tạo $1\\text{ H}_2\\text{O}$; nước $\\text{Br}_2$ chỉ mất màu bởi Glucose (không mất màu bởi Fructose).",
+      "**Bẫy chết người:** Quên $m_{\\text{kiềm dư}}$ trong chất rắn khan sau cô cạn; nhầm Tinh bột và Cellulose là đồng phân."
     ],
     "miniExample": "Hợp chất $X$ có peak ion phân tử $m/z = 88$ và phổ IR có đỉnh mạnh ở $1740\\text{ cm}^{-1}$, không có tín hiệu ở $3600\\text{–}2500\\text{ cm}^{-1}$ $\\implies X$ chắc chắn là ester no, đơn chức, mạch hở $\\text{C}_4\\text{H}_8\\text{O}_2$."
   },

@@ -51,7 +51,11 @@
     "focus": "Xác định nhanh tâm, bán kính mặt cầu từ phương trình khai triển và tính khoảng cách $d(I, d)$ bằng Casio Vector 3D.",
     "tips": [
       "Khi gặp bài tương giao đường thẳng – mặt cầu, luôn tính $h = d(I, d) = \\frac{|[\\overrightarrow{IA}, \\vec{u}_d]|}{|\\vec{u}_d|}$ trước, không cần giải phương trình bậc hai tìm giao điểm.",
-      "Kiểm tra kỹ đơn vị câu hỏi (km, m) và yêu cầu đề bài hỏi quãng đường $L$ hay thời gian $t = L/v$."
+      "Kiểm tra kỹ đơn vị câu hỏi (km, m) và yêu cầu đề bài hỏi quãng đường $L$ hay thời gian $t = L/v$.",
+      "**Nhận diện 5 giây:** Tính góc giữa 2 đường thẳng/mặt phẳng, khoảng cách từ điểm đến mặt phẳng, khoảng cách 2 đường chéo nhau, hoặc phương trình mặt cầu $Oxyz$.",
+      "**Bản chất dễ hiểu:** Mọi đại lượng không gian quy về 3 phép toán vectơ: tích vô hướng $\\vec{u}\\cdot\\vec{v}$ (vuông góc, góc), tích có hướng $[\\vec{u}, \\vec{v}]$ (pháp tuyến, diện tích, thể tích), và công thức hình chiếu.",
+      "**Mẹo tọa độ hóa & Casio Vector:** Nếu hình chóp/lăng trụ có góc vuông ở đáy và cạnh bên vuông góc đáy (như $SA \\perp (ABCD)$), đặt gốc $O$ tại chân đường vuông góc để chuyển về $Oxyz$. Trên `fx-580VN X`: `MENU -> 5` (Vector) nhập `VctA, VctB, VctC`, bấm `OPTN` gọi tích có hướng/vô hướng. Trên `fx-880BTG`: `HOME -> Vector`, dùng `TOOLS / CATALOG` lấy `Dot Product` và `Abs`.",
+      "**Bẫy chết người:** (1) Nhầm $\\cos$ và $\\sin$: góc giữa 2 đường thẳng hoặc 2 mặt phẳng dùng $\\cos\\varphi = \\frac{|\\vec{n}_1 \\cdot \\vec{n}_2|}{|\\vec{n}_1||\\vec{n}_2|}$, nhưng góc giữa **đường thẳng và mặt phẳng** phải dùng $\\sin\\varphi = \\frac{|\\vec{u} \\cdot \\vec{n}|}{|\\vec{u}||\\vec{n}|}$; (2) Quên trị tuyệt đối ở tử số khiến góc ra tù (góc đường–đường, đường–mặt luôn thuộc $[0^\\circ; 90^\\circ]$)."
     ],
     "miniExample": "Mặt cầu tâm $I(1;2;-1), R=5$, khoảng cách từ $I$ đến $d$ là $h=3$. Độ dài dây cung cắt được là $L = 2\\sqrt{5^2-3^2} = 8$."
   },
@@ -59,7 +63,10 @@
     "focus": "Mô hình hóa thực tế: trạm radar kiểm soát không lưu, định vị theo kinh độ – vĩ độ trên mặt cầu Trái Đất và bài toán tìm điểm $M$ thỏa cực trị hình học.",
     "tips": [
       "Với bài toán cực trị dạng $MA + MB$ nhỏ nhất khi $M \\in (P)$: kiểm tra xem $A, B$ cùng phía hay khác phía với $(P)$ bằng cách thay tọa độ vào vế trái của $(P)$ rồi xét dấu tích.",
-      "Nếu $A, B$ cùng phía, lấy đối xứng $A'$ qua $(P)$ để quy về $A'B$."
+      "Nếu $A, B$ cùng phía, lấy đối xứng $A'$ qua $(P)$ để quy về $A'B$.",
+      "**Nhận diện & Tọa độ hóa:** Gắn hệ trục $Oxyz$ tại chân đường cao khi đáy có góc vuông để giải nhanh khoảng cách, góc và thể tích bằng Vector.",
+      "**Thao tác Casio 580/880:** Dùng chế độ Vector (`MENU 5` trên 580; `HOME -> Vector` trên 880) để tính nhanh tích có hướng, `Dot Product` và độ dài `Abs`.",
+      "**Bẫy Đúng/Sai kinh điển:** Nhầm $\\sin\\varphi$ thành $\\cos\\varphi$ khi tính góc giữa đường thẳng và mặt phẳng, hoặc quên trị tuyệt đối trên tử số."
     ],
     "miniExample": "Máy bay bay dọc đường thẳng $d$ qua vùng radar tâm $I$, bán kính $R=5\\text{ km}$. Nếu $d(I,d) = 3\\text{ km}$ thì quãng đường trong vùng phủ sóng là $2\\sqrt{25-9} = 8\\text{ km}$."
   },

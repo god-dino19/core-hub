@@ -56,7 +56,11 @@
     "focus": "Mảng ghi điểm tốc độ cao nhờ chế độ Vector 3D trên máy tính cầm tay Casio.",
     "tips": [
       "Trên Casio fx-580VN X: vào `MENU -> 5 -> 1 (VctA) -> 3 (3 chiều)`, nhập tiếp VctB qua `OPTN -> 1`, tính tích có hướng bằng `VctA × VctB` và tích vô hướng bằng `OPTN -> xuống -> 2 (Dot Product)`.",
-      "Trên Casio fx-880BTG: vào `HOME -> Vector -> TOOLS -> chọn VctA -> Dimensions -> 3 Dimensions -> Confirm`, sau đó gọi `CATALOG -> Vector -> Vector Calc` cho Dot Product, Cross Product, Angle và `CATALOG -> Numeric Calc -> Absolute Value` cho độ dài."
+      "Trên Casio fx-880BTG: vào `HOME -> Vector -> TOOLS -> chọn VctA -> Dimensions -> 3 Dimensions -> Confirm`, sau đó gọi `CATALOG -> Vector -> Vector Calc` cho Dot Product, Cross Product, Angle và `CATALOG -> Numeric Calc -> Absolute Value` cho độ dài.",
+      "**Nhận diện 5 giây:** Tính góc giữa 2 đường thẳng/mặt phẳng, khoảng cách từ điểm đến mặt phẳng, khoảng cách 2 đường chéo nhau, hoặc phương trình mặt cầu $Oxyz$.",
+      "**Bản chất dễ hiểu:** Mọi đại lượng không gian quy về 3 phép toán vectơ: tích vô hướng $\\vec{u}\\cdot\\vec{v}$ (vuông góc, góc), tích có hướng $[\\vec{u}, \\vec{v}]$ (pháp tuyến, diện tích, thể tích), và công thức hình chiếu.",
+      "**Mẹo tọa độ hóa & Casio Vector:** Nếu hình chóp/lăng trụ có góc vuông ở đáy và cạnh bên vuông góc đáy (như $SA \\perp (ABCD)$), đặt gốc $O$ tại chân đường vuông góc để chuyển về $Oxyz$. Trên `fx-580VN X`: `MENU -> 5` (Vector) nhập `VctA, VctB, VctC`, bấm `OPTN` gọi tích có hướng/vô hướng. Trên `fx-880BTG`: `HOME -> Vector`, dùng `TOOLS / CATALOG` lấy `Dot Product` và `Abs`.",
+      "**Bẫy chết người:** (1) Nhầm $\\cos$ và $\\sin$: góc giữa 2 đường thẳng hoặc 2 mặt phẳng dùng $\\cos\\varphi = \\frac{|\\vec{n}_1 \\cdot \\vec{n}_2|}{|\\vec{n}_1||\\vec{n}_2|}$, nhưng góc giữa **đường thẳng và mặt phẳng** phải dùng $\\sin\\varphi = \\frac{|\\vec{u} \\cdot \\vec{n}|}{|\\vec{u}||\\vec{n}|}$; (2) Quên trị tuyệt đối ở tử số khiến góc ra tù (góc đường–đường, đường–mặt luôn thuộc $[0^\\circ; 90^\\circ]$)."
     ],
     "miniExample": "Với $\\vec{u} = (2; -1; 2)$ và $\\vec{v} = (1; 2; -2)$, nhập vào Vector 3D và gọi Dot Product cho ngay $\\vec{u}\\cdot\\vec{v} = -4$."
   },
@@ -64,7 +68,10 @@
     "focus": "Thường ra bài toán thực tiễn về vị trí máy bay/drone/camera theo thời gian, tổng hợp 3 lực giữ vật cân bằng và cực trị tổng khoảng cách $MA + MB$.",
     "tips": [
       "Bài toán tổng hợp lực: hợp lực $\\vec{F} = \\vec{F}_1 + \\vec{F}_2 + \\vec{F}_3$, độ lớn bằng $|\\vec{F}|$. Nếu vật cân bằng thì $\\vec{F} = \\vec{0}$.",
-      "Bài toán cực trị $MA + MB$ với $M \\in (Oxy)$: kiểm tra dấu tích $z_A \\cdot z_B$. Nếu $z_A \\cdot z_B > 0$ ($A, B$ cùng phía), bắt buộc lấy $A'$ đối xứng $A$ qua $(Oxy)$ rồi tính $A'B$."
+      "Bài toán cực trị $MA + MB$ với $M \\in (Oxy)$: kiểm tra dấu tích $z_A \\cdot z_B$. Nếu $z_A \\cdot z_B > 0$ ($A, B$ cùng phía), bắt buộc lấy $A'$ đối xứng $A$ qua $(Oxy)$ rồi tính $A'B$.",
+      "**Nhận diện & Tọa độ hóa:** Gắn hệ trục $Oxyz$ tại chân đường cao khi đáy có góc vuông để giải nhanh khoảng cách, góc và thể tích bằng Vector.",
+      "**Thao tác Casio 580/880:** Dùng chế độ Vector (`MENU 5` trên 580; `HOME -> Vector` trên 880) để tính nhanh tích có hướng, `Dot Product` và độ dài `Abs`.",
+      "**Bẫy Đúng/Sai kinh điển:** Nhầm $\\sin\\varphi$ thành $\\cos\\varphi$ khi tính góc giữa đường thẳng và mặt phẳng, hoặc quên trị tuyệt đối trên tử số."
     ],
     "miniExample": "Cho $A(1;2;4)$ và $B(5;5;8)$ cùng phía $(Oxy)$ vì $z_A z_B = 32 > 0$. Lấy $A'(1;2;-4)$, suy ra $\\min(MA+MB) = A'B = 13$."
   },

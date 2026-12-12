@@ -52,7 +52,11 @@
     "focus": "Trọng tâm HSA là câu nhận diện đồ thị hàm số (đặc biệt hàm $y = \\frac{ax^2+bx+c}{x+d}$) và tìm số giao điểm của hai đồ thị.",
     "tips": [
       "Với câu nhận diện đồ thị hàm $y = \\frac{ax^2+bx+c}{x+d}$, đọc ngay TCĐ ($x = -d$), TCX và thay 1 điểm đẹp trên đồ thị để chốt hệ số cực nhanh.",
-      "Bài toán tương giao $f(x) = m$: cô lập $m$ nếu có thể rồi đếm số giao điểm với đường thẳng nằm ngang $y = m$ trên bảng biến thiên."
+      "Bài toán tương giao $f(x) = m$: cô lập $m$ nếu có thể rồi đếm số giao điểm với đường thẳng nằm ngang $y = m$ trên bảng biến thiên.",
+      "**Nhận diện 5 giây:** Gặp hàm phân thức bậc hai trên bậc nhất $y = \\frac{ax^2 + bx + c}{mx + n}$ ($a \\neq 0, m \\neq 0$) hoặc đồ thị có 1 tiệm cận đứng và 1 đường thẳng nghiêng làm tiệm cận xiên, yêu cầu tìm tham số $a, b, c, d$ hoặc tính tổng $a + b + c + d$.",
+      "**Bản chất dễ hiểu:** Khi $x \\to \\pm\\infty$, phần dư $\\frac{r}{mx + n} \\to 0$ nên đồ thị bám sát tiệm cận xiên $y = Ax + B$, với $A = \\lim_{x \\to \\pm\\infty} \\frac{f(x)}{x}$ và $B = \\lim_{x \\to \\pm\\infty} (f(x) - Ax)$.",
+      "**Mẹo giải nhanh & Casio (fx-580VN X / fx-880BTG):** Chia đa thức đưa về $y = Ax + B + \\frac{R}{mx + n}$ để đọc ngay TCX $y = Ax + B$ và TCĐ $x = -\\frac{n}{m}$. Trên Casio: nhập $\\frac{f(x)}{x}$ bấm `CALC` tại $x = 10^6$ để ra $A$, rồi tính $f(x) - A\\cdot x$ tại $x = 10^6$ để ra $B$ (kiểm tra thêm $x = -10^6$ nếu có căn $\\sqrt{x^2 + px + q}$).",
+      "**Bẫy Đúng/Sai & Cú pháp HSA:** (1) Hàm chứa căn đưa $x$ ra ngoài khi $x \\to -\\infty$ phải nhớ $\\sqrt{x^2} = |x| = -x$, quên dấu trừ sẽ mất 1 tiệm cận xiên; (2) TCĐ $x = x_0$ bị mất nếu $x_0$ đồng thời là nghiệm của tử thức triệt tiêu hết mẫu thức; (3) Điền số HSA viết số âm liền dấu `-1` (không viết `- 1`), phân số tối giản `-3/4`, không ghi đơn vị."
     ],
     "miniExample": "Đồ thị $y = \\frac{x^2-2x+4}{x-2} = x + \\frac{4}{x-2}$ có TCĐ $x = 2$, TCX $y = x$, suy ra tâm đối xứng là $I(2; 2)$."
   },
@@ -60,7 +64,10 @@
     "focus": "TSA hay ra bảng Đúng/Sai 4 mệnh đề khảo sát đầy đủ hàm bậc 2/bậc 1 (đạo hàm, tiệm cận, đơn điệu, tâm đối xứng).",
     "tips": [
       "Kiểm tra kỹ mệnh đề đơn điệu: bất kỳ khoảng nào chứa điểm gián đoạn $x_0$ của mẫu đều KHÔNG thể kết luận đồng biến/nghịch biến trên cả khoảng đó.",
-      "Kiểm tra tâm đối xứng bằng cách lấy giao điểm của TCĐ và TCX."
+      "Kiểm tra tâm đối xứng bằng cách lấy giao điểm của TCĐ và TCX.",
+      "**Nhận diện 5 giây & Bản chất:** Phân thức $2/1$ $y = \\frac{ax^2 + bx + c}{mx + n}$ có TCX $y = Ax + B$ khi $x \\to \\pm\\infty$; đọc ngược đồ thị từ TCĐ $x = -1$ và TCX $y = x + 1$ suy ngay $d = 1$ và $y = x + 1 + \\frac{R}{x + 1}$, dùng 1 điểm thuộc đồ thị chốt $R$.",
+      "**Thao tác Casio 580/880:** Tính $\\frac{f(x)}{x}$ tại $x = \\pm 10^6$ để tìm $A$, sau đó tính $f(x) - Ax$ tại $x = \\pm 10^6$ để tìm $B$.",
+      "**Bẫy All-or-Nothing TSA:** Đề Đúng/Sai thường bẫy ở hai nhánh $\\pm\\infty$ của hàm chứa $\\sqrt{x^2 + px + q}$ (cho hai tiệm cận xiên đối xứng nhau) và nghiệm trùng tử-mẫu làm triệt tiêu tiệm cận đứng."
     ],
     "miniExample": "Với $f(x) = \\frac{x^2-2x+4}{x-2}$, $f'(x) < 0$ trên $(0;2)$ và $(2;4)$, nhưng phát biểu \"nghịch biến trên $(0;4)$\" là **Sai** vì thiếu loại điểm $x=2$."
   },

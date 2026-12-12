@@ -6,7 +6,12 @@
   "scope": "TSA_ONLY",
   "estimatedMinutes": 15,
   "visualModelId": "math-stats-bayes",
-  "tags": ["Toán TSA", "Thống kê", "Box-Plot", "Đọc biểu đồ"],
+  "tags": [
+    "Toán TSA",
+    "Thống kê",
+    "Box-Plot",
+    "Đọc biểu đồ"
+  ],
   "essence3Min": "Một điểm rất đặc trưng của **Toán TSA** là đưa **biểu đồ cột chồng, biểu đồ tròn tỉ lệ, biểu đồ đường hoặc biểu đồ hộp râu (Box-Plot)** và hỏi 2–3 nhận định Đúng/Sai.\n\n1. **Biểu đồ hộp râu (Box-Plot)** tóm tắt 5 số đặc trưng của mẫu dữ liệu: **Min – $Q_1$ – $Q_2$ (Trung vị) – $Q_3$ – Max**:\n   - Phần **hộp chữ nhật** chứa **50% số liệu ở giữa** (từ $Q_1$ đến $Q_3$), chiều dài hộp chính là **Khoảng tứ phân vị** $\\Delta_Q = Q_3 - Q_1$.\n   - Giá trị ngoại lệ (Outlier): nằm ngoài đoạn $[Q_1 - 1{,}5\\Delta_Q;\\; Q_3 + 1{,}5\\Delta_Q]$.\n2. **Bẫy tỉ lệ phần trăm vs giá trị tuyệt đối:** Biểu đồ tròn chỉ cho biết **tỉ trọng (%)**; muốn so sánh **số lượng tuyệt đối** giữa 2 năm bắt buộc phải nhân với **tổng quy mô** từng năm!\n\n| Loại biểu đồ | Ý nghĩa trực quan | Bẫy hay gặp trong TSA |\n| --- | --- | --- |\n| Biểu đồ hộp (Box-Plot) | Đo độ tập trung & đối xứng qua $Q_1, Q_2, Q_3$ | Tưởng hộp dài hơn là có nhiều phần tử hơn (thực ra cùng chứa $50\\%$, chỉ là **phân tán** hơn!) |\n| Biểu đồ tròn | Cơ cấu phần trăm ($\\sum = 100\\%$) | Thấy % giảm đã vội kết luận số lượng tuyệt đối giảm |\n| Mẫu ghép nhóm | Dùng giá trị đại diện $c_i = \\frac{a_i + b_i}{2}$ | Quên bật `Frequency: ON` trên Casio hoặc chia nhầm tổng tần số |",
   "coreFormulas": [
     {
@@ -39,7 +44,10 @@
     "focus": "Đọc nhanh các mốc $Q_1, Q_2, Q_3$ trên biểu đồ hộp và phát hiện bẫy phần trăm vs số tuyệt đối trên biểu đồ đa lớp.",
     "tips": [
       "Trong Box-Plot, đường gạch giữa hộp là **Trung vị ($Q_2$)**, KHÔNG PHẢI trung bình cộng ($\\bar{x}$)!",
-      "Khi thấy 2 biểu đồ tròn của năm 2024 (tổng 1000 tỷ) và năm 2025 (tổng 1500 tỷ), luôn nhân % với tổng từng năm trước khi so sánh tăng/giảm."
+      "Khi thấy 2 biểu đồ tròn của năm 2024 (tổng 1000 tỷ) và năm 2025 (tổng 1500 tỷ), luôn nhân % với tổng từng năm trước khi so sánh tăng/giảm.",
+      "**Đọc nhanh Box-Plot & Ngoại lai:** Hai mép hộp là $Q_1$ và $Q_3$, vạch giữa hộp là trung vị $Q_2$, độ dài hộp là $\\Delta Q = Q_3 - Q_1$. Giá trị nằm ngoài $[Q_1 - 1,5\\Delta Q;\\; Q_3 + 1,5\\Delta Q]$ là **giá trị ngoại lai**.",
+      "**Thao tác Casio 580/880:** Bật `Frequency On`, nhập giá trị đại diện $c_i = \\frac{a_i+a_{i+1}}{2}$ và tần số $n_i$.",
+      "**Bẫy chí mạng:** Luôn lấy $\\sigma_x$ (chia $N$) theo chuẩn GDPT 2018, tuyệt đối không lấy $s_x$ (chia $N-1$)."
     ],
     "miniExample": "Một mẫu có $Q_1 = 20, Q_2 = 28, Q_3 = 36$. Khoảng tứ phân vị $\\Delta_Q = 16$. Điểm $x = 65 > 36 + 1{,}5 \\times 16 = 60$ là giá trị ngoại lệ."
   },
@@ -59,14 +67,24 @@
     {
       "id": "tsa-m05-q2",
       "question": "[M1] Trên một biểu đồ hộp (Box-Plot), phần hộp chữ nhật từ $Q_1$ đến $Q_3$ luôn chứa xấp xỉ bao nhiêu phần trăm số lượng quan sát của mẫu dữ liệu?",
-      "options": ["$50\\%$", "$25\\%$", "$75\\%$", "$68\\%$"],
+      "options": [
+        "$50\\%$",
+        "$25\\%$",
+        "$75\\%$",
+        "$68\\%$"
+      ],
       "correctIndex": 0,
       "explanation": "Theo định nghĩa tứ phân vị, $25\\%$ dữ liệu nhỏ hơn $Q_1$ và $25\\%$ dữ liệu lớn hơn $Q_3$, nên phần hộp ở giữa từ $Q_1$ đến $Q_3$ chứa đúng $50\\%$ số liệu. $25\\%$ là mỗi phần râu/nửa hộp; $75\\%$ là từ Min đến $Q_3$; $68\\%$ là quy tắc 1 độ lệch chuẩn của phân phối chuẩn."
     },
     {
       "id": "tsa-m05-q3",
       "question": "[M1] Số lượng xe bán được trong 4 quý của một cửa hàng lần lượt là $120, 150, 180, 150$ chiếc. Trên biểu đồ tròn biểu diễn cơ cấu doanh số cả năm, quý III ($180$ chiếc) ứng với cung tròn có số đo góc ở tâm là:",
-      "options": ["$108^\\circ$", "$90^\\circ$", "$72^\\circ$", "$120^\\circ$"],
+      "options": [
+        "$108^\\circ$",
+        "$90^\\circ$",
+        "$72^\\circ$",
+        "$120^\\circ$"
+      ],
       "correctIndex": 0,
       "explanation": "Tổng số xe cả năm là $120 + 150 + 180 + 150 = 600$ chiếc. Tỉ trọng quý III là $\\frac{180}{600} = 30\\%$. Số đo góc ở tâm là $30\\% \\times 360^\\circ = 108^\\circ$. Các góc $90^\\circ, 72^\\circ, 120^\\circ$ ứng với $25\\%, 20\\%, 33{,}3\\%$ đều sai."
     },
@@ -97,7 +115,12 @@
     {
       "id": "tsa-m05-q6",
       "question": "[M2] Điền đáp án số: Trên biểu đồ cột thống kê doanh thu (tỷ đồng) của 5 chi nhánh trong quý I lần lượt là $12, 18, 15, 25, 20$. Chi nhánh có doanh thu cao nhất đóng góp bao nhiêu phần trăm vào tổng doanh thu của cả 5 chi nhánh (làm tròn đến hàng phần mười)?",
-      "options": ["$27{,}8$", "$25{,}0$", "$22{,}2$", "$28{,}0$"],
+      "options": [
+        "$27{,}8$",
+        "$25{,}0$",
+        "$22{,}2$",
+        "$28{,}0$"
+      ],
       "correctIndex": 0,
       "explanation": "Tổng doanh thu 5 chi nhánh là $12 + 18 + 15 + 25 + 20 = 90$ tỷ đồng. Chi nhánh cao nhất đạt $25$ tỷ đồng, chiếm tỉ trọng $\\frac{25}{90} \\times 100\\% \\approx 27{,}777...\\% \\approx 27{,}8\\%$. $25{,}0$ là giá trị tuyệt đối (tỷ); $22{,}2$ là của chi nhánh $20$ tỷ; $28{,}0$ làm tròn sai."
     },

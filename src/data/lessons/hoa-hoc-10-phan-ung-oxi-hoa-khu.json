@@ -42,7 +42,10 @@
     "tips": [
       "Không cân bằng cả phương trình dài khi đề chỉ hỏi số mol khí hoặc lượng kim loại: viết thẳng $\\sum n_{e\\text{ nhường}} = \\sum n_{e\\text{ nhận}}$.",
       "Với hợp chất nhiều nguyên tố cùng đổi số oxi hóa như $\\text{FeS}_2$: coi cả phân tử có tổng số oxi hóa bằng $0$, khi lên $\\text{Fe}^{+3} + 2\\text{S}^{+4}$ sẽ nhường tổng cộng $11e$.",
-      "Chú ý thể tích khí ở đkc ($25\\ ^\\circ\\text{C}, 1\\text{ bar}$): $V = n \\times 24,79\\text{ L}$."
+      "Chú ý thể tích khí ở đkc ($25\\ ^\\circ\\text{C}, 1\\text{ bar}$): $V = n \\times 24,79\\text{ L}$.",
+      "**Nhận diện 5 giây:** Cân bằng oxi hóa–khử hoặc tính $\\Delta_r H^\\circ_{298}$ từ $\\Delta_f H^\\circ_{298}$ hoặc năng lượng liên kết $E_b$.",
+      "**Mẹo 2 công thức ngược chiều:** Theo **nhiệt tạo thành chuẩn** ($\\Delta_f H^\\circ_{298}$): **Sản phẩm trừ Chất đầu** ($\\Delta_f H^\\circ$ đơn chất bền $= 0$). Theo **năng lượng liên kết** ($E_b$): **Chất đầu trừ Sản phẩm** ($\\Delta_r H^\\circ_{298} = \\sum E_b(\\text{đầu}) - \\sum E_b(\\text{sp})$).",
+      "**Bẫy chết người:** Đảo ngược dấu 2 công thức trên hoặc quên nhân hệ số cân bằng. **Quy trình 3 bước Casio Bảo toàn (Hóa HSA/TSA):** (1) Quy đổi về mol: $n = \\frac{m}{M}$, $n_{\\text{khí (đkc)}} = \\frac{V}{24,79}$, $n = C_M\\cdot V$; (2) Chọn bảo toàn ngắn nhất: BTKL ($\\sum m_{\\text{trước}} = \\sum m_{\\text{sau}}$), BTE ($\\sum n_e\\text{ nhường} = \\sum n_e\\text{ nhận}$), BTĐT ($\\sum n_{\\text{cation}} z_+ = \\sum n_{\\text{anion}} |z_-|$); (3) Bấm hệ phương trình `MENU -> 9 -> 1` (580) hoặc `HOME -> Equation -> Simultaneous` (880)."
     ],
     "miniExample": "Hòa tan $6,4\\text{ g } \\text{Cu}$ ($0,1\\text{ mol}$) trong $\\text{HNO}_3$ đặc dư thu $\\text{NO}_2$: Bảo toàn e có $2n_{\\text{Cu}} = 1n_{\\text{NO}_2} \\Rightarrow n_{\\text{NO}_2} = 0,2\\text{ mol} \\Rightarrow V = 0,2 \\times 24,79 = 4,958\\text{ L}$."
   },
@@ -51,7 +54,9 @@
     "tips": [
       "Trong chuẩn độ $\\text{KMnO}_4$, bản thân $\\text{KMnO}_4$ tự làm chất chỉ thị màu (không màu $\\rightarrow$ hồng nhạt bền khi dư 1 giọt).",
       "Kiểm tra kỹ vai trò của acid ($\\\\text{HCl}, \\text{HNO}_3$): thường đóng đồng thời hai vai trò là chất oxi hóa (hoặc chất khử với $\\text{HCl}$) và môi trường tạo muối.",
-      "Cẩn thận tỉ lệ hệ số tối giản khi đề hỏi $a:b$ hay tổng $(a+b+c+d)$."
+      "Cẩn thận tỉ lệ hệ số tối giản khi đề hỏi $a:b$ hay tổng $(a+b+c+d)$.",
+      "**Phân biệt 2 công thức $\\Delta_r H^\\circ_{298}$:** Dùng $\\Delta_f H^\\circ$ lấy **Sản phẩm $-$ Đầu**; dùng $E_b$ lấy **Đầu $-$ Sản phẩm**.",
+      "**Bẫy chết người:** Quên nhân hệ số cân bằng hoặc đảo dấu công thức $E_b$."
     ],
     "miniExample": "Chuẩn độ $20,0\\text{ mL } \\text{FeSO}_4$ hết $15,0\\text{ mL } \\text{KMnO}_4\\ 0,02\\text{ M}$ ($3\\times 10^{-4}\\text{ mol}$). Bảo toàn e: $n_{\\text{FeSO}_4} = 5 \\times 3\\times 10^{-4} = 1,5\\times 10^{-3}\\text{ mol} \\Rightarrow C_M = \\frac{1,5\\times 10^{-3}}{0,020} = 0,075\\text{ M}$."
   },

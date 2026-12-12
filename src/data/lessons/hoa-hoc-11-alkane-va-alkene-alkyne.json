@@ -38,7 +38,10 @@
     "focus": "Trọng tâm HSA Q02: Đếm đồng phân (gồm đồng phân hình học cis–trans), phản ứng thế $\\text{AgNO}_3/\\text{NH}_3$ và đốt cháy nhanh.",
     "tips": [
       "Mốc đếm chuẩn: $\\text{C}_4\\text{H}_8$ có 3 đồng phân cấu tạo alkene (4 nếu tính cả cis–trans ở but-2-ene); $\\text{C}_5\\text{H}_8$ có 3 đồng phân alkyne (chỉ 2 alk-1-yne phản ứng $\\text{AgNO}_3/\\text{NH}_3$).",
-      "Đốt cháy: $n_{\\text{H}_2\\text{O}} > n_{\\text{CO}_2} \\Rightarrow$ alkane ($n_{\\text{alkane}} = n_{\\text{H}_2\\text{O}} - n_{\\text{CO}_2}$); $n_{\\text{CO}_2} = n_{\\text{H}_2\\text{O}} \\Rightarrow$ alkene; $n_{\\text{CO}_2} > n_{\\text{H}_2\\text{O}} \\Rightarrow$ alkyne ($n_{\\text{alkyne}} = n_{\\text{CO}_2} - n_{\\text{H}_2\\text{O}}$)."
+      "Đốt cháy: $n_{\\text{H}_2\\text{O}} > n_{\\text{CO}_2} \\Rightarrow$ alkane ($n_{\\text{alkane}} = n_{\\text{H}_2\\text{O}} - n_{\\text{CO}_2}$); $n_{\\text{CO}_2} = n_{\\text{H}_2\\text{O}} \\Rightarrow$ alkene; $n_{\\text{CO}_2} > n_{\\text{H}_2\\text{O}} \\Rightarrow$ alkyne ($n_{\\text{alkyne}} = n_{\\text{CO}_2} - n_{\\text{H}_2\\text{O}}$).",
+      "**Nhận diện 5 giây:** Cộng $\\text{Br}_2/\\text{H}_2$, thế Markovnikov, hoặc đếm số nhóm $-\\text{OH}$ alcohol, $-\\text{OH}$ phenol, $-\\text{COOH}$ qua tỉ lệ phản ứng với $\\text{Na}$ và $\\text{NaOH}$ (như Salbutamol, EGCG).",
+      "**Bản chất & Mẹo:** $\\text{Na}$ tác dụng mọi nhóm có H linh động ($-\\text{OH}$ alcohol, $-\\text{OH}$ phenol, $-\\text{COOH}$). $\\text{NaOH}$ chỉ tác dụng $-\\text{OH}$ phenol, $-\\text{COOH}$, và ester $-\\text{COO}-$ (**không** tác dụng $-\\text{OH}$ alcohol). Phenol sản xuất công nghiệp từ cumene và tạo tủa trắng $2,4,6$-tribromophenol với nước $\\text{Br}_2$.",
+      "**Bẫy chết người:** Nhầm alcohol có $-\\text{OH}$ gắn carbon no với phenol gắn trực tiếp vòng benzene; phenol **không** làm đổi màu quỳ tím dù có tính acid yếu."
     ],
     "miniExample": "Phân tử khối $\\text{Ag}_2\\text{C}_2 = 240\\text{ g/mol}$: tạo $24,0\\text{ g}$ kết tủa vàng nhạt ứng với $0,1\\text{ mol }\\text{C}_2\\text{H}_2$."
   },
@@ -46,7 +49,9 @@
     "focus": "Trọng tâm TSA: Thí nghiệm điều chế ethylene (từ $\\text{C}_2\\text{H}_5\\text{OH} + \\text{H}_2\\text{SO}_4$ đặc ở $170\\text{–}180\\ ^\\circ\\text{C}$) và acetylene (từ $\\text{CaC}_2 + \\text{H}_2\\text{O}$).",
     "tips": [
       "Điều chế ethylene luôn thêm đá bọt để sôi đều và đặt bông tẩm $\\text{NaOH}$ (hoặc dẫn qua bình $\\text{NaOH}$) để hấp thụ tạp khí $\\text{SO}_2, \\text{CO}_2$.",
-      "Nếu không hấp thụ $\\text{SO}_2$, chính $\\text{SO}_2$ sẽ làm mất màu nước $\\text{Br}_2$ và $\\text{KMnO}_4$, gây sai lệch kết luận."
+      "Nếu không hấp thụ $\\text{SO}_2$, chính $\\text{SO}_2$ sẽ làm mất màu nước $\\text{Br}_2$ và $\\text{KMnO}_4$, gây sai lệch kết luận.",
+      "**Đếm nhóm chức đa chức (như EGCG):** $1\\text{ mol EGCG}$ (8 nhóm $-\\text{OH}$ phenol + 1 ester của carboxylic acid với alcohol) phản ứng tối đa $8 + 1 = 9\\text{ mol NaOH}$.",
+      "**Bẫy Đúng/Sai:** Phenol không làm đổi màu quỳ tím; $\\text{NaOH}$ không phản ứng với $-\\text{OH}$ alcohol."
     ],
     "miniExample": "Monobromine hóa propane (127 °C, $as$) cho 96% 2-bromopropane và 4% 1-bromopropane (bromine chọn lọc cao hơn chlorine)."
   },

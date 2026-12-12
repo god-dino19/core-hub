@@ -55,7 +55,10 @@
     "focus": "Trọng tâm HSA Q02: Phân loại trùng hợp vs trùng ngưng, bẫy phân loại 3 nhóm tơ (tơ visco và tơ cellulose acetate là tơ bán tổng hợp), tính hệ số polymer hóa $n$ và tỉ lệ mắt xích đồng trùng hợp (buna-S / buna-N).",
     "tips": [
       "Tơ tự nhiên: bông, đay, gai, len lông cừu, tơ tằm. Tơ bán tổng hợp: tơ visco, tơ cellulose acetate. Tơ tổng hợp: nylon-6,6, capron, nitron (olon).",
-      "Keo dán kết dính bề mặt hai vật liệu rắn mà không làm biến đổi bản chất hóa học của vật liệu được dán."
+      "Keo dán kết dính bề mặt hai vật liệu rắn mà không làm biến đổi bản chất hóa học của vật liệu được dán.",
+      "**Nhận diện 5 giây:** So sánh lực base của amine, tính lưỡng tính amino acid, đếm liên kết peptide và phản ứng màu biuret, phân biệt trùng hợp vs trùng ngưng.",
+      "**Bản chất & Mẹo:** Nhóm đẩy e ($-\\text{CH}_3, -\\text{C}_2\\text{H}_5$) tăng lực base ($\\text{CH}_3\\text{NH}_2 > \\text{NH}_3$); vòng benzene hút e giảm lực base ($\\text{C}_6\\text{H}_5\\text{NH}_2 < \\text{NH}_3$, aniline không đổi màu quỳ). Peptide có **từ 2 liên kết peptide trở lên** (tức từ **tripeptide**) mới có phản ứng màu biuret tím. Thủy phân $k$-peptide mạch hở cần $(k-1)\\text{ H}_2\\text{O}$ và tối thiểu $k\\text{ NaOH}$ hoặc $k\\text{ HCl}$.",
+      "**Bẫy chết người:** Nhầm **dipeptide** có 2 liên kết peptide — thực tế dipeptide gồm 2 gốc amino acid nối bởi chỉ **1 liên kết peptide** nên **không** có phản ứng màu biuret!"
     ],
     "miniExample": "PVC ($-\\text{CH}_2-\\text{CHCl}-$, $M_{\\text{mắt xích}} = 62,5$) có phân tử khối trung bình $312\\,500$ $\\implies n = \\frac{312\\,500}{62,5} = 5000$."
   },
@@ -64,7 +67,9 @@
     "tips": [
       "Đốt nhựa PVC sinh khí $\\text{HCl}$ gây ăn mòn và dioxin cực độc.",
       "Đốt tơ nitron (chứa nhóm $-\\text{CN}$) sinh khí $\\text{HCN}$ cực độc.",
-      "Chôn lấp nhựa làm đất giảm khả năng giữ nước, giữ dinh dưỡng và tiêu diệt vi sinh vật có lợi."
+      "Chôn lấp nhựa làm đất giảm khả năng giữ nước, giữ dinh dưỡng và tiêu diệt vi sinh vật có lợi.",
+      "**Quy tắc peptide:** $k$-peptide có $(k-1)$ liên kết peptide; chỉ từ tripeptide ($k \\ge 3$, $\\ge 2$ liên kết peptide) mới phản ứng biuret màu tím.",
+      "**Bẫy Đúng/Sai:** Dipeptide không có phản ứng màu biuret; aniline không làm đổi màu quỳ tím."
     ],
     "miniExample": "Khi xử lý rác thải nhựa, không nên đốt PVC hoặc tơ nitron ở điều kiện thường vì sẽ giải phóng các khí độc như $\\text{HCl}$, dioxin và $\\text{HCN}$."
   },

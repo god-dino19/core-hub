@@ -41,7 +41,8 @@
     "focus": "Tính đạo hàm hàm hợp, viết phương trình tiếp tuyến (tiếp tuyến song song / vuông góc) và bài toán vận tốc, gia tốc tức thời.",
     "tips": [
       "Phím đạo hàm tại một điểm `d/dx` trên Casio (`SHIFT` + phím tích phân ở fx-580VN X; `CATALOG -> Func Analysis -> Derivative` ở fx-880BTG) giúp kiểm tra mọi bài tính đạo hàm: chọn $x = 1,23$, tính $\\frac{d}{dx}f(x)|_{x=1,23}$ rồi trừ giá trị từng đáp án tại $x=1,23$, đáp án ra $\\approx 0$ là đúng.",
-      "Luôn thử lại phương trình tiếp tuyến song song bằng cách so sánh tung độ gốc với đường thẳng đề cho để tránh bẫy trùng nhau."
+      "Luôn thử lại phương trình tiếp tuyến song song bằng cách so sánh tung độ gốc với đường thẳng đề cho để tránh bẫy trùng nhau.",
+      "**Nguyên tắc điền số HSA:** Viết số âm liền dấu `-1` (không viết `- 1`), phân số tối giản `-3/4`, tuyệt đối không ghi đơn vị vào ô trả lời."
     ],
     "miniExample": "Với $y = \\frac{x+2}{x-1}$ song song $3x+y+2=0$, giải $y'=-3$ được $x_0=2$ (nhận) và $x_0=0$ (tiếp tuyến $y=-3x-2$ trùng đường $d$, loại!)."
   },
@@ -49,7 +50,8 @@
     "focus": "Kết hợp định nghĩa đạo hàm với giới hạn hàm hợp và bài toán Vật lí dao động điều hòa bằng đạo hàm cấp 1, cấp 2.",
     "tips": [
       "Với dạng $\\lim_{x \\to 1} \\frac{f(g(x)) - f(g(1))}{x - 1}$, nhận diện ngay đó là đạo hàm hàm hợp $[f(g(x))]'|_{x=1} = f'(g(1)) \\cdot g'(1)$.",
-      "Nhớ $v(t) = s'(t)$ và $a(t) = v'(t) = s''(t)$; chất điểm dừng lại tức thời khi $v(t) = 0$."
+      "Nhớ $v(t) = s'(t)$ và $a(t) = v'(t) = s''(t)$; chất điểm dừng lại tức thời khi $v(t) = 0$.",
+      "**Cơ chế chấm TSA (IRT 2 tham số & All-or-Nothing):** Câu khó mang trọng số cao hơn; câu nhiều ý (Đúng/Sai, Kéo-Thả, Chọn nhiều) sai 1 ý là mất trắng toàn bộ câu."
     ],
     "miniExample": "Cho $f'(3) = 10$, tính $\\lim_{x\\to 1}\\frac{f(2x^2+1)-f(3)}{x-1} = f'(3)\\cdot (4x)|_{x=1} = 10 \\cdot 4 = 40$ (Câu 10 Cẩm nang TSA)."
   },

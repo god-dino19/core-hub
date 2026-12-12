@@ -54,7 +54,10 @@
     "focus": "Trọng tâm HSA Q02: Xác định amino acid đầu N/đầu C, đếm số dipeptide khi thủy phân không hoàn toàn, điện di theo $\\text{pI}$, và bài toán amino acid tác dụng nối tiếp $\\text{HCl}$ rồi $\\text{NaOH}$.",
     "tips": [
       "Bài toán nối tiếp $\\text{HCl}$ rồi $\\text{NaOH}$ dư: coi amino acid và $\\text{HCl}$ tác dụng độc lập với $\\text{NaOH}$: $n_{\\text{NaOH}} = n_{-\\text{COOH}} + n_{\\text{HCl}}$.",
-      "Quy tắc điện di: $\\text{pH} < \\text{pI} \\implies$ cation (về cực âm); $\\text{pH} > \\text{pI} \\implies$ anion (về cực dương)."
+      "Quy tắc điện di: $\\text{pH} < \\text{pI} \\implies$ cation (về cực âm); $\\text{pH} > \\text{pI} \\implies$ anion (về cực dương).",
+      "**Nhận diện 5 giây:** So sánh lực base của amine, tính lưỡng tính amino acid, đếm liên kết peptide và phản ứng màu biuret, phân biệt trùng hợp vs trùng ngưng.",
+      "**Bản chất & Mẹo:** Nhóm đẩy e ($-\\text{CH}_3, -\\text{C}_2\\text{H}_5$) tăng lực base ($\\text{CH}_3\\text{NH}_2 > \\text{NH}_3$); vòng benzene hút e giảm lực base ($\\text{C}_6\\text{H}_5\\text{NH}_2 < \\text{NH}_3$, aniline không đổi màu quỳ). Peptide có **từ 2 liên kết peptide trở lên** (tức từ **tripeptide**) mới có phản ứng màu biuret tím. Thủy phân $k$-peptide mạch hở cần $(k-1)\\text{ H}_2\\text{O}$ và tối thiểu $k\\text{ NaOH}$ hoặc $k\\text{ HCl}$.",
+      "**Bẫy chết người:** Nhầm **dipeptide** có 2 liên kết peptide — thực tế dipeptide gồm 2 gốc amino acid nối bởi chỉ **1 liên kết peptide** nên **không** có phản ứng màu biuret!"
     ],
     "miniExample": "Hòa tan $0,1\\text{ mol}$ Glu (2 nhóm $-\\text{COOH}$) vào $0,3\\text{ mol HCl}$ rồi cho tác dụng $\\text{NaOH}$ dư: $n_{\\text{NaOH}} = 2 \\times 0,1 + 0,3 = 0,5\\text{ mol}$."
   },
@@ -62,7 +65,9 @@
     "focus": "Trọng tâm TSA: Thao tác phản ứng màu biuret với lòng trắng trứng và đọc đồ thị động học enzyme Michaelis–Menten.",
     "tips": [
       "Phản ứng màu biuret: tạo $\\text{Cu(OH)}_2$ tươi (nhỏ vài giọt $\\text{CuSO}_4$ vào $\\text{NaOH}$ dư) rồi mới thêm lòng trắng trứng, không đun nóng trước vì nhiệt làm protein đông tụ.",
-      "Động học enzyme Michaelis–Menten $v(x) = \\frac{V_{\\max}\\cdot x}{K_M + x}$: đồ thị có tiệm cận ngang $y = V_{\\max}$, và $K_M$ là nồng độ chất nền tại đó tốc độ đạt $\\frac{V_{\\max}}{2}$."
+      "Động học enzyme Michaelis–Menten $v(x) = \\frac{V_{\\max}\\cdot x}{K_M + x}$: đồ thị có tiệm cận ngang $y = V_{\\max}$, và $K_M$ là nồng độ chất nền tại đó tốc độ đạt $\\frac{V_{\\max}}{2}$.",
+      "**Quy tắc peptide:** $k$-peptide có $(k-1)$ liên kết peptide; chỉ từ tripeptide ($k \\ge 3$, $\\ge 2$ liên kết peptide) mới phản ứng biuret màu tím.",
+      "**Bẫy Đúng/Sai:** Dipeptide không có phản ứng màu biuret; aniline không làm đổi màu quỳ tím."
     ],
     "miniExample": "Trong đồ thị Michaelis–Menten, khi nồng độ chất nền $x = K_M$ thì tốc độ phản ứng enzyme bằng đúng một nửa tốc độ cực đại ($V_{\\max}/2$)."
   },

@@ -53,7 +53,10 @@
     "focus": "Trọng tâm HSA: Bài toán bảo toàn nguyên tố $\\text{Na}$ trong quy trình Solvay, tính lượng $\\text{Na}_2\\text{CO}_3$ làm mềm nước cứng, câu đếm về tác hại của nước cứng và quy luật độ tan sulfate/hydroxide nhóm IIA.",
     "tips": [
       "Bảo toàn $\\text{Na}$ trong quy trình Solvay: $2\\text{NaCl} \\rightarrow 2\\text{NaHCO}_3 \\rightarrow \\text{Na}_2\\text{CO}_3$, nhớ nhân tích các hiệu suất từng giai đoạn.",
-      "Tác hại của nước cứng: đóng cặn nồi hơi gây tốn nhiên liệu và nguy cơ nổ, tốn xà phòng, làm giảm độ bền vải, nấu thực phẩm lâu chín."
+      "Tác hại của nước cứng: đóng cặn nồi hơi gây tốn nhiên liệu và nguy cơ nổ, tốn xà phòng, làm giảm độ bền vải, nấu thực phẩm lâu chín.",
+      "**Nhận diện 5 giây:** Tính $E^\\circ_{\\text{pin}}$, điện phân Faraday, mạ điện, nước cứng, ăn mòn điện hóa và phức chất.",
+      "**Bản chất & Mẹo:** Pin Galvani: Anode ($-$) oxi hóa, Cathode ($+$) khử, $E^\\circ_{\\text{pin}} = E^\\circ_{\\text{cathode}} - E^\\circ_{\\text{anode}}$. Điện phân: $m = \\frac{A\\cdot I\\cdot t}{n\\cdot F}$ ($F = 96500$, $t$ giây). Mạ điện 4 bước: đổi $S(\\text{cm}^2), d(\\text{cm}) \\to V = S\\cdot d \\to m = V\\cdot D \\to t = \\frac{mnF}{AI}$. Nước cứng tạm thời ($\\text{HCO}_3^-$) mềm hóa bằng đun sôi hoặc $\\text{Ca(OH)}_2$ vừa đủ; vĩnh cửu ($\\text{Cl}^-, \\text{SO}_4^{2-}$) dùng $\\text{Na}_2\\text{CO}_3 / \\text{Na}_3\\text{PO}_4$.",
+      "**Bẫy chết người:** Đảo ngược cực Pin điện và Bình điện phân: Pin Galvani Anode là cực âm, Bình điện phân Anode nối cực dương nguồn — nhưng **bản chất không đổi**: Anode luôn là oxi hóa, Cathode luôn là khử!"
     ],
     "miniExample": "Tẩy sạch lớp cặn $\\text{CaCO}_3, \\text{MgCO}_3$ bám lâu ngày trong ấm đun nước gia đình một cách an toàn bằng giấm ăn (chứa $\\text{CH}_3\\text{COOH}$ loãng) hoặc nước cốt chanh để hòa tan muối carbonate thành muối tan và khí $\\text{CO}_2$."
   },
@@ -61,7 +64,9 @@
     "focus": "Trọng tâm TSA: An toàn bắt buộc khi thao tác với kim loại kiềm ($\\text{Na}, \\text{K}$), kỹ thuật thử màu ngọn lửa và thí nghiệm so sánh độ tan $\\text{CaSO}_4$ với $\\text{BaSO}_4$.",
     "tips": [
       "Bảo quản $\\text{Na}, \\text{K}$ ngâm chìm trong dầu hỏa; dùng kẹp gắp (không cầm tay), thấm khô dầu trên giấy lọc, cắt mẩu nhỏ cỡ hạt đậu xanh thả vào chậu nước rộng sau tấm kính bảo hộ. Khi cháy kim loại kiềm tuyệt đối không dùng nước hay bình $\\text{CO}_2$ mà phải dập bằng cát khô hoặc bột $\\text{NaCl}$ khô.",
-      "Thử màu ngọn lửa: rửa sạch đầu dây $\\text{Pt}$ hoặc que nichrome bằng $\\text{HCl}$ đặc và đốt đến khi ngọn lửa không màu rồi mới chấm mẫu muối."
+      "Thử màu ngọn lửa: rửa sạch đầu dây $\\text{Pt}$ hoặc que nichrome bằng $\\text{HCl}$ đặc và đốt đến khi ngọn lửa không màu rồi mới chấm mẫu muối.",
+      "**Mạ điện 4 bước & Faraday:** $V = S\\cdot d \\to m = V\\cdot D \\to t = \\frac{m\\cdot n\\cdot 96500}{A\\cdot I}$ (nhớ đổi $d$ từ mm sang cm và $t$ sang giây).",
+      "**Bẫy điện cực:** Pin Galvani (Anode âm, Cathode dương) vs Bình điện phân (Anode dương, Cathode âm), nhưng Anode luôn oxi hóa và Cathode luôn khử."
     ],
     "miniExample": "Nhỏ cùng lượng dung dịch $\\text{Na}_2\\text{SO}_4$ loãng vào ống $\\text{CaCl}_2$ và $\\text{BaCl}_2$ cùng nồng độ: ống $\\text{BaCl}_2$ xuất hiện kết tủa trắng dày đặc tức thì ($\\text{BaSO}_4$ không tan), còn ống $\\text{CaCl}_2$ trong suốt hoặc chỉ đục rất nhẹ ($\\text{CaSO}_4$ ít tan)."
   },

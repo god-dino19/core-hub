@@ -7,7 +7,12 @@
   "examScope": "TSA_ONLY",
   "visualModelId": "lit-text-highlighter",
   "estimatedMinutes": 18,
-  "tags": ["TSA", "Đúng/Sai All-or-Nothing", "Chiến thuật giải bẫy", "Tư duy phản biện"],
+  "tags": [
+    "TSA",
+    "Đúng/Sai All-or-Nothing",
+    "Chiến thuật giải bẫy",
+    "Tư duy phản biện"
+  ],
   "essence3Min": "Trong đề thi Tư duy Đọc hiểu TSA, dạng câu hỏi **Đúng / Sai gồm 4 mệnh đề (A, B, C, D)** áp dụng quy tắc chấm điểm khắc nghiệt nhất: **All-or-Nothing (Tất cả hoặc Không)**. Chỉ cần bạn xác định sai 1 trong 4 ý, toàn bộ câu hỏi bị tính **0 điểm**. Ngược lại, khi nắm vững bản đồ 6 loại bẫy kinh điển mà người ra đề TSA thường cài cắm, dạng bài này lại trở thành \"mỏ điểm\" chắc chắn nhất.\n\n### Bảng 1: Bản đồ 6 loại bẫy Đúng/Sai kinh điển trong đề TSA\n| STT | Tên loại bẫy | Từ khóa báo động (Red Flags) | Cách kiểm chứng & Phá bẫy |\n| --- | --- | --- | --- |\n| **1** | **Bẫy Tuyệt đối hóa** | *tất cả, mọi, luôn luôn, hoàn toàn, duy nhất, chỉ, không bao giờ, chắc chắn* | Soi lại bài gốc xem tác giả dùng từ giảm nhẹ (*phần lớn, một số, thường, có thể*) hay không. Nếu bài gốc có ngoại lệ $\\Rightarrow$ **Sai**. |\n| **2** | **Bẫy Đảo ngược Nhân – Quả** | *vì... nên..., dẫn đến, do đó, nhờ vào, là hệ quả của* | Kiểm tra chiều mũi tên $A \\rightarrow B$. Đề thường đổi $B$ thành nguyên nhân gây ra $A$ hoặc biến tương quan thành nhân – quả. |\n| **3** | **Bẫy Đánh tráo Chủ thể / Phạm vi** | Tên quốc gia, tổ chức, nhóm tuổi, giai đoạn lịch sử | Soi kỹ chủ ngữ của mệnh đề. Mệnh đề lấy hành động/số liệu của đối tượng $X$ gán cho đối tượng $Y$. |\n| **4** | **Bẫy Sai lệch Định lượng / Thời gian** | *tăng/giảm, gấp đôi, hơn, dưới, trước/sau năm...* | Đối chiếu từng con số, đơn vị ($\\text{MW}$ vs $\\text{TWh}$, $\\%$ vs $\\text{tấn}$) và phân biệt *thí điểm* vs *chính thức*. |\n| **5** | **Bẫy Suy diễn ngoài văn bản** | Kiến thức phổ thông đúng ngoài đời nhưng không có trong bài | Nguyên tắc vàng TSA: **Chỉ dựa 100% vào ngữ liệu**. Điều không được nhắc tới hoặc suy diễn quá xa là **Sai**. |\n| **6** | **Bẫy Phủ định kép / Đổi hướng nghĩa** | *không thể không, phủ nhận rằng, chưa từng bác bỏ* | Đọc tách lớp phủ định từ trong ra ngoài để quy về câu khẳng định đơn giản trước khi đối chiếu. |\n\n### Bảng 2: Quy trình 4 bước xử lý 1 câu Đúng/Sai trong 90 giây\n| Bước | Thao tác thực hiện | Mục tiêu kiểm soát sai sót |\n| --- | --- | --- |\n| **Bước 1: Chẻ đôi mệnh đề** | Tách mệnh đề thành **Chủ thể** + **Hành động/Mức độ** + **Điều kiện/Thời gian** | Không đọc lướt cả câu dài dễ bị \"ảo giác quen mặt từ khóa\". |\n| **Bước 2: Khoanh Red Flags** | Gạch chân ngay các từ tuyệt đối hóa, từ nối nhân – quả, con số | Khoanh vùng 80% vị trí có khả năng gài bẫy cao nhất. |\n| **Bước 3: Soi điểm neo** | Nhảy về đúng đoạn văn chứa từ khóa trong ngữ liệu | Đối chiếu trực diện câu gốc, không nhớ mang máng từ trí nhớ. |\n| **Bước 4: Chốt & Rà lại** | Nếu 1 ý mơ hồ giữa Đúng/Sai, kiểm tra xem có từ khóa mở rộng phạm vi không | Đảm bảo cả 4/4 ý đều có bằng chứng rõ ràng từ văn bản. |",
   "coreFormulas": [
     {
@@ -30,7 +35,11 @@
     "focus": "Thành thạo kỹ năng bóc tách 6 loại bẫy Đúng/Sai All-or-Nothing trong đề TSA để không mất điểm oan vì 1/4 mệnh đề.",
     "tips": [
       "Đừng bao giờ đánh giá một mệnh đề là Đúng chỉ vì thấy 80% từ ngữ trong đó xuất hiện ở bài đọc; bẫy thường nằm ở **1 từ nối** hoặc **1 phó từ mức độ** ở cuối câu.",
-      "Trong bài đọc có hai thái độ (ủng hộ và phản biện), luôn kiểm tra xem mệnh đề Đúng/Sai đang trích lời **tác giả** hay lời **một nhóm đối tượng được tác giả dẫn lại để bác bỏ**."
+      "Trong bài đọc có hai thái độ (ủng hộ và phản biện), luôn kiểm tra xem mệnh đề Đúng/Sai đang trích lời **tác giả** hay lời **một nhóm đối tượng được tác giả dẫn lại để bác bỏ**.",
+      "**Ma trận TSA Phần 2:** 30 phút / 20 câu (2 bài dài 800–1.000 từ × 10 câu), chấm **All-or-Nothing** cho Đúng/Sai, Kéo-Thả & IRT theo độ khó.",
+      "**Quy trình đọc tốc độ 3 giai đoạn:** (1) *Macro-Skimming* 60–90s (tiêu đề, sapo, câu đầu/cuối từng đoạn); (2) Đọc câu hỏi tách *từ khóa cố định* (tên riêng, số liệu) & *từ khóa linh hoạt*; (3) *Micro-Scanning* ziczac đối chiếu nguyên văn, tự dự đoán trước khi nhìn phương án.",
+      "**Phá 3 bẫy All-or-Nothing Đúng/Sai:** (1) *Từ tuyệt đối* (*hoàn toàn, luôn luôn, duy nhất, tất cả*) thường **Sai**; (2) *Tráo nhân–quả / Râu ông nọ cắm cằm bà kia*: tách Chủ thể + Hành động đối chiếu câu gốc; (3) *Out-of-Scope*: đúng ngoài đời nhưng văn bản không nêu $\\to$ **Sai**.",
+      "**Mẹo Kéo-Thả & Điền từ giới hạn số tiếng:** Kéo-Thả soi từ loại và từ nối (*tuy nhiên, do đó, mặt khác*), điền ô chắc chắn trước. Điền từ giới hạn tiếng (*không quá 2–3 tiếng*) phải **trích nguyên văn** từ bài đọc, không đổi từ loại, không dư dấu câu/khoảng trắng."
     ],
     "miniExample": "Bài viết: *\"Một số chuyên gia lo ngại AI có thể thay thế phần lớn công việc nhập liệu lặp lại.\"* $\\Rightarrow$ Mệnh đề *\"Các chuyên gia khẳng định AI chắc chắn thay thế mọi công việc văn phòng\"* mắc 2 bẫy tuyệt đối hóa (*chắc chắn*, *mọi*) $\\Rightarrow$ **Sai**."
   },

@@ -41,7 +41,8 @@
     "focus": "Trọng tâm HSA Q02: Bảo toàn nguyên tố 3 bước cho chuỗi sản xuất công nghiệp (quặng pyrite $\\rightarrow \\text{H}_2\\text{SO}_4$) và bài toán oleum.",
     "tips": [
       "Chuỗi sản xuất $\\text{H}_2\\text{SO}_4$: chỉ lấy hệ số nguyên tố $\\text{S}$ ($\\text{FeS}_2 \\rightarrow 2\\text{H}_2\\text{SO}_4$), nhân hiệu suất và chia nồng độ phần trăm (0,98) để ra khối lượng dung dịch acid.",
-      "Bài toán oleum ($\\text{H}_2\\text{SO}_4 \\cdot n\\text{SO}_3$): $n_{\\text{H}_2\\text{SO}_4\\text{ tổng}} = \\frac{1}{2}n_{\\text{NaOH}}$ và $\\frac{98 + 80n}{n + 1} = \\frac{m_{\\text{oleum}}}{n_{\\text{H}_2\\text{SO}_4\\text{ tổng}}}$."
+      "Bài toán oleum ($\\text{H}_2\\text{SO}_4 \\cdot n\\text{SO}_3$): $n_{\\text{H}_2\\text{SO}_4\\text{ tổng}} = \\frac{1}{2}n_{\\text{NaOH}}$ và $\\frac{98 + 80n}{n + 1} = \\frac{m_{\\text{oleum}}}{n_{\\text{H}_2\\text{SO}_4\\text{ tổng}}}$.",
+      "**Quy trình 3 bước Casio Bảo toàn (Hóa HSA/TSA):** (1) Quy đổi về mol: $n = \\frac{m}{M}$, $n_{\\text{khí (đkc)}} = \\frac{V}{24,79}$, $n = C_M\\cdot V$; (2) Chọn bảo toàn ngắn nhất: BTKL ($\\sum m_{\\text{trước}} = \\sum m_{\\text{sau}}$), BTE ($\\sum n_e\\text{ nhường} = \\sum n_e\\text{ nhận}$), BTĐT ($\\sum n_{\\text{cation}} z_+ = \\sum n_{\\text{anion}} |z_-|$); (3) Bấm hệ phương trình `MENU -> 9 -> 1` (580) hoặc `HOME -> Equation -> Simultaneous` (880)."
     ],
     "miniExample": "3,38 g oleum tạo 0,04 mol $\\text{H}_2\\text{SO}_4 \\Rightarrow \\frac{98+80n}{n+1} = 84,5 \\Rightarrow n = 3 \\Rightarrow \\text{H}_2\\text{SO}_4 \\cdot 3\\text{SO}_3$."
   },
@@ -49,7 +50,8 @@
     "focus": "Trọng tâm TSA: Đọc đồ thị hiệu suất tổng hợp $\\text{NH}_3$ theo nhiệt độ, áp suất và tư duy tối ưu hóa công nghiệp, an toàn pha loãng acid.",
     "tips": [
       "Áp suất càng cao (200–300 bar) hiệu suất càng lớn; khi nhiệt độ tăng thì hiệu suất giảm (phản ứng tỏa nhiệt).",
-      "Không hạ nhiệt độ quá thấp (như 100 °C) vì tốc độ phản ứng quá chậm, không hiệu quả kinh tế $\\Rightarrow$ chọn 400–450 °C kết hợp hóa lỏng tách $\\text{NH}_3$ và tuần hoàn khí dư."
+      "Không hạ nhiệt độ quá thấp (như 100 °C) vì tốc độ phản ứng quá chậm, không hiệu quả kinh tế $\\Rightarrow$ chọn 400–450 °C kết hợp hóa lỏng tách $\\text{NH}_3$ và tuần hoàn khí dư.",
+      "**Quy trình 3 bước Casio Bảo toàn (Hóa HSA/TSA):** (1) Quy đổi về mol: $n = \\frac{m}{M}$, $n_{\\text{khí (đkc)}} = \\frac{V}{24,79}$, $n = C_M\\cdot V$; (2) Chọn bảo toàn ngắn nhất: BTKL ($\\sum m_{\\text{trước}} = \\sum m_{\\text{sau}}$), BTE ($\\sum n_e\\text{ nhường} = \\sum n_e\\text{ nhận}$), BTĐT ($\\sum n_{\\text{cation}} z_+ = \\sum n_{\\text{anion}} |z_-|$); (3) Bấm hệ phương trình `MENU -> 9 -> 1` (580) hoặc `HOME -> Equation -> Simultaneous` (880)."
     ],
     "miniExample": "Thí nghiệm nhỏ $\\text{H}_2\\text{SO}_4$ đặc vào đường saccharose giải phóng đồng thời cả $\\text{CO}_2$ và $\\text{SO}_2$ đẩy cột than xốp trào lên."
   },

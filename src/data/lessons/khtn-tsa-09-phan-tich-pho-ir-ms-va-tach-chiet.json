@@ -6,7 +6,12 @@
   "scope": "TSA_ONLY",
   "estimatedMinutes": 15,
   "visualModelId": "chem-glassware-lab",
-  "tags": ["TSA Khoa học", "Phổ IR", "Phổ MS", "Tách chiết"],
+  "tags": [
+    "TSA Khoa học",
+    "Phổ IR",
+    "Phổ MS",
+    "Tách chiết"
+  ],
   "essence3Min": "Chương trình GDPT 2018 đưa **Phổ hồng ngoại (IR)**, **Phổ khối lượng (MS)** và **Kỹ thuật tách biệt – tinh chế** vào trọng tâm, và **TSA Phần 3** khai thác mảng này rất mạnh dưới dạng bài tập đọc phổ & sơ đồ quy trình:\n\n1. **Phổ khối lượng (MS):** Peak có giá trị $m/z$ lớn nhất (ion phân tử $[M]^+$) chính là **phân tử khối $M$** của chất hữu cơ.\n2. **Phổ hồng ngoại (IR) — 3 vùng số sóng hay thi nhất:**\n   - **$3200 - 3600\\text{ cm}^{-1}$ (tù, rộng):** Nhóm $-\\text{OH}$ (alcohol, phenol) hoặc $2500 - 3300\\text{ cm}^{-1}$ rất rộng của carboxylic acid.\n   - **$1690 - 1750\\text{ cm}^{-1}$ (mạnh, nhọn):** Nhóm $\\text{C=O}$ (aldehyde, ketone, carboxylic acid, ester).\n3. **Tách biệt & Tinh chế:** Chưng cất (khác nhiệt độ sôi), Chiết (lỏng–lỏng không tan hoặc lỏng–rắn), Kết tinh (độ tan khác nhau theo nhiệt độ), Sắc kí cột (độ hấp phụ khác nhau).",
   "coreFormulas": [
     {
@@ -24,7 +29,11 @@
     "focus": "Khám phá nguyên lý bộ chưng cất, phễu chiết và sắc kí cột trong Phòng Lab dụng cụ phía trên, kết hợp đọc nhanh số sóng phổ IR.",
     "tips": [
       "Thấy peak mạnh ở $\\sim 1735\\text{ cm}^{-1}$ và KHÔNG có dải rộng ở $3200–3500\\text{ cm}^{-1}$ → loại ngay Alcohol và Carboxylic Acid, khoanh vùng Ester/Ketone/Aldehyde!",
-      "Trong bộ chưng cất dùng ống sinh hàn thẳng, nước làm mát luôn **vào từ đầu thấp – ra ở đầu cao** để nước điền đầy ống và giải nhiệt tối ưu."
+      "Trong bộ chưng cất dùng ống sinh hàn thẳng, nước làm mát luôn **vào từ đầu thấp – ra ở đầu cao** để nước điền đầy ống và giải nhiệt tối ưu.",
+      "**Quy tắc 2 điểm vàng IR (1700 & 3000) + MS ($M^+$):** Soi $M^+$ trên MS, kiểm tra $1700\\text{ cm}^{-1}$ ($\\text{C=O}$) và $3000\\text{ cm}^{-1}$ ($-\\text{OH}$ tù rộng vs $\\text{C-H}$ nhọn vs 2 vạch $2720-2820$ của $-\\text{CHO}$).",
+      "**Bẫy chết người:** Nhầm peak nhọn $\\text{C-H}$ quanh $2980\\text{ cm}^{-1}$ với peak $-\\text{OH}$ chân rộng của acid/alcohol.",
+      "**Quét 2 điểm vàng Phổ IR (1700 & 3000) + MS ($M^+$):** $1700\\text{ cm}^{-1}$ nhọn là $\\text{C=O}$; $3700-3200$ tù rộng là $-\\text{OH}$ alcohol; $3200-2700$ chân rất rộng trùm $\\text{C-H}$ là $-\\text{COOH}$; 2 vạch nhọn $2720-2820$ là $-\\text{CHO}$.",
+      "**Bẫy chết người:** Nhầm peak nhọn $\\text{C-H}$ ($\\sim 2980\\text{ cm}^{-1}$) với peak $-\\text{OH}$ chân rộng."
     ],
     "miniExample": "Hợp chất $X$ có peak ion phân tử trên phổ MS ở $m/z = 88$. Trên phổ IR có hấp thụ mạnh ở $1740\\text{ cm}^{-1}$ và không có hấp thụ vùng $3200–3600\\text{ cm}^{-1} \\Rightarrow X$ là ester no đơn chức $\\text{C}_4\\text{H}_8\\text{O}_2$ ($M = 88$)."
   },

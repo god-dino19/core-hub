@@ -55,7 +55,11 @@
     "focus": "Mảng xuất hiện dày đặc nhất ở Phần 1 HSA. Thành thạo chế độ Vector 3D trên Casio fx-580VN X và fx-880BTG để tính siêu tốc tích có hướng, khoảng cách và góc.",
     "tips": [
       "Dùng Casio (MENU 5 trên 580VN X hoặc Vector trên 880BTG) tính tích có hướng $[\\vec{u}, \\vec{v}]$ và $d(d_1, d_2)$ chỉ trong 15 giây, tránh nhầm dấu khi tính tay.",
-      "Mẹo chiếu đoạn thẳng siêu gọn: nếu $H, K$ là hình chiếu của $M, N$ lên đường thẳng $d$, không cần tìm tọa độ $H, K$ mà tính thẳng $HK = \\frac{|\\overrightarrow{MN}\\cdot\\vec{u}_d|}{|\\vec{u}_d|}$."
+      "Mẹo chiếu đoạn thẳng siêu gọn: nếu $H, K$ là hình chiếu của $M, N$ lên đường thẳng $d$, không cần tìm tọa độ $H, K$ mà tính thẳng $HK = \\frac{|\\overrightarrow{MN}\\cdot\\vec{u}_d|}{|\\vec{u}_d|}$.",
+      "**Nhận diện 5 giây:** Tính góc giữa 2 đường thẳng/mặt phẳng, khoảng cách từ điểm đến mặt phẳng, khoảng cách 2 đường chéo nhau, hoặc phương trình mặt cầu $Oxyz$.",
+      "**Bản chất dễ hiểu:** Mọi đại lượng không gian quy về 3 phép toán vectơ: tích vô hướng $\\vec{u}\\cdot\\vec{v}$ (vuông góc, góc), tích có hướng $[\\vec{u}, \\vec{v}]$ (pháp tuyến, diện tích, thể tích), và công thức hình chiếu.",
+      "**Mẹo tọa độ hóa & Casio Vector:** Nếu hình chóp/lăng trụ có góc vuông ở đáy và cạnh bên vuông góc đáy (như $SA \\perp (ABCD)$), đặt gốc $O$ tại chân đường vuông góc để chuyển về $Oxyz$. Trên `fx-580VN X`: `MENU -> 5` (Vector) nhập `VctA, VctB, VctC`, bấm `OPTN` gọi tích có hướng/vô hướng. Trên `fx-880BTG`: `HOME -> Vector`, dùng `TOOLS / CATALOG` lấy `Dot Product` và `Abs`.",
+      "**Bẫy chết người:** (1) Nhầm $\\cos$ và $\\sin$: góc giữa 2 đường thẳng hoặc 2 mặt phẳng dùng $\\cos\\varphi = \\frac{|\\vec{n}_1 \\cdot \\vec{n}_2|}{|\\vec{n}_1||\\vec{n}_2|}$, nhưng góc giữa **đường thẳng và mặt phẳng** phải dùng $\\sin\\varphi = \\frac{|\\vec{u} \\cdot \\vec{n}|}{|\\vec{u}||\\vec{n}|}$; (2) Quên trị tuyệt đối ở tử số khiến góc ra tù (góc đường–đường, đường–mặt luôn thuộc $[0^\\circ; 90^\\circ]$)."
     ],
     "miniExample": "Cho $M(2;0;1)$, $N(0;1;-2)$ và $\\vec{u}_d=(2;1;-2)$. Độ dài hình chiếu $HK$ của $MN$ lên $d$ là $\\frac{|-4+1+6|}{\\sqrt{4+1+4}} = 1$."
   },
@@ -63,7 +67,10 @@
     "focus": "Kiểm tra bản chất vị trí tương đối (cắt, song song, trùng), đọc nhanh vectơ từ phương trình và ứng dụng mẹo chiếu đoạn thẳng không cần tìm tọa độ hình chiếu.",
     "tips": [
       "Luôn kiểm tra điều kiện điểm đi qua không thuộc mặt phẳng gốc trước khi kết luận hai mặt phẳng song song.",
-      "Thử thay tọa độ điểm đặc biệt vào phương trình để loại nhanh phương án sai trong các câu Đúng/Sai nhiều mệnh đề."
+      "Thử thay tọa độ điểm đặc biệt vào phương trình để loại nhanh phương án sai trong các câu Đúng/Sai nhiều mệnh đề.",
+      "**Nhận diện & Tọa độ hóa:** Gắn hệ trục $Oxyz$ tại chân đường cao khi đáy có góc vuông để giải nhanh khoảng cách, góc và thể tích bằng Vector.",
+      "**Thao tác Casio 580/880:** Dùng chế độ Vector (`MENU 5` trên 580; `HOME -> Vector` trên 880) để tính nhanh tích có hướng, `Dot Product` và độ dài `Abs`.",
+      "**Bẫy Đúng/Sai kinh điển:** Nhầm $\\sin\\varphi$ thành $\\cos\\varphi$ khi tính góc giữa đường thẳng và mặt phẳng, hoặc quên trị tuyệt đối trên tử số."
     ],
     "miniExample": "Mặt phẳng $(Q)$ qua $M(1;0;1)$ có $\\vec{n}=(1;-2;2)$ và $(P): x-2y+2z-3=0$. Vì $1-0+2-3=0$ nên $M\\in(P)$, suy ra $(Q)$ trùng $(P)$ chứ không song song."
   },

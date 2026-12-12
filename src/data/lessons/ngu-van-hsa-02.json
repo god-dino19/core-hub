@@ -7,7 +7,13 @@
   "title": "Chuyên đề HSA 02: Phân biệt từ Hán Việt học thuật & hành chính dễ nhầm",
   "estimatedMinutes": 15,
   "visualModelId": "lit-hanviet-arena",
-  "tags": ["Ngữ văn 12", "HSA", "Từ Hán Việt", "Học thuật", "Hành chính"],
+  "tags": [
+    "Ngữ văn 12",
+    "HSA",
+    "Từ Hán Việt",
+    "Học thuật",
+    "Hành chính"
+  ],
   "essence3Min": "Trong đề thi HSA, nhóm câu hỏi kiểm tra năng lực dùng từ thường xoáy sâu vào **từ Hán Việt học thuật và hành chính dễ nhầm**. Nguyên nhân mất điểm phổ biến nhất là thí sinh quen dùng từ theo thói quen khẩu ngữ hoặc báo chí thiếu chuẩn mực (ví dụ: dùng *\"yếu điểm\"* để chỉ *\"nhược điểm\"*, dùng *\"cứu cánh\"* để chỉ *\"phương tiện cứu giúp\"*, hoặc viết sai chính tả thành *\"vô hình chung\"*, *\"tựu chung\"*).\n\nPhương pháp giải quyết tận gốc là **Chiết tự Hán Việt kết hợp đối chiếu ngữ cảnh**:\n1. **Tách yếu tố (Chiết tự):** Hầu hết từ Hán Việt song tiết gồm hai hình vị có nghĩa gốc rõ ràng. Ví dụ: *\"Cứu\"* (rốt cuộc, sau cùng) + *\"Cánh\"* (cuối cùng) $\\Rightarrow$ **Cứu cánh** là *mục đích cuối cùng*, hoàn toàn không liên quan đến *cứu vớt*.\n2. **Phân biệt cặp từ gần âm, khác nghĩa:** Nhiều cặp từ chỉ khác nhau một thanh điệu hoặc một chữ cái nhưng thuộc hai trường nghĩa đối lập hoặc khác biệt hoàn toàn: *Khuyến mãi* (kích thích người mua) vs. *Khuyến mại* (kích thích người bán/đại lý); *Chính kiến* (quan điểm cá nhân về vấn đề chung) vs. *Chứng kiến* (nhìn thấy trực tiếp); *Sát nhập* (sai) vs. *Sáp nhập* (đúng).\n3. **Nhận diện nghĩa tích cực / tiêu cực và sắc thái hành chính:** Một số từ như *\"Bàng quan\"* (đứng ngoài nhìn một cách thờ ơ), *\"Bảo thủ\"* (giữ khư khư cái cũ), *\"Độc đoán\"* (chuyên quyền) mang sắc thái trung tính đến phê phán; nếu đặt vào ngữ cảnh ca ngợi sẽ tạo ra lỗi dùng từ sai sắc thái.\n\n### Bảng đối chiếu 12 cặp từ Hán Việt học thuật & hành chính dễ nhầm trong HSA\n| Từ chuẩn | Nghĩa chiết tự chính xác | Lỗi sai / Từ hay bị nhầm | Cách dùng chuẩn xác |\n| --- | --- | --- | --- |\n| **Yếu điểm** | *Yếu* (trọng yếu) + *Điểm* = Điểm quan trọng nhất | Nhầm với *Điểm yếu* (nhược điểm) | *\"Yếu điểm của bản đề án là tính khả thi.\"* |\n| **Cứu cánh** | *Cứu* (rốt cuộc) + *Cánh* (cuối cùng) = Mục đích tối hậu | Nhầm với *Phương tiện cứu giúp / Phao cứu sinh* | *\"Hạnh phúc con người là cứu cánh của nghệ thuật.\"* |\n| **Khuyến mãi / Khuyến mại** | *Mãi* = Mua; *Mại* = Bán | Dùng lẫn lộn giữa khách hàng và đại lý | *\"Chương trình khuyến mãi cho khách hàng.\"* |\n| **Sáp nhập** | *Sáp* (gắn vào) + *Nhập* (gộp vào) = Gộp thành một | Viết sai thành *Sát nhập* | *\"Sáp nhập hai đơn vị hành chính.\"* |\n| **Vô hình trung** | *Trung* (ở trong) = Tự nhiên dẫn đến kết quả không chủ ý | Viết sai thành *Vô hình chung* | *\"Hành động đó vô hình trung gây hiểu lầm.\"* |\n| **Tựu trung** | *Tựu* (gom về) + *Trung* (ở trong) = Tóm lại cái chính | Viết sai thành *Tựu chung* | *\"Tựu trung, mọi ý kiến đều tán thành.\"* |\n| **Bàng quan** | *Bàng* (bên cạnh) + *Quan* (nhìn) = Thờ ơ, đứng ngoài | Nhầm với *Bàng quang* (cơ quan) hoặc *Quan sát* | *\"Không thể giữ thái độ bàng quan trước cái xấu.\"* |\n| **Kiến nghị** | *Kiến* (trình bày ý kiến) + *Nghị* (bàn bạc) | Nhầm với *Đề xuất* thiếu tính trang trọng hành chính | *\"Cử tri gửi kiến nghị lên cơ quan chức năng.\"* |\n| **Thẩm định** | *Thẩm* (xem xét kỹ) + *Định* (xác định giá trị) | Nhầm với *Kiểm tra* sơ sài | *\"Hội đồng thẩm định chất lượng công trình.\"* |\n| **Phổ cập** | *Phổ* (rộng khắp) + *Cập* (đến tới) = Làm cho mọi người đều có | Nhầm với *Phổ biến* (truyền đạt thông tin) | *\"Phổ cập giáo dục tiểu học.\"* |\n| **Chỉnh đốn** | *Chỉnh* (sửa cho ngay ngắn) + *Đốn* (sắp xếp lại) | Viết sai thành *Chỉnh đón* | *\"Chỉnh đốn kỷ luật hành chính.\"* |\n| **Lạm dụng** | *Lạm* (vượt quá giới hạn) + *Dụng* (dùng) = Dùng quá mức | Nhầm với *Sử dụng* thông thường | *\"Không nên lạm dụng thuốc kháng sinh.\"* |",
   "coreFormulas": [
     {
@@ -30,7 +36,9 @@
     "focus": "Phát hiện từ Hán Việt dùng sai nghĩa, sai chính tả âm đầu/vần hoặc sai sắc thái hành chính trong câu đơn HSA.",
     "tips": [
       "Khi thấy từ Hán Việt lạ hoặc quen tai nhưng đặt trong ngữ cảnh hơi gượng, hãy chiết tự từng tiếng để kiểm tra nghĩa gốc.",
-      "Thuộc lòng các cặp từ hành chính hay bẫy: *sáp nhập* (không phải *sát nhập*), *chính sách* vs *chính thể*, *thẩm định* vs *kiểm định*."
+      "Thuộc lòng các cặp từ hành chính hay bẫy: *sáp nhập* (không phải *sát nhập*), *chính sách* vs *chính thể*, *thẩm định* vs *kiểm định*.",
+      "**Dạng 2 — Chiết tự 11 cặp Hán Việt dễ nhầm:** *Cứu cánh* (mục đích cuối cùng, ≠ phương tiện); *Yếu điểm* (điểm quan trọng nhất, ≠ điểm yếu/nhược điểm); *Bàng quan* (đứng ngoài thờ ơ, ≠ quan sát rộng); *Xán lạn* (≠ sáng lạng); *Vô hình trung* (≠ vô hình chung); *Tựu trung* (≠ tựu chung); *Khuyến mại* (cho đại lý BÁN) vs *Khuyến mãi* (cho khách MUA); *Tham quan* (≠ thăm quan); *Độc giả* (≠ đọc giả); *Chín muồi* (≠ chín mùi); *Trau dồi* (≠ trao dồi).",
+      "**Dạng 3 — Phễu lọc 3 tầng chọn từ khác loại:** Lọc từ trên xuống, dừng ngay ở tầng tách được 1 đáp án: **Tầng 1 (Cấu tạo từ):** Từ đơn / Ghép đẳng lập / Ghép chính phụ / Từ láy (vd: *mênh mông, bát ngát, bao la* là láy ≠ *rộng lớn* là ghép đẳng lập; Hán Việt chính–phụ *Học viện, Bạch mã* ≠ động–tân *Nhập gia*); **Tầng 2 (Từ loại):** Thực từ vs Hư từ (*với, mà, cơ* là tình thái từ ≠ *ra sao* đại từ nghi vấn); **Tầng 3 (Trường nghĩa & sắc thái):** *Cảm hàn, Cảm mạo, Cảm nhiễm* (bệnh lí) ≠ *Cảm nghiệm* (tâm lí); *Khiếm thính* (nhã ngữ Hán Việt) ≠ *lãng tai, điếc* (khẩu ngữ)."
     ],
     "miniExample": "Trong câu *\"Việc thiếu kỹ năng mềm là một yếu điểm lớn của sinh viên mới ra trường\"*, từ **yếu điểm** bị dùng sai nghĩa vì *yếu điểm* nghĩa là điểm trọng yếu; phải sửa thành **điểm yếu**."
   },
@@ -50,7 +58,12 @@
     {
       "id": "ngu-van-hsa-02-q2",
       "question": "[M1] Chọn từ viết **ĐÚNG** chính tả để điền vào chỗ trống: *\"Sau khi _______ hai phòng ban có chức năng tương đồng, bộ máy vận hành đã tinh gọn hơn hẳn.\"*",
-      "options": ["sát nhập", "sáp nhập", "xát nhập", "xáp nhập"],
+      "options": [
+        "sát nhập",
+        "sáp nhập",
+        "xát nhập",
+        "xáp nhập"
+      ],
       "correctIndex": 1,
       "explanation": "Đáp án B (sáp nhập): *Sáp* nghĩa là gắn vào, ghép vào; *sáp nhập* là gộp hai hay nhiều đơn vị thành một."
     },
@@ -93,7 +106,12 @@
     {
       "id": "ngu-van-hsa-02-q6",
       "question": "[M2] Trong văn bản hành chính, từ nào phù hợp nhất để thay thế cho chỗ trống: *\"Cơ quan chức năng đã tiến hành _______ toàn diện hồ sơ năng lực của các nhà thầu trước khi công bố kết quả.\"*",
-      "options": ["thưởng thức", "thẩm định", "cảm nhận", "chiêm nghiệm"],
+      "options": [
+        "thưởng thức",
+        "thẩm định",
+        "cảm nhận",
+        "chiêm nghiệm"
+      ],
       "correctIndex": 1,
       "explanation": "Đáp án B (thẩm định): Mang sắc thái hành chính – chuyên môn, chỉ việc xem xét kỹ lưỡng để xác định giá trị, tính hợp lệ của hồ sơ."
     },

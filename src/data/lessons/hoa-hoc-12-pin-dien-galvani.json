@@ -52,7 +52,10 @@
     "focus": "Trọng tâm HSA: Đọc bảng giá trị thế điện cực chuẩn $E^\\circ$ để dự đoán chiều phản ứng theo quy tắc alpha, xác định cặp oxi hóa – khử đóng vai trò anode/cathode và tính nhanh sức điện động chuẩn $E^\\circ_{\\text{pin}}$.",
     "tips": [
       "Sắp xếp các cặp oxi hóa – khử theo chiều tăng dần $E^\\circ$ từ trái sang phải, áp dụng quy tắc alpha: chất khử mạnh hơn (bên trái, phía dưới) khử được chất oxi hóa mạnh hơn (bên phải, phía trên).",
-      "Sức điện động chuẩn $E^\\circ_{\\text{pin}} > 0$ chứng tỏ phản ứng giữa hai cặp tự diễn biến; tuyệt đối không nhân hệ số phương trình vào giá trị $E^\\circ$."
+      "Sức điện động chuẩn $E^\\circ_{\\text{pin}} > 0$ chứng tỏ phản ứng giữa hai cặp tự diễn biến; tuyệt đối không nhân hệ số phương trình vào giá trị $E^\\circ$.",
+      "**Nhận diện 5 giây:** Tính $E^\\circ_{\\text{pin}}$, điện phân Faraday, mạ điện, nước cứng, ăn mòn điện hóa và phức chất.",
+      "**Bản chất & Mẹo:** Pin Galvani: Anode ($-$) oxi hóa, Cathode ($+$) khử, $E^\\circ_{\\text{pin}} = E^\\circ_{\\text{cathode}} - E^\\circ_{\\text{anode}}$. Điện phân: $m = \\frac{A\\cdot I\\cdot t}{n\\cdot F}$ ($F = 96500$, $t$ giây). Mạ điện 4 bước: đổi $S(\\text{cm}^2), d(\\text{cm}) \\to V = S\\cdot d \\to m = V\\cdot D \\to t = \\frac{mnF}{AI}$. Nước cứng tạm thời ($\\text{HCO}_3^-$) mềm hóa bằng đun sôi hoặc $\\text{Ca(OH)}_2$ vừa đủ; vĩnh cửu ($\\text{Cl}^-, \\text{SO}_4^{2-}$) dùng $\\text{Na}_2\\text{CO}_3 / \\text{Na}_3\\text{PO}_4$.",
+      "**Bẫy chết người:** Đảo ngược cực Pin điện và Bình điện phân: Pin Galvani Anode là cực âm, Bình điện phân Anode nối cực dương nguồn — nhưng **bản chất không đổi**: Anode luôn là oxi hóa, Cathode luôn là khử!"
     ],
     "miniExample": "Cho $E^\\circ_{\\text{Fe}^{2+}/\\text{Fe}} = -0,440\\text{ V}$ và $E^\\circ_{\\text{Cu}^{2+}/\\text{Cu}} = +0,340\\text{ V}$. Pin $\\text{Fe}-\\text{Cu}$ có anode là $\\text{Fe}$, cathode là $\\text{Cu}$ và $E^\\circ_{\\text{pin}} = 0,340 - (-0,440) = 0,780\\text{ V}$."
   },
@@ -61,7 +64,9 @@
     "tips": [
       "Phải đánh sạch lớp oxide bề mặt thanh $\\text{Zn}$ và thanh $\\text{Cu}$ bằng giấy nhám trước khi cắm vào quả chanh hoặc dung dịch điện li.",
       "Tuyệt đối không để hai thanh kim loại chạm vào nhau bên trong quả chanh vì sẽ gây đoản mạch khiến số chỉ vôn kế về $0$.",
-      "Nối cực âm ($-$) vôn kế với thanh $\\text{Zn}$ (anode) và cực dương ($+$) với thanh $\\text{Cu}$ (cathode) để kim vôn kế đo đúng chiều dương."
+      "Nối cực âm ($-$) vôn kế với thanh $\\text{Zn}$ (anode) và cực dương ($+$) với thanh $\\text{Cu}$ (cathode) để kim vôn kế đo đúng chiều dương.",
+      "**Mạ điện 4 bước & Faraday:** $V = S\\cdot d \\to m = V\\cdot D \\to t = \\frac{m\\cdot n\\cdot 96500}{A\\cdot I}$ (nhớ đổi $d$ từ mm sang cm và $t$ sang giây).",
+      "**Bẫy điện cực:** Pin Galvani (Anode âm, Cathode dương) vs Bình điện phân (Anode dương, Cathode âm), nhưng Anode luôn oxi hóa và Cathode luôn khử."
     ],
     "miniExample": "Khi lắp pin quả chanh $\\text{Zn}-\\text{Cu}$, nếu thấy số chỉ vôn kế bằng $0\\text{ V}$, nguyên nhân thường gặp nhất là hai thanh kim loại chạm vào nhau bên trong quả chanh gây đoản mạch hoặc kẹp nối bị lỏng/lớp oxide chưa được đánh sạch."
   },

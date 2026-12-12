@@ -37,7 +37,10 @@
     "tips": [
       "Kiểm tra kỹ trạng thái $\\text{H}_2\\text{O}(l)$ ($-285,8\\text{ kJ/mol}$) hay $\\text{H}_2\\text{O}(g)$ ($-241,8\\text{ kJ/mol}$) trước khi bấm máy.",
       "Luôn nhân đủ hệ số tỉ lượng trong phương trình nhiệt hóa học.",
-      "Khi đề cho hiệu suất $H\\%$ trong bài toán đun nước, phải **chia** $Q_{\\text{ích}}$ cho $H$ để tìm lượng nhiệt nhiên liệu cần tỏa ra."
+      "Khi đề cho hiệu suất $H\\%$ trong bài toán đun nước, phải **chia** $Q_{\\text{ích}}$ cho $H$ để tìm lượng nhiệt nhiên liệu cần tỏa ra.",
+      "**Nhận diện 5 giây:** Cân bằng oxi hóa–khử hoặc tính $\\Delta_r H^\\circ_{298}$ từ $\\Delta_f H^\\circ_{298}$ hoặc năng lượng liên kết $E_b$.",
+      "**Mẹo 2 công thức ngược chiều:** Theo **nhiệt tạo thành chuẩn** ($\\Delta_f H^\\circ_{298}$): **Sản phẩm trừ Chất đầu** ($\\Delta_f H^\\circ$ đơn chất bền $= 0$). Theo **năng lượng liên kết** ($E_b$): **Chất đầu trừ Sản phẩm** ($\\Delta_r H^\\circ_{298} = \\sum E_b(\\text{đầu}) - \\sum E_b(\\text{sp})$).",
+      "**Bẫy chết người:** Đảo ngược dấu 2 công thức trên hoặc quên nhân hệ số cân bằng. **Quy trình 3 bước Casio Bảo toàn (Hóa HSA/TSA):** (1) Quy đổi về mol: $n = \\frac{m}{M}$, $n_{\\text{khí (đkc)}} = \\frac{V}{24,79}$, $n = C_M\\cdot V$; (2) Chọn bảo toàn ngắn nhất: BTKL ($\\sum m_{\\text{trước}} = \\sum m_{\\text{sau}}$), BTE ($\\sum n_e\\text{ nhường} = \\sum n_e\\text{ nhận}$), BTĐT ($\\sum n_{\\text{cation}} z_+ = \\sum n_{\\text{anion}} |z_-|$); (3) Bấm hệ phương trình `MENU -> 9 -> 1` (580) hoặc `HOME -> Equation -> Simultaneous` (880)."
     ],
     "miniExample": "Nhiệt phân $\\text{CaCO}_3(s) \\rightarrow \\text{CaO}(s) + \\text{CO}_2(g)$: $\\Delta_r H^\\circ_{298} = (-635,1 - 393,5) - (-1206,9) = +178,3\\text{ kJ}$ (thu nhiệt)."
   },
@@ -46,7 +49,9 @@
     "tips": [
       "Nếu dung dịch pha loãng hơn (số mol chất phản ứng ít hơn), lượng nhiệt tỏa ra giảm $\\Rightarrow$ độ tăng nhiệt độ $\\Delta T$ nhỏ hơn.",
       "Không dùng công thức $E_b$ trực tiếp nếu có chất lỏng $\\text{H}_2\\text{O}(l)$ hoặc chất rắn.",
-      "Giá trị tính từ $E_b$ và từ $\\Delta_f H^\\circ_{298}$ thường hơi chênh nhau vài kJ vì $E_b$ là năng lượng liên kết trung bình."
+      "Giá trị tính từ $E_b$ và từ $\\Delta_f H^\\circ_{298}$ thường hơi chênh nhau vài kJ vì $E_b$ là năng lượng liên kết trung bình.",
+      "**Phân biệt 2 công thức $\\Delta_r H^\\circ_{298}$:** Dùng $\\Delta_f H^\\circ$ lấy **Sản phẩm $-$ Đầu**; dùng $E_b$ lấy **Đầu $-$ Sản phẩm**.",
+      "**Bẫy chết người:** Quên nhân hệ số cân bằng hoặc đảo dấu công thức $E_b$."
     ],
     "miniExample": "Đốt $\\text{CH}_4(g)$ sinh $\\text{H}_2\\text{O}(l)$ tỏa $890,3\\text{ kJ/mol}$, nhiều hơn so với sinh $\\text{H}_2\\text{O}(g)$ ($802,3\\text{ kJ/mol}$) vì khi nước ngưng tụ từ khí sang lỏng giải phóng thêm nhiệt."
   },

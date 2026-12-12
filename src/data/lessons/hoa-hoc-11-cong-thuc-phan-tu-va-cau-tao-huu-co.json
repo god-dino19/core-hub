@@ -33,7 +33,10 @@
     "tips": [
       "Bước 1: Đọc $M$ tại peak $[\\text{M}^+]$ (giá trị $m/z$ lớn nhất).",
       "Bước 2: Nhân $M$ với phần trăm khối lượng từng nguyên tố chia nguyên tử khối ra thẳng $x, y, z$.",
-      "Bước 3: Đọc 1–2 mũi IR để khóa đúng nhóm chức rồi đếm số đồng phân cấu tạo."
+      "Bước 3: Đọc 1–2 mũi IR để khóa đúng nhóm chức rồi đếm số đồng phân cấu tạo.",
+      "**Nhận diện 5 giây:** Cho phổ IR (số sóng $\\text{cm}^{-1}$) và phổ MS ($m/z$, peak $M^+$) tìm công thức cấu tạo chất hữu cơ.",
+      "**Bản chất & Mẹo \"Quét 2 điểm vàng 1700 và 3000\":** Phổ MS lấy peak $M^+$ lớn nhất (bỏ peak đồng vị nhỏ $M+1^+$) để chốt $M$. Phổ IR: (1) Quanh $1850-1650\\text{ cm}^{-1}$ (gần $1700$) nhọn mạnh là $\\text{C=O}$; (2) $3700-3200\\text{ cm}^{-1}$ bầu rộng đỉnh tù là $-\\text{OH}$ alcohol (hoặc $\\text{N-H}$); (3) $3200-2700\\text{ cm}^{-1}$ chân rất rộng phủ trùm $\\text{C-H}$ + có $\\text{C=O}$ là $-\\text{COOH}$; (4) 2 vạch nhọn nhỏ $2720-2820\\text{ cm}^{-1}$ là $\\text{C-H}$ của $-\\text{CHO}$; (5) $2300-2000\\text{ cm}^{-1}$ là $\\text{C}\\equiv\\text{C}$ / $\\text{C}\\equiv\\text{N}$.",
+      "**Bẫy chết người:** Nhầm peak nhọn $\\text{C-H}$ ($\\sim 2980\\text{ cm}^{-1}$) với $-\\text{OH}$ acid. Nhớ: $-\\text{OH}$ luôn có **chân rộng, đỉnh tù**; nếu chỉ có $\\text{C=O}$ ở $1750$ mà không có chân rộng $3000-3500$ thì là **ester** hoặc **ketone**."
     ],
     "miniExample": "Hợp chất $Y$ có $M = 86$ và phổ IR có mũi $1725\\text{ cm}^{-1}$ ($\\text{C}=\\text{O}$) + cặp mũi $2720, 2820\\text{ cm}^{-1}$ ($\\text{C}-\\text{H}$ aldehyde) $\\Rightarrow \\text{C}_4\\text{H}_9\\text{CHO}$ có 4 đồng phân cấu tạo."
   },
@@ -41,7 +44,9 @@
     "focus": "Trọng tâm TSA: Ghép phổ IR với công thức cấu tạo phù hợp dựa vào Bảng 10.2 SGK Kết nối tri thức.",
     "tips": [
       "Alcohol ($-\\text{OH}$): mũi tù, mạnh vùng $3500\\text{–}3200\\text{ cm}^{-1}$ và không có mũi $\\text{C}=\\text{O}$ vùng $1760\\text{–}1660\\text{ cm}^{-1}$.",
-      "Aldehyde ($-\\text{CHO}$): mũi $\\text{C}=\\text{O}$ ($1740\\text{–}1685\\text{ cm}^{-1}$) kèm cặp mũi $\\text{C}-\\text{H}$ ($2830\\text{–}2695\\text{ cm}^{-1}$)."
+      "Aldehyde ($-\\text{CHO}$): mũi $\\text{C}=\\text{O}$ ($1740\\text{–}1685\\text{ cm}^{-1}$) kèm cặp mũi $\\text{C}-\\text{H}$ ($2830\\text{–}2695\\text{ cm}^{-1}$).",
+      "**Quy tắc 2 điểm vàng IR (1700 & 3000) + MS ($M^+$):** Soi $M^+$ trên MS, kiểm tra $1700\\text{ cm}^{-1}$ ($\\text{C=O}$) và $3000\\text{ cm}^{-1}$ ($-\\text{OH}$ tù rộng vs $\\text{C-H}$ nhọn vs 2 vạch $2720-2820$ của $-\\text{CHO}$).",
+      "**Bẫy chết người:** Nhầm peak nhọn $\\text{C-H}$ quanh $2980\\text{ cm}^{-1}$ với peak $-\\text{OH}$ chân rộng của acid/alcohol."
     ],
     "miniExample": "Gốc $-\\text{C}_4\\text{H}_9$ có 4 đồng phân cấu tạo tương ứng với 4 aldehyde $\\text{C}_5\\text{H}_{10}\\text{O}$ hoặc 4 alcohol $\\text{C}_4\\text{H}_9\\text{OH}$."
   },

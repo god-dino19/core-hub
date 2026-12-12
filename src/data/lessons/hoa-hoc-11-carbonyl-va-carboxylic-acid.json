@@ -44,7 +44,10 @@
     "tips": [
       "Bước 1: Đổi số mol cả acid và alcohol để xác định chất hết (tính hiệu suất theo chất ít mol hơn).",
       "Bước 2: $n_{\\text{ester}} = n_{\\text{chất hết}} \\times H$; Bước 3: $m_{\\text{ester}} = n_{\\text{ester}} \\times M_{\\text{ester}}$.",
-      "Nhiệt độ sôi (cùng $M$): Alkane $<$ Aldehyde/Ketone $<$ Alcohol $<$ Carboxylic acid."
+      "Nhiệt độ sôi (cùng $M$): Alkane $<$ Aldehyde/Ketone $<$ Alcohol $<$ Carboxylic acid.",
+      "**Nhận diện 5 giây:** Tráng bạc Tollens ($\\text{Ag(NH}_3)_2\\text{OH}$), $\\text{Cu(OH)}_2/\\text{OH}^-$ đun nóng tạo đỏ gạch $\\text{Cu}_2\\text{O}$, phản ứng iodoform ($\\text{I}_2/\\text{NaOH}$) tạo tủa vàng $\\text{CHI}_3$, phản ứng ester hóa.",
+      "**Bản chất & Mẹo:** Chỉ $-\\text{CHO}$ tráng bạc và khử $\\text{Cu(OH)}_2/\\text{OH}^-$ đun nóng. Iodoform xảy ra với $\\text{CH}_3\\text{-CO-}$ hoặc $\\text{CH}_3\\text{-CH(OH)-}$ (kể cả $\\text{C}_2\\text{H}_5\\text{OH}$). Tráng bạc: $1\\text{ }-\\text{CHO} \\to 2\\text{ Ag}$, riêng $\\text{HCHO} \\to 4\\text{ Ag}$.",
+      "**Bẫy chết người:** Quên trường hợp $\\text{HCHO} \\to 4\\text{ Ag}$ hoặc quên $\\text{HCOOH},\\; \\text{HCOOR},\\; \\text{HCOONa}$ đều có đầu $-\\text{CHO}$ nên tráng bạc tạo $2\\text{ Ag}$."
     ],
     "miniExample": "Lên men giấm $460\\text{ g}$ ethanol ($10\\text{ mol}$), hiệu suất 60% thu được $10 \\times 60 \\times 0,6 = 360\\text{ g}$ acetic acid."
   },
@@ -52,7 +55,9 @@
     "focus": "Trọng tâm TSA: Đọc phổ IR (lọc 2 tầng vùng $\\text{O}-\\text{H}$ và vùng $\\text{C}=\\text{O}$), thao tác thí nghiệm tráng bạc và điều chế ethyl acetate.",
     "tips": [
       "Tráng bạc: tráng ống nghiệm bằng $\\text{NaOH}$ loãng rồi nước cất, đun cách thủy $60\\text{–}70\\ ^\\circ\\text{C}$ và không lắc. Xử lý thuốc thử Tollens dư bằng acid loãng (tránh chất dễ nổ).",
-      "Điều chế ethyl acetate: rót hỗn hợp sau phản ứng vào dung dịch $\\text{NaCl}$ bão hòa để giảm độ tan ester và tăng khối lượng riêng lớp nước giúp ester nổi tách lớp."
+      "Điều chế ethyl acetate: rót hỗn hợp sau phản ứng vào dung dịch $\\text{NaCl}$ bão hòa để giảm độ tan ester và tăng khối lượng riêng lớp nước giúp ester nổi tách lớp.",
+      "**Nhận diện nhanh:** Tollens ($1\\text{ HCHO} \\to 4\\text{ Ag}$; $\\text{HCOOH/HCOOR} \\to 2\\text{ Ag}$); Iodoform ($\\text{CH}_3\\text{CO-}$ hoặc $\\text{CH}_3\\text{CH(OH)-} \\to \\text{CHI}_3\\downarrow$ vàng).",
+      "**Bẫy chết người:** Bỏ sót $\\text{HCOOH/HCOOR}$ trong phản ứng tráng bạc và quên hệ số $4\\text{ Ag}$ của $\\text{HCHO}$."
     ],
     "miniExample": "Cảnh giác bẫy phổ IR: đỉnh nhọn quanh $2980\\text{ cm}^{-1}$ là dao động $\\text{C}-\\text{H}$ của gốc hydrocarbon, không phải tín hiệu $\\text{O}-\\text{H}$ của acid."
   },

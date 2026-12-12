@@ -40,7 +40,8 @@
     "focus": "Tính giới hạn dãy số, giới hạn hàm số, tổng cấp số nhân lùi vô hạn và tìm tham số để hàm phân nhánh liên tục tại một điểm.",
     "tips": [
       "Mọi bài tính giới hạn tường minh (không chứa tham số) đều giải siêu tốc bằng phím `CALC` trên Casio: khi $x \\to x_0^+$ nhập `CALC x0 + 10^-7`; khi $x \\to x_0^-$ nhập `CALC x0 - 10^-7`; khi $x \\to +\\infty$ nhập `10^6` (riêng hàm mũ $3^n$ chỉ nhập $n = 20$ để tránh tràn bộ nhớ).",
-      "Với câu tìm $m$ để hàm số liên tục tại $x_0$, bấm `CALC` giới hạn tại $x_0 \\pm 10^{-7}$ rồi cho bằng $f(x_0)$ là giải ra $m$ trong 10 giây."
+      "Với câu tìm $m$ để hàm số liên tục tại $x_0$, bấm `CALC` giới hạn tại $x_0 \\pm 10^{-7}$ rồi cho bằng $f(x_0)$ là giải ra $m$ trong 10 giây.",
+      "**Nguyên tắc điền số HSA:** Viết số âm liền dấu `-1` (không viết `- 1`), phân số tối giản `-3/4`, tuyệt đối không ghi đơn vị vào ô trả lời."
     ],
     "miniExample": "$\\lim \\frac{4\\cdot 3^n - 2^n}{3^{n+1} + 5}$: bấm `CALC` với $n = 20$ được $1,333333\\dots = \\frac{4}{3}$."
   },
@@ -48,7 +49,8 @@
     "focus": "Tìm tham số $a, b$ để giới hạn dạng $\\frac{0}{0}$ hữu hạn, đổi số thập phân vô hạn tuần hoàn sang phân số và tìm ngưỡng bão hòa khi $t \\to +\\infty$.",
     "tips": [
       "Nếu $\\lim_{x \\to x_0} \\frac{P(x)}{x - x_0} = L$ hữu hạn thì tử số bắt buộc có nghiệm $x = x_0$, tức $P(x_0) = 0$. Từ đó biểu diễn $b$ theo $a$, phân tích nhân tử $(x-x_0)$ rồi thay $x = x_0$ tìm $a$.",
-      "Kiểm tra kỹ dấu của $x$ khi $x \\to -\\infty$: luôn viết $\\sqrt{x^2 + bx} = |x|\\sqrt{1+\\frac{b}{x}} = -x\\sqrt{1+\\frac{b}{x}}$."
+      "Kiểm tra kỹ dấu của $x$ khi $x \\to -\\infty$: luôn viết $\\sqrt{x^2 + bx} = |x|\\sqrt{1+\\frac{b}{x}} = -x\\sqrt{1+\\frac{b}{x}}$.",
+      "**Cơ chế chấm TSA (IRT 2 tham số & All-or-Nothing):** Câu khó mang trọng số cao hơn; câu nhiều ý (Đúng/Sai, Kéo-Thả, Chọn nhiều) sai 1 ý là mất trắng toàn bộ câu."
     ],
     "miniExample": "Cho $\\lim_{x \\to 1} \\frac{x^2 + ax + b}{x - 1} = 5 \\Rightarrow 1 + a + b = 0$ và $a + 2 = 5 \\Rightarrow a = 3, b = -4$."
   },

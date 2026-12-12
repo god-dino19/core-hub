@@ -57,7 +57,11 @@
     "focus": "Câu tính phương sai, độ lệch chuẩn của mẫu ghép nhóm (đã xuất hiện ở Đề tham khảo HSA 2025) bằng máy tính Casio.",
     "tips": [
       "Bật cột tần số `Frequency: On` trước khi nhập liệu (fx-880BTG: `HOME -> Statistics -> 1-Variable -> TOOLS -> Frequency -> On`; fx-580VN X: `SHIFT -> MENU -> xuống -> 3 -> 1`, rồi `MENU -> 6 -> 1`).",
-      "Nhập giá trị đại diện $x_i$ vào cột `x` và tần số $m_i$ vào cột `Freq`. Vào `1-Var Results`, kiểm tra tổng tần số $n$ khớp đề bài, rồi đọc đúng $\\sigma_x^2$ (phương sai) và $\\sigma_x$ (độ lệch chuẩn) — tuyệt đối không chọn $s_x$."
+      "Nhập giá trị đại diện $x_i$ vào cột `x` và tần số $m_i$ vào cột `Freq`. Vào `1-Var Results`, kiểm tra tổng tần số $n$ khớp đề bài, rồi đọc đúng $\\sigma_x^2$ (phương sai) và $\\sigma_x$ (độ lệch chuẩn) — tuyệt đối không chọn $s_x$.",
+      "**Nhận diện 5 giây:** Bảng tần số ghép nhóm $[a_i; a_{i+1})$ với tần số $n_i$, yêu cầu tính $\\overline{x}$, phương sai $\\sigma^2$, độ lệch chuẩn $\\sigma$, khoảng tứ phân vị $\\Delta Q = Q_3 - Q_1$ hoặc đọc Box-Plot.",
+      "**Bản chất dễ hiểu:** Đại diện mỗi khoảng bằng $c_i = \\frac{a_i + a_{i+1}}{2}$. Tứ phân vị $Q_1, Q_2, Q_3$ chia mẫu thành 4 phần $25\\%$, giúp đo độ trải $50\\%$ dữ liệu trung tâm ($\\Delta Q = Q_3 - Q_1$) không bị nhiễu bởi ngoại lai.",
+      "**Mẹo Casio (bật cột Freq):** Trên `fx-580VN X`: `SHIFT -> MENU -> xuống -> 3 (Statistics) -> 1 (On)`, vào `MENU -> 6 -> 1 (1-Variable)` nhập $c_i$ vào X, $n_i$ vào Freq, bấm `OPTN -> 2`. Trên `fx-880BTG`: `HOME -> Statistics -> 1-Variable -> TOOLS -> Frequency -> On`, nhập xong bấm `EXE -> 1-Var Results`. Công thức tứ phân vị: $Q_1 = a_p + \\frac{\\frac{n}{4} - cf_{p-1}}{n_p}(a_{p+1} - a_p)$ (tương tự $Q_3$ thay $\\frac{n}{4}$ bằng $\\frac{3n}{4}$).",
+      "**Bẫy chí mạng $\\sigma_x$ vs $s_x$:** Casio tính $\\sigma_x$ chia cho $N$, còn $s_x$ chia cho $N - 1$. SGK GDPT 2018 định nghĩa phương sai và độ lệch chuẩn ghép nhóm chia cho $N$ $\\Rightarrow$ **LUÔN CHỌN $\\sigma_x^2$ và $\\sigma_x$**, chọn $s_x$ là sai ngay! Cẩn thận không nhầm $\\sigma_x$ (cùng đơn vị) với $\\sigma_x^2$ (bình phương đơn vị)."
     ],
     "miniExample": "Mẫu thời gian dùng pin $[5;6):4$, $[6;7):10$, $[7;8):16$, $[8;9):10$ nhập $x_i = 5{,}5; 6{,}5; 7{,}5; 8{,}5$ vào Casio cho ngay $\\sigma_x^2 = 0{,}86$ và $\\sigma_x \\approx 0{,}93$."
   },
@@ -65,7 +69,10 @@
     "focus": "So sánh mức độ rủi ro đầu tư hoặc độ ổn định dây chuyền sản xuất giữa hai mẫu có cùng số trung bình $\\bar{x}$ ở dạng Đúng/Sai, hoặc xác định ngưỡng ngoại lệ.",
     "tips": [
       "Mẫu có độ lệch chuẩn $s$ (hoặc $\\Delta_Q$) nhỏ hơn thì dữ liệu đồng đều hơn, ổn định hơn và ít rủi ro hơn.",
-      "Khi tính $Q_1, Q_3$ ghép nhóm, dùng công thức nội suy với tần số tích lũy, không dùng $Q_1, Q_3$ rời rạc của Casio."
+      "Khi tính $Q_1, Q_3$ ghép nhóm, dùng công thức nội suy với tần số tích lũy, không dùng $Q_1, Q_3$ rời rạc của Casio.",
+      "**Đọc nhanh Box-Plot & Ngoại lai:** Hai mép hộp là $Q_1$ và $Q_3$, vạch giữa hộp là trung vị $Q_2$, độ dài hộp là $\\Delta Q = Q_3 - Q_1$. Giá trị nằm ngoài $[Q_1 - 1,5\\Delta Q;\\; Q_3 + 1,5\\Delta Q]$ là **giá trị ngoại lai**.",
+      "**Thao tác Casio 580/880:** Bật `Frequency On`, nhập giá trị đại diện $c_i = \\frac{a_i+a_{i+1}}{2}$ và tần số $n_i$.",
+      "**Bẫy chí mạng:** Luôn lấy $\\sigma_x$ (chia $N$) theo chuẩn GDPT 2018, tuyệt đối không lấy $s_x$ (chia $N-1$)."
     ],
     "miniExample": "Nếu $Q_1 = 36, Q_3 = 50 \\Rightarrow \\Delta_Q = 14$. Ngưỡng ngoại lệ trên là $50 + 1{,}5(14) = 71$. Giá trị $70 < 71$ nên không phải ngoại lệ."
   },
