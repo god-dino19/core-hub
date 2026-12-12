@@ -111,5 +111,8 @@
       "correctIndex": 1,
       "explanation": "Đáp án đúng là 65. Gọi $x$ là số lần giảm giá 5 nghìn đồng (giá mới $80 - 5x > 0$). Khi đó giá vé là $80 - 5x$ (nghìn đồng) và lượng khách là $300 + 30x$ (người). Hàm doanh thu (nghìn đồng): $R(x) = (80 - 5x)(300 + 30x) = -150x^2 + 900x + 24000$. Hàm bậc hai có $a = -150 < 0$ đạt giá trị lớn nhất tại đỉnh $x = -\\frac{900}{2(-150)} = 3$. Giá vé tối ưu là $80 - 5\\cdot 3 = 65$ nghìn đồng (đạt doanh thu tối đa 25.350 nghìn đồng). Bẫy hay gặp là điền số lần giảm 3 hoặc tính nhầm đỉnh ra 60 hay 70."
     }
+  ],
+  "visualModelIds": [
+    "math-graph-explorer"
   ]
 }

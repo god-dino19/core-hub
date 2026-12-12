@@ -111,5 +111,8 @@
       "correctIndex": 2,
       "explanation": "Đáp án đúng là 5. Miền $D$ là tứ giác có 4 đỉnh $O(0;0)$, $A(6;0)$, $B(4;2)$ (giao của $x+y=6$ và $x+2y=8$), $C(0;4)$. Tính giá trị $F$ tại 4 đỉnh: $F(O) = 0$; $F(A) = 6$; $F(B) = 4 + 2m$; $F(C) = 4m$. Để $F$ đạt giá trị lớn nhất duy nhất tại $B(4;2)$, giá trị $F(B)$ phải lớn hơn hẳn giá trị tại cả ba đỉnh còn lại: $4 + 2m > 0$, $4 + 2m > 6$ và $4 + 2m > 4m \\Leftrightarrow m > -2, m > 1, m < 2 \\Leftrightarrow 1 < m < 2$. Suy ra $(a; b) = (1; 2) \\Rightarrow a^2 + b^2 = 1^2 + 2^2 = 5$. Bẫy hay gặp là quên chữ \"duy nhất\" nên lấy luôn dấu bằng $m = 1$ (cả cạnh $AB$ cùng đạt Max) hoặc $m = 2$ (cả cạnh $BC$ cùng đạt Max)."
     }
+  ],
+  "visualModelIds": [
+    "math-graph-explorer"
   ]
 }

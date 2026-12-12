@@ -185,5 +185,9 @@
       "correctIndex": 0,
       "explanation": "Bước 1: Tìm số nguyên tử mỗi nguyên tố trong 1 phân tử ($M = 300$):\n- $n_{\\text{Pt}} = \\frac{300 \\times 65,0\\%}{195} = 1$\n- $n_{\\text{Cl}} = \\frac{300 \\times 23,67\\%}{35,5} = 2$\n- $n_{\\text{N}} = \\frac{300 \\times 9,33\\%}{14} = 2$\n- $n_{\\text{H}} = \\frac{300 \\times 2,00\\%}{1} = 6$\nBước 2: Công thức phân tử phức chất là $[\\text{PtCl}_2(\\text{NH}_3)_2]$ (cisplatin/transplatin), gồm $2$ phối tử $\\text{Cl}^-$ và $2$ phối tử $\\text{NH}_3$.\nBước 3: Tổng số phối tử trong cầu nội $= 2 + 2 = 4$. Các đáp án 2, 3, 6 sai do đếm thiếu loại phối tử hoặc nhầm sang phức bát diện."
     }
+  ],
+  "visualModelIds": [
+    "chem-molecule-3d",
+    "chem-lab-simulator"
   ]
 }

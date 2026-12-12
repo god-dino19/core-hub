@@ -86,5 +86,9 @@
       "correctIndex": 1,
       "explanation": "Nền nhiệt ẩm cao làm phong hóa đá mẹ mạnh, mưa nhiều theo mùa rửa trôi các chất bazơ dễ tan, để lại các oxit sắt (Fe₂O₃) và nhôm (Al₂O₃) tạo màu đỏ vàng và tính chua."
     }
+  ],
+  "visualModelIds": [
+    "geo-climate-wind-sim",
+    "geography-atlas-lab"
   ]
 }

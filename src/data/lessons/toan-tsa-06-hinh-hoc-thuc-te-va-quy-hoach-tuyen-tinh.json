@@ -169,5 +169,9 @@
       "correctIndex": 0,
       "explanation": "(a) Đúng. (b) Sai: giải hệ $2x + y = 12$ và $x + 2y = 10$ bằng Casio `Simul Equation` thu được $x = \\frac{14}{3}, y = \\frac{8}{3}$ (không phải $(4;4)$ vì $2(4)+4=12$ nhưng $4+2(4)=12 > 10$). (c) Đúng: các đỉnh là $O(0;0), A(0;5), B\\left(\\frac{14}{3};\\frac{8}{3}\\right), C(6;0)$. (d) Đúng: $F(0;5)=150$, $F(6;0)=240$, $F\\left(\\frac{14}{3};\\frac{8}{3}\\right) = 40\\cdot\\frac{14}{3} + 30\\cdot\\frac{8}{3} = \\frac{560+240}{3} = \\frac{800}{3} \\approx 266{,}67$ triệu đồng."
     }
+  ],
+  "visualModelId": "math-3d-geometry",
+  "visualModelIds": [
+    "math-3d-geometry"
   ]
 }

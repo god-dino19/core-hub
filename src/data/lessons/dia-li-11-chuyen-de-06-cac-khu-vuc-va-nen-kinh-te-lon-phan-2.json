@@ -97,5 +97,9 @@
       "correctIndex": 1,
       "explanation": "GDP bình quân đầu người = $(427,18 \\times 1.000) / 64,75 = 6.597,37 \\approx \\mathbf{6597}$ USD/người."
     }
+  ],
+  "visualModelIds": [
+    "geo-chart-advisor",
+    "geography-atlas-lab"
   ]
 }

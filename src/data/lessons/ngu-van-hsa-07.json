@@ -163,5 +163,9 @@
       "correctIndex": 1,
       "explanation": "Đáp án B: Tác giả vừa phủ định hai thái cực lệch lạc (*cáo trạng lạnh lùng* và *tâng bốc xã giao*), vừa khẳng định giá trị đồng sáng tạo, khai mở chiều sâu tác phẩm của phê bình chân chính."
     }
+  ],
+  "visualModelId": "literature-outline-lab",
+  "visualModelIds": [
+    "literature-outline-lab"
   ]
 }

@@ -115,5 +115,8 @@
       "correctIndex": 3,
       "explanation": "Với $x \\in \\left[0; \\frac{\\pi}{2}\\right]$, góc $u = 2x + \\frac{\\pi}{6} \\in \\left[\\frac{\\pi}{6}; \\frac{7\\pi}{6}\\right]$. Trên cung này, $\\sin u \\in \\left[-\\frac{1}{2}; 1\\right]$. Xét hai trường hợp: nếu $m \\ge 0$ thì $\\max y = 3 + m\\cdot 1 < 10 \\Leftrightarrow m < 7$, được $7$ số nguyên $m \\in \\{0; 1; \\dots; 6\\}$; nếu $m < 0$ thì $\\max y = 3 + m\\cdot\\left(-\\frac{1}{2}\\right) < 10 \\Leftrightarrow m > -14$, được $13$ số nguyên $m \\in \\{-13; \\dots; -1\\}$. Tổng cộng có $7 + 13 = 20$ giá trị nguyên. Bẫy hay gặp là bỏ quên trường hợp $m < 0$."
     }
+  ],
+  "visualModelIds": [
+    "math-graph-explorer"
   ]
 }

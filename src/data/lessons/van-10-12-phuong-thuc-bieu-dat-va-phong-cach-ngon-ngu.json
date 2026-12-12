@@ -162,5 +162,9 @@
       "correctIndex": 0,
       "explanation": "Đáp án A: (a) Sai (văn bản khoa học, chính luận, thuyết minh cũng dùng rất nhiều số liệu); (b) Đúng; (c) Đúng; (d) Sai (thuyết minh cung cấp tri thức khách quan; bày tỏ thái độ đúng–sai là Nghị luận)."
     }
+  ],
+  "visualModelId": "literature-outline-lab",
+  "visualModelIds": [
+    "literature-outline-lab"
   ]
 }

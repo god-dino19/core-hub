@@ -190,5 +190,9 @@
       "correctIndex": 0,
       "explanation": "Tổng số bi là $12$, số cách lấy $3$ bi bất kỳ là $C_{12}^3 = 220$. Số cách lấy $3$ bi không có bi đỏ (lấy từ $7$ bi xanh và vàng) là $C_7^3 = 35$. Do đó số cách lấy $3$ bi có ít nhất $1$ bi đỏ là $n(B) = 220 - 35 = 185$. Số cách lấy cả $3$ bi đỏ là $n(AB) = C_5^3 = 10$. Vậy $P(A|B) = \\frac{10}{185} = \\frac{2}{37} \\approx 0{,}054 \\approx 0{,}05$."
     }
+  ],
+  "visualModelIds": [
+    "math-stats-bayes",
+    "math-graph-explorer"
   ]
 }

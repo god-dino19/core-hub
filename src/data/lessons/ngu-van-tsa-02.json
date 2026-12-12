@@ -164,5 +164,9 @@
       "correctIndex": 1,
       "explanation": "Đáp án B: Tác giả đánh giá tích cực vai trò đòn bẩy kinh tế của thị trường carbon, nhưng cảnh báo điều kiện tiên quyết là phải thúc đẩy đổi mới công nghệ thực chất thay vì lạm dụng như giấy phép xả thải."
     }
+  ],
+  "visualModelIds": [
+    "lit-text-highlighter",
+    "literature-outline-lab"
   ]
 }

@@ -190,5 +190,9 @@
       "correctIndex": 0,
       "explanation": "Bước 1: Khối lượng $\\text{ZnS}$ nguyên chất: $m_{\\text{ZnS}} = 120 \\times 80\\% = 96\\text{ tấn} \\implies n_{\\text{ZnS}} = \\frac{96}{97}\\text{ Mmol}$.\nBước 2: Bảo toàn nguyên tố $\\text{Zn}$ qua sơ đồ $\\text{ZnS} \\rightarrow \\text{ZnO} \\rightarrow \\text{Zn}$: $n_{\\text{Zn thực tế}} = \\frac{96}{97} \\times 80\\% = \\frac{76,8}{97}\\text{ Mmol}$.\nBước 3: $m_{\\text{Zn}} = \\frac{76,8}{97} \\times 65 = 51,464\\text{ tấn} \\approx 51,5\\text{ tấn}$.\nĐáp án 64,3 sai vì quên nhân hiệu suất $80\\%$; 80,4 sai vì quên độ tinh khiết $80\\%$; 41,2 sai do nhân nhầm hiệu suất hai lần."
     }
+  ],
+  "visualModelId": "chem-lab-simulator",
+  "visualModelIds": [
+    "chem-lab-simulator"
   ]
 }

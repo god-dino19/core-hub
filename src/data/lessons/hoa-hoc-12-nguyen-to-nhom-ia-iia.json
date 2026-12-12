@@ -191,5 +191,9 @@
       "correctIndex": 0,
       "explanation": "Bước 1: $n_{\\text{CaSO}_4\\cdot 2\\text{H}_2\\text{O ban đầu}} = \\frac{34,4}{172} = 0,20\\text{ kmol}$.\nBước 2: Phương trình nung: $\\text{CaSO}_4\\cdot 2\\text{H}_2\\text{O} \\xrightarrow{150\\ ^\\circ\\text{C}} \\text{CaSO}_4\\cdot 0,5\\text{H}_2\\text{O} + 1,5\\text{H}_2\\text{O}\\uparrow$.\nBước 3: Số kmol thạch cao sống phản ứng $= 0,20 \\times 90\\% = 0,18\\text{ kmol} \\implies n_{\\text{H}_2\\text{O bay hơi}} = 1,5 \\times 0,18 = 0,27\\text{ kmol}$ ($m_{\\text{H}_2\\text{O}} = 0,27 \\times 18 = 4,86\\text{ kg}$).\nBước 4: Bảo toàn khối lượng: $m_{\\text{rắn sau}} = 34,4 - 4,86 = 29,54\\text{ kg} \\approx 29,5\\text{ kg}$.\nĐáp án 26,1 sai vì bỏ quên phần thạch cao sống còn dư ($0,02\\text{ kmol}$); 29,0 ứng với hiệu suất $100\\%$."
     }
+  ],
+  "visualModelId": "chem-lab-simulator",
+  "visualModelIds": [
+    "chem-lab-simulator"
   ]
 }

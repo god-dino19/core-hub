@@ -104,5 +104,9 @@
       "correctIndex": 0,
       "explanation": "Bố mẹ đều bị bệnh sinh con bình thường $\\Rightarrow$ bệnh do gen **Trội** quy định (bố mẹ dị hợp). Nếu gen trội nằm trên X thì bố bị bệnh ($X^A Y$) luôn truyền $X^A$ cho con gái, suy ra mọi con gái đều phải bị bệnh — mâu thuẫn với II.1 bình thường! Vậy gen trội nằm trên **NST thường**. Vì II.1 và chồng đều bình thường nên cả hai đều mang kiểu gen đồng hợp lặn $aa$, xác suất sinh con bình thường ($aa$) là $100\\%$."
     }
+  ],
+  "visualModelIds": [
+    "science-chart-blitz",
+    "tsa-bio-experiment-lab"
   ]
 }

@@ -100,5 +100,9 @@
       "correctIndex": 3,
       "explanation": "Tổng dân số Vùng ĐNB = 14.002.598 + 4.491.408 + 3.254.170 = 21.748.176 người. Tỉ trọng TP.HCM = (14.002.598 / 21.748.176) × 100 = 64,3851...% ≈ 64,4%."
     }
+  ],
+  "visualModelIds": [
+    "geo-climate-wind-sim",
+    "geography-atlas-lab"
   ]
 }

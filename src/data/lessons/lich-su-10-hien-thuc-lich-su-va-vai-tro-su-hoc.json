@@ -123,5 +123,9 @@
       "explanation": "Di sản và du lịch có tác động hai chiều tương hỗ trên nguyên tắc khai thác hợp lí, bền vững. Chốt từ khóa: Tác động hai chiều tương hỗ (di sản ↔ du lịch)."
     }
   ],
-  "visualModelId": "hist-trap-comparator"
+  "visualModelId": "hist-trap-comparator",
+  "visualModelIds": [
+    "hist-trap-comparator",
+    "history-mindmap-lab"
+  ]
 }

@@ -155,5 +155,9 @@
       "explanation": "Tháng 1/1950, Trung Quốc (18/1), Liên Xô (30/1) và các nước XHCN Đông Âu lần lượt công nhận và đặt quan hệ ngoại giao với Việt Nam, nối liền cách mạng Việt Nam với hậu phương XHCN."
     }
   ],
-  "visualModelId": "hist-timeline-builder"
+  "visualModelId": "hist-timeline-builder",
+  "visualModelIds": [
+    "hist-timeline-builder",
+    "history-mindmap-lab"
+  ]
 }

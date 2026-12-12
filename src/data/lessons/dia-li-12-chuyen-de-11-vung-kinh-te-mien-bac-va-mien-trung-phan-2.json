@@ -87,5 +87,9 @@
       "correctIndex": 1,
       "explanation": "Dải ven biển Bắc Trung Bộ thường xuyên chịu bão và nạn cát bay, cát chảy; rừng phi lao phòng hộ ven biển có vai trò chắn gió bão và cố định cồn cát."
     }
+  ],
+  "visualModelIds": [
+    "geo-climate-wind-sim",
+    "geography-atlas-lab"
   ]
 }

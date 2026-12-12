@@ -177,5 +177,9 @@
       "correctIndex": 0,
       "explanation": "(a) Đúng: $\\text{BCNN}(12, 15, 18) = \\text{LCM}(12, \\text{LCM}(15, 18))$. (b) Đúng: $\\text{LCM}(12, 15) = 60$ và $\\text{LCM}(60, 18) = 180$. (c) Sai: bấm `180 ÷R 7` được thương $25$ dư $5$; Thứ Hai cộng $5$ ngày là **Thứ Bảy**, không phải Thứ Sáu. (d) Đúng: trong $365$ ngày tiếp theo có ngày thứ $180$ và ngày thứ $360$ ($2$ lần)."
     }
+  ],
+  "visualModelIds": [
+    "casio-master-academy",
+    "math-graph-explorer"
   ]
 }

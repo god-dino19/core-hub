@@ -109,5 +109,9 @@
       "correctIndex": 1,
       "explanation": "$h_{\\max} = \\frac{2\\,161\\,000 - 101\\,000}{1030\\cdot 10} = 200\\text{ m}$."
     }
+  ],
+  "visualModelId": "phys12-modern-lab",
+  "visualModelIds": [
+    "phys12-modern-lab"
   ]
 }

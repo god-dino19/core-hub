@@ -202,5 +202,9 @@
       "correctIndex": 0,
       "explanation": "Bước 1: Tính số mol các chất đầu: $n_{\\text{CH}_3\\text{COOH}} = \\frac{12,0}{60} = 0,20\\text{ mol}$; $n_{\\text{isoamyl alcohol}} = \\frac{13,2}{88} = 0,15\\text{ mol}$. Vì $0,15 < 0,20$ nên hiệu suất tính theo isoamyl alcohol ($0,15\\text{ mol}$).\nBước 2: Khối lượng isoamyl acetate thực tế thu được: $m_{\\text{tt}} = V \\cdot D = 12,6 \\times 0,876 = 11,0376\\text{ g} \\implies n_{\\text{tt}} = \\frac{11,0376}{130} = 0,0849\\text{ mol}$.\nBước 3: Hiệu suất $H = \\frac{0,0849}{0,15} \\times 100\\% \\approx 56,6\\%$.\nPhương án 42,4 sai do tính hiệu suất theo acid; 68,0 và 73,5 sai do quên nhân khối lượng riêng $D$."
     }
+  ],
+  "visualModelIds": [
+    "chem-molecule-3d",
+    "chem-lab-simulator"
   ]
 }

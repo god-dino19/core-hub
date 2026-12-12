@@ -84,5 +84,9 @@
       "correctIndex": 0,
       "explanation": "Lên sườn đón gió 2.000 m giảm (2.000/100) × 0,6 = 12°C → đỉnh núi còn 26 − 12 = 14°C. Xuống sườn khuất gió 2.000 m tăng (2.000/100) × 1,0 = 20°C → chân núi khuất gió đạt 14 + 20 = 34°C."
     }
+  ],
+  "visualModelIds": [
+    "geo-chart-advisor",
+    "geography-atlas-lab"
   ]
 }

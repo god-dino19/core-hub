@@ -115,5 +115,9 @@
       "correctIndex": 0,
       "explanation": "Câu 7: Quy đổi UTC: khởi hành $18 - 9 = 9$ giờ UTC (15/5) → hạ cánh $9 + 11 = 20$ giờ UTC (15/5) → giờ Los Angeles (UTC-8) = $20 - 8 = \\mathbf{12}$ giờ ngày 15/5 (tô 2 ký tự 12)."
     }
+  ],
+  "visualModelIds": [
+    "geo-climate-wind-sim",
+    "geography-atlas-lab"
   ]
 }

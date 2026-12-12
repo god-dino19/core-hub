@@ -114,5 +114,9 @@
       "correctIndex": 1,
       "explanation": "Trọng tâm $G$ cách $O$ đoạn $0{,}5\\text{ m}$ về phía $B$, $OB = 1{,}5\\text{ m}$. $100\\cdot 0{,}5 = 40\\cdot 0{,}5 + F\\cdot 1{,}5 \\Rightarrow F = 20\\text{ N}$."
     }
+  ],
+  "visualModelIds": [
+    "phys-circuit-lever-lab",
+    "phys12-modern-lab"
   ]
 }

@@ -145,5 +145,9 @@
       "explanation": "\"Ấp chiến lược\" được Mỹ – ngụy coi là \"xương sống\" của \"Chiến tranh đặc biệt\" (1961–1965) nhằm dồn dân, tách lực lượng cách mạng khỏi quần chúng."
     }
   ],
-  "visualModelId": "hist-trap-comparator"
+  "visualModelId": "hist-trap-comparator",
+  "visualModelIds": [
+    "hist-trap-comparator",
+    "history-mindmap-lab"
+  ]
 }

@@ -122,5 +122,9 @@
       "explanation": "Bước 1: Vì $R$ thuộc nhóm VIA nên hóa trị cao nhất với oxygen là VI, công thức oxide cao nhất là $R\\text{O}_3$. Ta có $\\frac{3 \\times 16}{R + 48} = 0,60 \\Rightarrow R + 48 = 80 \\Rightarrow R = 32$ (Sulfur, $\\text{S}$).\nBước 2: Oxide là $\\text{SO}_3$ ($M = 80\\text{ g/mol}$), suy ra $n_{\\text{SO}_3} = \\frac{8,0}{80} = 0,1\\text{ mol}$. Phản ứng $\\text{SO}_3 + \\text{H}_2\\text{O} \\rightarrow \\text{H}_2\\text{SO}_4$ cho $n_{\\text{H}_2\\text{SO}_4} = 0,1\\text{ mol}$.\nBước 3: Trung hòa $\\text{H}_2\\text{SO}_4 + 2\\text{NaOH} \\rightarrow \\text{Na}_2\\text{SO}_4 + 2\\text{H}_2\\text{O} \\Rightarrow n_{\\text{NaOH}} = 2 \\times 0,1 = 0,2\\text{ mol} \\Rightarrow V_{\\text{NaOH}} = \\frac{0,2}{1} = 0,2\\text{ L} = 200\\text{ mL}$. Chốt từ khóa: $R\\text{O}_3 \\rightarrow \\text{H}_2\\text{SO}_4$ (2 nấc)."
     }
   ],
-  "visualModelId": "chem-periodic-trends"
+  "visualModelId": "chem-periodic-trends",
+  "visualModelIds": [
+    "chem-periodic-trends",
+    "chem-lab-simulator"
+  ]
 }

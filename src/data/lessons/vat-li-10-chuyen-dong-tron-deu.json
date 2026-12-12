@@ -104,5 +104,9 @@
       "correctIndex": 1,
       "explanation": "$N = m\\left(g - \\frac{v^2}{R}\\right) = 1000(10 - 2) = 8000\\text{ N} = 8\\text{ kN}$."
     }
+  ],
+  "visualModelId": "phys12-modern-lab",
+  "visualModelIds": [
+    "phys12-modern-lab"
   ]
 }

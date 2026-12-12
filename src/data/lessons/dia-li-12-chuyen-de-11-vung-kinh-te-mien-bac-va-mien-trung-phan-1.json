@@ -87,5 +87,9 @@
       "correctIndex": 1,
       "explanation": "Mật độ dân số TP. Hải Phòng mới = 4.664.124 / 3.194,72 = 1.459,9476 người/km². Mật độ dân số tỉnh Phú Thọ mới = 4.022.638 / 9.361,38 = 429,7048 người/km². Tỉ số = 1.459,9476 / 429,7048 = 3,3975... ≈ 3,4 lần."
     }
+  ],
+  "visualModelIds": [
+    "geo-climate-wind-sim",
+    "geography-atlas-lab"
   ]
 }

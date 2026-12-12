@@ -124,5 +124,9 @@
       "correctIndex": 0,
       "explanation": "Cả Trung Quốc (1978) và Việt Nam (1986) đều **lấy kinh tế làm trọng tâm** (khoán nông nghiệp, chuyển sang kinh tế thị trường), đồng thời giữ vững ổn định chính trị và vai trò lãnh đạo của Đảng."
     }
+  ],
+  "visualModelId": "history-mindmap-lab",
+  "visualModelIds": [
+    "history-mindmap-lab"
   ]
 }

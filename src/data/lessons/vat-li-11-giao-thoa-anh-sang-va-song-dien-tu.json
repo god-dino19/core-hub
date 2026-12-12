@@ -109,5 +109,9 @@
       "correctIndex": 2,
       "explanation": "Sóng cực ngắn (VHF, UHF) và vi ba không bị tầng điện li phản xạ mà xuyên qua để liên lạc vệ tinh."
     }
+  ],
+  "visualModelIds": [
+    "phys-wave-lab",
+    "phys12-modern-lab"
   ]
 }

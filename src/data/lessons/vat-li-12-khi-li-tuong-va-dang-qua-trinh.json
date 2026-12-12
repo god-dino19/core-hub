@@ -193,5 +193,9 @@
       "correctIndex": 0,
       "explanation": "(a) Đúng: $\\rho_1 = \\frac{p_0 M}{R T_1} = \\frac{10^5\\cdot 0{,}029}{8{,}31\\cdot 300} \\approx 1{,}163\\text{ kg/m}^3$. (b) Đúng: khí dãn nở tràn ra ngoài qua lỗ hở ở đáy. (c) Đúng: $\\rho_1 V > m_{\\text{vỏ}} + \\rho_2 V \\Rightarrow \\rho_2 < 1{,}163 - \\frac{100}{400} = 0{,}913\\text{ kg/m}^3$. (d) Sai: $\\rho_2 T_2 = \\rho_1 T_1 \\Rightarrow T_2 > \\frac{1{,}163\\cdot 300}{0{,}913} \\approx 382{,}1\\text{ K} \\Rightarrow t_2 \\approx 109{,}1^\\circ\\text{C}$ (chứ không phải $85^\\circ\\text{C}$)."
     }
+  ],
+  "visualModelIds": [
+    "phys-gas-thermo-lab",
+    "phys12-modern-lab"
   ]
 }

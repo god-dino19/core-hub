@@ -176,5 +176,9 @@
       "correctIndex": 0,
       "explanation": "Lấy $\\ln$ hai vế: $(x^2 - 4)\\ln 3 = (x - 2)\\ln 5 \\iff (x - 2)[(x + 2)\\ln 3 - \\ln 5] = 0$. (a) Đúng: $x_1 = 2$. (b) Đúng: chia cho $(X-2)$ rồi `SOLVE` ra $x_2 = \\log_3 5 - 2 \\approx 1{,}465 - 2 = -0{,}535 < 0$. (c) Đúng: tổng hai nghiệm $x_1 + x_2 = \\log_3 5 \\approx 1{,}465 > 1$. (d) Đúng: vì $3^{x^2-4} > 0, 5^{x-2} > 0$ với mọi $x \\in \\mathbb{R}$ nên lấy $\\ln$ hai vế là phép biến đổi tương đương (và giúp `SOLVE` hội tụ nhanh, tránh tràn số mũ lớn)."
     }
+  ],
+  "visualModelIds": [
+    "casio-master-academy",
+    "math-graph-explorer"
   ]
 }

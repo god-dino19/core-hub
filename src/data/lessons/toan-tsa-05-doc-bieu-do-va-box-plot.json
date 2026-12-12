@@ -172,5 +172,9 @@
       "correctIndex": 0,
       "explanation": "(a) Đúng: $R_Y = 35 - 15 = 20 > R_X = 34 - 18 = 16$. (b) Đúng: $\\Delta_{Q,X} = 28 - 22 = 6$, $\\Delta_{Q,Y} = 32 - 20 = 12$ ($6 = 12/2$). (c) Sai: với dây chuyền X, ngưỡng trên là $Q_3 + 1{,}5\\Delta_Q = 28 + 1{,}5(6) = 37$; vì $34 < 37$ nên $34$ KHÔNG phải ngoại lệ. (d) Đúng: $Q_2 = 26$ là trung vị nên ít nhất $50\\%$ dữ liệu $\\ge 26$."
     }
+  ],
+  "visualModelIds": [
+    "math-stats-bayes",
+    "math-graph-explorer"
   ]
 }

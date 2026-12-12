@@ -144,5 +144,9 @@
       "correctIndex": 1,
       "explanation": "$H_2 = [1 - (1 - 0{,}20)^2] \\times 100\\% = (1 - 0{,}64) \\times 100\\% = 36\\%$."
     }
+  ],
+  "visualModelIds": [
+    "chem-electro-ir",
+    "tsa-bio-experiment-lab"
   ]
 }

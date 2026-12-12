@@ -150,5 +150,9 @@
       "explanation": "Đánh trúng điểm yếu Buôn Ma Thuột (10/3/1975) đã tạo thế chia cắt chiến lược, khiến địch hoảng loạn rút chạy khỏi Tây Nguyên và mở ra thời cơ giải phóng Huế – Đà Nẵng."
     }
   ],
-  "visualModelId": "hist-trap-comparator"
+  "visualModelId": "hist-trap-comparator",
+  "visualModelIds": [
+    "hist-trap-comparator",
+    "history-mindmap-lab"
+  ]
 }

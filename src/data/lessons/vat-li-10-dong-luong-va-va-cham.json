@@ -112,5 +112,9 @@
       "correctIndex": 0,
       "explanation": "$v_1' = \\frac{m_1 - m_2}{m_1 + m_2}v_1 = \\frac{1 - 2}{1 + 2}\\cdot 6 = -2\\text{ m/s}$ (bật ngược chiều dương)."
     }
+  ],
+  "visualModelId": "phys12-modern-lab",
+  "visualModelIds": [
+    "phys12-modern-lab"
   ]
 }

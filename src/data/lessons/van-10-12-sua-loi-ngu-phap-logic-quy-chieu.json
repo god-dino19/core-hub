@@ -160,5 +160,9 @@
       "correctIndex": 1,
       "explanation": "Đáp án B: Câu gốc chỉ là một cụm danh từ mở rộng có định ngữ (*mà người dân thành phố vẫn thường nhắc tới*), thiếu hẳn Vị ngữ. Thêm vị ngữ chính ở cuối câu sẽ hoàn chỉnh cấu trúc C–V."
     }
+  ],
+  "visualModelIds": [
+    "lit-sentence-xray",
+    "literature-outline-lab"
   ]
 }

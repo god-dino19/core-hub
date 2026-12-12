@@ -97,5 +97,9 @@
       "correctIndex": 0,
       "explanation": "Tỉ lệ giảm = $[(673 - 645) / 673] \\times 100 = 4,16\\% \\approx \\mathbf{4,2}\\%$."
     }
+  ],
+  "visualModelIds": [
+    "geo-chart-advisor",
+    "geography-atlas-lab"
   ]
 }

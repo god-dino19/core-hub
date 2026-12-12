@@ -99,5 +99,9 @@
       "correctIndex": 1,
       "explanation": "Áp dụng công thức $k = \\frac{2C + 2 - H}{2} = \\frac{2(8) + 2 - 8}{2} = \\frac{10}{2} = 5$ (nguyên tử O không ảnh hưởng đến công thức tính $k$). Đáp án đúng là 5."
     }
+  ],
+  "visualModelId": "chem-lab-simulator",
+  "visualModelIds": [
+    "chem-lab-simulator"
   ]
 }

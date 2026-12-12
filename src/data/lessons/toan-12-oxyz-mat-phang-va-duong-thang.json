@@ -195,5 +195,8 @@
       "correctIndex": 0,
       "explanation": "Ta có $\\overrightarrow{AB} = (-6; 6; 0)$ và $\\overrightarrow{AC} = (-6; 0; 3)$, suy ra $[\\overrightarrow{AB}, \\overrightarrow{AC}] = (18; 18; 36) = 18(1; 1; 2)$. Mặt phẳng mái nhà qua $C(0; 0; 6)$ có vectơ pháp tuyến $\\vec{n} = (1; 1; 2)$ nên có phương trình $x + y + 2(z - 6) = 0 \\Leftrightarrow x + y + 2z - 12 = 0$. Thay $x = 1, y = 1$ vào được $1 + 1 + 2z_N - 12 = 0 \\Leftrightarrow z_N = 5\\text{ m}$."
     }
+  ],
+  "visualModelIds": [
+    "math-3d-geometry"
   ]
 }

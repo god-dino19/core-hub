@@ -118,5 +118,9 @@
       "correctIndex": 2,
       "explanation": "Bước 1: Công thức Lewis của $\\text{CO}_2$ là $:\\ddot{\\text{O}}=\\text{C}=\\ddot{\\text{O}}:$ (mỗi nguyên tử $\\text{O}$ có 6e hóa trị, góp 2e tạo nối đôi nên còn 2 cặp electron chưa liên kết $\\Rightarrow$ mỗi phân tử $\\text{CO}_2$ có 4 cặp electron chưa liên kết).\nBước 2: Công thức Lewis của $\\text{NH}_3$ là $\\text{H}_3\\text{N}:$ (nguyên tử $\\text{N}$ có 5e hóa trị, góp 3e liên kết với $\\text{H}$ nên còn 1 cặp electron chưa liên kết).\nBước 3: Tổng số mol cặp electron chưa liên kết $= 0,1 \\times 4 + 0,2 \\times 1 = 0,4 + 0,2 = 0,6\\text{ mol}$. Chốt từ khóa: mỗi $\\text{CO}_2$ có 4 cặp tự do, mỗi $\\text{NH}_3$ có 1 cặp."
     }
+  ],
+  "visualModelIds": [
+    "chem-molecule-3d",
+    "chem-lab-simulator"
   ]
 }

@@ -163,5 +163,9 @@
       "correctIndex": 0,
       "explanation": "Đáp án A: (a) Sai (luật All-or-Nothing: sai 1/4 ý tính 0 điểm); (b) Đúng; (c) Sai (phải trích nguyên văn 100%, không tự biến đổi từ loại); (d) Đúng."
     }
+  ],
+  "visualModelIds": [
+    "lit-text-highlighter",
+    "literature-outline-lab"
   ]
 }

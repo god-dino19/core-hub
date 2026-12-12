@@ -88,5 +88,9 @@
       "correctIndex": 0,
       "explanation": "Tỉ trọng nuôi trồng = (6.116,8 / 9.947,5) × 100 = 61,4908...% ≈ 61,5%."
     }
+  ],
+  "visualModelIds": [
+    "geo-chart-advisor",
+    "geography-atlas-lab"
   ]
 }

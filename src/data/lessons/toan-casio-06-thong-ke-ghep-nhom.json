@@ -179,5 +179,9 @@
       "correctIndex": 0,
       "explanation": "(a) Đúng: tần số lớn nhất là $7$ thuộc nhóm $[25; 35)$. (b) Đúng: $R = 55 - 15 = 40$. (c) Đúng: $n = 20 \\Rightarrow \\frac{n}{4} = 5$ thuộc nhóm $[25; 35)$ ($C = 3, n_2 = 7$), nên $Q_1 = 25 + \\frac{5 - 3}{7}\\cdot 10 = 25 + \\frac{20}{7} \\approx 27{,}86$. (d) Đúng: nhập `x = {20, 30, 40, 50}`, `Freq = {3, 7, 6, 4}` vào Casio `1-Var` cho $\\bar{x} = 35{,}5$, $\\sigma^2_x = 94{,}75$, và độ lệch chuẩn $\\sigma_x = \\sqrt{94{,}75} \\approx 9{,}734 \\approx 9{,}73$."
     }
+  ],
+  "visualModelIds": [
+    "casio-master-academy",
+    "math-graph-explorer"
   ]
 }

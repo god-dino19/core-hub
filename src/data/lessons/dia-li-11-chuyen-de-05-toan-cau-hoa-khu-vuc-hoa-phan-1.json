@@ -85,5 +85,9 @@
       "correctIndex": 1,
       "explanation": "Việt Nam gia nhập APEC năm 1998 (trước WTO 2007 và sau UN 1977) và đăng cai APEC 2027 tại Phú Quốc."
     }
+  ],
+  "visualModelIds": [
+    "geo-chart-advisor",
+    "geography-atlas-lab"
   ]
 }

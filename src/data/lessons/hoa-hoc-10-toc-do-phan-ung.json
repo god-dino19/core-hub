@@ -116,5 +116,9 @@
       "correctIndex": 1,
       "explanation": "Bước 1: Tính số lần tăng tốc độ khi nâng nhiệt độ từ $25\\ ^\\circ\\text{C}$ lên $55\\ ^\\circ\\text{C}$: $\\frac{v_{55}}{v_{25}} = \\gamma^{\\frac{55 - 25}{10}} = 2,5^3 = 15,625$ lần.\nBước 2: Vì thời gian tỉ lệ nghịch với tốc độ: $t_{55} = \\frac{t_{25}}{15,625} = \\frac{125}{15,625} = 8\\text{ phút}$. Chốt từ khóa: thời gian tỉ lệ nghịch tốc độ."
     }
+  ],
+  "visualModelId": "chem-lab-simulator",
+  "visualModelIds": [
+    "chem-lab-simulator"
   ]
 }

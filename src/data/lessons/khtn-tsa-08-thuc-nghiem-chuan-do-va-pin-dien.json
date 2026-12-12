@@ -6,6 +6,7 @@
   "scope": "TSA_ONLY",
   "estimatedMinutes": 15,
   "visualModelIds": [
+    "tsa-bio-experiment-lab",
     "chem-titration-lab",
     "chem-electrochem-lab"
   ],
@@ -149,5 +150,6 @@
       "correctIndex": 0,
       "explanation": "$E^\\circ_{\\text{pin}} = E^\\circ_{\\text{cathode}} - E^\\circ_{\\text{anode}} = +0{,}80 - (-0{,}44) = 1{,}24\\text{ V}$. Điện cực có thế khử nhỏ hơn ($\\text{Fe}$) làm Anode, xảy ra quá trình oxi hóa $\\text{Fe} \\to \\text{Fe}^{2+} + 2e$."
     }
-  ]
+  ],
+  "visualModelId": "tsa-bio-experiment-lab"
 }

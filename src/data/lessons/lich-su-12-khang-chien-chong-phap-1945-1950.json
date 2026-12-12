@@ -150,5 +150,9 @@
       "explanation": "Trước tối hậu thư của Pháp (18/12/1946), đêm 19/12/1946 cuộc kháng chiến toàn quốc chính thức bùng nổ."
     }
   ],
-  "visualModelId": "hist-trap-comparator"
+  "visualModelId": "hist-trap-comparator",
+  "visualModelIds": [
+    "hist-trap-comparator",
+    "history-mindmap-lab"
+  ]
 }

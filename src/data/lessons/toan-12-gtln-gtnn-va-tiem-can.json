@@ -198,5 +198,8 @@
       "correctIndex": 0,
       "explanation": "Từ $V = \\pi R^2 h = 16\\pi \\Rightarrow h = \\frac{16}{R^2}$. Diện tích toàn phần là $S_{tp}(R) = 2\\pi R^2 + 2\\pi R h = 2\\pi\\left(R^2 + \\frac{16}{R}\\right)$ với $R > 0$. Đạo hàm $S'_{tp}(R) = 2\\pi\\left(2R - \\frac{16}{R^2}\\right) = 0 \\Leftrightarrow R^3 = 8 \\Leftrightarrow R = 2\\text{ m}$. Các giá trị $4, 1, 3$ không làm triệt tiêu đạo hàm."
     }
+  ],
+  "visualModelIds": [
+    "math-graph-explorer"
   ]
 }

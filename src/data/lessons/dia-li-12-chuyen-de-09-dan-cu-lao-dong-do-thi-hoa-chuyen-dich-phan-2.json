@@ -88,5 +88,9 @@
       "correctIndex": 1,
       "explanation": "Năm 2025, khu vực Dịch vụ chiếm tỉ trọng lớn nhất trong GDP (42,75%, vượt CN–XD 37,65%), còn kinh tế số đạt 14,02% GDP (~72,1 tỉ USD)."
     }
+  ],
+  "visualModelIds": [
+    "geo-chart-advisor",
+    "geography-atlas-lab"
   ]
 }

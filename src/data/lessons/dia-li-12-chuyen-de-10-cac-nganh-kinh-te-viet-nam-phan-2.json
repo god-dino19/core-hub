@@ -88,5 +88,9 @@
       "correctIndex": 1,
       "explanation": "Năm 2025, Việt Nam xuất siêu hàng hóa (+20,03 tỉ USD) nhờ khối FDI (+49,46 tỉ USD) trong khi khu vực trong nước nhập siêu (−29,43 tỉ USD) và dịch vụ nhập siêu (−10,23 tỉ USD). Sau sáp nhập 2025, Hội An thuộc TP. Đà Nẵng; Đà Lạt và Mũi Né cùng thuộc tỉnh Lâm Đồng mới."
     }
+  ],
+  "visualModelIds": [
+    "geo-chart-advisor",
+    "geography-atlas-lab"
   ]
 }

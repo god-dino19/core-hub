@@ -114,5 +114,9 @@
       "correctIndex": 2,
       "explanation": "Cộng hưởng khi $T_{\\text{bước}} = T_0 = 0{,}4\\text{ s} \\Rightarrow v = \\frac{0{,}6}{0{,}4} = 1{,}5\\text{ m/s} = 5{,}4\\text{ km/h}$."
     }
+  ],
+  "visualModelIds": [
+    "phys-shm-lab",
+    "phys12-modern-lab"
   ]
 }

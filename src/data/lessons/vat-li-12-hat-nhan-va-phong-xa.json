@@ -194,5 +194,9 @@
       "correctIndex": 0,
       "explanation": "(a) Đúng: từ $H = H_0 e^{-\\lambda t} \\Rightarrow \\ln H = \\ln H_0 - \\lambda t$. (b) Đúng: sau $24 = 3T$, $H = \\frac{3{,}2\\cdot 10^8}{2^3} = 4{,}0\\cdot 10^7\\text{ Bq}$. (c) Đúng: $\\lambda = \\frac{\\ln 2}{8\\cdot 86\\,400} \\approx 1{,}00\\cdot 10^{-6}\\text{ s}^{-1}$. (d) Sai: quá trình phóng xạ tự phát không phụ thuộc vào nhiệt độ môi trường."
     }
+  ],
+  "visualModelIds": [
+    "phys-em-nuclear-lab",
+    "phys12-modern-lab"
   ]
 }

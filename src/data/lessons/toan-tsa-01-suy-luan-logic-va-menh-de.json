@@ -172,5 +172,9 @@
       "correctIndex": 0,
       "explanation": "R ở Thứ Tư (ngày 3). S không ở Thứ Hai (1) và không kề Thứ Tư (2, 4) nên S bắt buộc ở **Thứ Sáu (5)** $\\implies$ (b) Đúng. Còn lại ngày 1, 2, 4 cho P, Q, T. Vì P trực trước Q đúng 2 ngày ($Q - P = 2$) mà chỉ còn cặp $(2, 4)$ thỏa mãn (cặp $(1, 3)$ bị R chiếm, $(3, 5)$ bị R, S chiếm), nên **P trực Thứ Ba (2)**, **Q trực Thứ Năm (4)**, và **T trực Thứ Hai (1)**. Vậy cả 4 mệnh đề (a), (b), (c), (d) đều Đúng!"
     }
+  ],
+  "visualModelId": "math-graph-explorer",
+  "visualModelIds": [
+    "math-graph-explorer"
   ]
 }

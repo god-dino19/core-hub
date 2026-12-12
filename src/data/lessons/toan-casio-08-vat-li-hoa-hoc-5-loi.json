@@ -177,5 +177,9 @@
       "correctIndex": 0,
       "explanation": "(a) Đúng: đây là kỹ thuật gán biến `A` quét `TABLE` cực hiệu quả. (b) Sai: nếu để `Deg`, máy tính $\\frac{d}{dx}(\\sin x^\\circ) = \\frac{\\pi}{180}\\cos(x^\\circ) \\approx 0{,}01745$, sai hoàn toàn so với $0{,}5$. (c) Đúng: cả 580VN X và 880BTG đều giải được hệ tuyến tính từ 2 đến 4 ẩn. (d) Đúng: nguyên tắc vàng tránh sai số làm tròn."
     }
+  ],
+  "visualModelIds": [
+    "casio-master-academy",
+    "math-graph-explorer"
   ]
 }

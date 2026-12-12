@@ -92,5 +92,9 @@
       "correctIndex": 2,
       "explanation": "Bước 1: $n_X = \\frac{4,958}{24,79} = 0,2\\text{ mol}$.\nBước 2: Chỉ $\\text{C}_2\\text{H}_2$ phản ứng với $\\text{AgNO}_3/\\text{NH}_3$ tạo kết tủa $\\text{Ag}_2\\text{C}_2$ ($M = 240\\text{ g/mol}$): $n_{\\text{C}_2\\text{H}_2} = n_{\\text{Ag}_2\\text{C}_2} = \\frac{24,0}{240} = 0,1\\text{ mol}$.\nBước 3: $n_{\\text{C}_2\\text{H}_4} = 0,2 - 0,1 = 0,1\\text{ mol} \\Rightarrow \\%V(\\text{C}_2\\text{H}_4) = \\frac{0,1}{0,2} \\times 100\\% = 50\\%$. Chọn C."
     }
+  ],
+  "visualModelIds": [
+    "chem-molecule-3d",
+    "chem-lab-simulator"
   ]
 }

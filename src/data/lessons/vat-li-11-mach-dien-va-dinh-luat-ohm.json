@@ -114,5 +114,9 @@
       "correctIndex": 1,
       "explanation": "Khi $R = r = 2\\ \\Omega$, $\\mathcal{P}_{\\max} = \\frac{12^2}{4\\cdot 2} = 18\\text{ W}$."
     }
+  ],
+  "visualModelIds": [
+    "phys-circuit-lever-lab",
+    "phys12-modern-lab"
   ]
 }

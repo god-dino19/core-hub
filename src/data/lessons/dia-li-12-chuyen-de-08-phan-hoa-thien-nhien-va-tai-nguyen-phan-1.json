@@ -86,5 +86,9 @@
       "correctIndex": 0,
       "explanation": "Thềm lục địa nước ta mở rộng ở vùng biển Bắc Bộ (vịnh Bắc Bộ) và Nam Bộ (vịnh Thái Lan), còn ở miền Trung thềm lục địa thu hẹp và tiếp giáp vùng biển sâu."
     }
+  ],
+  "visualModelIds": [
+    "geo-climate-wind-sim",
+    "geography-atlas-lab"
   ]
 }

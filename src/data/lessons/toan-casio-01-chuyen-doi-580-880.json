@@ -175,5 +175,9 @@
       "correctIndex": 0,
       "explanation": "(a) Đúng: lưu biến `A, B` giữ đủ 10–15 chữ số có nghĩa bên trong bộ nhớ. (b) Sai: ở chế độ Radian, $\\sin(30) = \\sin(30\\text{ rad}) \\approx -0{,}988$, không phải $0{,}5$. (c) Đúng: `[SHIFT] + [EXE]` là phím tắt xuất thập phân nhanh trên 880BTG. (d) Đúng: vùng nhớ biến `A..F` dùng chung giữa các App tính toán."
     }
+  ],
+  "visualModelIds": [
+    "casio-master-academy",
+    "math-graph-explorer"
   ]
 }

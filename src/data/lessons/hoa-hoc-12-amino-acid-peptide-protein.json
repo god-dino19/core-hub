@@ -192,5 +192,9 @@
       "correctIndex": 0,
       "explanation": "Bước 1: $n_{\\text{Gly}} = \\frac{15,0}{75} = 0,20\\text{ mol}$.\nBước 2: Phương trình: $\\text{H}_2\\text{N}-\\text{CH}_2-\\text{COOH} + \\text{C}_2\\text{H}_5\\text{OH} + \\text{HCl} \\rightarrow \\text{ClH}_3\\text{N}-\\text{CH}_2-\\text{COOC}_2\\text{H}_5 + \\text{H}_2\\text{O}$.\nBước 3: Số mol muối thu được thực tế: $n_{\\text{muối}} = 0,20 \\times 80\\% = 0,16\\text{ mol} \\implies m_{\\text{muối}} = 0,16 \\times 139,5 = 22,32\\text{ g} \\approx 22,3\\text{ g}$.\nPhương án 27,9 sai vì quên nhân hiệu suất $80\\%$; 16,5 và 20,6 sai vì quên cộng phân tử $\\text{HCl}$ tạo muối ($M_{\\text{ester tự do}} = 103$)."
     }
+  ],
+  "visualModelId": "chem-lab-simulator",
+  "visualModelIds": [
+    "chem-lab-simulator"
   ]
 }

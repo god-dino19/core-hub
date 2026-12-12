@@ -163,5 +163,9 @@
       "correctIndex": 1,
       "explanation": "Đáp án B: Câu cuối đoạn văn khẳng định trực tiếp luận điểm trữ tình: chính hoàn cảnh khắc nghiệt (*cát trắng và nắng lửa*) đã rèn giũa nên bản lĩnh kiên cường, bền bỉ của con người miền Trung."
     }
+  ],
+  "visualModelId": "literature-outline-lab",
+  "visualModelIds": [
+    "literature-outline-lab"
   ]
 }

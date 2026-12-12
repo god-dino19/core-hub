@@ -115,5 +115,9 @@
       "correctIndex": 1,
       "explanation": "Câu 7: Tổng lưu lượng 12 tháng = 32.440 m³/s → trung bình năm = 2.703,3 m³/s. Các tháng mùa lũ (> 2.703,3) gồm 5 tháng (tháng 6–10) có tổng = 23.340 m³/s. Tỉ trọng = $(23.340 / 32.440) \\times 100 = 71,948\\% \\approx \\mathbf{71,9}$ (tô 4 ký tự 71,9)."
     }
+  ],
+  "visualModelIds": [
+    "geo-climate-wind-sim",
+    "geography-atlas-lab"
   ]
 }

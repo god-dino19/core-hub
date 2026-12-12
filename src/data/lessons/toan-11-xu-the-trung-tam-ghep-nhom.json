@@ -121,5 +121,9 @@
       "correctIndex": 0,
       "explanation": "Từ tổng tần số $6 + x + 18 + y + 6 = 50 \\Rightarrow x + y = 20$. Từ $\\bar{x} = 24,2$, tổng $\\sum m_i x_i = 50 \\cdot 24,2 = 1210$, nên $6(5) + 15x + 18(25) + 35y + 6(45) = 1210 \\Leftrightarrow 15x + 35y = 460 \\Leftrightarrow 3x + 7y = 92$. Giải hệ thu được $x = 12, y = 8$. Nhóm có tần số lớn nhất là $[20; 30)$ ($m_3 = 18, m_2 = 12, m_4 = 8$), do đó $M_o = 20 + \\frac{18 - 12}{(18 - 12) + (18 - 8)} \\cdot 10 = 20 + \\frac{6}{16}\\cdot 10 = \\frac{95}{4}$."
     }
+  ],
+  "visualModelIds": [
+    "math-stats-bayes",
+    "math-graph-explorer"
   ]
 }

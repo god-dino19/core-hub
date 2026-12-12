@@ -171,5 +171,9 @@
       "correctIndex": 0,
       "explanation": "Đáp án A chuẩn xác về ngữ pháp (*Dù... nhưng...*, đủ C–V), logic và quy chiếu. B sai chủ thể trạng ngữ rút gọn; C thiếu Vị ngữ; D mơ hồ quy chiếu (*cậu ấy*)."
     }
+  ],
+  "visualModelIds": [
+    "lit-sentence-xray",
+    "literature-outline-lab"
   ]
 }

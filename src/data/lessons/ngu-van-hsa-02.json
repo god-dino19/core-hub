@@ -163,5 +163,9 @@
       "correctIndex": 2,
       "explanation": "Đáp án C: Dùng đúng *yếu điểm* (điểm trọng yếu, cốt lõi) và đủ nòng cốt câu. A dùng ngược *điểm yếu* thay cho *yếu điểm*; B sai chính tả *tựu chung* (phải là *tựu trung*); D dùng sai sắc thái từ *bàng quan* (thờ ơ)."
     }
+  ],
+  "visualModelIds": [
+    "lit-hanviet-arena",
+    "literature-outline-lab"
   ]
 }

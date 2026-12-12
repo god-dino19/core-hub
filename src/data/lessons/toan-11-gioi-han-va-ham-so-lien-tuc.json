@@ -115,5 +115,9 @@
       "correctIndex": 2,
       "explanation": "Vì mẫu $x - 1 \\to 0$ khi $x \\to 1$ mà giới hạn hữu hạn (bằng $5$) nên tử số bắt buộc triệt tiêu tại $x = 1$: $1 + a + b = 0 \\Leftrightarrow b = -a - 1$. Thay lên tử, phân tích $x^2 + ax - a - 1 = (x - 1)(x + a + 1)$, suy ra $\\lim_{x \\to 1} (x + a + 1) = a + 2 = 5 \\Leftrightarrow a = 3$. Từ đó $b = -4$ và $T = 2(3) - (-4) = 10$. Bẫy hay gặp là sai dấu $-b$ ra $2$."
     }
+  ],
+  "visualModelId": "math-graph-explorer",
+  "visualModelIds": [
+    "math-graph-explorer"
   ]
 }

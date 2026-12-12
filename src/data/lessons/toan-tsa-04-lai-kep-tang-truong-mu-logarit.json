@@ -172,5 +172,9 @@
       "correctIndex": 0,
       "explanation": "(a) Đúng: từ $80$ giảm còn $40$ (một nửa) sau $4$ giờ nên $T = 4$ giờ. (b) Đúng: $e^{-4k} = 0{,}5 \\iff k = \\frac{\\ln 2}{4} \\approx 0{,}1733$. (c) Đúng: $t = 12 = 3T \\implies C(12) = 80 \\cdot 2^{-3} = 10\\text{ mg/lít}$. (d) Sai: $80 \\cdot 2^{-t/4} < 5 \\iff 2^{t/4} > 16 = 2^4 \\iff t > 16$ giờ, không phải $15$ giờ."
     }
+  ],
+  "visualModelId": "math-graph-explorer",
+  "visualModelIds": [
+    "math-graph-explorer"
   ]
 }

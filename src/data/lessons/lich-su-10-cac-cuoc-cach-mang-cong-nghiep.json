@@ -122,5 +122,9 @@
       "correctIndex": 1,
       "explanation": "Mọi cuộc CMCN đều nâng cao năng suất lao động, làm chuyển dịch cơ cấu lao động và đòi hỏi con người phải thích ứng. Chốt từ khóa: Tăng năng suất + chuyển dịch cơ cấu lao động."
     }
+  ],
+  "visualModelId": "history-mindmap-lab",
+  "visualModelIds": [
+    "history-mindmap-lab"
   ]
 }

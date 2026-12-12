@@ -154,5 +154,9 @@
       "explanation": "Trong giai đoạn đầu Đổi mới (1986–1995), Việt Nam đã đẩy lùi lạm phát phi mã, giải quyết vững chắc an ninh lương thực và từ 1989 bắt đầu xuất khẩu gạo."
     }
   ],
-  "visualModelId": "hist-timeline-builder"
+  "visualModelId": "hist-timeline-builder",
+  "visualModelIds": [
+    "hist-timeline-builder",
+    "history-mindmap-lab"
+  ]
 }

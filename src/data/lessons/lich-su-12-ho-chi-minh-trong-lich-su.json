@@ -154,5 +154,9 @@
       "explanation": "Hội nghị Trung ương 8 (5/1941) do Nguyễn Ái Quốc chủ trì đặt nhiệm vụ giải phóng dân tộc lên hàng đầu, thành lập Việt Nam Độc lập Đồng minh (Việt Minh), chuẩn bị trực tiếp cho Cách mạng tháng Tám 1945."
     }
   ],
-  "visualModelId": "hist-timeline-builder"
+  "visualModelId": "hist-timeline-builder",
+  "visualModelIds": [
+    "hist-timeline-builder",
+    "history-mindmap-lab"
+  ]
 }

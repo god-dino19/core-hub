@@ -164,5 +164,9 @@
       "correctIndex": 1,
       "explanation": "Đáp án B: Trong logic Đúng/Sai TSA, \"một trong những\" (tồn tại nhiều yếu tố khác) đối lập hoàn toàn với \"duy nhất\" (chỉ có 1 yếu tố). Mệnh đề (d) chắc chắn Sai."
     }
+  ],
+  "visualModelIds": [
+    "lit-text-highlighter",
+    "literature-outline-lab"
   ]
 }

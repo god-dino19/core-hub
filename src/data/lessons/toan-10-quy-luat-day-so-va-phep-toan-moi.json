@@ -78,5 +78,9 @@
       "correctIndex": 0,
       "explanation": "Tính trong ngoặc trước: $3 \\diamond 1 = 2(3) - 1 + 1 = 6$. Tiếp tục thay vào phép toán ngoài: $6 \\diamond 4 = 2(6) - 4 + 1 = 9$."
     }
+  ],
+  "visualModelId": "math-graph-explorer",
+  "visualModelIds": [
+    "math-graph-explorer"
   ]
 }

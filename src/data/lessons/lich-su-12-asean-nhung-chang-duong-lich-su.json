@@ -150,5 +150,9 @@
       "explanation": "Cộng đồng ASEAN xây dựng trên 3 trụ cột: Chính trị – An ninh (APSC), Kinh tế (AEC) và Văn hóa – Xã hội (ASCC)."
     }
   ],
-  "visualModelId": "hist-timeline-builder"
+  "visualModelId": "hist-timeline-builder",
+  "visualModelIds": [
+    "hist-timeline-builder",
+    "history-mindmap-lab"
+  ]
 }

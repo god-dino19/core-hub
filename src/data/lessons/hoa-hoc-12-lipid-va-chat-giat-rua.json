@@ -193,5 +193,9 @@
       "correctIndex": 0,
       "explanation": "(a) **Đúng**: Mạch thẳng thân thiện với môi trường hơn mạch nhánh.\n(b) **Đúng**: Triolein là $\\text{C}_{57}\\text{H}_{104}\\text{O}_6$ (độ bất bão hòa $k = 3_{\\text{COO}} + 3_{\\text{C}=\\text{C}} = 6$), khi đốt cháy $n_{\\text{CO}_2} - n_{\\text{H}_2\\text{O}} = (k - 1)n = 5\\text{ mol}$ (hoặc $57 - 52 = 5$).\n(c) **Đúng**: Oxi hóa chậm liên kết đôi tạo hợp chất có mùi khó chịu.\n(d) **Sai**: Chất béo càng chứa nhiều gốc acid béo **không no** (nhiều liên kết đôi) thì chỉ số iodine càng cao; acid béo no không cộng $\\text{I}_2$."
     }
+  ],
+  "visualModelId": "chem-lab-simulator",
+  "visualModelIds": [
+    "chem-lab-simulator"
   ]
 }

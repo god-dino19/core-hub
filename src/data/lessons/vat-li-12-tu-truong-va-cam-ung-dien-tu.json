@@ -194,5 +194,9 @@
       "correctIndex": 0,
       "explanation": "(a) Đúng: $P = N B L I$ tỉ lệ thuận với $I$. (b) Đúng: $B = \\frac{mg}{NIL} = \\frac{0{,}003\\cdot 10}{100\\cdot 0{,}20\\cdot 0{,}10} = 0{,}015\\text{ T} = 15\\text{ mT}$. (c) Đúng: theo quy tắc bàn tay trái, đảo chiều $I$ làm lực từ đảo chiều hướng lên. (d) Sai: khi mặt phẳng khung song song với $\\vec{B}$, cạnh dưới $L$ nằm dọc theo đường sức từ ($\\alpha = 0^\\circ$) nên lực từ bằng $0$."
     }
+  ],
+  "visualModelIds": [
+    "phys-em-nuclear-lab",
+    "phys12-modern-lab"
   ]
 }

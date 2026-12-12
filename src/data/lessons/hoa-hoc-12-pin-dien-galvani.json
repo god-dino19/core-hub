@@ -191,5 +191,9 @@
       "correctIndex": 0,
       "explanation": "Bước 1: $n_{\\text{H}_2} = \\frac{10,0}{2} = 5,0\\text{ mol}$. Nhiệt lượng tỏa ra khi đốt $2\\text{ mol H}_2$ là $571,6\\text{ kJ} \\implies$ tổng hóa năng từ $5,0\\text{ mol H}_2$ là $Q = 571,6 \\times \\frac{5,0}{2} = 1429\\text{ kJ}$.\nBước 2: Điện năng hữu ích thu được (hiệu suất $80\\%$): $A = 1429 \\times 80\\% = 1143,2\\text{ kJ} = 1\\,143\\,200\\text{ J}$.\nBước 3: Thời gian hoạt động: $t = \\frac{A}{P} = \\frac{1\\,143\\,200}{24,125} = 47\\,386,5\\text{ giây} = \\frac{47\\,386,5}{3600} \\approx 13,16\\text{ giờ} \\approx 13,2\\text{ giờ}$.\nĐáp án 16,5 sai vì quên nhân hiệu suất $80\\%$; 26,4 sai vì quên chia $2$ ở hệ số $2\\text{H}_2$."
     }
+  ],
+  "visualModelIds": [
+    "chem-electrochem-lab",
+    "chem-lab-simulator"
   ]
 }

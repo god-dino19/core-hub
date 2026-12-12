@@ -91,5 +91,9 @@
       "correctIndex": 1,
       "explanation": "Bảng số liệu có 6 mốc năm liên tục (≥ 4 năm) và đơn vị % thể hiện chuyển dịch cơ cấu nên Biểu đồ Miền là thích hợp nhất."
     }
+  ],
+  "visualModelIds": [
+    "geo-chart-advisor",
+    "geography-atlas-lab"
   ]
 }

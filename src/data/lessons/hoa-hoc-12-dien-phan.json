@@ -195,5 +195,9 @@
       "correctIndex": 1,
       "explanation": "Bước 1: $n_e = \\frac{2,5 \\times 7720}{96\\,500} = 0,20\\text{ mol}$. Số mol ion ban đầu: $n_{\\text{Cu}^{2+}} = 0,08\\text{ mol}$; $n_{\\text{Cl}^-} = 0,12\\text{ mol}$.\nBước 2: Tại cathode ($-$): $\\text{Cu}^{2+}$ nhận $0,16\\text{ mol e} < 0,20\\text{ mol} \\implies$ lượng electron dư ($0,04\\text{ mol}$) khử $\\text{H}_2\\text{O}$ tạo $0,04\\text{ mol OH}^-$.\nBước 3: Tại anode ($+$): $\\text{Cl}^-$ nhường $0,12\\text{ mol e} < 0,20\\text{ mol} \\implies$ lượng electron dư ($0,08\\text{ mol}$) oxi hóa $\\text{H}_2\\text{O}$ sinh ra $0,08\\text{ mol H}^+$.\nBước 4: Sau trung hòa $\\text{H}^+$ và $\\text{OH}^-$, $n_{\\text{H}^+\\text{ dư}} = 0,08 - 0,04 = 0,04\\text{ mol} \\implies [\\text{H}^+] = \\frac{0,04}{0,2} = 0,2\\text{ M} \\implies \\text{pH} = -\\log(0,2) \\approx 0,7$.\nĐáp án 1,0 và 2,0 sai do tính nhầm nồng độ $\\text{H}^+$ dư; 13,0 sai do nhầm môi trường kiềm."
     }
+  ],
+  "visualModelIds": [
+    "chem-electrochem-lab",
+    "chem-lab-simulator"
   ]
 }

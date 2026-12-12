@@ -159,5 +159,9 @@
       "correctIndex": 3,
       "explanation": "Đáp án D (Khẩn khoản): Áp dụng Tầng 3 trường nghĩa — *Khẩn trương, Cấp bách, Khẩn thiết* đều chỉ tính chất gấp gáp về thời gian hoặc mức độ cần thiết; riêng *Khẩn khoản* chỉ thái độ nài nỉ, tha thiết khi đề nghị ai đó."
     }
+  ],
+  "visualModelIds": [
+    "lit-hanviet-arena",
+    "literature-outline-lab"
   ]
 }

@@ -146,5 +146,9 @@
       "correctIndex": 0,
       "explanation": "Dựa vào sự khác biệt độ tan: hòa tan chọn lọc $\\text{NaCl}$ vào nước, lọc tách $\\text{SiO}_2$ không tan, rồi cô cạn (kết tinh) để thu lại $\\text{NaCl}$."
     }
+  ],
+  "visualModelIds": [
+    "chem-glassware-lab",
+    "tsa-bio-experiment-lab"
   ]
 }

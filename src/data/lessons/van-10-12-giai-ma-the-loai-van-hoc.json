@@ -161,5 +161,9 @@
       "correctIndex": 0,
       "explanation": "Đáp án A: (a) Sai (chủ thể trữ tình vẫn tồn tại ở dạng ẩn mình qua góc nhìn, giọng điệu); (b) Đúng; (c) Đúng; (d) Sai (lời chỉ dẫn sân khấu rất quan trọng để nắm tâm lý và bối cảnh kịch)."
     }
+  ],
+  "visualModelId": "literature-outline-lab",
+  "visualModelIds": [
+    "literature-outline-lab"
   ]
 }

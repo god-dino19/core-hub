@@ -196,5 +196,8 @@
       "correctIndex": 0,
       "explanation": "Gọi $G$ là trọng tâm tam giác $ABC$, ta có $G = \\frac{A+B+C}{3} = (1; 1; 2)$. Khi đó $\\overrightarrow{MA} + \\overrightarrow{MB} + \\overrightarrow{MC} = 3\\overrightarrow{MG}$, nên $T = 9MG^2$. Để $T$ nhỏ nhất thì $M$ phải là hình chiếu vuông góc của $G$ lên trục $Oz$, tức $M(0; 0; 2)$. Khi đó $MG^2 = 1^2 + 1^2 + 0^2 = 2$, suy ra $T_{\\min} = 9\\cdot 2 = 18$. Phương án $6$ nhầm hệ số $3MG^2$; $2$ quên nhân $9$."
     }
+  ],
+  "visualModelIds": [
+    "math-3d-geometry"
   ]
 }

@@ -87,5 +87,9 @@
       "correctIndex": 2,
       "explanation": "Tỉ trọng rừng tự nhiên = (10.079.366 / 14.971.553) × 100 = 67,3234...% ≈ 67,3%."
     }
+  ],
+  "visualModelIds": [
+    "geo-climate-wind-sim",
+    "geography-atlas-lab"
   ]
 }

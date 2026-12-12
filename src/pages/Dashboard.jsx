@@ -281,9 +281,18 @@ export default function Dashboard({
               Định vị Mục tiêu Đại học
             </h2>
           </div>
-          <span className="text-[11px] text-slate-500 dark:text-slate-400">
-            HUST xét thang 100 TSA • FTU, NEU, UET tham chiếu quy đổi HSA
-          </span>
+          <div className="flex flex-wrap items-center gap-2">
+            <span className="text-[11px] text-slate-500 dark:text-slate-400">
+              HUST xét thang 100 TSA • FTU, NEU, UET tham chiếu quy đổi HSA
+            </span>
+            <button
+              type="button"
+              onClick={() => onNavigate?.('careers')}
+              className="inline-flex items-center gap-1 px-3 py-1 rounded-full text-xs font-bold prism-gradient text-white shadow-xs hover:opacity-95 transition cursor-pointer"
+            >
+              Bản đồ 8 Nhóm Ngành &amp; Quy đổi <ArrowUpRight className="w-3.5 h-3.5" />
+            </button>
+          </div>
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-5">

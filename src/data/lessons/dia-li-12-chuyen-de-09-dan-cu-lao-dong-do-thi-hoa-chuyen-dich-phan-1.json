@@ -100,5 +100,9 @@
       "correctIndex": 3,
       "explanation": "$T_g(\\%) = (13,7 - 6,1)/10 = 7,6/10 = \\mathbf{0,76}\\%$."
     }
+  ],
+  "visualModelIds": [
+    "geo-chart-advisor",
+    "geography-atlas-lab"
   ]
 }

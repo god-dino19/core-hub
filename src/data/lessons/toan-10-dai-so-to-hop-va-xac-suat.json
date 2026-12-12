@@ -116,5 +116,9 @@
       "correctIndex": 1,
       "explanation": "Đáp án đúng là $\\frac{5}{14}$. Số phần tử không gian mẫu là $n(\\Omega) = C_9^3 = 84$. Chia $S$ thành 3 nhóm theo số dư khi chia cho 3: $S_0 = \\{3; 6; 9\\}$ (3 số dư 0), $S_1 = \\{1; 4; 7\\}$ (3 số dư 1), $S_2 = \\{2; 5; 8\\}$ (3 số dư 2). Tổng 3 số chia hết cho 3 xảy ra trong 4 trường hợp rời nhau: cả 3 số thuộc $S_0$ ($C_3^3 = 1$ cách), cả 3 số thuộc $S_1$ (1 cách), cả 3 số thuộc $S_2$ (1 cách), hoặc mỗi nhóm lấy đúng 1 số ($3 \\cdot 3 \\cdot 3 = 27$ cách, vì tổng số dư $0+1+2=3 \\vdots 3$). Tổng số cách thuận lợi là $n(A) = 1 + 1 + 1 + 27 = 30$, nên xác suất là $P(A) = \\frac{30}{84} = \\frac{5}{14}$. Bẫy hay gặp là bỏ sót trường hợp lấy mỗi nhóm 1 số (chỉ ra 3 cách, dẫn đến $\\frac{3}{84} = \\frac{1}{28}$)."
     }
+  ],
+  "visualModelId": "math-graph-explorer",
+  "visualModelIds": [
+    "math-graph-explorer"
   ]
 }

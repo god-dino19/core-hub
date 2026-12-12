@@ -165,5 +165,9 @@
       "correctIndex": 1,
       "explanation": "Đáp án B: Chiếc lá không rơi theo quy luật thông thường mà *\"bay ngang qua bầu trời như một dấu hỏi\"* (so sánh giàu tính suy tư), trực tiếp gợi ra sự băn khoăn, câu hỏi chưa có lời đáp về chặng đường phía trước."
     }
+  ],
+  "visualModelIds": [
+    "lit-rhetoric-decoder",
+    "literature-outline-lab"
   ]
 }

@@ -197,5 +197,8 @@
       "correctIndex": 0,
       "explanation": "Vận tốc tức thời là $v(t) = s'(t) = -3t^2 + 18t + 21$. Đạo hàm $v'(t) = -6t + 18 = 0 \\Leftrightarrow t = 3$ (giây). Bảng biến thiên cho thấy $v(t)$ đạt cực đại (cũng là GTLN trên $[0; +\\infty)$) tại $t = 3$, với $v_{\\max} = v(3) = -3(3)^2 + 18(3) + 21 = 48$ m/s. Các phương án nhiễu $27, 54, 21$ do tính sai hoặc lấy $v(0)$."
     }
+  ],
+  "visualModelIds": [
+    "math-graph-explorer"
   ]
 }

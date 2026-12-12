@@ -164,5 +164,9 @@
       "correctIndex": 2,
       "explanation": "Đáp án C: Bao quát đầy đủ cả hai đối tượng (GaN, SiC) và 3 trục nội dung chính của bài (nguyên lý khe vùng, ứng dụng phân khúc, thách thức chế tạo). Các phương án khác đều quá hẹp hoặc sai lệch trọng tâm."
     }
+  ],
+  "visualModelIds": [
+    "lit-text-highlighter",
+    "literature-outline-lab"
   ]
 }

@@ -114,5 +114,9 @@
       "correctIndex": 0,
       "explanation": "Tần số $f$ do nguồn quyết định nên không đổi; tốc độ $v$ tăng nên $\\lambda = v/f$ tăng."
     }
+  ],
+  "visualModelIds": [
+    "phys-wave-lab",
+    "phys12-modern-lab"
   ]
 }

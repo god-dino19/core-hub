@@ -170,5 +170,9 @@
       "correctIndex": 0,
       "explanation": "(a) Đúng: $t = \\frac{S}{v} = \\frac{200}{v}$. (b) Đúng: $C(v) = t\\cdot C_{\\text{giờ}}(v) = \\frac{200}{v}(100 + 0{,}04v^2) = \\frac{20000}{v} + 8v$. (c) Đúng: theo AM-GM, $\\frac{20000}{v} + 8v \\ge 2\\sqrt{160000} = 800$, dấu bằng khi $\\frac{20000}{v} = 8v \\iff v^2 = 2500 \\iff v = 50\\text{ km/h}$ (thỏa mãn $[40; 100]$). (d) Sai: chi phí nhỏ nhất là **$800$ nghìn đồng**, không phải $900$ nghìn đồng."
     }
+  ],
+  "visualModelIds": [
+    "math-optimization-sim",
+    "math-graph-explorer"
   ]
 }

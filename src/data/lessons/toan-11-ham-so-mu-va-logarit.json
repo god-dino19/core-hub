@@ -121,5 +121,8 @@
       "correctIndex": 2,
       "explanation": "Điều kiện xác định là $x + 2 > 0 \\Leftrightarrow x > -2$. Nhân tử $2^{x^2 - 4x} - 1 = 0 \\Leftrightarrow x = 0$ hoặc $x = 4$ (dương khi $x < 0$ hoặc $x > 4$, âm khi $0 < x < 4$). Nhân tử $\\log_{\\frac{1}{2}}(x + 2) + 2 = 0 \\Leftrightarrow x = 2$ (dương khi $-2 < x < 2$, âm khi $x > 2$). Xét dấu tích trên $(-2; +\\infty)$: tích không âm trên $(-2; 0] \\cup [2; 4]$, chứa đúng $5$ nghiệm nguyên là $\\{-1; 0; 2; 3; 4\\}$. Bẫy hay gặp là xét nhầm dấu lôgarit cơ số $\\frac{1}{2}$ hoặc lấy cả $x = -2$."
     }
+  ],
+  "visualModelIds": [
+    "math-graph-explorer"
   ]
 }

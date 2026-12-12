@@ -87,5 +87,9 @@
       "correctIndex": 1,
       "explanation": "Trong 13 đặc khu hải đảo, Vân Đồn (Quảng Ninh) có diện tích rộng nhất (~583,9 km²), Bạch Long Vĩ (Hải Phòng) nhỏ nhất (~1,8 km²), và Phú Quốc (An Giang) có quy mô dân số đông nhất (~157,6 nghìn người)."
     }
+  ],
+  "visualModelIds": [
+    "geo-climate-wind-sim",
+    "geography-atlas-lab"
   ]
 }

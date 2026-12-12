@@ -121,5 +121,9 @@
       "correctIndex": 2,
       "explanation": "Bước 1: Bảo toàn nguyên tố $\\text{Br}$: để tạo $1,04\\text{ kg}$ ($1040\\text{ g}$) $\\text{Br}_2$, khối lượng ion $\\text{Br}^-$ cần theo lý thuyết bằng đúng $1040\\text{ g}$.\nBước 2: Vì hiệu suất đạt $80\\%$, lượng $\\text{Br}^-$ thực tế cần có là $m_{\\text{Br}^-} = \\frac{1040}{0,80} = 1300\\text{ g}$.\nBước 3: Do mỗi tấn nước biển chứa $65\\text{ g } \\text{Br}^-$, khối lượng nước biển cần xử lý là $\\frac{1300}{65} = 20\\text{ tấn}$. Chốt từ khóa: bảo toàn $\\text{Br}$ + chia hiệu suất $0,80$."
     }
+  ],
+  "visualModelId": "chem-lab-simulator",
+  "visualModelIds": [
+    "chem-lab-simulator"
   ]
 }

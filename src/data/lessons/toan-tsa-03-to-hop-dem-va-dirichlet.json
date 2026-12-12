@@ -172,5 +172,9 @@
       "correctIndex": 0,
       "explanation": "(a) Đúng: $\\lfloor 120/2\\rfloor + \\lfloor 120/3\\rfloor - \\lfloor 120/6\\rfloor = 60 + 40 - 20 = 80$. (b) Đúng: $\\text{BCNN}(2,3,5) = 30$, có $120/30 = 4$ số. (c) Đúng: $|A \\cup B \\cup C| = 60 + 40 + 24 - (20 + 12 + 8) + 4 = 88$; phần bù là $120 - 88 = 32$. (d) Đúng: vì $30 = 2\\cdot 3\\cdot 5$ nên số nguyên tố cùng nhau với $30$ chính là số không chia hết cho $2, 3, 5$, có đúng $32$ số."
     }
+  ],
+  "visualModelId": "math-graph-explorer",
+  "visualModelIds": [
+    "math-graph-explorer"
   ]
 }

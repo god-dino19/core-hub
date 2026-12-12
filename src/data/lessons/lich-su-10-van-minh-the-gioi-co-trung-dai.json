@@ -123,5 +123,9 @@
       "correctIndex": 1,
       "explanation": "Chữ cái La-tinh trở thành hệ thống chữ viết phổ biến toàn cầu, còn Luật La Mã là nền tảng của luật dân sự hiện đại. Chốt từ khóa: Di sản La Mã = chữ cái La-tinh + luật dân sự."
     }
+  ],
+  "visualModelId": "history-mindmap-lab",
+  "visualModelIds": [
+    "history-mindmap-lab"
   ]
 }

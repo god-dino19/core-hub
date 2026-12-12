@@ -98,5 +98,9 @@
       "correctIndex": 1,
       "explanation": "Phản ứng thuận tỏa nhiệt ($\\Delta_r H < 0$) nên giảm nhiệt độ đẩy cân bằng theo chiều thuận. Tổng số mol khí vế trái ($1+3=4$) lớn hơn vế phải ($2$) nên tăng áp suất đẩy cân bằng theo chiều thuận."
     }
+  ],
+  "visualModelId": "chem-lab-simulator",
+  "visualModelIds": [
+    "chem-lab-simulator"
   ]
 }

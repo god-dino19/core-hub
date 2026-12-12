@@ -75,6 +75,7 @@ export default function LessonView({
   const rawVisualIds = [
     ...(Array.isArray(lesson.visualModelIds) ? lesson.visualModelIds : []),
     ...(lesson.visualModelId ? [lesson.visualModelId] : []),
+    ...(lesson.visualModel ? [lesson.visualModel] : []),
   ];
   const visualPlugins = [...new Set(rawVisualIds)]
     .map((id) => WORKSHOP_PLUGIN_MAP[id])

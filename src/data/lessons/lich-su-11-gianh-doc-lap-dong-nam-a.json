@@ -123,5 +123,9 @@
       "correctIndex": 0,
       "explanation": "Thời gian và hình thức giành độc lập khác nhau do **nội lực từng nước** và **thái độ, chính sách của nước thực dân** (Pháp, Hà Lan ngoan cố hơn Anh, Mỹ)."
     }
+  ],
+  "visualModelId": "history-mindmap-lab",
+  "visualModelIds": [
+    "history-mindmap-lab"
   ]
 }

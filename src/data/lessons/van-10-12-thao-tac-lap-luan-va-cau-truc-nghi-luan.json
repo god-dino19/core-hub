@@ -163,5 +163,9 @@
       "correctIndex": 0,
       "explanation": "Đáp án A: (a) Sai (bị đảo ngược khái niệm: Luận đề mới bao trùm toàn bài, Luận điểm đại diện cho từng phần/đoạn); (b) Đúng; (c) Đúng; (d) Đúng."
     }
+  ],
+  "visualModelIds": [
+    "lit-text-highlighter",
+    "literature-outline-lab"
   ]
 }

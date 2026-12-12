@@ -122,5 +122,9 @@
       "correctIndex": 1,
       "explanation": "CNTB hiện đại có khả năng tự điều chỉnh và tiềm năng công nghệ lớn, nhưng vẫn tồn tại mâu thuẫn nội tại, khủng hoảng chu kì và bất bình đẳng. Chốt từ khóa: Tự điều chỉnh + còn mâu thuẫn nội tại."
     }
+  ],
+  "visualModelId": "history-mindmap-lab",
+  "visualModelIds": [
+    "history-mindmap-lab"
   ]
 }

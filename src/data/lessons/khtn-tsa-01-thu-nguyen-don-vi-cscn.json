@@ -145,5 +145,9 @@
       "correctIndex": 1,
       "explanation": "$2{,}50\\text{ mg/mL} = \\frac{2{,}50 \\times 10^{-6}\\text{ kg}}{10^{-6}\\text{ m}^3} = 2{,}50\\text{ kg/m}^3$."
     }
+  ],
+  "visualModelIds": [
+    "physics-unit-graph",
+    "tsa-bio-experiment-lab"
   ]
 }

@@ -120,5 +120,9 @@
       "correctIndex": 2,
       "explanation": "Tìm hằng số $c = 3c - 2 \\Rightarrow c = 1$ và đặt $v_n = u_n - 1$. Khi đó $v_{n+1} = u_{n+1} - 1 = 3u_n - 3 = 3v_n$, nên $(v_n)$ là CSN với $v_1 = 1, q = 3 \\Rightarrow v_n = 3^{n-1} \\Rightarrow u_n = 3^{n-1} + 1$, suy ra $u_6 = 3^5 + 1 = 244$. Trên máy tính có thể kiểm tra bằng vòng lặp `Ans`: bấm `2 =`, gõ `3Ans - 2` rồi bấm `=` đúng $5$ lần ra $244$. Bẫy hay gặp là bấm thừa $1$ lần ra $u_7 = 730$."
     }
+  ],
+  "visualModelId": "math-graph-explorer",
+  "visualModelIds": [
+    "math-graph-explorer"
   ]
 }

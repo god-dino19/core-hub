@@ -179,5 +179,9 @@
       "correctIndex": 0,
       "explanation": "(a) Đúng: $\\overrightarrow{AB} = (4;0;0)$, $\\overrightarrow{AC} = (0;5;2)$. (b) Đúng: bấm `VctA × VctB` ra $(0; -8; 20)$. (c) Sai: $S_{\\triangle ABC} = \\frac{1}{2}\\sqrt{0^2 + (-8)^2 + 20^2} = \\frac{1}{2}\\sqrt{464} \\approx 10{,}77\\text{ m}^2 > 10\\text{ m}^2$. (d) Đúng: để máy chế độ `D`, bấm `Angle((0; -8; 20), (0; 0; 1))` được $\\arccos\\left(\\frac{20}{\\sqrt{464}}\\right) \\approx 21{,}80^\\circ$."
     }
+  ],
+  "visualModelIds": [
+    "casio-master-academy",
+    "math-3d-geometry"
   ]
 }

@@ -5,7 +5,7 @@
   "grade": "12",
   "scope": "TSA_ONLY",
   "examScope": "TSA_ONLY",
-  "visualModelId": null,
+  "visualModelId": "tsa-bio-experiment-lab",
   "estimatedMinutes": 18,
   "tags": [
     "KHTN TSA",
@@ -138,5 +138,8 @@
       "correctIndex": 0,
       "explanation": "Giữ cố định nhiệt độ $25\\ ^\\circ\\text{C}$ (khóa biến nhiệt độ của NKH 2) và chỉ thay đổi yếu tố ánh sáng giúp tách bạch hoàn toàn tác động của photon ánh sáng (NKH 1) với nhiệt độ (NKH 2)."
     }
+  ],
+  "visualModelIds": [
+    "tsa-bio-experiment-lab"
   ]
 }

@@ -154,5 +154,9 @@
       "explanation": "Việt Nam giải quyết tranh chấp Biển Đông bằng biện pháp hòa bình trên cơ sở luật pháp quốc tế, đặc biệt là Công ước Liên Hợp Quốc về Luật Biển (UNCLOS 1982) và Luật Biển Việt Nam (2012)."
     }
   ],
-  "visualModelId": "hist-timeline-builder"
+  "visualModelId": "hist-timeline-builder",
+  "visualModelIds": [
+    "hist-timeline-builder",
+    "history-mindmap-lab"
+  ]
 }

@@ -113,5 +113,9 @@
       "correctIndex": 1,
       "explanation": "$t = 2\\cdot 10^{-9}\\text{ s}$, $a = 1{,}6\\cdot 10^{15}\\text{ m/s}^2 \\Rightarrow y = \\frac{1}{2}at^2 = 3{,}2\\cdot 10^{-3}\\text{ m} = 3{,}2\\text{ mm}$."
     }
+  ],
+  "visualModelId": "phys12-modern-lab",
+  "visualModelIds": [
+    "phys12-modern-lab"
   ]
 }

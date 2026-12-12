@@ -192,5 +192,9 @@
       "correctIndex": 0,
       "explanation": "Bước 1: $n_{\\text{mắt xích cellulose trinitrate}} = \\frac{59,4}{297} = 0,2\\text{ kmol}$.\nBước 2: Theo tỉ lệ phương trình, cần $3 \\times 0,2 = 0,6\\text{ kmol HNO}_3$ lý thuyết. Do hiệu suất đạt $75\\%$, lượng $\\text{HNO}_3$ thực tế cần dùng là $n_{\\text{HNO}_3} = \\frac{0,6}{0,75} = 0,8\\text{ kmol} = 800\\text{ mol}$.\nBước 3: $m_{\\text{HNO}_3} = 800 \\times 63 = 50\\,400\\text{ g} \\implies m_{\\text{dd HNO}_3} = \\frac{50\\,400}{0,63} = 80\\,000\\text{ g} \\implies V_{\\text{dd}} = \\frac{80\\,000}{1,4} = 57\\,143\\text{ mL} \\approx 57\\text{ L}$.\nPhương án 43 sai do quên chia hiệu suất $75\\%$; 32 sai do nhân $0,75$ thay vì chia; 76 sai do tính nhầm khối lượng riêng."
     }
+  ],
+  "visualModelId": "chem-lab-simulator",
+  "visualModelIds": [
+    "chem-lab-simulator"
   ]
 }

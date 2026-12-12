@@ -166,5 +166,9 @@
       "correctIndex": 0,
       "explanation": "Đáp án A: *\"Sao chụp hiện thực một cách khô khan\"* diễn tả chính xác tính chất cơ học đối lập với nghệ thuật; *\"khơi gợi những rung động tinh tế\"* khớp hoàn toàn với chức năng thẩm mỹ của thơ ca."
     }
+  ],
+  "visualModelIds": [
+    "lit-hanviet-arena",
+    "literature-outline-lab"
   ]
 }

@@ -11,6 +11,8 @@ import {
   CalendarClock,
   Hexagon,
   Compass,
+  GraduationCap,
+  FlaskConical,
 } from 'lucide-react';
 import { useProgress } from './hooks/useProgress';
 import { STUDY_FLOW_MODES } from './data/subjects';
@@ -21,13 +23,17 @@ import SubjectWorkshop from './pages/SubjectWorkshop';
 import MockExamRoom from './pages/MockExamRoom';
 import MistakeLog from './pages/MistakeLog';
 import ExamPlaybook from './pages/ExamPlaybook';
+import CareerMap from './pages/CareerMap';
 import Settings from './pages/Settings';
+import AllLabsHub from './components/visuals/AllLabsHub';
 
 const NAV_TABS = [
   { id: 'dashboard', label: 'Tổng quan', Icon: LayoutDashboard },
   { id: 'roadmap', label: 'Lộ trình & Bài học', Icon: Map },
+  { id: 'labs', label: 'Phòng Lab Học Tập', Icon: FlaskConical },
   { id: 'workshop', label: 'Xưởng Môn Học', Icon: Wrench },
   { id: 'playbook', label: 'Cẩm Nang', Icon: Compass },
+  { id: 'careers', label: 'Ngành nghề', Icon: GraduationCap },
   { id: 'exam', label: 'Phòng Thi Thử', Icon: MonitorCheck },
   { id: 'mistakes', label: 'Sổ Tay Lỗi Sai', Icon: BookMarked },
   { id: 'settings', label: 'Cài đặt', Icon: SettingsIcon },
@@ -278,9 +284,13 @@ export default function App() {
             />
           ))}
 
+        {activeTab === 'labs' && <AllLabsHub />}
+
         {activeTab === 'workshop' && <SubjectWorkshop />}
 
         {activeTab === 'playbook' && <ExamPlaybook />}
+
+        {activeTab === 'careers' && <CareerMap targets={targets} onSetTargets={setTargets} />}
 
         {activeTab === 'exam' && (
           <MockExamRoom

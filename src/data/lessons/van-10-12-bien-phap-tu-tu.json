@@ -163,5 +163,9 @@
       "explanation": "Đáp án B: Ở (1), Bác Hồ được ví như *mặt trời* vì sự tương đồng về nguồn sáng dẫn đường và sức sống (Ẩn dụ). Ở (2), *áo chàm* là trang phục đặc trưng gắn liền với người dân Việt Bắc (Hoán dụ lấy dấu hiệu sự vật chỉ con người)."
     }
   ],
-  "visualModelId": "lit-rhetoric-decoder"
+  "visualModelId": "lit-rhetoric-decoder",
+  "visualModelIds": [
+    "lit-rhetoric-decoder",
+    "literature-outline-lab"
+  ]
 }

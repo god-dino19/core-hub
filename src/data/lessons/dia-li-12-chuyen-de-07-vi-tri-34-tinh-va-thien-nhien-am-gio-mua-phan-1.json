@@ -98,5 +98,9 @@
       "correctIndex": 1,
       "explanation": "Tỉ lệ (%) = (21 / 34) × 100 = 61,7647...% ≈ 61,8%."
     }
+  ],
+  "visualModelIds": [
+    "geo-climate-wind-sim",
+    "geography-atlas-lab"
   ]
 }

@@ -176,5 +176,9 @@
       "correctIndex": 0,
       "explanation": "(a) Đúng: tại $x=2$ mẫu bằng $0$ còn tử bằng $\\sqrt{5} \\neq 0$ nên $x=2$ là TCĐ. (b) Đúng: tại $x = 10^9$, $\\frac{\\sqrt{10^{18}+1}}{10^9-2} \\approx 1$, suy ra $y = 1$ là TCN. (c) Sai: tại $x = -10^9$, tử số $\\sqrt{x^2+1} > 0$ còn mẫu $x - 2 < 0$, nên kết quả xấp xỉ $-1$ (cho TCN thứ hai $y = -1$). (d) Đúng: đồ thị có 1 TCĐ ($x=2$) và 2 TCN ($y=1, y=-1$)."
     }
+  ],
+  "visualModelIds": [
+    "casio-master-academy",
+    "math-graph-explorer"
   ]
 }

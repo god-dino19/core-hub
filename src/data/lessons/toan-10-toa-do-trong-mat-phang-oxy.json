@@ -126,5 +126,9 @@
       "correctIndex": 1,
       "explanation": "Đáp án đúng là $\\frac{120}{13}$. Đường tròn $(C)$ có tâm $I(1; 2)$, bán kính $R = 5$. Tính $IM = \\sqrt{(6-1)^2 + (14-2)^2} = \\sqrt{5^2 + 12^2} = 13$. Trong tam giác vuông $IAM$ vuông tại $A$, $MA = \\sqrt{IM^2 - R^2} = \\sqrt{169 - 25} = 12$. Gọi $H = AB \\cap IM$, khi đó $AH$ là đường cao tam giác vuông $IAM$ và $AB = 2AH$. Dùng hệ thức lượng $AH \\cdot IM = IA \\cdot MA$: $AB = 2 \\cdot \\frac{R \\cdot MA}{IM} = 2 \\cdot \\frac{5 \\cdot 12}{13} = \\frac{120}{13}$. Bẫy hay gặp là quên nhân đôi $AH$ nên chọn sai $\\frac{60}{13}$."
     }
+  ],
+  "visualModelId": "math-3d-geometry",
+  "visualModelIds": [
+    "math-3d-geometry"
   ]
 }

@@ -166,5 +166,9 @@
       "correctIndex": 0,
       "explanation": "Đáp án A (Bình minh): Áp dụng Tầng 3 trường nghĩa — *Hoàng hôn, Chạng vạng, Chập tối* đều chỉ khoảng thời gian chuyển giao từ chiều sang tối; riêng *Bình minh* chỉ buổi sáng sớm khi mặt trời mọc."
     }
+  ],
+  "visualModelIds": [
+    "lit-hanviet-arena",
+    "literature-outline-lab"
   ]
 }

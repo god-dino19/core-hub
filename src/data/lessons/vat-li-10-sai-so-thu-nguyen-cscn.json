@@ -117,6 +117,7 @@
   ],
   "visualModelIds": [
     "physics-unit-graph",
-    "phys-instrument-reader"
+    "phys-instrument-reader",
+    "phys12-modern-lab"
   ]
 }

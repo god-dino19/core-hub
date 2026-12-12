@@ -145,5 +145,9 @@
       "explanation": "Khi thấy địch tăng cường lực lượng và công sự ở Điện Biên Phủ, việc chuyển sang \"đánh chắc, tiến chắc\" là quyết định sáng suốt nhất, đảm bảo thắng lợi trọn vẹn ngày 7/5/1954."
     }
   ],
-  "visualModelId": "hist-trap-comparator"
+  "visualModelId": "hist-trap-comparator",
+  "visualModelIds": [
+    "hist-trap-comparator",
+    "history-mindmap-lab"
+  ]
 }

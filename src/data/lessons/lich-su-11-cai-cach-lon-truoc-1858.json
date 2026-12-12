@@ -121,5 +121,9 @@
       "explanation": "Cả hai đều hướng tới **tập quyền tuyệt đối**: Lê Thánh Tông bỏ chức Tể tướng; Minh Mạng bỏ Tổng trấn Bắc Thành và Gia Định Thành."
     }
   ],
-  "visualModelId": "hist-trap-comparator"
+  "visualModelId": "hist-trap-comparator",
+  "visualModelIds": [
+    "hist-trap-comparator",
+    "history-mindmap-lab"
+  ]
 }

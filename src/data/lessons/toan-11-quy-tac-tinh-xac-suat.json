@@ -122,5 +122,9 @@
       "correctIndex": 1,
       "explanation": "Hệ thống sống khi linh kiện $1$ sống và cụm song song $(2, 3)$ sống. Xác suất linh kiện $1$ sống là $1 - 0,1 = 0,9$. Cụm song song $(2, 3)$ chỉ hỏng khi cả $2$ và $3$ cùng hỏng ($0,2 \\cdot 0,25 = 0,05$), nên xác suất cụm $(2, 3)$ sống là $1 - 0,05 = 0,95$. Do độc lập, xác suất toàn hệ thống hoạt động bình thường là $P = 0,9 \\cdot 0,95 = 0,855 = \\frac{171}{200}$. Bẫy hay gặp là tính mạch song song như mạch nối tiếp ($0,54 = \\frac{27}{50}$)."
     }
+  ],
+  "visualModelIds": [
+    "math-stats-bayes",
+    "math-graph-explorer"
   ]
 }

@@ -116,5 +116,9 @@
       "correctIndex": 1,
       "explanation": "Đáp án đúng là 50. Trong hai tam giác vuông $\\triangle CBH$ và $\\triangle CAH$ vuông tại $H$, ta có $BH = h\\cot 45^\\circ = h$ và $AH = h\\cot 30^\\circ = h\\sqrt{3}$. Vì $B$ nằm giữa $A$ và $H$ nên $AB = AH - BH = h(\\sqrt{3} - 1) = 50$. Suy ra $h = \\frac{50}{\\sqrt{3} - 1} = \\frac{50(\\sqrt{3} + 1)}{3 - 1} = 25 + 25\\sqrt{3}$. Đối chiếu thu được $a = 25, b = 25 \\Rightarrow a + b = 50$. Bẫy hay gặp là tưởng $A, B$ nằm khác phía với $H$ nên lập phương trình $h(\\sqrt{3}+1) = 50$, hoặc trục căn thức quên chia mẫu số $3 - 1 = 2$ (ra 100)."
     }
+  ],
+  "visualModelId": "math-graph-explorer",
+  "visualModelIds": [
+    "math-graph-explorer"
   ]
 }

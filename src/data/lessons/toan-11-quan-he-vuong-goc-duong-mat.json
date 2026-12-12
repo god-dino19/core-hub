@@ -98,5 +98,9 @@
       "correctIndex": 3,
       "explanation": "Vì $SA \\perp (ABC)$ nên $SA \\perp BC$, kết hợp $BC \\perp AB$ suy ra $BC \\perp (SAB)$ (A, C đúng), từ đó $BC \\perp SB$ nên $\\triangle SBC$ vuông tại $B$ (B đúng). Khẳng định D sai vì $AB$ chỉ vuông góc với $SA$, không vuông góc với $AC$ (trong tam giác $ABC$ vuông tại $B$, $\\widehat{BAC} < 90^\\circ$)."
     }
+  ],
+  "visualModelIds": [
+    "math-3d-geometry",
+    "math-graph-explorer"
   ]
 }

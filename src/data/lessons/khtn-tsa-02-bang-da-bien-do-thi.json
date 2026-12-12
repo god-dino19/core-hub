@@ -144,5 +144,9 @@
       "correctIndex": 2,
       "explanation": "$P_2 / P_1 = (v_2 / v_1)^3 = (10 / 5)^3 = 2^3 = 8$ lần."
     }
+  ],
+  "visualModelIds": [
+    "science-chart-blitz",
+    "tsa-bio-experiment-lab"
   ]
 }

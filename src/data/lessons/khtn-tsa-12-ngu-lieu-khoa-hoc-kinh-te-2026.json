@@ -99,5 +99,9 @@
       "correctIndex": 0,
       "explanation": "Từ 01/01/2026, CBAM bước vào giai đoạn vận hành đầy đủ đối với **6 nhóm ngành** cường độ phát thải cao (sắt thép, xi măng, phân bón, nhôm, điện, hydro) và dự kiến mở rộng dần trước khi áp dụng toàn diện $100\\%$ các ngành thuộc EU ETS vào năm 2034 — không phải áp dụng ngay $100\\%$ mọi ngành từ 2026."
     }
+  ],
+  "visualModelIds": [
+    "science-chart-blitz",
+    "tsa-bio-experiment-lab"
   ]
 }

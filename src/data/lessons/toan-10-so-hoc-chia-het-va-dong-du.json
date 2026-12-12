@@ -85,5 +85,9 @@
       "correctIndex": 0,
       "explanation": "Hiển nhiên $2^{2026} \\vdots 4$. Xét theo $\\bmod 25$, ta có $2^{10} = 1024 \\equiv -1 \\pmod{25}$, suy ra $2^{2026} = (2^{10})^{202} \\cdot 2^6 \\equiv (-1)^{202} \\cdot 64 = 64 \\pmod{25}$. Do cả $2^{2026}$ và $64$ cùng chia hết cho $4$ và cùng số dư khi chia cho $25$ (với $\\gcd(4, 25) = 1$), suy ra $2^{2026} \\equiv 64 \\pmod{100}$, tức hai chữ số tận cùng là $64$. Phương án B (16) là của $2^{2024}$; C (32) là của $2^{2025}$; D sai do nhân nhầm $2^6$."
     }
+  ],
+  "visualModelId": "math-graph-explorer",
+  "visualModelIds": [
+    "math-graph-explorer"
   ]
 }

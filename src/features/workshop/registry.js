@@ -33,6 +33,12 @@ import LitRhetoricDecoder from './LitRhetoricDecoder';
 import LitContextVocab from './LitContextVocab';
 import CasioMasterAcademy from './CasioMasterAcademy';
 import ScienceChartBlitz from './ScienceChartBlitz';
+import Phys12ModernLab from '../../components/visuals/Phys12ModernLab';
+import ChemLabSimulator from '../../components/visuals/ChemLabSimulator';
+import TsaBioExperimentLab from '../../components/visuals/TsaBioExperimentLab';
+import LiteratureOutlineLab from '../../components/visuals/LiteratureOutlineLab';
+import HistoryMindmapLab from '../../components/visuals/HistoryMindmapLab';
+import GeographyAtlasLab from '../../components/visuals/GeographyAtlasLab';
 
 /**
  * Kiến trúc Plug-in mở: Mỗi công cụ môn học là một module độc lập.
@@ -45,10 +51,10 @@ export const WORKSHOP_PLUGINS = [
     subjectId: 'toan',
     subjectLabel: 'Toán học',
     category: 'lab',
-    badge: '2D • Đồ thị & Tích phân',
-    title: 'Khám Phá Đồ Thị 2D, Tiếp Tuyến & Tích Phân',
+    badge: '2D Pro • 4 Chế độ',
+    title: 'Phòng Lab Vẽ Hình Toán 2D Đa Năng (Hàm số, QHTT, Conic, Lượng giác)',
     description:
-      'Kéo thanh trượt đổi hệ số hàm bậc 2, bậc 3, phân thức, mũ–lôgarit, lượng giác; xem cực trị, tiệm cận và diện tích tích phân.',
+      '4 chế độ trực quan: Khảo sát hàm bậc 3 & phân thức 1/1, 2/1 kèm tiệm cận–tiếp tuyến; Quy hoạch tuyến tính tô miền nghiệm & Max/Min; Ba đường Conic; Đường tròn lượng giác đồng bộ sóng sin/cos.',
     component: MathGraphExplorer,
   },
   {
@@ -56,10 +62,10 @@ export const WORKSHOP_PLUGINS = [
     subjectId: 'toan',
     subjectLabel: 'Toán học',
     category: 'lab',
-    badge: '3D • Xoay 360° Oxyz',
-    title: 'Mô Hình Không Gian 3D & Hệ Trục Oxyz Tương Tác',
+    badge: '3D Pro • Hình học & Oxyz',
+    title: 'Phòng Lab Không Gian 3D (8 Khối Kinh Điển & Hệ Trục Oxyz Tự Do)',
     description:
-      'Xoay chuột 360° quan sát hình chóp, mặt cầu – mặt phẳng cắt, hai vectơ Oxyz và tích có hướng [u, v].',
+      'Xoay 360°, chỉnh độ trong suốt mặt phẳng, dựng hình 3 bước & chiếu phẳng đáy 2D cho 8 mô hình lớp 11–12; kèm máy vẽ Oxyz tự do điểm, vectơ, mặt phẳng, mặt cầu và giao tuyến.',
     component: Math3dGeometry,
   },
   {
@@ -436,6 +442,72 @@ export const WORKSHOP_PLUGINS = [
     description:
       'Luyện tốc độ xác định biến độc lập, biến kiểm soát và bẫy thang logarit chuyên trị Phần 3 Tư duy Khoa học TSA.',
     component: ScienceChartBlitz,
+  },
+  {
+    id: 'phys12-modern-lab',
+    subjectId: 'vat_li',
+    subjectLabel: 'Vật lí',
+    category: 'lab',
+    badge: 'Lab Pro • Vật lí 12',
+    title: 'Phòng Lab Vật Lí 12 Hiện Đại (Nhiệt, Khí, Cảm ứng & Phóng xạ)',
+    description:
+      'Đồ thị chuyển thể T(Q), 3 đẳng quá trình khí lí tưởng đồng bộ, cảm ứng điện từ Φ–e và đường cong phân rã phóng xạ.',
+    component: Phys12ModernLab,
+  },
+  {
+    id: 'chem-lab-simulator',
+    subjectId: 'hoa_hoc',
+    subjectLabel: 'Hóa học',
+    category: 'lab',
+    badge: 'Lab Pro • Hóa học',
+    title: 'Phòng Thí Nghiệm Hóa Học Tổng Hợp (Chuẩn độ, Pin & Phổ IR/MS)',
+    description:
+      'Chuẩn độ Acid–Base & Le Chatelier, Pin Galvani & Điện phân Faraday, máy đọc Phổ Hồng ngoại (IR) & Phổ khối lượng (MS).',
+    component: ChemLabSimulator,
+  },
+  {
+    id: 'tsa-bio-experiment-lab',
+    subjectId: 'khtn_tsa',
+    subjectLabel: 'Khoa học Thực nghiệm',
+    category: 'lab',
+    badge: 'Lab Pro • Sinh TSA',
+    title: 'Phòng Lab Thí Nghiệm Sinh Học Đa Biến TSA',
+    description:
+      'Động học Enzyme Catalase đa biến, Thẩm thấu màng sinh chất, Cân bằng Hardy–Weinberg & 3 bước đọc Phả hệ.',
+    component: TsaBioExperimentLab,
+  },
+  {
+    id: 'literature-outline-lab',
+    subjectId: 'ngu_van',
+    subjectLabel: 'Ngữ văn & Đọc hiểu',
+    category: 'lab',
+    badge: 'Lab Pro • Văn & Đọc hiểu',
+    title: 'Xưởng Dàn Ý Chuẩn & Giải Mã Đọc Hiểu Ngữ Văn',
+    description:
+      'Dàn ý khung THPT ngoài SGK, công cụ cắt tỉa Chủ–Vị phát hiện lỗi câu đơn HSA, Hán Việt & máy quét đọc hiểu TSA.',
+    component: LiteratureOutlineLab,
+  },
+  {
+    id: 'history-mindmap-lab',
+    subjectId: 'lich_su',
+    subjectLabel: 'Lịch sử',
+    category: 'lab',
+    badge: 'Lab Pro • Lịch sử',
+    title: 'Trục Thời Gian & Ma Trận So Sánh Lịch Sử',
+    description:
+      'Thẻ nhớ trọng tâm 4 dòng, bảng đối chiếu song song sự kiện/chiến dịch và giải mã tư liệu gốc.',
+    component: HistoryMindmapLab,
+  },
+  {
+    id: 'geography-atlas-lab',
+    subjectId: 'dia_li',
+    subjectLabel: 'Địa lí',
+    category: 'lab',
+    badge: 'Lab Pro • Địa lí & Atlas 34',
+    title: 'Xưởng Biểu Đồ, Chuỗi Nhân–Quả & Atlas 34 Tỉnh/Thành',
+    description:
+      'Máy chọn biểu đồ 5 giây, 10 công thức cảnh báo đổi đơn vị, cơ chế gió mùa–Phơn & Atlas 34 tỉnh/TP + 13 đặc khu.',
+    component: GeographyAtlasLab,
   },
 ];
 

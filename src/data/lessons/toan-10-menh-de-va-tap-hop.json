@@ -130,5 +130,9 @@
       "correctIndex": 0,
       "explanation": "Đáp án đúng là 2. Trước hết, điều kiện để $A \\ne \\emptyset$ là $m \\le 2m - 4 \\Leftrightarrow m \\ge 4$. Tiếp theo, vì $B = (-\\infty; 1) \\cup [8; +\\infty)$ nên phần bù của $B$ trên $\\mathbb{R}$ là $C_{\\mathbb{R}}B = [1; 8)$. Để $A \\cap B = \\emptyset$, bắt buộc $A \\subset [1; 8)$, tương đương $m \\ge 1$ và $2m - 4 < 8 \\Leftrightarrow m < 6$, tức $1 \\le m < 6$. Lưu ý tại đầu mút $8$, do $8 \\in B$ nên đầu mút phải $2m - 4$ của $A$ phải nhỏ hơn hẳn $8$ (không lấy dấu bằng). Kết hợp với điều kiện $m \\ge 4$ ta được $4 \\le m < 6$. Do $m \\in \\mathbb{Z}$ nên $m \\in \\{4; 5\\}$, có đúng 2 giá trị. Bẫy thường gặp là quên điều kiện $A \\ne \\emptyset$ nên đếm thành 5 ($m \\in \\{1;2;3;4;5\\}$), hoặc lấy nhầm dấu $2m - 4 \\le 8$ dẫn đến nhận thêm $m = 6$ (ra sai 3)."
     }
+  ],
+  "visualModelId": "math-graph-explorer",
+  "visualModelIds": [
+    "math-graph-explorer"
   ]
 }

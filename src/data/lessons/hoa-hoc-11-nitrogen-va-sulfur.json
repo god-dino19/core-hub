@@ -116,5 +116,9 @@
       "correctIndex": 0,
       "explanation": "Bước 1: $m_{\\text{FeS}_2} = 1,5 \\times 0,80 = 1,2\\text{ tấn} = 1200\\text{ kg} \\Rightarrow n_{\\text{FeS}_2} = \\frac{1200}{120} = 10\\text{ kmol}$.\nBước 2: Bảo toàn nguyên tố $\\text{S}$ kèm hiệu suất 80% theo sơ đồ $\\text{FeS}_2 \\rightarrow 2\\text{H}_2\\text{SO}_4$: $n_{\\text{H}_2\\text{SO}_4} = 2 \\times 10 \\times 0,80 = 16\\text{ kmol} \\Rightarrow m_{\\text{H}_2\\text{SO}_4\\text{ nguyên chất}} = 16 \\times 98 = 1568\\text{ kg} = 1,568\\text{ tấn}$.\nBước 3: Khối lượng dung dịch 98%: $m_{\\text{dd}} = \\frac{1,568}{0,98} = 1,6\\text{ tấn}$. Chọn A."
     }
+  ],
+  "visualModelId": "chem-lab-simulator",
+  "visualModelIds": [
+    "chem-lab-simulator"
   ]
 }

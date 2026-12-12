@@ -141,5 +141,9 @@
       "correctIndex": 0,
       "explanation": "Nhờ tế bào B nhớ đã hình thành từ lần tiếp xúc đầu, đáp ứng thứ cấp có pha tiềm tàng ngắn (1–3 ngày), nồng độ IgG tăng vọt và bền vững."
     }
+  ],
+  "visualModelIds": [
+    "math-stats-bayes",
+    "tsa-bio-experiment-lab"
   ]
 }

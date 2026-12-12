@@ -198,5 +198,9 @@
       "correctIndex": 0,
       "explanation": "Tại $x = 0$, $y(0) = 0{,}4 \\Rightarrow a = 0{,}4$. Tại $x = 0{,}5$, $y(0{,}5) = 0{,}4 - 0{,}25b = 0{,}3 \\Rightarrow b = 0{,}4$. Vậy $y = 0{,}4(1 - x^2)$. Thể tích trống là $V = \\pi \\int_{-0{,}5}^{0{,}5} 0{,}16(1 - x^2)^2\\,dx = 0{,}32\\pi \\int_0^{0{,}5} (1 - 2x^2 + x^4)\\,dx = 0{,}32\\pi\\cdot\\frac{203}{480} = \\frac{203\\pi}{1500} \\approx 0{,}42516\\text{ m}^3 \\approx 425$ lít."
     }
+  ],
+  "visualModelIds": [
+    "math-graph-explorer",
+    "math-3d-geometry"
   ]
 }

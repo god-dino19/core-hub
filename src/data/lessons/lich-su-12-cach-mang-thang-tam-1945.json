@@ -149,5 +149,9 @@
       "explanation": "Đại hội Quốc dân Tân Trào (16–17/8/1945) tán thành Tổng khởi nghĩa, thông qua 10 chính sách lớn của Việt Minh, quy định Quốc kỳ (cờ đỏ sao vàng), Quốc ca (Tiến quân ca) và lập Ủy ban Dân tộc giải phóng Việt Nam."
     }
   ],
-  "visualModelId": "hist-timeline-builder"
+  "visualModelId": "hist-timeline-builder",
+  "visualModelIds": [
+    "hist-timeline-builder",
+    "history-mindmap-lab"
+  ]
 }

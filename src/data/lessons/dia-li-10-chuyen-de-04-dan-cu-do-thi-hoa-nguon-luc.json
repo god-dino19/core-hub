@@ -115,5 +115,9 @@
       "correctIndex": 3,
       "explanation": "Câu 7: Tỉ lệ dân thành thị = $(4,75 / 8,20) \\times 100 = 57,926\\% \\approx \\mathbf{57,9}$ (tô 4 ký tự 57,9).Phần 4: Chuyên đề Địa lí Thế giới và Khu vực — Lớp 11 (2 Chuyên đề)"
     }
+  ],
+  "visualModelIds": [
+    "geo-chart-advisor",
+    "geography-atlas-lab"
   ]
 }

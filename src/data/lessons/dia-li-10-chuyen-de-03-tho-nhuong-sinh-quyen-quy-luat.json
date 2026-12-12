@@ -115,5 +115,9 @@
       "correctIndex": 2,
       "explanation": "Câu 7: Độ che phủ rừng = $(40,6 / 130,0) \\times 100 = 31,23\\% \\approx \\mathbf{31,2}$ (tô 4 ký tự 31,2)."
     }
+  ],
+  "visualModelIds": [
+    "geo-climate-wind-sim",
+    "geography-atlas-lab"
   ]
 }

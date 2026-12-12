@@ -90,5 +90,9 @@
       "correctIndex": 1,
       "explanation": "T_g(‰) = 13,7 − 6,1 = 7,6‰. Đổi sang % bằng cách chia cho 10: 7,6 / 10 = 0,76% ≈ 0,8%."
     }
+  ],
+  "visualModelIds": [
+    "geo-chart-advisor",
+    "geography-atlas-lab"
   ]
 }

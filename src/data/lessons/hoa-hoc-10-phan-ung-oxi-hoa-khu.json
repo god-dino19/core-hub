@@ -121,5 +121,9 @@
       "correctIndex": 2,
       "explanation": "Bước 1: Tính $n_{\\text{KMnO}_4} = 0,015 \\times 0,02 = 3 \\times 10^{-4}\\text{ mol}$.\nBước 2: Bảo toàn electron: $\\text{Fe}^{+2} \\rightarrow \\text{Fe}^{+3} + 1e$ và $\\text{Mn}^{+7} + 5e \\rightarrow \\text{Mn}^{+2} \\implies 1 \\cdot n_{\\text{FeSO}_4} = 5 \\cdot n_{\\text{KMnO}_4} = 5 \\times 3 \\times 10^{-4} = 1,5 \\times 10^{-3}\\text{ mol}$.\nBước 3: Suy ra nồng độ $C_M(\\text{FeSO}_4) = \\frac{1,5 \\times 10^{-3}}{0,020} = 0,075\\text{ M}$. Chốt từ khóa: $n_{\\text{Fe}^{2+}} = 5n_{\\text{KMnO}_4}$."
     }
+  ],
+  "visualModelId": "chem-lab-simulator",
+  "visualModelIds": [
+    "chem-lab-simulator"
   ]
 }

@@ -194,5 +194,9 @@
       "correctIndex": 0,
       "explanation": "Bước 1: $n_{\\text{mắt xích PVC}} = \\frac{6250}{62,5} = 100\\text{ mol}$.\nBước 2: Bảo toàn nguyên tố $\\text{Cl}$: mỗi mắt xích PVC chứa $1$ nguyên tử $\\text{Cl}$ nên giải phóng $1$ phân tử $\\text{HCl} \\implies n_{\\text{HCl}} = 100\\text{ mol}$.\nBước 3: Nồng độ mol dung dịch thu được: $C_M(\\text{HCl}) = \\frac{100}{200} = 0,5\\text{ M}$.\nCác phương án 1,0; 0,2; 0,8 sai do tính nhầm $M_{\\text{mắt xích}}$ hoặc thể tích dung dịch."
     }
+  ],
+  "visualModelId": "chem-lab-simulator",
+  "visualModelIds": [
+    "chem-lab-simulator"
   ]
 }

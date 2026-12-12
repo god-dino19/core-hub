@@ -84,5 +84,9 @@
       "correctIndex": 1,
       "explanation": "Phần III tô tối đa 4 ký tự từ trái sang phải; dấu trừ (-) và dấu phẩy thập phân (,) mỗi dấu tính 1 ký tự nên `-1,5` chiếm trọn 4 ô."
     }
+  ],
+  "visualModelIds": [
+    "geo-chart-advisor",
+    "geography-atlas-lab"
   ]
 }

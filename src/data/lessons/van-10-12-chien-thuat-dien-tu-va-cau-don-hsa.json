@@ -162,5 +162,9 @@
       "correctIndex": 0,
       "explanation": "Đáp án A: \"Đóng khung\" đi với \"vào những khuôn mẫu có sẵn\" tạo hình ảnh logic chặt chẽ; \"trái lại\" thể hiện đúng quan hệ tương phản sau dấu chấm phẩy."
     }
+  ],
+  "visualModelIds": [
+    "lit-hanviet-arena",
+    "literature-outline-lab"
   ]
 }

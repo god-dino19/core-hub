@@ -88,5 +88,9 @@
       "correctIndex": 1,
       "explanation": "Phân tích từng phát biểu:\n- (a) Đúng: nguyên tắc tách 2 lớp lỏng không trộn lẫn bằng phễu chiết.\n- (b) Sai: ngược quy trình chuẩn (phải hòa tan bão hòa ở nhiệt độ cao, lọc nóng bỏ tạp không tan rồi để nguội/làm lạnh để chất rắn kết tinh).\n- (c) Đúng: chất ít bị pha tĩnh giữ lại sẽ đi theo pha động nhanh hơn.\n- (d) Sai: peak cao nhất 100% là mảnh ion bền nhất sau khi phân mảnh, không nhất thiết là $[\\text{M}^+]$ (ví dụ với ethane $\\text{C}_2\\text{H}_6$, peak cao nhất là $[\\text{C}_2\\text{H}_4]^+$ ở $m/z = 28$ chứ không phải $m/z = 30$).\nVậy có 2 phát biểu đúng (a, c). Chọn B."
     }
+  ],
+  "visualModelIds": [
+    "chem-glassware-lab",
+    "chem-lab-simulator"
   ]
 }

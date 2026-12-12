@@ -194,5 +194,9 @@
       "correctIndex": 0,
       "explanation": "(a) Đúng: $Q = 15{,}0\\cdot(300 - 60) = 3600\\text{ J}$. (b) Sai: tổng lượng đá tan là $12{,}8 - 1{,}2 = 11{,}6\\text{ g}$, nhưng phải trừ thêm $0{,}8\\text{ g}$ tự tan do môi trường nên lượng đá tan do dòng điện chỉ là $10{,}8\\text{ g}$. (c) Đúng: $\\lambda_{\\text{chưa hiệu chỉnh}} = \\frac{3600}{0{,}0116} \\approx 3{,}10\\cdot 10^5\\text{ J/kg}$. (d) Đúng: $\\lambda_{\\text{hiệu chỉnh}} = \\frac{3600}{0{,}0108} \\approx 3{,}33\\cdot 10^5\\text{ J/kg}$, rất gần chuẩn $3{,}34\\cdot 10^5\\text{ J/kg}$."
     }
+  ],
+  "visualModelIds": [
+    "phys-gas-thermo-lab",
+    "phys12-modern-lab"
   ]
 }

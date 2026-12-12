@@ -164,5 +164,9 @@
       "correctIndex": 0,
       "explanation": "Đáp án A (\"nước muối đậm đặc\"): Khớp nguyên văn vị trí tác nhân gây hại sau động từ \"thải ra\" trong câu gốc (\"thải ra dòng nước muối đậm đặc\")."
     }
+  ],
+  "visualModelIds": [
+    "lit-text-highlighter",
+    "literature-outline-lab"
   ]
 }

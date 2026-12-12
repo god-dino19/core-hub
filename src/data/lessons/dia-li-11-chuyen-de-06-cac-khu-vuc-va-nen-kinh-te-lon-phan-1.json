@@ -85,5 +85,9 @@
       "correctIndex": 1,
       "explanation": "Đông Nam Á lục địa mang tính chất nhiệt đới gió mùa (phía bắc có mùa đông lạnh), trong khi Đông Nam Á hải đảo nằm gần Xích đạo nên có khí hậu xích đạo và cận xích đạo nóng ẩm quanh năm."
     }
+  ],
+  "visualModelIds": [
+    "geo-chart-advisor",
+    "geography-atlas-lab"
   ]
 }

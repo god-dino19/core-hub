@@ -6,6 +6,7 @@
   "scope": "TSA_ONLY",
   "estimatedMinutes": 15,
   "visualModelIds": [
+    "tsa-bio-experiment-lab",
     "phys-circuit-lever-lab",
     "phys-gas-thermo-lab"
   ],
@@ -147,5 +148,6 @@
       "correctIndex": 0,
       "explanation": "Phương trình cân bằng nhiệt: $m_1 c_1 (t - 20) = m_2 c_2 (100 - t) \\Rightarrow 200 \\times 4{,}2 (t - 20) = 100 \\times 0{,}38 (100 - t) \\Rightarrow 840t - 16800 = 3800 - 38t \\Rightarrow 878t = 20600 \\Rightarrow t \\approx 23{,}46\\ ^\\circ\\text{C}$."
     }
-  ]
+  ],
+  "visualModelId": "tsa-bio-experiment-lab"
 }

@@ -145,5 +145,9 @@
       "correctIndex": 1,
       "explanation": "Đời con gồm $9\\,A\\_B\\_ : 3\\,A\\_bb : 3\\,aaB\\_ : 1\\,aabb$. Nhóm mang 1 tính trạng trội và 1 tính trạng lặn là $A\\_bb + aaB\\_ = \\frac{3}{16} + \\frac{3}{16} = \\frac{6}{16} = \\frac{3}{8}$."
     }
+  ],
+  "visualModelIds": [
+    "science-chart-blitz",
+    "tsa-bio-experiment-lab"
   ]
 }

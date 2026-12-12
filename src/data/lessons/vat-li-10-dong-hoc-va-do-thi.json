@@ -114,5 +114,9 @@
       "correctIndex": 1,
       "explanation": "$v_{0y} = 20\\sin 30^\\circ = 10\\text{ m/s}$. Phương trình $y = 10t - 5t^2 = -15 \\Leftrightarrow t^2 - 2t - 3 = 0 \\Rightarrow t = 3\\text{ s}$."
     }
+  ],
+  "visualModelId": "phys12-modern-lab",
+  "visualModelIds": [
+    "phys12-modern-lab"
   ]
 }

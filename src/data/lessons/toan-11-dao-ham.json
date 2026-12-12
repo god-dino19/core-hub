@@ -116,5 +116,8 @@
       "correctIndex": 3,
       "explanation": "Theo định nghĩa đạo hàm, giả thiết cho $f'(3) = 10$. Đặt $g(x) = f(2x^2 + 1)$, nhận thấy $g(1) = f(3)$, nên giới hạn cần tìm chính là đạo hàm của hàm hợp $g(x)$ tại $x = 1$: $L = g'(1) = f'(2\\cdot 1^2 + 1) \\cdot (4\\cdot 1) = f'(3) \\cdot 4 = 10 \\cdot 4 = 40$. Bẫy hay gặp là quên nhân đạo hàm bên trong $(2x^2+1)' = 4x$."
     }
+  ],
+  "visualModelIds": [
+    "math-graph-explorer"
   ]
 }

@@ -76,5 +76,9 @@
       "correctIndex": 1,
       "explanation": "Đánh sang Ung Châu, Khâm Châu, Liêm Châu nhằm **phá hủy kho tàng, hậu cần**, làm suy yếu và làm chậm bước tiến công của quân Tống."
     }
+  ],
+  "visualModelId": "history-mindmap-lab",
+  "visualModelIds": [
+    "history-mindmap-lab"
   ]
 }

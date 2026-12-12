@@ -185,5 +185,9 @@
       "correctIndex": 0,
       "explanation": "Bước 1: $n_{\\text{Cu}} = \\frac{1,28}{64} = 0,02\\text{ mol}$. Bảo toàn $\\text{Cu}$: $n_{\\text{CuO}} = n_{\\text{Cu}} = 0,02\\text{ mol} \\implies m = 0,02 \\times 80 = 1,60\\text{ g}$ (đáp án 1,96 g là $\\text{Cu(OH)}_2$ chưa nung).\nBước 2: Phản ứng $\\text{Cu} + 2\\text{Fe}^{3+} \\rightarrow \\text{Cu}^{2+} + 2\\text{Fe}^{2+} \\implies x = 2n_{\\text{Cu}} = 0,04\\text{ mol}$.\nCác phương án B, C, D sai ở bước nung kết tủa hoặc tỉ lệ $1 : 2$ giữa $\\text{Cu}$ và $\\text{Fe}^{2+}$."
     }
+  ],
+  "visualModelIds": [
+    "chem-titration-lab",
+    "chem-lab-simulator"
   ]
 }

@@ -116,5 +116,9 @@
       "correctIndex": 2,
       "explanation": "Bước 1: Tính $\\Delta_r H^\\circ_{298}$ theo $E_b$ (Đầu trừ Sau): $\\Delta_r H^\\circ_{298} = (4 \\times 418 + 2 \\times 495) - (2 \\times 799 + 4 \\times 467) = 2662 - 3466 = -804\\text{ kJ/mol}$.\nBước 2: Nhiệt lượng hữu ích đun nước: $Q_{\\text{ích}} = 2 \\times 4,2 \\times (100 - 25) = 630\\text{ kJ}$. Với hiệu suất $75\\%$, nhiệt cần cung cấp là $Q_{\\text{cần}} = \\frac{630}{0,75} = 840\\text{ kJ}$.\nBước 3: Số mol và khối lượng $\\text{CH}_4$: $n_{\\text{CH}_4} = \\frac{840}{804} \\approx 1,0448\\text{ mol} \\Rightarrow m_{\\text{CH}_4} = 1,0448 \\times 16 \\approx 16,72\\text{ g} \\approx 16,7\\text{ g}$. Chốt từ khóa: Đầu trừ Sau + chia hiệu suất."
     }
+  ],
+  "visualModelId": "chem-lab-simulator",
+  "visualModelIds": [
+    "chem-lab-simulator"
   ]
 }

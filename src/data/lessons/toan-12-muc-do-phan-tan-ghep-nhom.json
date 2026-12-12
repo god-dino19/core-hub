@@ -197,5 +197,9 @@
       "correctIndex": 0,
       "explanation": "Cỡ mẫu $n = 20$, tần số tích lũy: $3; 10; 16; 19; 20$. Nhóm chứa $Q_1$ ($n/4 = 5$) là $[11; 12)$: $Q_1 = 11 + \\frac{5-3}{7} = \\frac{79}{7}$. Nhóm chứa $Q_3$ ($3n/4 = 15$) là $[12; 13)$: $Q_3 = 12 + \\frac{15-10}{6} = \\frac{77}{6}$. Khoảng tứ phân vị $\\Delta_Q = \\frac{77}{6} - \\frac{79}{7} = \\frac{65}{42}$. Ngưỡng ngoại lệ trên: $Q_3 + 1{,}5\\Delta_Q = \\frac{77}{6} + \\frac{3}{2}\\cdot\\frac{65}{42} = \\frac{1273}{84} \\approx 15{,}15 \\approx 15{,}2$ giây."
     }
+  ],
+  "visualModelIds": [
+    "math-stats-bayes",
+    "math-graph-explorer"
   ]
 }

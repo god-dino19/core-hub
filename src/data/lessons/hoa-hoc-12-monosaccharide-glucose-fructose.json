@@ -197,5 +197,9 @@
       "correctIndex": 1,
       "explanation": "Bước 1: $n_{\\text{saccharose ban đầu}} = \\frac{10,26}{342} = 0,03\\text{ mol}$; $n_{\\text{Ag}} = \\frac{9,72}{108} = 0,09\\text{ mol}$.\nBước 2: Mỗi mol saccharose thủy phân tạo $1\\text{ mol}$ glucose + $1\\text{ mol}$ fructose, sinh tổng cộng $4\\text{ mol Ag}$ (saccharose dư không tráng bạc).\nBước 3: $n_{\\text{saccharose thủy phân}} = \\frac{0,09}{4} = 0,0225\\text{ mol} \\implies H = \\frac{0,0225}{0,03} \\times 100\\% = 75\\%$.\nPhương án 60%, 80%, 90% sai do nhầm tỉ lệ bạc sinh ra từ 1 mol saccharose thủy phân (ví dụ nhầm thành $2\\text{ Ag}$ hoặc $3\\text{ Ag}$)."
     }
+  ],
+  "visualModelIds": [
+    "chem-molecule-3d",
+    "chem-lab-simulator"
   ]
 }

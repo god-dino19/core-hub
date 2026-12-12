@@ -150,5 +150,9 @@
       "explanation": "Hiến chương Liên Hợp Quốc (1945) xác định mục tiêu hàng đầu là duy trì hòa bình và an ninh quốc tế, trong đó Hội đồng Bảo an (gồm 5 nước Ủy viên thường trực có quyền phủ quyết) giữ vai trò trọng yếu."
     }
   ],
-  "visualModelId": "hist-timeline-builder"
+  "visualModelId": "hist-timeline-builder",
+  "visualModelIds": [
+    "hist-timeline-builder",
+    "history-mindmap-lab"
+  ]
 }

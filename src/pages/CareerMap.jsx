@@ -1,0 +1,889 @@
+import { useState, useMemo } from 'react';
+import {
+  Briefcase,
+  Compass,
+  Calculator,
+  Scale,
+  ShieldAlert,
+  Search,
+  X,
+  CheckCircle2,
+  AlertTriangle,
+  Sparkles,
+  TrendingUp,
+  Building2,
+  ChevronDown,
+  ChevronUp,
+  CalendarClock,
+  SlidersHorizontal,
+  Ban,
+  CheckSquare,
+  Square,
+} from 'lucide-react';
+import {
+  EXAM_TIMELINE_2027,
+  CIRCULAR_06_RULES,
+  NO_HSA_TSA_WARNINGS,
+  SCHOOL_SYSTEM_GROUPS,
+  KEY_SCHOOL_THRESHOLDS,
+  CAREER_GROUPS,
+  SCORE_TIERS,
+  FIVE_TRAPS,
+  estimateHsaConversions,
+  estimateTsaConversions,
+} from '../data/careerMapData';
+
+const SUB_TABS = [
+  { id: 'groups', label: '8 Nhóm Ngành', Icon: Briefcase },
+  { id: 'calculator', label: 'Định Vị & Quy Đổi', Icon: Calculator },
+  { id: 'rules', label: 'Quy Chế & Trường', Icon: Scale },
+  { id: 'traps', label: '5 Bẫy & 15 NV', Icon: ShieldAlert },
+];
+
+const HSA_PART3_OPTIONS = [
+  { id: 'Q02', label: 'Q02 (Lý – Hóa – Sử)', note: 'Mở 6/8 nhóm ngành + Dược/KT Y sinh; vùng mù Y/RHM (cần Sinh) & USSH/Ngôn ngữ FTU (cần Q21).' },
+  { id: 'Q01', label: 'Q01 (Lý – Hóa – Sinh)', note: 'Mở Kỹ thuật/CNTT/Kinh tế + Y khoa/RHM (QHY); vùng mù USSH & Ngôn ngữ thương mại FTU (cần Q21).' },
+  { id: 'Q21', label: 'Q21 (Tiếng Anh)', note: 'Mở USSH, Ngôn ngữ thương mại FTU, Báo chí/Kinh doanh PTIT, NEU; không xét Kỹ thuật/CNTT PTIT & Chip VJU.' },
+];
+
+const PRIORITY_AREAS = [
+  { id: 'KV1', label: 'KV1 (+0,75đ)', base: 0.75 },
+  { id: 'KV2_NT', label: 'KV2-NT (+0,50đ)', base: 0.5 },
+  { id: 'KV2', label: 'KV2 (+0,25đ)', base: 0.25 },
+  { id: 'KV3', label: 'KV3 (0,00đ)', base: 0 },
+];
+
+const Q02_BADGE_STYLE = {
+  full: 'bg-emerald-500/15 text-emerald-700 dark:text-emerald-300 border-emerald-500/30',
+  partial: 'bg-amber-500/15 text-amber-700 dark:text-amber-300 border-amber-500/30',
+  blindspot: 'bg-rose-500/15 text-rose-700 dark:text-rose-300 border-rose-500/30',
+};
+
+export default function CareerMap({ targets, onSetTargets }) {
+  const [activeSubTab, setActiveSubTab] = useState('groups');
+  const [searchQuery, setSearchQuery] = useState('');
+  const [q02Filter, setQ02Filter] = useState('ALL'); // 'ALL' | 'full' | 'attention'
+  const [expandedGroups, setExpandedGroups] = useState({ 'it-ai-cyber': true, 'semiconductor-automation': true });
+
+  // Calculator states
+  const hsaScore = targets?.hsaScore ?? 105;
+  const tsaScore = targets?.tsaScore ?? 65;
+  const [part3Code, setPart3Code] = useState('Q02');
+  const [priorityArea, setPriorityArea] = useState('KV1');
+  const [priorityInputScore, setPriorityInputScore] = useState(27.0);
+
+  // Trap checklist state
+  const [checkedTraps, setCheckedTraps] = useState({});
+
+  const toggleGroup = (id) => {
+    setExpandedGroups((prev) => ({ ...prev, [id]: !prev[id] }));
+  };
+
+  const toggleTrap = (id) => {
+    setCheckedTraps((prev) => ({ ...prev, [id]: !prev[id] }));
+  };
+
+  const filteredGroups = useMemo(() => {
+    const q = searchQuery.trim().toLowerCase();
+    return CAREER_GROUPS.filter((g) => {
+      if (q02Filter === 'full' && g.q02Status !== 'full') return false;
+      if (q02Filter === 'attention' && g.q02Status === 'full') return false;
+      if (!q) return true;
+      const haystack = [
+        g.title,
+        g.shortTitle,
+        g.outlook2030,
+        g.constraints,
+        g.keyInsight,
+        ...g.hotMajors,
+        ...g.cutoffs2026.map((c) => `${c.school} ${c.details}`),
+      ]
+        .join(' ')
+        .toLowerCase();
+      return haystack.includes(q);
+    });
+  }, [searchQuery, q02Filter]);
+
+  const hsaConv = useMemo(() => estimateHsaConversions(hsaScore), [hsaScore]);
+  const tsaConv = useMemo(() => estimateTsaConversions(tsaScore), [tsaScore]);
+
+  const matchedHsaTier = useMemo(
+    () => SCORE_TIERS.find((t) => hsaScore >= t.hsaRange[0] && hsaScore <= t.hsaRange[1]) || SCORE_TIERS[3],
+    [hsaScore]
+  );
+
+  const matchedTsaTier = useMemo(
+    () => SCORE_TIERS.find((t) => tsaScore >= t.tsaRange[0] && tsaScore <= t.tsaRange[1]) || SCORE_TIERS[3],
+    [tsaScore]
+  );
+
+  const actualPriorityBonus = useMemo(() => {
+    const area = PRIORITY_AREAS.find((a) => a.id === priorityArea) || PRIORITY_AREAS[0];
+    const score = Math.max(0, Math.min(30, Number(priorityInputScore) || 0));
+    if (score < 22.5) return area.base;
+    const decayed = ((30 - score) / 7.5) * area.base;
+    return Math.max(0, Number(decayed.toFixed(2)));
+  }, [priorityArea, priorityInputScore]);
+
+  const selectedPart3Info = HSA_PART3_OPTIONS.find((o) => o.id === part3Code) || HSA_PART3_OPTIONS[0];
+  const checkedTrapsCount = Object.values(checkedTraps).filter(Boolean).length;
+
+  return (
+    <div className="space-y-6">
+      {/* Header Bento Card */}
+      <section className="bento-card p-6 sm:p-7 space-y-5 relative overflow-hidden">
+        <div className="pointer-events-none absolute -top-24 -right-24 h-64 w-64 rounded-full bg-violet-500/12 dark:bg-violet-500/15 blur-3xl" />
+        <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-4 relative z-10">
+          <div className="space-y-1.5">
+            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-violet-500/10 border border-violet-400/30 text-violet-700 dark:text-violet-300 text-xs font-mono font-bold">
+              <Compass className="w-3.5 h-3.5" />
+              THÔNG TƯ 06/2026/TT-BGDĐT • GIAI ĐOẠN 2026–2028
+            </div>
+            <h1 className="text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-900 dark:text-white">
+              Bản Đồ Ngành Nghề &amp; Chiến Lược Xét Tuyển HSA – TSA
+            </h1>
+            <p className="text-sm text-slate-600 dark:text-slate-400 max-w-3xl">
+              Đối chiếu 8 nhóm ngành đại học, điểm chuẩn 2026, độ vênh quy đổi bách phân vị, triển vọng nhân lực 2030–2032
+              và chiến thuật 15 nguyện vọng dành cho thế hệ 2k9–2k10.
+            </p>
+          </div>
+
+          {/* 4 Sub-tabs */}
+          <div className="inline-flex flex-wrap p-1.5 rounded-2xl bg-slate-100 dark:bg-slate-950/80 border border-slate-200 dark:border-white/10 self-start shrink-0 gap-1">
+            {SUB_TABS.map(({ id, label, Icon }) => {
+              const active = activeSubTab === id;
+              return (
+                <button
+                  key={id}
+                  type="button"
+                  onClick={() => setActiveSubTab(id)}
+                  className={`px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold inline-flex items-center gap-1.5 transition cursor-pointer ${
+                    active
+                      ? 'prism-gradient text-white shadow-sm'
+                      : 'text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white'
+                  }`}
+                >
+                  <Icon className="w-4 h-4 shrink-0" />
+                  <span>{label}</span>
+                </button>
+              );
+            })}
+          </div>
+        </div>
+
+        {/* Filter bar for Tab 1 */}
+        {activeSubTab === 'groups' && (
+          <div className="pt-2 border-t border-slate-200/80 dark:border-white/10 flex flex-col md:flex-row md:items-center justify-between gap-3 relative z-10">
+            <div className="flex flex-wrap items-center gap-2">
+              {[
+                { id: 'ALL', label: 'Tất cả 8 nhóm ngành' },
+                { id: 'full', label: 'Mở khóa trọn vẹn (Q02 + TSA)' },
+                { id: 'attention', label: 'Có vùng mù / Cần lưu ý mã thi' },
+              ].map((item) => (
+                <button
+                  key={item.id}
+                  type="button"
+                  onClick={() => setQ02Filter(item.id)}
+                  className={`px-3 py-1.5 rounded-full text-xs font-bold transition cursor-pointer border ${
+                    q02Filter === item.id
+                      ? 'prism-gradient text-white border-transparent shadow-xs'
+                      : 'bg-slate-100/80 dark:bg-white/5 text-slate-600 dark:text-slate-300 border-slate-200 dark:border-white/10 hover:border-violet-400/50'
+                  }`}
+                >
+                  {item.label}
+                </button>
+              ))}
+            </div>
+
+            <div className="relative w-full md:w-80">
+              <Search className="w-4 h-4 text-slate-400 absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none" />
+              <input
+                type="text"
+                value={searchQuery}
+                onChange={(e) => setSearchQuery(e.target.value)}
+                placeholder="Tìm ngành, trường (VD: Bán dẫn, AI, FTU)..."
+                className="w-full pl-9 pr-8 py-2 rounded-xl text-xs sm:text-sm bg-white dark:bg-slate-950/70 border border-slate-200 dark:border-white/10 text-slate-800 dark:text-slate-100 placeholder:text-slate-400 focus:outline-none focus:border-violet-500"
+              />
+              {searchQuery && (
+                <button
+                  type="button"
+                  onClick={() => setSearchQuery('')}
+                  aria-label="Xóa từ khóa"
+                  className="absolute right-2.5 top-1/2 -translate-y-1/2 text-slate-400 hover:text-slate-600 dark:hover:text-slate-200 cursor-pointer"
+                >
+                  <X className="w-3.5 h-3.5" />
+                </button>
+              )}
+            </div>
+          </div>
+        )}
+      </section>
+
+      {/* TAB 1: 8 NHÓM NGÀNH NGHỀ */}
+      {activeSubTab === 'groups' && (
+        <section className="space-y-4">
+          {filteredGroups.length === 0 ? (
+            <div className="bento-card p-10 text-center space-y-2">
+              <p className="text-sm font-bold text-slate-700 dark:text-slate-200">
+                Không tìm thấy nhóm ngành phù hợp với "{searchQuery}".
+              </p>
+              <button
+                type="button"
+                onClick={() => {
+                  setSearchQuery('');
+                  setQ02Filter('ALL');
+                }}
+                className="px-4 py-1.5 rounded-xl prism-gradient text-white text-xs font-bold cursor-pointer"
+              >
+                Đặt lại bộ lọc
+              </button>
+            </div>
+          ) : (
+            filteredGroups.map((group) => {
+              const isExpanded = !!expandedGroups[group.id];
+              return (
+                <article key={group.id} className="bento-card overflow-hidden">
+                  <button
+                    type="button"
+                    onClick={() => toggleGroup(group.id)}
+                    className="w-full p-5 sm:p-6 flex items-start sm:items-center justify-between gap-4 text-left hover:bg-slate-50/60 dark:hover:bg-white/[0.02] transition cursor-pointer"
+                  >
+                    <div className="space-y-1.5">
+                      <div className="flex flex-wrap items-center gap-2">
+                        <span className="font-mono text-[11px] font-extrabold px-2.5 py-0.5 rounded-full prism-gradient text-white">
+                          NHÓM {group.index}/8
+                        </span>
+                        <span
+                          className={`font-mono text-[11px] font-bold px-2.5 py-0.5 rounded-full border ${
+                            Q02_BADGE_STYLE[group.q02Status]
+                          }`}
+                        >
+                          {group.q02Label}
+                        </span>
+                      </div>
+                      <h2 className="text-base sm:text-lg font-extrabold text-slate-900 dark:text-white">
+                        {group.title}
+                      </h2>
+                      <p className="text-xs text-slate-500 dark:text-slate-400">{group.shortTitle}</p>
+                    </div>
+                    <span className="p-2 rounded-xl bg-slate-100 dark:bg-white/5 text-slate-600 dark:text-slate-300 shrink-0">
+                      {isExpanded ? <ChevronUp className="w-4 h-4" /> : <ChevronDown className="w-4 h-4" />}
+                    </span>
+                  </button>
+
+                  {isExpanded && (
+                    <div className="px-5 sm:px-6 pb-6 pt-2 border-t border-slate-200/70 dark:border-white/10 space-y-5">
+                      {/* Ngành hot & Ngành mới mở 2026 */}
+                      <div className="space-y-2">
+                        <div className="text-xs font-mono font-bold uppercase tracking-wider text-violet-600 dark:text-violet-300 flex items-center gap-1.5">
+                          <Sparkles className="w-3.5 h-3.5" /> Ngành hot &amp; Ngành mới mở 2026
+                        </div>
+                        <div className="flex flex-wrap gap-2">
+                          {group.hotMajors.map((m, idx) => (
+                            <span
+                              key={idx}
+                              className="px-3 py-1 rounded-xl text-xs font-semibold bg-slate-100 dark:bg-white/5 border border-slate-200/80 dark:border-white/10 text-slate-700 dark:text-slate-200"
+                            >
+                              {m}
+                            </span>
+                          ))}
+                        </div>
+                      </div>
+
+                      {/* 2-col: Nhân lực 2030-2032 + Ràng buộc HSA/TSA */}
+                      <div className="grid grid-cols-1 lg:grid-cols-2 gap-4">
+                        <div className="p-4 rounded-2xl bg-cyan-500/5 border border-cyan-500/20 space-y-1.5">
+                          <div className="text-xs font-mono font-bold uppercase tracking-wider text-cyan-700 dark:text-cyan-300 flex items-center gap-1.5">
+                            <TrendingUp className="w-3.5 h-3.5" /> Bản chất &amp; Nhân lực 2030–2032
+                          </div>
+                          <p className="text-xs sm:text-sm text-slate-700 dark:text-slate-300 leading-relaxed">
+                            {group.outlook2030}
+                          </p>
+                        </div>
+
+                        <div className="p-4 rounded-2xl bg-rose-500/5 border border-rose-500/20 space-y-1.5">
+                          <div className="text-xs font-mono font-bold uppercase tracking-wider text-rose-700 dark:text-rose-300 flex items-center gap-1.5">
+                            <AlertTriangle className="w-3.5 h-3.5" /> Phương thức HSA/TSA &amp; Ràng buộc
+                          </div>
+                          <p className="text-xs sm:text-sm text-slate-700 dark:text-slate-300 leading-relaxed">
+                            {group.constraints}
+                          </p>
+                        </div>
+                      </div>
+
+                      {/* Top trường & Điểm chuẩn 2026 */}
+                      <div className="space-y-2.5">
+                        <div className="text-xs font-mono font-bold uppercase tracking-wider text-slate-600 dark:text-slate-300 flex items-center gap-1.5">
+                          <Building2 className="w-3.5 h-3.5 text-violet-500" /> Top trường &amp; Điểm chuẩn thực tế 2026
+                        </div>
+                        <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
+                          {group.cutoffs2026.map((item, idx) => (
+                            <div
+                              key={idx}
+                              className="p-3.5 rounded-xl bg-slate-50/90 dark:bg-slate-950/60 border border-slate-200/80 dark:border-white/10 space-y-1"
+                            >
+                              <div className="text-xs font-extrabold text-slate-900 dark:text-white">
+                                {item.school}
+                              </div>
+                              <div className="text-xs text-slate-600 dark:text-slate-300 leading-relaxed">
+                                {item.details}
+                              </div>
+                            </div>
+                          ))}
+                        </div>
+                      </div>
+
+                      {/* Nhận định chiến lược */}
+                      <div className="p-3.5 rounded-xl bg-violet-500/10 border border-violet-500/25 text-xs sm:text-sm text-slate-800 dark:text-slate-200">
+                        <span className="font-bold text-violet-700 dark:text-violet-300">Nhận định chiến lược: </span>
+                        {group.keyInsight}
+                      </div>
+                    </div>
+                  )}
+                </article>
+              );
+            })
+          )}
+        </section>
+      )}
+
+      {/* TAB 2: ĐỊNH VỊ ĐIỂM & ĐỘ VÊNH QUY ĐỔI */}
+      {activeSubTab === 'calculator' && (
+        <div className="space-y-6">
+          {/* Interactive Score & Part 3 Selector */}
+          <section className="grid grid-cols-1 lg:grid-cols-12 gap-5">
+            {/* Left: HSA & TSA Sliders (synced with Dashboard targets) */}
+            <div className="lg:col-span-7 bento-card p-5 sm:p-6 space-y-5">
+              <div className="flex items-center justify-between gap-2">
+                <div className="flex items-center gap-2">
+                  <SlidersHorizontal className="w-4 h-4 text-violet-500" />
+                  <h2 className="text-base sm:text-lg font-extrabold text-slate-900 dark:text-white">
+                    Mô Phỏng Quy Đổi Bách Phân Vị &amp; Độ Vênh Trường
+                  </h2>
+                </div>
+                <span className="font-mono text-[11px] text-slate-400">Đồng bộ mục tiêu Dashboard</span>
+              </div>
+
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                {/* HSA Input */}
+                <div className="p-4 rounded-2xl bg-cyan-500/5 border border-cyan-500/25 space-y-3">
+                  <div className="flex items-center justify-between">
+                    <span className="text-xs font-extrabold text-cyan-700 dark:text-cyan-300">Điểm HSA (0–150)</span>
+                    <input
+                      type="number"
+                      min={0}
+                      max={150}
+                      value={hsaScore}
+                      onChange={(e) =>
+                        onSetTargets?.({ hsaScore: Math.min(150, Math.max(0, Number(e.target.value) || 0)) })
+                      }
+                      className="w-16 text-center font-mono text-sm font-extrabold rounded-lg border border-cyan-500/40 bg-white dark:bg-slate-950 py-1 text-cyan-700 dark:text-cyan-300"
+                    />
+                  </div>
+                  <input
+                    type="range"
+                    min={0}
+                    max={150}
+                    value={hsaScore}
+                    onChange={(e) => onSetTargets?.({ hsaScore: Number(e.target.value) })}
+                    className="w-full bg-slate-200 dark:bg-white/10 slider-cyan"
+                  />
+                  <div className="text-[11px] font-semibold text-cyan-700 dark:text-cyan-300">
+                    Phân khúc: {matchedHsaTier.label}
+                  </div>
+                </div>
+
+                {/* TSA Input */}
+                <div className="p-4 rounded-2xl bg-rose-500/5 border border-rose-500/25 space-y-3">
+                  <div className="flex items-center justify-between">
+                    <span className="text-xs font-extrabold text-rose-700 dark:text-rose-300">Điểm TSA (0–100)</span>
+                    <input
+                      type="number"
+                      min={0}
+                      max={100}
+                      value={tsaScore}
+                      onChange={(e) =>
+                        onSetTargets?.({ tsaScore: Math.min(100, Math.max(0, Number(e.target.value) || 0)) })
+                      }
+                      className="w-16 text-center font-mono text-sm font-extrabold rounded-lg border border-rose-500/40 bg-white dark:bg-slate-950 py-1 text-rose-700 dark:text-rose-300"
+                    />
+                  </div>
+                  <input
+                    type="range"
+                    min={0}
+                    max={100}
+                    value={tsaScore}
+                    onChange={(e) => onSetTargets?.({ tsaScore: Number(e.target.value) })}
+                    className="w-full bg-slate-200 dark:bg-white/10 slider-rose"
+                  />
+                  <div className="text-[11px] font-semibold text-rose-700 dark:text-rose-300">
+                    Phân khúc: {matchedTsaTier.label}
+                  </div>
+                </div>
+              </div>
+
+              {/* Conversion Skew Table */}
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div className="p-4 rounded-2xl bg-slate-50/90 dark:bg-slate-950/60 border border-slate-200/80 dark:border-white/10 space-y-2.5">
+                  <div className="text-xs font-mono font-bold text-cyan-700 dark:text-cyan-300">
+                    Ước lượng quy đổi {hsaScore} HSA → Thang 30
+                  </div>
+                  <ul className="space-y-1.5 text-xs">
+                    <li className="flex justify-between">
+                      <span className="text-slate-600 dark:text-slate-400">UET (Bảng A00 ĐHQGHN)</span>
+                      <span className="font-mono font-bold text-slate-900 dark:text-white">{hsaConv.uetA00}đ</span>
+                    </li>
+                    <li className="flex justify-between">
+                      <span className="text-slate-600 dark:text-slate-400">NEU (Sàn ≥ 85)</span>
+                      <span className="font-mono font-bold text-slate-900 dark:text-white">
+                        {hsaScore >= 85 ? `${hsaConv.neu}đ` : 'Chưa đủ sàn (85)'}
+                      </span>
+                    </li>
+                    <li className="flex justify-between">
+                      <span className="text-slate-600 dark:text-slate-400">FTU công thức gốc (Sàn ≥ 100)</span>
+                      <span className="font-mono font-bold text-slate-900 dark:text-white">
+                        {hsaConv.ftuEligible ? `${hsaConv.ftuBase}đ` : 'Chưa đủ sàn (100)'}
+                      </span>
+                    </li>
+                    <li className="flex justify-between">
+                      <span className="text-slate-600 dark:text-slate-400">USSH / Luật QHL (Bảng D01)</span>
+                      <span className="font-mono font-bold text-amber-600 dark:text-amber-300">{hsaConv.vnuD01}đ</span>
+                    </li>
+                    <li className="flex justify-between">
+                      <span className="text-slate-600 dark:text-slate-400">HaUI (Sàn ≥ 75)</span>
+                      <span className="font-mono font-bold text-slate-900 dark:text-white">
+                        {hsaScore >= 75 ? `${hsaConv.haui}đ` : 'Chưa đủ sàn (75)'}
+                      </span>
+                    </li>
+                  </ul>
+                </div>
+
+                <div className="p-4 rounded-2xl bg-slate-50/90 dark:bg-slate-950/60 border border-slate-200/80 dark:border-white/10 space-y-2.5">
+                  <div className="text-xs font-mono font-bold text-rose-700 dark:text-rose-300">
+                    Ước lượng quy đổi {tsaScore} TSA → Thang 30
+                  </div>
+                  <ul className="space-y-1.5 text-xs">
+                    <li className="flex justify-between">
+                      <span className="text-slate-600 dark:text-slate-400">HUST (Bảng A00)</span>
+                      <span className="font-mono font-bold text-slate-900 dark:text-white">{tsaConv.hustA00}đ</span>
+                    </li>
+                    <li className="flex justify-between">
+                      <span className="text-slate-600 dark:text-slate-400">NEU (Sàn ≥ 60)</span>
+                      <span className="font-mono font-bold text-slate-900 dark:text-white">
+                        {tsaConv.neuEligible ? `${tsaConv.neu}đ` : 'Chưa đủ sàn (60)'}
+                      </span>
+                    </li>
+                    <li className="flex justify-between">
+                      <span className="text-slate-600 dark:text-slate-400">HaUI (Sàn ≥ 50)</span>
+                      <span className="font-mono font-bold text-slate-900 dark:text-white">
+                        {tsaConv.hauiEligible ? `${tsaConv.haui}đ` : 'Chưa đủ sàn (50)'}
+                      </span>
+                    </li>
+                    <li className="flex justify-between">
+                      <span className="text-slate-600 dark:text-slate-400">PTIT (Sàn ≥ 50)</span>
+                      <span className="font-mono font-bold text-slate-900 dark:text-white">
+                        {tsaConv.ptitEligible ? `${tsaConv.ptit}đ` : 'Chưa đủ sàn (50)'}
+                      </span>
+                    </li>
+                    <li className="flex justify-between">
+                      <span className="text-slate-600 dark:text-slate-400">FTU (Sàn ≥ 70)</span>
+                      <span className="font-mono font-bold text-slate-900 dark:text-white">
+                        {tsaScore >= 70 ? 'Đủ sàn xét tuyển' : 'Chưa đủ sàn (70)'}
+                      </span>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+              <p className="text-[11px] text-slate-500 dark:text-slate-400">
+                * Số liệu nội suy tham khảo từ các mốc quy đổi công bố năm 2026. Khi xét tuyển chính thức cần tra đúng bảng phân vị mới nhất của từng trường.
+              </p>
+            </div>
+
+            {/* Right: Part 3 Code Check + Priority Decay Calculator */}
+            <div className="lg:col-span-5 space-y-5">
+              {/* Part 3 HSA Selector */}
+              <div className="bento-card p-5 space-y-3">
+                <div className="text-xs font-mono font-bold uppercase tracking-wider text-violet-600 dark:text-violet-300">
+                  Kiểm tra vùng mù Mã Phần 3 HSA
+                </div>
+                <div className="flex flex-wrap gap-1.5">
+                  {HSA_PART3_OPTIONS.map((opt) => (
+                    <button
+                      key={opt.id}
+                      type="button"
+                      onClick={() => setPart3Code(opt.id)}
+                      className={`px-3 py-1.5 rounded-xl text-xs font-bold transition cursor-pointer border ${
+                        part3Code === opt.id
+                          ? 'prism-gradient text-white border-transparent'
+                          : 'bg-slate-100 dark:bg-white/5 text-slate-700 dark:text-slate-300 border-slate-200 dark:border-white/10'
+                      }`}
+                    >
+                      {opt.label}
+                    </button>
+                  ))}
+                </div>
+                <div className="p-3 rounded-xl bg-violet-500/10 border border-violet-500/25 text-xs text-slate-700 dark:text-slate-200 leading-relaxed">
+                  {selectedPart3Info.note}
+                </div>
+              </div>
+
+              {/* Priority Bonus Decay Calculator */}
+              <div className="bento-card p-5 space-y-3">
+                <div className="text-xs font-mono font-bold uppercase tracking-wider text-amber-600 dark:text-amber-300">
+                  Công thức giảm điểm ưu tiên (Từ mốc 22,50)
+                </div>
+                <div className="grid grid-cols-2 gap-3">
+                  <div>
+                    <label className="block text-[11px] font-semibold text-slate-500 dark:text-slate-400 mb-1">
+                      Khu vực ưu tiên
+                    </label>
+                    <select
+                      value={priorityArea}
+                      onChange={(e) => setPriorityArea(e.target.value)}
+                      className="w-full px-3 py-2 rounded-xl text-xs font-bold bg-slate-100 dark:bg-slate-950 border border-slate-200 dark:border-white/10 text-slate-800 dark:text-slate-100"
+                    >
+                      {PRIORITY_AREAS.map((a) => (
+                        <option key={a.id} value={a.id}>
+                          {a.label}
+                        </option>
+                      ))}
+                    </select>
+                  </div>
+                  <div>
+                    <label className="block text-[11px] font-semibold text-slate-500 dark:text-slate-400 mb-1">
+                      Tổng điểm quy đổi (thang 30)
+                    </label>
+                    <input
+                      type="number"
+                      step={0.1}
+                      min={0}
+                      max={30}
+                      value={priorityInputScore}
+                      onChange={(e) => setPriorityInputScore(e.target.value)}
+                      className="w-full px-3 py-2 rounded-xl text-xs font-mono font-bold bg-slate-100 dark:bg-slate-950 border border-slate-200 dark:border-white/10 text-slate-800 dark:text-slate-100"
+                    />
+                  </div>
+                </div>
+                <div className="p-3 rounded-xl bg-amber-500/10 border border-amber-500/25 flex items-center justify-between">
+                  <span className="text-xs text-slate-700 dark:text-slate-200">Điểm ưu tiên thực tế được cộng:</span>
+                  <span className="font-mono text-base font-extrabold text-amber-600 dark:text-amber-300">
+                    +{actualPriorityBonus}đ
+                  </span>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          {/* 4 Score Tiers */}
+          <section className="space-y-3">
+            <h2 className="text-base sm:text-lg font-extrabold text-slate-900 dark:text-white">
+              4 Phân Khúc Mục Tiêu (Đối Chiếu Điểm Chuẩn 2026)
+            </h2>
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
+              {SCORE_TIERS.map((tier) => {
+                const isActiveHsa = tier.id === matchedHsaTier.id;
+                const isActiveTsa = tier.id === matchedTsaTier.id;
+                return (
+                  <div
+                    key={tier.id}
+                    className={`bento-card p-5 space-y-3 border ${
+                      isActiveHsa || isActiveTsa ? tier.borderClass : 'border-transparent'
+                    }`}
+                  >
+                    <div className="flex flex-wrap items-center justify-between gap-2">
+                      <span className={`px-3 py-1 rounded-full text-xs font-extrabold ${tier.colorClass}`}>
+                        {tier.label}
+                      </span>
+                      <div className="flex items-center gap-1.5 font-mono text-[11px] font-bold">
+                        {isActiveHsa && (
+                          <span className="px-2 py-0.5 rounded-full bg-cyan-500/15 text-cyan-700 dark:text-cyan-300 border border-cyan-500/30">
+                            HSA của bạn
+                          </span>
+                        )}
+                        {isActiveTsa && (
+                          <span className="px-2 py-0.5 rounded-full bg-rose-500/15 text-rose-700 dark:text-rose-300 border border-rose-500/30">
+                            TSA của bạn
+                          </span>
+                        )}
+                      </div>
+                    </div>
+
+                    <div className="flex flex-wrap gap-2 font-mono text-xs font-bold text-slate-800 dark:text-slate-100">
+                      <span className="px-2.5 py-1 rounded-lg bg-cyan-500/10 text-cyan-700 dark:text-cyan-300">
+                        {tier.hsaText}
+                      </span>
+                      <span className="px-2.5 py-1 rounded-lg bg-rose-500/10 text-rose-700 dark:text-rose-300">
+                        {tier.tsaText}
+                      </span>
+                    </div>
+
+                    <p className="text-[11px] font-mono text-slate-500 dark:text-slate-400">{tier.convertedRef}</p>
+
+                    <ul className="space-y-1.5 text-xs text-slate-700 dark:text-slate-300">
+                      {tier.targets.map((t, idx) => (
+                        <li key={idx} className="flex items-start gap-2">
+                          <CheckCircle2 className="w-3.5 h-3.5 text-emerald-500 shrink-0 mt-0.5" />
+                          <span>{t}</span>
+                        </li>
+                      ))}
+                    </ul>
+
+                    <div className="p-3 rounded-xl bg-slate-100/90 dark:bg-white/5 text-xs text-slate-700 dark:text-slate-300">
+                      <span className="font-bold text-slate-900 dark:text-white">Chiến lược NV: </span>
+                      {tier.nvStrategy}
+                    </div>
+                  </div>
+                );
+              })}
+            </div>
+          </section>
+        </div>
+      )}
+
+      {/* TAB 3: QUY CHẾ 2026 & MẠNG LƯỚI TRƯỜNG */}
+      {activeSubTab === 'rules' && (
+        <div className="space-y-6">
+          {/* Warning: 3 Top Schools NOT using HSA/TSA */}
+          <section className="bento-card p-5 sm:p-6 border border-rose-500/35 bg-rose-500/5 space-y-3">
+            <div className="flex items-center gap-2 text-rose-700 dark:text-rose-300 font-extrabold text-sm sm:text-base">
+              <Ban className="w-5 h-5 shrink-0" />
+              Cảnh báo: 3 Trường Tốp Đầu KHÔNG Xét HSA / TSA Năm 2026
+            </div>
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-3">
+              {NO_HSA_TSA_WARNINGS.map((w) => (
+                <div
+                  key={w.code}
+                  className="p-3.5 rounded-xl bg-white/80 dark:bg-slate-950/70 border border-rose-500/25 space-y-1"
+                >
+                  <div className="flex items-center justify-between">
+                    <span className="font-extrabold text-xs sm:text-sm text-slate-900 dark:text-white">{w.name}</span>
+                    <span className="font-mono text-[11px] font-bold px-2 py-0.5 rounded bg-rose-500/15 text-rose-700 dark:text-rose-300">
+                      {w.code}
+                    </span>
+                  </div>
+                  <p className="text-xs font-semibold text-rose-700 dark:text-rose-300">{w.methods2026}</p>
+                  <p className="text-[11px] text-slate-600 dark:text-slate-400">{w.note}</p>
+                </div>
+              ))}
+            </div>
+          </section>
+
+          {/* 2027 Exam Timeline & 2026 Stats */}
+          <section className="grid grid-cols-1 md:grid-cols-2 gap-5">
+            {[EXAM_TIMELINE_2027.tsa, EXAM_TIMELINE_2027.hsa].map((exam) => (
+              <div key={exam.name} className="bento-card p-5 space-y-3">
+                <div className="flex items-center justify-between gap-2">
+                  <div className="flex items-center gap-2">
+                    <CalendarClock className="w-4 h-4 text-violet-500" />
+                    <h3 className="text-sm sm:text-base font-extrabold text-slate-900 dark:text-white">{exam.name}</h3>
+                  </div>
+                  <span className="font-mono text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-slate-100 dark:bg-white/10 text-slate-700 dark:text-slate-200">
+                    {exam.fee}
+                  </span>
+                </div>
+                <p className="text-xs font-semibold text-violet-700 dark:text-violet-300">
+                  {exam.scale} • Giá trị: {exam.validity}
+                </p>
+                <p className="text-xs text-slate-600 dark:text-slate-300 leading-relaxed">{exam.stats2026}</p>
+                <div className="space-y-1.5 pt-1">
+                  {exam.sessions.map((s) => (
+                    <div
+                      key={s.label}
+                      className="flex flex-wrap items-center justify-between gap-2 px-3 py-2 rounded-xl bg-slate-50 dark:bg-slate-950/60 border border-slate-200/80 dark:border-white/10 text-xs"
+                    >
+                      <span className="font-bold text-slate-900 dark:text-white">
+                        {s.label}: <span className="font-mono text-cyan-700 dark:text-cyan-300">{s.date}</span>
+                      </span>
+                      <span className="text-[11px] text-slate-500 dark:text-slate-400">{s.note}</span>
+                    </div>
+                  ))}
+                </div>
+              </div>
+            ))}
+          </section>
+
+          {/* 5 Circular 06 Rules */}
+          <section className="space-y-3">
+            <h2 className="text-base sm:text-lg font-extrabold text-slate-900 dark:text-white">
+              5 Quy Tắc Cốt Lõi Theo Thông Tư 06/2026/TT-BGDĐT
+            </h2>
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+              {CIRCULAR_06_RULES.map((rule) => (
+                <div key={rule.id} className="bento-card p-4 sm:p-5 space-y-2 flex flex-col justify-between">
+                  <div className="space-y-2">
+                    <span className="inline-block font-mono text-[10px] font-bold px-2.5 py-0.5 rounded-full bg-violet-500/15 text-violet-700 dark:text-violet-300">
+                      {rule.badge}
+                    </span>
+                    <h3 className="text-sm font-extrabold text-slate-900 dark:text-white">{rule.title}</h3>
+                    <p className="text-xs text-slate-600 dark:text-slate-300 leading-relaxed">{rule.summary}</p>
+                  </div>
+                  <div className="p-2.5 rounded-xl bg-amber-500/10 border border-amber-500/20 text-[11px] text-amber-800 dark:text-amber-200">
+                    {rule.warning}
+                  </div>
+                </div>
+              ))}
+            </div>
+          </section>
+
+          {/* Key School Thresholds Table */}
+          <section className="bento-card p-5 sm:p-6 space-y-4">
+            <h2 className="text-base sm:text-lg font-extrabold text-slate-900 dark:text-white">
+              Ngưỡng Sàn, Quy Đổi &amp; Điều Kiện Phụ 9 Trường Tiêu Biểu (2026)
+            </h2>
+            <div className="overflow-x-auto">
+              <table className="w-full text-left border-collapse text-xs">
+                <thead>
+                  <tr className="border-b border-slate-200 dark:border-white/10 text-slate-500 dark:text-slate-400 font-mono">
+                    <th className="py-2.5 pr-4">Trường Đại học</th>
+                    <th className="py-2.5 pr-4">Ngưỡng sàn HSA / TSA</th>
+                    <th className="py-2.5 pr-4">Quy tắc quy đổi</th>
+                    <th className="py-2.5">Ràng buộc Phần 3 &amp; Điều kiện phụ</th>
+                  </tr>
+                </thead>
+                <tbody className="divide-y divide-slate-200/70 dark:divide-white/5">
+                  {KEY_SCHOOL_THRESHOLDS.map((row) => (
+                    <tr key={row.school} className="align-top">
+                      <td className="py-3 pr-4 font-extrabold text-slate-900 dark:text-white whitespace-nowrap">
+                        {row.school}
+                      </td>
+                      <td className="py-3 pr-4 font-mono font-semibold text-cyan-700 dark:text-cyan-300">
+                        {row.floor}
+                      </td>
+                      <td className="py-3 pr-4 text-slate-600 dark:text-slate-300">{row.conversion}</td>
+                      <td className="py-3 text-slate-600 dark:text-slate-300">{row.constraints}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          </section>
+
+          {/* 6 School System Groups */}
+          <section className="bento-card p-5 sm:p-6 space-y-4">
+            <h2 className="text-base sm:text-lg font-extrabold text-slate-900 dark:text-white">
+              Mạng Lưới Trường Chấp Nhận HSA (&gt;100) &amp; TSA (&gt;50)
+            </h2>
+            <div className="space-y-3">
+              {SCHOOL_SYSTEM_GROUPS.map((g) => (
+                <div
+                  key={g.group}
+                  className="p-4 rounded-2xl bg-slate-50/90 dark:bg-slate-950/60 border border-slate-200/80 dark:border-white/10 space-y-2"
+                >
+                  <div className="text-sm font-extrabold text-slate-900 dark:text-white">{g.group}</div>
+                  <div className="grid grid-cols-1 md:grid-cols-2 gap-3 text-xs">
+                    <div>
+                      <span className="font-mono font-bold text-cyan-700 dark:text-cyan-300">HSA: </span>
+                      <span className="text-slate-600 dark:text-slate-300">{g.hsaSchools}</span>
+                    </div>
+                    <div>
+                      <span className="font-mono font-bold text-rose-700 dark:text-rose-300">TSA: </span>
+                      <span className="text-slate-600 dark:text-slate-300">{g.tsaSchools}</span>
+                    </div>
+                  </div>
+                  <p className="text-[11px] text-amber-700 dark:text-amber-300 font-medium">Lưu ý: {g.note}</p>
+                </div>
+              ))}
+            </div>
+          </section>
+        </div>
+      )}
+
+      {/* TAB 4: 5 BẪY CẦN TRÁNH & CHIẾN THUẬT 15 NGUYỆN VỌNG */}
+      {activeSubTab === 'traps' && (
+        <div className="space-y-6">
+          {/* 15 NV Allocation Blueprint */}
+          <section className="bento-card p-5 sm:p-6 space-y-4">
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <h2 className="text-base sm:text-lg font-extrabold text-slate-900 dark:text-white">
+                Mô Hình Phân Bổ Tối Ưu 15 Nguyện Vọng (2k9–2k10)
+              </h2>
+              <span className="font-mono text-xs font-bold px-3 py-1 rounded-full bg-rose-500/15 text-rose-700 dark:text-rose-300 border border-rose-500/30">
+                Sư phạm: Chỉ xét NV1 – NV5
+              </span>
+            </div>
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+              <div className="p-4 rounded-2xl bg-violet-500/10 border border-violet-500/25 space-y-1">
+                <div className="font-mono text-xs font-extrabold text-violet-700 dark:text-violet-300">
+                  NV 1 – 4 • MƠ ƯỚC (3–4 NV)
+                </div>
+                <p className="text-xs text-slate-700 dark:text-slate-300 leading-relaxed">
+                  Các ngành cao hơn điểm quy đổi của bạn khoảng 0,5–1,5 điểm. Đặt đúng thứ tự ưu tiên cao nhất để đáp ứng tiêu chí phụ TTNV ≤ 1–2.
+                </p>
+              </div>
+              <div className="p-4 rounded-2xl bg-cyan-500/10 border border-cyan-500/25 space-y-1">
+                <div className="font-mono text-xs font-extrabold text-cyan-700 dark:text-cyan-300">
+                  NV 5 – 10 • VỪA SỨC (6–7 NV)
+                </div>
+                <p className="text-xs text-slate-700 dark:text-slate-300 leading-relaxed">
+                  Các ngành có điểm chuẩn 2026 sát mức điểm quy đổi hiện tại. Nếu có ngành Sư phạm, bắt buộc đặt từ NV1 đến NV5.
+                </p>
+              </div>
+              <div className="p-4 rounded-2xl bg-emerald-500/10 border border-emerald-500/25 space-y-1">
+                <div className="font-mono text-xs font-extrabold text-emerald-700 dark:text-emerald-300">
+                  NV 11 – 15 • CHỐT ĐÁY AN TOÀN (4–5 NV)
+                </div>
+                <p className="text-xs text-slate-700 dark:text-slate-300 leading-relaxed">
+                  Các ngành thấp hơn năng lực 1,5–3,0 điểm (nhưng phải vượt ngưỡng sàn nhận hồ sơ 50 TSA / 75 HSA và ≥15/30 TN THPT).
+                </p>
+              </div>
+            </div>
+          </section>
+
+          {/* 5 Traps Interactive Checklist */}
+          <section className="space-y-3">
+            <div className="flex items-center justify-between gap-2">
+              <h2 className="text-base sm:text-lg font-extrabold text-slate-900 dark:text-white">
+                Checklist 5 Bẫy Chọn Ngành &amp; Đăng Ký Xét Tuyển Cần Tránh
+              </h2>
+              <span className="font-mono text-xs font-bold text-violet-600 dark:text-violet-300">
+                Đã rà soát: {checkedTrapsCount}/5
+              </span>
+            </div>
+
+            <div className="space-y-3">
+              {FIVE_TRAPS.map((trap) => {
+                const checked = !!checkedTraps[trap.id];
+                return (
+                  <div
+                    key={trap.id}
+                    onClick={() => toggleTrap(trap.id)}
+                    role="button"
+                    tabIndex={0}
+                    onKeyDown={(e) => {
+                      if (e.key === 'Enter' || e.key === ' ') {
+                        e.preventDefault();
+                        toggleTrap(trap.id);
+                      }
+                    }}
+                    className={`bento-card p-5 space-y-2 cursor-pointer transition ${
+                      checked ? 'border-emerald-500/40 bg-emerald-500/5' : ''
+                    }`}
+                  >
+                    <div className="flex items-start gap-3">
+                      {checked ? (
+                        <CheckSquare className="w-5 h-5 text-emerald-500 shrink-0 mt-0.5" />
+                      ) : (
+                        <Square className="w-5 h-5 text-slate-400 shrink-0 mt-0.5" />
+                      )}
+                      <div className="space-y-1.5">
+                        <h3 className="text-sm sm:text-base font-extrabold text-slate-900 dark:text-white">
+                          {trap.title}
+                        </h3>
+                        <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+                          {trap.detail}
+                        </p>
+                        <div className="text-xs font-semibold text-violet-700 dark:text-violet-300">
+                          Hành động: {trap.action}
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                );
+              })}
+            </div>
+          </section>
+        </div>
+      )}
+    </div>
+  );
+}

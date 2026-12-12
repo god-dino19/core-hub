@@ -122,5 +122,9 @@
       "correctIndex": 1,
       "explanation": "Bước 1: $n_{\\text{NaOH}} = 0,2 \\times 1,0 = 0,2\\text{ mol}$. Đặt $x = n_{\\text{HCOOH}}$ và $y = n_{\\text{CH}_3\\text{COOH}}$.\nBước 2: Giải hệ $x + y = 0,2$ và $46x + 60y = 10,6 \\Rightarrow 14y = 1,4 \\Rightarrow y = 0,1\\text{ mol}$ và $x = 0,1\\text{ mol}$.\nBước 3: Chỉ $\\text{HCOOH}$ tráng bạc theo tỉ lệ $1\\text{ HCOOH} \\rightarrow 2\\text{ Ag}$, do đó $n_{\\text{Ag}} = 2 \\times 0,1 = 0,2\\text{ mol} \\Rightarrow m_{\\text{Ag}} = 0,2 \\times 108 = 21,6\\text{ g}$. Chọn B."
     }
+  ],
+  "visualModelIds": [
+    "chem-molecule-3d",
+    "chem-lab-simulator"
   ]
 }

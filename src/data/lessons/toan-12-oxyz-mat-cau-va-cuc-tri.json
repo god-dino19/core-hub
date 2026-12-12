@@ -191,5 +191,8 @@
       "correctIndex": 0,
       "explanation": "Khoảng cách từ tâm phát sóng $I(0; 0; 3)$ đến mặt sàn $(Oxy): z = 0$ là $h = 3\\text{ m}$. Giao của khối cầu phủ sóng với mặt sàn là hình tròn có bán kính $r = \\sqrt{R^2 - h^2} = \\sqrt{5^2 - 3^2} = 4\\text{ m}$. Diện tích vùng phủ sóng trên mặt sàn là $S = \\pi r^2 = 16\\pi\\;(\\text{m}^2)$, suy ra $k = 16$. Phương án $25$ lấy nhầm $R^2$; $4$ là bán kính $r$."
     }
+  ],
+  "visualModelIds": [
+    "math-3d-geometry"
   ]
 }

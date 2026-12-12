@@ -116,5 +116,9 @@
       "correctIndex": 0,
       "explanation": "Bước 1: $n_{\\text{H}_2} = \\frac{2,479}{24,79} = 0,1\\text{ mol}$. Cả ethanol và phenol đều có 1 nhóm $-\\text{OH}$ nên $n_{\\text{C}_2\\text{H}_5\\text{OH}} + n_{\\text{C}_6\\text{H}_5\\text{OH}} = 2n_{\\text{H}_2} = 0,2\\text{ mol}$.\nBước 2: Giải hệ $x + y = 0,2$ và $46x + 94y = 14,0 \\Rightarrow x = 0,1\\text{ mol}$ và $y = 0,1\\text{ mol}$.\nBước 3: Chỉ phenol phản ứng với nước $\\text{Br}_2$ tạo kết tủa trắng $\\text{C}_6\\text{H}_2\\text{Br}_3\\text{OH}$ ($M = 331$): $m_{\\text{kết tủa}} = 0,1 \\times 331 = 33,1\\text{ g}$. Chọn A."
     }
+  ],
+  "visualModelIds": [
+    "chem-molecule-3d",
+    "chem-lab-simulator"
   ]
 }

@@ -122,5 +122,8 @@
       "correctIndex": 1,
       "explanation": "Đặt $k = \\frac{AM}{AC}$ ($0 < k < 1$), suy ra $\\frac{MC}{AC} = 1 - k$. Hai cạnh hình chữ nhật thiết diện là $MN = 6(1-k)$ và $MQ = 8k$, cho diện tích $S(k) = 48k(1 - k)$. Theo bất đẳng thức Cauchy, $k(1-k) \\le \\left(\\frac{k + 1 - k}{2}\\right)^2 = \\frac{1}{4}$, đạt dấu bằng khi $k = \\frac{1}{2}$ ($M$ là trung điểm $AC$). Do đó $S_{\\max} = 48 \\cdot \\frac{1}{4} = 12$."
     }
+  ],
+  "visualModelIds": [
+    "math-3d-geometry"
   ]
 }

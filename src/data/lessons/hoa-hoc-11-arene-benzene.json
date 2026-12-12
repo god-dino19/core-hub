@@ -105,5 +105,9 @@
       "correctIndex": 1,
       "explanation": "$n_{\\text{toluene}} = \\frac{9{,}2}{92} = 0{,}1\\text{ mol}$. Bảo toàn gốc $\\text{C}_6\\text{H}_5\\text{C}-$ thu được $0{,}1\\text{ mol}$ $\\text{C}_6\\text{H}_5\\text{COOK}$ ($M = 160$). Vậy $m = 0{,}1 \\times 160 = 16{,}0\\text{ g}$. Phương án A tính nhầm ra benzoic acid ($M=122$)."
     }
+  ],
+  "visualModelIds": [
+    "chem-molecule-3d",
+    "chem-lab-simulator"
   ]
 }

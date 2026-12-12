@@ -163,5 +163,9 @@
       "correctIndex": 1,
       "explanation": "Đáp án B: Văn bản thông tin tổng hợp thường kết hợp nghị luận ở phần kết để nâng tầm ý nghĩa xã hội của thông tin đã cung cấp, khơi gợi nhận thức và trách nhiệm nơi người đọc."
     }
+  ],
+  "visualModelId": "literature-outline-lab",
+  "visualModelIds": [
+    "literature-outline-lab"
   ]
 }

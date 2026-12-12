@@ -189,5 +189,9 @@
       "correctIndex": 1,
       "explanation": "Bước 1: $n_{\\text{diamine}} = \\frac{11,6}{116} = 0,10\\text{ mol}$. Vì diamine có 2 nhóm $-\\text{NH}_2$ nên phản ứng vừa đủ với $0,10\\text{ mol H}_2\\text{SO}_4$ theo tỉ lệ $1 : 1$.\nBước 2: Bảo toàn khối lượng: $m_{\\text{muối}} = m_{\\text{amine}} + m_{\\text{H}_2\\text{SO}_4} = 11,6 + 0,10 \\times 98 = 21,4\\text{ g}$.\nĐáp án 16,5 g sai vì chỉ cộng $0,05\\text{ mol H}_2\\text{SO}_4$; 26,3 g và 19,6 g sai do nhầm tỉ lệ $1 : 2$ hoặc nhầm $M_{\\text{H}_2\\text{SO}_4}$."
     }
+  ],
+  "visualModelId": "chem-lab-simulator",
+  "visualModelIds": [
+    "chem-lab-simulator"
   ]
 }

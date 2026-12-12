@@ -115,5 +115,9 @@
       "correctIndex": 0,
       "explanation": "Đáp án đúng là $\\frac{44}{3}$. Vì $M$ nằm trên đoạn $BC$ và $BM = 2MC$ nên theo quy tắc nhân chéo tỉ lệ ta có $\\overrightarrow{AM} = \\frac{1}{3}\\overrightarrow{AB} + \\frac{2}{3}\\overrightarrow{AC}$, còn $\\overrightarrow{BC} = \\overrightarrow{AC} - \\overrightarrow{AB}$. Lại có $\\overrightarrow{AB}\\cdot\\overrightarrow{AC} = 4\\cdot 6\\cdot \\cos 60^\\circ = 12$. Nhân phân phối: $\\overrightarrow{AM}\\cdot\\overrightarrow{BC} = \\left(\\frac{1}{3}\\overrightarrow{AB} + \\frac{2}{3}\\overrightarrow{AC}\\right)\\left(\\overrightarrow{AC} - \\overrightarrow{AB}\\right) = -\\frac{1}{3}AB^2 + \\frac{2}{3}AC^2 - \\frac{1}{3}\\overrightarrow{AB}\\cdot\\overrightarrow{AC} = -\\frac{16}{3} + \\frac{72}{3} - \\frac{12}{3} = \\frac{44}{3}$. Bẫy hay gặp là đảo nhầm tỉ lệ thành $\\overrightarrow{AM} = \\frac{2}{3}\\overrightarrow{AB} + \\frac{1}{3}\\overrightarrow{AC}$ hoặc sai dấu khi gộp $\\frac{1}{3}\\overrightarrow{AB}\\cdot\\overrightarrow{AC} - \\frac{2}{3}\\overrightarrow{AB}\\cdot\\overrightarrow{AC}$."
     }
+  ],
+  "visualModelId": "math-3d-geometry",
+  "visualModelIds": [
+    "math-3d-geometry"
   ]
 }

@@ -192,5 +192,8 @@
       "correctIndex": 0,
       "explanation": "Ô tô dừng hẳn khi $v(t) = 0 \\Leftrightarrow 20 - 4t = 0 \\Leftrightarrow t = 5$ (giây). Quãng đường đi được là $S = \\int_0^5 (20 - 4t)\\,dt = \\left.(20t - 2t^2)\\right|_0^5 = 100 - 50 = 50\\text{ m}$. Phương án $100$ quên trừ $2t^2$; $25$ nhầm quãng đường bằng $\\frac{1}{2}v(0)t$ sai hệ số."
     }
+  ],
+  "visualModelIds": [
+    "math-graph-explorer"
   ]
 }

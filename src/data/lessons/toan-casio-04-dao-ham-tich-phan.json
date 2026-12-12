@@ -179,5 +179,9 @@
       "correctIndex": 0,
       "explanation": "(a) Đúng: bấm $\\int_0^4 (3X^2 - 6X)\\,dx = [t^3 - 3t^2]_0^4 = 64 - 48 = 16\\text{ m}$. (b) Đúng: bấm $\\int_0^4 |3X^2 - 6X|\\,dx$: trên $[0;2]$ vật đi lùi $4\\text{ m}$, trên $[2;4]$ đi tiến $20\\text{ m}$, tổng quãng đường $4 + 20 = 24\\text{ m}$. (c) Đúng: $|\\int v\\,dt| \\le \\int |v|\\,dt$. (d) Đúng: bấm `d/dx(3X^2 - 6X)|_{x=3} = 12`."
     }
+  ],
+  "visualModelIds": [
+    "casio-master-academy",
+    "math-graph-explorer"
   ]
 }

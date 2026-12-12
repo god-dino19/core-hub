@@ -139,5 +139,9 @@
       "correctIndex": 1,
       "explanation": "Hai hộp khác nhau đồng thời ở màu ánh sáng, nhiệt độ ($28\\ ^\\circ\\text{C}$ vs. $20\\ ^\\circ\\text{C}$) và lượng nước ($20\\text{ mL}$ vs. $10\\text{ mL}$), vi phạm nguyên tắc chỉ thay đổi 1 biến độc lập."
     }
+  ],
+  "visualModelIds": [
+    "phys-circuit-lever-lab",
+    "tsa-bio-experiment-lab"
   ]
 }

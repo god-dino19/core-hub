@@ -92,5 +92,9 @@
       "correctIndex": 0,
       "explanation": "Bước 1: Lấy thể tích trung bình của 3 lần đo: $V_{tb}(\\text{NaOH}) = \\frac{12,45 + 12,50 + 12,55}{3} = 12,50\\text{ mL}$.\nBước 2: Áp dụng bảo toàn mol tại điểm tương đương: $C_{\\text{NaOH}} \\cdot V_{\\text{NaOH}} = C_{\\text{HCl}} \\cdot V_{\\text{HCl}} \\Rightarrow C_{\\text{NaOH}} = \\frac{0,10 \\times 10,00}{12,50} = 0,08\\text{ M}$. Chọn A."
     }
+  ],
+  "visualModelIds": [
+    "chem-titration-lab",
+    "chem-lab-simulator"
   ]
 }
