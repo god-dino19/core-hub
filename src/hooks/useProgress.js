@@ -44,6 +44,7 @@ const DEFAULT_STATE = {
   targets: {
     hsaScore: 115,
     tsaScore: 76,
+    targetSchoolGroup: 'DUAL',
   },
   roadmapStages: DEFAULT_ROADMAP_STAGES,
 };
@@ -202,6 +203,7 @@ function sanitizeState(raw) {
     hsaDate: rawHsa === '2028-03-18' ? DEFAULT_STATE.examDates.hsaDate : rawHsa,
   };
 
+  const VALID_TRACKS = new Set(['DUAL', 'TSA_HUST', 'HSA_NEU_UET', 'BOTH_FTU_PTIT']);
   const targets = {
     hsaScore:
       isPlainObject(raw.targets) && Number.isFinite(Number(raw.targets.hsaScore))
@@ -211,6 +213,10 @@ function sanitizeState(raw) {
       isPlainObject(raw.targets) && Number.isFinite(Number(raw.targets.tsaScore))
         ? Math.min(100, Math.max(0, Number(raw.targets.tsaScore)))
         : DEFAULT_STATE.targets.tsaScore,
+    targetSchoolGroup:
+      isPlainObject(raw.targets) && VALID_TRACKS.has(raw.targets.targetSchoolGroup)
+        ? raw.targets.targetSchoolGroup
+        : DEFAULT_STATE.targets.targetSchoolGroup,
   };
 
   const roadmapStages =

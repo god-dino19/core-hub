@@ -209,6 +209,7 @@
   "visualModelId": "chem-lab-simulator",
   "visualModelIds": [
     "chem-lab-simulator",
-    "chem-isomer-iupac-lab"
+    "chem-isomer-iupac-lab",
+    "chem-electrophoresis-ir-lab"
   ]
 }

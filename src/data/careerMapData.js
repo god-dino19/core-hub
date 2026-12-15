@@ -1,6 +1,33 @@
 // Bản đồ Toàn diện Ngành nghề Đại học & Chiến lược Xét tuyển HSA – TSA (2026–2028)
 // Cập nhật theo Thông tư 95/2026/TT-BGDĐT (sửa đổi TT 06/2026/TT-BGDĐT) cho thế hệ 2k9–2k10 (tính đến 15/12/2026)
 
+export const TARGET_SCHOOL_GROUPS = [
+  {
+    id: 'DUAL',
+    label: 'Song song HSA + TSA (Độ phủ tối đa)',
+    flowMode: 'BOTH',
+    note: 'Phù hợp mục tiêu cả Kỹ thuật (HUST, HaUI) lẫn Kinh tế/ĐHQGHN (NEU, UET, FTU).',
+  },
+  {
+    id: 'TSA_HUST',
+    label: 'Trọng tâm HUST / HUCE (Chỉ TSA)',
+    flowMode: 'TSA_ONLY',
+    note: 'HUST bỏ HSA & diện 1.3 từ 2027 — tập trung 100% Toán, Đọc hiểu, Khoa học TSA.',
+  },
+  {
+    id: 'HSA_NEU_UET',
+    label: 'Trọng tâm NEU / UET / ĐHQGHN (Chỉ HSA)',
+    flowMode: 'HSA_ONLY',
+    note: 'NEU dự kiến bỏ TSA từ 2027 để giữ duy nhất HSA (sàn ≥85); UET nòng cốt HSA.',
+  },
+  {
+    id: 'BOTH_FTU_PTIT',
+    label: 'HaUI / FTU / PTIT / KMA (Q02 + TSA)',
+    flowMode: 'BOTH',
+    note: 'Tập trung Lý–Hóa–Sử (Q02) kết hợp tư duy thực nghiệm TSA.',
+  },
+];
+
 export const EXAM_TIMELINE_2027 = {
   tsa: {
     name: 'TSA 2027 (ĐHBK Hà Nội — Đã công bố chính thức)',

@@ -12,7 +12,9 @@ import PhysicsCircuitLeverLab from './PhysicsCircuitLeverLab';
 import PhysicsEmNuclearLab from './PhysicsEmNuclearLab';
 import PhysicsInstrumentReader from './PhysicsInstrumentReader';
 import PhysicsSpectrumMapper from './PhysicsSpectrumMapper';
+import PhysicsPvCycleLab from './PhysicsPvCycleLab';
 import ChemElectroIrTool from './ChemElectroIrTool';
+import ChemElectrophoresisIrLab from './ChemElectrophoresisIrLab';
 import ChemTitrationLab from './ChemTitrationLab';
 import ChemElectrochemLab from './ChemElectrochemLab';
 import ChemGlasswareLab from './ChemGlasswareLab';
@@ -207,6 +209,17 @@ export const WORKSHOP_PLUGINS = [
     component: PhysicsSpectrumMapper,
   },
   {
+    id: 'phys-pv-cycle-lab',
+    subjectId: 'vat_li',
+    subjectLabel: 'Vật lí',
+    category: 'lab',
+    badge: 'Lab 2D • Chu trình p–V',
+    title: 'Phòng Lab Chu Trình p–V & Điểm Đổi Chiều Thu/Tỏa Nhiệt',
+    description:
+      'Điều chỉnh V₁, V₃, p₁, p₂ để tính trực tiếp công A′, hiệu suất chu trình khí đơn nguyên tử và quan sát điểm đổi chiều V₀ (δQ = 0).',
+    component: PhysicsPvCycleLab,
+  },
+  {
     id: 'physics-unit-graph',
     subjectId: 'vat_li',
     subjectLabel: 'Vật lí',
@@ -262,6 +275,17 @@ export const WORKSHOP_PLUGINS = [
     description:
       'Xoay 360° quan sát hình học H₂O, NH₃, CH₄, Benzene, Ethanol và hiểu bản chất liên kết hydrogen.',
     component: ChemMolecule3d,
+  },
+  {
+    id: 'chem-electrophoresis-ir-lab',
+    subjectId: 'hoa_hoc',
+    subjectLabel: 'Hóa học',
+    category: 'lab',
+    badge: 'Lab 2D • Điện di & IR/MS',
+    title: 'Phòng Lab Điện Di Amino Acid & Giải Mã Phổ IR + MS',
+    description:
+      'Kéo thanh pH từ 1–12 quan sát Gly, Glu, Lys dịch chuyển về cực âm/dương và giải mã 3 bước phổ hồng ngoại IR + phổ khối MS.',
+    component: ChemElectrophoresisIrLab,
   },
   {
     id: 'chem-periodic-trends',

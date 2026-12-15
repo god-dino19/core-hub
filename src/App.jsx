@@ -1,4 +1,4 @@
-import { useState, useCallback } from 'react';
+import { useState, useCallback, lazy, Suspense } from 'react';
 import {
   LayoutDashboard,
   Map,
@@ -17,15 +17,25 @@ import {
 import { useProgress } from './hooks/useProgress';
 import { STUDY_FLOW_MODES } from './data/subjects';
 import Dashboard from './pages/Dashboard';
-import Roadmap from './pages/Roadmap';
-import LessonView from './pages/LessonView';
-import SubjectWorkshop from './pages/SubjectWorkshop';
-import MockExamRoom from './pages/MockExamRoom';
-import MistakeLog from './pages/MistakeLog';
-import ExamPlaybook from './pages/ExamPlaybook';
-import CareerMap from './pages/CareerMap';
-import Settings from './pages/Settings';
-import AllLabsHub from './components/visuals/AllLabsHub';
+
+const Roadmap = lazy(() => import('./pages/Roadmap'));
+const LessonView = lazy(() => import('./pages/LessonView'));
+const SubjectWorkshop = lazy(() => import('./pages/SubjectWorkshop'));
+const MockExamRoom = lazy(() => import('./pages/MockExamRoom'));
+const MistakeLog = lazy(() => import('./pages/MistakeLog'));
+const ExamPlaybook = lazy(() => import('./pages/ExamPlaybook'));
+const CareerMap = lazy(() => import('./pages/CareerMap'));
+const Settings = lazy(() => import('./pages/Settings'));
+const AllLabsHub = lazy(() => import('./components/visuals/AllLabsHub'));
+
+function PageLoader() {
+  return (
+    <div className="bento-card p-10 flex flex-col items-center justify-center gap-3 text-slate-500 dark:text-slate-400">
+      <div className="w-7 h-7 rounded-full border-2 border-violet-500 border-t-transparent animate-spin" />
+      <span className="text-xs font-mono font-semibold">Đang tải phân hệ...</span>
+    </div>
+  );
+}
 
 const NAV_TABS = [
   { id: 'dashboard', label: 'Tổng quan', Icon: LayoutDashboard },
@@ -236,6 +246,7 @@ export default function App() {
 
       {/* Main Content */}
       <main className="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 py-6 sm:py-8">
+        <Suspense fallback={<PageLoader />}>
         {activeTab === 'dashboard' && (
           <Dashboard
             progressMap={progressMap}
@@ -290,7 +301,13 @@ export default function App() {
 
         {activeTab === 'playbook' && <ExamPlaybook />}
 
-        {activeTab === 'careers' && <CareerMap targets={targets} onSetTargets={setTargets} />}
+        {activeTab === 'careers' && (
+          <CareerMap
+            targets={targets}
+            onSetTargets={setTargets}
+            onSetStudyFlowMode={setStudyFlowMode}
+          />
+        )}
 
         {activeTab === 'exam' && (
           <MockExamRoom
@@ -323,6 +340,7 @@ export default function App() {
             onResetData={resetData}
           />
         )}
+        </Suspense>
       </main>
     </div>
   );

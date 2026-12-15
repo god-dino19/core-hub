@@ -26,6 +26,17 @@ function formatClock(sec) {
   return `${String(h).padStart(2, '0')}:${String(m).padStart(2, '0')}:${String(s).padStart(2, '0')}`;
 }
 
+function classifyM3Trap(q) {
+  if (!q) return 'Hổng gốc';
+  if (q.subject === 'vat_li') return 'Đổi đơn vị SI / Kelvin & Đồ thị';
+  if (q.subject === 'hoa_hoc') return 'Phản ứng phụ / Màng ngăn / Phức chất';
+  if (q.subject === 'lich_su' || q.subject === 'ngu_van') return 'Từ khóa tuyệt đối hóa & Ngữ liệu';
+  if (q.subject === 'khtn_tsa') return 'Nhiễu biến Ceteris paribus (TSA)';
+  if (q.type === 'true_false_matrix') return 'Sập bẫy All-or-Nothing (Đúng/Sai)';
+  if (q.type === 'fill_in') return 'Sai số / Cú pháp điền số M3';
+  return 'Tư duy phân hóa M3';
+}
+
 export default function MockExamRoom({
   mockHistory = [],
   onSaveMockResult,
@@ -42,6 +53,7 @@ export default function MockExamRoom({
   const [submitted, setSubmitted] = useState(false);
   const [pushedMistakes, setPushedMistakes] = useState({});
   const [lockNotice, setLockNotice] = useState('');
+  const [reviewFilter, setReviewFilter] = useState('all'); // 'all' | 'wrong'
 
   const finishExam = useCallback(
     (presetObj, currentAnswers) => {
@@ -117,6 +129,7 @@ export default function MockExamRoom({
     setSubmitted(false);
     setPushedMistakes({});
     setLockNotice('');
+    setReviewFilter('all');
     setSecondsLeft((firstDuration || resolvedPreset.totalMinutes) * 60);
   };
 
@@ -227,6 +240,24 @@ export default function MockExamRoom({
     const correctCount = allQuestionIds.filter((qId) =>
       isQuestionCorrect(DEMO_QUESTIONS[qId], answers[qId])
     ).length;
+    const wrongIds = allQuestionIds.filter(
+      (qId) => !isQuestionCorrect(DEMO_QUESTIONS[qId], answers[qId])
+    );
+    const trapSummary = wrongIds.reduce((acc, qId) => {
+      const label = classifyM3Trap(DEMO_QUESTIONS[qId]);
+      acc[label] = (acc[label] || 0) + 1;
+      return acc;
+    }, {});
+    const isArena = selectedPreset.id === 'M3_ARENA_2027';
+    const hsaSec = isArena ? selectedPreset.sections[0] : null;
+    const tsaSec = isArena ? selectedPreset.sections[1] : null;
+    const hsaCorrect = hsaSec
+      ? hsaSec.questionIds.filter((qId) => isQuestionCorrect(DEMO_QUESTIONS[qId], answers[qId])).length
+      : 0;
+    const tsaCorrect = tsaSec
+      ? tsaSec.questionIds.filter((qId) => isQuestionCorrect(DEMO_QUESTIONS[qId], answers[qId])).length
+      : 0;
+    const displayedIds = reviewFilter === 'wrong' ? wrongIds : allQuestionIds;
 
     return (
       <div className="space-y-6">
@@ -252,6 +283,37 @@ export default function MockExamRoom({
             </button>
           </div>
 
+          {isArena && (
+            <div className="grid sm:grid-cols-2 gap-3">
+              <div className="rounded-xl border border-cyan-500/30 bg-cyan-500/10 p-3.5 flex items-center justify-between">
+                <div>
+                  <div className="text-[11px] font-mono font-bold text-cyan-700 dark:text-cyan-300">
+                    ƯỚC LƯỢNG PHẦN HSA (M3)
+                  </div>
+                  <div className="text-xs text-slate-600 dark:text-slate-300">
+                    Đúng {hsaCorrect}/{hsaSec.questionIds.length} câu • Mục tiêu 2027: 115–123/150
+                  </div>
+                </div>
+                <div className="font-mono text-xl font-extrabold text-cyan-600 dark:text-cyan-300">
+                  {Math.round((hsaCorrect / hsaSec.questionIds.length) * 150)}/150
+                </div>
+              </div>
+              <div className="rounded-xl border border-rose-500/30 bg-rose-500/10 p-3.5 flex items-center justify-between">
+                <div>
+                  <div className="text-[11px] font-mono font-bold text-rose-700 dark:text-rose-300">
+                    ƯỚC LƯỢNG PHẦN TSA (IRT)
+                  </div>
+                  <div className="text-xs text-slate-600 dark:text-slate-300">
+                    Đúng {tsaCorrect}/{tsaSec.questionIds.length} câu • Mục tiêu 2027: 80–90/100
+                  </div>
+                </div>
+                <div className="font-mono text-xl font-extrabold text-rose-600 dark:text-rose-300">
+                  {Math.round((tsaCorrect / tsaSec.questionIds.length) * 100)}/100
+                </div>
+              </div>
+            </div>
+          )}
+
           <div className="grid sm:grid-cols-3 gap-3">
             {selectedPreset.sections.map((sec) => {
               const secCorrect = sec.questionIds.filter((qId) =>
@@ -272,10 +334,80 @@ export default function MockExamRoom({
               );
             })}
           </div>
+
+          {wrongIds.length > 0 && (
+            <div className="rounded-xl border border-amber-500/30 bg-amber-500/10 p-3.5 space-y-2">
+              <div className="text-xs font-mono font-bold text-amber-700 dark:text-amber-300">
+                PHÂN TÍCH BẪY M3 CẦN KHẮC PHỤC ({wrongIds.length} CÂU SAI)
+              </div>
+              <div className="flex flex-wrap gap-2">
+                {Object.entries(trapSummary).map(([label, cnt]) => (
+                  <span
+                    key={label}
+                    className="px-2.5 py-1 rounded-lg bg-white/70 dark:bg-slate-900/70 border border-amber-500/25 text-[11px] font-semibold text-slate-700 dark:text-slate-200"
+                  >
+                    {label}: <strong className="font-mono text-rose-600 dark:text-rose-300">{cnt}</strong>
+                  </span>
+                ))}
+              </div>
+            </div>
+          )}
+
+          <div className="flex flex-wrap items-center justify-between gap-2 pt-1">
+            <div className="flex items-center gap-2">
+              <button
+                type="button"
+                onClick={() => setReviewFilter('all')}
+                className={`px-3 py-1.5 rounded-xl text-xs font-bold border cursor-pointer transition ${
+                  reviewFilter === 'all'
+                    ? 'prism-gradient text-white border-transparent'
+                    : 'border-slate-200 dark:border-white/10 text-slate-600 dark:text-slate-300'
+                }`}
+              >
+                Tất cả ({allQuestionIds.length})
+              </button>
+              <button
+                type="button"
+                onClick={() => setReviewFilter('wrong')}
+                className={`px-3 py-1.5 rounded-xl text-xs font-bold border cursor-pointer transition ${
+                  reviewFilter === 'wrong'
+                    ? 'bg-rose-500 text-white border-transparent'
+                    : 'border-slate-200 dark:border-white/10 text-slate-600 dark:text-slate-300'
+                }`}
+              >
+                Chỉ câu sai ({wrongIds.length})
+              </button>
+            </div>
+            {wrongIds.length > 0 && (
+              <button
+                type="button"
+                onClick={() => {
+                  const nextPushed = { ...pushedMistakes };
+                  for (const qId of wrongIds) {
+                    if (nextPushed[qId]) continue;
+                    const q = DEMO_QUESTIONS[qId];
+                    onAddMistake?.({
+                      subject: q?.subject || 'toan',
+                      problemName: q?.prompt?.slice(0, 64) || qId,
+                      reason: classifyM3Trap(q),
+                      keyTakeaway: q?.explanation || '',
+                    });
+                    nextPushed[qId] = true;
+                  }
+                  setPushedMistakes(nextPushed);
+                }}
+                className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl border border-rose-500/40 bg-rose-500/10 text-rose-600 dark:text-rose-300 text-xs font-bold cursor-pointer"
+              >
+                <BookmarkPlus className="w-3.5 h-3.5" />
+                Lưu tất cả câu sai vào Sổ tay
+              </button>
+            )}
+          </div>
         </div>
 
         <div className="space-y-4">
-          {allQuestionIds.map((qId, idx) => {
+          {displayedIds.map((qId) => {
+            const idx = allQuestionIds.indexOf(qId);
             const q = DEMO_QUESTIONS[qId];
             const ok = isQuestionCorrect(q, answers[qId]);
             return (
@@ -292,7 +424,7 @@ export default function MockExamRoom({
                         onAddMistake?.({
                           subject: q.subject || 'toan',
                           problemName: q.prompt.slice(0, 64),
-                          reason: q.type === 'fill_in' ? 'Sai cú pháp điền số' : q.type === 'true_false_matrix' ? 'Sập bẫy Đúng/Sai' : 'Hổng gốc',
+                          reason: classifyM3Trap(q),
                           keyTakeaway: q.explanation,
                         });
                         setPushedMistakes((p) => ({ ...p, [qId]: true }));

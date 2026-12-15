@@ -210,6 +210,7 @@
   ],
   "visualModelIds": [
     "phys-gas-thermo-lab",
-    "phys12-modern-lab"
+    "phys12-modern-lab",
+    "phys-pv-cycle-lab"
   ]
 }

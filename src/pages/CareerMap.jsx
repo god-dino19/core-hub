@@ -21,6 +21,7 @@ import {
   Square,
 } from 'lucide-react';
 import {
+  TARGET_SCHOOL_GROUPS,
   EXAM_TIMELINE_2027,
   CIRCULAR_06_RULES,
   ADMISSION_SHIFTS_2027,
@@ -60,7 +61,7 @@ const Q02_BADGE_STYLE = {
   blindspot: 'bg-rose-500/15 text-rose-700 dark:text-rose-300 border-rose-500/30',
 };
 
-export default function CareerMap({ targets, onSetTargets }) {
+export default function CareerMap({ targets, onSetTargets, onSetStudyFlowMode }) {
   const [activeSubTab, setActiveSubTab] = useState('groups');
   const [searchQuery, setSearchQuery] = useState('');
   const [q02Filter, setQ02Filter] = useState('ALL'); // 'ALL' | 'full' | 'attention'
@@ -147,6 +148,32 @@ export default function CareerMap({ targets, onSetTargets }) {
               Đối chiếu 8 nhóm ngành đại học, điểm chuẩn 2026, độ vênh quy đổi bách phân vị, triển vọng nhân lực 2030–2032
               và chiến thuật 15 nguyện vọng dành cho thế hệ 2k9–2k10.
             </p>
+            <div className="pt-2 flex flex-wrap items-center gap-1.5">
+              <span className="text-[11px] font-mono font-bold text-slate-500 dark:text-slate-400 mr-1">
+                Mục tiêu trường (TT 95):
+              </span>
+              {TARGET_SCHOOL_GROUPS.map((grp) => {
+                const active = (targets?.targetSchoolGroup || 'DUAL') === grp.id;
+                return (
+                  <button
+                    key={grp.id}
+                    type="button"
+                    onClick={() => {
+                      onSetTargets?.({ targetSchoolGroup: grp.id });
+                      onSetStudyFlowMode?.(grp.flowMode);
+                    }}
+                    title={grp.note}
+                    className={`px-2.5 py-1 rounded-lg text-[11px] font-bold border transition cursor-pointer ${
+                      active
+                        ? 'hsa-gradient text-white border-transparent'
+                        : 'bg-slate-100 dark:bg-white/5 text-slate-600 dark:text-slate-300 border-slate-200 dark:border-white/10 hover:border-cyan-400/50'
+                    }`}
+                  >
+                    {grp.label}
+                  </button>
+                );
+              })}
+            </div>
           </div>
 
           {/* 4 Sub-tabs */}

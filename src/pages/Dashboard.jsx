@@ -21,6 +21,7 @@ import {
 } from 'lucide-react';
 import { LESSONS, LESSON_MAP, matchesFlowMode } from '../data/lessons';
 import { SUBJECTS, HSA_TARGETS, TSA_TARGETS } from '../data/subjects';
+import { TARGET_SCHOOL_GROUPS } from '../data/careerMapData';
 import { getLocalDateString } from '../hooks/useProgress';
 
 const ICON_MAP = {
@@ -77,6 +78,13 @@ export default function Dashboard({
   const matchedTSA = useMemo(
     () => TSA_TARGETS.find((t) => tsaScore >= t.min && tsaScore <= t.max) || TSA_TARGETS[TSA_TARGETS.length - 1],
     [tsaScore]
+  );
+
+  const activeSchoolGroup = useMemo(
+    () =>
+      TARGET_SCHOOL_GROUPS.find((g) => g.id === (targets?.targetSchoolGroup || 'DUAL')) ||
+      TARGET_SCHOOL_GROUPS[0],
+    [targets?.targetSchoolGroup]
   );
 
   const tsaDaysLeft = calcDaysLeft(examDates?.tsaDate);
@@ -152,6 +160,19 @@ export default function Dashboard({
                 </span>{' '}
                 đã hoàn thành).
               </p>
+              <div className="flex flex-wrap items-center gap-2 pt-1">
+                <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg text-[11px] font-semibold bg-cyan-500/10 text-cyan-700 dark:text-cyan-300 border border-cyan-500/25">
+                  <GraduationCap className="w-3.5 h-3.5" />
+                  Mục tiêu: {activeSchoolGroup.label}
+                </span>
+                <button
+                  type="button"
+                  onClick={() => onNavigate?.('careers')}
+                  className="text-[11px] font-mono font-bold text-violet-600 dark:text-violet-300 hover:underline cursor-pointer"
+                >
+                  Đổi nhóm trường (TT 95) →
+                </button>
+              </div>
             </div>
 
             {/* Overall Progress Bar */}
