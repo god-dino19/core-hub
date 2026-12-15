@@ -8,8 +8,10 @@ import {
 import { HSA_VIETNAMESE_QUESTIONS, HSA_VIETNAMESE_IDS } from './hsaVietnameseExam';
 import { HSA_FULL_PRESET_BASE, HSA_FULL_QUESTIONS } from './hsaFullExam';
 import { TSA_FULL_PRESET, TSA_FULL_QUESTIONS } from './tsaFullExam';
+import { M3_ARENA_PRESET, M3_ARENA_QUESTIONS } from './m3Arena2027Exam';
 
 export const EXAM_PRESETS = [
+  M3_ARENA_PRESET,
   HSA_FULL_PRESET_BASE,
   TSA_FULL_PRESET,
   {
@@ -191,4 +193,5 @@ export const DEMO_QUESTIONS = {
   ...HSA_VIETNAMESE_QUESTIONS,
   ...HSA_FULL_QUESTIONS,
   ...TSA_FULL_QUESTIONS,
+  ...M3_ARENA_QUESTIONS,
 };

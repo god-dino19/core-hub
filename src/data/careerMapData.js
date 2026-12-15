@@ -1,65 +1,74 @@
 // Bản đồ Toàn diện Ngành nghề Đại học & Chiến lược Xét tuyển HSA – TSA (2026–2028)
-// Dữ liệu tham chiếu mùa tuyển sinh 2026 theo Thông tư 06/2026/TT-BGDĐT cho thế hệ 2k9–2k10 (2027–2028)
+// Cập nhật theo Thông tư 95/2026/TT-BGDĐT (sửa đổi TT 06/2026/TT-BGDĐT) cho thế hệ 2k9–2k10 (tính đến 15/12/2026)
 
 export const EXAM_TIMELINE_2027 = {
   tsa: {
-    name: 'TSA 2027 (ĐHBK Hà Nội)',
+    name: 'TSA 2027 (ĐHBK Hà Nội — Đã công bố chính thức)',
     scope: 'TSA_ONLY',
-    fee: '500.000đ/lượt',
-    validity: '2 năm',
-    scale: 'Thang 100 • >50 trường đại học',
-    stats2026: 'Gần 60.000 lượt thi (gần 30.000 thí sinh), TB 54,96/100, thủ khoa 98,98/100; chỉ 13 TS >90, 175 TS >80, 1.577 TS >70.',
+    fee: '500.000đ/lượt (tsa.hust.edu.vn)',
+    validity: '2 năm • Mở cho cả lớp 11 • Check-in CCCD tại 11 tỉnh/thành',
+    scale: 'Thang 100 (100 câu/150p: Toán 60p – Đọc hiểu 30p – Khoa học 60p, chấm IRT)',
+    stats2026: 'Gần 60.000 lượt thi, TB 54,96/100, thủ khoa 98,98/100; chỉ 13 TS >90, 175 TS >80, 1.577 TS >70.',
     sessions: [
-      { label: 'Đợt 1', date: '16–17/01/2027', note: 'Đăng ký 05–15/12/2026 (công bố chính thức)' },
-      { label: 'Đợt 2', date: '20–21/03/2027', note: 'Cao điểm giữa học kỳ II' },
-      { label: 'Đợt 3', date: '22–23/05/2027', note: 'Đợt cuối trước kỳ thi TN THPT' },
+      { label: 'Đợt 1', date: '16–17/01/2027', note: 'Đăng ký 05–15/12/2026 (chính thức)' },
+      { label: 'Đợt 2', date: '20–21/03/2027', note: 'Đăng ký 05–15/02/2027 (chính thức)' },
+      { label: 'Đợt 3', date: '22–23/05/2027', note: 'Đăng ký 05–15/04/2027 (chính thức)' },
     ],
   },
   hsa: {
-    name: 'HSA 2027 (ĐHQG Hà Nội)',
+    name: 'HSA 2027 (ĐHQG Hà Nội — Dự báo theo QĐ 01/QĐ-ĐTSKT)',
     scope: 'HSA_ONLY',
-    fee: '600.000đ/lượt',
-    validity: '2 năm (tối đa 2 lượt/năm, cách nhau ≥28 ngày)',
-    scale: 'Thang 150 • >100 trường đại học',
+    fee: 'Tham chiếu 2026: 600.000đ/lượt (nộp trong 96h)',
+    validity: '2 năm (tối đa 2 lượt/năm, cách nhau ≥28 ngày • chỉ lớp 12 & TN)',
+    scale: 'Thang 150 (150 câu/195p: ĐL 75p – ĐT 60p – KH/Anh 60p)',
     stats2026: '121.010 lượt đăng ký qua 6 đợt, TB 79,39/150, thủ khoa 133/150; mốc 105 thuộc tốp 5,21%, mốc 115 thuộc tốp 0,75%.',
     sessions: [
-      { label: 'Dự báo 6 đợt', date: 'Tháng 3 – Tháng 5/2027', note: 'Tính đến đầu 11/2026 chưa có lịch chính thức; dự báo giữ ổn định mô hình 6 đợt như 2024–2026' },
+      { label: 'Lập TK & ĐK ca', date: 'Cuối 11/2026 – đầu 02/2027', note: 'Tính đến 15/12/2026 chưa công bố lịch chính thức 2027' },
+      { label: 'Dự báo 6 đợt', date: 'Tháng 3 – Tháng 5/2027', note: 'hsa.edu.vn / khaothi.vnu.edu.vn (ổn định cấu trúc 2026)' },
     ],
   },
 };
 
 export const CIRCULAR_06_RULES = [
   {
-    id: 'percentile',
-    title: 'Quy đổi tương đương theo bách phân vị',
-    badge: 'Thông tư 06/2026/TT-BGDĐT',
+    id: 'method-cap-2027',
+    title: 'Giới hạn tối đa 3 PT (2027) → 2 PT (2028)',
+    badge: 'Thông tư 95/2026 • Điều 3',
     summary:
-      'Không tách chỉ tiêu riêng theo phương thức. Điểm HSA (150) và TSA (100) được nội suy tuyến tính từng đoạn về thang 30 TN THPT theo thứ hạng phần trăm (tốp 0,5%, 1%, 2%, 5%, 10%... đến 50%).',
-    warning: 'Tuyệt đối không tự lấy TSA × 0,3 hoặc HSA ÷ 5 vì phân phối điểm mỗi kỳ thi hoàn toàn khác nhau.',
+      'Mỗi cơ sở vẫn tối đa 5 phương thức toàn trường, nhưng mỗi ngành/chương trình chỉ được dùng tối đa 3 phương thức từ 2027 và 2 phương thức từ 2028 (không tính tuyển thẳng, cử tuyển).',
+    warning: 'Các trường buộc phải giữ TN THPT + 1–2 PT ổn định nhất, tạo làn sóng phân cực giữ HSA / bỏ TSA hoặc ngược lại.',
   },
   {
-    id: 'floor-15',
-    title: 'Ngưỡng nguồn tuyển tối thiểu 15/30 TN THPT',
-    badge: 'Điều kiện cứng',
+    id: 'one-exam-one-cert',
+    title: '11 mã chuẩn & "Một bài thi, một chứng chỉ"',
+    badge: 'TT 95/2026 • Phụ lục V',
     summary:
-      'Tổng điểm 3 môn thi Tốt nghiệp THPT theo tổ hợp xét tuyển phải đạt tối thiểu 15,00/30 điểm mới đủ tư cách vào nguồn xét tuyển đại học (áp dụng cho cả học bạ và HSA/TSA).',
-    warning: 'Không được chủ quan bỏ ôn thi TN THPT sau khi có điểm HSA/TSA sớm.',
+      'Quy về 11 mã phương thức (100, 101, 200, 201, 300, 301, 401, 402, 403, 500, 600). Mỗi phương thức chỉ chọn 01 bài thi ĐGNL và 01 loại chứng chỉ quốc tế; loại bỏ xét hồ sơ năng lực phỏng vấn.',
+    warning: 'HUST bỏ diện 1.3 (hồ sơ phỏng vấn) và bỏ ACT/A-Level/AP/IB; NEU bỏ TSA, V-ACT, SPT để giữ duy nhất HSA.',
   },
   {
-    id: 'limit-15-nv',
-    title: 'Tối đa 5 phương thức & 15 nguyện vọng',
-    badge: 'Sư phạm: NV1–NV5',
+    id: 'bonus-cap-95',
+    title: 'Siết trần điểm cộng ≤0,50đ (2027) → 0đ (2028)',
+    badge: 'TT 95/2026 • Khoản 1 Đ.25',
     summary:
-      'Mỗi trường dùng tối đa 5 phương thức (không tính tuyển thẳng/cử tuyển). Mỗi thí sinh chỉ được đăng ký tối đa 15 nguyện vọng trên cổng Bộ GD&ĐT.',
-    warning: 'Riêng các ngành đào tạo giáo viên (Sư phạm) chỉ xét từ nguyện vọng 1 đến nguyện vọng 5.',
+      'Năm 2027, tổng điểm cộng (HSG, khuyến khích IELTS) tối đa chỉ còn 0,50/30 điểm (tương đương 1,67/100 TSA) và chỉ áp dụng ở trường đã dùng từ 2026. Từ 2028 bãi bỏ hoàn toàn điểm cộng.',
+    warning: 'Không bãi bỏ điểm ưu tiên khu vực/đối tượng (giảm tuyến tính từ 22,50) và không ảnh hưởng xét tuyển thẳng.',
   },
   {
-    id: 'bonus-cap',
-    title: 'Trần điểm cộng 10% & Cấm hưởng kép IELTS',
-    badge: 'Tối đa +3,0/30đ',
+    id: 'ielts-rule-95',
+    title: 'Phân biệt "Bỏ điểm cộng" & "Quy đổi IELTS"',
+    badge: 'QĐ 3040 & TT 95/2026',
     summary:
-      'Tổng điểm thưởng, điểm xét thưởng và điểm khuyến khích không vượt quá 10% thang điểm (tối đa 3,0 điểm thang 30; xét thưởng & khuyến khích mỗi loại tối đa 1,5 điểm).',
-    warning: 'Chứng chỉ ngoại ngữ chỉ được quy đổi điểm môn ngoại ngữ HOẶC cộng điểm khuyến khích — cấm hưởng kép. UTC bỏ quy đổi IELTS từ 2026; NEU bỏ cộng 0,75 điểm.',
+      'IELTS vẫn hợp lệ để quy đổi môn Tiếng Anh (mã 100) hoặc làm hợp phần trọng số ở mã 600, nhưng cấm vừa quy đổi vừa cộng 0,50đ. Cần thi IELTS trong tháng 12/2026–3/2027 và xác thực từ 01–13/07/2027.',
+    warning: 'Từ 2027, khối trường Công an nhân dân cũng chính thức bỏ xét kết hợp chứng chỉ ngoại ngữ quốc tế.',
+  },
+  {
+    id: 'no-dup-fee-and-base',
+    title: 'Cấm thu phí trùng lặp & Kế thừa bách phân vị',
+    badge: 'Hiệu lực 01/01/2027',
+    summary:
+      'Từ 01/01/2027 cấm thu thêm lệ phí xét tuyển với thí sinh đã nộp trên hệ thống chung Bộ GD&ĐT. Tiếp tục quy đổi bách phân vị thang 30, sàn 15/30 TN THPT và tối đa 15 NV (Sư phạm NV1–5).',
+    warning: 'Tuyệt đối không tự lấy TSA × 0,3 hoặc HSA ÷ 5 vì phân phối bách phân vị mỗi kỳ thi khác nhau.',
   },
   {
     id: 'priority-decay',
@@ -71,24 +80,90 @@ export const CIRCULAR_06_RULES = [
   },
 ];
 
+export const ADMISSION_SHIFTS_2027 = [
+  {
+    school: 'ĐH Bách khoa HN (HUST)',
+    status: 'Chính thức 2027 (01/12/2026)',
+    hsa2027: 'Không xét',
+    tsa2027: 'GIỮ (nhận 2026 & 2027)',
+    highlight: '~9.500 chỉ tiêu, 3 PT (+TT): TSA, TN THPT (8 tổ hợp gồm K01), SAT. Bỏ diện 1.3 (hồ sơ PV) & ACT/A-Level/AP/IB. IELTS cộng tối đa 0,50/30 (1,67/100 TSA).',
+  },
+  {
+    school: 'ĐH Kinh tế Quốc dân (NEU)',
+    status: 'Dự kiến 2027 (01/12/2026)',
+    hsa2027: 'GIỮ (sàn ≥85/150)',
+    tsa2027: 'BỎ',
+    highlight: '~8.000 chỉ tiêu, 3 PT (+TT): HSA, SAT (≥1300), TN THPT (A00, A01, D01, D07). Bỏ TSA, V-ACT, SPT, A-Level. IELTS 5.5–7.5+ quy đổi 8–10đ hoặc cộng 0,25–0,50đ.',
+  },
+  {
+    school: 'ĐH Công nghiệp HN (HaUI)',
+    status: 'Dự kiến 2027 (13/12/2026)',
+    hsa2027: 'GIỮ (sàn 2026 ≥75)',
+    tsa2027: 'GIỮ (sàn 2026 ≥50)',
+    highlight: 'Dự kiến 3 PT (+TT): TN THPT, TSA, HSA; bỏ học bạ + CCNN/HSG. Lưu ý 2026 chia ngành cứng: Kỹ thuật/CNTT xét TSA, Kinh tế/Quản trị xét HSA.',
+  },
+  {
+    school: 'ĐH Công nghệ – ĐHQGHN (UET)',
+    status: 'Chưa công bố 2027 (Ref 2026)',
+    hsa2027: 'Có (nòng cốt ĐHQGHN)',
+    tsa2027: 'Không xét',
+    highlight: 'Cơ cấu 2026 sẵn 3 PT: TN THPT, HSA (401), SAT (+TT). Sàn 2026: 24/30 (CNTT, AI, KHDL, ĐTVT) & 22/30 (ngành khác); năm 1 học tại Hòa Lạc.',
+  },
+  {
+    school: 'ĐH Ngoại thương (FTU)',
+    status: 'Chưa công bố 2027 (Ref 2026)',
+    hsa2027: 'Ref 2026: Có (≥100)',
+    tsa2027: 'Ref 2026: Có (≥70)',
+    highlight: 'Rủi ro 2027: 2026 gộp HSA (Q01–Q03/Q21), TSA, V-ACT. Theo TT 95 (1 PT chỉ 1 bài ĐGNL), FTU nhiều khả năng phải rút gọn hoặc tách mã PT.',
+  },
+  {
+    school: 'HV CNBCVT (PTIT)',
+    status: 'Chưa công bố 2027 (Ref 2026)',
+    hsa2027: 'Ref 2026: Có (≥75)',
+    tsa2027: 'Ref 2026: Có (≥50)',
+    highlight: '2026 dùng 5 PT/ngành; Kỹ thuật/CNTT bắt buộc HSA Lý+Hóa. Bắt buộc thu gọn về ≤3 PT/ngành và tách/chốt lại nhóm gộp HSA/TSA/V-ACT.',
+  },
+  {
+    school: 'HV Kỹ thuật Mật mã (KMA)',
+    status: 'Chưa công bố 2027 (Ref 2026)',
+    hsa2027: 'Ref 2026: Có (≥69)',
+    tsa2027: 'Ref 2026: Có (≥46,40)',
+    highlight: '2026 xét TT, TN THPT, ĐGNL/ĐGTD (bắt buộc Lý+Hóa). 2027 có dư địa tách HSA và TSA thành 2 PT độc lập (cùng TN THPT tròn 3 PT) hoặc giữ 1 kỳ thi.',
+  },
+  {
+    school: 'HV Ngân hàng (HVNH)',
+    status: 'Chưa công bố 2027 (Ref 2026)',
+    hsa2027: 'Ref 2026: Kết hợp (≥85)',
+    tsa2027: 'Không xét',
+    highlight: 'Xét HSA kết hợp (50% học bạ + 50% HSA, mã 600). Trần điểm cộng tối đa 3đ (2026) phải hạ xuống ≤0,50đ trong năm 2027.',
+  },
+  {
+    school: 'HV Tài chính (HVTC)',
+    status: 'Đính chính (Ref 2025–2026)',
+    hsa2027: 'KHÔNG XÉT (bỏ từ 2025)',
+    tsa2027: 'KHÔNG XÉT (bỏ từ 2025)',
+    highlight: 'QĐ 270/QĐ-HVTC xác nhận đã bỏ xét trực tiếp cả HSA lẫn TSA từ 2025, chỉ xét tuyển thẳng, xét tuyển kết hợp và TN THPT.',
+  },
+];
+
 export const NO_HSA_TSA_WARNINGS = [
   {
     code: 'HMU',
     name: 'Trường Đại học Y Hà Nội',
     methods2026: 'Tuyển thẳng (40%) và Điểm thi Tốt nghiệp THPT (60%)',
-    note: 'Không sử dụng HSA hay TSA trong phương án tuyển sinh chính quy năm 2026.',
+    note: 'Không sử dụng HSA hay TSA trong phương án tuyển sinh chính quy.',
   },
   {
     code: 'HLU',
     name: 'Trường Đại học Luật Hà Nội',
     methods2026: 'Tuyển thẳng, Học bạ 3 năm và Điểm thi Tốt nghiệp THPT',
-    note: 'Không đưa HSA hay TSA vào các phương thức xét tuyển chính quy năm 2026.',
+    note: 'Không đưa HSA hay TSA vào các phương thức xét tuyển chính quy.',
   },
   {
-    code: 'DAV',
-    name: 'Học viện Ngoại giao',
-    methods2026: 'Tuyển thẳng, Học bạ + Chứng chỉ ngoại ngữ quốc tế và Điểm thi TN THPT',
-    note: 'Không sử dụng kết quả HSA hay TSA năm 2026; cần đầu tư trực tiếp TN THPT, học bạ 6 kỳ và IELTS/CCNN.',
+    code: 'DAV & HVTC',
+    name: 'Học viện Ngoại giao & Học viện Tài chính',
+    methods2026: 'Tuyển thẳng, Xét kết hợp & Điểm thi TN THPT',
+    note: 'DAV không xét HSA/TSA; HVTC (QĐ 270/QĐ-HVTC) đã bỏ xét trực tiếp cả HSA lẫn TSA từ 2025.',
   },
 ];
 

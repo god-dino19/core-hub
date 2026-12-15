@@ -50,7 +50,8 @@
       "Nếu mẫu $\\text{FeSO}_4\\cdot 7\\text{H}_2\\text{O}$ được định mức thành $250\\text{ mL}$ rồi lấy $25,0\\text{ mL}$ đi chuẩn độ thì nhớ nhân hệ số pha loãng ($10$ lần) khi tính khối lượng mẫu ban đầu.",
       "**Nhận diện 5 giây:** Tính $E^\\circ_{\\text{pin}}$, điện phân Faraday, mạ điện, nước cứng, ăn mòn điện hóa và phức chất.",
       "**Bản chất & Mẹo:** Pin Galvani: Anode ($-$) oxi hóa, Cathode ($+$) khử, $E^\\circ_{\\text{pin}} = E^\\circ_{\\text{cathode}} - E^\\circ_{\\text{anode}}$. Điện phân: $m = \\frac{A\\cdot I\\cdot t}{n\\cdot F}$ ($F = 96500$, $t$ giây). Mạ điện 4 bước: đổi $S(\\text{cm}^2), d(\\text{cm}) \\to V = S\\cdot d \\to m = V\\cdot D \\to t = \\frac{mnF}{AI}$. Nước cứng tạm thời ($\\text{HCO}_3^-$) mềm hóa bằng đun sôi hoặc $\\text{Ca(OH)}_2$ vừa đủ; vĩnh cửu ($\\text{Cl}^-, \\text{SO}_4^{2-}$) dùng $\\text{Na}_2\\text{CO}_3 / \\text{Na}_3\\text{PO}_4$.",
-      "**Bẫy chết người:** Đảo ngược cực Pin điện và Bình điện phân: Pin Galvani Anode là cực âm, Bình điện phân Anode nối cực dương nguồn — nhưng **bản chất không đổi**: Anode luôn là oxi hóa, Cathode luôn là khử!"
+      "**Bẫy chết người:** Đảo ngược cực Pin điện và Bình điện phân: Pin Galvani Anode là cực âm, Bình điện phân Anode nối cực dương nguồn — nhưng **bản chất không đổi**: Anode luôn là oxi hóa, Cathode luôn là khử!",
+      "**Bẫy $\\text{Zn}$ & Màu sắc phức chất:** $\\text{Zn}$ ($Z=30$) thuộc nhóm IIB **không** xếp vào kim loại chuyển tiếp dãy thứ nhất ($\\text{Sc} \\to \\text{Cu}$). Liên kết giữa phối tử và nguyên tử trung tâm là **liên kết cộng hóa trị kiểu cho–nhận**, không phải liên kết ion; màu phức phụ thuộc bản chất phối tử ($[\\text{Cu}(\\text{H}_2\\text{O})_6]^{2+}$ xanh lam, $[\\text{Cu}(\\text{NH}_3)_4(\\text{H}_2\\text{O})_2]^{2+}$ xanh lam thẫm, $[\\text{CuCl}_4]^{2-}$ vàng)."
     ],
     "miniExample": "Chuẩn độ $5,0\\text{ mL}$ $\\text{FeSO}_4$ (thêm $5\\text{ mL}$ $\\text{H}_2\\text{SO}_4\\ 10\\%$) bằng $\\text{KMnO}_4\\ 0,02\\text{ M}$ qua 3 lần thu được $4,95; 5,00; 5,05\\text{ mL}$. $V_{\\text{tb}} = 5,00\\text{ mL} \\implies n_{\\text{KMnO}_4} = 10^{-4}\\text{ mol} \\implies n_{\\text{Fe}^{2+}} = 5 \\times 10^{-4}\\text{ mol} \\implies C_M = 0,10\\text{ M}$."
   },
@@ -184,6 +185,18 @@
       ],
       "correctIndex": 0,
       "explanation": "Bước 1: $n_{\\text{Cu}} = \\frac{1,28}{64} = 0,02\\text{ mol}$. Bảo toàn $\\text{Cu}$: $n_{\\text{CuO}} = n_{\\text{Cu}} = 0,02\\text{ mol} \\implies m = 0,02 \\times 80 = 1,60\\text{ g}$ (đáp án 1,96 g là $\\text{Cu(OH)}_2$ chưa nung).\nBước 2: Phản ứng $\\text{Cu} + 2\\text{Fe}^{3+} \\rightarrow \\text{Cu}^{2+} + 2\\text{Fe}^{2+} \\implies x = 2n_{\\text{Cu}} = 0,04\\text{ mol}$.\nCác phương án B, C, D sai ở bước nung kết tủa hoặc tỉ lệ $1 : 2$ giữa $\\text{Cu}$ và $\\text{Fe}^{2+}$."
+    },
+    {
+      "id": "hh12-c20a-q11",
+      "question": "[M3 — Phức chất & Thế phối tử] Hòa tan $\\text{CuSO}_4$ khan (trắng) vào nước thu dung dịch $A$ màu xanh chứa $[\\text{Cu}(\\text{H}_2\\text{O})_6]^{2+}$. Nhỏ $\\text{NH}_3$ dư vào một phần $A$ thu dung dịch $B$ xanh lam thẫm ($[\\text{Cu}(\\text{NH}_3)_4(\\text{H}_2\\text{O})_2]^{2+}$); nhỏ $\\text{HCl}$ đặc dư vào phần khác của $A$ thu dung dịch $C$ màu vàng ($[\\text{CuCl}_4]^{2-}$). Phát biểu nào sau đây **SAI**?",
+      "options": [
+        "Cả $[\\text{Cu}(\\text{H}_2\\text{O})_6]^{2+}$ và $[\\text{Cu}(\\text{NH}_3)_4(\\text{H}_2\\text{O})_2]^{2+}$ đều có số phối trí 6 và dạng hình học bát diện.",
+        "Phức $[\\text{CuCl}_4]^{2-}$ có số phối trí 4 và dạng hình học tứ diện.",
+        "Màu vàng ở dung dịch $C$ là màu đặc trưng của ion $\\text{Cl}^-$ tự do trong dung dịch $\\text{HCl}$ đặc.",
+        "Liên kết giữa phối tử $\\text{Cl}^-$, $\\text{NH}_3$ với ion trung tâm $\\text{Cu}^{2+}$ là liên kết cộng hóa trị kiểu cho–nhận."
+      ],
+      "correctIndex": 2,
+      "explanation": "Ion $\\text{Cl}^-$ tự do không có màu; màu vàng ở dung dịch $C$ là màu của phức chất $[\\text{CuCl}_4]^{2-}$ (hình học tứ diện, số phối trí 4), chứng tỏ màu phức phụ thuộc vào bản chất phối tử."
     }
   ],
   "visualModelIds": [

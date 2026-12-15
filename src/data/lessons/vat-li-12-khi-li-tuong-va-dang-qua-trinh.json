@@ -58,7 +58,8 @@
       "Khi bình khí rò rỉ hoặc bơm thêm (số mol $n$ thay đổi), **không** dùng $\\frac{p_1V_1}{T_1} = \\frac{p_2V_2}{T_2}$ mà phải tính riêng $n_1, n_2$ từ $pV = nRT$ rồi lấy hiệu $\\Delta n$.",
       "**Nhận diện 5 giây:** Xi-lanh pít-tông, bóng bay, bình khí nén đổi trạng thái $(p_1, V_1, T_1) \\to (p_2, V_2, T_2)$ hoặc đồ thị $p-V, p-T, V-T$.",
       "**Bản chất & Mẹo:** Không cần nhớ 3 tên định luật riêng: viết $\\frac{p_1 V_1}{T_1} = \\frac{p_2 V_2}{T_2}$, đại lượng nào đẳng quá trình thì gạch bỏ hai vế. Phương trình động học phân tử: $p = \\frac{1}{3}\\mu m \\overline{v^2} = \\frac{2}{3}\\mu \\overline{W_{\\text{đ}}}$ với $\\overline{W_{\\text{đ}}} = \\frac{3}{2}kT$ và $\\mu = \\frac{N}{V}$.",
-      "**Bẫy chết người:** Thay trực tiếp $^\\circ\\text{C}$ vào tỉ lệ thức $\\frac{V_1}{T_1} = \\frac{V_2}{T_2}$ (ví dụ $27^\\circ\\text{C} \\to 54^\\circ\\text{C}$ chỉ tăng từ $300\\text{ K}$ lên $327\\text{ K}$, tăng $9\\%$, không phải gấp đôi!); nhầm mật độ phân tử $\\mu = \\frac{N}{V}$ với số mol $n$; quên đổi lít sang $\\text{m}^3$."
+      "**Bẫy chết người:** Thay trực tiếp $^\\circ\\text{C}$ vào tỉ lệ thức $\\frac{V_1}{T_1} = \\frac{V_2}{T_2}$ (ví dụ $27^\\circ\\text{C} \\to 54^\\circ\\text{C}$ chỉ tăng từ $300\\text{ K}$ lên $327\\text{ K}$, tăng $9\\%$, không phải gấp đôi!); nhầm mật độ phân tử $\\mu = \\frac{N}{V}$ với số mol $n$; quên đổi lít sang $\\text{m}^3$.",
+      "**Tốc độ căn quân phương $v_{\\text{rms}}$:** $v_{\\text{rms}} = \\sqrt{\\frac{3RT}{M}}$ chỉ phụ thuộc $T$ và khối lượng mol $M$; ở cùng nhiệt độ, động năng trung bình $\\overline{E}_đ = \\frac{3}{2}kT$ của mọi khí bằng nhau nhưng $v_{\\text{rms}}(\\text{H}_2) = 4\\,v_{\\text{rms}}(\\text{O}_2)$."
     ],
     "miniExample": "Bình $8{,}31\\text{ L}$ chứa $\\text{O}_2$ ở $300\\text{ K}, 3\\cdot 10^5\\text{ Pa}$ ($n_1 = 1\\text{ mol}$), sau khi dùng còn $285\\text{ K}, 2{,}28\\cdot 10^5\\text{ Pa}$ ($n_2 = 0{,}8\\text{ mol}$) $\\Rightarrow \\Delta m = 0{,}2\\cdot 32 = 6{,}4\\text{ g}$."
   },
@@ -68,7 +69,8 @@
       "Dùng **Phòng Lab Xi-lanh Piston** bên trên để kéo pít-tông / bật đèn đốt nhiệt và xem đồng thời 3 đồ thị $p-V, p-T, V-T$.",
       "Trên đồ thị $p-V$, diện tích hình phẳng dưới đường quá trình là độ lớn công khí thực hiện ($|A| = p\\Delta V$ với đẳng áp).",
       "**Phương trình duy nhất:** $\\frac{p_1 V_1}{T_1} = \\frac{p_2 V_2}{T_2}$ (khi $n$ không đổi) và $pV = nRT$, $p = \\frac{1}{3}\\mu m\\overline{v^2}$.",
-      "**Bẫy SI chết người:** Bắt buộc đổi $T = t(^\\circ\\text{C}) + 273$, $1\\text{ lít} = 10^{-3}\\text{ m}^3$, $1\\text{ atm} \\approx 1,013\\cdot 10^5\\text{ Pa}$, và phân biệt $\\mu = N/V$ với số mol $n$."
+      "**Bẫy SI chết người:** Bắt buộc đổi $T = t(^\\circ\\text{C}) + 273$, $1\\text{ lít} = 10^{-3}\\text{ m}^3$, $1\\text{ atm} \\approx 1,013\\cdot 10^5\\text{ Pa}$, và phân biệt $\\mu = N/V$ với số mol $n$.",
+      "**Điểm đổi chiều thu/tỏa nhiệt trên đoạn thẳng $p(V)$:** Với khí đơn nguyên tử trên đoạn thẳng nối $(V_1, p_1) \\to (V_2, p_2)$ có $p = p_0 - kV$, dấu $\\delta Q = dU + p\\,dV = 0$ đổi chiều tại $V_0 = \\frac{5}{8}\\left(V_1 + \\frac{p_1}{k}\\right)$ — không phải tại điểm $T_{\\max}$!"
     ],
     "miniExample": "Khinh khí cầu bay lên khi lực đẩy Archimedes thắng tổng trọng lượng vỏ và khí nóng: $\\rho_{\\text{ngoài}} g V > P_{\\text{vỏ}} + \\rho_{\\text{trong}} g V$."
   },
@@ -192,6 +194,18 @@
       ],
       "correctIndex": 0,
       "explanation": "(a) Đúng: $\\rho_1 = \\frac{p_0 M}{R T_1} = \\frac{10^5\\cdot 0{,}029}{8{,}31\\cdot 300} \\approx 1{,}163\\text{ kg/m}^3$. (b) Đúng: khí dãn nở tràn ra ngoài qua lỗ hở ở đáy. (c) Đúng: $\\rho_1 V > m_{\\text{vỏ}} + \\rho_2 V \\Rightarrow \\rho_2 < 1{,}163 - \\frac{100}{400} = 0{,}913\\text{ kg/m}^3$. (d) Sai: $\\rho_2 T_2 = \\rho_1 T_1 \\Rightarrow T_2 > \\frac{1{,}163\\cdot 300}{0{,}913} \\approx 382{,}1\\text{ K} \\Rightarrow t_2 \\approx 109{,}1^\\circ\\text{C}$ (chứ không phải $85^\\circ\\text{C}$)."
+    },
+    {
+      "id": "vl12-c13-q11",
+      "question": "[M3 — Chu trình p–V] Một lượng khí lí tưởng đơn nguyên tử thực hiện chu trình kín $1 \\to 2 \\to 3 \\to 1$ trên giản đồ $p\\text{–}V$: $1 \\to 2$ đẳng tích tại $V_1 = 4\\text{ lít}$ tăng áp suất từ $10^5\\text{ Pa}$ lên $3\\cdot 10^5\\text{ Pa}$; $2 \\to 3$ là đoạn thẳng nối trạng thái 2 tới trạng thái 3 ($12\\text{ lít};\\; 10^5\\text{ Pa}$); $3 \\to 1$ nén đẳng áp ở $10^5\\text{ Pa}$. Hiệu suất của chu trình nhiệt này gần nhất với giá trị nào?",
+      "options": [
+        "$21{,}62\\%$",
+        "$26{,}67\\%$",
+        "$33{,}33\\%$",
+        "$40{,}00\\%$"
+      ],
+      "correctIndex": 1,
+      "explanation": "Công chu trình theo chiều kim đồng hồ: $A' = S_{\\Delta 123} = \\frac{1}{2}(3\\cdot 10^5 - 10^5)(12 - 4)\\cdot 10^{-3} = 800\\text{ J}$. Trên $1 \\to 2$ đẳng tích thu $Q_{12} = \\frac{3}{2}V_1\\Delta p = 1200\\text{ J}$. Trên $2 \\to 3$: $p = 4\\cdot 10^5 - 2{,}5\\cdot 10^7 V$ ($V$ tính theo $\\text{m}^3$). Từ $\\delta Q = \\frac{3}{2}(V\\,dp + p\\,dV) + p\\,dV = (10^6 - 10^8 V)\\,dV$, khí chỉ thu nhiệt từ $V = 4\\text{ lít}$ đến $V_0 = 10\\text{ lít}$ (từ $10$ đến $12\\text{ lít}$ khí tỏa nhiệt): $Q_{23}^+ = \\int_{0{,}004}^{0{,}010}(10^6 - 10^8 V)\\,dV = 1800\\text{ J}$. Tổng nhiệt nhận $Q_{\\text{nhận}} = 1200 + 1800 = 3000\\text{ J} \\Rightarrow H = \\frac{800}{3000} \\approx 26{,}67\\%$."
     }
   ],
   "visualModelIds": [

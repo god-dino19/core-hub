@@ -54,7 +54,8 @@
       "Nước biển chứa nhiều ion điện li mạnh ($\\text{Na}^+, \\text{Cl}^-$) làm tăng độ dẫn điện nên thép gỉ nhanh hơn nhiều so với nước cất.",
       "**Nhận diện 5 giây:** Tính $E^\\circ_{\\text{pin}}$, điện phân Faraday, mạ điện, nước cứng, ăn mòn điện hóa và phức chất.",
       "**Bản chất & Mẹo:** Pin Galvani: Anode ($-$) oxi hóa, Cathode ($+$) khử, $E^\\circ_{\\text{pin}} = E^\\circ_{\\text{cathode}} - E^\\circ_{\\text{anode}}$. Điện phân: $m = \\frac{A\\cdot I\\cdot t}{n\\cdot F}$ ($F = 96500$, $t$ giây). Mạ điện 4 bước: đổi $S(\\text{cm}^2), d(\\text{cm}) \\to V = S\\cdot d \\to m = V\\cdot D \\to t = \\frac{mnF}{AI}$. Nước cứng tạm thời ($\\text{HCO}_3^-$) mềm hóa bằng đun sôi hoặc $\\text{Ca(OH)}_2$ vừa đủ; vĩnh cửu ($\\text{Cl}^-, \\text{SO}_4^{2-}$) dùng $\\text{Na}_2\\text{CO}_3 / \\text{Na}_3\\text{PO}_4$.",
-      "**Bẫy chết người:** Đảo ngược cực Pin điện và Bình điện phân: Pin Galvani Anode là cực âm, Bình điện phân Anode nối cực dương nguồn — nhưng **bản chất không đổi**: Anode luôn là oxi hóa, Cathode luôn là khử!"
+      "**Bẫy chết người:** Đảo ngược cực Pin điện và Bình điện phân: Pin Galvani Anode là cực âm, Bình điện phân Anode nối cực dương nguồn — nhưng **bản chất không đổi**: Anode luôn là oxi hóa, Cathode luôn là khử!",
+      "**Quy đổi $(\\text{Fe}, \\text{O})$ tác dụng $\\text{H}^+/\\text{NO}_3^-$ & Kết tủa kép $\\text{AgNO}_3$:** Nếu không tạo $\\text{NH}_4^+$, áp dụng ngay $n_{\\text{H}^+} = 4n_{\\text{NO}} + 2n_{\\text{O}}$; khi cho $\\text{AgNO}_3$ dư vào dung dịch còn $\\text{Fe}^{2+}$ và $\\text{Cl}^-$, kết tủa thu được gồm cả $\\text{AgCl}$ và kim loại $\\text{Ag}$ (do $\\text{Fe}^{2+} + \\text{Ag}^+ \\to \\text{Fe}^{3+} + \\text{Ag}\\downarrow$)."
     ],
     "miniExample": "Nhúng thanh $\\text{Fe}$ dư vào dung dịch chứa $0,1\\text{ mol } \\text{CuSO}_4$ và $0,1\\text{ mol } \\text{AgNO}_3$: bảo toàn electron $2n_{\\text{Fe tan}} = 0,1 + 2 \\times 0,1 \\implies n_{\\text{Fe tan}} = 0,15\\text{ mol}$ ($8,4\\text{ g}$). Khối lượng kim loại bám vào là $0,1 \\times 108 + 0,1 \\times 64 = 17,2\\text{ g}$, thanh sắt tăng $17,2 - 8,4 = 8,8\\text{ g}$."
   },
@@ -189,6 +190,18 @@
       ],
       "correctIndex": 0,
       "explanation": "Bước 1: Khối lượng $\\text{ZnS}$ nguyên chất: $m_{\\text{ZnS}} = 120 \\times 80\\% = 96\\text{ tấn} \\implies n_{\\text{ZnS}} = \\frac{96}{97}\\text{ Mmol}$.\nBước 2: Bảo toàn nguyên tố $\\text{Zn}$ qua sơ đồ $\\text{ZnS} \\rightarrow \\text{ZnO} \\rightarrow \\text{Zn}$: $n_{\\text{Zn thực tế}} = \\frac{96}{97} \\times 80\\% = \\frac{76,8}{97}\\text{ Mmol}$.\nBước 3: $m_{\\text{Zn}} = \\frac{76,8}{97} \\times 65 = 51,464\\text{ tấn} \\approx 51,5\\text{ tấn}$.\nĐáp án 64,3 sai vì quên nhân hiệu suất $80\\%$; 80,4 sai vì quên độ tinh khiết $80\\%$; 41,2 sai do nhân nhầm hiệu suất hai lần."
+    },
+    {
+      "id": "hh12-c18-q11",
+      "question": "[M3 — Quy đổi & Kết tủa kép] Hòa tan hoàn toàn $16{,}00\\text{ g}$ hỗn hợp $X$ gồm $\\text{Fe}$ và các oxide sắt vào dung dịch chứa $0{,}64\\text{ mol HCl}$ và $0{,}08\\text{ mol NaNO}_3$ thu được $1{,}9832\\text{ lít}$ (đkc) khí $\\text{NO}$ (sản phẩm khử duy nhất) và dung dịch $Y$ chỉ chứa các muối chloride trung hòa. Cho $\\text{AgNO}_3$ dư vào $Y$ thu được $m\\text{ g}$ kết tủa. Giá trị của $m$ bằng:",
+      "options": [
+        "$91{,}84\\text{ g}$",
+        "$102{,}40\\text{ g}$",
+        "$109{,}12\\text{ g}$",
+        "$115{,}20\\text{ g}$"
+      ],
+      "correctIndex": 2,
+      "explanation": "$n_{\\text{NO}} = \\frac{1{,}9832}{24{,}79} = 0{,}08\\text{ mol}$. Bảo toàn $\\text{H}^+$: $0{,}64 = 4\\cdot 0{,}08 + 2n_{\\text{O}} \\Rightarrow n_{\\text{O}} = 0{,}16\\text{ mol} \\Rightarrow m_{\\text{Fe}} = 16 - 0{,}16\\cdot 16 = 13{,}44\\text{ g}$ ($n_{\\text{Fe}} = 0{,}24\\text{ mol}$). Đặt $n_{\\text{Fe}^{2+}} = x$, $n_{\\text{Fe}^{3+}} = y \\Rightarrow x+y = 0{,}24$ và bảo toàn điện tích $2x + 3y + 0{,}08 = 0{,}64 \\Rightarrow x = 0{,}16;\\; y = 0{,}08$. Khi cho $\\text{AgNO}_3$ dư vào $Y$, kết tủa gồm $0{,}64\\text{ mol AgCl}$ và $0{,}16\\text{ mol Ag}$ (từ $\\text{Fe}^{2+}$) $\\Rightarrow m = 0{,}64\\cdot 143{,}5 + 0{,}16\\cdot 108 = 109{,}12\\text{ g}$."
     }
   ],
   "visualModelId": "chem-lab-simulator",

@@ -57,7 +57,8 @@
       "Quy tắc điện di: $\\text{pH} < \\text{pI} \\implies$ cation (về cực âm); $\\text{pH} > \\text{pI} \\implies$ anion (về cực dương).",
       "**Nhận diện 5 giây:** So sánh lực base của amine, tính lưỡng tính amino acid, đếm liên kết peptide và phản ứng màu biuret, phân biệt trùng hợp vs trùng ngưng.",
       "**Bản chất & Mẹo:** Nhóm đẩy e ($-\\text{CH}_3, -\\text{C}_2\\text{H}_5$) tăng lực base ($\\text{CH}_3\\text{NH}_2 > \\text{NH}_3$); vòng benzene hút e giảm lực base ($\\text{C}_6\\text{H}_5\\text{NH}_2 < \\text{NH}_3$, aniline không đổi màu quỳ). Peptide có **từ 2 liên kết peptide trở lên** (tức từ **tripeptide**) mới có phản ứng màu biuret tím. Thủy phân $k$-peptide mạch hở cần $(k-1)\\text{ H}_2\\text{O}$ và tối thiểu $k\\text{ NaOH}$ hoặc $k\\text{ HCl}$.",
-      "**Bẫy chết người:** Nhầm **dipeptide** có 2 liên kết peptide — thực tế dipeptide gồm 2 gốc amino acid nối bởi chỉ **1 liên kết peptide** nên **không** có phản ứng màu biuret!"
+      "**Bẫy chết người:** Nhầm **dipeptide** có 2 liên kết peptide — thực tế dipeptide gồm 2 gốc amino acid nối bởi chỉ **1 liên kết peptide** nên **không** có phản ứng màu biuret!",
+      "**Quy tắc Điện di Amino acid theo $\\text{pI}$:** Tại $\\text{pH} = \\text{pI}$, amino acid tồn tại ở dạng ion lưỡng cực trung hòa điện nên **đứng yên**; $\\text{pH} < \\text{pI}$ nhận $\\text{H}^+$ thành cation chạy về **cực âm (cathode)**; $\\text{pH} > \\text{pI}$ nhường $\\text{H}^+$ thành anion chạy về **cực dương (anode)**."
     ],
     "miniExample": "Hòa tan $0,1\\text{ mol}$ Glu (2 nhóm $-\\text{COOH}$) vào $0,3\\text{ mol HCl}$ rồi cho tác dụng $\\text{NaOH}$ dư: $n_{\\text{NaOH}} = 2 \\times 0,1 + 0,3 = 0,5\\text{ mol}$."
   },
@@ -191,6 +192,18 @@
       ],
       "correctIndex": 0,
       "explanation": "Bước 1: $n_{\\text{Gly}} = \\frac{15,0}{75} = 0,20\\text{ mol}$.\nBước 2: Phương trình: $\\text{H}_2\\text{N}-\\text{CH}_2-\\text{COOH} + \\text{C}_2\\text{H}_5\\text{OH} + \\text{HCl} \\rightarrow \\text{ClH}_3\\text{N}-\\text{CH}_2-\\text{COOC}_2\\text{H}_5 + \\text{H}_2\\text{O}$.\nBước 3: Số mol muối thu được thực tế: $n_{\\text{muối}} = 0,20 \\times 80\\% = 0,16\\text{ mol} \\implies m_{\\text{muối}} = 0,16 \\times 139,5 = 22,32\\text{ g} \\approx 22,3\\text{ g}$.\nPhương án 27,9 sai vì quên nhân hiệu suất $80\\%$; 16,5 và 20,6 sai vì quên cộng phân tử $\\text{HCl}$ tạo muối ($M_{\\text{ester tự do}} = 103$)."
+    },
+    {
+      "id": "hh12-c15-2-q11",
+      "question": "[M3 — Điện di Amino acid] Nhỏ hỗn hợp 3 $\\alpha$-amino acid gồm Glycine ($\\text{pI} = 6{,}0$), Glutamic acid ($\\text{pI} = 3{,}2$) và Lysine ($\\text{pI} = 9{,}7$) vào giữa dải giấy sắc kí thấm dung dịch đệm $\\text{pH} = 6{,}0$ rồi nối nguồn điện một chiều. Phát biểu nào sau đây **SAI**?",
+      "options": [
+        "Glycine tồn tại chủ yếu ở dạng ion lưỡng cực nên hầu như đứng yên tại vạch xuất phát.",
+        "Glutamic acid có $\\text{pH} > \\text{pI}$ nên tồn tại dạng anion và di chuyển về cực dương (anode).",
+        "Lysine có $\\text{pH} < \\text{pI}$ nên tồn tại dạng cation và di chuyển về cực âm (cathode).",
+        "Nếu đổi sang môi trường acid mạnh $\\text{pH} = 1{,}5$, cả 3 chất đều chạy về cực dương (anode)."
+      ],
+      "correctIndex": 3,
+      "explanation": "Tại $\\text{pH} = 6{,}0$: Gly ($\\text{pI} = 6{,}0$) đứng yên; Glu ($\\text{pI} = 3{,}2 < 6{,}0$) tạo anion về cực dương; Lys ($\\text{pI} = 9{,}7 > 6{,}0$) tạo cation về cực âm. Khi đổi sang $\\text{pH} = 1{,}5 < \\text{pI}$ của cả 3 chất, toàn bộ nhóm $-\\text{NH}_2$ bị proton hóa thành $-\\text{NH}_3^+$, cả 3 đều mang điện dương (Lys mang $+2$) nên đều chạy về **cực âm (cathode)**, không phải cực dương."
     }
   ],
   "visualModelId": "chem-lab-simulator",

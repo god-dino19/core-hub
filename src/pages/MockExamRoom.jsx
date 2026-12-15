@@ -139,7 +139,11 @@ export default function MockExamRoom({
           {EXAM_PRESETS.map((preset) => (
             <div
               key={preset.id}
-              className="bento-card bento-card-hover p-5 flex flex-col justify-between gap-4"
+              className={`bento-card bento-card-hover p-5 flex flex-col justify-between gap-4 ${
+                preset.id === 'M3_ARENA_2027'
+                  ? 'ring-2 ring-violet-500/50 bg-violet-500/5'
+                  : ''
+              }`}
             >
               <div className="space-y-2.5">
                 <span className="inline-block px-2.5 py-0.5 rounded-full text-[11px] font-mono font-bold bg-violet-500/15 text-violet-600 dark:text-violet-300 border border-violet-500/30">

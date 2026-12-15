@@ -60,7 +60,8 @@
       "Trong tinh luyện đồng và mạ điện (anode tan): vật cần mạ nối vào cathode ($-$), kim loại dùng để mạ (hoặc đồng thô) nối vào anode ($+$).",
       "**Nhận diện 5 giây:** Tính $E^\\circ_{\\text{pin}}$, điện phân Faraday, mạ điện, nước cứng, ăn mòn điện hóa và phức chất.",
       "**Bản chất & Mẹo:** Pin Galvani: Anode ($-$) oxi hóa, Cathode ($+$) khử, $E^\\circ_{\\text{pin}} = E^\\circ_{\\text{cathode}} - E^\\circ_{\\text{anode}}$. Điện phân: $m = \\frac{A\\cdot I\\cdot t}{n\\cdot F}$ ($F = 96500$, $t$ giây). Mạ điện 4 bước: đổi $S(\\text{cm}^2), d(\\text{cm}) \\to V = S\\cdot d \\to m = V\\cdot D \\to t = \\frac{mnF}{AI}$. Nước cứng tạm thời ($\\text{HCO}_3^-$) mềm hóa bằng đun sôi hoặc $\\text{Ca(OH)}_2$ vừa đủ; vĩnh cửu ($\\text{Cl}^-, \\text{SO}_4^{2-}$) dùng $\\text{Na}_2\\text{CO}_3 / \\text{Na}_3\\text{PO}_4$.",
-      "**Bẫy chết người:** Đảo ngược cực Pin điện và Bình điện phân: Pin Galvani Anode là cực âm, Bình điện phân Anode nối cực dương nguồn — nhưng **bản chất không đổi**: Anode luôn là oxi hóa, Cathode luôn là khử!"
+      "**Bẫy chết người:** Đảo ngược cực Pin điện và Bình điện phân: Pin Galvani Anode là cực âm, Bình điện phân Anode nối cực dương nguồn — nhưng **bản chất không đổi**: Anode luôn là oxi hóa, Cathode luôn là khử!",
+      "**Điện phân rút màng ngăn:** Sau khi ngắt dòng điện mới rút màng ngăn và khuấy đều, $\\text{H}^+$ sinh ra ở anode và $\\text{OH}^-$ sinh ra ở cathode sẽ trung hòa nhau: so sánh $n_{\\text{H}^+}$ và $n_{\\text{OH}^-}$ để kết luận $\\text{pH}$ dung dịch sau cùng."
     ],
     "miniExample": "Sản xuất $5,4\\text{ tấn}$ $\\text{Al}$ ($n_{\\text{Al}} = 0,2\\text{ Mmol}$) cần $n_{\\text{Al}_2\\text{O}_3\\text{ lý thuyết}} = 0,1\\text{ Mmol}$. Nếu quặng bauxite chứa $60\\%$ $\\text{Al}_2\\text{O}_3$ và hiệu suất $85\\%$, khối lượng quặng cần dùng là $m_{\\text{quặng}} = \\frac{0,1 \\times 102}{0,6 \\times 0,85} = 20,0\\text{ tấn}$."
   },
@@ -194,6 +195,18 @@
       ],
       "correctIndex": 1,
       "explanation": "Bước 1: $n_e = \\frac{2,5 \\times 7720}{96\\,500} = 0,20\\text{ mol}$. Số mol ion ban đầu: $n_{\\text{Cu}^{2+}} = 0,08\\text{ mol}$; $n_{\\text{Cl}^-} = 0,12\\text{ mol}$.\nBước 2: Tại cathode ($-$): $\\text{Cu}^{2+}$ nhận $0,16\\text{ mol e} < 0,20\\text{ mol} \\implies$ lượng electron dư ($0,04\\text{ mol}$) khử $\\text{H}_2\\text{O}$ tạo $0,04\\text{ mol OH}^-$.\nBước 3: Tại anode ($+$): $\\text{Cl}^-$ nhường $0,12\\text{ mol e} < 0,20\\text{ mol} \\implies$ lượng electron dư ($0,08\\text{ mol}$) oxi hóa $\\text{H}_2\\text{O}$ sinh ra $0,08\\text{ mol H}^+$.\nBước 4: Sau trung hòa $\\text{H}^+$ và $\\text{OH}^-$, $n_{\\text{H}^+\\text{ dư}} = 0,08 - 0,04 = 0,04\\text{ mol} \\implies [\\text{H}^+] = \\frac{0,04}{0,2} = 0,2\\text{ M} \\implies \\text{pH} = -\\log(0,2) \\approx 0,7$.\nĐáp án 1,0 và 2,0 sai do tính nhầm nồng độ $\\text{H}^+$ dư; 13,0 sai do nhầm môi trường kiềm."
+    },
+    {
+      "id": "hh12-c17b-q11",
+      "question": "[M3 — Điện phân có màng ngăn] Điện phân $200\\text{ mL}$ dung dịch chứa $\\text{CuSO}_4\\text{ }0{,}5\\text{ M}$ và $\\text{NaCl }0{,}8\\text{ M}$ bằng điện cực trơ, có màng ngăn xốp, cường độ $I = 5\\text{ A}$ trong $5790\\text{ s}$ (hiệu suất $100\\%$). Độ giảm khối lượng của dung dịch sau điện phân bằng bao nhiêu gam?",
+      "options": [
+        "$11{,}60\\text{ g}$",
+        "$12{,}45\\text{ g}$",
+        "$13{,}30\\text{ g}$",
+        "$14{,}10\\text{ g}$"
+      ],
+      "correctIndex": 2,
+      "explanation": "$n_{\\text{Cu}^{2+}} = 0{,}10\\text{ mol}$, $n_{\\text{Cl}^-} = 0{,}16\\text{ mol}$, $n_e = \\frac{5\\cdot 5790}{96\\,500} = 0{,}30\\text{ mol}$. Tại cathode: $\\text{Cu}^{2+}$ nhận $0{,}20\\text{ mol }e$ tạo $0{,}10\\text{ mol Cu}$ ($6{,}4\\text{ g}$), còn $0{,}10\\text{ mol }e$ khử nước tạo $0{,}05\\text{ mol H}_2$ ($0{,}1\\text{ g}$). Tại anode: $\\text{Cl}^-$ nhường $0{,}16\\text{ mol }e$ tạo $0{,}08\\text{ mol Cl}_2$ ($5{,}68\\text{ g}$), còn $0{,}14\\text{ mol }e$ oxi hóa nước tạo $0{,}035\\text{ mol O}_2$ ($1{,}12\\text{ g}$). Tổng $\\Delta m_{\\text{dd}} = 6{,}4 + 0{,}1 + 5{,}68 + 1{,}12 = 13{,}30\\text{ g}$."
     }
   ],
   "visualModelIds": [

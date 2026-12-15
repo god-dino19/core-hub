@@ -147,6 +147,18 @@
       ],
       "correctIndex": 1,
       "explanation": "Đại hội Quốc dân Tân Trào (16–17/8/1945) tán thành Tổng khởi nghĩa, thông qua 10 chính sách lớn của Việt Minh, quy định Quốc kỳ (cờ đỏ sao vàng), Quốc ca (Tiến quân ca) và lập Ủy ban Dân tộc giải phóng Việt Nam."
+    },
+    {
+      "id": "ls12-cd13-q10",
+      "question": "[M3 — Thời cơ lịch sử] Vì sao khoảng thời gian từ khi phát xít Nhật đầu hàng Đồng minh (15/8/1945) đến trước khi quân Đồng minh kéo vào Đông Dương (đầu tháng 9/1945) được đánh giá là \"thời cơ ngàn năm có một\" của Cách mạng tháng Tám?",
+      "options": [
+        "Kẻ thù trực tiếp là phát xít Nhật đã gục ngã, chính quyền tay sai rệu rã, trong khi các thế lực đế quốc mới chưa kịp kéo vào.",
+        "Quân đội Đồng minh cam kết trao trả độc lập ngay lập tức cho Việt Nam nếu nhân dân nổi dậy.",
+        "Thực dân Pháp đã từ bỏ hoàn toàn âm mưu quay trở lại xâm lược Đông Dương.",
+        "Lực lượng vũ trang của ta đã lớn mạnh áp đảo quân đội Nhật về trang bị kĩ thuật."
+      ],
+      "correctIndex": 0,
+      "explanation": "Khoảng trống quyền lực lịch sử từ 15/8 đến đầu 9/1945 là điều kiện khách quan thuận lợi nhất trước khi quân Trung Hoa Dân quốc, quân Anh và thực dân Pháp tiến vào Đông Dương."
     }
   ],
   "visualModelId": "hist-timeline-builder",

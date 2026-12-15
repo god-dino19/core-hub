@@ -45,6 +45,11 @@
       "label": "Phân dạng & Ví dụ mẫu — Dạng 3: Cực trị khoảng cách điểm đến mặt cầu & mặt phẳng",
       "latex": "\\min_{M\\in(P)} (MA + MB) = A'B \\; (A, B \\text{ cùng phía}); \\qquad \\min_{M\\in(S)} MA = |IA - R|",
       "note": "**Phương pháp 3 bước:**\n- **Bước 1:** Kiểm tra vị trí tương đối: tính $IA$ so với $R$ (đối với mặt cầu), hoặc thay $A, B$ vào vế trái $(P)$ xét dấu tích $f(A)\\cdot f(B)$ (đối với mặt phẳng).\n- **Bước 2:** Nếu $A, B$ cùng phía với $(P)$, tìm hình chiếu $H$ của $A$ lên $(P)$ và lấy đối xứng $A' = 2H - A$.\n- **Bước 3:** Kết luận cực trị: $MA + MB \\ge A'B$ (khi $M = A'B \\cap (P)$), hoặc $\\min MA = |IA - R|, \\max MA = IA + R$."
+    },
+    {
+      "label": "Dạng M3 — Tâm tỉ cự & Cực trị trên Mặt cầu",
+      "latex": "\\sum k_i MA_i^2 = \\left(\\sum k_i\\right) MG^2 + \\sum k_i GA_i^2 \\quad \\text{với } \\sum k_i \\overrightarrow{GA_i} = \\vec{0}",
+      "note": "**Phương pháp 3 bước:** (1) Tìm tâm tỉ cự $G = \\frac{\\sum k_i A_i}{\\sum k_i}$; (2) Tính hằng số $\\sum k_i GA_i^2$; (3) Đưa về cực trị khoảng cách từ $G$ tới mặt cầu $(S)$: $\\min MG = |IG - R|$."
     }
   ],
   "hsaStream": {
@@ -190,6 +195,18 @@
       ],
       "correctIndex": 0,
       "explanation": "Khoảng cách từ tâm phát sóng $I(0; 0; 3)$ đến mặt sàn $(Oxy): z = 0$ là $h = 3\\text{ m}$. Giao của khối cầu phủ sóng với mặt sàn là hình tròn có bán kính $r = \\sqrt{R^2 - h^2} = \\sqrt{5^2 - 3^2} = 4\\text{ m}$. Diện tích vùng phủ sóng trên mặt sàn là $S = \\pi r^2 = 16\\pi\\;(\\text{m}^2)$, suy ra $k = 16$. Phương án $25$ lấy nhầm $R^2$; $4$ là bán kính $r$."
+    },
+    {
+      "id": "t12-cd21-2-q11",
+      "question": "[M3 — Tâm tỉ cự Oxyz] Trong không gian $Oxyz$, cho mặt cầu $(S): (x-1)^2 + (y-2)^2 + (z+1)^2 = 4$ và hai điểm $A(3; 0; -1)$, $B(6; 3; -1)$. Giá trị nhỏ nhất của biểu thức $P = MA^2 + 2MB^2$ khi $M \\in (S)$ bằng bao nhiêu?",
+      "options": [
+        "$18$",
+        "$20$",
+        "$24$",
+        "$30$"
+      ],
+      "correctIndex": 2,
+      "explanation": "Mặt cầu $(S)$ có tâm $I(1; 2; -1)$, bán kính $R = 2$. Tâm tỉ cự $G$ thỏa $\\overrightarrow{GA} + 2\\overrightarrow{GB} = \\vec{0} \\Rightarrow G = \\frac{A + 2B}{3} = (5; 2; -1)$. Ta có $GA^2 = (-2)^2 + (-2)^2 + 0 = 8$, $GB^2 = 1^2 + 1^2 + 0 = 2 \\Rightarrow GA^2 + 2GB^2 = 12$. Khoảng cách $IG = 4 > R = 2 \\Rightarrow \\min MG = IG - R = 2$. Do đó $\\min P = 3\\cdot (\\min MG)^2 + 12 = 3\\cdot 4 + 12 = 24$."
     }
   ],
   "visualModelIds": [

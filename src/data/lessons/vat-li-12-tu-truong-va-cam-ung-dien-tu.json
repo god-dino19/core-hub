@@ -59,7 +59,8 @@
       "Tăng điện áp truyền tải $k$ lần giúp giảm hao phí tỏa nhiệt trên dây $k^2$ lần.",
       "**Nhận diện 5 giây:** Khung dây quay đều trong từ trường hoặc từ thông $\\Phi(t)$ biến thiên, tính $e_c$, $I_c$ hoặc lực từ $F = BIL\\sin\\theta$.",
       "**Bản chất & Mẹo:** $e_c = -\\frac{\\Delta\\Phi}{\\Delta t}$ (Lenz: chống lại sự biến thiên). Khung $N$ vòng quay $\\omega$: $\\Phi_0 = NBS$, $E_0 = \\omega NBS$. Trên đồ thị $\\Phi(t)$ là đoạn thẳng, $|e_c|$ chính là trị tuyệt đối **độ dốc** đoạn thẳng đó.",
-      "**Bẫy chết người:** Nhầm góc giữa $\\vec{B}$ và **mặt phẳng khung** ($\\beta$) với góc $\\alpha$ giữa $\\vec{B}$ và **pháp tuyến $\\vec{n}$** ($\\alpha = 90^\\circ - \\beta$); nhầm giá trị hiệu dụng $I, U$ (trên ampe kế/vôn kế) với cực đại $I_0, U_0$ (lệch $\\sqrt{2}$ lần)."
+      "**Bẫy chết người:** Nhầm góc giữa $\\vec{B}$ và **mặt phẳng khung** ($\\beta$) với góc $\\alpha$ giữa $\\vec{B}$ và **pháp tuyến $\\vec{n}$** ($\\alpha = 90^\\circ - \\beta$); nhầm giá trị hiệu dụng $I, U$ (trên ampe kế/vôn kế) với cực đại $I_0, U_0$ (lệch $\\sqrt{2}$ lần).",
+      "**Vuông pha $\\Phi(t)$ và $e(t)$:** Suất điện động $e$ trễ pha $\\frac{\\pi}{2}$ so với $\\Phi$. Nếu tại $t=0$, $\\Phi = \\frac{\\Phi_0}{2}$ và đang giảm ($\\varphi_\\Phi = +\\frac{\\pi}{3}$) thì pha ban đầu của $e$ là $\\varphi_e = +\\frac{\\pi}{3} - \\frac{\\pi}{2} = -\\frac{\\pi}{6}$; hệ thức độc lập $\\left(\\frac{\\Phi}{\\Phi_0}\\right)^2 + \\left(\\frac{e}{E_0}\\right)^2 = 1$."
     ],
     "miniExample": "Khung $N = 100$ vòng, $S = 200\\text{ cm}^2 = 0{,}02\\text{ m}^2$ có $B$ giảm đều từ $0{,}5\\text{ T}$ về $0$ trong $0{,}1\\text{ s}$ sinh $|e_c| = 100\\cdot 0{,}02\\cdot \\frac{0{,}5}{0{,}1} = 10\\text{ V}$."
   },
@@ -193,6 +194,18 @@
       ],
       "correctIndex": 0,
       "explanation": "(a) Đúng: $P = N B L I$ tỉ lệ thuận với $I$. (b) Đúng: $B = \\frac{mg}{NIL} = \\frac{0{,}003\\cdot 10}{100\\cdot 0{,}20\\cdot 0{,}10} = 0{,}015\\text{ T} = 15\\text{ mT}$. (c) Đúng: theo quy tắc bàn tay trái, đảo chiều $I$ làm lực từ đảo chiều hướng lên. (d) Sai: khi mặt phẳng khung song song với $\\vec{B}$, cạnh dưới $L$ nằm dọc theo đường sức từ ($\\alpha = 0^\\circ$) nên lực từ bằng $0$."
+    },
+    {
+      "id": "vl12-c14-q11",
+      "question": "[M3 — Đồ thị $\\Phi(t)$ & Công suất] Một khung dây phẳng kín gồm $200$ vòng, diện tích mỗi vòng $250\\text{ cm}^2$, điện trở tổng cộng $5\\text{ }\\Omega$, quay đều trong từ trường $B = 0{,}2\\text{ T}$. Đồ thị từ thông $\\Phi(t)$ qua khung có chu kì $T = 0{,}04\\text{ s}$; tại $t = 0$, $\\Phi = 0{,}5\\text{ Wb}$ và đang giảm. Phát biểu nào sau đây **SAI**?",
+      "options": [
+        "Từ thông cực đại qua khung dây bằng $1{,}0\\text{ Wb}$ và $\\omega = 50\\pi\\text{ rad/s}$.",
+        "Biểu thức suất điện động cảm ứng là $e = 50\\pi\\cos\\left(50\\pi t + \\frac{\\pi}{6}\\right)\\text{ (V)}$.",
+        "Tại thời điểm $t = \\frac{1}{300}\\text{ s}$, suất điện động cảm ứng đạt giá trị cực đại dương.",
+        "Công suất tỏa nhiệt trung bình trên khung dây xấp xỉ $2467{,}4\\text{ W}$."
+      ],
+      "correctIndex": 1,
+      "explanation": "$\\Phi_0 = NBS = 200\\cdot 0{,}2\\cdot 0{,}025 = 1{,}0\\text{ Wb}$, $\\omega = \\frac{2\\pi}{0{,}04} = 50\\pi\\text{ rad/s}$. Tại $t=0$, $\\Phi = 0{,}5 = \\frac{\\Phi_0}{2}$ và đang giảm nên $\\varphi_\\Phi = +\\frac{\\pi}{3}$. Do $e$ trễ pha $\\frac{\\pi}{2}$ so với $\\Phi$, pha ban đầu của $e$ phải là $\\frac{\\pi}{3} - \\frac{\\pi}{2} = -\\frac{\\pi}{6}$, tức $e = 50\\pi\\cos\\left(50\\pi t - \\frac{\\pi}{6}\\right)\\text{ (V)}$ (phương án B viết $+\\frac{\\pi}{6}$ là sai). Công suất $P = \\frac{E_0^2}{2R} = \\frac{(50\\pi)^2}{10} \\approx 2467{,}4\\text{ W}$."
     }
   ],
   "visualModelIds": [

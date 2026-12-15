@@ -59,7 +59,8 @@
       "Bẫy 3: Trong bài toán nhà máy điện hạt nhân, nhớ chia hiệu suất $H$ để đổi từ công suất điện sang công suất nhiệt.",
       "**Nhận diện 5 giây:** Phản ứng hạt nhân tỏa/thu năng lượng, độ hụt khối $\\Delta m$, năng lượng liên kết riêng $E_{\\text{lkr}} = \\frac{E_{\\text{lk}}}{A}$ (đỉnh bền vững ở $^{56}\\text{Fe}$, $50 \\le A \\le 80$), độ phóng xạ $H = \\lambda N$.",
       "**Mẹo giải nhanh:** $\\Delta E = (m_{\\text{trước}} - m_{\\text{sau}})c^2$ ($1\\text{ u} \\approx 931,5\\text{ MeV}/c^2$; $\\Delta E > 0$ là tỏa). Phóng xạ: $N = N_0 2^{-t/T} = N_0 e^{-\\lambda t}$ với $\\lambda = \\frac{\\ln 2}{T}$. Tính $H = \\frac{\\ln 2}{T}\\cdot\\frac{m}{M}N_A$ ra $\\text{Bq}$ phải đổi $T$ từ năm sang **giây** ($365,25\\times 24\\times 3600\\text{ s}$); $1\\text{ Ci} = 3,7\\cdot 10^{10}\\text{ Bq}$.",
-      "**Bẫy chết người:** (1) Nhầm **còn lại** $N = N_0 2^{-k}$ với **đã phân rã** $\\Delta N = N_0(1 - 2^{-k})$; (2) Dùng khối lượng nguyên tử thay cho hạt nhân khi tính $\\Delta m$ (nếu đề cho khối lượng nguyên tử thì dùng $m(^1_1\\text{H})$ thay $m_p$); (3) Quên đổi $T$ sang giây và quên tỉ lệ đồng vị tự nhiên (như $^{40}\\text{K}$ chỉ chiếm $0,0117\\%$ tổng Kali)."
+      "**Bẫy chết người:** (1) Nhầm **còn lại** $N = N_0 2^{-k}$ với **đã phân rã** $\\Delta N = N_0(1 - 2^{-k})$; (2) Dùng khối lượng nguyên tử thay cho hạt nhân khi tính $\\Delta m$ (nếu đề cho khối lượng nguyên tử thì dùng $m(^1_1\\text{H})$ thay $m_p$); (3) Quên đổi $T$ sang giây và quên tỉ lệ đồng vị tự nhiên (như $^{40}\\text{K}$ chỉ chiếm $0,0117\\%$ tổng Kali).",
+      "**Bẫy khối lượng hạt con & Tỉ lệ thức dịch thời gian:** Khối lượng hạt con tạo thành phải nhân hệ số khối: $m_{\\text{con}} = m_{\\text{mẹ phân rã}} \\cdot \\frac{A_{\\text{con}}}{A_{\\text{mẹ}}}$. Khi biết tỉ số $\\frac{N_{\\text{con}}}{N_{\\text{mẹ}}}$ tại $t_1$, sau thêm $\\Delta t$ có ngay $\\frac{N_{\\text{con}}}{N_{\\text{mẹ}}}(t_1+\\Delta t) = \\left(1 + \\frac{N_{\\text{con}}}{N_{\\text{mẹ}}}(t_1)\\right)2^{\\Delta t/T} - 1$ mà không cần tìm $t_1$."
     ],
     "miniExample": "Iodine-131 có $T = 8\\text{ ngày}$. Sau $24\\text{ ngày} = 3T$, còn lại $2^{-3} = 12{,}5\\%$, đã phân rã $100\\% - 12{,}5\\% = 87{,}5\\%$."
   },
@@ -193,6 +194,18 @@
       ],
       "correctIndex": 0,
       "explanation": "(a) Đúng: từ $H = H_0 e^{-\\lambda t} \\Rightarrow \\ln H = \\ln H_0 - \\lambda t$. (b) Đúng: sau $24 = 3T$, $H = \\frac{3{,}2\\cdot 10^8}{2^3} = 4{,}0\\cdot 10^7\\text{ Bq}$. (c) Đúng: $\\lambda = \\frac{\\ln 2}{8\\cdot 86\\,400} \\approx 1{,}00\\cdot 10^{-6}\\text{ s}^{-1}$. (d) Sai: quá trình phóng xạ tự phát không phụ thuộc vào nhiệt độ môi trường."
+    },
+    {
+      "id": "vl12-c15-q11",
+      "question": "[M3 — Tỉ lệ thức phóng xạ] Đồng vị phóng xạ $^{210}_{84}\\text{Po}$ phát tia $\\alpha$ biến đổi thành hạt nhân chì bền $^{206}_{82}\\text{Pb}$ với chu kì bán rã $138\\text{ ngày}$. Tại thời điểm $t_1$, tỉ số số hạt nhân $\\text{Pb}$ tạo thành và số hạt nhân $\\text{Po}$ còn lại bằng $0{,}25$. Sau thời điểm $t_1$ đúng $276\\text{ ngày}$, tỉ số khối lượng chì và khối lượng poloni trong mẫu bằng bao nhiêu?",
+      "options": [
+        "$4{,}00$",
+        "$4{,}25$",
+        "$4{,}33$",
+        "$3{,}92$"
+      ],
+      "correctIndex": 3,
+      "explanation": "Tại $t_1$: $\\frac{N_{\\text{Pb}}}{N_{\\text{Po}}} = 2^{t_1/T} - 1 = 0{,}25 \\Rightarrow 2^{t_1/T} = 1{,}25$. Sau thêm $\\Delta t = 276 = 2T$, ta có $2^{(t_1+\\Delta t)/T} = 1{,}25\\cdot 2^2 = 5 \\Rightarrow \\frac{N_{\\text{Pb}}}{N_{\\text{Po}}} = 5 - 1 = 4$. Chuyển sang tỉ số khối lượng: $\\frac{m_{\\text{Pb}}}{m_{\\text{Po}}} = 4 \\cdot \\frac{206}{210} \\approx 3{,}92$. (Lưu ý: nhiều bạn quên nhân $\\frac{206}{210}$ hoặc nhầm cộng $0{,}25$ ra $4{,}25$)."
     }
   ],
   "visualModelIds": [

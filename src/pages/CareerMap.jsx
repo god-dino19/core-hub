@@ -23,6 +23,7 @@ import {
 import {
   EXAM_TIMELINE_2027,
   CIRCULAR_06_RULES,
+  ADMISSION_SHIFTS_2027,
   NO_HSA_TSA_WARNINGS,
   SCHOOL_SYSTEM_GROUPS,
   KEY_SCHOOL_THRESHOLDS,
@@ -137,7 +138,7 @@ export default function CareerMap({ targets, onSetTargets }) {
           <div className="space-y-1.5">
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-violet-500/10 border border-violet-400/30 text-violet-700 dark:text-violet-300 text-xs font-mono font-bold">
               <Compass className="w-3.5 h-3.5" />
-              THÔNG TƯ 06/2026/TT-BGDĐT • GIAI ĐOẠN 2026–2028
+              THÔNG TƯ 95/2026/TT-BGDĐT (SỬA ĐỔI TT 06) • TUYỂN SINH 2027–2028
             </div>
             <h1 className="text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-900 dark:text-white">
               Bản Đồ Ngành Nghề &amp; Chiến Lược Xét Tuyển HSA – TSA
@@ -647,7 +648,7 @@ export default function CareerMap({ targets, onSetTargets }) {
           <section className="bento-card p-5 sm:p-6 border border-rose-500/35 bg-rose-500/5 space-y-3">
             <div className="flex items-center gap-2 text-rose-700 dark:text-rose-300 font-extrabold text-sm sm:text-base">
               <Ban className="w-5 h-5 shrink-0" />
-              Cảnh báo: 3 Trường Tốp Đầu KHÔNG Xét HSA / TSA Năm 2026
+              Cảnh báo: Trường Tốp Đầu KHÔNG Xét HSA / TSA (Cập nhật 2027)
             </div>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-3">
               {NO_HSA_TSA_WARNINGS.map((w) => (
@@ -702,10 +703,10 @@ export default function CareerMap({ targets, onSetTargets }) {
             ))}
           </section>
 
-          {/* 5 Circular 06 Rules */}
+          {/* 6 Circular 95/2026 Rules */}
           <section className="space-y-3">
             <h2 className="text-base sm:text-lg font-extrabold text-slate-900 dark:text-white">
-              5 Quy Tắc Cốt Lõi Theo Thông Tư 06/2026/TT-BGDĐT
+              6 Quy Định Cốt Lõi Theo Thông Tư 95/2026/TT-BGDĐT (2027–2028)
             </h2>
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
               {CIRCULAR_06_RULES.map((rule) => (
@@ -722,6 +723,50 @@ export default function CareerMap({ targets, onSetTargets }) {
                   </div>
                 </div>
               ))}
+            </div>
+          </section>
+
+          {/* 2027 Admission Shifts Table (9 Top Schools) */}
+          <section className="bento-card p-5 sm:p-6 space-y-4">
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <h2 className="text-base sm:text-lg font-extrabold text-slate-900 dark:text-white">
+                Biến Động Tuyển Sinh 2027 (Giữ / Bỏ HSA – TSA tại 9 Trường Tốp Đầu)
+              </h2>
+              <span className="font-mono text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-amber-500/15 text-amber-700 dark:text-amber-300 border border-amber-500/30">
+                Cập nhật 15/12/2026
+              </span>
+            </div>
+            <div className="overflow-x-auto">
+              <table className="w-full text-left border-collapse text-xs">
+                <thead>
+                  <tr className="border-b border-slate-200 dark:border-white/10 text-slate-500 dark:text-slate-400 font-mono">
+                    <th className="py-2.5 pr-4">Trường Đại học</th>
+                    <th className="py-2.5 pr-4">Trạng thái 2027</th>
+                    <th className="py-2.5 pr-4">Xét HSA</th>
+                    <th className="py-2.5 pr-4">Xét TSA</th>
+                    <th className="py-2.5">Điểm mới 2027 &amp; Cảnh báo Thông tư 95</th>
+                  </tr>
+                </thead>
+                <tbody className="divide-y divide-slate-200/70 dark:divide-white/5">
+                  {ADMISSION_SHIFTS_2027.map((row) => (
+                    <tr key={row.school} className="align-top">
+                      <td className="py-3 pr-4 font-extrabold text-slate-900 dark:text-white whitespace-nowrap">
+                        {row.school}
+                      </td>
+                      <td className="py-3 pr-4 text-slate-600 dark:text-slate-300 whitespace-nowrap">
+                        {row.status}
+                      </td>
+                      <td className="py-3 pr-4 font-mono font-bold text-cyan-700 dark:text-cyan-300 whitespace-nowrap">
+                        {row.hsa2027}
+                      </td>
+                      <td className="py-3 pr-4 font-mono font-bold text-rose-700 dark:text-rose-300 whitespace-nowrap">
+                        {row.tsa2027}
+                      </td>
+                      <td className="py-3 text-slate-600 dark:text-slate-300">{row.highlight}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
             </div>
           </section>
 

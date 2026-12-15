@@ -46,6 +46,11 @@
       "label": "Phân dạng & Ví dụ mẫu — Dạng 3: Tích phân từng phần & tích phân hàm ẩn",
       "latex": "\\int_a^b u\\,dv = \\left.uv\\right|_a^b - \\int_a^b v\\,du",
       "note": "**Phương pháp 3 bước:**\n- **Bước 1:** Đặt $u$ và $dv$ theo thứ tự ưu tiên **Nhất log – Nhì đa – Tam lượng – Tứ mũ** (với hàm ẩn $x f'(x)$, luôn đặt $u = x, dv = f'(x)\\,dx$).\n- **Bước 2:** Tính $du$ (lấy đạo hàm $u$) và $v$ (lấy nguyên hàm $dv$).\n- **Bước 3:** Ráp vào công thức từng phần $\\left.uv\\right|_a^b - \\int_a^b v\\,du$ và thay các giả thiết tích phân đề bài cho."
+    },
+    {
+      "label": "Dạng M3 — Nhân tử tích phân cho Hàm ẩn $f'(x) + P(x)f(x) = Q(x)$",
+      "latex": "e^{\\int P(x)\\,dx} \\left[ f'(x) + P(x)f(x) \\right] = \\left( f(x) \\cdot e^{\\int P(x)\\,dx} \\right)'",
+      "note": "**Mẹo 3 bước:** Nhân hai vế với nhân tử tích phân $e^{\\int P(x)\\,dx}$ để gộp vế trái thành đạo hàm tích, lấy nguyên hàm tìm $f(x)$ từ điều kiện $f(x_0)$, rồi bấm tích phân trực tiếp."
     }
   ],
   "hsaStream": {
@@ -191,6 +196,18 @@
       ],
       "correctIndex": 0,
       "explanation": "Ô tô dừng hẳn khi $v(t) = 0 \\Leftrightarrow 20 - 4t = 0 \\Leftrightarrow t = 5$ (giây). Quãng đường đi được là $S = \\int_0^5 (20 - 4t)\\,dt = \\left.(20t - 2t^2)\\right|_0^5 = 100 - 50 = 50\\text{ m}$. Phương án $100$ quên trừ $2t^2$; $25$ nhầm quãng đường bằng $\\frac{1}{2}v(0)t$ sai hệ số."
+    },
+    {
+      "id": "t12-cd20a-q11",
+      "question": "[M3 — Tích phân hàm ẩn] Cho hàm số $f(x)$ có đạo hàm liên tục trên $\\mathbb{R}$ thỏa mãn $f'(x) + f(x) = (2x + 1)e^{-x}$ với mọi $x \\in \\mathbb{R}$ và $f(0) = 1$. Giá trị của tích phân $I = \\int_0^1 f(x)\\,dx$ bằng:",
+      "options": [
+        "$2 - \\frac{3}{e}$",
+        "$4 - \\frac{8}{e}$",
+        "$3 - \\frac{6}{e}$",
+        "$4 - \\frac{5}{e}$"
+      ],
+      "correctIndex": 1,
+      "explanation": "Nhân hai vế với $e^x$ thu được $[e^x f(x)]' = 2x + 1$. Nguyên hàm hai vế: $e^x f(x) = x^2 + x + C$; thay $f(0) = 1 \\Rightarrow C = 1 \\Rightarrow f(x) = (x^2 + x + 1)e^{-x}$. Tích phân từng phần: $\\int_0^1 (x^2 + x + 1)e^{-x}\\,dx = \\left[-(x^2 + 3x + 4)e^{-x}\\right]_0^1 = 4 - \\frac{8}{e}$."
     }
   ],
   "visualModelIds": [

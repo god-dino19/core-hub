@@ -59,7 +59,8 @@
       "**Nhận diện 5 giây:** Đồ thị nhiệt độ theo thời gian (hoặc $Q$) gồm đoạn dốc lên xen kẽ đoạn **nằm ngang** (nóng chảy $0^\\circ\\text{C}$, sôi $100^\\circ\\text{C}$), hoặc $\\Delta U = A + Q$.",
       "**Bản chất dễ hiểu:** Đoạn dốc lên: nhiệt làm **tăng động năng phân tử** ($Q = mc\\Delta T$). Đoạn nằm ngang: nhiệt độ không đổi vì nhiệt dùng phá vỡ liên kết (**tăng thế năng phân tử**) khi chuyển thể ($Q = \\lambda m$ hoặc $Q = Lm$).",
       "**Mẹo giải nhanh:** Dùng $Q_{\\text{thu}} = H\\cdot P\\cdot t$. Khi $P$ không đổi và trục hoành là $t$, tỉ số nhiệt dung riêng hoặc nhiệt ẩn bằng đúng tỉ số khoảng thời gian $\\Delta t$ tương ứng.",
-      "**Bẫy chết người:** **Bẫy Đổi Đơn Vị SI & Quy ước Chết người:** (1) $T(\\text{K}) = t(^\\circ\\text{C}) + 273$; (2) $1\\text{ lít} = 10^{-3}\\text{ m}^3$, $1\\text{ cm}^2 = 10^{-4}\\text{ m}^2$, $1\\text{ atm} \\approx 1,013\\cdot 10^5\\text{ Pa}$; (3) Trong $\\Delta U = A + Q$: Hệ nhận ($Q > 0, A > 0$), Hệ tỏa/thực hiện công ($Q < 0, A < 0$); (4) Góc $\\alpha$ trong $\\Phi = BS\\cos\\alpha$ là góc giữa $\\vec{B}$ và **pháp tuyến $\\vec{n}$** (nếu cho góc $\\beta$ với mặt khung thì $\\alpha = 90^\\circ - \\beta$). Ngoài ra hay quên nhiệt chuyển thể ở đoạn nằm ngang và quên đổi $\\text{J/(g}\\cdot\\text{K)}$ sang $\\text{J/(kg}\\cdot\\text{K)}$."
+      "**Bẫy chết người:** **Bẫy Đổi Đơn Vị SI & Quy ước Chết người:** (1) $T(\\text{K}) = t(^\\circ\\text{C}) + 273$; (2) $1\\text{ lít} = 10^{-3}\\text{ m}^3$, $1\\text{ cm}^2 = 10^{-4}\\text{ m}^2$, $1\\text{ atm} \\approx 1,013\\cdot 10^5\\text{ Pa}$; (3) Trong $\\Delta U = A + Q$: Hệ nhận ($Q > 0, A > 0$), Hệ tỏa/thực hiện công ($Q < 0, A < 0$); (4) Góc $\\alpha$ trong $\\Phi = BS\\cos\\alpha$ là góc giữa $\\vec{B}$ và **pháp tuyến $\\vec{n}$** (nếu cho góc $\\beta$ với mặt khung thì $\\alpha = 90^\\circ - \\beta$). Ngoài ra hay quên nhiệt chuyển thể ở đoạn nằm ngang và quên đổi $\\text{J/(g}\\cdot\\text{K)}$ sang $\\text{J/(kg}\\cdot\\text{K)}$.",
+      "**Tỉ lệ dốc & Ẩn nhiệt nước:** Nhiệt dung riêng nước đá ($2100$) bằng nửa nước lỏng ($4200$) nên đoạn tăng nhiệt nước đá trên đồ thị $T(Q)$ dốc gấp đôi đoạn nước lỏng; nhiệt hóa hơi riêng $L$ lớn gấp $6{,}77$ lần $\\lambda$ nên đoạn sôi dài áp đảo."
     ],
     "miniExample": "Ấm điện $1250\\text{ W}$ hiệu suất $80\\%$ ($\\mathcal{P}_{ci} = 1000\\text{ W}$) đun $1\\text{ kg}$ nước từ $20^\\circ\\text{C}$ và hóa hơi $100\\text{ g}$ cần $Q_{ci} = 336\\,000 + 226\\,000 = 562\\,000\\text{ J} \\Rightarrow t = 562\\text{ s}$."
   },
@@ -69,7 +70,8 @@
       "Trên đồ thị $t(\\tau)$: đoạn xiên ứng với $Q = mc\\Delta t$ có độ dốc $\\frac{\\mathcal{P}}{mc}$ nhỏ hơn khi $c$ lớn hơn; đoạn nằm ngang ứng với nóng chảy hoặc sôi.",
       "Do luôn có nhiệt tỏa ra môi trường ($Q_{\\text{cấp}} = Q_{\\text{thực}} + Q_{\\text{hao phí}}$), giá trị $L_{\\text{đo}} = \\frac{\\overline{\\mathcal{P}}\\Delta\\tau}{\\Delta m}$ luôn **lớn hơn** giá trị thực tế.",
       "**Đọc đồ thị chuyển thể:** Đoạn dốc $\\to$ tăng động năng ($Q = mc\\Delta T$); đoạn nằm ngang $\\to$ tăng thế năng ($Q = \\lambda m$ hoặc $Lm$). Khi $P$ không đổi, $\\Delta Q \\propto \\Delta t$.",
-      "**Bẫy chết người:** **Bẫy Đổi Đơn Vị SI & Quy ước Chết người:** (1) $T(\\text{K}) = t(^\\circ\\text{C}) + 273$; (2) $1\\text{ lít} = 10^{-3}\\text{ m}^3$, $1\\text{ cm}^2 = 10^{-4}\\text{ m}^2$, $1\\text{ atm} \\approx 1,013\\cdot 10^5\\text{ Pa}$; (3) Trong $\\Delta U = A + Q$: Hệ nhận ($Q > 0, A > 0$), Hệ tỏa/thực hiện công ($Q < 0, A < 0$); (4) Góc $\\alpha$ trong $\\Phi = BS\\cos\\alpha$ là góc giữa $\\vec{B}$ và **pháp tuyến $\\vec{n}$** (nếu cho góc $\\beta$ với mặt khung thì $\\alpha = 90^\\circ - \\beta$)."
+      "**Bẫy chết người:** **Bẫy Đổi Đơn Vị SI & Quy ước Chết người:** (1) $T(\\text{K}) = t(^\\circ\\text{C}) + 273$; (2) $1\\text{ lít} = 10^{-3}\\text{ m}^3$, $1\\text{ cm}^2 = 10^{-4}\\text{ m}^2$, $1\\text{ atm} \\approx 1,013\\cdot 10^5\\text{ Pa}$; (3) Trong $\\Delta U = A + Q$: Hệ nhận ($Q > 0, A > 0$), Hệ tỏa/thực hiện công ($Q < 0, A < 0$); (4) Góc $\\alpha$ trong $\\Phi = BS\\cos\\alpha$ là góc giữa $\\vec{B}$ và **pháp tuyến $\\vec{n}$** (nếu cho góc $\\beta$ với mặt khung thì $\\alpha = 90^\\circ - \\beta$).",
+      "**Bẫy cộng dồn mốc thời điểm $\\tau$:** Khi đề hỏi \"tại thời điểm $\\tau = 600\\text{ s}$\" hay \"thời điểm nóng chảy hoàn toàn\", phải cộng dồn thời gian các giai đoạn trước đó ($\\tau_{\\text{kết thúc}} = \\tau_1 + \\Delta\\tau_2$), tránh lấy nhầm $\\Delta\\tau_2$."
     ],
     "miniExample": "Bỏng hơi nước $100^\\circ\\text{C}$ nguy hiểm hơn bỏng nước sôi $100^\\circ\\text{C}$ vì hơi ngưng tụ tỏa thêm nhiệt hóa hơi khổng lồ $L = 2{,}26\\cdot 10^6\\text{ J/kg}$."
   },
@@ -193,6 +195,30 @@
       ],
       "correctIndex": 0,
       "explanation": "(a) Đúng: $Q = 15{,}0\\cdot(300 - 60) = 3600\\text{ J}$. (b) Sai: tổng lượng đá tan là $12{,}8 - 1{,}2 = 11{,}6\\text{ g}$, nhưng phải trừ thêm $0{,}8\\text{ g}$ tự tan do môi trường nên lượng đá tan do dòng điện chỉ là $10{,}8\\text{ g}$. (c) Đúng: $\\lambda_{\\text{chưa hiệu chỉnh}} = \\frac{3600}{0{,}0116} \\approx 3{,}10\\cdot 10^5\\text{ J/kg}$. (d) Đúng: $\\lambda_{\\text{hiệu chỉnh}} = \\frac{3600}{0{,}0108} \\approx 3{,}33\\cdot 10^5\\text{ J/kg}$, rất gần chuẩn $3{,}34\\cdot 10^5\\text{ J/kg}$."
+    },
+    {
+      "id": "vl12-c12-q11",
+      "question": "[M3 — Phân hóa cao] Đun nóng $1{,}0\\text{ kg}$ nước đá ở $-10^\\circ\\text{C}$ bằng bếp điện công suất định mức $1250\\text{ W}$, hiệu suất truyền nhiệt $80\\%$. Biết $c_{\\text{đá}} = 2100\\text{ J/(kg}\\cdot\\text{K)}$, $\\lambda = 3{,}34\\cdot 10^5\\text{ J/kg}$, $c_{\\text{nước}} = 4200\\text{ J/(kg}\\cdot\\text{K)}$, $L = 2{,}26\\cdot 10^6\\text{ J/kg}$. Nếu đun liên tục trong $1001\\text{ s}$ rồi tắt bếp, khối lượng nước lỏng còn lại trong ấm bằng bao nhiêu?",
+      "options": [
+        "$800\\text{ g}$",
+        "$850\\text{ g}$",
+        "$900\\text{ g}$",
+        "$950\\text{ g}$"
+      ],
+      "correctIndex": 2,
+      "explanation": "Công suất có ích $\\mathcal{P}_{ci} = 1250 \\times 0{,}8 = 1000\\text{ W}$. Nhiệt lượng đưa $1\\text{ kg}$ nước đá từ $-10^\\circ\\text{C}$ đến $100^\\circ\\text{C}$ là $Q = 1\\cdot 2100\\cdot 10 + 1\\cdot 3{,}34\\cdot 10^5 + 1\\cdot 4200\\cdot 100 = 775\\,000\\text{ J}$, mất $t_1 = 775\\text{ s}$. Trong $1001 - 775 = 226\\text{ s}$ còn lại, nhiệt lượng hóa hơi $Q_{hh} = 1000\\cdot 226 = 226\\,000\\text{ J}$ làm bay hơi $m_{hh} = \\frac{226\\,000}{2{,}26\\cdot 10^6} = 0{,}1\\text{ kg} = 100\\text{ g}$. Lượng nước lỏng còn lại là $1000 - 100 = 900\\text{ g}$."
+    },
+    {
+      "id": "vl12-c12-q12",
+      "question": "[M3 — Phân hóa cao] Dùng bếp điện $1000\\text{ W}$, hiệu suất $84\\%$ đun $0{,}5\\text{ kg}$ nước đá ở $-20^\\circ\\text{C}$ ($c_{\\text{đá}} = 2100$, $\\lambda = 3{,}36\\cdot 10^5$, $c_{\\text{nước}} = 4200$, $L = 2{,}26\\cdot 10^6$ theo hệ SI). Thời điểm nước đá nóng chảy hoàn toàn và khối lượng nước lỏng còn lại tại thời điểm $t = 600\\text{ s}$ lần lượt là:",
+      "options": [
+        "$200\\text{ s}$ và $453{,}5\\text{ g}$",
+        "$225\\text{ s}$ và $453{,}5\\text{ g}$",
+        "$225\\text{ s}$ và $475{,}0\\text{ g}$",
+        "$250\\text{ s}$ và $453{,}5\\text{ g}$"
+      ],
+      "correctIndex": 1,
+      "explanation": "Công suất hữu ích $\\mathcal{P}_{ci} = 840\\text{ W}$. Đưa đá từ $-20^\\circ\\text{C}$ lên $0^\\circ\\text{C}$ cần $Q_1 = 21\\,000\\text{ J} \\Rightarrow \\Delta t_1 = 25\\text{ s}$. Nóng chảy hoàn toàn cần $Q_2 = 168\\,000\\text{ J} \\Rightarrow \\Delta t_2 = 200\\text{ s}$. Thời điểm kết thúc nóng chảy phải cộng dồn: $t_{nc} = 25 + 200 = 225\\text{ s}$ (bẫy chọn $200\\text{ s}$). Đun lên $100^\\circ\\text{C}$ cần $210\\,000\\text{ J}$ ($250\\text{ s}$, sôi lúc $475\\text{ s}$). Trong $125\\text{ s}$ cuối hóa hơi $\\frac{840\\cdot 125}{2{,}26\\cdot 10^6} \\approx 46{,}5\\text{ g}$, còn lại $500 - 46{,}5 = 453{,}5\\text{ g}$."
     }
   ],
   "visualModelIds": [

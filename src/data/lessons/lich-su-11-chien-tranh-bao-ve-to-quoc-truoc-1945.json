@@ -35,7 +35,8 @@
       "**Mẹo phân biệt:** Chiến tranh **bảo vệ Tổ quốc** (khi ĐÃ có chính quyền độc lập chống ngoại xâm như chống Tống, Nguyên, Thanh) khác với **giải phóng dân tộc** (khi mất nước vùng lên giành độc lập như Lam Sơn chống Minh).",
       "**Ma trận Lịch sử HSA Q02 (~20 phút / 17 câu: 60% Lớp 12, 30% Lớp 11, 10% Lớp 10) & THPT (50 phút / 28 câu; Phần II Đúng/Sai chấm phi tuyến: đúng 1 ý = 0,1đ; 2 ý = 0,25đ; 3 ý = 0,5đ; 4 ý = 1,0đ — ý thứ 4 quyết định gấp đôi điểm).**",
       "**Thuật toán 5 bước loại trừ MCQ:** (1) Khoanh vùng Thời gian & Không gian (gạch sự kiện ngoài khung, vd đưa *\"Cộng đồng ASEAN\"* vào năm 1967); (2) Giải mã từ khóa bản chất (*Mở đầu* / *Bước ngoặt* xoay chuyển cục diện / *Quyết định–Cơ bản nhất* là nhân tố nội tại chủ quan / *Trực tiếp nhất* kích nổ ngay trước sự kiện); (3) Soi phủ định (*KHÔNG PHẢI, NGOẠI TRỪ*); (4) Săn bẫy tuyệt đối hóa (*hoàn toàn, duy nhất*) & đảo chiều nhân–quả (*Chiến tranh lạnh chấm dứt $\\to$ I-an-ta sụp đổ*); (5) Độ khớp kép (đúng sử + trúng câu hỏi).",
-      "**Khai thác tư liệu gốc (4 bước) & Kiểm định Đúng/Sai (4 cửa):** Đọc câu hỏi trước $\\to$ gạch chủ thể, năm, địa danh $\\to$ định vị ngữ cảnh (*\"đặt giải phóng dân tộc lên tối cao\"* = 1939–1945) $\\to$ kiểm tra không suy diễn ngoài văn bản. Mỗi ý Đúng/Sai phải qua 4 cửa: Dữ kiện (số, năm, tên) $\\to$ Ngữ cảnh tư liệu $\\to$ Logic nhân–quả $\\to$ Khái quát hóa (tránh bẫy *\"vế đầu đúng + vế sau quy kết sai\"* hoặc sửa *\"góp phần\"* thành *\"quyết định duy nhất\"*)."
+      "**Khai thác tư liệu gốc (4 bước) & Kiểm định Đúng/Sai (4 cửa):** Đọc câu hỏi trước $\\to$ gạch chủ thể, năm, địa danh $\\to$ định vị ngữ cảnh (*\"đặt giải phóng dân tộc lên tối cao\"* = 1939–1945) $\\to$ kiểm tra không suy diễn ngoài văn bản. Mỗi ý Đúng/Sai phải qua 4 cửa: Dữ kiện (số, năm, tên) $\\to$ Ngữ cảnh tư liệu $\\to$ Logic nhân–quả $\\to$ Khái quát hóa (tránh bẫy *\"vế đầu đúng + vế sau quy kết sai\"* hoặc sửa *\"góp phần\"* thành *\"quyết định duy nhất\"*).",
+      "**Bẫy so sánh thất bại nhà Hồ (1406–1407) vs nhà Nguyễn (1858–1884):** Cả hai đều có vũ khí/thành lũy nhất định (thành Tây Đô, súng thần cơ) nhưng nguyên nhân chủ quan cốt lõi dẫn đến thất bại là **không quy tụ được sức mạnh khối đại đoàn kết toàn dân**, đường lối kháng chiến sai lầm."
     ],
     "miniExample": "**Tư liệu chiến lược (Lý Thường Kiệt, 1075):** «Ngồi yên đợi giặc không bằng đem quân đánh trước để chặn thế mạnh của giặc.» (Chủ trương *tiên phát chế nhân*, chủ động tập kích các căn cứ hậu cần của nhà Tống tại Ung Châu, Khâm Châu, Liêm Châu trước khi lui về lập phòng tuyến sông Như Nguyệt năm 1077)."
   },
@@ -75,6 +76,18 @@
       ],
       "correctIndex": 1,
       "explanation": "Đánh sang Ung Châu, Khâm Châu, Liêm Châu nhằm **phá hủy kho tàng, hậu cần**, làm suy yếu và làm chậm bước tiến công của quân Tống."
+    },
+    {
+      "id": "ls11-cd08a-q4",
+      "question": "[M3 — Phân hóa cao] Điểm tương đồng cốt lõi dẫn đến sự thất bại của cuộc kháng chiến chống quân Minh thời nhà Hồ (1406–1407) và cuộc kháng chiến chống thực dân Pháp thời nhà Nguyễn (1858–1884) là:",
+      "options": [
+        "Cả hai triều đại đều không có vũ khí hiện đại và thành lũy kiên cố.",
+        "Không xây dựng và phát huy được sức mạnh khối đại đoàn kết toàn dân, đường lối kháng chiến sai lầm.",
+        "Tương quan quân sự chênh lệch khiến nhân dân không dám đứng lên chiến đấu.",
+        "Cả hai cuộc chiến đều diễn ra khi nước ta chưa giành được độc lập tự chủ."
+      ],
+      "correctIndex": 1,
+      "explanation": "Loại A vì nhà Hồ có thành Tây Đô kiên cố và súng thần cơ; loại C vì nhân dân thời Nguyễn vẫn anh dũng nổi dậy khắp nơi; loại D vì cả hai triều đại đang nắm chính quyền độc lập. Chọn B — nguyên nhân chủ quan quyết định được nhấn mạnh trong SGK Lịch sử 11."
     }
   ],
   "visualModelId": "history-mindmap-lab",

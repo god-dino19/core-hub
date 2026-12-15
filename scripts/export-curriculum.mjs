@@ -177,6 +177,7 @@ async function loadDemoExam(lessonsData) {
   const hsaTvUrl = pathToFileURL(path.join(ROOT_DIR, 'src/features/exam/hsaVietnameseExam.js')).href;
   const tsaMathUrl = pathToFileURL(path.join(ROOT_DIR, 'src/features/exam/tsaMathExam.js')).href;
   const tsaSciUrl = pathToFileURL(path.join(ROOT_DIR, 'src/features/exam/tsaScienceExam.js')).href;
+  const m3ArenaUrl = pathToFileURL(path.join(ROOT_DIR, 'src/features/exam/m3Arena2027Exam.js')).href;
 
   const hsaFullUrl = await loadModuleWithRewrites(
     path.join(ROOT_DIR, 'src/features/exam/hsaFullExam.js'),
@@ -204,6 +205,7 @@ async function loadDemoExam(lessonsData) {
     "'./hsaVietnameseExam'": `'${hsaTvUrl}'`,
     "'./hsaFullExam'": `'${hsaFullUrl}'`,
     "'./tsaFullExam'": `'${tsaFullUrl}'`,
+    "'./m3Arena2027Exam'": `'${m3ArenaUrl}'`,
   });
   return import(demoUrl);
 }

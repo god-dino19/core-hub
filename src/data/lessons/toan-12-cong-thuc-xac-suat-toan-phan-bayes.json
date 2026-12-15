@@ -45,6 +45,11 @@
       "label": "Phân dạng & Ví dụ mẫu — Dạng 3: Nghịch lý xét nghiệm y khoa & biến cố hợp",
       "latex": "P(\\text{Bệnh}|\\text{Dương}) = \\frac{P(\\text{Bệnh})\\cdot\\text{Độ nhạy}}{P(\\text{Bệnh})\\cdot\\text{Độ nhạy} + P(\\text{Không bệnh})\\cdot\\text{Dương giả}}",
       "note": "**Phương pháp 3 bước:**\n- **Bước 1:** Chuẩn hóa ký hiệu: $A$ (mắc bệnh), $B$ (dương tính). Gán đúng $P(B|A)$ = độ nhạy, $P(B|\\overline{A})$ = tỉ lệ dương tính giả.\n- **Bước 2:** Tính xác suất toàn phần $P(B)$ (hoặc $P(B\\cup C) = P(B) + P(\\overline{B})P(C|\\overline{B})$ với bài 3 biến cố).\n- **Bước 3:** Áp dụng công thức Bayes để tính $P(A|B)$ và kiểm tra tính hợp lý (nếu tỉ lệ bệnh hiếm, $P(A|B)$ thường nhỏ hơn trực giác)."
+    },
+    {
+      "label": "Dạng M3 — Quy hoạch động xác suất & Chuỗi Markov rời rạc",
+      "latex": "p_n = a \\cdot p_{n-1} + b \\quad (n \\ge 1)",
+      "note": "**Kỹ thuật Casio Ans:** Tuyệt đối không vẽ cây xác suất khi $n \\ge 4$. Tận dụng tính đối xứng lập hệ thức truy hồi $p_n = a\\,p_{n-1} + b$, nhập $p_0$ rồi lặp phím `=` đúng $n$ lần trên Casio."
     }
   ],
   "hsaStream": {
@@ -190,6 +195,18 @@
       ],
       "correctIndex": 0,
       "explanation": "Xác suất âm tính giả với $V_1$ là $1 - 0{,}85 = 0{,}15$; với $V_2$ là $1 - 0{,}70 = 0{,}30$. Xác suất toàn phần âm tính: $P(\\text{Âm}) = 0{,}6\\cdot 0{,}15 + 0{,}4\\cdot 0{,}30 = 0{,}09 + 0{,}12 = 0{,}21$. Theo Bayes: $P(V_2|\\text{Âm}) = \\frac{0{,}12}{0{,}21} = \\frac{4}{7} \\approx 0{,}5714 \\approx 0{,}57$. Nhiễu $0{,}43$ là xác suất của $V_1$; $0{,}40$ là $P(V_2)$ ban đầu; $0{,}30$ là $P(\\text{Âm}|V_2)$."
+    },
+    {
+      "id": "t12-cd22-2-q11",
+      "question": "[M3 — Chuỗi Markov] Một robot đứng tại đỉnh $A$ của tứ diện đều $ABCD$. Sau mỗi giây, robot nhảy ngẫu nhiên sang một trong 3 đỉnh còn lại với xác suất bằng nhau ($1/3$). Xác suất để sau đúng $5$ giây, robot đang đứng lại tại đỉnh $A$ bằng bao nhiêu?",
+      "options": [
+        "$\\frac{20}{81}$",
+        "$\\frac{61}{243}$",
+        "$\\frac{64}{243}$",
+        "$\\frac{1}{4}$"
+      ],
+      "correctIndex": 0,
+      "explanation": "Gọi $p_n$ là xác suất robot đứng tại $A$ sau $n$ giây ($p_0 = 1$). Để ở $A$ tại giây $n$, ở giây $n-1$ robot phải ở một trong 3 đỉnh khác $A$ (xác suất $1 - p_{n-1}$) và nhảy về $A$ với xác suất $\\frac{1}{3}$, nên $p_n = \\frac{1}{3}(1 - p_{n-1})$. Lặp liên tiếp: $p_1 = 0$, $p_2 = \\frac{1}{3}$, $p_3 = \\frac{2}{9}$, $p_4 = \\frac{7}{27}$, $p_5 = \\frac{1}{3}(1 - \\frac{7}{27}) = \\frac{20}{81}$ (kiểm chứng công thức đóng: $\\frac{1}{4}[1 + 3(-1/3)^5] = \\frac{20}{81}$)."
     }
   ],
   "visualModelIds": [

@@ -67,7 +67,8 @@
       "Tính khối lượng chất rắn khan: dùng thẳng $m_{\\text{rắn}} = m_{\\text{ester}} + m_{\\text{NaOH ban đầu}} - m_{\\text{alcohol}}$ (hoặc $- m_{\\text{H}_2\\text{O}}$ nếu là ester của phenol).",
       "**Nhận diện 5 giây:** Thủy phân ester trong kiềm/acid, chỉ số xà phòng hóa chất béo, hoặc phân biệt Glucose, Fructose, Saccharose, Tinh bột, Cellulose.",
       "**Mẹo giải nhanh:** (1) Chất rắn khan sau xà phòng hóa: $m_{\\text{rắn}} = m_{\\text{muối}} + m_{\\text{kiềm dư}}$ (không cộng alcohol bay hơi). (2) Ester của phenol $\\text{RCOOC}_6\\text{H}_4\\text{R}'$: $1\\text{ mol}$ phản ứng tối đa $2\\text{ mol NaOH}$ và sinh $1\\text{ mol H}_2\\text{O}$ (không tạo alcohol). (3) Glucose & Fructose đều tráng bạc trong $\\text{NH}_3$ (kiềm), nhưng dùng **nước $\\text{Br}_2$** phân biệt được vì chỉ Glucose làm mất màu $\\text{Br}_2$.",
-      "**Bẫy chết người:** (1) Nhầm Fructose làm mất màu nước $\\text{Br}_2$; (2) Quên cộng $m_{\\text{NaOH/KOH dư}}$ khi tính khối lượng chất rắn khan; (3) Nghĩ Tinh bột và Cellulose là đồng phân của nhau (chỉ số $n$ khác nhau nên **không** phải đồng phân)."
+      "**Bẫy chết người:** (1) Nhầm Fructose làm mất màu nước $\\text{Br}_2$; (2) Quên cộng $m_{\\text{NaOH/KOH dư}}$ khi tính khối lượng chất rắn khan; (3) Nghĩ Tinh bột và Cellulose là đồng phân của nhau (chỉ số $n$ khác nhau nên **không** phải đồng phân).",
+      "**Phân biệt đồng phân Ester bằng phổ MS (mảnh cơ bản):** Với $\\text{C}_4\\text{H}_8\\text{O}_2$ ($m/z\\text{ }M^+ = 88$), phổ IR có $1742\\text{ cm}^{-1}$ và $1241\\text{ cm}^{-1}$, không có dải $2500\\text{–}3600\\text{ cm}^{-1}$: nếu mảnh cơ bản $m/z = 43$ ($\\text{CH}_3\\text{CO}^+$) là **ethyl acetate**, còn $m/z = 57$ ($\\text{C}_2\\text{H}_5\\text{CO}^+$) là methyl propanoate."
     ],
     "miniExample": "**Ngữ liệu Aspirin**: Aspirin (acetylsalicylic acid, $\\text{CH}_3\\text{COO}-\\text{C}_6\\text{H}_4-\\text{COOH}$, $M = 180$) là hợp chất tạp chức (chứa $-\\text{COOH}$ và ester của phenol). Khi đun nóng 1 mol aspirin với $\\text{NaOH}$ dư, phản ứng cần tối đa **3 mol** $\\text{NaOH}$ (1 mol trung hòa $-\\text{COOH}$ và 2 mol thủy phân nhóm ester của phenol)."
   },
@@ -201,6 +202,18 @@
       ],
       "correctIndex": 0,
       "explanation": "Bước 1: Tính số mol các chất đầu: $n_{\\text{CH}_3\\text{COOH}} = \\frac{12,0}{60} = 0,20\\text{ mol}$; $n_{\\text{isoamyl alcohol}} = \\frac{13,2}{88} = 0,15\\text{ mol}$. Vì $0,15 < 0,20$ nên hiệu suất tính theo isoamyl alcohol ($0,15\\text{ mol}$).\nBước 2: Khối lượng isoamyl acetate thực tế thu được: $m_{\\text{tt}} = V \\cdot D = 12,6 \\times 0,876 = 11,0376\\text{ g} \\implies n_{\\text{tt}} = \\frac{11,0376}{130} = 0,0849\\text{ mol}$.\nBước 3: Hiệu suất $H = \\frac{0,0849}{0,15} \\times 100\\% \\approx 56,6\\%$.\nPhương án 42,4 sai do tính hiệu suất theo acid; 68,0 và 73,5 sai do quên nhân khối lượng riêng $D$."
+    },
+    {
+      "id": "hh12-c13-1-q11",
+      "question": "[M3 — Kết hợp MS + IR + Xà phòng hóa] Hợp chất hữu cơ đơn chức $X$ ($54{,}55\\%\\text{ C};\\; 9{,}09\\%\\text{ H};\\; 36{,}36\\%\\text{ O}$) có peak ion phân tử $m/z = 88$ và mảnh cơ bản $m/z = 43$. Trên phổ IR xuất hiện tín hiệu mạnh sắc nét ở $1742\\text{ cm}^{-1}$ và $1241\\text{ cm}^{-1}$, không có dải rộng vùng $2500\\text{–}3600\\text{ cm}^{-1}$. Đun nóng $8{,}8\\text{ g}$ $X$ với $150\\text{ mL}$ dung dịch $\\text{NaOH } 1\\text{ M}$ rồi cô cạn thu được $m\\text{ g}$ rắn khan. Giá trị của $m$ và tên của $X$ là:",
+      "options": [
+        "$8{,}2\\text{ g}$ và methyl propanoate",
+        "$10{,}2\\text{ g}$ và ethyl acetate",
+        "$10{,}2\\text{ g}$ và methyl propanoate",
+        "$8{,}2\\text{ g}$ và butanoic acid"
+      ],
+      "correctIndex": 1,
+      "explanation": "IR có $\\text{C}=\\text{O}$ ở $1742\\text{ cm}^{-1}$ và không có dải $\\text{O}-\\text{H}$ rộng $\\Rightarrow X$ là ester $\\text{C}_4\\text{H}_8\\text{O}_2$ ($M = 88$). Mảnh cơ bản $m/z = 43$ ứng với $\\text{CH}_3\\text{CO}^+$ khẳng định $X$ là **ethyl acetate** ($\\text{CH}_3\\text{COOC}_2\\text{H}_5$). Khi đun $0{,}1\\text{ mol}$ $X$ với $0{,}15\\text{ mol NaOH}$, rắn khan gồm $0{,}1\\text{ mol CH}_3\\text{COONa}$ ($8{,}2\\text{ g}$) + $0{,}05\\text{ mol NaOH}$ dư ($2{,}0\\text{ g}$) $= 10{,}2\\text{ g}$."
     }
   ],
   "visualModelIds": [
