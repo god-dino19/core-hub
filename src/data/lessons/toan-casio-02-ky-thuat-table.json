@@ -14,7 +14,7 @@
     "Tiệm cận",
     "Số nghiệm"
   ],
-  "essence3Min": "`TABLE` (`MENU 8` trên 580; `HOME → Table` trên 880) là vũ khí số 1 cho cả HSA và TSA:\n\n- **Tắt hàm $g(x)$ trên 580VN X:** Vào `[SHIFT] [MENU] → Table → f(x)` để mở khóa tối đa **45 dòng** thay vì 30 dòng.\n- **Công thức vàng chia Step:** Đặt $\\text{Step} = \\frac{\\text{End} - \\text{Start}}{44}$ để quét kín đoạn $[\\text{Start}; \\text{End}]$ không bị tràn bộ nhớ `Insufficient Memory`.\n- **Ứng dụng 5 trong 1:** Tìm GTLN–GTNN trên đoạn, nhận diện khoảng đồng biến/nghịch biến, đếm số nghiệm qua số lần đổi dấu, dò tiệm cận ngang ($x = \\pm 10^9$) và tiệm cận đứng ($x_0 \\pm 10^{-4}$), chọn hàm số từ đồ thị đề bài.\n\n**Ví dụ đời sống:** Chủ cửa hàng điều chỉnh giá bán để doanh thu đạt đỉnh (cực đại) hoặc cắt bìa làm hộp quà đựng nhiều kẹo nhất (tối ưu hóa) chính là ứng dụng khảo sát hàm số.",
+  "essence3Min": "`TABLE` (`MENU 8` trên 580; `HOME → Table` trên 880) là vũ khí số 1 cho cả HSA và TSA:\n\n- **Tắt hàm $g(x)$ trên 580VN X:** Vào `[SHIFT] [MENU] → Table → f(x)` để mở khóa tối đa **45 dòng** thay vì 30 dòng.\n- **Công thức vàng chia Step:** Đặt $\\text{Step} = \\frac{\\text{End} - \\text{Start}}{44}$ để quét kín đoạn $[\\text{Start}; \\text{End}]$ không bị tràn bộ nhớ `Insufficient Memory`.\n- **Ứng dụng 5 trong 1:** Tìm GTLN–GTNN trên đoạn, nhận diện khoảng đồng biến/nghịch biến, đếm số nghiệm qua số lần đổi dấu, dò tiệm cận ngang ($x = \\pm 10^9$) và tiệm cận đứng ($x_0 \\pm 10^{-4}$), chọn hàm số từ đồ thị đề bài.",
   "coreFormulas": [
     {
       "label": "Bước nhảy tối ưu 45 dòng trên fx-580VN X",
@@ -41,7 +41,6 @@
     "focus": "Trọng tâm HSA: Tìm GTLN/GTNN hàm lạ và đếm số nghiệm phương trình $f(x) = m$ trong 30 giây.",
     "tips": [
       "Khi quét thấy giá trị nhỏ nhất/lớn nhất quanh một điểm $x_0$, thu hẹp $[x_0 - \\text{Step}; x_0 + \\text{Step}]$ và chia tiếp cho 44 để lấy 4–5 chữ số thập phân chính xác.",
-      "**Nguyên tắc điền số HSA:** Viết số âm liền dấu `-1` (không viết `- 1`), phân số tối giản `-3/4`, tuyệt đối không ghi đơn vị vào ô trả lời.",
       "**5 Lỗi Casio chết người:** (1) Quên chuyển đơn vị góc `Deg`/`Rad` khi bấm lượng giác hoặc đạo hàm/tích phân hàm lượng giác; (2) Dùng nhầm $s_x$ thay cho $\\sigma_x$ trong Thống kê ghép nhóm; (3) Quên dấu trừ ở $\\sqrt{x^2} = -x$ khi `CALC` $x = -10^6$; (4) Bấm $\\frac{d}{dx}$ tại điểm không khả vi/biên; (5) Nhập sai thứ tự `PreAns` và `Ans` khi trượt dãy truy hồi."
     ],
     "miniExample": "Quét $f(x) = x^3 - 3x^2 - 9x + 5$ trên $[-2; 4]$ thấy cực đại tại $x = -1$ cho $\\max = 10$."
@@ -50,7 +49,6 @@
     "focus": "Trọng tâm TSA: Soi đồ thị đối chiếu điểm đi qua, tiệm cận và bảng biến thiên cho câu Đúng/Sai nhiều ý.",
     "tips": [
       "Với câu nhận diện đồ thị, thay $x = 0, x = 1, x = -1$ vào `TABLE` đối chiếu 3 điểm đặc biệt trên hình là loại được ngay 3 đáp án sai.",
-      "**Cơ chế chấm TSA (IRT 2 tham số & All-or-Nothing):** Câu khó mang trọng số cao hơn; câu nhiều ý (Đúng/Sai, Kéo-Thả, Chọn nhiều) sai 1 ý là mất trắng toàn bộ câu.",
       "**Tối ưu Casio 580VN X ↔ 880BTG:** Thành thạo `TABLE` quét nghiệm/tích phân khuyết tham số, `STO -> A` cho xác suất Bayes, `Vector` cho $Oxyz$, `Statistics` ($sigma_x$) cho mẫu ghép nhóm, và `PreAns` cho dãy truy hồi."
     ],
     "miniExample": "Kiểm tra tiệm cận ngang: nhập `CALC` tại $x = 10^9$ và $x = -10^9$."

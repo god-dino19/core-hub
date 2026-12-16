@@ -6,7 +6,7 @@
   "scope": "HSA_ONLY",
   "examScope": "HSA_ONLY",
   "estimatedMinutes": 15,
-  "visualModelId": "geo-chart-advisor",
+  "visualModelId": "geography-atlas-lab",
   "tags": [
     "Địa lí",
     "Ma trận đề thi",
@@ -83,10 +83,21 @@
       ],
       "correctIndex": 1,
       "explanation": "Phần III tô tối đa 4 ký tự từ trái sang phải; dấu trừ (-) và dấu phẩy thập phân (,) mỗi dấu tính 1 ký tự nên `-1,5` chiếm trọn 4 ô."
+    },
+    {
+      "id": "dl10-mt1-q5",
+      "question": "[M2] Khi phân tích bảng số liệu cơ cấu GDP theo khu vực kinh tế, tỉ trọng khu vực nông – lâm – thủy sản giảm từ $18\\%$ xuống $12\\%$ trong giai đoạn 2015–2025. Nhận định nào sau đây chính xác?",
+      "options": [
+        "Giá trị tuyệt đối của nông – lâm – thủy sản chưa chắc giảm, có thể vẫn tăng nhưng chậm hơn công nghiệp – dịch vụ.",
+        "Sản lượng nông nghiệp chắc chắn giảm mạnh trong giai đoạn trên.",
+        "Khu vực nông – lâm – thủy sản bị thu hẹp diện tích canh tác tuyệt đối.",
+        "Tốc độ tăng trưởng của nông nghiệp mang giá trị âm."
+      ],
+      "correctIndex": 0,
+      "explanation": "Đây là bẫy Tỉ trọng (%) vs. Giá trị tuyệt đối: tỉ trọng giảm chỉ phản ánh tốc độ tăng chậm hơn các ngành khác khi tổng quy mô GDP tăng nhanh; B, C, D suy diễn sai từ tỉ trọng sang giá trị tuyệt đối."
     }
   ],
   "visualModelIds": [
-    "geo-chart-advisor",
     "geography-atlas-lab"
   ]
 }

@@ -43,8 +43,7 @@
       "Khi lưu kết quả `[VctA × VctB]` vào `VctAns`, bạn có thể gọi tiếp `VctAns` để nhân vô hướng với `VctC` mà không cần gõ lại.",
       "**Nhận diện 5 giây:** Tính góc giữa 2 đường thẳng/mặt phẳng, khoảng cách từ điểm đến mặt phẳng, khoảng cách 2 đường chéo nhau, hoặc phương trình mặt cầu $Oxyz$.",
       "**Bản chất dễ hiểu:** Mọi đại lượng không gian quy về 3 phép toán vectơ: tích vô hướng $\\vec{u}\\cdot\\vec{v}$ (vuông góc, góc), tích có hướng $[\\vec{u}, \\vec{v}]$ (pháp tuyến, diện tích, thể tích), và công thức hình chiếu.",
-      "**Mẹo tọa độ hóa & Casio Vector:** Nếu hình chóp/lăng trụ có góc vuông ở đáy và cạnh bên vuông góc đáy (như $SA \\perp (ABCD)$), đặt gốc $O$ tại chân đường vuông góc để chuyển về $Oxyz$. Trên `fx-580VN X`: `MENU -> 5` (Vector) nhập `VctA, VctB, VctC`, bấm `OPTN` gọi tích có hướng/vô hướng. Trên `fx-880BTG`: `HOME -> Vector`, dùng `TOOLS / CATALOG` lấy `Dot Product` và `Abs`.",
-      "**Bẫy chết người:** (1) Nhầm $\\cos$ và $\\sin$: góc giữa 2 đường thẳng hoặc 2 mặt phẳng dùng $\\cos\\varphi = \\frac{|\\vec{n}_1 \\cdot \\vec{n}_2|}{|\\vec{n}_1||\\vec{n}_2|}$, nhưng góc giữa **đường thẳng và mặt phẳng** phải dùng $\\sin\\varphi = \\frac{|\\vec{u} \\cdot \\vec{n}|}{|\\vec{u}||\\vec{n}|}$; (2) Quên trị tuyệt đối ở tử số khiến góc ra tù (góc đường–đường, đường–mặt luôn thuộc $[0^\\circ; 90^\\circ]$)."
+      "**Mẹo tọa độ hóa & Casio Vector:** Nếu hình chóp/lăng trụ có góc vuông ở đáy và cạnh bên vuông góc đáy (như $SA \\perp (ABCD)$), đặt gốc $O$ tại chân đường vuông góc để chuyển về $Oxyz$. Trên `fx-580VN X`: `MENU -> 5` (Vector) nhập `VctA, VctB, VctC`, bấm `OPTN` gọi tích có hướng/vô hướng. Trên `fx-880BTG`: `HOME -> Vector`, dùng `TOOLS / CATALOG` lấy `Dot Product` và `Abs`."
     ],
     "miniExample": "Với $\\vec{u} = (1; 2; -1)$ và $\\vec{v} = (2; -1; 3)$, bấm `VctA × VctB` ra ngay $(5; -5; -5)$."
   },

@@ -5,7 +5,7 @@
   "grade": "12",
   "scope": "HSA_ONLY",
   "examScope": "HSA_ONLY",
-  "visualModelId": "lit-sentence-xray",
+  "visualModelId": "lit-vietnamese-arena",
   "estimatedMinutes": 18,
   "tags": [
     "Ngữ văn 10-12",
@@ -27,8 +27,7 @@
       "Bẫy phổ biến của HSA là **lỗi sai logic toán học** ẩn trong câu văn rất mượt về ngữ pháp: vd *\"diện tích giảm một nửa, năng suất tăng gấp đôi nên tổng sản lượng tăng gần gấp đôi\"* ($\\frac{1}{2} \\times 2 = 1$, sản lượng giữ nguyên!).",
       "Với trạng ngữ rút gọn đầu câu (*\"Vừa đi học về, con Vện...\"*), chủ thể hành động mặc định trùng với Chủ ngữ đứng sau dấu phẩy.",
       "**Dạng 1 — Mẹo cắt Trạng ngữ kiểm tra CN–VN (10 giây):** Khi câu mở đầu bằng giới từ (*Qua..., Với..., Bằng..., Trong..., Thông qua..., Dưới...*) + cụm danh từ, hãy che phần TN đó lại; nếu sau dấu phẩy là động từ không có chủ thể $\\to$ **lỗi thiếu Chủ ngữ**.",
-      "**Lỗi thiếu Vị ngữ & Chập cấu trúc:** Soi cụm danh từ kéo dài chứa *\"mà...\"* hoặc cặp quan hệ từ (*Tuy... nhưng..., Vì... nên...*) xem có đủ nòng cốt CN–VN không. **Chập cấu trúc:** vừa có giới từ mở đầu (*Với, Trong, Ở...*), vừa nối trực tiếp động từ qua chữ *\"của\"* (vd: *\"Với tấm lòng nhân đạo của Nguyễn Du đã...\"*).",
-      "**Lỗi logic định lượng, bao hàm & quy chiếu:** Kiểm tra phép tính ẩn (diện tích $\\times \\frac{1}{2}$, năng suất $\\times 2 \\Rightarrow$ sản lượng giữ nguyên, không tăng gấp đôi; tổng các phần không vượt quá $1$); không xếp khác cấp độ ngang hàng (*\"báo in, phương tiện truyền thông\"*); tránh mơ hồ đại từ (*\"cậu ấy\"* khi có 2 tên người đứng trước)."
+      "**Lỗi thiếu Vị ngữ & Chập cấu trúc:** Soi cụm danh từ kéo dài chứa *\"mà...\"* hoặc cặp quan hệ từ (*Tuy... nhưng..., Vì... nên...*) xem có đủ nòng cốt CN–VN không. **Chập cấu trúc:** vừa có giới từ mở đầu (*Với, Trong, Ở...*), vừa nối trực tiếp động từ qua chữ *\"của\"* (vd: *\"Với tấm lòng nhân đạo của Nguyễn Du đã...\"*)."
     ],
     "miniExample": "Câu *\"Lục bát, một thể thơ có từ lâu đời của người Việt, đã được tác giả sử dụng hết sức nhuần nhuyễn\"* hoàn toàn chuẩn ngữ pháp (CN + chêm xen + VN)."
   },
@@ -162,7 +161,7 @@
     }
   ],
   "visualModelIds": [
-    "lit-sentence-xray",
+    "lit-vietnamese-arena",
     "literature-outline-lab"
   ]
 }

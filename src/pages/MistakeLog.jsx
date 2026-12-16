@@ -108,12 +108,19 @@ export default function MistakeLog({
       </div>
 
       {activeMode === 'station' ? (
-        <ErrorLogStation
-          errorLog={errorLog}
-          onAttemptReview={onAttemptErrorReview}
-          onDeleteError={onDeleteErrorLogItem}
-          onOpenLesson={onOpenLesson}
-        />
+        <div className="space-y-4">
+          <div className="bento-card p-3.5 text-xs flex flex-wrap items-center justify-between gap-2 border-l-4 border-l-cyan-500">
+            <span>
+              <strong>Chu kỳ Leitner 1 – 3 – 7 ngày:</strong> Làm sai → ôn lại sau <code className="text-rose-500 font-bold">+1 ngày</code> • Đúng lần 1 → <code className="text-amber-500 font-bold">+3 ngày</code> • Đúng 2 lần liên tiếp → <code className="text-emerald-500 font-bold">Thành thạo (+7 ngày củng cố)</code>.
+            </span>
+          </div>
+          <ErrorLogStation
+            errorLog={errorLog}
+            onAttemptReview={onAttemptErrorReview}
+            onDeleteError={onDeleteErrorLogItem}
+            onOpenLesson={onOpenLesson}
+          />
+        </div>
       ) : (
         <>
           {/* Header */}

@@ -5,7 +5,7 @@
   "grade": "12",
   "scope": "TSA_ONLY",
   "examScope": "TSA_ONLY",
-  "visualModelId": "lit-text-highlighter",
+  "visualModelId": "literature-outline-lab",
   "estimatedMinutes": 18,
   "tags": [
     "TSA",
@@ -37,9 +37,7 @@
       "Đừng bao giờ đánh giá một mệnh đề là Đúng chỉ vì thấy 80% từ ngữ trong đó xuất hiện ở bài đọc; bẫy thường nằm ở **1 từ nối** hoặc **1 phó từ mức độ** ở cuối câu.",
       "Trong bài đọc có hai thái độ (ủng hộ và phản biện), luôn kiểm tra xem mệnh đề Đúng/Sai đang trích lời **tác giả** hay lời **một nhóm đối tượng được tác giả dẫn lại để bác bỏ**.",
       "**Ma trận TSA Phần 2:** 30 phút / 20 câu (2 bài dài 800–1.000 từ × 10 câu), chấm **All-or-Nothing** cho Đúng/Sai, Kéo-Thả & IRT theo độ khó.",
-      "**Quy trình đọc tốc độ 3 giai đoạn:** (1) *Macro-Skimming* 60–90s (tiêu đề, sapo, câu đầu/cuối từng đoạn); (2) Đọc câu hỏi tách *từ khóa cố định* (tên riêng, số liệu) & *từ khóa linh hoạt*; (3) *Micro-Scanning* ziczac đối chiếu nguyên văn, tự dự đoán trước khi nhìn phương án.",
-      "**Phá 3 bẫy All-or-Nothing Đúng/Sai:** (1) *Từ tuyệt đối* (*hoàn toàn, luôn luôn, duy nhất, tất cả*) thường **Sai**; (2) *Tráo nhân–quả / Râu ông nọ cắm cằm bà kia*: tách Chủ thể + Hành động đối chiếu câu gốc; (3) *Out-of-Scope*: đúng ngoài đời nhưng văn bản không nêu $\\to$ **Sai**.",
-      "**Mẹo Kéo-Thả & Điền từ giới hạn số tiếng:** Kéo-Thả soi từ loại và từ nối (*tuy nhiên, do đó, mặt khác*), điền ô chắc chắn trước. Điền từ giới hạn tiếng (*không quá 2–3 tiếng*) phải **trích nguyên văn** từ bài đọc, không đổi từ loại, không dư dấu câu/khoảng trắng."
+      "**Quy trình đọc tốc độ 3 giai đoạn:** (1) *Macro-Skimming* 60–90s (tiêu đề, sapo, câu đầu/cuối từng đoạn); (2) Đọc câu hỏi tách *từ khóa cố định* (tên riêng, số liệu) & *từ khóa linh hoạt*; (3) *Micro-Scanning* ziczac đối chiếu nguyên văn, tự dự đoán trước khi nhìn phương án."
     ],
     "miniExample": "Bài viết: *\"Một số chuyên gia lo ngại AI có thể thay thế phần lớn công việc nhập liệu lặp lại.\"* $\\Rightarrow$ Mệnh đề *\"Các chuyên gia khẳng định AI chắc chắn thay thế mọi công việc văn phòng\"* mắc 2 bẫy tuyệt đối hóa (*chắc chắn*, *mọi*) $\\Rightarrow$ **Sai**."
   },
@@ -166,7 +164,7 @@
     }
   ],
   "visualModelIds": [
-    "lit-text-highlighter",
-    "literature-outline-lab"
+    "literature-outline-lab",
+    "tsa-reading-split-lab"
   ]
 }

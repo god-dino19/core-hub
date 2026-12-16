@@ -141,6 +141,7 @@
     }
   ],
   "visualModelIds": [
-    "tsa-bio-experiment-lab"
+    "tsa-bio-experiment-lab",
+    "tsa-hypothesis-conflict-lab"
   ]
 }

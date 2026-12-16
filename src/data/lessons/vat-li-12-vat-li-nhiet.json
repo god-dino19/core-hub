@@ -5,7 +5,7 @@
   "grade": "12",
   "scope": "BOTH",
   "examScope": "BOTH",
-  "visualModelId": "phys-gas-thermo-lab",
+  "visualModelId": "phys12-modern-lab",
   "estimatedMinutes": 20,
   "tags": [
     "Vật lí 12",
@@ -49,6 +49,11 @@
       "label": "Phân dạng & Ví dụ mẫu — Dạng 4: Xử lí số liệu thực hành đo c, λ, L và đồ thị nhiệt",
       "latex": "c = \\frac{\\overline{\\mathcal{P}} \\Delta\\tau}{m \\Delta t}, \\quad \\lambda = \\frac{\\overline{\\mathcal{P}}(\\tau_N - \\tau_M)}{m}, \\quad L = \\frac{\\overline{\\mathcal{P}}(\\tau_Q - \\tau_P)}{m_P - m_Q}",
       "note": "**Phương pháp 3 bước:**\n- **Bước 1:** Đọc đồ thị $t(\\tau)$ hoặc bảng số liệu: đoạn xiên ứng với tăng nhiệt độ ($\\Delta t/\\Delta\\tau$), đoạn nằm ngang ứng với chuyển thể (nóng chảy hoặc sôi).\n- **Bước 2:** Tính nhiệt lượng nguồn cung cấp $Q = \\overline{\\mathcal{P}}\\Delta\\tau$ và độ biến thiên nhiệt độ $\\Delta t$ hoặc khối lượng đã hóa hơi $\\Delta m = m_P - m_Q$.\n- **Bước 3:** Áp dụng công thức đo và đánh giá sai số hệ thống (do hao phí nhiệt ra môi trường nên giá trị đo được luôn lớn hơn giá trị lí thuyết)."
+    },
+    {
+      "label": "Bẫy đổi đơn vị SI sống còn",
+      "latex": "T(\\text{K}) = t(^\\circ\\text{C}) + 273 \\quad ; \\quad 1\\text{ lít} = 10^{-3}\\text{ m}^3 \\quad ; \\quad 1\\text{ cm}^2 = 10^{-4}\\text{ m}^2",
+      "note": "Bắt buộc quy đổi về Kelvin (K), m³, m², Pa, giây (s) trước khi thay vào công thức để tránh lệch $10^3$–$10^4$ lần."
     }
   ],
   "hsaStream": {
@@ -57,10 +62,7 @@
       "Khí dãn nở đẩy pít-tông $\\Rightarrow$ sinh công $\\Rightarrow A < 0$; khí bị nén $\\Rightarrow$ nhận công $\\Rightarrow A > 0$.",
       "Khi thả nước đá vào nước nóng, luôn kiểm tra xem đá có tan hết hay không trước khi tính nhiệt độ cuối.",
       "**Nhận diện 5 giây:** Đồ thị nhiệt độ theo thời gian (hoặc $Q$) gồm đoạn dốc lên xen kẽ đoạn **nằm ngang** (nóng chảy $0^\\circ\\text{C}$, sôi $100^\\circ\\text{C}$), hoặc $\\Delta U = A + Q$.",
-      "**Bản chất dễ hiểu:** Đoạn dốc lên: nhiệt làm **tăng động năng phân tử** ($Q = mc\\Delta T$). Đoạn nằm ngang: nhiệt độ không đổi vì nhiệt dùng phá vỡ liên kết (**tăng thế năng phân tử**) khi chuyển thể ($Q = \\lambda m$ hoặc $Q = Lm$).",
-      "**Mẹo giải nhanh:** Dùng $Q_{\\text{thu}} = H\\cdot P\\cdot t$. Khi $P$ không đổi và trục hoành là $t$, tỉ số nhiệt dung riêng hoặc nhiệt ẩn bằng đúng tỉ số khoảng thời gian $\\Delta t$ tương ứng.",
-      "**Bẫy chết người:** **Bẫy Đổi Đơn Vị SI & Quy ước Chết người:** (1) $T(\\text{K}) = t(^\\circ\\text{C}) + 273$; (2) $1\\text{ lít} = 10^{-3}\\text{ m}^3$, $1\\text{ cm}^2 = 10^{-4}\\text{ m}^2$, $1\\text{ atm} \\approx 1,013\\cdot 10^5\\text{ Pa}$; (3) Trong $\\Delta U = A + Q$: Hệ nhận ($Q > 0, A > 0$), Hệ tỏa/thực hiện công ($Q < 0, A < 0$); (4) Góc $\\alpha$ trong $\\Phi = BS\\cos\\alpha$ là góc giữa $\\vec{B}$ và **pháp tuyến $\\vec{n}$** (nếu cho góc $\\beta$ với mặt khung thì $\\alpha = 90^\\circ - \\beta$). Ngoài ra hay quên nhiệt chuyển thể ở đoạn nằm ngang và quên đổi $\\text{J/(g}\\cdot\\text{K)}$ sang $\\text{J/(kg}\\cdot\\text{K)}$.",
-      "**Tỉ lệ dốc & Ẩn nhiệt nước:** Nhiệt dung riêng nước đá ($2100$) bằng nửa nước lỏng ($4200$) nên đoạn tăng nhiệt nước đá trên đồ thị $T(Q)$ dốc gấp đôi đoạn nước lỏng; nhiệt hóa hơi riêng $L$ lớn gấp $6{,}77$ lần $\\lambda$ nên đoạn sôi dài áp đảo."
+      "**Bản chất dễ hiểu:** Đoạn dốc lên: nhiệt làm **tăng động năng phân tử** ($Q = mc\\Delta T$). Đoạn nằm ngang: nhiệt độ không đổi vì nhiệt dùng phá vỡ liên kết (**tăng thế năng phân tử**) khi chuyển thể ($Q = \\lambda m$ hoặc $Q = Lm$)."
     ],
     "miniExample": "Ấm điện $1250\\text{ W}$ hiệu suất $80\\%$ ($\\mathcal{P}_{ci} = 1000\\text{ W}$) đun $1\\text{ kg}$ nước từ $20^\\circ\\text{C}$ và hóa hơi $100\\text{ g}$ cần $Q_{ci} = 336\\,000 + 226\\,000 = 562\\,000\\text{ J} \\Rightarrow t = 562\\text{ s}$."
   },
@@ -70,8 +72,7 @@
       "Trên đồ thị $t(\\tau)$: đoạn xiên ứng với $Q = mc\\Delta t$ có độ dốc $\\frac{\\mathcal{P}}{mc}$ nhỏ hơn khi $c$ lớn hơn; đoạn nằm ngang ứng với nóng chảy hoặc sôi.",
       "Do luôn có nhiệt tỏa ra môi trường ($Q_{\\text{cấp}} = Q_{\\text{thực}} + Q_{\\text{hao phí}}$), giá trị $L_{\\text{đo}} = \\frac{\\overline{\\mathcal{P}}\\Delta\\tau}{\\Delta m}$ luôn **lớn hơn** giá trị thực tế.",
       "**Đọc đồ thị chuyển thể:** Đoạn dốc $\\to$ tăng động năng ($Q = mc\\Delta T$); đoạn nằm ngang $\\to$ tăng thế năng ($Q = \\lambda m$ hoặc $Lm$). Khi $P$ không đổi, $\\Delta Q \\propto \\Delta t$.",
-      "**Bẫy chết người:** **Bẫy Đổi Đơn Vị SI & Quy ước Chết người:** (1) $T(\\text{K}) = t(^\\circ\\text{C}) + 273$; (2) $1\\text{ lít} = 10^{-3}\\text{ m}^3$, $1\\text{ cm}^2 = 10^{-4}\\text{ m}^2$, $1\\text{ atm} \\approx 1,013\\cdot 10^5\\text{ Pa}$; (3) Trong $\\Delta U = A + Q$: Hệ nhận ($Q > 0, A > 0$), Hệ tỏa/thực hiện công ($Q < 0, A < 0$); (4) Góc $\\alpha$ trong $\\Phi = BS\\cos\\alpha$ là góc giữa $\\vec{B}$ và **pháp tuyến $\\vec{n}$** (nếu cho góc $\\beta$ với mặt khung thì $\\alpha = 90^\\circ - \\beta$).",
-      "**Bẫy cộng dồn mốc thời điểm $\\tau$:** Khi đề hỏi \"tại thời điểm $\\tau = 600\\text{ s}$\" hay \"thời điểm nóng chảy hoàn toàn\", phải cộng dồn thời gian các giai đoạn trước đó ($\\tau_{\\text{kết thúc}} = \\tau_1 + \\Delta\\tau_2$), tránh lấy nhầm $\\Delta\\tau_2$."
+      "**Bẫy chết người:** **Bẫy Đổi Đơn Vị SI & Quy ước Chết người:** (1) $T(\\text{K}) = t(^\\circ\\text{C}) + 273$; (2) $1\\text{ lít} = 10^{-3}\\text{ m}^3$, $1\\text{ cm}^2 = 10^{-4}\\text{ m}^2$, $1\\text{ atm} \\approx 1,013\\cdot 10^5\\text{ Pa}$; (3) Trong $\\Delta U = A + Q$: Hệ nhận ($Q > 0, A > 0$), Hệ tỏa/thực hiện công ($Q < 0, A < 0$); (4) Góc $\\alpha$ trong $\\Phi = BS\\cos\\alpha$ là góc giữa $\\vec{B}$ và **pháp tuyến $\\vec{n}$** (nếu cho góc $\\beta$ với mặt khung thì $\\alpha = 90^\\circ - \\beta$)."
     ],
     "miniExample": "Bỏng hơi nước $100^\\circ\\text{C}$ nguy hiểm hơn bỏng nước sôi $100^\\circ\\text{C}$ vì hơi ngưng tụ tỏa thêm nhiệt hóa hơi khổng lồ $L = 2{,}26\\cdot 10^6\\text{ J/kg}$."
   },
@@ -86,7 +87,8 @@
         "$323\\text{ K}$"
       ],
       "correctIndex": 0,
-      "explanation": "$\\Delta T(\\text{K}) = \\Delta t(^\\circ\\text{C}) = 50 - 20 = 30\\text{ K}$. Các phương án $293\\text{ K}, 303\\text{ K}, 323\\text{ K}$ sai vì nhầm sang nhiệt độ tuyệt đối $T = t + 273$ chứ không phải độ biến thiên $\\Delta T$."
+      "explanation": "$\\Delta T(\\text{K}) = \\Delta t(^\\circ\\text{C}) = 50 - 20 = 30\\text{ K}$. Các phương án $293\\text{ K}, 303\\text{ K}, 323\\text{ K}$ sai vì nhầm sang nhiệt độ tuyệt đối $T = t + 273$ chứ không phải độ biến thiên $\\Delta T$.",
+      "passage": "**Ngữ liệu đồ thị thực nghiệm $T(Q)$:** Một học sinh đun nóng $0,5\\text{ kg}$ nước đá tinh khiết từ $-20^\\circ\\text{C}$ lên đến khi hóa hơi hoàn toàn ở $100^\\circ\\text{C}$ bằng bếp điện có công suất ổn định $P = 1\\,000\\text{ W}$ (hiệu suất $H = 80\\%$). Đồ thị phụ thuộc của nhiệt độ $T$ theo nhiệt lượng cung cấp $Q$ gồm các đoạn dốc lên xen kẽ hai đoạn nằm ngang ứng với quá trình nóng chảy ($\\lambda = 3,34\\cdot 10^5\\text{ J/kg}$) và hóa hơi ($L = 2,26\\cdot 10^6\\text{ J/kg}$); biết $c_{\\text{đá}} = 2\\,100\\text{ J/(kg}\\cdot\\text{K)}$, $c_{\\text{nước}} = 4\\,200\\text{ J/(kg}\\cdot\\text{K)}$."
     },
     {
       "id": "vl12-c12-q2",
@@ -98,7 +100,8 @@
         "$800\\text{ J}$"
       ],
       "correctIndex": 2,
-      "explanation": "Khí nhận nhiệt nên $Q = +500\\text{ J}$, khí dãn nở thực hiện công nên $A = -300\\text{ J} \\Rightarrow \\Delta U = -300 + 500 = 200\\text{ J}$. Phương án $800\\text{ J}$ sai do lấy $A = +300\\text{ J}$; $-200\\text{ J}$ sai dấu $Q$ và $A$; $-800\\text{ J}$ sai dấu $Q$."
+      "explanation": "Khí nhận nhiệt nên $Q = +500\\text{ J}$, khí dãn nở thực hiện công nên $A = -300\\text{ J} \\Rightarrow \\Delta U = -300 + 500 = 200\\text{ J}$. Phương án $800\\text{ J}$ sai do lấy $A = +300\\text{ J}$; $-200\\text{ J}$ sai dấu $Q$ và $A$; $-800\\text{ J}$ sai dấu $Q$.",
+      "passage": "**Ngữ liệu đồ thị thực nghiệm $T(Q)$:** Một học sinh đun nóng $0,5\\text{ kg}$ nước đá tinh khiết từ $-20^\\circ\\text{C}$ lên đến khi hóa hơi hoàn toàn ở $100^\\circ\\text{C}$ bằng bếp điện có công suất ổn định $P = 1\\,000\\text{ W}$ (hiệu suất $H = 80\\%$). Đồ thị phụ thuộc của nhiệt độ $T$ theo nhiệt lượng cung cấp $Q$ gồm các đoạn dốc lên xen kẽ hai đoạn nằm ngang ứng với quá trình nóng chảy ($\\lambda = 3,34\\cdot 10^5\\text{ J/kg}$) và hóa hơi ($L = 2,26\\cdot 10^6\\text{ J/kg}$); biết $c_{\\text{đá}} = 2\\,100\\text{ J/(kg}\\cdot\\text{K)}$, $c_{\\text{nước}} = 4\\,200\\text{ J/(kg}\\cdot\\text{K)}$."
     },
     {
       "id": "vl12-c12-q3",
@@ -222,7 +225,6 @@
     }
   ],
   "visualModelIds": [
-    "phys-gas-thermo-lab",
     "phys12-modern-lab"
   ]
 }

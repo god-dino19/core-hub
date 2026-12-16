@@ -14,7 +14,7 @@
     "HSA",
     "TSA"
   ],
-  "essence3Min": "Khi khảo sát chiều cao của $1.000$ học sinh, người ta gom dữ liệu vào các khoảng (nhóm) kiểu $[150; 155), [155; 160)\\dots$ gọi là **mẫu số liệu ghép nhóm**. Vì không biết chính xác từng giá trị riêng lẻ trong mỗi nhóm, các số đặc trưng tính ra đều là **giá trị xấp xỉ** cho mẫu số liệu gốc.\n\nBốn thước đo xu thế trung tâm đại diện cho 4 góc nhìn khác nhau: **Số trung bình** ($\\bar{x}$) coi mọi phần tử trong nhóm $[a_i; a_{i+1})$ đều bằng điểm giữa $x_i = \\frac{a_i+a_{i+1}}{2}$ rồi chia đều tổng; **Trung vị** ($M_e$ hay $Q_2$) tìm giá trị đứng đúng giữa hàng chia đôi đám đông $50\\% - 50\\%$; **Tứ phân vị** ($Q_1, Q_2, Q_3$) chia hàng số liệu thành $4$ phần đều nhau, mỗi phần $25\\%$; và **Mốt** ($M_o$) dự đoán đỉnh phổ biến nhất trong nhóm đông phần tử nhất, lệch nhẹ về phía nhóm lân cận đông hơn.\n\n**Ví dụ đời sống:** Chủ cửa hàng điều chỉnh giá bán để doanh thu đạt đỉnh (cực đại) hoặc cắt bìa làm hộp quà đựng nhiều kẹo nhất (tối ưu hóa) chính là ứng dụng khảo sát hàm số.",
+  "essence3Min": "Khi khảo sát chiều cao của $1.000$ học sinh, người ta gom dữ liệu vào các khoảng (nhóm) kiểu $[150; 155), [155; 160)\\dots$ gọi là **mẫu số liệu ghép nhóm**. Vì không biết chính xác từng giá trị riêng lẻ trong mỗi nhóm, các số đặc trưng tính ra đều là **giá trị xấp xỉ** cho mẫu số liệu gốc.\n\nBốn thước đo xu thế trung tâm đại diện cho 4 góc nhìn khác nhau: **Số trung bình** ($\\bar{x}$) coi mọi phần tử trong nhóm $[a_i; a_{i+1})$ đều bằng điểm giữa $x_i = \\frac{a_i+a_{i+1}}{2}$ rồi chia đều tổng; **Trung vị** ($M_e$ hay $Q_2$) tìm giá trị đứng đúng giữa hàng chia đôi đám đông $50\\% - 50\\%$; **Tứ phân vị** ($Q_1, Q_2, Q_3$) chia hàng số liệu thành $4$ phần đều nhau, mỗi phần $25\\%$; và **Mốt** ($M_o$) dự đoán đỉnh phổ biến nhất trong nhóm đông phần tử nhất, lệch nhẹ về phía nhóm lân cận đông hơn.",
   "coreFormulas": [
     {
       "label": "Số trung bình mẫu ghép nhóm",
@@ -43,9 +43,7 @@
       "Để tính nhanh $\\bar{x}$ trên Casio, bật cột tần số (`Frequency: On`) trong `Statistics -> 1-Variable`, nhập giá trị đại diện vào cột `x` và tần số vào cột `Freq`.",
       "Cảnh báo sống còn: Các số `Q1, Med, Q3` hiển thị trên Casio là tính cho mẫu rời rạc gán tại các điểm giữa, KHÔNG phải công thức nội suy ghép nhóm SGK — tuyệt đối phải bấm theo công thức nội suy!",
       "**Nhận diện 5 giây:** Bảng tần số ghép nhóm $[a_i; a_{i+1})$ với tần số $n_i$, yêu cầu tính $\\overline{x}$, phương sai $\\sigma^2$, độ lệch chuẩn $\\sigma$, khoảng tứ phân vị $\\Delta Q = Q_3 - Q_1$ hoặc đọc Box-Plot.",
-      "**Bản chất dễ hiểu:** Đại diện mỗi khoảng bằng $c_i = \\frac{a_i + a_{i+1}}{2}$. Tứ phân vị $Q_1, Q_2, Q_3$ chia mẫu thành 4 phần $25\\%$, giúp đo độ trải $50\\%$ dữ liệu trung tâm ($\\Delta Q = Q_3 - Q_1$) không bị nhiễu bởi ngoại lai.",
-      "**Mẹo Casio (bật cột Freq):** Trên `fx-580VN X`: `SHIFT -> MENU -> xuống -> 3 (Statistics) -> 1 (On)`, vào `MENU -> 6 -> 1 (1-Variable)` nhập $c_i$ vào X, $n_i$ vào Freq, bấm `OPTN -> 2`. Trên `fx-880BTG`: `HOME -> Statistics -> 1-Variable -> TOOLS -> Frequency -> On`, nhập xong bấm `EXE -> 1-Var Results`. Công thức tứ phân vị: $Q_1 = a_p + \\frac{\\frac{n}{4} - cf_{p-1}}{n_p}(a_{p+1} - a_p)$ (tương tự $Q_3$ thay $\\frac{n}{4}$ bằng $\\frac{3n}{4}$).",
-      "**Bẫy chí mạng $\\sigma_x$ vs $s_x$:** Casio tính $\\sigma_x$ chia cho $N$, còn $s_x$ chia cho $N - 1$. SGK GDPT 2018 định nghĩa phương sai và độ lệch chuẩn ghép nhóm chia cho $N$ $\\Rightarrow$ **LUÔN CHỌN $\\sigma_x^2$ và $\\sigma_x$**, chọn $s_x$ là sai ngay! Cẩn thận không nhầm $\\sigma_x$ (cùng đơn vị) với $\\sigma_x^2$ (bình phương đơn vị)."
+      "**Bản chất dễ hiểu:** Đại diện mỗi khoảng bằng $c_i = \\frac{a_i + a_{i+1}}{2}$. Tứ phân vị $Q_1, Q_2, Q_3$ chia mẫu thành 4 phần $25\\%$, giúp đo độ trải $50\\%$ dữ liệu trung tâm ($\\Delta Q = Q_3 - Q_1$) không bị nhiễu bởi ngoại lai."
     ],
     "miniExample": "Lập cột tần số tích lũy $cf_i$ ngay dưới mỗi cột để xác định nhóm chứa $Q_1, M_e, Q_3$ trong 5 giây."
   },
@@ -55,8 +53,7 @@
       "Từ $n = \\sum m_i$ và $\\sum m_i x_i = n\\bar{x}$ lập hệ 2 phương trình tìm $x, y$, sau đó mới tính $M_o$ hoặc $M_e$.",
       "Nếu bảng cho nhóm nguyên rời rạc $[11; 15], [16; 20]$ thì độ dài nhóm sau hiệu chỉnh là $h = 5$ (không phải $15-11=4$).",
       "**Đọc nhanh Box-Plot & Ngoại lai:** Hai mép hộp là $Q_1$ và $Q_3$, vạch giữa hộp là trung vị $Q_2$, độ dài hộp là $\\Delta Q = Q_3 - Q_1$. Giá trị nằm ngoài $[Q_1 - 1,5\\Delta Q;\\; Q_3 + 1,5\\Delta Q]$ là **giá trị ngoại lai**.",
-      "**Thao tác Casio 580/880:** Bật `Frequency On`, nhập giá trị đại diện $c_i = \\frac{a_i+a_{i+1}}{2}$ và tần số $n_i$.",
-      "**Bẫy chí mạng:** Luôn lấy $\\sigma_x$ (chia $N$) theo chuẩn GDPT 2018, tuyệt đối không lấy $s_x$ (chia $N-1$)."
+      "**Thao tác Casio 580/880:** Bật `Frequency On`, nhập giá trị đại diện $c_i = \\frac{a_i+a_{i+1}}{2}$ và tần số $n_i$."
     ],
     "miniExample": "Mẫu số liệu có tất cả các nhóm cùng tần số thì không có mốt; mẫu có nhiều nhóm đạt tần số lớn nhất có thể có nhiều mốt."
   },
@@ -95,7 +92,30 @@
         "a) Đúng, b) Đúng, c) Đúng, d) Đúng"
       ],
       "correctIndex": 0,
-      "explanation": "Cột tần số tích lũy lần lượt là $5; 17; 31; 40$. Ý (a) đúng vì $\\frac{n}{4} = 10 \\in (5; 17] \\Rightarrow$ nhóm $[4; 8)$, $Q_1 = 4 + \\frac{10-5}{12}\\cdot 4 = \\frac{17}{3}$. Ý (b) đúng vì $\\frac{n}{2} = 20 \\in (17; 31] \\Rightarrow$ nhóm $[8; 12)$, $M_e = 8 + \\frac{20-17}{14}\\cdot 4 = \\frac{62}{7}$. Ý (c) đúng vì $\\frac{3n}{4} = 30 \\in (17; 31] \\Rightarrow$ nhóm $[8; 12)$, $Q_3 = 8 + \\frac{30-17}{14}\\cdot 4 = \\frac{82}{7}$. Ý (d) sai vì cả $M_e$ và $Q_3$ cùng rơi vào nhóm $[8; 12)$."
+      "explanation": "Cột tần số tích lũy lần lượt là $5; 17; 31; 40$. Ý (a) đúng vì $\\frac{n}{4} = 10 \\in (5; 17] \\Rightarrow$ nhóm $[4; 8)$, $Q_1 = 4 + \\frac{10-5}{12}\\cdot 4 = \\frac{17}{3}$. Ý (b) đúng vì $\\frac{n}{2} = 20 \\in (17; 31] \\Rightarrow$ nhóm $[8; 12)$, $M_e = 8 + \\frac{20-17}{14}\\cdot 4 = \\frac{62}{7}$. Ý (c) đúng vì $\\frac{3n}{4} = 30 \\in (17; 31] \\Rightarrow$ nhóm $[8; 12)$, $Q_3 = 8 + \\frac{30-17}{14}\\cdot 4 = \\frac{82}{7}$. Ý (d) sai vì cả $M_e$ và $Q_3$ cùng rơi vào nhóm $[8; 12)$.",
+      "type": "true_false_matrix",
+      "statements": [
+        {
+          "id": "a",
+          "text": "Tứ phân vị thứ nhất là $Q_1 = \\frac{17}{3}$.",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Trung vị của mẫu số liệu là $M_e = \\frac{62}{7}$.",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "text": "Tứ phân vị thứ ba là $Q_3 = \\frac{82}{7}$.",
+          "correct": true
+        },
+        {
+          "id": "d",
+          "text": "Nhóm chứa trung vị và nhóm chứa tứ phân vị thứ ba là hai nhóm khác nhau.",
+          "correct": false
+        }
+      ]
     },
     {
       "id": "t11-cd10-q4",

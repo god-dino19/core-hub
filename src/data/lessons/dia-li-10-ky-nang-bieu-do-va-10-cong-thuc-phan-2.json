@@ -6,7 +6,7 @@
   "scope": "HSA_ONLY",
   "examScope": "HSA_ONLY",
   "estimatedMinutes": 15,
-  "visualModelId": "geo-chart-advisor",
+  "visualModelId": "geography-atlas-lab",
   "tags": [
     "Địa lí",
     "Công thức Địa lí",
@@ -89,10 +89,21 @@
       ],
       "correctIndex": 1,
       "explanation": "T_g(‰) = 13,7 − 6,1 = 7,6‰. Đổi sang % bằng cách chia cho 10: 7,6 / 10 = 0,76% ≈ 0,8%."
+    },
+    {
+      "id": "dl10-bd2-q5",
+      "question": "[M3] Một tỉnh có sản lượng lúa năm 2025 đạt $1\\,440$ nghìn tấn trên diện tích gieo trồng $240$ nghìn ha. Năng suất lúa bình quân của tỉnh đó (tính bằng tạ/ha) là bao nhiêu?",
+      "options": [
+        "60 tạ/ha",
+        "6,0 tạ/ha",
+        "0,6 tạ/ha",
+        "600 tạ/ha"
+      ],
+      "correctIndex": 0,
+      "explanation": "Đổi $1\\,440$ nghìn tấn $= 14\\,400$ nghìn tạ. Năng suất $= \\frac{14\\,400}{240} = 60$ tạ/ha. Các phương án 6,0; 0,6 và 600 là bẫy quên nhân 10 khi đổi từ tấn sang tạ hoặc nhầm bậc lũy thừa của 10."
     }
   ],
   "visualModelIds": [
-    "geo-chart-advisor",
     "geography-atlas-lab"
   ]
 }

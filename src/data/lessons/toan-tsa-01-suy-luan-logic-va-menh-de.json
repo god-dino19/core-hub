@@ -44,9 +44,7 @@
     "tips": [
       "Gặp cụm 'A chỉ khi B' phải dịch thành $A \\Rightarrow B$ (A là điều kiện đủ, B là điều kiện cần).",
       "Khi gặp bài toán có đúng 1 người nói thật, hãy tìm 2 câu khẳng định mâu thuẫn trực tiếp (một đúng, một sai) — tất cả các câu còn lại chắc chắn đều sai!",
-      "**Nhận diện 5 giây:** Mệnh đề kéo theo $P \\Rightarrow Q$, bài toán \"ít nhất bao nhiêu phần tử để chắc chắn có $k$ phần tử cùng tính chất\" (Dirichlet), hoặc gửi tiết kiệm / vay trả góp.",
       "**Bản chất Logic & Dirichlet:** (1) $P \\Rightarrow Q$ chỉ **sai** duy nhất khi $P$ đúng và $Q$ sai; mệnh đề phản đảo $\\overline{Q} \\Rightarrow \\overline{P}$ tương đương logic với $P \\Rightarrow Q$ (còn đảo $Q \\Rightarrow P$ thì không). (2) Dirichlet: xét trường hợp xui xẻo nhất mỗi nhóm có tối đa $k-1$ phần tử rồi cộng 1 $\\Rightarrow m(k-1) + 1$.",
-      "**Mẹo Lãi kép & Trả góp:** Công thức trả góp $X = \\frac{A\\cdot r(1+r)^n}{(1+r)^n - 1}$; kiểm tra nhanh bằng vòng lặp $\\text{Ans}\\times(1+r) - X$ trên Casio.",
       "**Bẫy chết người:** Đề cho lãi suất $6\\%$/năm nhưng ghép lãi theo tháng phải đổi $r_{\\text{tháng}} = 0,005$; đồng thời phân biệt gửi đầu kỳ vs trả cuối kỳ."
     ],
     "miniExample": "Phát biểu: 'Nếu trời mưa ($P$) thì đường ướt ($Q$)'. Kết luận tương đương chắc chắn đúng là: 'Nếu đường không ướt ($\\overline{Q}$) thì trời không mưa ($\\overline{P}$)'."

@@ -5,7 +5,7 @@
   "grade": "12",
   "scope": "TSA_ONLY",
   "examScope": "TSA_ONLY",
-  "visualModelId": "physics-unit-graph",
+  "visualModelId": "phys-instrument-si-lab",
   "estimatedMinutes": 20,
   "tags": [
     "KHTN TSA",
@@ -147,7 +147,7 @@
     }
   ],
   "visualModelIds": [
-    "physics-unit-graph",
+    "phys-instrument-si-lab",
     "tsa-bio-experiment-lab"
   ]
 }

@@ -32,11 +32,7 @@
       "Bẫy phân loại HSA: Bạch Đằng (938), chống Tống, Mông–Nguyên, Rạch Gầm–Xoài Mút (1785), Ngọc Hồi–Đống Đa (1789) là **bảo vệ Tổ quốc**; Hai Bà Trưng, Lý Bí, Lam Sơn là **giải phóng dân tộc**.",
       "Nghệ thuật **tiên phát chế nhân** (1075) của Lý Thường Kiệt nhằm **phá hủy kho tàng, hậu cần** ở Ung Châu, Khâm Châu, Liêm Châu để làm chậm bước tiến của quân Tống — không phải để sáp nhập lãnh thổ Trung Quốc.",
       "Điểm chung thất bại của **nhà Hồ (1406–1407)** và **triều Nguyễn (1858–1884)**: thiếu sự gắn kết toàn dân và mắc sai lầm trong đường lối chỉ đạo.",
-      "**Mẹo phân biệt:** Chiến tranh **bảo vệ Tổ quốc** (khi ĐÃ có chính quyền độc lập chống ngoại xâm như chống Tống, Nguyên, Thanh) khác với **giải phóng dân tộc** (khi mất nước vùng lên giành độc lập như Lam Sơn chống Minh).",
-      "**Ma trận Lịch sử HSA Q02 (~20 phút / 17 câu: 60% Lớp 12, 30% Lớp 11, 10% Lớp 10) & THPT (50 phút / 28 câu; Phần II Đúng/Sai chấm phi tuyến: đúng 1 ý = 0,1đ; 2 ý = 0,25đ; 3 ý = 0,5đ; 4 ý = 1,0đ — ý thứ 4 quyết định gấp đôi điểm).**",
-      "**Thuật toán 5 bước loại trừ MCQ:** (1) Khoanh vùng Thời gian & Không gian (gạch sự kiện ngoài khung, vd đưa *\"Cộng đồng ASEAN\"* vào năm 1967); (2) Giải mã từ khóa bản chất (*Mở đầu* / *Bước ngoặt* xoay chuyển cục diện / *Quyết định–Cơ bản nhất* là nhân tố nội tại chủ quan / *Trực tiếp nhất* kích nổ ngay trước sự kiện); (3) Soi phủ định (*KHÔNG PHẢI, NGOẠI TRỪ*); (4) Săn bẫy tuyệt đối hóa (*hoàn toàn, duy nhất*) & đảo chiều nhân–quả (*Chiến tranh lạnh chấm dứt $\\to$ I-an-ta sụp đổ*); (5) Độ khớp kép (đúng sử + trúng câu hỏi).",
-      "**Khai thác tư liệu gốc (4 bước) & Kiểm định Đúng/Sai (4 cửa):** Đọc câu hỏi trước $\\to$ gạch chủ thể, năm, địa danh $\\to$ định vị ngữ cảnh (*\"đặt giải phóng dân tộc lên tối cao\"* = 1939–1945) $\\to$ kiểm tra không suy diễn ngoài văn bản. Mỗi ý Đúng/Sai phải qua 4 cửa: Dữ kiện (số, năm, tên) $\\to$ Ngữ cảnh tư liệu $\\to$ Logic nhân–quả $\\to$ Khái quát hóa (tránh bẫy *\"vế đầu đúng + vế sau quy kết sai\"* hoặc sửa *\"góp phần\"* thành *\"quyết định duy nhất\"*).",
-      "**Bẫy so sánh thất bại nhà Hồ (1406–1407) vs nhà Nguyễn (1858–1884):** Cả hai đều có vũ khí/thành lũy nhất định (thành Tây Đô, súng thần cơ) nhưng nguyên nhân chủ quan cốt lõi dẫn đến thất bại là **không quy tụ được sức mạnh khối đại đoàn kết toàn dân**, đường lối kháng chiến sai lầm."
+      "**Mẹo phân biệt:** Chiến tranh **bảo vệ Tổ quốc** (khi ĐÃ có chính quyền độc lập chống ngoại xâm như chống Tống, Nguyên, Thanh) khác với **giải phóng dân tộc** (khi mất nước vùng lên giành độc lập như Lam Sơn chống Minh)."
     ],
     "miniExample": "**Tư liệu chiến lược (Lý Thường Kiệt, 1075):** «Ngồi yên đợi giặc không bằng đem quân đánh trước để chặn thế mạnh của giặc.» (Chủ trương *tiên phát chế nhân*, chủ động tập kích các căn cứ hậu cần của nhà Tống tại Ung Châu, Khâm Châu, Liêm Châu trước khi lui về lập phòng tuyến sông Như Nguyệt năm 1077)."
   },
@@ -88,10 +84,22 @@
       ],
       "correctIndex": 1,
       "explanation": "Loại A vì nhà Hồ có thành Tây Đô kiên cố và súng thần cơ; loại C vì nhân dân thời Nguyễn vẫn anh dũng nổi dậy khắp nơi; loại D vì cả hai triều đại đang nắm chính quyền độc lập. Chọn B — nguyên nhân chủ quan quyết định được nhấn mạnh trong SGK Lịch sử 11."
+    },
+    {
+      "id": "ls11-bv-q5",
+      "question": "[M3] Điểm tương đồng chiến lược giữa trận Bạch Đằng năm 938 (Ngô Quyền) và trận Bạch Đằng năm 1288 (Trần Hưng Đạo) là gì?",
+      "options": [
+        "Lợi dụng quy luật thủy triều và trận địa cọc ngầm đánh tan thủy quân xâm lược phương Bắc.",
+        "Sử dụng chiến thuật \"vây thành diệt viện\" trên vùng núi biên giới.",
+        "Thực hiện kế sách \"tiên phát chế nhân\" đánh sang đất Tống trước.",
+        "Tổ chức hòa đàm tại hội nghị Diên Hồng để địch tự rút quân."
+      ],
+      "correctIndex": 0,
+      "explanation": "Cả hai chiến thắng Bạch Đằng (938 và 1288) đều là mẫu mực nghệ thuật thủy chiến lợi dụng thủy triều lên xuống kết hợp bãi cọc gỗ bịt sắt. B là chiến thuật của Lam Sơn; C là của Lý Thường Kiệt (1075)."
     }
   ],
-  "visualModelId": "history-mindmap-lab",
+  "visualModelId": "history-master-lab",
   "visualModelIds": [
-    "history-mindmap-lab"
+    "history-master-lab"
   ]
 }

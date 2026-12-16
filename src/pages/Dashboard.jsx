@@ -14,15 +14,14 @@ import {
   CheckSquare,
   Square,
   Plus,
-  Sparkles,
-  GraduationCap,
   ArrowUpRight,
   ShieldAlert,
+  Download,
 } from 'lucide-react';
-import { LESSONS, LESSON_MAP, matchesFlowMode } from '../data/lessons';
+import { LESSONS_META, LESSON_META_MAP, matchesFlowMode } from '../data/lessons';
 import { SUBJECTS, HSA_TARGETS, TSA_TARGETS } from '../data/subjects';
 import { TARGET_SCHOOL_GROUPS } from '../data/careerMapData';
-import { getLocalDateString } from '../hooks/useProgress';
+import { getLocalDateKey } from '../hooks/useProgress';
 
 const ICON_MAP = {
   Sigma,
@@ -47,25 +46,29 @@ export default function Dashboard({
   progressMap = {},
   streak = 0,
   todayCount = 0,
+  weeklyActivity = [],
+  flowStats = { total: 0, completed: 0, pct: 0 },
   lastLessonId,
   studyFlowMode = 'BOTH',
   examDates,
   targets,
   roadmapStages = [],
   errorLog = [],
+  completedSinceBackup = 0,
+  onExportData,
   onSetTargets,
   onToggleRoadmapTask,
   onAddRoadmapTask,
   onOpenLesson,
   onOpenSubject,
-  onNavigate,
+  onOpenErrorStation,
 }) {
   const [newTaskInputs, setNewTaskInputs] = useState({});
 
   const resumeLesson = useMemo(() => {
-    if (lastLessonId && LESSON_MAP[lastLessonId]) return LESSON_MAP[lastLessonId];
-    return LESSONS[0] || null;
-  }, [lastLessonId]);
+    if (lastLessonId && LESSON_META_MAP[lastLessonId]) return LESSON_META_MAP[lastLessonId];
+    return LESSONS_META.find((l) => matchesFlowMode(l.scope, studyFlowMode)) || LESSONS_META[0] || null;
+  }, [lastLessonId, studyFlowMode]);
 
   const hsaScore = targets?.hsaScore ?? 115;
   const tsaScore = targets?.tsaScore ?? 76;
@@ -90,7 +93,7 @@ export default function Dashboard({
   const tsaDaysLeft = calcDaysLeft(examDates?.tsaDate);
   const hsaDaysLeft = calcDaysLeft(examDates?.hsaDate);
 
-  const today = getLocalDateString();
+  const today = getLocalDateKey();
   const unmasteredErrors = useMemo(
     () => errorLog.filter((e) => !e.mastered),
     [errorLog]
@@ -100,429 +103,253 @@ export default function Dashboard({
     [unmasteredErrors, today]
   );
 
-  const flowLessons = useMemo(
-    () => LESSONS.filter((l) => matchesFlowMode(l.scope, studyFlowMode)),
-    [studyFlowMode]
-  );
-  const totalLessons = flowLessons.length;
-  const totalCompleted = flowLessons.filter((l) => progressMap[l.id] === 'completed').length;
-  const totalPct =
-    totalLessons > 0 ? Math.min(100, Math.max(0, Math.round((totalCompleted / totalLessons) * 100))) : 0;
-
-  const roadmapTotalTasks = roadmapStages.reduce((acc, st) => acc + (st.tasks?.length || 0), 0);
-  const roadmapDoneTasks = roadmapStages.reduce(
-    (acc, st) => acc + (st.tasks || []).filter((t) => t.done).length,
-    0
-  );
-  const roadmapPct =
-    roadmapTotalTasks > 0
-      ? Math.min(100, Math.max(0, Math.round((roadmapDoneTasks / roadmapTotalTasks) * 100)))
-      : 0;
-
-  const handleAddTask = (stageId, e) => {
-    e.preventDefault();
-    const text = newTaskInputs[stageId] || '';
-    if (!text.trim()) return;
-    onAddRoadmapTask?.(stageId, text);
-    setNewTaskInputs((prev) => ({ ...prev, [stageId]: '' }));
-  };
+  const subjectCards = useMemo(() => {
+    return SUBJECTS.filter((s) => matchesFlowMode(s.scope, studyFlowMode)).map((subj) => {
+      const lessons = LESSONS_META.filter(
+        (l) => l.subject === subj.id && matchesFlowMode(l.scope, studyFlowMode)
+      );
+      const total = lessons.length;
+      const done = lessons.filter((l) => progressMap[l.id] === 'completed').length;
+      const pct = total > 0 ? Math.min(100, Math.max(0, Math.round((done / total) * 100))) : 0;
+      return { subj, total, done, pct };
+    });
+  }, [studyFlowMode, progressMap]);
 
   return (
     <div className="space-y-6">
-      {/* 1. COMMAND HERO BENTO (8/4 Asymmetric Split) */}
-      <section className="grid grid-cols-1 lg:grid-cols-12 gap-5">
-        {/* Left: Primary Control Card */}
-        <div className="lg:col-span-8 bento-card p-6 sm:p-7 flex flex-col justify-between relative overflow-hidden">
-          <div className="pointer-events-none absolute -top-24 -right-24 h-64 w-64 rounded-full bg-violet-500/12 dark:bg-violet-500/15 blur-3xl" />
-
-          <div className="space-y-4 relative z-10">
-            <div className="flex flex-wrap items-center gap-2">
-              <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-[11px] font-mono font-semibold bg-violet-500/10 dark:bg-violet-500/15 text-violet-700 dark:text-violet-300 border border-violet-300/60 dark:border-violet-500/30">
-                <Sparkles className="w-3.5 h-3.5 text-pink-500 dark:text-pink-400" /> GDPT 2018 • 2027
-              </span>
-              <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-[11px] font-mono font-semibold bg-rose-500/10 dark:bg-rose-500/15 text-rose-700 dark:text-rose-300 border border-rose-300/60 dark:border-rose-500/30">
-                <Flame className="w-3.5 h-3.5" /> Chuỗi {streak} ngày • Hôm nay: {todayCount} bài
-              </span>
-            </div>
-
-            <div className="space-y-1.5">
-              <h1 className="text-2xl sm:text-3xl font-extrabold tracking-tight leading-tight text-slate-900 dark:text-white">
-                Trung tâm Điều khiển{' '}
-                <span className="bg-gradient-to-r from-violet-600 via-fuchsia-600 to-cyan-600 dark:from-violet-400 dark:via-pink-400 dark:to-cyan-300 bg-clip-text text-transparent">
-                  HSA × TSA × Đại học
-                </span>
-              </h1>
-              <p className="text-sm text-slate-600 dark:text-slate-300 max-w-2xl leading-relaxed">
-                Học 1 lần cho cả 2 kỳ thi ĐHQGHN &amp; ĐHBK Hà Nội. Luồng hiện tại có{' '}
-                <span className="font-mono font-bold text-slate-900 dark:text-white">{totalLessons}</span> chuyên đề (
-                <span className="font-mono font-semibold">
-                  {totalCompleted}/{totalLessons}
-                </span>{' '}
-                đã hoàn thành).
-              </p>
-              <div className="flex flex-wrap items-center gap-2 pt-1">
-                <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg text-[11px] font-semibold bg-cyan-500/10 text-cyan-700 dark:text-cyan-300 border border-cyan-500/25">
-                  <GraduationCap className="w-3.5 h-3.5" />
-                  Mục tiêu: {activeSchoolGroup.label}
-                </span>
-                <button
-                  type="button"
-                  onClick={() => onNavigate?.('careers')}
-                  className="text-[11px] font-mono font-bold text-violet-600 dark:text-violet-300 hover:underline cursor-pointer"
-                >
-                  Đổi nhóm trường (TT 95) →
-                </button>
-              </div>
-            </div>
-
-            {/* Overall Progress Bar */}
-            <div className="pt-1 space-y-1.5 max-w-xl">
-              <div className="flex items-center justify-between text-xs">
-                <span className="text-slate-500 dark:text-slate-400 font-medium">
-                  Tiến độ ({studyFlowMode === 'BOTH' ? 'HSA × TSA' : studyFlowMode === 'HSA_ONLY' ? 'Chỉ HSA' : 'Chỉ TSA'})
-                </span>
-                <span className="font-mono font-bold text-violet-600 dark:text-violet-300">{totalPct}%</span>
-              </div>
-              <div className="h-2 rounded-full bg-slate-200/80 dark:bg-white/10 overflow-hidden">
-                <div
-                  className="h-full rounded-full prism-gradient transition-all duration-300"
-                  style={{ width: `${totalPct}%` }}
-                />
-              </div>
-            </div>
+      {/* Backup Reminder Banner (>= 10 completed lessons since last backup) */}
+      {completedSinceBackup >= 10 && onExportData && (
+        <div className="bento-card p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-amber-500/30 bg-amber-500/5">
+          <div className="text-xs sm:text-sm text-zinc-700 dark:text-[#E6EDF3]">
+            Bạn đã hoàn thành thêm <strong className="font-mono text-amber-500">{completedSinceBackup}</strong> bài học kể từ lần sao lưu gần nhất. Hãy tải bản sao lưu JSON để bảo vệ tiến độ!
           </div>
-
-          <div className="flex flex-wrap items-center gap-3 pt-6 relative z-10">
-            <button
-              type="button"
-              onClick={() =>
-                resumeLesson ? onOpenLesson?.(resumeLesson.id) : onNavigate?.('roadmap')
-              }
-              className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl prism-gradient text-white text-sm font-bold shadow-lg shadow-violet-600/25 hover:opacity-95 transition cursor-pointer"
-            >
-              <Play className="w-4 h-4 fill-current" />
-              {resumeLesson ? 'Tiếp tục học gần nhất' : 'Mở Kho chuyên đề'}
-            </button>
-            <button
-              type="button"
-              onClick={() => onNavigate?.('exam')}
-              className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-slate-100/90 hover:bg-slate-200/80 dark:bg-white/5 dark:hover:bg-white/10 border border-slate-200/90 dark:border-white/15 text-sm font-semibold text-slate-700 dark:text-white transition cursor-pointer"
-            >
-              Phòng Thi Thử <ArrowUpRight className="w-4 h-4 text-cyan-600 dark:text-cyan-300" />
-            </button>
-          </div>
-        </div>
-
-        {/* Right: Tight 2-Card Countdown Stack */}
-        <div className="lg:col-span-4 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-1 gap-4">
-          <div className="bento-card p-5 flex items-center justify-between gap-3 relative overflow-hidden">
-            <div className="absolute right-0 top-0 bottom-0 w-1 tsa-gradient" />
-            <div className="space-y-1">
-              <div className="flex items-center gap-2">
-                <span className="w-2 h-2 rounded-full bg-rose-500" />
-                <span className="text-xs font-mono font-bold uppercase tracking-wider text-rose-600 dark:text-rose-300 flex items-center gap-1.5">
-                  <CalendarClock className="w-3.5 h-3.5" /> TSA 2027
-                </span>
-              </div>
-              <p className="text-xs text-slate-500 dark:text-slate-400">Đánh giá tư duy • ĐHBK Hà Nội</p>
-              <div className="text-[11px] font-mono text-slate-400">{examDates?.tsaDate}</div>
-            </div>
-            <div className="text-right shrink-0 pr-1">
-              <div className="text-2xl font-mono font-extrabold text-slate-900 dark:text-white">
-                {tsaDaysLeft}
-              </div>
-              <div className="text-[11px] font-mono text-rose-600 dark:text-rose-300">ngày nữa</div>
-            </div>
-          </div>
-
-          <div className="bento-card p-5 flex items-center justify-between gap-3 relative overflow-hidden">
-            <div className="absolute right-0 top-0 bottom-0 w-1 hsa-gradient" />
-            <div className="space-y-1">
-              <div className="flex items-center gap-2">
-                <span className="w-2 h-2 rounded-full bg-cyan-500" />
-                <span className="text-xs font-mono font-bold uppercase tracking-wider text-cyan-600 dark:text-cyan-300 flex items-center gap-1.5">
-                  <CalendarClock className="w-3.5 h-3.5" /> HSA 2027
-                </span>
-              </div>
-              <p className="text-xs text-slate-500 dark:text-slate-400">Đánh giá năng lực • ĐHQGHN</p>
-              <div className="text-[11px] font-mono text-slate-400">{examDates?.hsaDate}</div>
-            </div>
-            <div className="text-right shrink-0 pr-1">
-              <div className="text-2xl font-mono font-extrabold text-slate-900 dark:text-white">
-                {hsaDaysLeft}
-              </div>
-              <div className="text-[11px] font-mono text-cyan-600 dark:text-cyan-300">ngày nữa</div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* 2. COMPACT TELEMETRY STRIP (SMART ERROR LOG) */}
-      <section className="bento-card px-5 py-3.5 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
-        <div className="flex flex-wrap items-center gap-3">
-          <div className="flex items-center gap-2">
-            <div className="w-8 h-8 rounded-lg tsa-gradient text-white flex items-center justify-center shrink-0 shadow-sm shadow-rose-500/20">
-              <ShieldAlert className="w-4 h-4" />
-            </div>
-            <span className="text-sm font-extrabold text-slate-900 dark:text-white">
-              Trạm Vá Lỗ Hổng
-            </span>
-          </div>
-          <div className="flex flex-wrap items-center gap-2">
-            <span className="font-mono text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-rose-500/15 text-rose-600 dark:text-rose-300 border border-rose-500/25">
-              {unmasteredErrors.length} câu cần vá
-            </span>
-            {dueErrorsCount > 0 && (
-              <span className="font-mono text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-amber-500/15 text-amber-600 dark:text-amber-300 border border-amber-500/25">
-                {dueErrorsCount} đến hạn ôn
-              </span>
-            )}
-            <span className="hidden md:inline text-xs text-slate-500 dark:text-slate-400">
-              {unmasteredErrors.length > 0
-                ? 'Đúng 2 lần liên tiếp để đánh dấu Mastered.'
-                : 'Mọi câu sai trong bài học & phòng thi sẽ tự động lưu tại đây.'}
-            </span>
-          </div>
-        </div>
-        <button
-          type="button"
-          onClick={() => onNavigate?.('mistakes')}
-          className="inline-flex items-center justify-center gap-1.5 px-3.5 py-1.5 rounded-xl bg-rose-500/15 hover:bg-rose-500/25 border border-rose-500/30 text-rose-600 dark:text-rose-300 text-xs font-bold shrink-0 cursor-pointer transition"
-        >
-          Mở Trạm Vá <ArrowUpRight className="w-3.5 h-3.5" />
-        </button>
-      </section>
-
-      {/* 3. UNIVERSITY TARGET TRACKER (2-Column Bento) */}
-      <section className="space-y-3">
-        <div className="flex flex-wrap items-center justify-between gap-2">
-          <div className="flex items-center gap-2">
-            <GraduationCap className="w-4 h-4 text-violet-500 dark:text-violet-300" />
-            <h2 className="text-base sm:text-lg font-extrabold text-slate-900 dark:text-white">
-              Định vị Mục tiêu Đại học
-            </h2>
-          </div>
-          <div className="flex flex-wrap items-center gap-2">
-            <span className="text-[11px] text-slate-500 dark:text-slate-400">
-              HUST xét thang 100 TSA • FTU, NEU, UET tham chiếu quy đổi HSA
-            </span>
-            <button
-              type="button"
-              onClick={() => onNavigate?.('careers')}
-              className="inline-flex items-center gap-1 px-3 py-1 rounded-full text-xs font-bold prism-gradient text-white shadow-xs hover:opacity-95 transition cursor-pointer"
-            >
-              Bản đồ 8 Nhóm Ngành &amp; Quy đổi <ArrowUpRight className="w-3.5 h-3.5" />
-            </button>
-          </div>
-        </div>
-
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
-          {/* HSA Slider Card */}
-          <div className="bento-card p-5 sm:p-6 space-y-4">
-            <div className="flex items-start justify-between gap-3">
-              <div>
-                <div className="text-sm font-extrabold text-slate-900 dark:text-white">
-                  Mục tiêu HSA (ĐHQGHN)
-                </div>
-                <div className={`text-xs font-semibold mt-0.5 ${matchedHSA.color}`}>{matchedHSA.tier}</div>
-              </div>
-              <div className="flex items-center gap-1.5 shrink-0">
-                <input
-                  type="number"
-                  min={0}
-                  max={150}
-                  value={hsaScore}
-                  onChange={(e) =>
-                    onSetTargets?.({
-                      hsaScore: Math.min(150, Math.max(0, Number(e.target.value) || 0)),
-                    })
-                  }
-                  className="w-16 text-center font-mono text-base font-extrabold rounded-lg border border-cyan-500/35 bg-cyan-50/70 dark:bg-cyan-500/10 py-1 text-cyan-700 dark:text-cyan-300"
-                />
-                <span className="font-mono text-xs text-slate-400">/150</span>
-              </div>
-            </div>
-
-            <div>
-              <input
-                type="range"
-                min={0}
-                max={150}
-                value={hsaScore}
-                onChange={(e) => onSetTargets?.({ hsaScore: Number(e.target.value) })}
-                className="w-full bg-slate-200 dark:bg-white/10 slider-cyan"
-              />
-              <div className="flex justify-between text-[11px] font-mono text-slate-400 mt-1.5">
-                <span>0</span>
-                <span>75</span>
-                <span>150</span>
-              </div>
-            </div>
-
-            <ul className="space-y-1.5 pt-1 text-xs text-slate-600 dark:text-slate-300">
-              {matchedHSA.programs.map((prog, i) => (
-                <li
-                  key={i}
-                  className="flex items-start gap-2 py-1 border-b last:border-b-0 border-slate-200/70 dark:border-white/5"
-                >
-                  <Target className="w-3.5 h-3.5 text-cyan-500 dark:text-cyan-400 shrink-0 mt-0.5" />
-                  <span>{prog}</span>
-                </li>
-              ))}
-            </ul>
-          </div>
-
-          {/* TSA Slider Card */}
-          <div className="bento-card p-5 sm:p-6 space-y-4">
-            <div className="flex items-start justify-between gap-3">
-              <div>
-                <div className="text-sm font-extrabold text-slate-900 dark:text-white">
-                  Mục tiêu TSA (ĐHBK Hà Nội)
-                </div>
-                <div className={`text-xs font-semibold mt-0.5 ${matchedTSA.color}`}>{matchedTSA.tier}</div>
-              </div>
-              <div className="flex items-center gap-1.5 shrink-0">
-                <input
-                  type="number"
-                  min={0}
-                  max={100}
-                  value={tsaScore}
-                  onChange={(e) =>
-                    onSetTargets?.({
-                      tsaScore: Math.min(100, Math.max(0, Number(e.target.value) || 0)),
-                    })
-                  }
-                  className="w-16 text-center font-mono text-base font-extrabold rounded-lg border border-rose-500/35 bg-rose-50/70 dark:bg-rose-500/10 py-1 text-rose-700 dark:text-rose-300"
-                />
-                <span className="font-mono text-xs text-slate-400">/100</span>
-              </div>
-            </div>
-
-            <div>
-              <input
-                type="range"
-                min={0}
-                max={100}
-                value={tsaScore}
-                onChange={(e) => onSetTargets?.({ tsaScore: Number(e.target.value) })}
-                className="w-full bg-slate-200 dark:bg-white/10 slider-coral"
-              />
-              <div className="flex justify-between text-[11px] font-mono text-slate-400 mt-1.5">
-                <span>0</span>
-                <span>50</span>
-                <span>100</span>
-              </div>
-            </div>
-
-            <ul className="space-y-1.5 pt-1 text-xs text-slate-600 dark:text-slate-300">
-              {matchedTSA.programs.map((prog, i) => (
-                <li
-                  key={i}
-                  className="flex items-start gap-2 py-1 border-b last:border-b-0 border-slate-200/70 dark:border-white/5"
-                >
-                  <Target className="w-3.5 h-3.5 text-rose-500 dark:text-rose-400 shrink-0 mt-0.5" />
-                  <span>{prog}</span>
-                </li>
-              ))}
-            </ul>
-          </div>
-        </div>
-      </section>
-
-      {/* 4. SUBJECTS & COMPETENCY GRID (3-Column Bento) */}
-      <section className="space-y-3">
-        <div className="flex items-center justify-between">
-          <h2 className="text-base sm:text-lg font-extrabold text-slate-900 dark:text-white">
-            Xưởng môn &amp; Năng lực lõi
-          </h2>
           <button
             type="button"
-            onClick={() => onNavigate?.('roadmap')}
-            className="text-xs font-bold text-violet-600 dark:text-violet-300 hover:underline cursor-pointer"
+            onClick={onExportData}
+            className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg bg-amber-500 hover:bg-amber-600 text-white text-xs font-bold shrink-0 cursor-pointer transition"
           >
-            Xem kho chuyên đề →
+            <Download className="w-3.5 h-3.5" />
+            Sao lưu JSON ngay
           </button>
         </div>
+      )}
 
-        <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
-          {SUBJECTS.filter((subj) => matchesFlowMode(subj.scope, studyFlowMode)).map((subj) => {
+      {/* TẦNG 1: Học tiếp + Trạm Vá Lỗ Hổng */}
+      <section className="grid lg:grid-cols-3 gap-4">
+        <div className="lg:col-span-2 bento-card p-5 sm:p-6 flex flex-col justify-between gap-4">
+          <div className="space-y-1.5">
+            <div className="flex items-center justify-between gap-2 text-xs font-mono text-zinc-500 dark:text-[#8B949E]">
+              <span>TIẾP TỤC PHIÊN HỌC</span>
+              <span>
+                {flowStats.completed}/{flowStats.total} bài ({flowStats.pct}%)
+              </span>
+            </div>
+            <h1 className="text-xl sm:text-2xl font-extrabold tracking-tight text-zinc-900 dark:text-[#E6EDF3]">
+              {resumeLesson ? resumeLesson.title : 'Sẵn sàng chinh phục HSA × TSA 2027'}
+            </h1>
+            {resumeLesson && (
+              <p className="text-xs sm:text-sm text-zinc-500 dark:text-[#8B949E]">
+                Bài {resumeLesson.subjectIndex}/{resumeLesson.totalInSubject} • Lớp {resumeLesson.grade} •{' '}
+                {resumeLesson.estimatedMinutes} phút • {resumeLesson.questionCount} câu luyện tập
+              </p>
+            )}
+          </div>
+
+          <div className="flex flex-wrap items-center gap-3">
+            {resumeLesson && (
+              <button
+                type="button"
+                onClick={() => onOpenLesson?.(resumeLesson.id)}
+                className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-[#8B5CF6] hover:bg-violet-600 text-white text-sm font-bold cursor-pointer transition"
+              >
+                <Play className="w-4 h-4 fill-current" />
+                {lastLessonId ? 'Học tiếp bài này' : 'Bắt đầu bài đầu tiên'}
+              </button>
+            )}
+            <button
+              type="button"
+              onClick={() => onOpenSubject?.('ALL')}
+              className="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl border border-zinc-200 dark:border-white/[0.08] hover:bg-zinc-100 dark:hover:bg-[#1A2030] text-sm font-semibold cursor-pointer transition"
+            >
+              Mở kho 166 bài học <ArrowUpRight className="w-4 h-4" />
+            </button>
+          </div>
+        </div>
+
+        {/* Error Log Card */}
+        <div className="bento-card p-5 sm:p-6 flex flex-col justify-between gap-4 border-rose-500/20">
+          <div className="space-y-1.5">
+            <div className="inline-flex items-center gap-1.5 text-xs font-mono font-bold text-rose-500">
+              <ShieldAlert className="w-4 h-4" />
+              TRẠM VÁ LỖ HỔNG
+            </div>
+            <div className="flex items-baseline gap-2">
+              <span className="text-3xl font-extrabold font-mono text-zinc-900 dark:text-[#E6EDF3]">
+                {dueErrorsCount}
+              </span>
+              <span className="text-xs text-zinc-500 dark:text-[#8B949E]">
+                câu đến hạn ôn hôm nay ({unmasteredErrors.length} tổng chưa vá)
+              </span>
+            </div>
+            <p className="text-xs text-zinc-500 dark:text-[#8B949E]">
+              Làm đúng 2 lần liên tiếp để đánh dấu thành thạo và xóa khỏi danh sách chờ.
+            </p>
+          </div>
+
+          <button
+            type="button"
+            onClick={onOpenErrorStation}
+            className="w-full inline-flex items-center justify-center gap-1.5 px-4 py-2.5 rounded-xl bg-[#F43F5E] hover:bg-rose-600 text-white text-xs sm:text-sm font-bold cursor-pointer transition"
+          >
+            Vá lỗ hổng ngay <ArrowUpRight className="w-4 h-4" />
+          </button>
+        </div>
+      </section>
+
+      {/* TẦNG 2: Countdown + Streak 7 ngày (+07) + Target Tracker */}
+      <section className="grid lg:grid-cols-3 gap-4">
+        {/* Countdown + Streak 7 days */}
+        <div className="bento-card p-5 space-y-4">
+          <div className="grid grid-cols-2 gap-3">
+            <div className="p-3 rounded-xl border border-zinc-200 dark:border-white/[0.08] bg-zinc-50 dark:bg-[#0B0E14]">
+              <div className="flex items-center gap-1.5 text-[11px] font-mono text-rose-500 font-bold">
+                <CalendarClock className="w-3.5 h-3.5" /> TSA 2027
+              </div>
+              <div className="text-2xl font-extrabold font-mono mt-1">{tsaDaysLeft}d</div>
+            </div>
+            <div className="p-3 rounded-xl border border-zinc-200 dark:border-white/[0.08] bg-zinc-50 dark:bg-[#0B0E14]">
+              <div className="flex items-center gap-1.5 text-[11px] font-mono text-cyan-500 font-bold">
+                <CalendarClock className="w-3.5 h-3.5" /> HSA 2027
+              </div>
+              <div className="text-2xl font-extrabold font-mono mt-1">{hsaDaysLeft}d</div>
+            </div>
+          </div>
+
+          <div className="flex items-center justify-between pt-1">
+            <div className="flex items-center gap-2">
+              <Flame className="w-4 h-4 text-amber-500" />
+              <span className="text-sm font-bold">Chuỗi {streak} ngày</span>
+            </div>
+            <span className="text-xs font-mono text-zinc-500 dark:text-[#8B949E]">
+              Hôm nay: {todayCount} bài
+            </span>
+          </div>
+
+          <div className="grid grid-cols-7 gap-1.5">
+            {weeklyActivity.map((day) => (
+              <div
+                key={day.dateKey}
+                title={`${day.dateKey}: ${day.completedCount} bài xong`}
+                className={`p-1.5 rounded-lg text-center border text-[10px] font-mono ${
+                  day.active
+                    ? 'bg-emerald-500/15 border-emerald-500/40 text-emerald-600 dark:text-emerald-300 font-bold'
+                    : 'border-zinc-200 dark:border-white/[0.08] text-zinc-400 dark:text-[#8B949E]'
+                } ${day.isToday ? 'ring-1 ring-violet-500' : ''}`}
+              >
+                <div>{day.label}</div>
+                <div className="mt-0.5">{day.active ? '✓' : '·'}</div>
+              </div>
+            ))}
+          </div>
+        </div>
+
+        {/* Target Tracker */}
+        <div className="lg:col-span-2 bento-card p-5 space-y-4">
+          <div className="flex flex-wrap items-center justify-between gap-2">
+            <div className="inline-flex items-center gap-2 text-sm font-bold">
+              <Target className="w-4 h-4 text-violet-500" />
+              Mục tiêu Điểm &amp; Nhóm Trường
+            </div>
+            <select
+              value={targets?.targetSchoolGroup || 'DUAL'}
+              onChange={(e) => onSetTargets?.({ targetSchoolGroup: e.target.value })}
+              className="px-3 py-1.5 rounded-lg border border-zinc-200 dark:border-white/[0.08] bg-zinc-50 dark:bg-[#0B0E14] text-xs font-semibold cursor-pointer"
+            >
+              {TARGET_SCHOOL_GROUPS.map((g) => (
+                <option key={g.id} value={g.id}>
+                  {g.label}
+                </option>
+              ))}
+            </select>
+          </div>
+
+          <div className="grid sm:grid-cols-2 gap-4">
+            <div className="p-3.5 rounded-xl border border-zinc-200 dark:border-white/[0.08] bg-zinc-50 dark:bg-[#0B0E14] space-y-2">
+              <div className="flex items-center justify-between text-xs font-bold">
+                <span className="text-cyan-600 dark:text-cyan-300">Mục tiêu HSA (/150)</span>
+                <span className="font-mono">{hsaScore} đ</span>
+              </div>
+              <input
+                type="range"
+                min={60}
+                max={145}
+                value={hsaScore}
+                onChange={(e) => onSetTargets?.({ hsaScore: Number(e.target.value) })}
+                className="w-full slider-cyan bg-zinc-200 dark:bg-white/10"
+              />
+              <div className={`text-xs font-semibold ${matchedHSA.color}`}>{matchedHSA.tier}</div>
+            </div>
+
+            <div className="p-3.5 rounded-xl border border-zinc-200 dark:border-white/[0.08] bg-zinc-50 dark:bg-[#0B0E14] space-y-2">
+              <div className="flex items-center justify-between text-xs font-bold">
+                <span className="text-rose-600 dark:text-rose-300">Mục tiêu TSA (/100)</span>
+                <span className="font-mono">{tsaScore} đ</span>
+              </div>
+              <input
+                type="range"
+                min={40}
+                max={95}
+                value={tsaScore}
+                onChange={(e) => onSetTargets?.({ tsaScore: Number(e.target.value) })}
+                className="w-full slider-coral bg-zinc-200 dark:bg-white/10"
+              />
+              <div className={`text-xs font-semibold ${matchedTSA.color}`}>{matchedTSA.tier}</div>
+            </div>
+          </div>
+
+          <p className="text-xs text-zinc-500 dark:text-[#8B949E]">
+            <strong className="text-zinc-900 dark:text-[#E6EDF3]">{activeSchoolGroup.label}:</strong>{' '}
+            {activeSchoolGroup.strategy}
+          </p>
+        </div>
+      </section>
+
+      {/* TẦNG 3: Lưới tiến độ 7 môn + Checklist 4 giai đoạn */}
+      <section className="space-y-3">
+        <h2 className="text-sm font-bold uppercase tracking-wider text-zinc-500 dark:text-[#8B949E]">
+          Tiến độ theo môn ({studyFlowMode === 'BOTH' ? 'Học 1 được 2' : studyFlowMode === 'HSA_ONLY' ? 'Chỉ HSA' : 'Chỉ TSA'})
+        </h2>
+        <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-3.5">
+          {subjectCards.map(({ subj, total, done, pct }) => {
             const Icon = ICON_MAP[subj.iconName] || Sigma;
-            const subjectLessons = flowLessons.filter((l) => l.subject === subj.id);
-            const total = subjectLessons.length;
-            const done = subjectLessons.filter((l) => progressMap[l.id] === 'completed').length;
-            const pct = total > 0 ? Math.min(100, Math.max(0, Math.round((done / total) * 100))) : 0;
-            const inFlow = matchesFlowMode(subj.scope, studyFlowMode);
-
-            const isHsa = subj.scope === 'HSA_ONLY';
-            const isTsa = subj.scope === 'TSA_ONLY';
-            const iconBoxCls = isHsa
-              ? 'bg-cyan-500/12 text-cyan-600 dark:text-cyan-300'
-              : isTsa
-                ? 'bg-rose-500/12 text-rose-600 dark:text-rose-300'
-                : 'bg-violet-500/12 text-violet-600 dark:text-violet-300';
-            const barCls = isHsa ? 'hsa-gradient' : isTsa ? 'tsa-gradient' : 'prism-gradient';
-            const pctCls = isHsa
-              ? 'text-cyan-600 dark:text-cyan-300'
-              : isTsa
-                ? 'text-rose-600 dark:text-rose-300'
-                : 'text-violet-600 dark:text-violet-300';
-
+            const barCls =
+              subj.scope === 'HSA_ONLY'
+                ? 'hsa-gradient'
+                : subj.scope === 'TSA_ONLY'
+                  ? 'tsa-gradient'
+                  : 'prism-gradient';
             return (
               <button
                 key={subj.id}
                 type="button"
-                onClick={() => (onOpenSubject ? onOpenSubject(subj.id) : onNavigate?.('roadmap'))}
-                className={`bento-card p-5 text-left flex flex-col justify-between gap-4 cursor-pointer ${
-                  isHsa ? 'bento-hsa' : isTsa ? 'bento-tsa' : 'bento-card-hover'
-                } ${!inFlow ? 'opacity-45' : ''}`}
+                onClick={() => onOpenSubject?.(subj.id)}
+                className="bento-card bento-card-hover p-4 text-left space-y-3 cursor-pointer"
               >
-                <div className="space-y-3">
-                  <div className="flex items-center justify-between gap-2">
-                    <div className={`w-9 h-9 rounded-xl flex items-center justify-center ${iconBoxCls}`}>
-                      <Icon className="w-4 h-4" />
-                    </div>
-                    <span
-                      className={`px-2.5 py-0.5 rounded-full text-[11px] font-mono font-semibold border ${
-                        isHsa
-                          ? 'bg-cyan-500/12 border-cyan-500/30 text-cyan-600 dark:text-cyan-300'
-                          : isTsa
-                            ? 'bg-rose-500/12 border-rose-500/30 text-rose-600 dark:text-rose-300'
-                            : 'bg-violet-500/12 border-violet-500/30 text-violet-600 dark:text-violet-300'
-                      }`}
-                    >
-                      {subj.badge}
-                    </span>
-                  </div>
-
-                  <div>
-                    <h3 className="text-base font-bold text-slate-900 dark:text-white">{subj.name}</h3>
-                    <p className="text-xs text-slate-500 dark:text-slate-400 mt-1 leading-relaxed line-clamp-2">
-                      {subj.description}
-                    </p>
-                  </div>
+                <div className="flex items-center justify-between">
+                  <span className="inline-flex items-center gap-2 font-bold text-sm">
+                    <Icon className="w-4 h-4 text-violet-500" />
+                    {subj.name}
+                  </span>
+                  <span className="text-xs font-mono text-zinc-500 dark:text-[#8B949E]">
+                    {done}/{total}
+                  </span>
                 </div>
-
-                <div className="space-y-1.5">
-                  <div className="flex items-center justify-between text-[11px] font-mono">
-                    {total === 0 ? (
-                      <span className="text-slate-500 dark:text-slate-400">
-                        0 bài — Sẵn sàng nạp liệu
-                      </span>
-                    ) : (
-                      <>
-                        <span className="text-slate-600 dark:text-slate-300 font-semibold">
-                          {done}/{total} bài
-                        </span>
-                        <span className={`font-bold ${pctCls}`}>{pct}%</span>
-                      </>
-                    )}
-                  </div>
-                  <div className="h-1.5 rounded-full bg-slate-200 dark:bg-white/10 overflow-hidden">
-                    <div
-                      className={`h-full rounded-full ${barCls} transition-all duration-300`}
-                      style={{ width: `${pct}%` }}
-                    />
-                  </div>
+                <div className="w-full h-1.5 rounded-full bg-zinc-200 dark:bg-white/10 overflow-hidden">
+                  <div className={`h-full ${barCls}`} style={{ width: `${pct}%` }} />
+                </div>
+                <div className="flex items-center justify-between text-[11px] font-mono text-zinc-500 dark:text-[#8B949E]">
+                  <span>{subj.badge}</span>
+                  <span>{pct}%</span>
                 </div>
               </button>
             );
@@ -530,105 +357,64 @@ export default function Dashboard({
         </div>
       </section>
 
-      {/* 5. 4-STAGE ROADMAP (2x2 Bento Grid) */}
       <section className="space-y-3">
-        <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
-          <div>
-            <h2 className="text-base sm:text-lg font-extrabold text-slate-900 dark:text-white">
-              Lộ trình 4 Giai đoạn • 2027
-            </h2>
-            <p className="text-xs text-slate-500 dark:text-slate-400">
-              Tick hoàn thành cột mốc hoặc thêm nhiệm vụ mục tiêu cho từng giai đoạn.
-            </p>
-          </div>
-          <div className="min-w-[180px] space-y-1">
-            <div className="flex items-center justify-between text-xs font-mono">
-              <span className="text-slate-500 dark:text-slate-400">Tổng lộ trình</span>
-              <span className="font-bold text-violet-600 dark:text-violet-300">
-                {roadmapDoneTasks}/{roadmapTotalTasks} ({roadmapPct}%)
-              </span>
-            </div>
-            <div className="h-1.5 rounded-full bg-slate-200 dark:bg-white/10 overflow-hidden">
-              <div
-                className="h-full rounded-full prism-gradient transition-all duration-300"
-                style={{ width: `${roadmapPct}%` }}
-              />
-            </div>
-          </div>
-        </div>
-
+        <h2 className="text-sm font-bold uppercase tracking-wider text-zinc-500 dark:text-[#8B949E]">
+          Lộ trình 4 giai đoạn
+        </h2>
         <div className="grid md:grid-cols-2 gap-4">
-          {roadmapStages.map((stage) => {
-            const tasks = stage.tasks || [];
-            const doneCount = tasks.filter((t) => t.done).length;
-            const stagePct =
-              tasks.length > 0 ? Math.min(100, Math.max(0, Math.round((doneCount / tasks.length) * 100))) : 0;
-            return (
-              <div
-                key={stage.id}
-                className="bento-card p-5 flex flex-col justify-between gap-4"
-              >
-                <div className="space-y-3">
-                  <div className="flex items-start justify-between gap-2">
-                    <div className="min-w-0">
-                      <div className="text-[11px] font-mono font-bold uppercase tracking-wider text-cyan-600 dark:text-cyan-300">
-                        {stage.phase}
-                      </div>
-                      <h3 className="text-sm sm:text-base font-bold text-slate-900 dark:text-white mt-0.5">
-                        {stage.title}
-                      </h3>
-                    </div>
-                    <span className="font-mono text-xs font-bold px-2.5 py-0.5 rounded-full bg-cyan-500/12 text-cyan-700 dark:text-cyan-300 border border-cyan-500/25 shrink-0">
-                      {doneCount}/{tasks.length}
-                    </span>
-                  </div>
-
-                  <div className="h-1 rounded-full bg-slate-200 dark:bg-white/10 overflow-hidden">
-                    <div
-                      className="h-full rounded-full hsa-gradient transition-all duration-300"
-                      style={{ width: `${stagePct}%` }}
-                    />
-                  </div>
-
-                  <div className="space-y-2">
-                    {stage.tasks.map((task) => (
-                      <button
-                        key={task.id}
-                        type="button"
-                        onClick={() => onToggleRoadmapTask?.(stage.id, task.id)}
-                        className="w-full text-left flex items-start gap-2.5 text-xs sm:text-sm text-slate-700 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white cursor-pointer"
-                      >
-                        {task.done ? (
-                          <CheckSquare className="w-4 h-4 text-emerald-500 dark:text-emerald-400 shrink-0 mt-0.5" />
-                        ) : (
-                          <Square className="w-4 h-4 text-slate-400 shrink-0 mt-0.5" />
-                        )}
-                        <span className={task.done ? 'line-through opacity-55' : ''}>{task.text}</span>
-                      </button>
-                    ))}
-                  </div>
-                </div>
-
-                <form onSubmit={(e) => handleAddTask(stage.id, e)} className="flex gap-2 pt-1">
-                  <input
-                    type="text"
-                    value={newTaskInputs[stage.id] || ''}
-                    onChange={(e) =>
-                      setNewTaskInputs((prev) => ({ ...prev, [stage.id]: e.target.value }))
-                    }
-                    placeholder="Thêm cột mốc mới..."
-                    className="flex-1 rounded-xl border border-slate-200 dark:border-white/10 bg-slate-50/80 dark:bg-slate-950/60 px-3 py-1.5 text-xs text-slate-800 dark:text-slate-100 placeholder:text-slate-400 focus:outline-none focus:border-cyan-500"
-                  />
-                  <button
-                    type="submit"
-                    className="px-3 py-1.5 rounded-xl bg-slate-100 hover:bg-slate-200 dark:bg-white/10 dark:hover:bg-white/15 border border-slate-200 dark:border-white/10 text-slate-700 dark:text-slate-200 text-xs font-bold inline-flex items-center gap-1 cursor-pointer transition"
-                  >
-                    <Plus className="w-3.5 h-3.5" /> Thêm
-                  </button>
-                </form>
+          {roadmapStages.map((stage) => (
+            <div key={stage.id} className="bento-card p-4 space-y-3">
+              <div>
+                <div className="text-[11px] font-mono font-bold text-violet-500">{stage.phase}</div>
+                <h3 className="text-sm font-bold">{stage.title}</h3>
               </div>
-            );
-          })}
+              <div className="space-y-2">
+                {(stage.tasks || []).map((t) => (
+                  <button
+                    key={t.id}
+                    type="button"
+                    onClick={() => onToggleRoadmapTask?.(stage.id, t.id)}
+                    className="w-full flex items-start gap-2.5 text-left text-xs cursor-pointer group"
+                  >
+                    {t.done ? (
+                      <CheckSquare className="w-4 h-4 text-emerald-500 shrink-0 mt-0.5" />
+                    ) : (
+                      <Square className="w-4 h-4 text-zinc-400 group-hover:text-violet-500 shrink-0 mt-0.5" />
+                    )}
+                    <span className={t.done ? 'line-through text-zinc-400 dark:text-[#8B949E]' : ''}>
+                      {t.text}
+                    </span>
+                  </button>
+                ))}
+              </div>
+              <form
+                onSubmit={(e) => {
+                  e.preventDefault();
+                  const val = newTaskInputs[stage.id] || '';
+                  if (!val.trim()) return;
+                  onAddRoadmapTask?.(stage.id, val);
+                  setNewTaskInputs((prev) => ({ ...prev, [stage.id]: '' }));
+                }}
+                className="flex gap-2 pt-1"
+              >
+                <input
+                  type="text"
+                  value={newTaskInputs[stage.id] || ''}
+                  onChange={(e) =>
+                    setNewTaskInputs((prev) => ({ ...prev, [stage.id]: e.target.value }))
+                  }
+                  placeholder="Thêm mục tiêu nhỏ..."
+                  className="flex-1 px-2.5 py-1.5 rounded-lg border border-zinc-200 dark:border-white/[0.08] bg-zinc-50 dark:bg-[#0B0E14] text-xs focus:outline-none"
+                />
+                <button
+                  type="submit"
+                  className="px-2.5 py-1.5 rounded-lg border border-zinc-200 dark:border-white/[0.08] hover:bg-zinc-100 dark:hover:bg-[#1A2030] cursor-pointer"
+                >
+                  <Plus className="w-3.5 h-3.5" />
+                </button>
+              </form>
+            </div>
+          ))}
         </div>
       </section>
     </div>

@@ -14,7 +14,7 @@
     "HSA",
     "TSA"
   ],
-  "essence3Min": "Khi chạy xe máy từ Hà Nội về Hải Phòng $100\\text{ km}$ hết $2$ giờ, vận tốc trung bình là $50\\text{ km/h}$ — nhưng con số nhảy liên tục trên công-tơ-mét tại đúng giây bạn vặn ga vượt xe tải mới là **vận tốc tức thời**. Trong Toán học, đạo hàm $f'(x_0)$ chính là **tốc độ biến thiên tức thời** của đại lượng $f(x)$.\n\nVề mặt Vật lí, đạo hàm cấp một của quãng đường $s(t)$ là vận tốc $v(t) = s'(t)$ và đạo hàm cấp hai $s''(t) = v'(t)$ là gia tốc $a(t)$. Về mặt Hình học, nếu phóng to đường cong quanh điểm $M$, nó trông như một đoạn thẳng tiếp xúc với đồ thị gọi là **tiếp tuyến**, và đạo hàm $f'(x_0)$ chính là **độ dốc (hệ số góc $k$)** của tiếp tuyến đó: $f'(x_0) > 0$ là đồ thị đang lên dốc, $f'(x_0) < 0$ là đang xuống dốc, $f'(x_0) = 0$ là nằm ngang.\n\n**Ví dụ đời sống:** Chủ cửa hàng điều chỉnh giá bán để doanh thu đạt đỉnh (cực đại) hoặc cắt bìa làm hộp quà đựng nhiều kẹo nhất (tối ưu hóa) chính là ứng dụng khảo sát hàm số.",
+  "essence3Min": "Khi chạy xe máy từ Hà Nội về Hải Phòng $100\\text{ km}$ hết $2$ giờ, vận tốc trung bình là $50\\text{ km/h}$ — nhưng con số nhảy liên tục trên công-tơ-mét tại đúng giây bạn vặn ga vượt xe tải mới là **vận tốc tức thời**. Trong Toán học, đạo hàm $f'(x_0)$ chính là **tốc độ biến thiên tức thời** của đại lượng $f(x)$.\n\nVề mặt Vật lí, đạo hàm cấp một của quãng đường $s(t)$ là vận tốc $v(t) = s'(t)$ và đạo hàm cấp hai $s''(t) = v'(t)$ là gia tốc $a(t)$. Về mặt Hình học, nếu phóng to đường cong quanh điểm $M$, nó trông như một đoạn thẳng tiếp xúc với đồ thị gọi là **tiếp tuyến**, và đạo hàm $f'(x_0)$ chính là **độ dốc (hệ số góc $k$)** của tiếp tuyến đó: $f'(x_0) > 0$ là đồ thị đang lên dốc, $f'(x_0) < 0$ là đang xuống dốc, $f'(x_0) = 0$ là nằm ngang.",
   "coreFormulas": [
     {
       "label": "Đạo hàm đa thức, căn & quy tắc tính",
@@ -41,8 +41,7 @@
     "focus": "Tính đạo hàm hàm hợp, viết phương trình tiếp tuyến (tiếp tuyến song song / vuông góc) và bài toán vận tốc, gia tốc tức thời.",
     "tips": [
       "Phím đạo hàm tại một điểm `d/dx` trên Casio (`SHIFT` + phím tích phân ở fx-580VN X; `CATALOG -> Func Analysis -> Derivative` ở fx-880BTG) giúp kiểm tra mọi bài tính đạo hàm: chọn $x = 1,23$, tính $\\frac{d}{dx}f(x)|_{x=1,23}$ rồi trừ giá trị từng đáp án tại $x=1,23$, đáp án ra $\\approx 0$ là đúng.",
-      "Luôn thử lại phương trình tiếp tuyến song song bằng cách so sánh tung độ gốc với đường thẳng đề cho để tránh bẫy trùng nhau.",
-      "**Nguyên tắc điền số HSA:** Viết số âm liền dấu `-1` (không viết `- 1`), phân số tối giản `-3/4`, tuyệt đối không ghi đơn vị vào ô trả lời."
+      "Luôn thử lại phương trình tiếp tuyến song song bằng cách so sánh tung độ gốc với đường thẳng đề cho để tránh bẫy trùng nhau."
     ],
     "miniExample": "Với $y = \\frac{x+2}{x-1}$ song song $3x+y+2=0$, giải $y'=-3$ được $x_0=2$ (nhận) và $x_0=0$ (tiếp tuyến $y=-3x-2$ trùng đường $d$, loại!)."
   },
@@ -50,8 +49,7 @@
     "focus": "Kết hợp định nghĩa đạo hàm với giới hạn hàm hợp và bài toán Vật lí dao động điều hòa bằng đạo hàm cấp 1, cấp 2.",
     "tips": [
       "Với dạng $\\lim_{x \\to 1} \\frac{f(g(x)) - f(g(1))}{x - 1}$, nhận diện ngay đó là đạo hàm hàm hợp $[f(g(x))]'|_{x=1} = f'(g(1)) \\cdot g'(1)$.",
-      "Nhớ $v(t) = s'(t)$ và $a(t) = v'(t) = s''(t)$; chất điểm dừng lại tức thời khi $v(t) = 0$.",
-      "**Cơ chế chấm TSA (IRT 2 tham số & All-or-Nothing):** Câu khó mang trọng số cao hơn; câu nhiều ý (Đúng/Sai, Kéo-Thả, Chọn nhiều) sai 1 ý là mất trắng toàn bộ câu."
+      "Nhớ $v(t) = s'(t)$ và $a(t) = v'(t) = s''(t)$; chất điểm dừng lại tức thời khi $v(t) = 0$."
     ],
     "miniExample": "Cho $f'(3) = 10$, tính $\\lim_{x\\to 1}\\frac{f(2x^2+1)-f(3)}{x-1} = f'(3)\\cdot (4x)|_{x=1} = 10 \\cdot 4 = 40$ (Câu 10 Cẩm nang TSA)."
   },
@@ -90,7 +88,30 @@
         "a) Đúng, b) Đúng, c) Đúng, d) Đúng"
       ],
       "correctIndex": 0,
-      "explanation": "Ta có $v(t) = s'(t) = 3t^2 - 12t + 9$ và $a(t) = v'(t) = 6t - 12$. Ý (a) đúng vì $v(2) = 12 - 24 + 9 = -3\\text{ m/s}$. Ý (b) đúng vì $a(3) = 18 - 12 = 6\\text{ m/s}^2$. Ý (c) đúng vì $v(t) = 0 \\Leftrightarrow t = 1$ hoặc $t = 3$. Ý (d) sai vì trên $(0; 2)$ có $a(t) < 0$."
+      "explanation": "Ta có $v(t) = s'(t) = 3t^2 - 12t + 9$ và $a(t) = v'(t) = 6t - 12$. Ý (a) đúng vì $v(2) = 12 - 24 + 9 = -3\\text{ m/s}$. Ý (b) đúng vì $a(3) = 18 - 12 = 6\\text{ m/s}^2$. Ý (c) đúng vì $v(t) = 0 \\Leftrightarrow t = 1$ hoặc $t = 3$. Ý (d) sai vì trên $(0; 2)$ có $a(t) < 0$.",
+      "type": "true_false_matrix",
+      "statements": [
+        {
+          "id": "a",
+          "text": "Vận tốc tức thời của chất điểm tại thời điểm $t = 2\\text{ s}$ là $-3\\text{ m/s}$.",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Gia tốc của chất điểm tại thời điểm $t = 3\\text{ s}$ là $6\\text{ m/s}^2$.",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "text": "Chất điểm dừng lại tức thời tại hai thời điểm $t = 1\\text{ s}$ và $t = 3\\text{ s}$.",
+          "correct": true
+        },
+        {
+          "id": "d",
+          "text": "Gia tốc của chất điểm luôn dương với mọi $t > 0$.",
+          "correct": false
+        }
+      ]
     },
     {
       "id": "t11-cd16-q4",

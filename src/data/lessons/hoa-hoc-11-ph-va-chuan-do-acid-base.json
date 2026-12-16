@@ -6,7 +6,7 @@
   "scope": "BOTH",
   "examScope": "BOTH",
   "estimatedMinutes": 15,
-  "visualModelId": "chem-titration-lab",
+  "visualModelId": "chem-lab-simulator",
   "tags": [
     "Hóa học 11",
     "Acid-Base",
@@ -40,8 +40,7 @@
       "Tính số mol $\\text{H}^+$ và $\\text{OH}^-$, lấy lượng lớn trừ lượng nhỏ để tìm ion dư.",
       "Chia số mol ion dư cho TỔNG thể tích sau trộn ($V_{\\text{sau}} = V_1 + V_2$) rồi mới bấm $-\\lg$.",
       "**Nhận diện 5 giây:** Dự đoán chuyển dịch cân bằng Le Chatelier (tổng hợp $\\text{NH}_3$), tính $\\text{pH}$ hoặc đọc đồ thị **bước nhảy chuẩn độ**.",
-      "**Bản chất & Mẹo:** Tăng $T \\to$ chiều thu nhiệt ($\\Delta H > 0$); tăng $p \\to$ chiều giảm mol khí. Chất xúc tác **không làm chuyển dịch cân bằng**. Chọn chỉ thị chuẩn độ: khoảng đổi màu nằm gọn trong bước nhảy $\\text{pH}$ (chuẩn độ $\\text{HCl}$ bằng $\\text{NaOH}$ bước nhảy $\\text{pH} \\approx 4-10$ nên dùng phenolphthalein hay methyl da cam đều được).",
-      "**Bẫy chết người:** Thay đổi áp suất lên hệ không có khí hoặc có $\\Delta n_{\\text{khí}} = 0$ sẽ **không làm chuyển dịch cân bằng**."
+      "**Bản chất & Mẹo:** Tăng $T \\to$ chiều thu nhiệt ($\\Delta H > 0$); tăng $p \\to$ chiều giảm mol khí. Chất xúc tác **không làm chuyển dịch cân bằng**. Chọn chỉ thị chuẩn độ: khoảng đổi màu nằm gọn trong bước nhảy $\\text{pH}$ (chuẩn độ $\\text{HCl}$ bằng $\\text{NaOH}$ bước nhảy $\\text{pH} \\approx 4-10$ nên dùng phenolphthalein hay methyl da cam đều được)."
     ],
     "miniExample": "Dung dịch $\\text{NaOH}$ 0,01 M là chất điện li mạnh $\\Rightarrow [\\text{OH}^-] = 10^{-2}\\text{ M} \\Rightarrow \\text{pOH} = 2 \\Rightarrow \\text{pH} = 14 - 2 = 12$."
   },
@@ -91,11 +90,34 @@
       ],
       "correctIndex": 0,
       "explanation": "Bước 1: Lấy thể tích trung bình của 3 lần đo: $V_{tb}(\\text{NaOH}) = \\frac{12,45 + 12,50 + 12,55}{3} = 12,50\\text{ mL}$.\nBước 2: Áp dụng bảo toàn mol tại điểm tương đương: $C_{\\text{NaOH}} \\cdot V_{\\text{NaOH}} = C_{\\text{HCl}} \\cdot V_{\\text{HCl}} \\Rightarrow C_{\\text{NaOH}} = \\frac{0,10 \\times 10,00}{12,50} = 0,08\\text{ M}$. Chọn A."
+    },
+    {
+      "id": "hh11-ph-q4",
+      "question": "[M2] Trộn $100\\text{ mL}$ dung dịch $\\text{HCl}\\; 0,1\\text{ M}$ với $100\\text{ mL}$ dung dịch $\\text{NaOH}\\; 0,12\\text{ M}$. Giá trị $\\text{pH}$ của dung dịch thu được sau phản ứng (ở $25^\\circ\\text{C}$) là:",
+      "options": [
+        "12",
+        "2",
+        "13",
+        "11"
+      ],
+      "correctIndex": 0,
+      "explanation": "$n_{\\text{H}^+} = 0,01\\text{ mol}$, $n_{\\text{OH}^-} = 0,012\\text{ mol} \\Rightarrow$ dư $0,002\\text{ mol OH}^-$ trong tổng thể tích $0,2\\text{ L}$. Suy ra $[\\text{OH}^-] = \\frac{0,002}{0,2} = 0,01\\text{ M} = 10^{-2}\\text{ M} \\Rightarrow \\text{pOH} = 2 \\Rightarrow \\text{pH} = 14 - 2 = 12$. Bẫy B (2) là quên đổi từ $\\text{pOH}$ sang $\\text{pH}$."
+    },
+    {
+      "id": "hh11-ph-q5",
+      "question": "[M3] Trong phép chuẩn độ $10,0\\text{ mL}$ dung dịch $\\text{HCl}$ chưa biết nồng độ bằng dung dịch chuẩn $\\text{NaOH}\\; 0,10\\text{ M}$ với chất chỉ thị phenolphthalein, tại điểm tương đương khi nhỏ vừa đủ $12,5\\text{ mL}$ $\\text{NaOH}$ thì hiện tượng quan sát được trong bình tam giác là:",
+      "options": [
+        "Dung dịch chuyển từ không màu sang màu hồng nhạt bền trong ít nhất 30 giây.",
+        "Dung dịch chuyển từ màu hồng sang mất màu hoàn toàn.",
+        "Xuất hiện kết tủa trắng đục không tan.",
+        "Dung dịch chuyển từ màu xanh sang màu đỏ."
+      ],
+      "correctIndex": 0,
+      "explanation": "Bình tam giác chứa $\\text{HCl}$ (môi trường acid nên phenolphthalein không màu); khi nhỏ $\\text{NaOH}$ đến dư 1 giọt ở điểm tương đương, dung dịch hóa hồng nhạt bền. B là chiều ngược lại (khi chuẩn độ $\\text{NaOH}$ bằng $\\text{HCl}$)."
     }
   ],
   "visualModelIds": [
-    "chem-titration-lab",
     "chem-lab-simulator",
-    "chem-isomer-iupac-lab"
+    "chem-organic-3d-lab"
   ]
 }

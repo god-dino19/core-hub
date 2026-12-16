@@ -13,7 +13,7 @@
     "Vectơ",
     "Tích vô hướng"
   ],
-  "essence3Min": "Một con số vô hướng (như 5 kg hay $30^\\circ\\text{C}$) chỉ cho biết độ lớn. Nhưng nếu nói \"đẩy chiếc bàn một lực 50 N\", người nghe vẫn chưa biết chiếc bàn trôi về phía nào vì thiếu hướng. **Vectơ** chính là \"mũi tên\" mang đủ hai thông tin: **độ lớn** và **hướng**.\n\nCộng hai vectơ ($\\overrightarrow{AB} + \\overrightarrow{BC} = \\overrightarrow{AC}$) giống như ghép hai chặng di chuyển: đi từ nhà $A$ đến quán $B$, rồi từ quán $B$ đến trường $C$, thì vị trí cuối cùng y hệt đi thẳng từ $A$ đến $C$. Nhân một số $k$ với vectơ là phóng to hay thu nhỏ mũi tên $|k|$ lần, và nếu $k < 0$ thì đảo ngược đầu mũi tên $180^\\circ$.\n\nCòn **tích vô hướng** $\\vec{a} \\cdot \\vec{b} = |\\vec{a}||\\vec{b}|\\cos(\\vec{a}, \\vec{b})$ thực chất là công thức **công cơ học** trong Vật lí: kéo vali bằng lực $\\vec{F}$ đi quãng đường $\\vec{d}$ thì thành phần lực có ích theo phương chuyển động là $F\\cos\\alpha$, nhân với quãng đường $d$ ra công $A = \\vec{F}\\cdot\\vec{d}$. Đặc biệt, nếu kéo vuông góc với mặt đất ($\\alpha = 90^\\circ$), lực không sinh công theo phương ngang — từ đó ra quy tắc vàng của hình học: **hai vectơ vuông góc khi và chỉ khi tích vô hướng bằng $0$**.\n\n**Ví dụ đời sống:** Chủ cửa hàng điều chỉnh giá bán để doanh thu đạt đỉnh (cực đại) hoặc cắt bìa làm hộp quà đựng nhiều kẹo nhất (tối ưu hóa) chính là ứng dụng khảo sát hàm số.",
+  "essence3Min": "Một con số vô hướng (như 5 kg hay $30^\\circ\\text{C}$) chỉ cho biết độ lớn. Nhưng nếu nói \"đẩy chiếc bàn một lực 50 N\", người nghe vẫn chưa biết chiếc bàn trôi về phía nào vì thiếu hướng. **Vectơ** chính là \"mũi tên\" mang đủ hai thông tin: **độ lớn** và **hướng**.\n\nCộng hai vectơ ($\\overrightarrow{AB} + \\overrightarrow{BC} = \\overrightarrow{AC}$) giống như ghép hai chặng di chuyển: đi từ nhà $A$ đến quán $B$, rồi từ quán $B$ đến trường $C$, thì vị trí cuối cùng y hệt đi thẳng từ $A$ đến $C$. Nhân một số $k$ với vectơ là phóng to hay thu nhỏ mũi tên $|k|$ lần, và nếu $k < 0$ thì đảo ngược đầu mũi tên $180^\\circ$.\n\nCòn **tích vô hướng** $\\vec{a} \\cdot \\vec{b} = |\\vec{a}||\\vec{b}|\\cos(\\vec{a}, \\vec{b})$ thực chất là công thức **công cơ học** trong Vật lí: kéo vali bằng lực $\\vec{F}$ đi quãng đường $\\vec{d}$ thì thành phần lực có ích theo phương chuyển động là $F\\cos\\alpha$, nhân với quãng đường $d$ ra công $A = \\vec{F}\\cdot\\vec{d}$. Đặc biệt, nếu kéo vuông góc với mặt đất ($\\alpha = 90^\\circ$), lực không sinh công theo phương ngang — từ đó ra quy tắc vàng của hình học: **hai vectơ vuông góc khi và chỉ khi tích vô hướng bằng $0$**.",
   "coreFormulas": [
     {
       "label": "Quy tắc 3 điểm & Quy tắc hiệu",
@@ -40,8 +40,7 @@
     "focus": "Chủ yếu kiểm tra tích vô hướng, góc giữa hai vectơ, biểu thức tọa độ và bài toán tổng hợp lực hoặc công cơ học.",
     "tips": [
       "Bấm Casio nhanh: nhập vectơ 2 chiều trên fx-580VN X (MENU -> 5 -> chọn 2 chiều) hoặc fx-880BTG (HOME -> Vector -> TOOLS -> Confirm mặc định 2D) rồi gọi Dot Product và Angle để tính nhanh tránh nhầm dấu.",
-      "Với bài hình phẳng không có sẵn tọa độ (như tam giác đều, hình vuông), có thể gắn nhanh hệ trục $Oxy$ vào hai cạnh vuông góc để đưa toàn bộ phép tính về tọa độ.",
-      "**Nguyên tắc điền số HSA:** Viết số âm liền dấu `-1` (không viết `- 1`), phân số tối giản `-3/4`, tuyệt đối không ghi đơn vị vào ô trả lời."
+      "Với bài hình phẳng không có sẵn tọa độ (như tam giác đều, hình vuông), có thể gắn nhanh hệ trục $Oxy$ vào hai cạnh vuông góc để đưa toàn bộ phép tính về tọa độ."
     ],
     "miniExample": "Cho $\\vec{a}=(3;-4), \\vec{b}=(2;5)$: bấm hoặc nhẩm nhanh $\\vec{a}\\cdot\\vec{b} = 3\\cdot 2 + (-4)\\cdot 5 = -14$."
   },
@@ -49,8 +48,7 @@
     "focus": "Hay kết hợp vectơ với bài toán Vật lí (cân bằng lực, công cơ học) và câu hỏi Đúng/Sai gài bẫy góc giữa hai vectơ chưa chung gốc.",
     "tips": [
       "Luôn vẽ mũi tên tịnh tiến hai vectơ về chung một gốc trước khi đọc góc giữa chúng (ví dụ $(\\overrightarrow{AB}, \\overrightarrow{BC}) = 180^\\circ - \\widehat{B}$).",
-      "Với bài cực trị dạng $|\\alpha\\overrightarrow{MA} + \\beta\\overrightarrow{MB}|$ nhỏ nhất, luôn dùng kỹ thuật tâm tỉ cự (tìm điểm $I$ thỏa $\\alpha\\overrightarrow{IA}+\\beta\\overrightarrow{IB}=\\vec{0}$).",
-      "**Cơ chế chấm TSA (IRT 2 tham số & All-or-Nothing):** Câu khó mang trọng số cao hơn; câu nhiều ý (Đúng/Sai, Kéo-Thả, Chọn nhiều) sai 1 ý là mất trắng toàn bộ câu."
+      "Với bài cực trị dạng $|\\alpha\\overrightarrow{MA} + \\beta\\overrightarrow{MB}|$ nhỏ nhất, luôn dùng kỹ thuật tâm tỉ cự (tìm điểm $I$ thỏa $\\alpha\\overrightarrow{IA}+\\beta\\overrightarrow{IB}=\\vec{0}$)."
     ],
     "miniExample": "Trong tam giác đều $ABC$ cạnh 4, $\\overrightarrow{AB}\\cdot\\overrightarrow{BC}$ mang dấu âm vì góc giữa $\\overrightarrow{AB}$ và $\\overrightarrow{BC}$ là $120^\\circ$, suy ra kết quả là $4\\cdot 4\\cdot \\cos 120^\\circ = -8$."
   },
@@ -89,7 +87,30 @@
         "a) Sai; b) Đúng; c) Sai; d) Đúng"
       ],
       "correctIndex": 0,
-      "explanation": "Đáp án đúng là: a) Đúng; b) Đúng; c) Sai; d) Đúng. Ý (a) đúng vì gọi $M$ là trung điểm $BC$, ta có $\\overrightarrow{AB}+\\overrightarrow{AC} = 2\\overrightarrow{AM}$ với đường cao $AM = 2\\sqrt{3}$, nên $|2\\overrightarrow{AM}| = 4\\sqrt{3}$. Ý (b) đúng vì $\\overrightarrow{AB}\\cdot\\overrightarrow{AC} = 4\\cdot 4\\cdot\\cos 60^\\circ = 8$. Ý (c) sai vì khi đưa về chung gốc, góc $(\\overrightarrow{AB}, \\overrightarrow{BC}) = 180^\\circ - \\widehat{B} = 120^\\circ$, nên $\\overrightarrow{AB}\\cdot\\overrightarrow{BC} = 4\\cdot 4\\cdot\\cos 120^\\circ = -8$. Ý (d) đúng vì $|\\overrightarrow{AB} - \\overrightarrow{AC}| = |\\overrightarrow{CB}| = 4$."
+      "explanation": "Đáp án đúng là: a) Đúng; b) Đúng; c) Sai; d) Đúng. Ý (a) đúng vì gọi $M$ là trung điểm $BC$, ta có $\\overrightarrow{AB}+\\overrightarrow{AC} = 2\\overrightarrow{AM}$ với đường cao $AM = 2\\sqrt{3}$, nên $|2\\overrightarrow{AM}| = 4\\sqrt{3}$. Ý (b) đúng vì $\\overrightarrow{AB}\\cdot\\overrightarrow{AC} = 4\\cdot 4\\cdot\\cos 60^\\circ = 8$. Ý (c) sai vì khi đưa về chung gốc, góc $(\\overrightarrow{AB}, \\overrightarrow{BC}) = 180^\\circ - \\widehat{B} = 120^\\circ$, nên $\\overrightarrow{AB}\\cdot\\overrightarrow{BC} = 4\\cdot 4\\cdot\\cos 120^\\circ = -8$. Ý (d) đúng vì $|\\overrightarrow{AB} - \\overrightarrow{AC}| = |\\overrightarrow{CB}| = 4$.",
+      "type": "true_false_matrix",
+      "statements": [
+        {
+          "id": "a",
+          "text": "$|\\overrightarrow{AB} + \\overrightarrow{AC}| = 4\\sqrt{3}$.",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "$\\overrightarrow{AB} \\cdot \\overrightarrow{AC} = 8$.",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "text": "$\\overrightarrow{AB} \\cdot \\overrightarrow{BC} = 8$.",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "$|\\overrightarrow{AB} - \\overrightarrow{AC}| = 4$.",
+          "correct": true
+        }
+      ]
     },
     {
       "id": "t10-cd04-q4",
@@ -115,9 +136,5 @@
       "correctIndex": 0,
       "explanation": "Đáp án đúng là $\\frac{44}{3}$. Vì $M$ nằm trên đoạn $BC$ và $BM = 2MC$ nên theo quy tắc nhân chéo tỉ lệ ta có $\\overrightarrow{AM} = \\frac{1}{3}\\overrightarrow{AB} + \\frac{2}{3}\\overrightarrow{AC}$, còn $\\overrightarrow{BC} = \\overrightarrow{AC} - \\overrightarrow{AB}$. Lại có $\\overrightarrow{AB}\\cdot\\overrightarrow{AC} = 4\\cdot 6\\cdot \\cos 60^\\circ = 12$. Nhân phân phối: $\\overrightarrow{AM}\\cdot\\overrightarrow{BC} = \\left(\\frac{1}{3}\\overrightarrow{AB} + \\frac{2}{3}\\overrightarrow{AC}\\right)\\left(\\overrightarrow{AC} - \\overrightarrow{AB}\\right) = -\\frac{1}{3}AB^2 + \\frac{2}{3}AC^2 - \\frac{1}{3}\\overrightarrow{AB}\\cdot\\overrightarrow{AC} = -\\frac{16}{3} + \\frac{72}{3} - \\frac{12}{3} = \\frac{44}{3}$. Bẫy hay gặp là đảo nhầm tỉ lệ thành $\\overrightarrow{AM} = \\frac{2}{3}\\overrightarrow{AB} + \\frac{1}{3}\\overrightarrow{AC}$ hoặc sai dấu khi gộp $\\frac{1}{3}\\overrightarrow{AB}\\cdot\\overrightarrow{AC} - \\frac{2}{3}\\overrightarrow{AB}\\cdot\\overrightarrow{AC}$."
     }
-  ],
-  "visualModelId": "math-3d-geometry",
-  "visualModelIds": [
-    "math-3d-geometry"
   ]
 }

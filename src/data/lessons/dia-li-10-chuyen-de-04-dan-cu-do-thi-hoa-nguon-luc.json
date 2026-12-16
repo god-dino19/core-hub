@@ -6,7 +6,7 @@
   "scope": "HSA_ONLY",
   "examScope": "HSA_ONLY",
   "estimatedMinutes": 15,
-  "visualModelId": "geo-chart-advisor",
+  "visualModelId": "geography-atlas-lab",
   "tags": [
     "Địa lí",
     "Lớp 10",
@@ -117,7 +117,6 @@
     }
   ],
   "visualModelIds": [
-    "geo-chart-advisor",
     "geography-atlas-lab"
   ]
 }

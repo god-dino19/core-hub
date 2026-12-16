@@ -5,7 +5,7 @@
   "grade": "12",
   "scope": "HSA_ONLY",
   "examScope": "HSA_ONLY",
-  "visualModelId": "lit-hanviet-arena",
+  "visualModelId": "lit-vietnamese-arena",
   "estimatedMinutes": 20,
   "tags": [
     "Ngữ văn 10-12",
@@ -161,7 +161,7 @@
     }
   ],
   "visualModelIds": [
-    "lit-hanviet-arena",
+    "lit-vietnamese-arena",
     "literature-outline-lab"
   ]
 }

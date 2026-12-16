@@ -34,9 +34,7 @@
       "Bước 1: Đọc $M$ tại peak $[\\text{M}^+]$ (giá trị $m/z$ lớn nhất).",
       "Bước 2: Nhân $M$ với phần trăm khối lượng từng nguyên tố chia nguyên tử khối ra thẳng $x, y, z$.",
       "Bước 3: Đọc 1–2 mũi IR để khóa đúng nhóm chức rồi đếm số đồng phân cấu tạo.",
-      "**Nhận diện 5 giây:** Cho phổ IR (số sóng $\\text{cm}^{-1}$) và phổ MS ($m/z$, peak $M^+$) tìm công thức cấu tạo chất hữu cơ.",
-      "**Bản chất & Mẹo \"Quét 2 điểm vàng 1700 và 3000\":** Phổ MS lấy peak $M^+$ lớn nhất (bỏ peak đồng vị nhỏ $M+1^+$) để chốt $M$. Phổ IR: (1) Quanh $1850-1650\\text{ cm}^{-1}$ (gần $1700$) nhọn mạnh là $\\text{C=O}$; (2) $3700-3200\\text{ cm}^{-1}$ bầu rộng đỉnh tù là $-\\text{OH}$ alcohol (hoặc $\\text{N-H}$); (3) $3200-2700\\text{ cm}^{-1}$ chân rất rộng phủ trùm $\\text{C-H}$ + có $\\text{C=O}$ là $-\\text{COOH}$; (4) 2 vạch nhọn nhỏ $2720-2820\\text{ cm}^{-1}$ là $\\text{C-H}$ của $-\\text{CHO}$; (5) $2300-2000\\text{ cm}^{-1}$ là $\\text{C}\\equiv\\text{C}$ / $\\text{C}\\equiv\\text{N}$.",
-      "**Bẫy chết người:** Nhầm peak nhọn $\\text{C-H}$ ($\\sim 2980\\text{ cm}^{-1}$) với $-\\text{OH}$ acid. Nhớ: $-\\text{OH}$ luôn có **chân rộng, đỉnh tù**; nếu chỉ có $\\text{C=O}$ ở $1750$ mà không có chân rộng $3000-3500$ thì là **ester** hoặc **ketone**."
+      "**Nhận diện 5 giây:** Cho phổ IR (số sóng $\\text{cm}^{-1}$) và phổ MS ($m/z$, peak $M^+$) tìm công thức cấu tạo chất hữu cơ."
     ],
     "miniExample": "Hợp chất $Y$ có $M = 86$ và phổ IR có mũi $1725\\text{ cm}^{-1}$ ($\\text{C}=\\text{O}$) + cặp mũi $2720, 2820\\text{ cm}^{-1}$ ($\\text{C}-\\text{H}$ aldehyde) $\\Rightarrow \\text{C}_4\\text{H}_9\\text{CHO}$ có 4 đồng phân cấu tạo."
   },
@@ -98,11 +96,23 @@
       ],
       "correctIndex": 1,
       "explanation": "Áp dụng công thức $k = \\frac{2C + 2 - H}{2} = \\frac{2(8) + 2 - 8}{2} = \\frac{10}{2} = 5$ (nguyên tử O không ảnh hưởng đến công thức tính $k$). Đáp án đúng là 5."
+    },
+    {
+      "id": "hh11-ct-q5",
+      "question": "[M2] Hai chất hữu cơ $\\text{CH}_3\\text{CH}_2\\text{OH}$ (ethanol) và $\\text{CH}_3\\text{OCH}_3$ (dimethyl ether) có mối quan hệ nào sau đây?",
+      "options": [
+        "Đồng phân cấu tạo khác nhóm chức.",
+        "Đồng đẳng của nhau.",
+        "Đồng phân hình học cis–trans.",
+        "Cùng một chất viết khác dạng."
+      ],
+      "correctIndex": 0,
+      "explanation": "Cả hai đều có công thức phân tử $\\text{C}_2\\text{H}_6\\text{O}$ nhưng khác nhau về nhóm chức ($\\text{-OH}$ alcohol vs. $\\text{-O-}$ ether) nên là đồng phân cấu tạo khác nhóm chức. Đồng đẳng phải hơn kém nhau $k$ nhóm $\\text{CH}_2$ và có tính chất hóa học tương tự."
     }
   ],
   "visualModelId": "chem-lab-simulator",
   "visualModelIds": [
     "chem-lab-simulator",
-    "chem-isomer-iupac-lab"
+    "chem-organic-3d-lab"
   ]
 }

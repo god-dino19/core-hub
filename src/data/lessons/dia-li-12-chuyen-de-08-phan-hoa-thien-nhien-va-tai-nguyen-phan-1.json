@@ -6,7 +6,7 @@
   "scope": "HSA_ONLY",
   "examScope": "HSA_ONLY",
   "estimatedMinutes": 15,
-  "visualModelId": "geo-climate-wind-sim",
+  "visualModelId": "geography-atlas-lab",
   "tags": [
     "Địa lí",
     "Lớp 12",
@@ -85,10 +85,21 @@
       ],
       "correctIndex": 0,
       "explanation": "Thềm lục địa nước ta mở rộng ở vùng biển Bắc Bộ (vịnh Bắc Bộ) và Nam Bộ (vịnh Thái Lan), còn ở miền Trung thềm lục địa thu hẹp và tiếp giáp vùng biển sâu."
+    },
+    {
+      "id": "dl12-cd8p1-q5",
+      "question": "[M2] Đai ôn đới gió mùa trên núi (độ cao trên $2\\,600\\text{ m}$) ở Việt Nam chỉ xuất hiện duy nhất tại khu vực nào sau đây?",
+      "options": [
+        "Dãy Hoàng Liên Sơn (vùng Trung du và miền núi phía Bắc).",
+        "Dãy Trường Sơn Nam (vùng Lâm Đồng mới).",
+        "Dãy Bạch Mã (ranh giới TP. Huế và TP. Đà Nẵng).",
+        "Khu vực núi Bà Đen (tỉnh Tây Ninh mới)."
+      ],
+      "correctIndex": 0,
+      "explanation": "Chỉ dãy Hoàng Liên Sơn có đỉnh cao vượt $2\\,600\\text{ m}$ (đỉnh Fansipan $3\\,143\\text{ m}$) mới hình thành đai ôn đới gió mùa trên núi. Trường Sơn Nam, Bạch Mã hay Bà Đen đều thấp hơn ngưỡng này."
     }
   ],
   "visualModelIds": [
-    "geo-climate-wind-sim",
     "geography-atlas-lab"
   ]
 }

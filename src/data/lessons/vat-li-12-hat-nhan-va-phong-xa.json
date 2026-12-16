@@ -5,7 +5,7 @@
   "grade": "12",
   "scope": "BOTH",
   "examScope": "BOTH",
-  "visualModelId": "phys-em-nuclear-lab",
+  "visualModelId": "phys12-modern-lab",
   "estimatedMinutes": 22,
   "tags": [
     "Vật lí 12",
@@ -49,6 +49,11 @@
       "label": "Phân dạng & Ví dụ mẫu — Dạng 4: Hiệu suất nhà máy điện hạt nhân & Công suất phân hạch",
       "latex": "\\mathcal{P}_{\\text{điện}} = H \\mathcal{P}_{\\text{nhiệt}} = H \\frac{N_{\\text{ph}} E_{\\text{ph}}}{t}, \\quad m = \\frac{N_{\\text{ph}}}{N_A} M",
       "note": "**Phương pháp 3 bước:**\n- **Bước 1:** Chia hiệu suất $H$ để tính công suất nhiệt toàn phần $\\mathcal{P}_{\\text{nhiệt}} = \\frac{\\mathcal{P}_{\\text{điện}}}{H}$ và tổng năng lượng nhiệt $Q = \\mathcal{P}_{\\text{nhiệt}} t$.\n- **Bước 2:** Đổi năng lượng một phân hạch $E_{\\text{ph}}$ từ $\\text{MeV}$ sang $\\text{J}$ ($1\\text{ MeV} = 1{,}6\\cdot 10^{-13}\\text{ J}$), rồi tính số phản ứng $N_{\\text{ph}} = \\frac{Q}{E_{\\text{ph}}}$.\n- **Bước 3:** Quy đổi số hạt nhân thành khối lượng nhiên liệu $m = \\frac{N_{\\text{ph}}}{N_A} M$."
+    },
+    {
+      "label": "Bẫy đổi đơn vị SI sống còn",
+      "latex": "T(\\text{K}) = t(^\\circ\\text{C}) + 273 \\quad ; \\quad 1\\text{ lít} = 10^{-3}\\text{ m}^3 \\quad ; \\quad 1\\text{ cm}^2 = 10^{-4}\\text{ m}^2",
+      "note": "Bắt buộc quy đổi về Kelvin (K), m³, m², Pa, giây (s) trước khi thay vào công thức để tránh lệch $10^3$–$10^4$ lần."
     }
   ],
   "hsaStream": {
@@ -57,10 +62,7 @@
       "Bẫy 1: Đề hỏi số hạt **đã phân rã** $\\Delta N = N_0(1 - 2^{-t/T})$ nhưng điền nhầm lượng **còn lại** $N = N_0 2^{-t/T}$.",
       "Bẫy 2: Tỉ số hạt nhân con trên hạt nhân mẹ còn lại là $\\frac{N_{\\text{con}}}{N_{\\text{mẹ}}} = 2^{t/T} - 1$ (không phải $2^{t/T}$).",
       "Bẫy 3: Trong bài toán nhà máy điện hạt nhân, nhớ chia hiệu suất $H$ để đổi từ công suất điện sang công suất nhiệt.",
-      "**Nhận diện 5 giây:** Phản ứng hạt nhân tỏa/thu năng lượng, độ hụt khối $\\Delta m$, năng lượng liên kết riêng $E_{\\text{lkr}} = \\frac{E_{\\text{lk}}}{A}$ (đỉnh bền vững ở $^{56}\\text{Fe}$, $50 \\le A \\le 80$), độ phóng xạ $H = \\lambda N$.",
-      "**Mẹo giải nhanh:** $\\Delta E = (m_{\\text{trước}} - m_{\\text{sau}})c^2$ ($1\\text{ u} \\approx 931,5\\text{ MeV}/c^2$; $\\Delta E > 0$ là tỏa). Phóng xạ: $N = N_0 2^{-t/T} = N_0 e^{-\\lambda t}$ với $\\lambda = \\frac{\\ln 2}{T}$. Tính $H = \\frac{\\ln 2}{T}\\cdot\\frac{m}{M}N_A$ ra $\\text{Bq}$ phải đổi $T$ từ năm sang **giây** ($365,25\\times 24\\times 3600\\text{ s}$); $1\\text{ Ci} = 3,7\\cdot 10^{10}\\text{ Bq}$.",
-      "**Bẫy chết người:** (1) Nhầm **còn lại** $N = N_0 2^{-k}$ với **đã phân rã** $\\Delta N = N_0(1 - 2^{-k})$; (2) Dùng khối lượng nguyên tử thay cho hạt nhân khi tính $\\Delta m$ (nếu đề cho khối lượng nguyên tử thì dùng $m(^1_1\\text{H})$ thay $m_p$); (3) Quên đổi $T$ sang giây và quên tỉ lệ đồng vị tự nhiên (như $^{40}\\text{K}$ chỉ chiếm $0,0117\\%$ tổng Kali).",
-      "**Bẫy khối lượng hạt con & Tỉ lệ thức dịch thời gian:** Khối lượng hạt con tạo thành phải nhân hệ số khối: $m_{\\text{con}} = m_{\\text{mẹ phân rã}} \\cdot \\frac{A_{\\text{con}}}{A_{\\text{mẹ}}}$. Khi biết tỉ số $\\frac{N_{\\text{con}}}{N_{\\text{mẹ}}}$ tại $t_1$, sau thêm $\\Delta t$ có ngay $\\frac{N_{\\text{con}}}{N_{\\text{mẹ}}}(t_1+\\Delta t) = \\left(1 + \\frac{N_{\\text{con}}}{N_{\\text{mẹ}}}(t_1)\\right)2^{\\Delta t/T} - 1$ mà không cần tìm $t_1$."
+      "**Nhận diện 5 giây:** Phản ứng hạt nhân tỏa/thu năng lượng, độ hụt khối $\\Delta m$, năng lượng liên kết riêng $E_{\\text{lkr}} = \\frac{E_{\\text{lk}}}{A}$ (đỉnh bền vững ở $^{56}\\text{Fe}$, $50 \\le A \\le 80$), độ phóng xạ $H = \\lambda N$."
     ],
     "miniExample": "Iodine-131 có $T = 8\\text{ ngày}$. Sau $24\\text{ ngày} = 3T$, còn lại $2^{-3} = 12{,}5\\%$, đã phân rã $100\\% - 12{,}5\\% = 87{,}5\\%$."
   },
@@ -85,7 +87,8 @@
         "235 và 92"
       ],
       "correctIndex": 1,
-      "explanation": "$Z = 92$ proton, $N = A - Z = 235 - 92 = 143$ neutron. Các phương án khác nhầm $235$ (số nucleon) thành số neutron hoặc đảo ngược thứ tự proton – neutron."
+      "explanation": "$Z = 92$ proton, $N = A - Z = 235 - 92 = 143$ neutron. Các phương án khác nhầm $235$ (số nucleon) thành số neutron hoặc đảo ngược thứ tự proton – neutron.",
+      "passage": "**Ngữ liệu đồ thị phóng xạ $N(t)$:** Mẫu đồng vị phóng xạ ${}^{131}_{53}\\text{I}$ dùng trong y học hạt nhân có chu kỳ bán rã $T = 8\\text{ ngày}$. Tại thời điểm ban đầu $t = 0$, mẫu có độ phóng xạ $H_0 = 3,7\\cdot 10^8\\text{ Bq}$ ($10\\text{ mCi}$)."
     },
     {
       "id": "vl12-c15-q2",
@@ -97,7 +100,8 @@
         "$87{,}5\\%$"
       ],
       "correctIndex": 3,
-      "explanation": "$t = 24 = 3T \\Rightarrow$ còn lại $2^{-3} = 12{,}5\\% \\Rightarrow$ đã phân rã $100\\% - 12{,}5\\% = 87{,}5\\%$. Phương án $12{,}5\\%$ là lượng còn lại; $75{,}0\\%$ nhầm $t = 2T$; $37{,}5\\%$ nhầm phép chia tỉ lệ tuyến tính."
+      "explanation": "$t = 24 = 3T \\Rightarrow$ còn lại $2^{-3} = 12{,}5\\% \\Rightarrow$ đã phân rã $100\\% - 12{,}5\\% = 87{,}5\\%$. Phương án $12{,}5\\%$ là lượng còn lại; $75{,}0\\%$ nhầm $t = 2T$; $37{,}5\\%$ nhầm phép chia tỉ lệ tuyến tính.",
+      "passage": "**Ngữ liệu đồ thị phóng xạ $N(t)$:** Mẫu đồng vị phóng xạ ${}^{131}_{53}\\text{I}$ dùng trong y học hạt nhân có chu kỳ bán rã $T = 8\\text{ ngày}$. Tại thời điểm ban đầu $t = 0$, mẫu có độ phóng xạ $H_0 = 3,7\\cdot 10^8\\text{ Bq}$ ($10\\text{ mCi}$)."
     },
     {
       "id": "vl12-c15-q3",
@@ -209,7 +213,6 @@
     }
   ],
   "visualModelIds": [
-    "phys-em-nuclear-lab",
     "phys12-modern-lab"
   ]
 }

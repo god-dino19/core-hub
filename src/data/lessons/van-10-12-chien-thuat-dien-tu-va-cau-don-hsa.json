@@ -5,7 +5,7 @@
   "grade": "12",
   "scope": "HSA_ONLY",
   "examScope": "HSA_ONLY",
-  "visualModelId": "lit-hanviet-arena",
+  "visualModelId": "lit-vietnamese-arena",
   "estimatedMinutes": 16,
   "tags": [
     "Ngữ văn 10-12",
@@ -27,10 +27,7 @@
       "Luôn kiểm tra **cả 2 ô trống** và quan hệ từ nối giữa hai vế (vd: *\"không nên...; ngược lại...\"*).",
       "Phân biệt kỹ các cặp thuật ngữ gần âm: **luân canh** (nông nghiệp) vs *luân chuyển* (nhân sự/vốn) vs *tuần hoàn* (máu/chu trình).",
       "**Dạng 2 — Chiết tự 11 cặp Hán Việt dễ nhầm:** *Cứu cánh* (mục đích cuối cùng, ≠ phương tiện); *Yếu điểm* (điểm quan trọng nhất, ≠ điểm yếu/nhược điểm); *Bàng quan* (đứng ngoài thờ ơ, ≠ quan sát rộng); *Xán lạn* (≠ sáng lạng); *Vô hình trung* (≠ vô hình chung); *Tựu trung* (≠ tựu chung); *Khuyến mại* (cho đại lý BÁN) vs *Khuyến mãi* (cho khách MUA); *Tham quan* (≠ thăm quan); *Độc giả* (≠ đọc giả); *Chín muồi* (≠ chín mùi); *Trau dồi* (≠ trao dồi).",
-      "**Dạng 3 — Phễu lọc 3 tầng chọn từ khác loại:** Lọc từ trên xuống, dừng ngay ở tầng tách được 1 đáp án: **Tầng 1 (Cấu tạo từ):** Từ đơn / Ghép đẳng lập / Ghép chính phụ / Từ láy (vd: *mênh mông, bát ngát, bao la* là láy ≠ *rộng lớn* là ghép đẳng lập; Hán Việt chính–phụ *Học viện, Bạch mã* ≠ động–tân *Nhập gia*); **Tầng 2 (Từ loại):** Thực từ vs Hư từ (*với, mà, cơ* là tình thái từ ≠ *ra sao* đại từ nghi vấn); **Tầng 3 (Trường nghĩa & sắc thái):** *Cảm hàn, Cảm mạo, Cảm nhiễm* (bệnh lí) ≠ *Cảm nghiệm* (tâm lí); *Khiếm thính* (nhã ngữ Hán Việt) ≠ *lãng tai, điếc* (khẩu ngữ).",
-      "**Dạng 1 — Mẹo cắt Trạng ngữ kiểm tra CN–VN (10 giây):** Khi câu mở đầu bằng giới từ (*Qua..., Với..., Bằng..., Trong..., Thông qua..., Dưới...*) + cụm danh từ, hãy che phần TN đó lại; nếu sau dấu phẩy là động từ không có chủ thể $\\to$ **lỗi thiếu Chủ ngữ**.",
-      "**Lỗi thiếu Vị ngữ & Chập cấu trúc:** Soi cụm danh từ kéo dài chứa *\"mà...\"* hoặc cặp quan hệ từ (*Tuy... nhưng..., Vì... nên...*) xem có đủ nòng cốt CN–VN không. **Chập cấu trúc:** vừa có giới từ mở đầu (*Với, Trong, Ở...*), vừa nối trực tiếp động từ qua chữ *\"của\"* (vd: *\"Với tấm lòng nhân đạo của Nguyễn Du đã...\"*).",
-      "**Lỗi logic định lượng, bao hàm & quy chiếu:** Kiểm tra phép tính ẩn (diện tích $\\times \\frac{1}{2}$, năng suất $\\times 2 \\Rightarrow$ sản lượng giữ nguyên, không tăng gấp đôi; tổng các phần không vượt quá $1$); không xếp khác cấp độ ngang hàng (*\"báo in, phương tiện truyền thông\"*); tránh mơ hồ đại từ (*\"cậu ấy\"* khi có 2 tên người đứng trước)."
+      "**Dạng 3 — Phễu lọc 3 tầng chọn từ khác loại:** Lọc từ trên xuống, dừng ngay ở tầng tách được 1 đáp án: **Tầng 1 (Cấu tạo từ):** Từ đơn / Ghép đẳng lập / Ghép chính phụ / Từ láy (vd: *mênh mông, bát ngát, bao la* là láy ≠ *rộng lớn* là ghép đẳng lập; Hán Việt chính–phụ *Học viện, Bạch mã* ≠ động–tân *Nhập gia*); **Tầng 2 (Từ loại):** Thực từ vs Hư từ (*với, mà, cơ* là tình thái từ ≠ *ra sao* đại từ nghi vấn); **Tầng 3 (Trường nghĩa & sắc thái):** *Cảm hàn, Cảm mạo, Cảm nhiễm* (bệnh lí) ≠ *Cảm nghiệm* (tâm lí); *Khiếm thính* (nhã ngữ Hán Việt) ≠ *lãng tai, điếc* (khẩu ngữ)."
     ],
     "miniExample": "*\"Sự **độc lập** của phụ nữ về kinh tế là một khía cạnh quan trọng của **bình đẳng giới** và quyền con người.\"* (Cặp Collocation chuẩn pháp lý – xã hội)."
   },
@@ -164,7 +161,7 @@
     }
   ],
   "visualModelIds": [
-    "lit-hanviet-arena",
+    "lit-vietnamese-arena",
     "literature-outline-lab"
   ]
 }

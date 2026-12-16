@@ -6,7 +6,7 @@
   "scope": "BOTH",
   "examScope": "BOTH",
   "estimatedMinutes": 18,
-  "visualModelId": "chem-molecule-3d",
+  "visualModelId": "chem-organic-3d-lab",
   "tags": [
     "Hóa học 12",
     "Chương 14",
@@ -61,8 +61,7 @@
       "Trong môi trường kiềm, glucose và fructose đều tạo $2\\text{ Ag}$ và $\\text{Cu}_2\\text{O}$ đỏ gạch; chỉ dùng nước $\\text{Br}_2$ mới phân biệt được hai chất này.",
       "Đường nghịch chuyển là hỗn hợp đồng mol glucose và fructose thu được khi thủy phân saccharose ($M_{\\text{saccharose}} = 342 \\rightarrow 2 M_{\\text{monosaccharide}} = 360$).",
       "**Nhận diện 5 giây:** Thủy phân ester trong kiềm/acid, chỉ số xà phòng hóa chất béo, hoặc phân biệt Glucose, Fructose, Saccharose, Tinh bột, Cellulose.",
-      "**Mẹo giải nhanh:** (1) Chất rắn khan sau xà phòng hóa: $m_{\\text{rắn}} = m_{\\text{muối}} + m_{\\text{kiềm dư}}$ (không cộng alcohol bay hơi). (2) Ester của phenol $\\text{RCOOC}_6\\text{H}_4\\text{R}'$: $1\\text{ mol}$ phản ứng tối đa $2\\text{ mol NaOH}$ và sinh $1\\text{ mol H}_2\\text{O}$ (không tạo alcohol). (3) Glucose & Fructose đều tráng bạc trong $\\text{NH}_3$ (kiềm), nhưng dùng **nước $\\text{Br}_2$** phân biệt được vì chỉ Glucose làm mất màu $\\text{Br}_2$.",
-      "**Bẫy chết người:** (1) Nhầm Fructose làm mất màu nước $\\text{Br}_2$; (2) Quên cộng $m_{\\text{NaOH/KOH dư}}$ khi tính khối lượng chất rắn khan; (3) Nghĩ Tinh bột và Cellulose là đồng phân của nhau (chỉ số $n$ khác nhau nên **không** phải đồng phân)."
+      "**Mẹo giải nhanh:** (1) Chất rắn khan sau xà phòng hóa: $m_{\\text{rắn}} = m_{\\text{muối}} + m_{\\text{kiềm dư}}$ (không cộng alcohol bay hơi). (2) Ester của phenol $\\text{RCOOC}_6\\text{H}_4\\text{R}'$: $1\\text{ mol}$ phản ứng tối đa $2\\text{ mol NaOH}$ và sinh $1\\text{ mol H}_2\\text{O}$ (không tạo alcohol). (3) Glucose & Fructose đều tráng bạc trong $\\text{NH}_3$ (kiềm), nhưng dùng **nước $\\text{Br}_2$** phân biệt được vì chỉ Glucose làm mất màu $\\text{Br}_2$."
     ],
     "miniExample": "Thủy phân hoàn toàn $1000\\text{ g}$ saccharose thu được tổng khối lượng đường nghịch chuyển (glucose và fructose) là $1000 \\times \\frac{360}{342} \\approx 1053\\text{ g}$."
   },
@@ -199,7 +198,7 @@
     }
   ],
   "visualModelIds": [
-    "chem-molecule-3d",
+    "chem-organic-3d-lab",
     "chem-lab-simulator"
   ]
 }

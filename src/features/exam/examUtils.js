@@ -99,3 +99,86 @@ export function isQuestionCorrect(question, answer) {
       return false;
   }
 }
+
+function gcd(a, b) {
+  let x = Math.abs(a);
+  let y = Math.abs(b);
+  while (y !== 0) {
+    const t = y;
+    y = x % y;
+    x = t;
+  }
+  return x || 1;
+}
+
+export function diagnoseFillInSyntax(question, answer) {
+  if (!question || question.type !== 'fill_in' || typeof answer !== 'string') return null;
+  if (isQuestionCorrect(question, answer)) return null;
+
+  const raw = answer.trim();
+  if (!raw) return null;
+  const accepted = Array.isArray(question.accepted) ? question.accepted : [];
+
+  // 1. Space after minus sign: "- 1" -> "-1"
+  if (/^-\s+\d/.test(raw)) {
+    const fixed = raw.replace(/^-\s+/, '-');
+    if (matchesAccepted(fixed, accepted)) {
+      return `Lỗi cú pháp phòng máy: thừa khoảng trắng sau dấu âm ("${raw}" → phải viết liền "${fixed}").`;
+    }
+  }
+
+  // 2. Comma instead of dot: "1,5" -> "1.5"
+  if (/\d,\d/.test(raw)) {
+    const fixed = raw.replaceAll(',', '.');
+    if (matchesAccepted(fixed, accepted)) {
+      return `Lỗi cú pháp số thập phân: dùng dấu phẩy "," thay vì dấu chấm "." ("${raw}" → "${fixed}").`;
+    }
+  }
+
+  // 3. Attached units: "12 cm", "50%", "25 g", "40 ngày"
+  const unitMatch = raw.match(/^(-?\d+(?:[.,]\d+)?(?:\/\d+)?)\s*([a-zA-ZÀ-ỹ%°/]+.*)$/);
+  if (unitMatch) {
+    const numericPart = unitMatch[1].replaceAll(',', '.');
+    if (matchesAccepted(numericPart, accepted)) {
+      return `Lỗi cú pháp phòng máy: dính đơn vị "${unitMatch[2]}" vào ô điền số ("${raw}" → chỉ nhập "${numericPart}").`;
+    }
+  }
+
+  // 4. Unreduced fraction: "2/4" -> "1/2"
+  const fracMatch = raw.match(/^(-?\d+)\s*\/\s*(-?\d+)$/);
+  if (fracMatch) {
+    const num = Number(fracMatch[1]);
+    const den = Number(fracMatch[2]);
+    if (den !== 0) {
+      const g = gcd(num, den);
+      if (g > 1) {
+        const reduced = `${num / g}/${den / g}`;
+        if (matchesAccepted(reduced, accepted) || matchesAccepted(String(num / den), accepted)) {
+          return `Lỗi cú pháp phân số: "${raw}" chưa rút gọn tối giản (viết "${reduced}").`;
+        }
+      }
+    }
+  }
+
+  return null;
+}
+
+export function estimateTsaScore100(questions = [], answers = {}) {
+  let weightedEarned = 0;
+  let weightedTotal = 0;
+  for (const q of questions) {
+    if (!q) continue;
+    const text = `${q.label || ''} ${q.prompt || ''}`;
+    const weight = /M3/i.test(text) || q.type === 'true_false_matrix' || q.type === 'drag_drop'
+      ? 3
+      : /M2/i.test(text) || q.type === 'multi_choice'
+        ? 3
+        : 4;
+    weightedTotal += weight;
+    if (isQuestionCorrect(q, answers[q.id])) {
+      weightedEarned += weight;
+    }
+  }
+  if (weightedTotal === 0) return 0;
+  return Math.round((weightedEarned / weightedTotal) * 1000) / 10;
+}

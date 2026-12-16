@@ -43,8 +43,7 @@
     "focus": "Tìm nhanh giao điểm đỉnh miền nghiệm cho bài toán phân bổ nguồn lực và xử lý chuẩn xác các bài toán hình học không gian thực tế.",
     "tips": [
       "Trong quy hoạch tuyến tính 2 biến $(x; y \\ge 0)$, đừng quên thử cả đỉnh $(0; 0)$ và các giao điểm trên trục $Ox, Oy$!",
-      "Nếu số lượng sản phẩm $x, y$ phải nguyên mà đỉnh tối ưu cho số thập phân, hãy kiểm tra các điểm nguyên lân cận nằm trong miền nghiệm.",
-      "**Cơ chế chấm TSA (IRT 2 tham số & All-or-Nothing):** Câu khó mang trọng số cao hơn; câu nhiều ý (Đúng/Sai, Kéo-Thả, Chọn nhiều) sai 1 ý là mất trắng toàn bộ câu."
+      "Nếu số lượng sản phẩm $x, y$ phải nguyên mà đỉnh tối ưu cho số thập phân, hãy kiểm tra các điểm nguyên lân cận nằm trong miền nghiệm."
     ],
     "miniExample": "Miền nghiệm có các đỉnh $O(0;0), A(0;4), B(3;2), C(4;0)$. Hàm lợi nhuận $F = 2x + 3y$ đạt giá trị tại $A$: $12$, tại $B$: $12$, tại $C$: $8$ → $\\max F = 12$."
   },

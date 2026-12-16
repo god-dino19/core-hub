@@ -6,7 +6,7 @@
   "scope": "BOTH",
   "examScope": "BOTH",
   "estimatedMinutes": 18,
-  "visualModelId": "chem-molecule-3d",
+  "visualModelId": "chem-organic-3d-lab",
   "tags": [
     "Hóa học 11",
     "Dẫn xuất halogen",
@@ -40,8 +40,7 @@
       "Phản ứng với $\\text{Na}$: $n_{-\\text{OH}} = 2n_{\\text{H}_2}$. Phản ứng tách nước: $m_{\\text{alcohol}} = m_{\\text{sp hữu cơ}} + m_{\\text{H}_2\\text{O}}$.",
       "Ngữ liệu chùm thực tế: sản xuất phenol từ cumene ($M=120 \\rightarrow M_{\\text{phenol}}=94$ và acetone).",
       "**Nhận diện 5 giây:** Cộng $\\text{Br}_2/\\text{H}_2$, thế Markovnikov, hoặc đếm số nhóm $-\\text{OH}$ alcohol, $-\\text{OH}$ phenol, $-\\text{COOH}$ qua tỉ lệ phản ứng với $\\text{Na}$ và $\\text{NaOH}$ (như Salbutamol, EGCG).",
-      "**Bản chất & Mẹo:** $\\text{Na}$ tác dụng mọi nhóm có H linh động ($-\\text{OH}$ alcohol, $-\\text{OH}$ phenol, $-\\text{COOH}$). $\\text{NaOH}$ chỉ tác dụng $-\\text{OH}$ phenol, $-\\text{COOH}$, và ester $-\\text{COO}-$ (**không** tác dụng $-\\text{OH}$ alcohol). Phenol sản xuất công nghiệp từ cumene và tạo tủa trắng $2,4,6$-tribromophenol với nước $\\text{Br}_2$.",
-      "**Bẫy chết người:** Nhầm alcohol có $-\\text{OH}$ gắn carbon no với phenol gắn trực tiếp vòng benzene; phenol **không** làm đổi màu quỳ tím dù có tính acid yếu."
+      "**Bản chất & Mẹo:** $\\text{Na}$ tác dụng mọi nhóm có H linh động ($-\\text{OH}$ alcohol, $-\\text{OH}$ phenol, $-\\text{COOH}$). $\\text{NaOH}$ chỉ tác dụng $-\\text{OH}$ phenol, $-\\text{COOH}$, và ester $-\\text{COO}-$ (**không** tác dụng $-\\text{OH}$ alcohol). Phenol sản xuất công nghiệp từ cumene và tạo tủa trắng $2,4,6$-tribromophenol với nước $\\text{Br}_2$."
     ],
     "miniExample": "Từ $120\\text{ kg}$ cumene ($1\\text{ kmol}$), hiệu suất 80% thu được $1 \\times 94 \\times 0,8 = 75,2\\text{ kg}$ phenol."
   },
@@ -118,8 +117,7 @@
     }
   ],
   "visualModelIds": [
-    "chem-molecule-3d",
-    "chem-lab-simulator",
-    "chem-isomer-iupac-lab"
+    "chem-organic-3d-lab",
+    "chem-lab-simulator"
   ]
 }

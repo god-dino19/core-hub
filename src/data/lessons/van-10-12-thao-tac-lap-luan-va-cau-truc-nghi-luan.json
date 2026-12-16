@@ -5,7 +5,7 @@
   "grade": "11",
   "scope": "BOTH",
   "examScope": "BOTH",
-  "visualModelId": "lit-text-highlighter",
+  "visualModelId": "literature-outline-lab",
   "estimatedMinutes": 20,
   "tags": [
     "Ngữ văn 10-12",
@@ -27,8 +27,7 @@
       "Luận đề là ý bao trùm cả văn bản; luận điểm chỉ đại diện cho một phần/đoạn.",
       "Thấy từ phủ định đối lập (*\"không phải là... ngược lại...\"*) là dấu hiệu của **Bác bỏ**.",
       "**6 PTBĐ (theo mục đích chính):** Tự sự (kể sự việc), Miêu tả (tính từ, từ láy tái hiện), Biểu cảm (cảm thán, câu hỏi tu từ), Nghị luận (luận điểm, lý lẽ, bằng chứng), Thuyết minh (định nghĩa *\"là\"*, số liệu, thuật ngữ), Hành chính – công vụ (khuôn mẫu pháp lí).",
-      "**6 Thao tác lập luận:** Giải thích (*\"là gì\"*), Phân tích (chia tách bản chất), Chứng minh (dẫn chứng/số liệu), Bác bỏ (chỉ ra cái sai), Bình luận (đánh giá đúng/sai & mở rộng), So sánh (tìm giống/khác). **5 Kết cấu đoạn:** Diễn dịch (chủ đề đầu), Quy nạp (chủ đề cuối), Tổng–phân–hợp, Móc xích (kế thừa dây chuyền), Song hành (bình đẳng, không câu chủ đề). **6 Phong cách:** Sinh hoạt, Nghệ thuật, Báo chí, Chính luận, Hành chính, Khoa học.",
-      "**Mẹo Biện pháp tu từ:** **Ẩn dụ** (tương đồng — thử chèn chữ **\"NHƯ\"** vào giữa) vs **Hoán dụ** (tương cận — bộ phận chỉ toàn thể, dấu hiệu chỉ sự vật); **Điệp** (âm, vần, thanh, ngữ cách quãng/nối tiếp/vòng tròn); **Đảo ngữ**; **Chơi chữ** (đồng âm/đa nghĩa); **Nói quá**; **Nói giảm nói tránh**."
+      "**6 Thao tác lập luận:** Giải thích (*\"là gì\"*), Phân tích (chia tách bản chất), Chứng minh (dẫn chứng/số liệu), Bác bỏ (chỉ ra cái sai), Bình luận (đánh giá đúng/sai & mở rộng), So sánh (tìm giống/khác). **5 Kết cấu đoạn:** Diễn dịch (chủ đề đầu), Quy nạp (chủ đề cuối), Tổng–phân–hợp, Móc xích (kế thừa dây chuyền), Song hành (bình đẳng, không câu chủ đề). **6 Phong cách:** Sinh hoạt, Nghệ thuật, Báo chí, Chính luận, Hành chính, Khoa học."
     ],
     "miniExample": "Chi tiết *\"tỷ trọng tiêu thụ điện trung tâm dữ liệu chiếm hơn 20% tổng điện năng bang Virginia\"* đóng vai trò **Bằng chứng**."
   },
@@ -165,7 +164,6 @@
     }
   ],
   "visualModelIds": [
-    "lit-text-highlighter",
     "literature-outline-lab"
   ]
 }

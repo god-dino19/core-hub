@@ -23,8 +23,6 @@ import {
 import {
   TARGET_SCHOOL_GROUPS,
   EXAM_TIMELINE_2027,
-  CIRCULAR_06_RULES,
-  ADMISSION_SHIFTS_2027,
   NO_HSA_TSA_WARNINGS,
   SCHOOL_SYSTEM_GROUPS,
   KEY_SCHOOL_THRESHOLDS,
@@ -35,6 +33,95 @@ import {
   estimateTsaConversions,
 } from '../data/careerMapData';
 
+const CIRCULAR_95_2026_RULES = [
+  {
+    id: 'tt95-methods-2027',
+    badge: 'Điều 4 • TT 95/2026/TT-BGDĐT',
+    title: 'Giới hạn 3 phương thức (2027) → 2 phương thức (2028)',
+    summary:
+      'Thông tư 95/2026/TT-BGDĐT (hiệu lực 01/01/2027) quy định mỗi ngành chỉ được dùng tối đa 3 phương thức xét tuyển năm 2027 và rút xuống 2 phương thức từ năm 2028.',
+    warning:
+      'Mỗi phương thức chỉ được tính tối đa 1 bài thi ĐGNL/ĐGTD (HSA hoặc TSA) và 1 chứng chỉ ngoại ngữ/quốc tế.',
+  },
+  {
+    id: 'tt95-bonus-cap',
+    badge: 'Trần điểm cộng • TT 95/2026',
+    title: 'Siết trần điểm cộng IELTS/SAT tối đa 0,50đ (2027)',
+    summary:
+      'Điểm cộng khuyến khích từ chứng chỉ quốc tế (IELTS, SAT...) bị khống chế trần tối đa 0,50 điểm trên thang 30 vào năm 2027 và tiến tới bỏ cộng điểm từ năm 2028.',
+    warning:
+      'Không còn tình trạng cộng 2–3 điểm IELTS như trước; điểm thi HSA/TSA và tốt nghiệp THPT đóng vai trò quyết định.',
+  },
+  {
+    id: 'tt95-single-exam',
+    badge: 'Đơn kỳ thi • Cạnh tranh thực',
+    title: 'Tránh rải hồ sơ dàn trải nhiều kỳ thi riêng',
+    summary:
+      'Vì mỗi phương thức chỉ gắn tối đa 1 bài thi đánh giá năng lực/tư duy, các trường top đang gạn lọc chỉ giữ kỳ thi chủ lực (như NEU giữ HSA, HUST tập trung TSA).',
+    warning:
+      'Kiểm tra kỹ mã tổ hợp Phần 3 HSA (Q01/Q02/Q03/Q08/Q21) trước khi đăng ký ca thi.',
+  },
+];
+
+const ADMISSION_SHIFTS_2027_V2 = [
+  {
+    school: 'NEU (ĐH Kinh tế Quốc dân)',
+    status: 'Siết gọn phương thức',
+    hsa2027: 'Giữ (chủ lực)',
+    tsa2027: 'Dự kiến bỏ (cả V-ACT)',
+    highlight: 'NEU dự kiến bỏ TSA và V-ACT, giữ duy nhất HSA trong nhóm ĐGNL/ĐGTD để tuân thủ giới hạn phương thức Thông tư 95/2026.',
+  },
+  {
+    school: 'HUST (ĐH Bách khoa Hà Nội)',
+    status: 'Tập trung TSA',
+    hsa2027: 'Không xét',
+    tsa2027: 'Chủ lực tuyệt đối',
+    highlight: 'HUST bỏ xét tuyển tài năng diện hồ sơ + phỏng vấn, dồn chỉ tiêu vào TSA và điểm thi THPT.',
+  },
+  {
+    school: 'HaUI (ĐH Công nghiệp Hà Nội)',
+    status: 'Ổn định song song',
+    hsa2027: 'Giữ',
+    tsa2027: 'Giữ',
+    highlight: 'Giữ song song cả HSA & TSA cho các ngành Kỹ thuật, Công nghệ và Kinh tế.',
+  },
+  {
+    school: 'UET-VNU (ĐH Công nghệ - ĐHQGHN)',
+    status: 'Giữ HSA',
+    hsa2027: 'Chủ lực',
+    tsa2027: 'Không xét',
+    highlight: 'Các ngành CNTT, AI, Vi mạch bán dẫn yêu cầu tổ hợp Phần 3 có Vật lí + Hóa học (Q01: Lí–Hóa–Sinh, Q02: Lí–Hóa–Sử, Q03: Lí–Hóa–Địa).',
+  },
+  {
+    school: 'FTU (ĐH Ngoại thương)',
+    status: 'Giữ HSA + THPT',
+    hsa2027: 'Giữ (sàn ≥ 100)',
+    tsa2027: 'Giữ nhóm ngành phù hợp',
+    highlight: 'Lưu ý điều kiện tổ hợp có Vật lí + Hóa học (Q01/Q02/Q03) với khối Kinh tế/Logistics hoặc Q21 (Tiếng Anh) với Ngôn ngữ thương mại; IELTS cộng tối đa 0,50đ.',
+  },
+  {
+    school: 'PTIT (Học viện CNBCVT)',
+    status: 'Giữ HSA & TSA',
+    hsa2027: 'Giữ',
+    tsa2027: 'Giữ',
+    highlight: 'Khối Kỹ thuật/CNTT yêu cầu tổ hợp Phần 3 có Lí + Hóa (Q01/Q02/Q03); Q21 chỉ xét Báo chí/Kinh doanh.',
+  },
+  {
+    school: 'KMA & HVKTQS',
+    status: 'Siết tổ hợp KHTN',
+    hsa2027: 'Giữ (Q01/Q02/Q03)',
+    tsa2027: 'Giữ',
+    highlight: 'Yêu cầu tổ hợp có Vật lí + Hóa học (Q01: Lí–Hóa–Sinh, Q02: Lí–Hóa–Sử, Q03: Lí–Hóa–Địa) cho các ngành An toàn thông tin & Kỹ thuật quân sự.',
+  },
+  {
+    school: 'Khối Công an (BCA)',
+    status: 'Đổi mới 2027',
+    hsa2027: 'Không xét thẳng',
+    tsa2027: 'Không xét thẳng',
+    highlight: 'Bỏ xét kết hợp chứng chỉ IELTS, sử dụng kỳ thi đánh giá riêng của Bộ Công an kết hợp điểm THPT.',
+  },
+];
+
 const SUB_TABS = [
   { id: 'groups', label: '8 Nhóm Ngành', Icon: Briefcase },
   { id: 'calculator', label: 'Định Vị & Quy Đổi', Icon: Calculator },
@@ -43,9 +130,11 @@ const SUB_TABS = [
 ];
 
 const HSA_PART3_OPTIONS = [
-  { id: 'Q02', label: 'Q02 (Lý – Hóa – Sử)', note: 'Mở 6/8 nhóm ngành + Dược/KT Y sinh; vùng mù Y/RHM (cần Sinh) & USSH/Ngôn ngữ FTU (cần Q21).' },
-  { id: 'Q01', label: 'Q01 (Lý – Hóa – Sinh)', note: 'Mở Kỹ thuật/CNTT/Kinh tế + Y khoa/RHM (QHY); vùng mù USSH & Ngôn ngữ thương mại FTU (cần Q21).' },
-  { id: 'Q21', label: 'Q21 (Tiếng Anh)', note: 'Mở USSH, Ngôn ngữ thương mại FTU, Báo chí/Kinh doanh PTIT, NEU; không xét Kỹ thuật/CNTT PTIT & Chip VJU.' },
+  { id: 'Q01', label: 'Q01 (Lí – Hóa – Sinh)', note: 'Mở Kỹ thuật/CNTT/Kinh tế (đủ Lí+Hóa cho UET, FTU, PTIT, KMA, HVKTQS) + Y khoa/RHM (QHY); vùng mù USSH & Ngôn ngữ thương mại FTU (cần Q21).' },
+  { id: 'Q02', label: 'Q02 (Lí – Hóa – Sử)', note: 'Mở 6/8 nhóm ngành + Dược/KT Y sinh (đủ Lí+Hóa cho UET, FTU, PTIT, KMA, HVKTQS); vùng mù Y/RHM (cần Sinh Q01) & USSH/Ngôn ngữ FTU (cần Q21).' },
+  { id: 'Q03', label: 'Q03 (Lí – Hóa – Địa)', note: 'Đủ cặp Lí–Hóa cho khối Kỹ thuật/CNTT (UET, PTIT, KMA, HVKTQS) & Kinh tế (FTU); mở thêm nhóm Địa lí/Tài nguyên.' },
+  { id: 'Q08', label: 'Q08 (Lí – Sử – Địa)', note: 'Thiên về KHXH + có Vật lí; phù hợp sư phạm/xã hội, lưu ý thiếu Hóa học nên không đủ điều kiện các ngành yêu cầu cặp Lí+Hóa.' },
+  { id: 'Q21', label: 'Q21 (Tiếng Anh)', note: 'Dùng cho tổ hợp Ngoại ngữ: mở USSH, Ngôn ngữ thương mại FTU, Báo chí/Kinh doanh PTIT, NEU; không xét Kỹ thuật/CNTT yêu cầu Lí+Hóa.' },
 ];
 
 const PRIORITY_AREAS = [
@@ -736,7 +825,7 @@ export default function CareerMap({ targets, onSetTargets, onSetStudyFlowMode })
               6 Quy Định Cốt Lõi Theo Thông Tư 95/2026/TT-BGDĐT (2027–2028)
             </h2>
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
-              {CIRCULAR_06_RULES.map((rule) => (
+              {CIRCULAR_95_2026_RULES.map((rule) => (
                 <div key={rule.id} className="bento-card p-4 sm:p-5 space-y-2 flex flex-col justify-between">
                   <div className="space-y-2">
                     <span className="inline-block font-mono text-[10px] font-bold px-2.5 py-0.5 rounded-full bg-violet-500/15 text-violet-700 dark:text-violet-300">
@@ -775,7 +864,7 @@ export default function CareerMap({ targets, onSetTargets, onSetStudyFlowMode })
                   </tr>
                 </thead>
                 <tbody className="divide-y divide-slate-200/70 dark:divide-white/5">
-                  {ADMISSION_SHIFTS_2027.map((row) => (
+                  {ADMISSION_SHIFTS_2027_V2.map((row) => (
                     <tr key={row.school} className="align-top">
                       <td className="py-3 pr-4 font-extrabold text-slate-900 dark:text-white whitespace-nowrap">
                         {row.school}

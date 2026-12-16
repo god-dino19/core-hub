@@ -37,8 +37,7 @@
       "Bẫy câu điền số: phân biệt \"công của lực ma sát\" (mang dấu **âm `-`**) và \"độ lớn công của lực ma sát\" (số dương).",
       "Trọng lực vuông góc với độ dịch chuyển ngang ($\\alpha = 90^\\circ$) nên không sinh công.",
       "**Nhận diện 5 giây:** Hệ hai vật nối bằng dây cáp/lò xo cùng chuyển động (như xe tải kéo xe con), hoặc thanh rắn cân bằng có trục quay.",
-      "**Bản chất & Mẹo:** Tìm gia tốc chung $a$ qua $d = v_0 t + \\frac{1}{2}at^2$, rồi tách riêng vật bị kéo viết $F_{\\text{kéo}} - F_{\\text{cản}} = m a$. Khi dây cáp độ cứng $k$ kéo xe sau (bỏ qua cản): $F_{\\text{đh}} = k\\Delta l = m_{\\text{xe sau}}\\cdot a$. Cân bằng quay: $\\sum M_{\\text{cùng}} = \\sum M_{\\text{ngược}}$ ($M = F\\cdot d$).",
-      "**Bẫy chết người:** Quên đổi **tấn** sang **kg** ($2\\text{ tấn} = 2000\\text{ kg}$), hoặc lấy sai cánh tay đòn $d$ (phải là khoảng cách **vuông góc** từ trục quay đến giá của lực)."
+      "**Bản chất & Mẹo:** Tìm gia tốc chung $a$ qua $d = v_0 t + \\frac{1}{2}at^2$, rồi tách riêng vật bị kéo viết $F_{\\text{kéo}} - F_{\\text{cản}} = m a$. Khi dây cáp độ cứng $k$ kéo xe sau (bỏ qua cản): $F_{\\text{đh}} = k\\Delta l = m_{\\text{xe sau}}\\cdot a$. Cân bằng quay: $\\sum M_{\\text{cùng}} = \\sum M_{\\text{ngược}}$ ($M = F\\cdot d$)."
     ],
     "miniExample": "Thả vật $m = 2\\text{ kg}$ từ đỉnh dốc cao $5\\text{ m}$ ($W_1 = 100\\text{ J}$) xuống chân dốc đạt $8\\text{ m/s}$ ($W_2 = 64\\text{ J}$). Công ma sát: $A_{ms} = 64 - 100 = -36\\text{ J}$."
   },

@@ -6,7 +6,7 @@
   "examScope": "HSA_ONLY",
   "title": "Chuyên đề HSA 05: Đọc hiểu Thơ trữ tình & Thơ hiện đại ngoài SGK",
   "estimatedMinutes": 15,
-  "visualModelId": "lit-rhetoric-decoder",
+  "visualModelId": "lit-vietnamese-arena",
   "tags": [
     "Ngữ văn 12",
     "HSA",
@@ -38,9 +38,7 @@
       "Đọc lướt câu hỏi trước khi đọc bài thơ để xác định vùng dòng thơ cần tập trung.",
       "Chú ý hiện tượng **vắt dòng (enjambment)** trong thơ hiện đại: một câu ngữ pháp bị ngắt qua hai dòng thơ liên tiếp; phải nối liền hai dòng mới hiểu đúng nghĩa.",
       "Loại trừ ngay các phương án mang tính áp đặt đạo lý chung chung nếu trong bài thơ không có từ ngữ gợi ý.",
-      "**Quy trình đọc tốc độ 3 giai đoạn (5 chùm đọc hiểu HSA):** (1) *Macro-Skimming* (60–90s): đọc tiêu đề, sapo, câu đầu & cuối mỗi đoạn dựng bản đồ đoạn; (2) *Đọc câu hỏi & phân loại từ khóa* (cố định: tên riêng, số liệu, năm vs linh hoạt: từ đồng nghĩa; chú ý **KHÔNG / NGOẠI TRỪ**); (3) *Micro-Scanning* ziczac vào đúng đoạn, tự dự đoán đáp án trước khi nhìn A/B/C/D.",
-      "**Mã thể loại 5 nhóm văn bản ngoài SGK:** Thơ (chủ thể trữ tình, vần–nhịp, biểu tượng, mạch cảm xúc); Truyện (tình huống, ngôi kể/điểm nhìn, nhân vật, chi tiết đắt); Kí/Kịch (cái tôi uyên bác + sự thật / chỉ dẫn sân khấu, xung đột, lời thoại); Nghị luận (luận đề, luận điểm, lý lẽ, bằng chứng); Thông tin (sapo, cấu trúc nhân–quả/thời gian, đa phương thức).",
-      "**Khuôn mẫu 4 câu Đọc hiểu & Dàn ý khung:** Câu 1–2 (Nhận biết): trả lời thẳng, trích nguyên văn; Câu 3 (Thông hiểu): Khái quát $\\to$ Giải thích từ khóa $\\to$ Thông điệp (Tu từ đủ 3 vế: gọi tên + nghệ thuật + nội dung); Câu 4 (Vận dụng): Quan điểm + 3 tầng Nhận thức – Thái độ – Hành động. NLXH: Mở – Giải thích – Phân tích & dẫn chứng 2025–2026 – Phản đề – Bài học."
+      "**Quy trình đọc tốc độ 3 giai đoạn (5 chùm đọc hiểu HSA):** (1) *Macro-Skimming* (60–90s): đọc tiêu đề, sapo, câu đầu & cuối mỗi đoạn dựng bản đồ đoạn; (2) *Đọc câu hỏi & phân loại từ khóa* (cố định: tên riêng, số liệu, năm vs linh hoạt: từ đồng nghĩa; chú ý **KHÔNG / NGOẠI TRỪ**); (3) *Micro-Scanning* ziczac vào đúng đoạn, tự dự đoán đáp án trước khi nhìn A/B/C/D."
     ],
     "miniExample": "Với hai dòng thơ *\"Mùa đông đi qua những ô cửa hẹp / Để lại trên cành khô một nụ mầm xanh\"*, hình ảnh *\"nụ mầm xanh trên cành khô\"* không chỉ tả thực thiên nhiên mà biểu tượng cho **sức sống âm thầm và hi vọng tái sinh sau thử thách**."
   },
@@ -167,7 +165,8 @@
     }
   ],
   "visualModelIds": [
-    "lit-rhetoric-decoder",
-    "literature-outline-lab"
+    "lit-vietnamese-arena",
+    "literature-outline-lab",
+    "tsa-reading-split-lab"
   ]
 }

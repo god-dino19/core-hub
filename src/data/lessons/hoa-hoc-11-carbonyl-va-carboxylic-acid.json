@@ -6,7 +6,7 @@
   "scope": "BOTH",
   "examScope": "BOTH",
   "estimatedMinutes": 18,
-  "visualModelId": "chem-molecule-3d",
+  "visualModelId": "chem-organic-3d-lab",
   "tags": [
     "Hóa học 11",
     "Aldehyde",
@@ -45,9 +45,7 @@
       "Bước 1: Đổi số mol cả acid và alcohol để xác định chất hết (tính hiệu suất theo chất ít mol hơn).",
       "Bước 2: $n_{\\text{ester}} = n_{\\text{chất hết}} \\times H$; Bước 3: $m_{\\text{ester}} = n_{\\text{ester}} \\times M_{\\text{ester}}$.",
       "Nhiệt độ sôi (cùng $M$): Alkane $<$ Aldehyde/Ketone $<$ Alcohol $<$ Carboxylic acid.",
-      "**Nhận diện 5 giây:** Tráng bạc Tollens ($\\text{Ag(NH}_3)_2\\text{OH}$), $\\text{Cu(OH)}_2/\\text{OH}^-$ đun nóng tạo đỏ gạch $\\text{Cu}_2\\text{O}$, phản ứng iodoform ($\\text{I}_2/\\text{NaOH}$) tạo tủa vàng $\\text{CHI}_3$, phản ứng ester hóa.",
-      "**Bản chất & Mẹo:** Chỉ $-\\text{CHO}$ tráng bạc và khử $\\text{Cu(OH)}_2/\\text{OH}^-$ đun nóng. Iodoform xảy ra với $\\text{CH}_3\\text{-CO-}$ hoặc $\\text{CH}_3\\text{-CH(OH)-}$ (kể cả $\\text{C}_2\\text{H}_5\\text{OH}$). Tráng bạc: $1\\text{ }-\\text{CHO} \\to 2\\text{ Ag}$, riêng $\\text{HCHO} \\to 4\\text{ Ag}$.",
-      "**Bẫy chết người:** Quên trường hợp $\\text{HCHO} \\to 4\\text{ Ag}$ hoặc quên $\\text{HCOOH},\\; \\text{HCOOR},\\; \\text{HCOONa}$ đều có đầu $-\\text{CHO}$ nên tráng bạc tạo $2\\text{ Ag}$."
+      "**Nhận diện 5 giây:** Tráng bạc Tollens ($\\text{Ag(NH}_3)_2\\text{OH}$), $\\text{Cu(OH)}_2/\\text{OH}^-$ đun nóng tạo đỏ gạch $\\text{Cu}_2\\text{O}$, phản ứng iodoform ($\\text{I}_2/\\text{NaOH}$) tạo tủa vàng $\\text{CHI}_3$, phản ứng ester hóa."
     ],
     "miniExample": "Lên men giấm $460\\text{ g}$ ethanol ($10\\text{ mol}$), hiệu suất 60% thu được $10 \\times 60 \\times 0,6 = 360\\text{ g}$ acetic acid."
   },
@@ -124,8 +122,7 @@
     }
   ],
   "visualModelIds": [
-    "chem-molecule-3d",
-    "chem-lab-simulator",
-    "chem-isomer-iupac-lab"
+    "chem-organic-3d-lab",
+    "chem-lab-simulator"
   ]
 }

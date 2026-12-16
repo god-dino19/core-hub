@@ -6,7 +6,7 @@
   "scope": "HSA_ONLY",
   "examScope": "HSA_ONLY",
   "estimatedMinutes": 15,
-  "visualModelId": "geo-climate-wind-sim",
+  "visualModelId": "geography-atlas-lab",
   "tags": [
     "Địa lí",
     "Lớp 12",
@@ -86,10 +86,21 @@
       ],
       "correctIndex": 2,
       "explanation": "Tỉ trọng rừng tự nhiên = (10.079.366 / 14.971.553) × 100 = 67,3234...% ≈ 67,3%."
+    },
+    {
+      "id": "dl12-cd8p2-q5",
+      "question": "[M3] Vào nửa cuối mùa đông (tháng 2–4), nguyên nhân trực tiếp gây ra hiện tượng mưa phùn, nồm ẩm ở đồng bằng và ven biển Bắc Bộ là gì?",
+      "options": [
+        "Áp cao Xibia suy yếu, lệch Đông qua biển Hoàng Hải và Hoa Đông giúp khối khí lạnh nạp thêm ẩm.",
+        "Gió mùa Tây Nam từ vịnh Bengal thổi mạnh vượt dãy Trường Sơn.",
+        "Dải hội tụ nhiệt đới vắt ngang qua đồng bằng sông Hồng.",
+        "Hiệu ứng Phơn khô nóng tràn từ phía Tây sang."
+      ],
+      "correctIndex": 0,
+      "explanation": "Nửa cuối đông, khối khí lạnh từ áp cao Xibia đi vòng qua biển (lệch Đông) nên biến tính từ lạnh khô sang lạnh ẩm, gây mưa phùn, nồm ẩm. B, C, D là cơ chế mùa hạ và thu."
     }
   ],
   "visualModelIds": [
-    "geo-climate-wind-sim",
     "geography-atlas-lab"
   ]
 }

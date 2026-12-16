@@ -6,7 +6,7 @@
   "scope": "HSA_ONLY",
   "examScope": "HSA_ONLY",
   "estimatedMinutes": 15,
-  "visualModelId": "geo-climate-wind-sim",
+  "visualModelId": "geography-atlas-lab",
   "tags": [
     "Địa lí",
     "Lớp 12",
@@ -86,10 +86,21 @@
       ],
       "correctIndex": 1,
       "explanation": "Dải ven biển Bắc Trung Bộ thường xuyên chịu bão và nạn cát bay, cát chảy; rừng phi lao phòng hộ ven biển có vai trò chắn gió bão và cố định cồn cát."
+    },
+    {
+      "id": "dl12-cd11p2-q5",
+      "question": "[M3] Khu thương mại tự do (FTZ) Đà Nẵng gắn với cảng nước sâu nào và đóng vai trò đầu cầu đại dương của hành lang kinh tế nào?",
+      "options": [
+        "Cảng Liên Chiểu — Hành lang kinh tế Đông – Tây.",
+        "Cảng Lạch Huyện — Hành lang Lào Cai – Hà Nội – Hải Phòng.",
+        "Cảng Cái Mép Hạ — Hành lang Mộc Bài – TP.HCM – Vũng Tàu.",
+        "Cảng Vũng Áng — Hành lang Điện Biên – Hà Nội."
+      ],
+      "correctIndex": 0,
+      "explanation": "FTZ Đà Nẵng gắn với cảng nước sâu Liên Chiểu ở phía Tây Bắc TP. Đà Nẵng, là cửa ngõ ra Thái Bình Dương của Hành lang kinh tế Đông – Tây."
     }
   ],
   "visualModelIds": [
-    "geo-climate-wind-sim",
     "geography-atlas-lab"
   ]
 }

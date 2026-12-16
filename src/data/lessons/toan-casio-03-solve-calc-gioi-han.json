@@ -14,7 +14,7 @@
     "Giới hạn",
     "Cô lập m"
   ],
-  "essence3Min": "Khi gặp phương trình mũ – lôgarit – lượng giác phức tạp hoặc câu hỏi giới hạn, bộ đôi `SOLVE` và `CALC` giúp giải quyết trong vài giây:\n\n- **Dò nhiều nghiệm với `SHIFT + CALC` (`SOLVE`):** Sau khi tìm được nghiệm $x_1$ (lưu vào `A`), nhập biểu thức chia cho $(X - A)$ rồi `SOLVE` tiếp để tìm nghiệm $x_2$ (lưu vào `B`)...\n- **Cô lập tham số $m$:** Đưa PT về $m = g(x)$, dùng `TABLE` quét $g(x)$ để tìm điều kiện có $1, 2, 3$ nghiệm.\n- **Tính nhanh Giới hạn:** $\\lim_{x\\to a^\\pm} f(x)$ bấm `CALC` tại $a \\pm 10^{-6}$; $\\lim_{x\\to\\pm\\infty} f(x)$ bấm `CALC` tại $\\pm 10^9$.\n\n**Ví dụ đời sống:** Chủ cửa hàng điều chỉnh giá bán để doanh thu đạt đỉnh (cực đại) hoặc cắt bìa làm hộp quà đựng nhiều kẹo nhất (tối ưu hóa) chính là ứng dụng khảo sát hàm số.",
+  "essence3Min": "Khi gặp phương trình mũ – lôgarit – lượng giác phức tạp hoặc câu hỏi giới hạn, bộ đôi `SOLVE` và `CALC` giúp giải quyết trong vài giây:\n\n- **Dò nhiều nghiệm với `SHIFT + CALC` (`SOLVE`):** Sau khi tìm được nghiệm $x_1$ (lưu vào `A`), nhập biểu thức chia cho $(X - A)$ rồi `SOLVE` tiếp để tìm nghiệm $x_2$ (lưu vào `B`)...\n- **Cô lập tham số $m$:** Đưa PT về $m = g(x)$, dùng `TABLE` quét $g(x)$ để tìm điều kiện có $1, 2, 3$ nghiệm.\n- **Tính nhanh Giới hạn:** $\\lim_{x\\to a^\\pm} f(x)$ bấm `CALC` tại $a \\pm 10^{-6}$; $\\lim_{x\\to\\pm\\infty} f(x)$ bấm `CALC` tại $\\pm 10^9$.",
   "coreFormulas": [
     {
       "label": "Mẹo bấm Giới hạn bằng CALC",
@@ -41,7 +41,6 @@
     "focus": "Trọng tâm HSA: Giải nhanh PT mũ/lôgarit không đẹp và tìm số nghiệm bằng chia nghiệm cũ $(X - A)$.",
     "tips": [
       "Với phương trình chứa $\\log_a(u)$, luôn đặt giá trị khởi tạo `x₀` nằm trong tập xác định $u > 0$ khi bấm `SOLVE`.",
-      "**Nguyên tắc điền số HSA:** Viết số âm liền dấu `-1` (không viết `- 1`), phân số tối giản `-3/4`, tuyệt đối không ghi đơn vị vào ô trả lời.",
       "**5 Lỗi Casio chết người:** (1) Quên chuyển đơn vị góc `Deg`/`Rad` khi bấm lượng giác hoặc đạo hàm/tích phân hàm lượng giác; (2) Dùng nhầm $s_x$ thay cho $\\sigma_x$ trong Thống kê ghép nhóm; (3) Quên dấu trừ ở $\\sqrt{x^2} = -x$ khi `CALC` $x = -10^6$; (4) Bấm $\\frac{d}{dx}$ tại điểm không khả vi/biên; (5) Nhập sai thứ tự `PreAns` và `Ans` khi trượt dãy truy hồi."
     ],
     "miniExample": "Tính $\\lim_{x\\to 2} \\frac{x^2 - 4}{x - 2}$: bấm `CALC` tại $x = 2{,}000001$ ra ngay $4{,}000001 \\Rightarrow L = 4$."
@@ -50,7 +49,6 @@
     "focus": "Trọng tâm TSA: Thử đáp án ngược bằng `CALC` và loại trừ hàm số không thỏa mãn.",
     "tips": [
       "Khi `SOLVE` báo `Can't Solve`, kiểm tra xem phương trình có mẫu số gây chia cho $0$ hoặc vô nghiệm thực hay không.",
-      "**Cơ chế chấm TSA (IRT 2 tham số & All-or-Nothing):** Câu khó mang trọng số cao hơn; câu nhiều ý (Đúng/Sai, Kéo-Thả, Chọn nhiều) sai 1 ý là mất trắng toàn bộ câu.",
       "**Tối ưu Casio 580VN X ↔ 880BTG:** Thành thạo `TABLE` quét nghiệm/tích phân khuyết tham số, `STO -> A` cho xác suất Bayes, `Vector` cho $Oxyz$, `Statistics` ($sigma_x$) cho mẫu ghép nhóm, và `PreAns` cho dãy truy hồi."
     ],
     "miniExample": "Tìm nghiệm $\\log_2(x+1) + \\log_2(x-1) = 3$: thử `x₀ = 3` ra ngay $x = 3$."

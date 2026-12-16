@@ -13,7 +13,7 @@
     "Mệnh đề",
     "Tập hợp"
   ],
-  "essence3Min": "Hãy tưởng tượng bạn đang làm trọng tài chấm một trò chơi \"Đúng hay Sai\". **Mệnh đề** đơn giản là một câu khẳng định có thể dán nhãn dứt khoát là **Đúng** hoặc **Sai**, tuyệt đối không lấp lửng. Câu \"Hà Nội là thủ đô của Việt Nam\" là **mệnh đề đúng**, câu \"$2 + 3 = 6$\" là **mệnh đề sai**, còn câu hỏi \"Hôm nay trời có mưa không?\" hay câu cảm thán \"Đẹp quá!\" không thể dán nhãn đúng/sai nên không phải mệnh đề.\n\nKhi một câu khẳng định chứa ẩn số như \"$x > 3$\", bản thân nó chưa có tính đúng/sai (gọi là **mệnh đề chứa biến**), nhưng khi bạn thay $x = 5$ (Đúng) hoặc $x = 1$ (Sai), nó lập tức trở thành một mệnh đề hoàn chỉnh. Hai ký hiệu **$\\forall$** (\"với mọi\" — tức tất cả không chừa trường hợp nào) và **$\\exists$** (\"tồn tại\" — tức chỉ cần ít nhất một trường hợp) sinh ra để viết gọn các phát biểu tổng quát. Muốn phủ định câu \"Tất cả học sinh lớp này đều cận thị\", bạn chỉ cần chỉ ra ít nhất một bạn không cận thị — đó là lý do phủ định của $\\forall$ biến thành $\\exists$ và ngược lại.\n\nCòn **tập hợp** giống như một \"cái giỏ\" gom những đối tượng có chung tính chất lại với nhau. Khi bạn có hai giỏ $A$ (những bạn thích Toán) và $B$ (những bạn thích Vật lí), các phép toán tập hợp mô tả mọi cách đếm thực tế:\n- **Giao ($A \\cap B$)**: những bạn thuộc cả hai giỏ (thích cả Toán lẫn Lí).\n- **Hợp ($A \\cup B$)**: gom tất cả những bạn thích ít nhất một trong hai môn (nhưng không đếm đúp phần giao).\n- **Hiệu ($A \\setminus B$)**: những bạn chỉ thích Toán mà không thích Lí.\n\n**Biểu đồ Ven** thực chất là vẽ các vòng tròn giao nhau để mắt nhìn thấy ngay phần trùng lặp, biến bài toán đếm rắc rối thành cộng trừ cơ bản.\n\n**Ví dụ đời sống:** Chủ cửa hàng điều chỉnh giá bán để doanh thu đạt đỉnh (cực đại) hoặc cắt bìa làm hộp quà đựng nhiều kẹo nhất (tối ưu hóa) chính là ứng dụng khảo sát hàm số.",
+  "essence3Min": "Hãy tưởng tượng bạn đang làm trọng tài chấm một trò chơi \"Đúng hay Sai\". **Mệnh đề** đơn giản là một câu khẳng định có thể dán nhãn dứt khoát là **Đúng** hoặc **Sai**, tuyệt đối không lấp lửng. Câu \"Hà Nội là thủ đô của Việt Nam\" là **mệnh đề đúng**, câu \"$2 + 3 = 6$\" là **mệnh đề sai**, còn câu hỏi \"Hôm nay trời có mưa không?\" hay câu cảm thán \"Đẹp quá!\" không thể dán nhãn đúng/sai nên không phải mệnh đề.\n\nKhi một câu khẳng định chứa ẩn số như \"$x > 3$\", bản thân nó chưa có tính đúng/sai (gọi là **mệnh đề chứa biến**), nhưng khi bạn thay $x = 5$ (Đúng) hoặc $x = 1$ (Sai), nó lập tức trở thành một mệnh đề hoàn chỉnh. Hai ký hiệu **$\\forall$** (\"với mọi\" — tức tất cả không chừa trường hợp nào) và **$\\exists$** (\"tồn tại\" — tức chỉ cần ít nhất một trường hợp) sinh ra để viết gọn các phát biểu tổng quát. Muốn phủ định câu \"Tất cả học sinh lớp này đều cận thị\", bạn chỉ cần chỉ ra ít nhất một bạn không cận thị — đó là lý do phủ định của $\\forall$ biến thành $\\exists$ và ngược lại.\n\nCòn **tập hợp** giống như một \"cái giỏ\" gom những đối tượng có chung tính chất lại với nhau. Khi bạn có hai giỏ $A$ (những bạn thích Toán) và $B$ (những bạn thích Vật lí), các phép toán tập hợp mô tả mọi cách đếm thực tế:\n- **Giao ($A \\cap B$)**: những bạn thuộc cả hai giỏ (thích cả Toán lẫn Lí).\n- **Hợp ($A \\cup B$)**: gom tất cả những bạn thích ít nhất một trong hai môn (nhưng không đếm đúp phần giao).\n- **Hiệu ($A \\setminus B$)**: những bạn chỉ thích Toán mà không thích Lí.\n\n**Biểu đồ Ven** thực chất là vẽ các vòng tròn giao nhau để mắt nhìn thấy ngay phần trùng lặp, biến bài toán đếm rắc rối thành cộng trừ cơ bản.",
   "coreFormulas": [
     {
       "label": "Phủ định mệnh đề chứa lượng từ",
@@ -51,7 +51,6 @@
     "tips": [
       "Với bài liệt kê phần tử nguyên trên Casio fx-580VN X (MENU -> 8) hoặc fx-880BTG (HOME -> Table), nhập hàm điều kiện để quét nhanh các giá trị $x \\in \\mathbb{Z}$.",
       "Khi gặp câu tìm số lượng giá trị nguyên $m$, luôn vẽ trục số ra giấy nháp và kiểm tra trực tiếp hai đầu mút $a = b$ xem dấu bằng có xảy ra không trước khi đếm.",
-      "**Bản chất Lãi kép & Mũ-Logarit:** Gửi một lần $P_0$ lãi suất $r$/kỳ sau $n$ kỳ thu $T_n = P_0(1+r)^n$. Vay $A$ trả góp đều $X$ cuối mỗi kỳ trong $n$ kỳ: $X = \\frac{A\\cdot r(1+r)^n}{(1+r)^n - 1}$.",
       "**Mẹo Casio vòng lặp Ans:** Nhập $A$ bấm `=`, nhập $\\text{Ans}\\times(1+r) - X$ bấm `=` đến khi về $0$ để kiểm tra nhanh số tháng trả nợ.",
       "**Bẫy chết người:** Lệch đơn vị kỳ hạn lãi suất! Đề cho lãi suất **năm** (ví dụ $6\\%$/năm) nhưng ghép lãi theo **tháng/quý** thì phải chia $r_{\\text{tháng}} = \\frac{6\\%}{12} = 0,5\\% = 0,005$ trước khi thay vào $(1 + 0,005)^{24}$. Nhầm giữa gửi đầu kỳ và trả cuối kỳ."
     ],
@@ -62,9 +61,7 @@
     "tips": [
       "Do câu Đúng/Sai của TSA yêu cầu đúng toàn bộ các ý mới có điểm tối đa, chiến thuật hiệu quả nhất là luôn thử tìm một phản ví dụ nhỏ nhất (như thử $x = 0, \\pm 1, 2$) để bác bỏ ngay các mệnh đề chứa $\\forall$.",
       "Nhớ quy tắc bội số: $a\\mathbb{Z} \\subset b\\mathbb{Z} \\Leftrightarrow a \\vdots b$, và $a\\mathbb{Z} \\cap b\\mathbb{Z} = \\text{BCNN}(a, b)\\mathbb{Z}$.",
-      "**Nhận diện 5 giây:** Mệnh đề kéo theo $P \\Rightarrow Q$, bài toán \"ít nhất bao nhiêu phần tử để chắc chắn có $k$ phần tử cùng tính chất\" (Dirichlet), hoặc gửi tiết kiệm / vay trả góp.",
       "**Bản chất Logic & Dirichlet:** (1) $P \\Rightarrow Q$ chỉ **sai** duy nhất khi $P$ đúng và $Q$ sai; mệnh đề phản đảo $\\overline{Q} \\Rightarrow \\overline{P}$ tương đương logic với $P \\Rightarrow Q$ (còn đảo $Q \\Rightarrow P$ thì không). (2) Dirichlet: xét trường hợp xui xẻo nhất mỗi nhóm có tối đa $k-1$ phần tử rồi cộng 1 $\\Rightarrow m(k-1) + 1$.",
-      "**Mẹo Lãi kép & Trả góp:** Công thức trả góp $X = \\frac{A\\cdot r(1+r)^n}{(1+r)^n - 1}$; kiểm tra nhanh bằng vòng lặp $\\text{Ans}\\times(1+r) - X$ trên Casio.",
       "**Bẫy chết người:** Đề cho lãi suất $6\\%$/năm nhưng ghép lãi theo tháng phải đổi $r_{\\text{tháng}} = 0,005$; đồng thời phân biệt gửi đầu kỳ vs trả cuối kỳ."
     ],
     "miniExample": "Kiểm tra nhanh mệnh đề $4\\mathbb{Z} \\cap 6\\mathbb{Z} = 24\\mathbb{Z}$: lấy ngay phản ví dụ $12 \\in 4\\mathbb{Z} \\cap 6\\mathbb{Z}$ nhưng $12 \\notin 24\\mathbb{Z} \\Rightarrow$ Sai (đúng phải là $12\\mathbb{Z}$)."
@@ -104,7 +101,30 @@
         "a) Sai; b) Sai; c) Sai; d) Đúng"
       ],
       "correctIndex": 0,
-      "explanation": "Đáp án đúng là: a) Đúng; b) Sai; c) Sai; d) Đúng. Ý (a) đúng vì mọi số nguyên chẵn đều có dạng $2k$ ($k \\in \\mathbb{Z}$). Ý (b) sai vì $2 \\in 2\\mathbb{Z}$ nhưng $2$ không chia hết cho 4 nên $2 \\notin 4\\mathbb{Z}$ (chiều đúng phải là $4\\mathbb{Z} \\subset 2\\mathbb{Z}$). Ý (c) sai vì một số vừa chia hết cho 4 vừa chia hết cho 6 khi và chỉ khi nó chia hết cho $\\text{BCNN}(4; 6) = 12$, nên $4\\mathbb{Z} \\cap 6\\mathbb{Z} = 12\\mathbb{Z}$ (chẳng hạn $12 \\in 4\\mathbb{Z} \\cap 6\\mathbb{Z}$ nhưng $12 \\notin 24\\mathbb{Z}$). Ý (d) đúng vì mọi số chia hết cho 6 đều đồng thời chia hết cho 2 và 3 (thực tế $6\\mathbb{Z} = 2\\mathbb{Z} \\cap 3\\mathbb{Z}$)."
+      "explanation": "Đáp án đúng là: a) Đúng; b) Sai; c) Sai; d) Đúng. Ý (a) đúng vì mọi số nguyên chẵn đều có dạng $2k$ ($k \\in \\mathbb{Z}$). Ý (b) sai vì $2 \\in 2\\mathbb{Z}$ nhưng $2$ không chia hết cho 4 nên $2 \\notin 4\\mathbb{Z}$ (chiều đúng phải là $4\\mathbb{Z} \\subset 2\\mathbb{Z}$). Ý (c) sai vì một số vừa chia hết cho 4 vừa chia hết cho 6 khi và chỉ khi nó chia hết cho $\\text{BCNN}(4; 6) = 12$, nên $4\\mathbb{Z} \\cap 6\\mathbb{Z} = 12\\mathbb{Z}$ (chẳng hạn $12 \\in 4\\mathbb{Z} \\cap 6\\mathbb{Z}$ nhưng $12 \\notin 24\\mathbb{Z}$). Ý (d) đúng vì mọi số chia hết cho 6 đều đồng thời chia hết cho 2 và 3 (thực tế $6\\mathbb{Z} = 2\\mathbb{Z} \\cap 3\\mathbb{Z}$).",
+      "type": "true_false_matrix",
+      "statements": [
+        {
+          "id": "a",
+          "text": "$2\\mathbb{Z}$ là tập hợp tất cả các số nguyên chẵn.",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "$2\\mathbb{Z} \\subset 4\\mathbb{Z}$.",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "$4\\mathbb{Z} \\cap 6\\mathbb{Z} = 24\\mathbb{Z}$.",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "$6\\mathbb{Z} \\subset (2\\mathbb{Z} \\cap 3\\mathbb{Z})$.",
+          "correct": true
+        }
+      ]
     },
     {
       "id": "t10-cd01-q4",
@@ -130,9 +150,5 @@
       "correctIndex": 0,
       "explanation": "Đáp án đúng là 2. Trước hết, điều kiện để $A \\ne \\emptyset$ là $m \\le 2m - 4 \\Leftrightarrow m \\ge 4$. Tiếp theo, vì $B = (-\\infty; 1) \\cup [8; +\\infty)$ nên phần bù của $B$ trên $\\mathbb{R}$ là $C_{\\mathbb{R}}B = [1; 8)$. Để $A \\cap B = \\emptyset$, bắt buộc $A \\subset [1; 8)$, tương đương $m \\ge 1$ và $2m - 4 < 8 \\Leftrightarrow m < 6$, tức $1 \\le m < 6$. Lưu ý tại đầu mút $8$, do $8 \\in B$ nên đầu mút phải $2m - 4$ của $A$ phải nhỏ hơn hẳn $8$ (không lấy dấu bằng). Kết hợp với điều kiện $m \\ge 4$ ta được $4 \\le m < 6$. Do $m \\in \\mathbb{Z}$ nên $m \\in \\{4; 5\\}$, có đúng 2 giá trị. Bẫy thường gặp là quên điều kiện $A \\ne \\emptyset$ nên đếm thành 5 ($m \\in \\{1;2;3;4;5\\}$), hoặc lấy nhầm dấu $2m - 4 \\le 8$ dẫn đến nhận thêm $m = 6$ (ra sai 3)."
     }
-  ],
-  "visualModelId": "math-graph-explorer",
-  "visualModelIds": [
-    "math-graph-explorer"
   ]
 }

@@ -1,18 +1,21 @@
 import { useState, useEffect, useCallback, useMemo } from 'react';
-import { LESSONS } from '../data/lessons';
+import { LESSONS_META, matchesFlowMode } from '../data/lessons';
 import { DEFAULT_ROADMAP_STAGES } from '../data/subjects';
 
-const STORAGE_KEY = 'core_hub_v1';
+const STORAGE_KEY = 'core_hub_v2';
+const LEGACY_STORAGE_KEY = 'core_hub_v1';
 const VALID_STATUSES = new Set(['not_started', 'in_progress', 'completed']);
 const VALID_FLOW_MODES = new Set(['BOTH', 'HSA_ONLY', 'TSA_ONLY']);
 const DATE_REGEX = /^\d{4}-\d{2}-\d{2}$/;
 
-export function getLocalDateString(date = new Date()) {
+export function getLocalDateKey(date = new Date()) {
   const year = date.getFullYear();
   const month = String(date.getMonth() + 1).padStart(2, '0');
   const day = String(date.getDate()).padStart(2, '0');
   return `${year}-${month}-${day}`;
 }
+
+export const getLocalDateString = getLocalDateKey;
 
 export function shiftDateString(dateStr, deltaDays) {
   const [year, month, day] = dateStr.split('-').map(Number);
@@ -47,6 +50,8 @@ const DEFAULT_STATE = {
     targetSchoolGroup: 'DUAL',
   },
   roadmapStages: DEFAULT_ROADMAP_STAGES,
+  lastBackupAt: null,
+  completedSinceBackup: 0,
 };
 
 function sanitizeState(raw) {
@@ -85,7 +90,7 @@ function sanitizeState(raw) {
   }
 
   const mockHistory = Array.isArray(raw.mockHistory)
-    ? raw.mockHistory.filter((m) => isPlainObject(m) && typeof m.title === 'string').slice(0, 20)
+    ? raw.mockHistory.filter((m) => isPlainObject(m) && typeof m.title === 'string').slice(0, 50)
     : [];
 
   const today = getLocalDateString();
@@ -137,7 +142,7 @@ function sanitizeState(raw) {
           const nextReviewAt =
             typeof item.nextReviewAt === 'string' && DATE_REGEX.test(item.nextReviewAt)
               ? item.nextReviewAt
-              : shiftDateString(lastWrongAt, 7);
+              : shiftDateString(lastWrongAt, 1);
           const consecutiveCorrect = Number.isFinite(Number(item.consecutiveCorrect))
             ? Math.max(0, Number(item.consecutiveCorrect))
             : 0;
@@ -243,14 +248,26 @@ function sanitizeState(raw) {
     examDates,
     targets,
     roadmapStages,
+    lastBackupAt: typeof raw.lastBackupAt === 'string' && DATE_REGEX.test(raw.lastBackupAt) ? raw.lastBackupAt : null,
+    completedSinceBackup: Number.isFinite(Number(raw.completedSinceBackup))
+      ? Math.max(0, Number(raw.completedSinceBackup))
+      : 0,
   };
 }
 
 function loadInitialState() {
   try {
-    const raw = window.localStorage.getItem(STORAGE_KEY);
-    if (!raw) return { ...DEFAULT_STATE };
-    return sanitizeState(JSON.parse(raw));
+    const rawV2 = window.localStorage.getItem(STORAGE_KEY);
+    if (rawV2) {
+      return sanitizeState(JSON.parse(rawV2));
+    }
+    const rawV1 = window.localStorage.getItem(LEGACY_STORAGE_KEY);
+    if (rawV1) {
+      const migrated = sanitizeState(JSON.parse(rawV1));
+      window.localStorage.setItem(STORAGE_KEY, JSON.stringify(migrated));
+      return migrated;
+    }
+    return { ...DEFAULT_STATE };
   } catch {
     return { ...DEFAULT_STATE };
   }
@@ -281,6 +298,7 @@ export function useProgress() {
     const today = getLocalDateString();
 
     setState((prev) => {
+      const wasCompleted = prev.progressMap[lessonId] === 'completed';
       const nextProgressMap = { ...prev.progressMap, [lessonId]: status };
       const nextCompletedDatesMap = { ...prev.completedDatesMap };
 
@@ -301,6 +319,10 @@ export function useProgress() {
         completedDatesMap: nextCompletedDatesMap,
         studyDates: Array.from(studyDatesSet).sort(),
         lastLessonId: lessonId,
+        completedSinceBackup:
+          status === 'completed' && !wasCompleted
+            ? (prev.completedSinceBackup || 0) + 1
+            : prev.completedSinceBackup || 0,
       };
     });
   }, []);
@@ -346,7 +368,7 @@ export function useProgress() {
     };
     setState((prev) => ({
       ...prev,
-      mockHistory: [record, ...(prev.mockHistory || [])].slice(0, 20),
+      mockHistory: [record, ...(prev.mockHistory || [])].slice(0, 50),
       studyDates: Array.from(new Set([...prev.studyDates, today])).sort(),
     }));
   }, []);
@@ -397,8 +419,8 @@ export function useProgress() {
 
   const recordError = useCallback(({ questionId, lessonId = null, subjectId = 'toan', source = 'lesson' }) => {
     if (!questionId) return;
-    const today = getLocalDateString();
-    const nextReview = shiftDateString(today, 7);
+    const today = getLocalDateKey();
+    const nextReview = shiftDateString(today, 1);
 
     setState((prev) => {
       const list = prev.errorLog || [];
@@ -445,7 +467,7 @@ export function useProgress() {
 
   const attemptErrorReview = useCallback((questionId, lessonId, isCorrect) => {
     if (!questionId) return;
-    const today = getLocalDateString();
+    const today = getLocalDateKey();
 
     setState((prev) => ({
       ...prev,
@@ -460,7 +482,7 @@ export function useProgress() {
             ...item,
             consecutiveCorrect: nextConsecutive,
             mastered,
-            nextReviewAt: shiftDateString(today, mastered ? 30 : 7),
+            nextReviewAt: shiftDateString(today, mastered ? 7 : 3),
           };
         }
         return {
@@ -469,7 +491,7 @@ export function useProgress() {
           consecutiveCorrect: 0,
           mastered: false,
           lastWrongAt: today,
-          nextReviewAt: shiftDateString(today, 7),
+          nextReviewAt: shiftDateString(today, 1),
         };
       }),
       studyDates: Array.from(new Set([...prev.studyDates, today])).sort(),
@@ -562,9 +584,10 @@ export function useProgress() {
   }, []);
 
   const exportData = useCallback(() => {
+    const today = getLocalDateKey();
     const payload = {
       app: 'Core-Hub',
-      version: 1,
+      version: 2,
       exportedAt: new Date().toISOString(),
       data: state,
     };
@@ -574,11 +597,16 @@ export function useProgress() {
     const url = URL.createObjectURL(blob);
     const a = document.createElement('a');
     a.href = url;
-    a.download = 'core-hub-backup.json';
+    a.download = `core-hub-backup-${today}.json`;
     document.body.appendChild(a);
     a.click();
     a.remove();
     URL.revokeObjectURL(url);
+    setState((prev) => ({
+      ...prev,
+      lastBackupAt: today,
+      completedSinceBackup: 0,
+    }));
   }, [state]);
 
   const importData = useCallback((file) => {
@@ -629,17 +657,52 @@ export function useProgress() {
   }, [state.studyDates]);
 
   const todayCount = useMemo(() => {
-    const today = getLocalDateString();
-    const validIds = new Set(LESSONS.map((l) => l.id));
+    const today = getLocalDateKey();
+    const validIds = new Set(LESSONS_META.map((l) => l.id));
     return Object.entries(state.completedDatesMap).filter(
       ([id, d]) => validIds.has(id) && d === today && state.progressMap[id] === 'completed'
     ).length;
   }, [state.completedDatesMap, state.progressMap]);
 
+  const weeklyActivity = useMemo(() => {
+    const today = getLocalDateKey();
+    const dateSet = new Set(state.studyDates);
+    const completedByDay = {};
+    for (const [id, d] of Object.entries(state.completedDatesMap)) {
+      if (state.progressMap[id] === 'completed') {
+        completedByDay[d] = (completedByDay[d] || 0) + 1;
+      }
+    }
+    const days = [];
+    for (let offset = -6; offset <= 0; offset += 1) {
+      const dateKey = shiftDateString(today, offset);
+      const [, m, day] = dateKey.split('-');
+      days.push({
+        dateKey,
+        label: `${day}/${m}`,
+        isToday: offset === 0,
+        active: dateSet.has(dateKey),
+        completedCount: completedByDay[dateKey] || 0,
+      });
+    }
+    return days;
+  }, [state.studyDates, state.completedDatesMap, state.progressMap]);
+
+  const flowStats = useMemo(() => {
+    const flowLessons = LESSONS_META.filter((l) => matchesFlowMode(l.scope, state.studyFlowMode));
+    const total = flowLessons.length;
+    const completed = flowLessons.filter((l) => state.progressMap[l.id] === 'completed').length;
+    const inProgress = flowLessons.filter((l) => state.progressMap[l.id] === 'in_progress').length;
+    const pct = total > 0 ? Math.min(100, Math.max(0, Math.round((completed / total) * 100))) : 0;
+    return { total, completed, inProgress, pct };
+  }, [state.studyFlowMode, state.progressMap]);
+
   return {
     ...state,
     streak,
     todayCount,
+    weeklyActivity,
+    flowStats,
     setStatus,
     saveNote,
     saveLessonPractice,

@@ -5,7 +5,7 @@
   "grade": "12",
   "scope": "TSA_ONLY",
   "examScope": "TSA_ONLY",
-  "visualModelId": "chem-electro-ir",
+  "visualModelId": "chem-lab-simulator",
   "estimatedMinutes": 20,
   "tags": [
     "KHTN TSA",
@@ -146,7 +146,7 @@
     }
   ],
   "visualModelIds": [
-    "chem-electro-ir",
+    "chem-lab-simulator",
     "tsa-bio-experiment-lab"
   ]
 }

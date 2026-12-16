@@ -6,7 +6,7 @@
   "scope": "HSA_ONLY",
   "examScope": "HSA_ONLY",
   "estimatedMinutes": 15,
-  "visualModelId": "geo-climate-wind-sim",
+  "visualModelId": "geography-atlas-lab",
   "tags": [
     "Địa lí",
     "Lớp 12",
@@ -86,10 +86,21 @@
       ],
       "correctIndex": 1,
       "explanation": "Mật độ dân số TP. Hải Phòng mới = 4.664.124 / 3.194,72 = 1.459,9476 người/km². Mật độ dân số tỉnh Phú Thọ mới = 4.022.638 / 9.361,38 = 429,7048 người/km². Tỉ số = 1.459,9476 / 429,7048 = 3,3975... ≈ 3,4 lần."
+    },
+    {
+      "id": "dl12-cd11p1-q5",
+      "question": "[M3] Đặc khu hải đảo nào sau đây trực thuộc TP. Hải Phòng (sau khi hợp nhất Hải Dương + Hải Phòng) và gắn trực tiếp với cụm cảng nước sâu Lạch Huyện?",
+      "options": [
+        "Đặc khu Cát Hải",
+        "Đặc khu Vân Đồn",
+        "Đặc khu Cô Tô",
+        "Đặc khu Cồn Cỏ"
+      ],
+      "correctIndex": 0,
+      "explanation": "Cát Hải (và Bạch Long Vĩ) trực thuộc TP. Hải Phòng, gắn với cảng Lạch Huyện và FTZ Hải Phòng. Vân Đồn, Cô Tô thuộc Quảng Ninh; Cồn Cỏ thuộc Quảng Trị."
     }
   ],
   "visualModelIds": [
-    "geo-climate-wind-sim",
     "geography-atlas-lab"
   ]
 }

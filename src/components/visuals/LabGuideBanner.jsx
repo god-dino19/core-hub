@@ -4,9 +4,13 @@ import { ChevronDown, ChevronUp, HelpCircle } from 'lucide-react';
 const LAB_GUIDES = {
   'math-graph-explorer': {
     steps: [
-      'Chọn 1 trong 4 chế độ ở thanh trên cùng (Khảo sát hàm số, Quy hoạch tuyến tính, Conic, Lượng giác).',
-      'Kéo thanh trượt hệ số (a, b, c...) hoặc bật/tắt bất phương trình để thấy đồ thị & nghiệm biến đổi tức thì.',
-      'Kéo thanh trượt tiếp tuyến x₀ hoặc điểm M để kiểm chứng hệ số góc k = f\'(x₀) và tính chất Conic.',
+      'Chọn chế độ (Khảo sát hàm số, QHTT, Conic, Lượng giác hoặc Tối ưu thực tế).',
+      'Kéo thanh trượt hệ số hoặc bật/tắt bất phương trình để thấy đồ thị & nghiệm biến đổi tức thì.',
+      'Kéo thanh trượt tiếp tuyến x₀ hoặc điểm M để kiểm chứng hệ số góc k = f\'(x₀).',
+    ],
+    challenges: [
+      'Chỉnh hàm bậc 3 sao cho có 2 cực trị trái dấu (a·c < 0) trong 15 giây.',
+      'Chuyển sang tab Tối ưu thực tế và tìm kích thước cắt góc x để thể tích hộp đạt Max.',
     ],
     life: 'Ứng dụng: Tìm điểm hòa vốn/tối ưu lợi nhuận trong kinh doanh (QHTT) hoặc quỹ đạo vệ tinh/gương parabol (Conic).',
   },
@@ -99,6 +103,10 @@ const LAB_GUIDES = {
 export default function LabGuideBanner({ labId }) {
   const [open, setOpen] = useState(false);
   const guide = LAB_GUIDES[labId];
+  const challenges = guide?.challenges || [
+    'Thử thay đổi 1 biến đầu vào và dự đoán hướng biến đổi kết quả trước khi kéo thanh trượt.',
+    'Đối chiếu giá trị vừa đọc được với quy tắc đổi đơn vị SI / bẫy đề thi HSA–TSA.',
+  ];
   if (!guide) return null;
 
   return (
@@ -121,6 +129,16 @@ export default function LabGuideBanner({ labId }) {
               <li key={idx}>{s}</li>
             ))}
           </ol>
+          <div className="rounded-lg bg-amber-500/10 border border-amber-500/25 px-3 py-2 text-[11px] text-amber-700 dark:text-amber-300 space-y-1">
+            <div className="font-bold uppercase tracking-wide text-[10px]">
+              Thử thách nhanh 30s:
+            </div>
+            <ul className="list-disc pl-4 space-y-0.5">
+              {challenges.map((c, idx) => (
+                <li key={idx}>{c}</li>
+              ))}
+            </ul>
+          </div>
           <div className="text-[11px] font-medium text-emerald-700 dark:text-emerald-300 pt-0.5">
             {guide.life}
           </div>

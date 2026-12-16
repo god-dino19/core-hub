@@ -5,7 +5,7 @@
   "title": "TSA Phần 3: Phân tích Phổ IR – MS & Quy trình Tách chiết Hữu cơ",
   "scope": "TSA_ONLY",
   "estimatedMinutes": 15,
-  "visualModelId": "chem-glassware-lab",
+  "visualModelId": "chem-tools-lab",
   "tags": [
     "TSA Khoa học",
     "Phổ IR",
@@ -31,9 +31,7 @@
       "Thấy peak mạnh ở $\\sim 1735\\text{ cm}^{-1}$ và KHÔNG có dải rộng ở $3200–3500\\text{ cm}^{-1}$ → loại ngay Alcohol và Carboxylic Acid, khoanh vùng Ester/Ketone/Aldehyde!",
       "Trong bộ chưng cất dùng ống sinh hàn thẳng, nước làm mát luôn **vào từ đầu thấp – ra ở đầu cao** để nước điền đầy ống và giải nhiệt tối ưu.",
       "**Quy tắc 2 điểm vàng IR (1700 & 3000) + MS ($M^+$):** Soi $M^+$ trên MS, kiểm tra $1700\\text{ cm}^{-1}$ ($\\text{C=O}$) và $3000\\text{ cm}^{-1}$ ($-\\text{OH}$ tù rộng vs $\\text{C-H}$ nhọn vs 2 vạch $2720-2820$ của $-\\text{CHO}$).",
-      "**Bẫy chết người:** Nhầm peak nhọn $\\text{C-H}$ quanh $2980\\text{ cm}^{-1}$ với peak $-\\text{OH}$ chân rộng của acid/alcohol.",
-      "**Quét 2 điểm vàng Phổ IR (1700 & 3000) + MS ($M^+$):** $1700\\text{ cm}^{-1}$ nhọn là $\\text{C=O}$; $3700-3200$ tù rộng là $-\\text{OH}$ alcohol; $3200-2700$ chân rất rộng trùm $\\text{C-H}$ là $-\\text{COOH}$; 2 vạch nhọn $2720-2820$ là $-\\text{CHO}$.",
-      "**Bẫy chết người:** Nhầm peak nhọn $\\text{C-H}$ ($\\sim 2980\\text{ cm}^{-1}$) với peak $-\\text{OH}$ chân rộng."
+      "**Bẫy chết người:** Nhầm peak nhọn $\\text{C-H}$ quanh $2980\\text{ cm}^{-1}$ với peak $-\\text{OH}$ chân rộng của acid/alcohol."
     ],
     "miniExample": "Hợp chất $X$ có peak ion phân tử trên phổ MS ở $m/z = 88$. Trên phổ IR có hấp thụ mạnh ở $1740\\text{ cm}^{-1}$ và không có hấp thụ vùng $3200–3600\\text{ cm}^{-1} \\Rightarrow X$ là ester no đơn chức $\\text{C}_4\\text{H}_8\\text{O}_2$ ($M = 88$)."
   },
@@ -148,7 +146,7 @@
     }
   ],
   "visualModelIds": [
-    "chem-glassware-lab",
+    "chem-tools-lab",
     "tsa-bio-experiment-lab"
   ]
 }

@@ -722,6 +722,7 @@ export default function Math3dGeometry() {
             onPointerMove={handlePointerMove}
             onPointerUp={handlePointerUp}
             onPointerLeave={handlePointerUp}
+            style={{ touchAction: 'none' }}
             onWheel={(e) => {
               e.preventDefault();
               setZoom((z) => Math.max(0.55, Math.min(1.75, z - e.deltaY * 0.001)));

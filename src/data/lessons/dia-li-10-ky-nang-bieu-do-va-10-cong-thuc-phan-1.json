@@ -6,7 +6,7 @@
   "scope": "HSA_ONLY",
   "examScope": "HSA_ONLY",
   "estimatedMinutes": 15,
-  "visualModelId": "geo-chart-advisor",
+  "visualModelId": "geography-atlas-lab",
   "tags": [
     "Địa lí",
     "Biểu đồ",
@@ -90,10 +90,21 @@
       ],
       "correctIndex": 1,
       "explanation": "Bảng số liệu có 6 mốc năm liên tục (≥ 4 năm) và đơn vị % thể hiện chuyển dịch cơ cấu nên Biểu đồ Miền là thích hợp nhất."
+    },
+    {
+      "id": "dl10-bd1-q5",
+      "question": "[M2] Cho bảng số liệu về sản lượng thủy sản khai thác và nuôi trồng của nước ta qua 5 năm (2015, 2018, 2020, 2022, 2025) theo đơn vị nghìn tấn. Để thể hiện tốc độ tăng trưởng của hai phân ngành này qua các năm, biểu đồ nào sau đây là thích hợp nhất?",
+      "options": [
+        "Biểu đồ đường (lấy năm 2015 = 100%)",
+        "Biểu đồ tròn có bán kính thay đổi",
+        "Biểu đồ miền chồng 100%",
+        "Biểu đồ cột chồng phân tầng"
+      ],
+      "correctIndex": 0,
+      "explanation": "Từ khóa \"tốc độ tăng trưởng\" luôn gắn với biểu đồ đường sau khi quy đổi năm gốc 2015 = 100%. Biểu đồ tròn và miền chỉ dùng cho cơ cấu 100%; cột chồng thể hiện quy mô tuyệt đối chứ không làm nổi bật đường xu hướng tốc độ tăng trưởng."
     }
   ],
   "visualModelIds": [
-    "geo-chart-advisor",
     "geography-atlas-lab"
   ]
 }

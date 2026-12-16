@@ -13,7 +13,7 @@
     "fx-880BTG",
     "Kỹ năng phòng máy"
   ],
-  "essence3Min": "Khi bước vào phòng thi HSA & TSA, tốc độ bấm máy quyết định trực tiếp 3–5 câu ăn điểm nhanh. Sự khác biệt lớn nhất giữa hai dòng máy phổ biến nhất hiện nay:\n\n- **Mở ứng dụng:** `580` dùng `[MENU] + số (1..9)`, trong khi `880` dùng `[HOME]` rồi chọn icon App (`Calculate`, `Table`, `Equation`, `Vector`, `Statistics`, `Spreadsheet`).\n- **Đổi phân số ↔ thập phân:** `580` dùng phím `[S⇔D]`; `880` dùng `[FORMAT] → Decimal` hoặc bấm nhanh `[SHIFT] + [EXE]` để ra ngay số thập phân.\n- **Menu hàm nâng cao:** `580` gộp vào `[OPTN]`; `880` tách thành `[CATALOG]` (chèn công thức, hằng số, đổi đơn vị) và `[TOOLS]` (cấu hình trong App).\n- **Lưu biến nhớ:** `580` dùng `[STO] [A]`; `880` dùng `[VARIABLE]` chọn `A..F`.\n- **Đổi đơn vị góc Deg ↔ Rad:** `580` bấm `[SHIFT] [MENU] [2] [2]`; `880` bấm `[SETTINGS] → Calc Settings → Angle Unit → Radian`.\n\n**Ví dụ đời sống:** Chủ cửa hàng điều chỉnh giá bán để doanh thu đạt đỉnh (cực đại) hoặc cắt bìa làm hộp quà đựng nhiều kẹo nhất (tối ưu hóa) chính là ứng dụng khảo sát hàm số.",
+  "essence3Min": "Khi bước vào phòng thi HSA & TSA, tốc độ bấm máy quyết định trực tiếp 3–5 câu ăn điểm nhanh. Sự khác biệt lớn nhất giữa hai dòng máy phổ biến nhất hiện nay:\n\n- **Mở ứng dụng:** `580` dùng `[MENU] + số (1..9)`, trong khi `880` dùng `[HOME]` rồi chọn icon App (`Calculate`, `Table`, `Equation`, `Vector`, `Statistics`, `Spreadsheet`).\n- **Đổi phân số ↔ thập phân:** `580` dùng phím `[S⇔D]`; `880` dùng `[FORMAT] → Decimal` hoặc bấm nhanh `[SHIFT] + [EXE]` để ra ngay số thập phân.\n- **Menu hàm nâng cao:** `580` gộp vào `[OPTN]`; `880` tách thành `[CATALOG]` (chèn công thức, hằng số, đổi đơn vị) và `[TOOLS]` (cấu hình trong App).\n- **Lưu biến nhớ:** `580` dùng `[STO] [A]`; `880` dùng `[VARIABLE]` chọn `A..F`.\n- **Đổi đơn vị góc Deg ↔ Rad:** `580` bấm `[SHIFT] [MENU] [2] [2]`; `880` bấm `[SETTINGS] → Calc Settings → Angle Unit → Radian`.",
   "coreFormulas": [
     {
       "label": "Bản đồ chuyển đổi nhanh 580VN X → 880BTG",
@@ -40,7 +40,6 @@
     "focus": "Trọng tâm HSA: Câu điền đáp án số yêu cầu làm tròn thập phân — trên 880BTG bấm SHIFT + EXE để xuất thập phân tức thì.",
     "tips": [
       "Luôn lưu các giá trị trung gian dài vào biến `A, B, C` để không mất độ chính xác 10 chữ số khi điền số HSA.",
-      "**Nguyên tắc điền số HSA:** Viết số âm liền dấu `-1` (không viết `- 1`), phân số tối giản `-3/4`, tuyệt đối không ghi đơn vị vào ô trả lời.",
       "**5 Lỗi Casio chết người:** (1) Quên chuyển đơn vị góc `Deg`/`Rad` khi bấm lượng giác hoặc đạo hàm/tích phân hàm lượng giác; (2) Dùng nhầm $s_x$ thay cho $\\sigma_x$ trong Thống kê ghép nhóm; (3) Quên dấu trừ ở $\\sqrt{x^2} = -x$ khi `CALC` $x = -10^6$; (4) Bấm $\\frac{d}{dx}$ tại điểm không khả vi/biên; (5) Nhập sai thứ tự `PreAns` và `Ans` khi trượt dãy truy hồi."
     ],
     "miniExample": "Chuyển Radian (`R`), tính $\\sin(\\pi/6) + \\cos(\\pi/3) = 1$, lưu vào `A`, tính $A^2 + 3A = 4$."
@@ -49,7 +48,6 @@
     "focus": "Trọng tâm TSA: Chuyển đổi mượt giữa các App Calculate, Table, Equation và Spreadsheet trên 880BTG.",
     "tips": [
       "Nếu câu hỏi vừa có Lượng giác (cần Rad) vừa có Vật lí góc pha (độ/rad), kiểm tra `Angle Unit` ngay trước khi bấm `EXE`.",
-      "**Cơ chế chấm TSA (IRT 2 tham số & All-or-Nothing):** Câu khó mang trọng số cao hơn; câu nhiều ý (Đúng/Sai, Kéo-Thả, Chọn nhiều) sai 1 ý là mất trắng toàn bộ câu.",
       "**Tối ưu Casio 580VN X ↔ 880BTG:** Thành thạo `TABLE` quét nghiệm/tích phân khuyết tham số, `STO -> A` cho xác suất Bayes, `Vector` cho $Oxyz$, `Statistics` ($sigma_x$) cho mẫu ghép nhóm, và `PreAns` cho dãy truy hồi."
     ],
     "miniExample": "Bấm nhầm `Deg` khi tính $\\int_0^{\\pi/2} \\sin x\\,dx$ là lỗi mất điểm phổ biến nhất phòng thi."

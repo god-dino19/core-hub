@@ -13,7 +13,7 @@
     "HSA",
     "TSA"
   ],
-  "essence3Min": "Để hiểu đường tròn lượng giác không cần học vẹt, hãy hình dung bạn đang ngồi trên một chiếc **đu quay** bán kính $1\\text{ m}$ quay ngược chiều kim đồng hồ: $\\sin x$ là **độ cao** của bạn so với trục ngang (cao nhất $+1$, thấp nhất $-1$), còn $\\cos x$ là **vị trí ngang** so với trục đứng (phải nhất $+1$, trái nhất $-1$). Vì bạn chỉ chuyển động trên vòng tròn bán kính $1$ nên luôn bị chặn trong $-1 \\le \\sin x, \\cos x \\le 1$, và theo định lí Pythagoras luôn có $\\sin^2 x + \\cos^2 x = 1$.\n\nCác hàm lượng giác có **tính tuần hoàn** (lặp lại đúng chu kỳ, giống mực nước thủy triều lên xuống hay dao động con lắc). Do đó, khi giải phương trình như $\\sin x = \\frac{1}{2}$, đường ngang ở độ cao $\\frac{1}{2}$ cắt đu quay tại hai vị trí đối xứng (góc $\\alpha$ và $\\pi - \\alpha$), và cứ quay thêm nguyên vòng $2\\pi$ ta lại đi qua đúng hai vị trí đó — đây chính là bản chất của đuôi $+ k2\\pi$ ($k \\in \\mathbb{Z}$) trong **công thức nghiệm**.\n\n**Ví dụ đời sống:** Chủ cửa hàng điều chỉnh giá bán để doanh thu đạt đỉnh (cực đại) hoặc cắt bìa làm hộp quà đựng nhiều kẹo nhất (tối ưu hóa) chính là ứng dụng khảo sát hàm số.",
+  "essence3Min": "Để hiểu đường tròn lượng giác không cần học vẹt, hãy hình dung bạn đang ngồi trên một chiếc **đu quay** bán kính $1\\text{ m}$ quay ngược chiều kim đồng hồ: $\\sin x$ là **độ cao** của bạn so với trục ngang (cao nhất $+1$, thấp nhất $-1$), còn $\\cos x$ là **vị trí ngang** so với trục đứng (phải nhất $+1$, trái nhất $-1$). Vì bạn chỉ chuyển động trên vòng tròn bán kính $1$ nên luôn bị chặn trong $-1 \\le \\sin x, \\cos x \\le 1$, và theo định lí Pythagoras luôn có $\\sin^2 x + \\cos^2 x = 1$.\n\nCác hàm lượng giác có **tính tuần hoàn** (lặp lại đúng chu kỳ, giống mực nước thủy triều lên xuống hay dao động con lắc). Do đó, khi giải phương trình như $\\sin x = \\frac{1}{2}$, đường ngang ở độ cao $\\frac{1}{2}$ cắt đu quay tại hai vị trí đối xứng (góc $\\alpha$ và $\\pi - \\alpha$), và cứ quay thêm nguyên vòng $2\\pi$ ta lại đi qua đúng hai vị trí đó — đây chính là bản chất của đuôi $+ k2\\pi$ ($k \\in \\mathbb{Z}$) trong **công thức nghiệm**.",
   "coreFormulas": [
     {
       "label": "Công thức cộng & Nhân đôi",
@@ -40,8 +40,7 @@
     "focus": "Đếm số nghiệm phương trình lượng giác trên đoạn $[a; b]$, tính giá trị biểu thức theo góc phần tư và bài toán thực tế dao động / tầm bắn đạn pháo.",
     "tips": [
       "Mẹo Casio (bắt buộc chuyển đơn vị Radian): nhập $f(x) = \\text{VT} - \\text{VP}$ vào Table với $\\text{Start}=a, \\text{End}=b, \\text{Step}=\\frac{b-a}{29}$, đếm số lần cột $f(x)$ bằng $0$ hoặc đổi dấu để kiểm chứng ngay số nghiệm.",
-      "Chú ý dấu của $\\sin\\alpha, \\cos\\alpha$ theo 4 góc phần tư: Nhất cả dương, Nhì $\\sin$ dương, Tam $\\tan$ dương, Tứ $\\cos$ dương.",
-      "**Nguyên tắc điền số HSA:** Viết số âm liền dấu `-1` (không viết `- 1`), phân số tối giản `-3/4`, tuyệt đối không ghi đơn vị vào ô trả lời."
+      "Chú ý dấu của $\\sin\\alpha, \\cos\\alpha$ theo 4 góc phần tư: Nhất cả dương, Nhì $\\sin$ dương, Tam $\\tan$ dương, Tứ $\\cos$ dương."
     ],
     "miniExample": "Tầm bắn $R(\\theta) = \\frac{v_0^2 \\sin 2\\theta}{g}$ đạt cực đại khi $\\sin 2\\theta = 1 \\Leftrightarrow \\theta = 45^\\circ$ (Câu 01 Đề tham khảo HSA 2025)."
   },
@@ -49,8 +48,7 @@
     "focus": "Cực trị hàm lượng giác có tham số $m$ trên một đoạn cụ thể và bảng Đúng/Sai kiểm tra tính chẵn/lẻ, chu kỳ, điểm biểu diễn nghiệm.",
     "tips": [
       "Khi tìm GTLN/GTNN của $y = a + m\\sin(u)$ trên đoạn $[\\alpha; \\beta]$, luôn xét đủ 2 trường hợp $m \\ge 0$ và $m < 0$ (bẫy hay quên $m$ âm).",
-      "Vẽ cung của góc $u$ trên đường tròn lượng giác để đọc chính xác $\\min \\sin u, \\max \\sin u$ thay vì chỉ thay hai đầu mút.",
-      "**Cơ chế chấm TSA (IRT 2 tham số & All-or-Nothing):** Câu khó mang trọng số cao hơn; câu nhiều ý (Đúng/Sai, Kéo-Thả, Chọn nhiều) sai 1 ý là mất trắng toàn bộ câu."
+      "Vẽ cung của góc $u$ trên đường tròn lượng giác để đọc chính xác $\\min \\sin u, \\max \\sin u$ thay vì chỉ thay hai đầu mút."
     ],
     "miniExample": "Tìm số nguyên $m$ để $\\max_{[0;\\frac{\\pi}{2}]} \\left(3 + m\\sin(2x+\\frac{\\pi}{6})\\right) < 10$ (Câu 7 Cẩm nang TSA)."
   },
@@ -89,7 +87,30 @@
         "a) Sai, b) Đúng, c) Sai, d) Đúng"
       ],
       "correctIndex": 0,
-      "explanation": "Ý (a) đúng vì $-1 \\le \\cos(\\dots) \\le 1 \\Rightarrow y \\in [-1; 3]$. Ý (b) đúng vì $T = \\frac{2\\pi}{2} = \\pi$. Ý (c) sai vì tại $x = \\frac{\\pi}{6}$ có $y = 3$, còn tại $x = -\\frac{\\pi}{6}$ có $y = 2\\cos\\left(-\\frac{2\\pi}{3}\\right) + 1 = 0 \\ne 3$ (do pha lệch $-\\frac{\\pi}{3}$). Ý (d) đúng vì $y = 2 \\Leftrightarrow \\cos\\left(2x - \\frac{\\pi}{3}\\right) = \\frac{1}{2}$; với $x \\in [0; \\pi]$ thì $u = 2x - \\frac{\\pi}{3} \\in \\left[-\\frac{\\pi}{3}; \\frac{5\\pi}{3}\\right]$, cho đúng $3$ giá trị $u \\in \\left\\{-\\frac{\\pi}{3}; \\frac{\\pi}{3}; \\frac{5\\pi}{3}\\right\\}$, tương ứng $3$ nghiệm $x \\in \\left\\{0; \\frac{\\pi}{3}; \\pi\\right\\}$."
+      "explanation": "Ý (a) đúng vì $-1 \\le \\cos(\\dots) \\le 1 \\Rightarrow y \\in [-1; 3]$. Ý (b) đúng vì $T = \\frac{2\\pi}{2} = \\pi$. Ý (c) sai vì tại $x = \\frac{\\pi}{6}$ có $y = 3$, còn tại $x = -\\frac{\\pi}{6}$ có $y = 2\\cos\\left(-\\frac{2\\pi}{3}\\right) + 1 = 0 \\ne 3$ (do pha lệch $-\\frac{\\pi}{3}$). Ý (d) đúng vì $y = 2 \\Leftrightarrow \\cos\\left(2x - \\frac{\\pi}{3}\\right) = \\frac{1}{2}$; với $x \\in [0; \\pi]$ thì $u = 2x - \\frac{\\pi}{3} \\in \\left[-\\frac{\\pi}{3}; \\frac{5\\pi}{3}\\right]$, cho đúng $3$ giá trị $u \\in \\left\\{-\\frac{\\pi}{3}; \\frac{\\pi}{3}; \\frac{5\\pi}{3}\\right\\}$, tương ứng $3$ nghiệm $x \\in \\left\\{0; \\frac{\\pi}{3}; \\pi\\right\\}$.",
+      "type": "true_false_matrix",
+      "statements": [
+        {
+          "id": "a",
+          "text": "Tập giá trị của hàm số là $[-1; 3]$.",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Hàm số tuần hoàn với chu kì $T = \\pi$.",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "text": "Hàm số đã cho là hàm số chẵn.",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "Trên đoạn $[0; \\pi]$, phương trình $y = 2$ có đúng $3$ nghiệm.",
+          "correct": true
+        }
+      ]
     },
     {
       "id": "t11-cd08-q4",

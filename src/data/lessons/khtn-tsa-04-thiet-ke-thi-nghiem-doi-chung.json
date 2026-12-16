@@ -143,6 +143,7 @@
   ],
   "visualModelIds": [
     "phys-circuit-lever-lab",
-    "tsa-bio-experiment-lab"
+    "tsa-bio-experiment-lab",
+    "tsa-hypothesis-conflict-lab"
   ]
 }

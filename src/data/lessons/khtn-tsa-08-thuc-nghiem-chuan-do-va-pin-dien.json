@@ -7,8 +7,7 @@
   "estimatedMinutes": 15,
   "visualModelIds": [
     "tsa-bio-experiment-lab",
-    "chem-titration-lab",
-    "chem-electrochem-lab"
+    "chem-lab-simulator"
   ],
   "tags": [
     "TSA Khoa học",
@@ -35,9 +34,7 @@
       "Khi đọc thể tích trên Burette, đọc từ trên xuống dưới (vạch $0$ ở trên cùng) và nhìn ngang đáy mặt khum lõm.",
       "Nếu đề cho chuẩn độ acid yếu (như $\\text{CH}_3\\text{COOH}$) bằng $\\text{NaOH}$, tại điểm tương đương dung dịch có muối $\\text{CH}_3\\text{COONa}$ thủy phân nên $\\text{pH} > 7$ (khoảng $8{,}7$).",
       "**Mạ điện 4 bước & Faraday:** $V = S\\cdot d \\to m = V\\cdot D \\to t = \\frac{m\\cdot n\\cdot 96500}{A\\cdot I}$ (nhớ đổi $d$ từ mm sang cm và $t$ sang giây).",
-      "**Bẫy điện cực:** Pin Galvani (Anode âm, Cathode dương) vs Bình điện phân (Anode dương, Cathode âm), nhưng Anode luôn oxi hóa và Cathode luôn khử.",
-      "**Quy trình 3 bước Casio Bảo toàn (Hóa HSA/TSA):** (1) Quy đổi về mol: $n = \\frac{m}{M}$, $n_{\\text{khí (đkc)}} = \\frac{V}{24,79}$, $n = C_M\\cdot V$; (2) Chọn bảo toàn ngắn nhất: BTKL ($\\sum m_{\\text{trước}} = \\sum m_{\\text{sau}}$), BTE ($\\sum n_e\\text{ nhường} = \\sum n_e\\text{ nhận}$), BTĐT ($\\sum n_{\\text{cation}} z_+ = \\sum n_{\\text{anion}} |z_-|$); (3) Bấm hệ phương trình `MENU -> 9 -> 1` (580) hoặc `HOME -> Equation -> Simultaneous` (880).",
-      "**Bẫy chuẩn độ & Pin điện:** Khoảng đổi màu chỉ thị phải nằm gọn trong bước nhảy $\\text{pH}$. Trong Pin Galvani, Anode là cực âm (oxi hóa), Cathode là cực dương (khử); trong Bình điện phân cực nối ngược lại nhưng bản chất Anode (oxi hóa) – Cathode (khử) không đổi."
+      "**Bẫy điện cực:** Pin Galvani (Anode âm, Cathode dương) vs Bình điện phân (Anode dương, Cathode âm), nhưng Anode luôn oxi hóa và Cathode luôn khử."
     ],
     "miniExample": "Chuẩn độ $25{,}0\\text{ mL}$ dung dịch $\\text{HCl}$ chưa biết nồng độ cần vừa đủ $20{,}0\\text{ mL}$ $\\text{NaOH}\\;0{,}10\\text{ M}$ để phenolphthalein chuyển hồng nhạt $\\Rightarrow C_{\\text{HCl}} = \\frac{20 \\times 0{,}10}{25} = 0{,}08\\text{ M}$."
   },
@@ -52,7 +49,7 @@
         "Xuất hiện kết tủa trắng ở đáy bình tam giác."
       ],
       "correctIndex": 0,
-      "explanation": "Phenolphthalein không màu trong môi trường acid ($\\\\text{pH} < 8{,}2$) và chuyển sang hồng nhạt khi vừa qua điểm tương đương (bước nhảy pH của $\\text{HCl} + \\text{NaOH}$). Nếu chuyển đỏ thẫm là đã nhỏ dư quá nhiều $\\text{NaOH}$."
+      "explanation": "Phenolphthalein không màu trong môi trường acid ($\\text{pH} < 8{,}2$) và chuyển sang hồng nhạt khi vừa qua điểm tương đương (bước nhảy pH của $\\text{HCl} + \\text{NaOH}$). Nếu chuyển đỏ thẫm là đã nhỏ dư quá nhiều $\\text{NaOH}$."
     },
     {
       "id": "khtn8-q2",
@@ -64,7 +61,7 @@
         "$0{,}24\\text{ M}$"
       ],
       "correctIndex": 0,
-      "explanation": "$\\\\text{H}_2\\text{SO}_4$ phân li $2\\text{ H}^+$, nên $2 \\cdot C_{\\text{A}} \\cdot V_{\\text{A}} = C_{\\text{B}} \\cdot V_{\\text{B}} \\Rightarrow C_{\\text{A}} = \\frac{0{,}10 \\times 24{,}0}{2 \\times 20{,}0} = 0{,}06\\text{ M}$."
+      "explanation": "$\\text{H}_2\\text{SO}_4$ phân li $2\\text{ H}^+$, nên $2 \\cdot C_{\\text{A}} \\cdot V_{\\text{A}} = C_{\\text{B}} \\cdot V_{\\text{B}} \\Rightarrow C_{\\text{A}} = \\frac{0{,}10 \\times 24{,}0}{2 \\times 20{,}0} = 0{,}06\\text{ M}$."
     },
     {
       "id": "khtn8-q3",

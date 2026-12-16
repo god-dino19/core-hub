@@ -7,9 +7,62 @@ import {
   Sparkles,
   Lightbulb,
   Columns2,
+  Search,
+  Zap,
 } from 'lucide-react';
 import MathMarkdown from '../../components/MathMarkdown';
 import { CASIO_CORE_COMPARISON, CASIO_MODULES } from './casioAcademyData';
+
+const QUICK_CASIO_COMMANDS = [
+  {
+    id: 'verify',
+    title: 'Verify ON (Kiểm tra Đúng/Sai biểu thức)',
+    keywords: 'verify kiem tra dung sai bpt dang thuc',
+    fx580: 'MENU → 4 (Verify) → Nhập biểu thức (VD: log_2(8)=3) → =',
+    fx880: 'HOME → Verify → Nhập biểu thức → EXE (hiện TRUE/FALSE tức thì)',
+    note: 'Cực hữu ích để thử lại đáp án rút gọn hoặc kiểm tra nhanh mệnh đề Đúng/Sai.',
+  },
+  {
+    id: 'preans',
+    title: 'PreAns (Dãy truy hồi 2 bước u_{n+2} = a·u_{n+1} + b·u_n)',
+    keywords: 'preans truy hoi day so fibonacci',
+    fx580: 'Dùng biến nhớ A, B hoặc đếm tay; 580 chỉ có Ans (1 bước)',
+    fx880: 'Nhập u₁ → EXE (Ans) → Nhập u₂ → EXE (Ans=u₂, PreAns=u₁) → Nhập a×Ans + b×PreAns → EXE liên tiếp',
+    note: 'Đặc sản fx-880BTG giúp bấm dãy truy hồi 2 bước trong 5 giây mà không cần giải công thức tổng quát.',
+  },
+  {
+    id: 'spreadsheet',
+    title: 'Spreadsheet (Bảng tính Excel thu nhỏ)',
+    keywords: 'spreadsheet bang tinh lai kep day so',
+    fx580: 'MENU → 8 (Table, chỉ tính 1–2 hàm f(x), g(x))',
+    fx880: 'HOME → Spreadsheet → Nhập công thức ô A2 = A1*(1+r)-X → TOOLS → Fill Formula',
+    note: 'Giải cực nhanh bài toán trả góp ngân hàng hoặc dãy số quy nạp phức tạp.',
+  },
+  {
+    id: 'prime',
+    title: 'Phân tích thừa số nguyên tố (Prime Factor)',
+    keywords: 'thua so nguyen to prime factor fact phan tich',
+    fx580: 'Nhập số → = → SHIFT → FACT (phím °\'")',
+    fx880: 'Nhập số → EXE → TOOLS → Prime Factor',
+    note: 'Dùng cho câu hỏi số học TSA, đếm ước nguyên dương và kiểm tra chia hết.',
+  },
+  {
+    id: 'stddev',
+    title: 'Độ lệch chuẩn ghép nhóm (σx vs sx)',
+    keywords: 'do lech chuan phuong sai thong ke freq tan so sigma',
+    fx580: 'SHIFT → MENU → ↓ → 3 (Statistics) → 1 (On) → MENU → 6 → 1 → OPTN → 2 (Chọn σx, CẤM chọn sx)',
+    fx880: 'HOME → Statistics → 1-Variable → TOOLS → Frequency → On → EXE → 1-Var Results (Chọn σx)',
+    note: 'Bẫy chí mạng: SGK GDPT 2018 chia cho N nên luôn chọn σx (σ²x cho phương sai), tuyệt đối không chọn sx.',
+  },
+  {
+    id: 'cross',
+    title: 'Tích có hướng & Tích vô hướng Vector Oxyz',
+    keywords: 'tich co huong vo huong vector oxyz cross dot abs',
+    fx580: 'MENU → 5 (Vector) → Nhập VctA, VctB → OPTN → VctA × VctB (có hướng) / Dot Product (vô hướng)',
+    fx880: 'HOME → Vector → Nhập VctA, VctB → CATALOG → Vector → Cross Product / Dot Product / Abs',
+    note: 'Giải nhanh khoảng cách 2 đường chéo nhau, góc đường–mặt và thể tích tứ diện.',
+  },
+];
 
 function getKeycapStyle(label) {
   const upper = String(label).toUpperCase();
@@ -65,6 +118,7 @@ function KeySequence({ keys }) {
 
 export default function CasioMasterAcademy() {
   const [machineMode, setMachineMode] = useState('BOTH'); // 'BOTH' | '580' | '880'
+  const [quickQuery, setQuickQuery] = useState('');
   const [activeId, setActiveId] = useState(CASIO_MODULES[0].id);
   const [inputs, setInputs] = useState({});
   const [checkedMap, setCheckedMap] = useState({});
@@ -132,6 +186,58 @@ export default function CasioMasterAcademy() {
           >
             Casio fx-880BTG
           </button>
+        </div>
+      </div>
+
+      {/* Quick Search 580 vs 880 */}
+      <div className="rounded-2xl border border-cyan-500/30 bg-cyan-500/5 p-4 space-y-3">
+        <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+          <div className="inline-flex items-center gap-1.5 text-xs font-mono font-bold text-cyan-600 dark:text-cyan-300">
+            <Zap className="w-4 h-4" />
+            TÌM KIẾM THAO TÁC NHANH 580 vs 880BTG
+          </div>
+          <div className="relative sm:w-80">
+            <Search className="w-3.5 h-3.5 text-slate-400 absolute left-3 top-1/2 -translate-y-1/2" />
+            <input
+              type="text"
+              value={quickQuery}
+              onChange={(e) => setQuickQuery(e.target.value)}
+              placeholder='Gõ "Verify", "PreAns", "Spreadsheet", "σx"...'
+              className="w-full pl-8 pr-3 py-1.5 rounded-lg border border-slate-200 dark:border-white/10 bg-white dark:bg-slate-950/70 text-xs focus:outline-none focus:border-cyan-500"
+            />
+          </div>
+        </div>
+        <div className="grid md:grid-cols-2 gap-2.5">
+          {QUICK_CASIO_COMMANDS.filter((cmd) => {
+            const q = quickQuery.trim().toLowerCase();
+            if (!q) return true;
+            return (
+              cmd.title.toLowerCase().includes(q) ||
+              cmd.keywords.includes(q) ||
+              cmd.fx580.toLowerCase().includes(q) ||
+              cmd.fx880.toLowerCase().includes(q)
+            );
+          }).map((cmd) => (
+            <div
+              key={cmd.id}
+              className="p-3 rounded-xl border border-slate-200 dark:border-white/10 bg-white dark:bg-slate-950/60 space-y-1.5 text-xs"
+            >
+              <div className="font-bold text-slate-900 dark:text-white">{cmd.title}</div>
+              {show580 && (
+                <div>
+                  <span className="font-mono font-bold text-cyan-600 dark:text-cyan-300">580VN X: </span>
+                  <span className="font-mono text-[11px]">{cmd.fx580}</span>
+                </div>
+              )}
+              {show880 && (
+                <div>
+                  <span className="font-mono font-bold text-violet-600 dark:text-violet-300">880BTG: </span>
+                  <span className="font-mono text-[11px]">{cmd.fx880}</span>
+                </div>
+              )}
+              <div className="text-[11px] text-slate-500 dark:text-slate-400">{cmd.note}</div>
+            </div>
+          ))}
         </div>
       </div>
 

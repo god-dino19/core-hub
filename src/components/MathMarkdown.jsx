@@ -119,13 +119,27 @@ export default function MathMarkdown({ content, className = '', inline = false }
         bodyLines.push(lines[i]);
         i += 1;
       }
-      const parseCells = (row) =>
-        row
-          .trim()
-          .replace(/^\|/, '')
-          .replace(/\|$/, '')
-          .split('|')
-          .map((c) => c.trim());
+      const parseCells = (row) => {
+        const trimmed = row.trim().replace(/^\|/, '').replace(/\|$/, '');
+        const cells = [];
+        let current = '';
+        let inMath = false;
+        for (let idx = 0; idx < trimmed.length; idx += 1) {
+          const ch = trimmed[idx];
+          const prev = idx > 0 ? trimmed[idx - 1] : '';
+          if (ch === '$' && prev !== '\\') {
+            inMath = !inMath;
+            current += ch;
+          } else if (ch === '|' && !inMath && prev !== '\\') {
+            cells.push(current.trim());
+            current = '';
+          } else {
+            current += ch;
+          }
+        }
+        cells.push(current.trim());
+        return cells;
+      };
       blocks.push({
         type: 'table',
         headers: parseCells(headerLine),
@@ -141,7 +155,7 @@ export default function MathMarkdown({ content, className = '', inline = false }
   }
 
   return (
-    <Wrapper className={`math-markdown text-[15px] leading-relaxed ${className}`}>
+    <Wrapper className={`math-markdown text-[15px] leading-relaxed [&_.katex-display]:overflow-x-auto [&_.katex-display]:overflow-y-hidden [&_.katex-display]:py-1 ${className}`}>
       {blocks.map((block, idx) =>
         block.type === 'prose' ? (
           renderMarkdownSegment(block.text, `prose-${idx}`)

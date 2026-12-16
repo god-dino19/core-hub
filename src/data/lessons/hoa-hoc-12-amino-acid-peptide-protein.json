@@ -56,9 +56,7 @@
       "Bài toán nối tiếp $\\text{HCl}$ rồi $\\text{NaOH}$ dư: coi amino acid và $\\text{HCl}$ tác dụng độc lập với $\\text{NaOH}$: $n_{\\text{NaOH}} = n_{-\\text{COOH}} + n_{\\text{HCl}}$.",
       "Quy tắc điện di: $\\text{pH} < \\text{pI} \\implies$ cation (về cực âm); $\\text{pH} > \\text{pI} \\implies$ anion (về cực dương).",
       "**Nhận diện 5 giây:** So sánh lực base của amine, tính lưỡng tính amino acid, đếm liên kết peptide và phản ứng màu biuret, phân biệt trùng hợp vs trùng ngưng.",
-      "**Bản chất & Mẹo:** Nhóm đẩy e ($-\\text{CH}_3, -\\text{C}_2\\text{H}_5$) tăng lực base ($\\text{CH}_3\\text{NH}_2 > \\text{NH}_3$); vòng benzene hút e giảm lực base ($\\text{C}_6\\text{H}_5\\text{NH}_2 < \\text{NH}_3$, aniline không đổi màu quỳ). Peptide có **từ 2 liên kết peptide trở lên** (tức từ **tripeptide**) mới có phản ứng màu biuret tím. Thủy phân $k$-peptide mạch hở cần $(k-1)\\text{ H}_2\\text{O}$ và tối thiểu $k\\text{ NaOH}$ hoặc $k\\text{ HCl}$.",
-      "**Bẫy chết người:** Nhầm **dipeptide** có 2 liên kết peptide — thực tế dipeptide gồm 2 gốc amino acid nối bởi chỉ **1 liên kết peptide** nên **không** có phản ứng màu biuret!",
-      "**Quy tắc Điện di Amino acid theo $\\text{pI}$:** Tại $\\text{pH} = \\text{pI}$, amino acid tồn tại ở dạng ion lưỡng cực trung hòa điện nên **đứng yên**; $\\text{pH} < \\text{pI}$ nhận $\\text{H}^+$ thành cation chạy về **cực âm (cathode)**; $\\text{pH} > \\text{pI}$ nhường $\\text{H}^+$ thành anion chạy về **cực dương (anode)**."
+      "**Bản chất & Mẹo:** Nhóm đẩy e ($-\\text{CH}_3, -\\text{C}_2\\text{H}_5$) tăng lực base ($\\text{CH}_3\\text{NH}_2 > \\text{NH}_3$); vòng benzene hút e giảm lực base ($\\text{C}_6\\text{H}_5\\text{NH}_2 < \\text{NH}_3$, aniline không đổi màu quỳ). Peptide có **từ 2 liên kết peptide trở lên** (tức từ **tripeptide**) mới có phản ứng màu biuret tím. Thủy phân $k$-peptide mạch hở cần $(k-1)\\text{ H}_2\\text{O}$ và tối thiểu $k\\text{ NaOH}$ hoặc $k\\text{ HCl}$."
     ],
     "miniExample": "Hòa tan $0,1\\text{ mol}$ Glu (2 nhóm $-\\text{COOH}$) vào $0,3\\text{ mol HCl}$ rồi cho tác dụng $\\text{NaOH}$ dư: $n_{\\text{NaOH}} = 2 \\times 0,1 + 0,3 = 0,5\\text{ mol}$."
   },
@@ -209,7 +207,6 @@
   "visualModelId": "chem-lab-simulator",
   "visualModelIds": [
     "chem-lab-simulator",
-    "chem-isomer-iupac-lab",
-    "chem-electrophoresis-ir-lab"
+    "chem-organic-3d-lab"
   ]
 }

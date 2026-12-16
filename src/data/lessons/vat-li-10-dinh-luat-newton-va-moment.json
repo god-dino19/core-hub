@@ -38,8 +38,7 @@
       "Khi lực kéo $F < F_{msn,\\max}$, vật đứng yên nên $F_{ms} = F$ (tuyệt đối không lấy $\\mu_n N$).",
       "Cặp lực trực đối Định luật III Newton đặt lên **2 vật khác nhau** nên không cân bằng nhau.",
       "**Nhận diện 5 giây:** Hệ hai vật nối bằng dây cáp/lò xo cùng chuyển động (như xe tải kéo xe con), hoặc thanh rắn cân bằng có trục quay.",
-      "**Bản chất & Mẹo:** Tìm gia tốc chung $a$ qua $d = v_0 t + \\frac{1}{2}at^2$, rồi tách riêng vật bị kéo viết $F_{\\text{kéo}} - F_{\\text{cản}} = m a$. Khi dây cáp độ cứng $k$ kéo xe sau (bỏ qua cản): $F_{\\text{đh}} = k\\Delta l = m_{\\text{xe sau}}\\cdot a$. Cân bằng quay: $\\sum M_{\\text{cùng}} = \\sum M_{\\text{ngược}}$ ($M = F\\cdot d$).",
-      "**Bẫy chết người:** Quên đổi **tấn** sang **kg** ($2\\text{ tấn} = 2000\\text{ kg}$), hoặc lấy sai cánh tay đòn $d$ (phải là khoảng cách **vuông góc** từ trục quay đến giá của lực)."
+      "**Bản chất & Mẹo:** Tìm gia tốc chung $a$ qua $d = v_0 t + \\frac{1}{2}at^2$, rồi tách riêng vật bị kéo viết $F_{\\text{kéo}} - F_{\\text{cản}} = m a$. Khi dây cáp độ cứng $k$ kéo xe sau (bỏ qua cản): $F_{\\text{đh}} = k\\Delta l = m_{\\text{xe sau}}\\cdot a$. Cân bằng quay: $\\sum M_{\\text{cùng}} = \\sum M_{\\text{ngược}}$ ($M = F\\cdot d$)."
     ],
     "miniExample": "Thanh $AB$ dài $2\\text{ m}$ ($m = 4\\text{ kg}$) tựa tại $O$ cách $A$ $0{,}5\\text{ m}$, đầu $A$ treo $10\\text{ kg}$. Quy tắc moment: $100\\cdot 0{,}5 = 40\\cdot 0{,}5 + F\\cdot 1{,}5 \\Rightarrow F = 20\\text{ N}$."
   },

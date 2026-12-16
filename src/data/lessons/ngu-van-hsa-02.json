@@ -6,7 +6,7 @@
   "examScope": "HSA_ONLY",
   "title": "Chuyên đề HSA 02: Phân biệt từ Hán Việt học thuật & hành chính dễ nhầm",
   "estimatedMinutes": 15,
-  "visualModelId": "lit-hanviet-arena",
+  "visualModelId": "lit-vietnamese-arena",
   "tags": [
     "Ngữ văn 12",
     "HSA",
@@ -165,7 +165,7 @@
     }
   ],
   "visualModelIds": [
-    "lit-hanviet-arena",
+    "lit-vietnamese-arena",
     "literature-outline-lab"
   ]
 }

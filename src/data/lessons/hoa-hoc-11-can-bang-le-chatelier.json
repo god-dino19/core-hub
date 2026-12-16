@@ -33,9 +33,7 @@
       "Bước 1: Luôn quy đổi hết về nồng độ mol/L ($C = n/V$), rất hay quên chia thể tích bình $V$.",
       "Bước 2: Trừ/cộng dòng phản ứng theo đúng hệ số phương trình hóa học.",
       "Bước 3: Thay nồng độ ở dòng cân bằng vào biểu thức $K_C$.",
-      "**Nhận diện 5 giây:** Dự đoán chuyển dịch cân bằng Le Chatelier (tổng hợp $\\text{NH}_3$), tính $\\text{pH}$ hoặc đọc đồ thị **bước nhảy chuẩn độ**.",
-      "**Bản chất & Mẹo:** Tăng $T \\to$ chiều thu nhiệt ($\\Delta H > 0$); tăng $p \\to$ chiều giảm mol khí. Chất xúc tác **không làm chuyển dịch cân bằng**. Chọn chỉ thị chuẩn độ: khoảng đổi màu nằm gọn trong bước nhảy $\\text{pH}$ (chuẩn độ $\\text{HCl}$ bằng $\\text{NaOH}$ bước nhảy $\\text{pH} \\approx 4-10$ nên dùng phenolphthalein hay methyl da cam đều được).",
-      "**Bẫy chết người:** Thay đổi áp suất lên hệ không có khí hoặc có $\\Delta n_{\\text{khí}} = 0$ sẽ **không làm chuyển dịch cân bằng**."
+      "**Nhận diện 5 giây:** Dự đoán chuyển dịch cân bằng Le Chatelier (tổng hợp $\\text{NH}_3$), tính $\\text{pH}$ hoặc đọc đồ thị **bước nhảy chuẩn độ**."
     ],
     "miniExample": "Nạp 1,0 mol $\\text{H}_2$ và 1,0 mol $\\text{I}_2$ vào bình 2 L ($C_0 = 0,5\\text{ M}$). Khi đạt cân bằng với hiệu suất 80%: $[\\text{H}_2] = [\\text{I}_2] = 0,1\\text{ M}$; $[\\text{HI}] = 0,8\\text{ M} \\Rightarrow K_C = 0,8^2 / (0,1 \\times 0,1) = 64$."
   },
@@ -97,6 +95,18 @@
       ],
       "correctIndex": 1,
       "explanation": "Phản ứng thuận tỏa nhiệt ($\\Delta_r H < 0$) nên giảm nhiệt độ đẩy cân bằng theo chiều thuận. Tổng số mol khí vế trái ($1+3=4$) lớn hơn vế phải ($2$) nên tăng áp suất đẩy cân bằng theo chiều thuận."
+    },
+    {
+      "id": "hh11-cb-q5",
+      "question": "[M3] Xét cân bằng tổng hợp ammonia: $\\text{N}_2(g) + 3\\text{H}_2(g) \\rightleftharpoons 2\\text{NH}_3(g)$, $\\Delta_r H^\\circ_{298} = -91,8\\text{ kJ}$. Biện pháp nào sau đây làm cân bằng chuyển dịch theo chiều thuận?",
+      "options": [
+        "Tăng áp suất chung của hệ và hạ nhiệt độ ở mức phù hợp (kèm xúc tác $\\text{Fe}$).",
+        "Giảm áp suất chung của hệ và tăng nhiệt độ thật cao.",
+        "Bơm thêm khí $\\text{NH}_3$ vào bình phản ứng.",
+        "Chỉ cần thêm chất xúc tác $\\text{Fe}$ là cân bằng dịch chuyển theo chiều thuận."
+      ],
+      "correctIndex": 0,
+      "explanation": "Phản ứng thuận giảm số mol khí ($4 \\to 2$) nên tăng áp suất đẩy cân bằng sang thuận; phản ứng tỏa nhiệt ($\\Delta_r H^\\circ < 0$) nên giảm nhiệt độ đẩy cân bằng sang thuận. Lưu ý bẫy D: chất xúc tác chỉ làm tăng tốc độ đạt cân bằng chứ KHÔNG làm chuyển dịch cân bằng."
     }
   ],
   "visualModelId": "chem-lab-simulator",

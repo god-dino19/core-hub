@@ -1,0 +1,3049 @@
+[
+  {
+    "file": "toan-10-bat-phuong-trinh-hai-an.json",
+    "id": "toan-10-bat-phuong-trinh-hai-an",
+    "title": "Bất phương trình và Hệ bất phương trình bậc nhất hai ẩn",
+    "subject": "toan",
+    "grade": "10",
+    "scope": "BOTH",
+    "duration": 15,
+    "estimatedMinutes": 15,
+    "visualModelId": "math-graph-explorer",
+    "visualModelIds": [
+      "math-graph-explorer"
+    ],
+    "questionCount": 5,
+    "searchKeywords": "toan-10-bat-phuong-trinh-hai-an bat phuong trinh va he bat phuong trinh bac nhat hai an toan 10 toan 10 hsa tsa quy hoach tuyen tinh mien nghiem bieu dien mien nghiem ax + by <= c nguyen ly quy hoach tuyen tinh mien nghiem khong bi chan",
+    "subjectIndex": 1,
+    "totalInSubject": 44
+  },
+  {
+    "file": "toan-10-dai-so-to-hop-va-xac-suat.json",
+    "id": "toan-10-dai-so-to-hop-va-xac-suat",
+    "title": "Đại số tổ hợp và Xác suất cổ điển",
+    "subject": "toan",
+    "grade": "10",
+    "scope": "BOTH",
+    "duration": 15,
+    "estimatedMinutes": 15,
+    "visualModelId": "math-stats-bayes",
+    "visualModelIds": [
+      "math-stats-bayes"
+    ],
+    "questionCount": 5,
+    "searchKeywords": "toan-10-dai-so-to-hop-va-xac-suat dai so to hop va xac suat co dien toan 10 toan 10 hsa tsa to hop nhi thuc newton xac suat hoan vi, chinh hop, to hop nhi thuc newton (n = 4, 5 & tong quat) xac suat co dien & bien co doi",
+    "subjectIndex": 2,
+    "totalInSubject": 44
+  },
+  {
+    "file": "toan-10-ham-so-bac-hai-va-tam-thuc.json",
+    "id": "toan-10-ham-so-bac-hai-va-tam-thuc",
+    "title": "Hàm số, đồ thị hàm số bậc hai và Dấu của tam thức bậc hai",
+    "subject": "toan",
+    "grade": "10",
+    "scope": "BOTH",
+    "duration": 15,
+    "estimatedMinutes": 15,
+    "visualModelId": "math-graph-explorer",
+    "visualModelIds": [
+      "math-graph-explorer"
+    ],
+    "questionCount": 5,
+    "searchKeywords": "toan-10-ham-so-bac-hai-va-tam-thuc ham so, do thi ham so bac hai va dau cua tam thuc bac hai toan 10 toan 10 hsa tsa parabol tam thuc bac hai dinh & truc doi xung parabol dau tam thuc bac hai f(x) = ax² + bx + c dieu kien tam thuc luon duong / khong am tren r",
+    "subjectIndex": 3,
+    "totalInSubject": 44
+  },
+  {
+    "file": "toan-10-he-thuc-luong-tam-giac.json",
+    "id": "toan-10-he-thuc-luong-tam-giac",
+    "title": "Hệ thức lượng trong tam giác",
+    "subject": "toan",
+    "grade": "10",
+    "scope": "BOTH",
+    "duration": 15,
+    "estimatedMinutes": 15,
+    "visualModelId": null,
+    "visualModelIds": [],
+    "questionCount": 5,
+    "searchKeywords": "toan-10-he-thuc-luong-tam-giac he thuc luong trong tam giac toan 10 toan 10 hsa tsa dinh li cosin dinh li sin heron dinh li cosin dinh li sin 5 cong thuc dien tich tam giac do dai duong trung tuyen",
+    "subjectIndex": 4,
+    "totalInSubject": 44
+  },
+  {
+    "file": "toan-10-menh-de-va-tap-hop.json",
+    "id": "toan-10-menh-de-va-tap-hop",
+    "title": "Mệnh đề và Tập hợp",
+    "subject": "toan",
+    "grade": "10",
+    "scope": "BOTH",
+    "duration": 15,
+    "estimatedMinutes": 15,
+    "visualModelId": null,
+    "visualModelIds": [],
+    "questionCount": 5,
+    "searchKeywords": "toan-10-menh-de-va-tap-hop menh de va tap hop toan 10 toan 10 hsa tsa menh de tap hop phu dinh menh de chua luong tu menh de keo theo p => q cac phep toan tap hop so tap con cua tap n phan tu cong thuc cong ven (2 & 3 tap) dieu kien doan [a; b] va khoang (a; b) khac rong",
+    "subjectIndex": 5,
+    "totalInSubject": 44
+  },
+  {
+    "file": "toan-10-quy-luat-day-so-va-phep-toan-moi.json",
+    "id": "toan-10-quy-luat-day-so-va-phep-toan-moi",
+    "title": "Tư duy TSA: Quy luật Dãy số truy hồi & Phép toán định nghĩa mới",
+    "subject": "toan",
+    "grade": "10",
+    "scope": "TSA_ONLY",
+    "duration": 15,
+    "estimatedMinutes": 15,
+    "visualModelId": null,
+    "visualModelIds": [],
+    "questionCount": 5,
+    "searchKeywords": "toan-10-quy-luat-day-so-va-phep-toan-moi tu duy tsa: quy luat day so truy hoi & phep toan dinh nghia moi toan 10 toan 10 tsa tu duy logic day so thu tu thuc hien phep toan dinh nghia moi dong nhat & lien hop khai trien can thuc chu ky day truy hoi theo mod 10",
+    "subjectIndex": 6,
+    "totalInSubject": 44
+  },
+  {
+    "file": "toan-10-so-hoc-chia-het-va-dong-du.json",
+    "id": "toan-10-so-hoc-chia-het-va-dong-du",
+    "title": "Số học TSA: Đếm ước, Chia hết, Đồng dư & Nghiệm nguyên",
+    "subject": "toan",
+    "grade": "10",
+    "scope": "TSA_ONLY",
+    "duration": 15,
+    "estimatedMinutes": 15,
+    "visualModelId": null,
+    "visualModelIds": [],
+    "questionCount": 5,
+    "searchKeywords": "toan-10-so-hoc-chia-het-va-dong-du so hoc tsa: dem uoc, chia het, dong du & nghiem nguyen toan 10 toan 10 tsa so hoc dong du dem so uoc & tong cac uoc cua n phep chia co du & dong du thuc so chu so 0 tan cung cua n! (legendre) tap n vs n* & so nguyen to dang m3 — dong du mod 100 (fermat nho & euler)",
+    "subjectIndex": 7,
+    "totalInSubject": 44
+  },
+  {
+    "file": "toan-10-toa-do-trong-mat-phang-oxy.json",
+    "id": "toan-10-toa-do-trong-mat-phang-oxy",
+    "title": "Phương pháp tọa độ trong mặt phẳng Oxy",
+    "subject": "toan",
+    "grade": "10",
+    "scope": "BOTH",
+    "duration": 15,
+    "estimatedMinutes": 15,
+    "visualModelId": "math-graph-explorer",
+    "visualModelIds": [
+      "math-graph-explorer"
+    ],
+    "questionCount": 5,
+    "searchKeywords": "toan-10-toa-do-trong-mat-phang-oxy phuong phap toa do trong mat phang oxy toan 10 toan 10 hsa tsa duong thang duong tron conic phuong trinh duong thang khoang cach tu diem den duong thang & goc phuong trinh duong tron (c) duong elip (e) duong hypebol (h) duong parabol (p)",
+    "subjectIndex": 8,
+    "totalInSubject": 44
+  },
+  {
+    "file": "toan-10-vecto-trong-mat-phang.json",
+    "id": "toan-10-vecto-trong-mat-phang",
+    "title": "Vectơ trong mặt phẳng",
+    "subject": "toan",
+    "grade": "10",
+    "scope": "BOTH",
+    "duration": 15,
+    "estimatedMinutes": 15,
+    "visualModelId": null,
+    "visualModelIds": [],
+    "questionCount": 5,
+    "searchKeywords": "toan-10-vecto-trong-mat-phang vecto trong mat phang toan 10 toan 10 hsa tsa vecto tich vo huong quy tac 3 diem & quy tac hieu trung diem & trong tam phan tich vecto theo diem chia doan tich vo huong & goc giua hai vecto",
+    "subjectIndex": 9,
+    "totalInSubject": 44
+  },
+  {
+    "file": "toan-11-dao-ham.json",
+    "id": "toan-11-dao-ham",
+    "title": "Đạo hàm và Ứng dụng tiếp tuyến, Vận tốc tức thời",
+    "subject": "toan",
+    "grade": "11",
+    "scope": "BOTH",
+    "duration": 20,
+    "estimatedMinutes": 20,
+    "visualModelId": "math-graph-explorer",
+    "visualModelIds": [
+      "math-graph-explorer"
+    ],
+    "questionCount": 5,
+    "searchKeywords": "toan-11-dao-ham dao ham va ung dung tiep tuyen, van toc tuc thoi toan 11 toan 11 dao ham tiep tuyen hsa tsa dao ham da thuc, can & quy tac tinh dao ham ham luong giac dao ham ham mu – logarit & ham nhat bien phuong trinh tiep tuyen & bay song song",
+    "subjectIndex": 10,
+    "totalInSubject": 44
+  },
+  {
+    "file": "toan-11-day-so-cap-so-cong-nhan.json",
+    "id": "toan-11-day-so-cap-so-cong-nhan",
+    "title": "Dãy số, Cấp số cộng và Cấp số nhân",
+    "subject": "toan",
+    "grade": "11",
+    "scope": "BOTH",
+    "duration": 15,
+    "estimatedMinutes": 15,
+    "visualModelId": "math-graph-explorer",
+    "visualModelIds": [
+      "math-graph-explorer"
+    ],
+    "questionCount": 5,
+    "searchKeywords": "toan-11-day-so-cap-so-cong-nhan day so, cap so cong va cap so nhan toan 11 toan 11 cap so cong cap so nhan hsa tsa cap so cong (cong sai d) cap so nhan (cong boi q khac 1) lai suat kep (gui 1 lan so tien a) gui gop deu a dau moi ky",
+    "subjectIndex": 11,
+    "totalInSubject": 44
+  },
+  {
+    "file": "toan-11-gioi-han-va-ham-so-lien-tuc.json",
+    "id": "toan-11-gioi-han-va-ham-so-lien-tuc",
+    "title": "Giới hạn dãy số, Giới hạn hàm số và Hàm số liên tục",
+    "subject": "toan",
+    "grade": "11",
+    "scope": "BOTH",
+    "duration": 18,
+    "estimatedMinutes": 18,
+    "visualModelId": "math-graph-explorer",
+    "visualModelIds": [
+      "math-graph-explorer"
+    ],
+    "questionCount": 5,
+    "searchKeywords": "toan-11-gioi-han-va-ham-so-lien-tuc gioi han day so, gioi han ham so va ham so lien tuc toan 11 toan 11 gioi han ham so lien tuc hsa tsa gioi han day phan thuc p(n)/q(n) tong cap so nhan lui vo han gioi han ham dang 0/0 va vo cuc tru vo cuc ham so lien tuc tai x0",
+    "subjectIndex": 12,
+    "totalInSubject": 44
+  },
+  {
+    "file": "toan-11-ham-so-luong-giac.json",
+    "id": "toan-11-ham-so-luong-giac",
+    "title": "Hàm số lượng giác và Phương trình lượng giác",
+    "subject": "toan",
+    "grade": "11",
+    "scope": "BOTH",
+    "duration": 20,
+    "estimatedMinutes": 20,
+    "visualModelId": "math-graph-explorer",
+    "visualModelIds": [
+      "math-graph-explorer"
+    ],
+    "questionCount": 5,
+    "searchKeywords": "toan-11-ham-so-luong-giac ham so luong giac va phuong trinh luong giac toan 11 toan 11 luong giac hsa tsa cong thuc cong & nhan doi ha bac & bien doi tong thanh tich dac trung 4 ham so luong giac phuong trinh luong giac co ban",
+    "subjectIndex": 13,
+    "totalInSubject": 44
+  },
+  {
+    "file": "toan-11-ham-so-mu-va-logarit.json",
+    "id": "toan-11-ham-so-mu-va-logarit",
+    "title": "Hàm số mũ và Hàm số lôgarit",
+    "subject": "toan",
+    "grade": "11",
+    "scope": "BOTH",
+    "duration": 20,
+    "estimatedMinutes": 20,
+    "visualModelId": "math-graph-explorer",
+    "visualModelIds": [
+      "math-graph-explorer"
+    ],
+    "questionCount": 5,
+    "searchKeywords": "toan-11-ham-so-mu-va-logarit ham so mu va ham so logarit toan 11 toan 11 ham so mu logarit hsa tsa luy thua voi so mu thuc quy tac logarit (0 < a, b khac 1; x, y > 0) do thi ham so mu & logarit phuong trinh & bat phuong trinh mu – logarit",
+    "subjectIndex": 14,
+    "totalInSubject": 44
+  },
+  {
+    "file": "toan-11-khoang-cach-va-the-tich.json",
+    "id": "toan-11-khoang-cach-va-the-tich",
+    "title": "Khoảng cách trong không gian và Thể tích khối đa diện",
+    "subject": "toan",
+    "grade": "11",
+    "scope": "BOTH",
+    "duration": 20,
+    "estimatedMinutes": 20,
+    "visualModelId": "math-3d-geometry",
+    "visualModelIds": [
+      "math-3d-geometry"
+    ],
+    "questionCount": 5,
+    "searchKeywords": "toan-11-khoang-cach-va-the-tich khoang cach trong khong gian va the tich khoi da dien toan 11 toan 11 hinh hoc khong gian khoang cach the tich hsa tsa khoang cach tu chan duong cao a den mat ben (sbc) khoang cach giua hai duong thang cheo nhau d(a, b) the tich khoi chop va khoi lang tru the tich khoi chop cut deu",
+    "subjectIndex": 15,
+    "totalInSubject": 44
+  },
+  {
+    "file": "toan-11-quan-he-song-song-khong-gian.json",
+    "id": "toan-11-quan-he-song-song-khong-gian",
+    "title": "Quan hệ song song trong không gian",
+    "subject": "toan",
+    "grade": "11",
+    "scope": "BOTH",
+    "duration": 20,
+    "estimatedMinutes": 20,
+    "visualModelId": "math-3d-geometry",
+    "visualModelIds": [
+      "math-3d-geometry"
+    ],
+    "questionCount": 5,
+    "searchKeywords": "toan-11-quan-he-song-song-khong-gian quan he song song trong khong gian toan 11 toan 11 hinh hoc khong gian song song hsa tsa giao tuyen 2 mat chua 2 duong song song giao tuyen khi duong song song mat dinh li thales trong khong gian phep chieu song song",
+    "subjectIndex": 16,
+    "totalInSubject": 44
+  },
+  {
+    "file": "toan-11-quan-he-vuong-goc-duong-mat.json",
+    "id": "toan-11-quan-he-vuong-goc-duong-mat",
+    "title": "Quan hệ vuông góc giữa đường thẳng và mặt phẳng, Góc nhị diện",
+    "subject": "toan",
+    "grade": "11",
+    "scope": "BOTH",
+    "duration": 20,
+    "estimatedMinutes": 20,
+    "visualModelId": "math-3d-geometry",
+    "visualModelIds": [
+      "math-3d-geometry",
+      "math-graph-explorer"
+    ],
+    "questionCount": 5,
+    "searchKeywords": "toan-11-quan-he-vuong-goc-duong-mat quan he vuong goc giua duong thang va mat phang, goc nhi dien toan 11 toan 11 hinh hoc khong gian vuong goc goc nhi dien hsa tsa duong thang vuong goc voi mat phang dinh li ba duong vuong goc goc giua duong thang va mat phang goc nhi dien [m, d, n]",
+    "subjectIndex": 17,
+    "totalInSubject": 44
+  },
+  {
+    "file": "toan-11-quy-tac-tinh-xac-suat.json",
+    "id": "toan-11-quy-tac-tinh-xac-suat",
+    "title": "Quy tắc tính xác suất",
+    "subject": "toan",
+    "grade": "11",
+    "scope": "BOTH",
+    "duration": 15,
+    "estimatedMinutes": 15,
+    "visualModelId": "math-stats-bayes",
+    "visualModelIds": [
+      "math-stats-bayes",
+      "math-graph-explorer"
+    ],
+    "questionCount": 5,
+    "searchKeywords": "toan-11-quy-tac-tinh-xac-suat quy tac tinh xac suat toan 11 toan 11 xac suat xung khac doc lap hsa tsa quy tac cong tong quat quy tac cong (hai bien co xung khac) quy tac nhan (hai bien co doc lap) he qua cap bien co doi doc lap",
+    "subjectIndex": 18,
+    "totalInSubject": 44
+  },
+  {
+    "file": "toan-11-xu-the-trung-tam-ghep-nhom.json",
+    "id": "toan-11-xu-the-trung-tam-ghep-nhom",
+    "title": "Các số đặc trưng đo xu thế trung tâm của mẫu số liệu ghép nhóm",
+    "subject": "toan",
+    "grade": "11",
+    "scope": "BOTH",
+    "duration": 18,
+    "estimatedMinutes": 18,
+    "visualModelId": "math-stats-bayes",
+    "visualModelIds": [
+      "math-stats-bayes",
+      "math-graph-explorer"
+    ],
+    "questionCount": 5,
+    "searchKeywords": "toan-11-xu-the-trung-tam-ghep-nhom cac so dac trung do xu the trung tam cua mau so lieu ghep nhom toan 11 toan 11 thong ke mau ghep nhom hsa tsa so trung binh mau ghep nhom trung vi (me = q2) tu phan vi q1 va q3 mot (mo) & hieu chinh nhom roi rac",
+    "subjectIndex": 19,
+    "totalInSubject": 44
+  },
+  {
+    "file": "toan-12-cong-thuc-xac-suat-toan-phan-bayes.json",
+    "id": "toan-12-cong-thuc-xac-suat-toan-phan-bayes",
+    "title": "Công thức Xác suất toàn phần & Công thức Bayes",
+    "subject": "toan",
+    "grade": "12",
+    "scope": "BOTH",
+    "duration": 15,
+    "estimatedMinutes": 15,
+    "visualModelId": "math-stats-bayes",
+    "visualModelIds": [
+      "math-stats-bayes",
+      "math-graph-explorer",
+      "math-markov-state-lab"
+    ],
+    "questionCount": 11,
+    "searchKeywords": "toan-12-cong-thuc-xac-suat-toan-phan-bayes cong thuc xac suat toan phan & cong thuc bayes toan 12 toan 12 xac suat bayes hsa tsa cong thuc xac suat toan phan cong thuc bayes phan tach hop bien co qua dieu kien phan dang & vi du mau — dang 1: xac suat toan phan qua so do hinh cay phan dang & vi du mau — dang 2: cong thuc bayes (lan nguoc nguyen nhan & chuyen bi) phan dang & vi du mau — dang 3: nghich ly xet nghiem y khoa & bien co hop dang m3 — quy hoach dong xac suat & chuoi markov roi rac",
+    "subjectIndex": 20,
+    "totalInSubject": 44
+  },
+  {
+    "file": "toan-12-don-dieu-va-cuc-tri.json",
+    "id": "toan-12-don-dieu-va-cuc-tri",
+    "title": "Tính đơn điệu và Cực trị của hàm số",
+    "subject": "toan",
+    "grade": "12",
+    "scope": "BOTH",
+    "duration": 12,
+    "estimatedMinutes": 12,
+    "visualModelId": "math-graph-explorer",
+    "visualModelIds": [
+      "math-graph-explorer",
+      "math-composite-axis-lab"
+    ],
+    "questionCount": 10,
+    "searchKeywords": "toan-12-don-dieu-va-cuc-tri tinh don dieu va cuc tri cua ham so toan 12 toan 12 giai tich don dieu cuc tri hsa tsa dau hieu don dieu cua ham so phan biet 3 thuat ngu cuc tri dieu kien don dieu & cuc tri ham bac ba don dieu ham phan thuc bac 1 tren bac 1 phan dang & vi du mau — dang 1: tim khoang don dieu & cuc tri ham tuong minh phan dang & vi du mau — dang 2: tim tham so m de ham so don dieu phan dang & vi du mau — dang 3: don dieu & cuc tri ham hop g(x) = f(u(x))",
+    "subjectIndex": 21,
+    "totalInSubject": 44
+  },
+  {
+    "file": "toan-12-gtln-gtnn-va-tiem-can.json",
+    "id": "toan-12-gtln-gtnn-va-tiem-can",
+    "title": "GTLN – GTNN, Đường tiệm cận và Tối ưu hóa",
+    "subject": "toan",
+    "grade": "12",
+    "scope": "BOTH",
+    "duration": 12,
+    "estimatedMinutes": 12,
+    "visualModelId": "math-graph-explorer",
+    "visualModelIds": [
+      "math-graph-explorer"
+    ],
+    "questionCount": 10,
+    "searchKeywords": "toan-12-gtln-gtnn-va-tiem-can gtln – gtnn, duong tiem can va toi uu hoa toan 12 toan 12 giai tich gtln-gtnn tiem can toi uu hoa hsa tsa quy trinh tim gtln – gtnn tren doan [a; b] tiem can dung (tcd) va tiem can ngang (tcn) tiem can xien (tcx) cua ham phan thuc 2/1 mo hinh hoa bai toan toi uu thuc te phan dang & vi du mau — dang 1: tim gtln – gtnn cua ham so tren doan [a; b] phan dang & vi du mau — dang 2: tim tiem can dung, tiem can ngang va tiem can xien phan dang & vi du mau — dang 3: mo hinh hoa bai toan toi uu thuc te",
+    "subjectIndex": 22,
+    "totalInSubject": 44
+  },
+  {
+    "file": "toan-12-khao-sat-do-thi-va-tuong-giao.json",
+    "id": "toan-12-khao-sat-do-thi-va-tuong-giao",
+    "title": "Khảo sát đồ thị hàm số và Tương giao",
+    "subject": "toan",
+    "grade": "12",
+    "scope": "BOTH",
+    "duration": 12,
+    "estimatedMinutes": 12,
+    "visualModelId": "math-graph-explorer",
+    "visualModelIds": [
+      "math-graph-explorer",
+      "math-composite-axis-lab"
+    ],
+    "questionCount": 10,
+    "searchKeywords": "toan-12-khao-sat-do-thi-va-tuong-giao khao sat do thi ham so va tuong giao toan 12 toan 12 giai tich khao sat do thi tam doi xung hsa tsa nhan dien do thi ham bac ba nhan dien do thi ham phan thuc 1/1 nhan dien do thi ham phan thuc 2/1 phan dang & vi du mau — dang 1: nhan dien do thi & xac dinh dau he so phan dang & vi du mau — dang 2: tuong giao do thi & bien luan so nghiem phan dang & vi du mau — dang 3: khao sat toan dien tinh chat do thi & tam doi xung",
+    "subjectIndex": 23,
+    "totalInSubject": 44
+  },
+  {
+    "file": "toan-12-muc-do-phan-tan-ghep-nhom.json",
+    "id": "toan-12-muc-do-phan-tan-ghep-nhom",
+    "title": "Các số đặc trưng đo mức độ phân tán của mẫu số liệu ghép nhóm",
+    "subject": "toan",
+    "grade": "12",
+    "scope": "BOTH",
+    "duration": 15,
+    "estimatedMinutes": 15,
+    "visualModelId": "math-stats-bayes",
+    "visualModelIds": [
+      "math-stats-bayes",
+      "math-graph-explorer"
+    ],
+    "questionCount": 10,
+    "searchKeywords": "toan-12-muc-do-phan-tan-ghep-nhom cac so dac trung do muc do phan tan cua mau so lieu ghep nhom toan 12 toan 12 thong ke mau ghep nhom do lech chuan hsa tsa khoang bien thien (r) khoang tu phan vi va gia tri ngoai le phuong sai (s²) va do lech chuan (s) bien doi tuyen tinh y = ax + b phan dang & vi du mau — dang 1: khoang bien thien r va khoang tu phan vi δ_q phan dang & vi du mau — dang 2: phuong sai s² va do lech chuan s phan dang & vi du mau — dang 3: so sanh do on dinh & bien doi tuyen tinh",
+    "subjectIndex": 24,
+    "totalInSubject": 44
+  },
+  {
+    "file": "toan-12-nguyen-ham-va-tich-phan.json",
+    "id": "toan-12-nguyen-ham-va-tich-phan",
+    "title": "Nguyên hàm và Tích phân xác định",
+    "subject": "toan",
+    "grade": "12",
+    "scope": "BOTH",
+    "duration": 12,
+    "estimatedMinutes": 12,
+    "visualModelId": "math-graph-explorer",
+    "visualModelIds": [
+      "math-graph-explorer"
+    ],
+    "questionCount": 11,
+    "searchKeywords": "toan-12-nguyen-ham-va-tich-phan nguyen ham va tich phan xac dinh toan 12 toan 12 giai tich nguyen ham tich phan hsa tsa nguyen ham ham luy thua va phan thuc co ban nguyen ham ham mu, luong giac (mo rong ax + b) tinh chat tich phan xac dinh phan dang & vi du mau — dang 1: nguyen ham co ban & dieu kien dau f(x_0) = y_0 phan dang & vi du mau — dang 2: tich phan doi bien so phan dang & vi du mau — dang 3: tich phan tung phan & tich phan ham an dang m3 — nhan tu tich phan cho ham an $f'(x) + p(x)f(x) = q(x)$",
+    "subjectIndex": 25,
+    "totalInSubject": 44
+  },
+  {
+    "file": "toan-12-oxyz-mat-cau-va-cuc-tri.json",
+    "id": "toan-12-oxyz-mat-cau-va-cuc-tri",
+    "title": "Oxyz: Mặt cầu, Tương giao & Bài toán Cực trị Không gian",
+    "subject": "toan",
+    "grade": "12",
+    "scope": "BOTH",
+    "duration": 15,
+    "estimatedMinutes": 15,
+    "visualModelId": "math-3d-geometry",
+    "visualModelIds": [
+      "math-3d-geometry"
+    ],
+    "questionCount": 11,
+    "searchKeywords": "toan-12-oxyz-mat-cau-va-cuc-tri oxyz: mat cau, tuong giao & bai toan cuc tri khong gian toan 12 toan 12 oxyz mat cau hsa tsa phuong trinh mat cau (s) day cung duong thang cat mat cau cuc tri khoang cach diem den mat cau phan dang & vi du mau — dang 1: xac dinh tam, ban kinh va viet phuong trinh mat cau phan dang & vi du mau — dang 2: tuong giao duong thang, mat phang voi mat cau phan dang & vi du mau — dang 3: cuc tri khoang cach diem den mat cau & mat phang dang m3 — tam ti cu & cuc tri tren mat cau",
+    "subjectIndex": 26,
+    "totalInSubject": 44
+  },
+  {
+    "file": "toan-12-oxyz-mat-phang-va-duong-thang.json",
+    "id": "toan-12-oxyz-mat-phang-va-duong-thang",
+    "title": "Oxyz: Phương trình Mặt phẳng, Đường thẳng & Góc – Khoảng cách",
+    "subject": "toan",
+    "grade": "12",
+    "scope": "BOTH",
+    "duration": 15,
+    "estimatedMinutes": 15,
+    "visualModelId": "math-3d-geometry",
+    "visualModelIds": [
+      "math-3d-geometry"
+    ],
+    "questionCount": 10,
+    "searchKeywords": "toan-12-oxyz-mat-phang-va-duong-thang oxyz: phuong trinh mat phang, duong thang & goc – khoang cach toan 12 toan 12 oxyz hsa tsa phuong trinh mat phang (p) phuong trinh duong thang d khoang cach tu diem den mat phang & duong thang cong thuc goc & khoang cach 2 duong cheo nhau phan dang & vi du mau — dang 1: viet phuong trinh mat phang (p) phan dang & vi du mau — dang 2: duong thang d, giao diem va hinh chieu vuong goc phan dang & vi du mau — dang 3: goc va khoang cach trong oxyz",
+    "subjectIndex": 27,
+    "totalInSubject": 44
+  },
+  {
+    "file": "toan-12-ung-dung-hinh-hoc-tich-phan.json",
+    "id": "toan-12-ung-dung-hinh-hoc-tich-phan",
+    "title": "Ứng dụng Hình học và Vật lí của Tích phân",
+    "subject": "toan",
+    "grade": "12",
+    "scope": "BOTH",
+    "duration": 15,
+    "estimatedMinutes": 15,
+    "visualModelId": "math-graph-explorer",
+    "visualModelIds": [
+      "math-graph-explorer",
+      "math-3d-geometry"
+    ],
+    "questionCount": 10,
+    "searchKeywords": "toan-12-ung-dung-hinh-hoc-tich-phan ung dung hinh hoc va vat li cua tich phan toan 12 toan 12 giai tich ung dung tich phan dien tich the tich hsa tsa dien tich hinh phang the tich vat the theo thiet dien s(x) the tich khoi tron xoay quanh truc ox quang duong trong chuyen dong thang phan dang & vi du mau — dang 1: dien tich hinh phang gioi han boi cac duong cong phan dang & vi du mau — dang 2: the tich vat the theo thiet dien & khoi tron xoay phan dang & vi du mau — dang 3: bai toan thuc te cong parabol & chuyen dong thang",
+    "subjectIndex": 28,
+    "totalInSubject": 44
+  },
+  {
+    "file": "toan-12-vecto-va-he-toa-do-oxyz.json",
+    "id": "toan-12-vecto-va-he-toa-do-oxyz",
+    "title": "Vectơ và Hệ trục tọa độ trong không gian Oxyz",
+    "subject": "toan",
+    "grade": "12",
+    "scope": "BOTH",
+    "duration": 15,
+    "estimatedMinutes": 15,
+    "visualModelId": "math-3d-geometry",
+    "visualModelIds": [
+      "math-3d-geometry"
+    ],
+    "questionCount": 10,
+    "searchKeywords": "toan-12-vecto-va-he-toa-do-oxyz vecto va he truc toa do trong khong gian oxyz toan 12 toan 12 hinh hoc oxyz vecto 3d hsa tsa vecto va do dai trong khong gian oxyz trung diem, trong tam va hinh binh hanh hinh chieu va doi xung len truc/mat toa do tich vo huong va tich co huong phan dang & vi du mau — dang 1: toa do diem, vecto, trung diem, trong tam & hinh binh hanh phan dang & vi du mau — dang 2: hinh chieu, doi xung len truc/mat toa do & cuc tri ma + mb phan dang & vi du mau — dang 3: tich vo huong, tich co huong & bai toan tong hop luc – drone",
+    "subjectIndex": 29,
+    "totalInSubject": 44
+  },
+  {
+    "file": "toan-12-xac-suat-co-dieu-kien.json",
+    "id": "toan-12-xac-suat-co-dieu-kien",
+    "title": "Xác suất có điều kiện & Công thức nhân xác suất",
+    "subject": "toan",
+    "grade": "12",
+    "scope": "BOTH",
+    "duration": 15,
+    "estimatedMinutes": 15,
+    "visualModelId": "math-stats-bayes",
+    "visualModelIds": [
+      "math-stats-bayes",
+      "math-graph-explorer",
+      "math-markov-state-lab"
+    ],
+    "questionCount": 10,
+    "searchKeywords": "toan-12-xac-suat-co-dieu-kien xac suat co dieu kien & cong thuc nhan xac suat toan 12 toan 12 xac suat hsa tsa xac suat co dieu kien p(a|b) cong thuc nhan xac suat tong quat bien co doc lap phan dang & vi du mau — dang 1: xac suat co dieu kien qua dinh nghia & bang cheo 2×2 phan dang & vi du mau — dang 2: cong thuc nhan xac suat (rut khong hoan lai) phan dang & vi du mau — dang 3: kiem tra tinh doc lap & bien doi cong thuc xac suat",
+    "subjectIndex": 30,
+    "totalInSubject": 44
+  },
+  {
+    "file": "toan-casio-01-chuyen-doi-580-880.json",
+    "id": "toan-casio-01-chuyen-doi-580-880",
+    "title": "Casio 01: Chuyển đổi thao tác cốt lõi fx-580VN X ↔ fx-880BTG",
+    "subject": "toan",
+    "grade": "12",
+    "scope": "BOTH",
+    "duration": 12,
+    "estimatedMinutes": 12,
+    "visualModelId": "casio-master-academy",
+    "visualModelIds": [
+      "casio-master-academy",
+      "math-graph-explorer"
+    ],
+    "questionCount": 10,
+    "searchKeywords": "toan-casio-01-chuyen-doi-580-880 casio 01: chuyen doi thao tac cot loi fx-580vn x ↔ fx-880btg toan 12 casio fx-580vn x fx-880btg ky nang phong may ban do chuyen doi nhanh 580vn x → 880btg phan dang & vi du mau — dang 1: chuyen doi don vi goc deg ↔ rad va tinh bieu thuc luong giac phan dang & vi du mau — dang 2: luu bien nho trung gian chong sai so lam tron (sto / variable) phan dang & vi du mau — dang 3: xuat so thap phan nhanh va goi ham nang cao (s⇔d / format & catalog)",
+    "subjectIndex": 31,
+    "totalInSubject": 44
+  },
+  {
+    "file": "toan-casio-02-ky-thuat-table.json",
+    "id": "toan-casio-02-ky-thuat-table",
+    "title": "Casio 02: Kỹ thuật TABLE — Quét bảng giá trị 30 giây",
+    "subject": "toan",
+    "grade": "12",
+    "scope": "BOTH",
+    "duration": 15,
+    "estimatedMinutes": 15,
+    "visualModelId": "casio-master-academy",
+    "visualModelIds": [
+      "casio-master-academy",
+      "math-graph-explorer"
+    ],
+    "questionCount": 10,
+    "searchKeywords": "toan-casio-02-ky-thuat-table casio 02: ky thuat table — quet bang gia tri 30 giay toan 12 casio table gtln-gtnn tiem can so nghiem buoc nhay toi uu 45 dong tren fx-580vn x phan dang & vi du mau — dang 1: tim gtln – gtnn cua ham so tren doan [a; b] phan dang & vi du mau — dang 2: dem so nghiem phuong trinh f(x) = 0 qua doi dau phan dang & vi du mau — dang 3: do khoang don dieu va nhan dien do thi ham so",
+    "subjectIndex": 32,
+    "totalInSubject": 44
+  },
+  {
+    "file": "toan-casio-03-solve-calc-gioi-han.json",
+    "id": "toan-casio-03-solve-calc-gioi-han",
+    "title": "Casio 03: Kỹ thuật SOLVE, CALC, Cô lập m & Giới hạn",
+    "subject": "toan",
+    "grade": "12",
+    "scope": "BOTH",
+    "duration": 15,
+    "estimatedMinutes": 15,
+    "visualModelId": "casio-master-academy",
+    "visualModelIds": [
+      "casio-master-academy",
+      "math-graph-explorer"
+    ],
+    "questionCount": 10,
+    "searchKeywords": "toan-casio-03-solve-calc-gioi-han casio 03: ky thuat solve, calc, co lap m & gioi han toan 12 casio solve calc gioi han co lap m meo bam gioi han bang calc phan dang & vi du mau — dang 1: do nhieu nghiem bang solve ket hop chia nhan tu (x - a) phan dang & vi du mau — dang 2: co lap tham so m bang table ket hop calc phan dang & vi du mau — dang 3: tinh gioi han ham so dang 0/0 va ∞/∞ bang calc",
+    "subjectIndex": 33,
+    "totalInSubject": 44
+  },
+  {
+    "file": "toan-casio-04-dao-ham-tich-phan.json",
+    "id": "toan-casio-04-dao-ham-tich-phan",
+    "title": "Casio 04: Kỹ thuật Đạo hàm (d/dx) & Tích phân (∫)",
+    "subject": "toan",
+    "grade": "12",
+    "scope": "BOTH",
+    "duration": 16,
+    "estimatedMinutes": 16,
+    "visualModelId": "casio-master-academy",
+    "visualModelIds": [
+      "casio-master-academy",
+      "math-graph-explorer"
+    ],
+    "questionCount": 10,
+    "searchKeywords": "toan-casio-04-dao-ham-tich-phan casio 04: ky thuat dao ham (d/dx) & tich phan (∫) toan 12 casio dao ham tich phan nguyen ham gan bien kiem tra nguyen ham & tim an nguyen a, b phan dang & vi du mau — dang 1: kiem tra nguyen ham f(x) cua ham so f(x) bang d/dx phan dang & vi du mau — dang 2: tim tham so nguyen a, b trong tich phan i = a + b·ln(c) phan dang & vi du mau — dang 3: dien tich hinh phang & the tich tron xoay (ket hop tim can solve)",
+    "subjectIndex": 34,
+    "totalInSubject": 44
+  },
+  {
+    "file": "toan-casio-05-vecto-khong-gian-oxyz.json",
+    "id": "toan-casio-05-vecto-khong-gian-oxyz",
+    "title": "Casio 05: Kỹ thuật Vectơ & Tọa độ Oxyz (Không gian 3D)",
+    "subject": "toan",
+    "grade": "12",
+    "scope": "BOTH",
+    "duration": 15,
+    "estimatedMinutes": 15,
+    "visualModelId": "casio-master-academy",
+    "visualModelIds": [
+      "casio-master-academy",
+      "math-3d-geometry"
+    ],
+    "questionCount": 10,
+    "searchKeywords": "toan-casio-05-vecto-khong-gian-oxyz casio 05: ky thuat vecto & toa do oxyz (khong gian 3d) toan 12 casio oxyz vecto tich co huong the tich cong thuc bam 1 dong tren vector app phan dang & vi du mau — dang 1: tinh dien tich tam giac va the tich tu dien oxyz phan dang & vi du mau — dang 2: khoang cach tu diem den duong thang va giua hai duong thang cheo nhau phan dang & vi du mau — dang 3: kiem tra vuong goc, dong phang va tinh goc (angle)",
+    "subjectIndex": 35,
+    "totalInSubject": 44
+  },
+  {
+    "file": "toan-casio-06-thong-ke-ghep-nhom.json",
+    "id": "toan-casio-06-thong-ke-ghep-nhom",
+    "title": "Casio 06: Thống kê Mẫu số liệu ghép nhóm (GDPT 2018)",
+    "subject": "toan",
+    "grade": "12",
+    "scope": "BOTH",
+    "duration": 15,
+    "estimatedMinutes": 15,
+    "visualModelId": "casio-master-academy",
+    "visualModelIds": [
+      "casio-master-academy",
+      "math-graph-explorer"
+    ],
+    "questionCount": 10,
+    "searchKeywords": "toan-casio-06-thong-ke-ghep-nhom casio 06: thong ke mau so lieu ghep nhom (gdpt 2018) toan 12 casio thong ke ghep nhom frequency on phuong sai tu phan vi y nghia ky hieu tren man hinh casio statistics phan dang & vi du mau — dang 1: tinh so trung binh, phuong sai va do lech chuan mau ghep nhom phan dang & vi du mau — dang 2: tim khoang bien thien va khoang tu phan vi (r, δq) mau ghep nhom phan dang & vi du mau — dang 3: so sanh do phan tan giua hai mau so lieu (cung don vi)",
+    "subjectIndex": 36,
+    "totalInSubject": 44
+  },
+  {
+    "file": "toan-casio-07-so-hoc-day-so-tsa.json",
+    "id": "toan-casio-07-so-hoc-day-so-tsa",
+    "title": "Casio 07: Số học & Dãy số truy hồi cho TSA (Ans & Spreadsheet)",
+    "subject": "toan",
+    "grade": "12",
+    "scope": "BOTH",
+    "duration": 15,
+    "estimatedMinutes": 15,
+    "visualModelId": "casio-master-academy",
+    "visualModelIds": [
+      "casio-master-academy",
+      "math-graph-explorer"
+    ],
+    "questionCount": 10,
+    "searchKeywords": "toan-casio-07-so-hoc-day-so-tsa casio 07: so hoc & day so truy hoi cho tsa (ans & spreadsheet) toan 12 casio so hoc day so spreadsheet fact gcd keo cong thuc spreadsheet tren fx-880btg phan dang & vi du mau — dang 1: tinh so hang u_n va tong s_n cua day truy hoi (ans / spreadsheet) phan dang & vi du mau — dang 2: tim chu so tan cung & so du dong du bang chu ky (÷r / remainder) phan dang & vi du mau — dang 3: phan tich thua so nguyen to (fact) va tim ucln, bcnn (gcd, lcm)",
+    "subjectIndex": 37,
+    "totalInSubject": 44
+  },
+  {
+    "file": "toan-casio-08-vat-li-hoa-hoc-5-loi.json",
+    "id": "toan-casio-08-vat-li-hoa-hoc-5-loi",
+    "title": "Casio 08: Bấm nhanh Lí – Hóa & 5 Lỗi Bấm Máy Chết Người",
+    "subject": "toan",
+    "grade": "12",
+    "scope": "BOTH",
+    "duration": 15,
+    "estimatedMinutes": 15,
+    "visualModelId": "casio-master-academy",
+    "visualModelIds": [
+      "casio-master-academy",
+      "math-graph-explorer"
+    ],
+    "questionCount": 10,
+    "searchKeywords": "toan-casio-08-vat-li-hoa-hoc-5-loi casio 08: bam nhanh li – hoa & 5 loi bam may chet nguoi toan 12 casio vat li hoa hoc const conv 5 loi chet nguoi checklist 3 giay truoc khi chot dap so dien so hsa phan dang & vi du mau — dang 1: giai he phuong trinh bao toan hoa hoc 3–4 an (equation) phan dang & vi du mau — dang 2: tra hang so vat li (const) va quy doi don vi si (conv) phan dang & vi du mau — dang 3: tranh 5 loi bam may chet nguoi trong phong thi",
+    "subjectIndex": 38,
+    "totalInSubject": 44
+  },
+  {
+    "file": "toan-tsa-01-suy-luan-logic-va-menh-de.json",
+    "id": "toan-tsa-01-suy-luan-logic-va-menh-de",
+    "title": "Tư duy TSA: Suy luận Logic, Mệnh đề Điều kiện & Bài toán Xếp lịch",
+    "subject": "toan",
+    "grade": "10",
+    "scope": "TSA_ONLY",
+    "duration": 15,
+    "estimatedMinutes": 15,
+    "visualModelId": "math-graph-explorer",
+    "visualModelIds": [
+      "math-graph-explorer"
+    ],
+    "questionCount": 10,
+    "searchKeywords": "toan-tsa-01-suy-luan-logic-va-menh-de tu duy tsa: suy luan logic, menh de dieu kien & bai toan xep lich toan 10 toan tsa logic menh de xep lich menh de phan dao (tuong duong logic) dinh luat de morgan cho menh de phan dang & vi du mau — dang 1: chuyen doi menh de keo theo & dieu kien can/du phan dang & vi du mau — dang 2: bai toan noi that – noi doi (phan chung & cap mau thuan) phan dang & vi du mau — dang 3: bai toan xep lich & thu tu (khoi lien ke + loai tru o)",
+    "subjectIndex": 39,
+    "totalInSubject": 44
+  },
+  {
+    "file": "toan-tsa-02-mo-hinh-hoa-ham-so-va-toi-uu.json",
+    "id": "toan-tsa-02-mo-hinh-hoa-ham-so-va-toi-uu",
+    "title": "Tư duy TSA: Mô hình hóa Thực tế & Tối ưu hóa Hàm số",
+    "subject": "toan",
+    "grade": "12",
+    "scope": "TSA_ONLY",
+    "duration": 15,
+    "estimatedMinutes": 15,
+    "visualModelId": "math-graph-explorer",
+    "visualModelIds": [
+      "math-graph-explorer"
+    ],
+    "questionCount": 10,
+    "searchKeywords": "toan-tsa-02-mo-hinh-hoa-ham-so-va-toi-uu tu duy tsa: mo hinh hoa thuc te & toi uu hoa ham so toan 12 toan tsa mo hinh hoa toi uu hoa gtln-gtnn dinh parabol cho bai toan doanh thu / dien tich bac 2 cat 4 goc vuong canh x tu bia chu nhat w × h phan dang & vi du mau — dang 1: toi uu doanh thu / loi nhuan (ham bac 2) phan dang & vi du mau — dang 2: toi uu the tich / dien tich vat lieu (bac 3 & phan thuc) phan dang & vi du mau — dang 3: toi uu thoi gian / chi phi di chuyen duong gap khuc",
+    "subjectIndex": 40,
+    "totalInSubject": 44
+  },
+  {
+    "file": "toan-tsa-03-to-hop-dem-va-dirichlet.json",
+    "id": "toan-tsa-03-to-hop-dem-va-dirichlet",
+    "title": "Tư duy TSA: Đếm nâng cao, Bao hàm–Loại trừ & Nguyên lý Dirichlet",
+    "subject": "toan",
+    "grade": "10",
+    "scope": "TSA_ONLY",
+    "duration": 15,
+    "estimatedMinutes": 15,
+    "visualModelId": "math-graph-explorer",
+    "visualModelIds": [
+      "math-graph-explorer"
+    ],
+    "questionCount": 10,
+    "searchKeywords": "toan-tsa-03-to-hop-dem-va-dirichlet tu duy tsa: dem nang cao, bao ham–loai tru & nguyen ly dirichlet toan 10 toan tsa to hop dirichlet bao ham loai tru cong thuc bao ham – loai tru 3 tap chia keo euler (nghiem nguyen khong am) phan dang & vi du mau — dang 1: nguyen ly dirichlet (tim so phan tu toi thieu 'chac chan co') phan dang & vi du mau — dang 2: dem bang nguyen ly bao ham – loai tru (2 tap va 3 tap) phan dang & vi du mau — dang 3: chia keo euler co rang buoc can duoi (doi bien ve ≥ 0)",
+    "subjectIndex": 41,
+    "totalInSubject": 44
+  },
+  {
+    "file": "toan-tsa-04-lai-kep-tang-truong-mu-logarit.json",
+    "id": "toan-tsa-04-lai-kep-tang-truong-mu-logarit",
+    "title": "Tư duy TSA: Lãi kép, Trả góp Ngân hàng & Mô hình Tăng trưởng Mũ",
+    "subject": "toan",
+    "grade": "11",
+    "scope": "TSA_ONLY",
+    "duration": 15,
+    "estimatedMinutes": 15,
+    "visualModelId": "math-graph-explorer",
+    "visualModelIds": [
+      "math-graph-explorer"
+    ],
+    "questionCount": 10,
+    "searchKeywords": "toan-tsa-04-lai-kep-tang-truong-mu-logarit tu duy tsa: lai kep, tra gop ngan hang & mo hinh tang truong mu toan 11 toan tsa lai kep mu-logarit tai chinh lai kep gui mot lan & tim thoi gian bang logarit cong thuc vay tra gop (tra cuoi moi ki) phan dang & vi du mau — dang 1: lai kep gui mot lan & khau hao tai san phan dang & vi du mau — dang 2: gui tiet kiem dinh ki & vay tra gop ngan hang phan dang & vi du mau — dang 3: mo hinh tang truong mu & phan ra phong xa lien tuc",
+    "subjectIndex": 42,
+    "totalInSubject": 44
+  },
+  {
+    "file": "toan-tsa-05-doc-bieu-do-va-box-plot.json",
+    "id": "toan-tsa-05-doc-bieu-do-va-box-plot",
+    "title": "Tư duy TSA: Đọc Biểu đồ Thống kê, Hộp râu (Box-Plot) & Độ phân tán",
+    "subject": "toan",
+    "grade": "12",
+    "scope": "TSA_ONLY",
+    "duration": 15,
+    "estimatedMinutes": 15,
+    "visualModelId": "math-stats-bayes",
+    "visualModelIds": [
+      "math-stats-bayes",
+      "math-graph-explorer"
+    ],
+    "questionCount": 10,
+    "searchKeywords": "toan-tsa-05-doc-bieu-do-va-box-plot tu duy tsa: doc bieu do thong ke, hop rau (box-plot) & do phan tan toan 12 toan tsa thong ke box-plot doc bieu do khoang tu phan vi & nguong phat hien gia tri ngoai le phuong sai & do lech chuan phan dang & vi du mau — dang 1: doc box-plot (hop rau) & phat hien gia tri ngoai le (outlier) phan dang & vi du mau — dang 2: phan tich bieu do tron / cot chong (bay % vs gia tri tuyet doi) phan dang & vi du mau — dang 3: noi suy tu phan vi $q_1, q_2, q_3$ & so sanh do lech chuan mau ghep nhom",
+    "subjectIndex": 43,
+    "totalInSubject": 44
+  },
+  {
+    "file": "toan-tsa-06-hinh-hoc-thuc-te-va-quy-hoach-tuyen-tinh.json",
+    "id": "toan-tsa-06-hinh-hoc-thuc-te-va-quy-hoach-tuyen-tinh",
+    "title": "Tư duy TSA: Quy hoạch Tuyến tính & Hình học Thực tế Cắt ghép",
+    "subject": "toan",
+    "grade": "10",
+    "scope": "TSA_ONLY",
+    "duration": 15,
+    "estimatedMinutes": 15,
+    "visualModelId": "math-3d-geometry",
+    "visualModelIds": [
+      "math-3d-geometry"
+    ],
+    "questionCount": 10,
+    "searchKeywords": "toan-tsa-06-hinh-hoc-thuc-te-va-quy-hoach-tuyen-tinh tu duy tsa: quy hoach tuyen tinh & hinh hoc thuc te cat ghep toan 10 toan tsa quy hoach tuyen tinh hinh hoc thuc te toi uu nguyen ly dinh cua quy hoach tuyen tinh quy doi the tich thuc te phan dang & vi du mau — dang 1: quy hoach tuyen tinh (tim max/min f = ax + by tren mien da giac) phan dang & vi du mau — dang 2: do dac goc nang – goc ha gian tiep (tam giac vuong & dinh ly sin) phan dang & vi du mau — dang 3: the tich khoi ghep thuc te & quy doi don vi (tru + non / lang tru)",
+    "subjectIndex": 44,
+    "totalInSubject": 44
+  },
+  {
+    "file": "vat-li-10-bien-dang-va-ap-suat-chat-long.json",
+    "id": "vat-li-10-bien-dang-va-ap-suat-chat-long",
+    "title": "Biến dạng vật rắn (Hooke) & Áp suất chất lỏng (Pascal)",
+    "subject": "vat_li",
+    "grade": "10",
+    "scope": "BOTH",
+    "duration": 18,
+    "estimatedMinutes": 18,
+    "visualModelId": "phys12-modern-lab",
+    "visualModelIds": [
+      "phys12-modern-lab"
+    ],
+    "questionCount": 5,
+    "searchKeywords": "vat-li-10-bien-dang-va-ap-suat-chat-long bien dang vat ran (hooke) & ap suat chat long (pascal) vat_li 10 vat li 10 dinh luat hooke ap suat chat long pascal dinh luat hooke & khoi luong rieng ap suat chat long & do chenh lech ap suat ung dung nguyen li pascal (may nen thuy luc)",
+    "subjectIndex": 1,
+    "totalInSubject": 16
+  },
+  {
+    "file": "vat-li-10-chuyen-dong-tron-deu.json",
+    "id": "vat-li-10-chuyen-dong-tron-deu",
+    "title": "Chuyển động tròn đều & Lực hướng tâm",
+    "subject": "vat_li",
+    "grade": "10",
+    "scope": "BOTH",
+    "duration": 16,
+    "estimatedMinutes": 16,
+    "visualModelId": "phys12-modern-lab",
+    "visualModelIds": [
+      "phys12-modern-lab"
+    ],
+    "questionCount": 5,
+    "searchKeywords": "vat-li-10-chuyen-dong-tron-deu chuyen dong tron deu & luc huong tam vat_li 10 vat li 10 tron deu luc huong tam ve tinh toc do goc, chu ki, tan so & toc do dai gia toc huong tam & luc huong tam",
+    "subjectIndex": 2,
+    "totalInSubject": 16
+  },
+  {
+    "file": "vat-li-10-cong-nang-luong-cong-suat.json",
+    "id": "vat-li-10-cong-nang-luong-cong-suat",
+    "title": "Công, Năng lượng, Bảo toàn cơ năng & Công suất",
+    "subject": "vat_li",
+    "grade": "10",
+    "scope": "BOTH",
+    "duration": 18,
+    "estimatedMinutes": 18,
+    "visualModelId": "phys12-modern-lab",
+    "visualModelIds": [
+      "phys12-modern-lab"
+    ],
+    "questionCount": 5,
+    "searchKeywords": "vat-li-10-cong-nang-luong-cong-suat cong, nang luong, bao toan co nang & cong suat vat_li 10 vat li 10 cong co hoc co nang cong suat hieu suat cong co hoc & cong suat dong nang, the nang & co nang hieu suat",
+    "subjectIndex": 3,
+    "totalInSubject": 16
+  },
+  {
+    "file": "vat-li-10-dinh-luat-newton-va-moment.json",
+    "id": "vat-li-10-dinh-luat-newton-va-moment",
+    "title": "3 Định luật Newton, Ma sát & Cân bằng Moment lực",
+    "subject": "vat_li",
+    "grade": "10",
+    "scope": "BOTH",
+    "duration": 20,
+    "estimatedMinutes": 20,
+    "visualModelId": "phys-circuit-lever-lab",
+    "visualModelIds": [
+      "phys-circuit-lever-lab",
+      "phys12-modern-lab"
+    ],
+    "questionCount": 5,
+    "searchKeywords": "vat-li-10-dinh-luat-newton-va-moment 3 dinh luat newton, ma sat & can bang moment luc vat_li 10 vat li 10 newton ma sat moment luc don bay hop luc & dinh luat ii, iii newton ma sat & luc day archimedes moment luc & can bang vat ran tong quat",
+    "subjectIndex": 4,
+    "totalInSubject": 16
+  },
+  {
+    "file": "vat-li-10-dong-hoc-va-do-thi.json",
+    "id": "vat-li-10-dong-hoc-va-do-thi",
+    "title": "Động học, Đồ thị chuyển động & Chuyển động ném",
+    "subject": "vat_li",
+    "grade": "10",
+    "scope": "BOTH",
+    "duration": 20,
+    "estimatedMinutes": 20,
+    "visualModelId": "phys12-modern-lab",
+    "visualModelIds": [
+      "phys12-modern-lab"
+    ],
+    "questionCount": 5,
+    "searchKeywords": "vat-li-10-dong-hoc-va-do-thi dong hoc, do thi chuyen dong & chuyen dong nem vat_li 10 vat li 10 dong hoc do thi v-t nem ngang - nem xien toc do, van toc & chuyen dong thang bien doi deu roi tu do & nem ngang tu do cao h nem xien tu mat dat (goc α)",
+    "subjectIndex": 5,
+    "totalInSubject": 16
+  },
+  {
+    "file": "vat-li-10-dong-luong-va-va-cham.json",
+    "id": "vat-li-10-dong-luong-va-va-cham",
+    "title": "Động lượng, Xung lượng & Định luật bảo toàn động lượng",
+    "subject": "vat_li",
+    "grade": "10",
+    "scope": "BOTH",
+    "duration": 18,
+    "estimatedMinutes": 18,
+    "visualModelId": "phys12-modern-lab",
+    "visualModelIds": [
+      "phys12-modern-lab"
+    ],
+    "questionCount": 5,
+    "searchKeywords": "vat-li-10-dong-luong-va-va-cham dong luong, xung luong & dinh luat bao toan dong luong vat_li 10 vat li 10 dong luong va cham mem va cham dan hoi dong luong, xung luong & bao toan dong luong va cham mem & va cham dan hoi 1d lien he dong luong – dong nang",
+    "subjectIndex": 6,
+    "totalInSubject": 16
+  },
+  {
+    "file": "vat-li-10-sai-so-thu-nguyen-cscn.json",
+    "id": "vat-li-10-sai-so-thu-nguyen-cscn",
+    "title": "Sai số phép đo, Thứ nguyên và Chữ số có nghĩa",
+    "subject": "vat_li",
+    "grade": "10",
+    "scope": "BOTH",
+    "duration": 15,
+    "estimatedMinutes": 15,
+    "visualModelId": "phys-instrument-si-lab",
+    "visualModelIds": [
+      "phys-instrument-si-lab",
+      "phys12-modern-lab"
+    ],
+    "questionCount": 5,
+    "searchKeywords": "vat-li-10-sai-so-thu-nguyen-cscn sai so phep do, thu nguyen va chu so co nghia vat_li 10 vat li 10 thuc nghiem sai so thu nguyen gia tri trung binh & sai so ngau nhien sai so tuyet doi & sai so ti doi sai so phep do gian tiep",
+    "subjectIndex": 7,
+    "totalInSubject": 16
+  },
+  {
+    "file": "vat-li-11-dao-dong-dieu-hoa.json",
+    "id": "vat-li-11-dao-dong-dieu-hoa",
+    "title": "Dao động điều hòa, Con lắc & Năng lượng",
+    "subject": "vat_li",
+    "grade": "11",
+    "scope": "BOTH",
+    "duration": 20,
+    "estimatedMinutes": 20,
+    "visualModelId": "phys-wave-optics-lab",
+    "visualModelIds": [
+      "phys-wave-optics-lab",
+      "phys12-modern-lab"
+    ],
+    "questionCount": 5,
+    "searchKeywords": "vat-li-11-dao-dong-dieu-hoa dao dong dieu hoa, con lac & nang luong vat_li 11 vat li 11 dao dong dieu hoa con lac cong huong phuong trinh li do, van toc, gia toc & he thuc doc lap con lac lo xo & con lac don (goc nho) dong nang, the nang & co nang",
+    "subjectIndex": 8,
+    "totalInSubject": 16
+  },
+  {
+    "file": "vat-li-11-dien-truong-va-tu-dien.json",
+    "id": "vat-li-11-dien-truong-va-tu-dien",
+    "title": "Điện trường, Điện thế & Tụ điện",
+    "subject": "vat_li",
+    "grade": "11",
+    "scope": "BOTH",
+    "duration": 20,
+    "estimatedMinutes": 20,
+    "visualModelId": "phys12-modern-lab",
+    "visualModelIds": [
+      "phys12-modern-lab"
+    ],
+    "questionCount": 5,
+    "searchKeywords": "vat-li-11-dien-truong-va-tu-dien dien truong, dien the & tu dien vat_li 11 vat li 11 coulomb dien truong deu tu dien dinh luat coulomb & cuong do dien truong dien truong deu, cong luc dien & dien the tu dien & nang luong dien truong trong tu",
+    "subjectIndex": 9,
+    "totalInSubject": 16
+  },
+  {
+    "file": "vat-li-11-giao-thoa-anh-sang-va-song-dien-tu.json",
+    "id": "vat-li-11-giao-thoa-anh-sang-va-song-dien-tu",
+    "title": "Giao thoa ánh sáng Young & Thang sóng điện từ",
+    "subject": "vat_li",
+    "grade": "11",
+    "scope": "BOTH",
+    "duration": 15,
+    "estimatedMinutes": 15,
+    "visualModelId": "phys-wave-optics-lab",
+    "visualModelIds": [
+      "phys-wave-optics-lab",
+      "phys12-modern-lab"
+    ],
+    "questionCount": 5,
+    "searchKeywords": "vat-li-11-giao-thoa-anh-sang-va-song-dien-tu giao thoa anh sang young & thang song dien tu vat_li 11 vat li 11 giao thoa young song dien tu thang song giao thoa anh sang young thang song dien tu (kntt)",
+    "subjectIndex": 10,
+    "totalInSubject": 16
+  },
+  {
+    "file": "vat-li-11-mach-dien-va-dinh-luat-ohm.json",
+    "id": "vat-li-11-mach-dien-va-dinh-luat-ohm",
+    "title": "Mạch điện không đổi, Định luật Ohm & Công suất nguồn",
+    "subject": "vat_li",
+    "grade": "11",
+    "scope": "BOTH",
+    "duration": 20,
+    "estimatedMinutes": 20,
+    "visualModelId": "phys-circuit-lever-lab",
+    "visualModelIds": [
+      "phys-circuit-lever-lab",
+      "phys12-modern-lab"
+    ],
+    "questionCount": 5,
+    "searchKeywords": "vat-li-11-mach-dien-va-dinh-luat-ohm mach dien khong doi, dinh luat ohm & cong suat nguon vat_li 11 vat li 11 mach dien dinh luat ohm cong suat cuc dai cuong do dong dien & dien tro dinh luat ohm toan mach cong suat, joule-lenz & hieu suat nguon",
+    "subjectIndex": 11,
+    "totalInSubject": 16
+  },
+  {
+    "file": "vat-li-11-song-co-va-giao-thoa-song-dung.json",
+    "id": "vat-li-11-song-co-va-giao-thoa-song-dung",
+    "title": "Sóng cơ, Giao thoa 2 nguồn & Sóng dừng",
+    "subject": "vat_li",
+    "grade": "11",
+    "scope": "BOTH",
+    "duration": 18,
+    "estimatedMinutes": 18,
+    "visualModelId": "phys-wave-optics-lab",
+    "visualModelIds": [
+      "phys-wave-optics-lab",
+      "phys12-modern-lab"
+    ],
+    "questionCount": 5,
+    "searchKeywords": "vat-li-11-song-co-va-giao-thoa-song-dung song co, giao thoa 2 nguon & song dung vat_li 11 vat li 11 song co giao thoa song dung buoc song & cuong do song giao thoa 2 nguon cung pha song dung tren day",
+    "subjectIndex": 12,
+    "totalInSubject": 16
+  },
+  {
+    "file": "vat-li-12-hat-nhan-va-phong-xa.json",
+    "id": "vat-li-12-hat-nhan-va-phong-xa",
+    "title": "Vật lí hạt nhân, Độ hụt khối, Phóng xạ & Năng lượng hạt nhân",
+    "subject": "vat_li",
+    "grade": "12",
+    "scope": "BOTH",
+    "duration": 22,
+    "estimatedMinutes": 22,
+    "visualModelId": "phys12-modern-lab",
+    "visualModelIds": [
+      "phys12-modern-lab"
+    ],
+    "questionCount": 11,
+    "searchKeywords": "vat-li-12-hat-nhan-va-phong-xa vat li hat nhan, do hut khoi, phong xa & nang luong hat nhan vat_li 12 vat li 12 hat nhan phong xa phan hach - nhiet hach cau tao, do hut khoi & nang luong lien ket nang luong phan ung hat nhan dinh luat phong xa & do phong xa phan dang & vi du mau — dang 1: do hut khoi, nang luong lien ket & nang luong phan ung hat nhan phan dang & vi du mau — dang 2: dinh luat phong xa, ti so hat con/me & xac dinh tuoi mau vat phan dang & vi du mau — dang 3: do phong xa h(t) & ung dung y hoc hat nhan phan dang & vi du mau — dang 4: hieu suat nha may dien hat nhan & cong suat phan hach bay doi don vi si song con",
+    "subjectIndex": 13,
+    "totalInSubject": 16
+  },
+  {
+    "file": "vat-li-12-khi-li-tuong-va-dang-qua-trinh.json",
+    "id": "vat-li-12-khi-li-tuong-va-dang-qua-trinh",
+    "title": "Khí lí tưởng, 3 Đẳng quá trình & Động học phân tử",
+    "subject": "vat_li",
+    "grade": "12",
+    "scope": "BOTH",
+    "duration": 22,
+    "estimatedMinutes": 22,
+    "visualModelId": "phys12-modern-lab",
+    "visualModelIds": [
+      "phys12-modern-lab"
+    ],
+    "questionCount": 11,
+    "searchKeywords": "vat-li-12-khi-li-tuong-va-dang-qua-trinh khi li tuong, 3 dang qua trinh & dong hoc phan tu vat_li 12 vat li 12 khi li tuong boyle - charles clapeyron 3 dang qua trinh (boyle, charles, dang tich) phuong trinh trang thai & clapeyron ap suat dhpt, dong nang & toc do can quan phuong phan dang & vi du mau — dang 1: ap dung 3 dang qua trinh & phuong trinh trang thai phan dang & vi du mau — dang 2: phuong trinh clapeyron & bai toan thay doi luong khi (ro ri / bom khi) phan dang & vi du mau — dang 3: chuyen doi do thi cac dang qua trinh (p-v, p-t, v-t) phan dang & vi du mau — dang 4: dong hoc phan tu, toc do can quan phuong & mat do phan tu bay doi don vi si song con",
+    "subjectIndex": 14,
+    "totalInSubject": 16
+  },
+  {
+    "file": "vat-li-12-tu-truong-va-cam-ung-dien-tu.json",
+    "id": "vat-li-12-tu-truong-va-cam-ung-dien-tu",
+    "title": "Từ trường, Cảm ứng điện từ, Máy biến áp & Sóng điện từ",
+    "subject": "vat_li",
+    "grade": "12",
+    "scope": "BOTH",
+    "duration": 22,
+    "estimatedMinutes": 22,
+    "visualModelId": "phys12-modern-lab",
+    "visualModelIds": [
+      "phys12-modern-lab"
+    ],
+    "questionCount": 11,
+    "searchKeywords": "vat-li-12-tu-truong-va-cam-ung-dien-tu tu truong, cam ung dien tu, may bien ap & song dien tu vat_li 12 vat li 12 tu truong cam ung dien tu bep tu dan ghi-ta dien luc tu & tu thong qua khung n vong dinh luat faraday – lenz & dong dien xoay chieu may bien ap li tuong & song dien tu phan dang & vi du mau — dang 1: luc tu tac dung len doan day dan & can dong dien phan dang & vi du mau — dang 2: suat dien dong cam ung & dinh luat faraday – lenz phan dang & vi du mau — dang 3: dong dien xoay chieu, gia tri hieu dung & may phat dien phan dang & vi du mau — dang 4: may bien ap li tuong & truyen tai dien nang di xa bay doi don vi si song con",
+    "subjectIndex": 15,
+    "totalInSubject": 16
+  },
+  {
+    "file": "vat-li-12-vat-li-nhiet.json",
+    "id": "vat-li-12-vat-li-nhiet",
+    "title": "Vật lí nhiệt, Định luật I Nhiệt động lực học & Chuyển thể",
+    "subject": "vat_li",
+    "grade": "12",
+    "scope": "BOTH",
+    "duration": 20,
+    "estimatedMinutes": 20,
+    "visualModelId": "phys12-modern-lab",
+    "visualModelIds": [
+      "phys12-modern-lab"
+    ],
+    "questionCount": 12,
+    "searchKeywords": "vat-li-12-vat-li-nhiet vat li nhiet, dinh luat i nhiet dong luc hoc & chuyen the vat_li 12 vat li 12 nhiet hoc noi nang chuyen the thang nhiet do & dinh luat i nhiet dong luc hoc nhiet dung rieng (doi nhiet do) nhiet nong chay rieng & nhiet hoa hoi rieng phan dang & vi du mau — dang 1: ap dung dinh luat i nhiet dong luc hoc phan dang & vi du mau — dang 2: dun nong va chuyen the nhieu giai doan phan dang & vi du mau — dang 3: can bang nhiet co chuyen the (nuoc da – nuoc nong) phan dang & vi du mau — dang 4: xu li so lieu thuc hanh do c, λ, l va do thi nhiet bay doi don vi si song con",
+    "subjectIndex": 16,
+    "totalInSubject": 16
+  },
+  {
+    "file": "hoa-hoc-10-cau-tao-nguyen-tu-va-bang-tuan-hoan.json",
+    "id": "hoa-hoc-10-cau-tao-nguyen-tu-va-bang-tuan-hoan",
+    "title": "Cấu tạo nguyên tử và Bảng tuần hoàn các nguyên tố hóa học",
+    "subject": "hoa_hoc",
+    "grade": "10",
+    "scope": "BOTH",
+    "duration": 15,
+    "estimatedMinutes": 15,
+    "visualModelId": "chem-tools-lab",
+    "visualModelIds": [
+      "chem-tools-lab",
+      "chem-lab-simulator"
+    ],
+    "questionCount": 5,
+    "searchKeywords": "hoa-hoc-10-cau-tao-nguyen-tu-va-bang-tuan-hoan cau tao nguyen tu va bang tuan hoan cac nguyen to hoa hoc hoa_hoc 10 hoa hoc 10 hsa tsa iupac cau tao nguyen tu bang tuan hoan he phuong trinh tong hat co ban ngoai le cau hinh electron cr va cu cong thuc oxide cao nhat & hop chat khi voi h day so sanh tinh acid – base cua hydroxide chu ki 3",
+    "subjectIndex": 1,
+    "totalInSubject": 28
+  },
+  {
+    "file": "hoa-hoc-10-lien-ket-hoa-hoc.json",
+    "id": "hoa-hoc-10-lien-ket-hoa-hoc",
+    "title": "Liên kết hóa học",
+    "subject": "hoa_hoc",
+    "grade": "10",
+    "scope": "BOTH",
+    "duration": 15,
+    "estimatedMinutes": 15,
+    "visualModelId": "chem-organic-3d-lab",
+    "visualModelIds": [
+      "chem-organic-3d-lab",
+      "chem-lab-simulator"
+    ],
+    "questionCount": 5,
+    "searchKeywords": "hoa-hoc-10-lien-ket-hoa-hoc lien ket hoa hoc hoa_hoc 10 hoa hoc 10 hsa tsa iupac lien ket ion cong hoa tri lien ket hydrogen phan loai lien ket theo hieu do am dien dem lien ket sigma va pi trong cong thuc cau tao dieu kien hinh thanh lien ket hydrogen cung loai",
+    "subjectIndex": 2,
+    "totalInSubject": 28
+  },
+  {
+    "file": "hoa-hoc-10-nang-luong-hoa-hoc.json",
+    "id": "hoa-hoc-10-nang-luong-hoa-hoc",
+    "title": "Năng lượng hóa học",
+    "subject": "hoa_hoc",
+    "grade": "10",
+    "scope": "BOTH",
+    "duration": 15,
+    "estimatedMinutes": 15,
+    "visualModelId": "chem-lab-simulator",
+    "visualModelIds": [
+      "chem-lab-simulator"
+    ],
+    "questionCount": 5,
+    "searchKeywords": "hoa-hoc-10-nang-luong-hoa-hoc nang luong hoa hoc hoa_hoc 10 hoa hoc 10 hsa tsa iupac enthalpy nang luong lien ket tinh bien thien enthalpy chuan theo nhiet tao thanh tinh bien thien enthalpy chuan theo nang luong lien ket bai toan nhiet luong thuc te (dun nong)",
+    "subjectIndex": 3,
+    "totalInSubject": 28
+  },
+  {
+    "file": "hoa-hoc-10-nguyen-to-nhom-halogen.json",
+    "id": "hoa-hoc-10-nguyen-to-nhom-halogen",
+    "title": "Nguyên tố nhóm Halogen",
+    "subject": "hoa_hoc",
+    "grade": "10",
+    "scope": "BOTH",
+    "duration": 15,
+    "estimatedMinutes": 15,
+    "visualModelId": "chem-lab-simulator",
+    "visualModelIds": [
+      "chem-lab-simulator"
+    ],
+    "questionCount": 5,
+    "searchKeywords": "hoa-hoc-10-nguyen-to-nhom-halogen nguyen to nhom halogen hoa_hoc 10 hoa hoc 10 hsa tsa iupac halogen halide phan ung cua chlorine voi nuoc va dung dich kiem dieu che khi chlorine trong phong thi nghiem dieu che chlorine cong nghiep & an mon thuy tinh cua hf phan biet ion halide bang agno3 va h2so4 dac",
+    "subjectIndex": 4,
+    "totalInSubject": 28
+  },
+  {
+    "file": "hoa-hoc-10-phan-ung-oxi-hoa-khu.json",
+    "id": "hoa-hoc-10-phan-ung-oxi-hoa-khu",
+    "title": "Phản ứng oxi hóa – khử",
+    "subject": "hoa_hoc",
+    "grade": "10",
+    "scope": "BOTH",
+    "duration": 15,
+    "estimatedMinutes": 15,
+    "visualModelId": "chem-lab-simulator",
+    "visualModelIds": [
+      "chem-lab-simulator"
+    ],
+    "questionCount": 5,
+    "searchKeywords": "hoa-hoc-10-phan-ung-oxi-hoa-khu phan ung oxi hoa – khu hoa_hoc 10 hoa hoc 10 hsa tsa iupac oxi hoa - khu thang bang electron quy tac xac dinh so oxi hoa dinh luat bao toan electron phan ung kim loai + acid co tinh oxi hoa manh chuan do fe2+ bang kmno4 trong moi truong h2so4",
+    "subjectIndex": 5,
+    "totalInSubject": 28
+  },
+  {
+    "file": "hoa-hoc-10-toc-do-phan-ung.json",
+    "id": "hoa-hoc-10-toc-do-phan-ung",
+    "title": "Tốc độ phản ứng hóa học",
+    "subject": "hoa_hoc",
+    "grade": "10",
+    "scope": "BOTH",
+    "duration": 15,
+    "estimatedMinutes": 15,
+    "visualModelId": "chem-lab-simulator",
+    "visualModelIds": [
+      "chem-lab-simulator"
+    ],
+    "questionCount": 5,
+    "searchKeywords": "hoa-hoc-10-toc-do-phan-ung toc do phan ung hoa hoc hoa_hoc 10 hoa hoc 10 hsa tsa iupac toc do phan ung van 't hoff toc do trung binh cua phan ung dinh luat tac dung khoi luong (phan ung don gian) quy tac he so nhiet do van 't hoff",
+    "subjectIndex": 6,
+    "totalInSubject": 28
+  },
+  {
+    "file": "hoa-hoc-11-alkane-va-alkene-alkyne.json",
+    "id": "hoa-hoc-11-alkane-va-alkene-alkyne",
+    "title": "Hydrocarbon no (Alkane) và Hydrocarbon không no (Alkene, Alkyne)",
+    "subject": "hoa_hoc",
+    "grade": "11",
+    "scope": "BOTH",
+    "duration": 16,
+    "estimatedMinutes": 16,
+    "visualModelId": "chem-organic-3d-lab",
+    "visualModelIds": [
+      "chem-organic-3d-lab",
+      "chem-lab-simulator"
+    ],
+    "questionCount": 5,
+    "searchKeywords": "hoa-hoc-11-alkane-va-alkene-alkyne hydrocarbon no (alkane) va hydrocarbon khong no (alkene, alkyne) hoa_hoc 11 hoa hoc 11 alkane alkene alkyne hsa tsa iupac phan ung cong h2 co dieu khien xuc tac cua alkyne quy tac markovnikov va cong nuoc vao alkyne nhan biet alk-1-yne va oxi hoa khong hoan toan bang kmno4",
+    "subjectIndex": 7,
+    "totalInSubject": 28
+  },
+  {
+    "file": "hoa-hoc-11-arene-benzene.json",
+    "id": "hoa-hoc-11-arene-benzene",
+    "title": "Arene (Hydrocarbon thơm)",
+    "subject": "hoa_hoc",
+    "grade": "11",
+    "scope": "BOTH",
+    "duration": 14,
+    "estimatedMinutes": 14,
+    "visualModelId": "chem-organic-3d-lab",
+    "visualModelIds": [
+      "chem-organic-3d-lab",
+      "chem-lab-simulator"
+    ],
+    "questionCount": 5,
+    "searchKeywords": "hoa-hoc-11-arene-benzene arene (hydrocarbon thom) hoa_hoc 11 hoa hoc 11 arene benzene toluene styrene hsa tsa iupac the vong vs. the nhanh cua toluene (bay dieu kien) nitro hoa toluene tao thuoc no tnt phan ung cong vao vong benzene",
+    "subjectIndex": 8,
+    "totalInSubject": 28
+  },
+  {
+    "file": "hoa-hoc-11-can-bang-le-chatelier.json",
+    "id": "hoa-hoc-11-can-bang-le-chatelier",
+    "title": "Cân bằng hóa học và Nguyên lý Le Chatelier",
+    "subject": "hoa_hoc",
+    "grade": "11",
+    "scope": "BOTH",
+    "duration": 15,
+    "estimatedMinutes": 15,
+    "visualModelId": "chem-lab-simulator",
+    "visualModelIds": [
+      "chem-lab-simulator"
+    ],
+    "questionCount": 5,
+    "searchKeywords": "hoa-hoc-11-can-bang-le-chatelier can bang hoa hoc va nguyen ly le chatelier hoa_hoc 11 hoa hoc 11 can bang hoa hoc le chatelier hsa tsa iupac bieu thuc hang so can bang kc thi nghiem chuyen dich can bang no2 / n2o4",
+    "subjectIndex": 9,
+    "totalInSubject": 28
+  },
+  {
+    "file": "hoa-hoc-11-carbonyl-va-carboxylic-acid.json",
+    "id": "hoa-hoc-11-carbonyl-va-carboxylic-acid",
+    "title": "Hợp chất Carbonyl (Aldehyde – Ketone) và Carboxylic Acid",
+    "subject": "hoa_hoc",
+    "grade": "11",
+    "scope": "BOTH",
+    "duration": 18,
+    "estimatedMinutes": 18,
+    "visualModelId": "chem-organic-3d-lab",
+    "visualModelIds": [
+      "chem-organic-3d-lab",
+      "chem-lab-simulator"
+    ],
+    "questionCount": 5,
+    "searchKeywords": "hoa-hoc-11-carbonyl-va-carboxylic-acid hop chat carbonyl (aldehyde – ketone) va carboxylic acid hoa_hoc 11 hoa hoc 11 aldehyde ketone carboxylic acid hsa tsa iupac phan ung khu hop chat carbonyl (nabh4 / lialh4) oxi hoa aldehyde (tollens va cu(oh)2/oh-) phan ung tao iodoform (nhom ch3-co-) phan ung voi nahco3 va ester hoa thuan nghich",
+    "subjectIndex": 10,
+    "totalInSubject": 28
+  },
+  {
+    "file": "hoa-hoc-11-cong-thuc-phan-tu-va-cau-tao-huu-co.json",
+    "id": "hoa-hoc-11-cong-thuc-phan-tu-va-cau-tao-huu-co",
+    "title": "Công thức phân tử và Cấu tạo hóa học hợp chất hữu cơ",
+    "subject": "hoa_hoc",
+    "grade": "11",
+    "scope": "BOTH",
+    "duration": 15,
+    "estimatedMinutes": 15,
+    "visualModelId": "chem-lab-simulator",
+    "visualModelIds": [
+      "chem-lab-simulator",
+      "chem-organic-3d-lab"
+    ],
+    "questionCount": 5,
+    "searchKeywords": "hoa-hoc-11-cong-thuc-phan-tu-va-cau-tao-huu-co cong thuc phan tu va cau tao hoa hoc hop chat huu co hoa_hoc 11 hoa hoc 11 ctpt dong dang dong phan hsa tsa iupac lap cong thuc don gian nhat tu % khoi luong tinh thang chi so nguyen tu khi da co m tu pho ms",
+    "subjectIndex": 11,
+    "totalInSubject": 28
+  },
+  {
+    "file": "hoa-hoc-11-dan-xuat-halogen-alcohol-phenol.json",
+    "id": "hoa-hoc-11-dan-xuat-halogen-alcohol-phenol",
+    "title": "Dẫn xuất Halogen – Alcohol – Phenol",
+    "subject": "hoa_hoc",
+    "grade": "11",
+    "scope": "BOTH",
+    "duration": 18,
+    "estimatedMinutes": 18,
+    "visualModelId": "chem-organic-3d-lab",
+    "visualModelIds": [
+      "chem-organic-3d-lab",
+      "chem-lab-simulator"
+    ],
+    "questionCount": 5,
+    "searchKeywords": "hoa-hoc-11-dan-xuat-halogen-alcohol-phenol dan xuat halogen – alcohol – phenol hoa_hoc 11 hoa hoc 11 dan xuat halogen alcohol phenol hsa tsa iupac thuy phan va tach hx cua dan xuat halogen (zaitsev) tach nuoc alcohol (moc 140 °c va 180 °c chuan kntt) tinh chat dac trung cua polyalcohol va phenol",
+    "subjectIndex": 12,
+    "totalInSubject": 28
+  },
+  {
+    "file": "hoa-hoc-11-nitrogen-va-sulfur.json",
+    "id": "hoa-hoc-11-nitrogen-va-sulfur",
+    "title": "Nitrogen và Sulfur",
+    "subject": "hoa_hoc",
+    "grade": "11",
+    "scope": "BOTH",
+    "duration": 18,
+    "estimatedMinutes": 18,
+    "visualModelId": "chem-lab-simulator",
+    "visualModelIds": [
+      "chem-lab-simulator"
+    ],
+    "questionCount": 5,
+    "searchKeywords": "hoa-hoc-11-nitrogen-va-sulfur nitrogen va sulfur hoa_hoc 11 hoa hoc 11 nitrogen sulfur hsa tsa iupac tong hop ammonia (haber–bosch) va san xuat hno3 (ostwald) san xuat h2so4 theo phuong phap tiep xuc (3 giai doan) tinh hao nuoc va oxi hoa cua h2so4 dac mua acid (ph < 5,6) va tinh hai mat cua so2",
+    "subjectIndex": 13,
+    "totalInSubject": 28
+  },
+  {
+    "file": "hoa-hoc-11-ph-va-chuan-do-acid-base.json",
+    "id": "hoa-hoc-11-ph-va-chuan-do-acid-base",
+    "title": "Thuyết Brønsted–Lowry, pH và Chuẩn độ Acid–Base",
+    "subject": "hoa_hoc",
+    "grade": "11",
+    "scope": "BOTH",
+    "duration": 15,
+    "estimatedMinutes": 15,
+    "visualModelId": "chem-lab-simulator",
+    "visualModelIds": [
+      "chem-lab-simulator",
+      "chem-organic-3d-lab"
+    ],
+    "questionCount": 5,
+    "searchKeywords": "hoa-hoc-11-ph-va-chuan-do-acid-base thuyet brønsted–lowry, ph va chuan do acid–base hoa_hoc 11 hoa hoc 11 acid-base ph chuan do hsa tsa iupac cong thuc tinh ph va tich so ion cua nuoc (25 °c) thuy phan muoi (na2co3 va alcl3) he thuc chuan do naoh bang hcl tai diem tuong duong",
+    "subjectIndex": 14,
+    "totalInSubject": 28
+  },
+  {
+    "file": "hoa-hoc-11-tach-biet-tinh-che-va-pho-ir-ms.json",
+    "id": "hoa-hoc-11-tach-biet-tinh-che-va-pho-ir-ms",
+    "title": "Phương pháp tách biệt, tinh chế và Phổ hồng ngoại (IR), Phổ khối lượng (MS)",
+    "subject": "hoa_hoc",
+    "grade": "11",
+    "scope": "BOTH",
+    "duration": 15,
+    "estimatedMinutes": 15,
+    "visualModelId": "chem-tools-lab",
+    "visualModelIds": [
+      "chem-tools-lab",
+      "chem-lab-simulator"
+    ],
+    "questionCount": 5,
+    "searchKeywords": "hoa-hoc-11-tach-biet-tinh-che-va-pho-ir-ms phuong phap tach biet, tinh che va pho hong ngoai (ir), pho khoi luong (ms) hoa_hoc 11 hoa hoc 11 tach biet tinh che pho ir pho ms hsa tsa iupac 4 phuong phap tach biet va tinh che hop chat huu co xac dinh phan tu khoi tu pho khoi luong (ms)",
+    "subjectIndex": 15,
+    "totalInSubject": 28
+  },
+  {
+    "file": "hoa-hoc-12-amine.json",
+    "id": "hoa-hoc-12-amine",
+    "title": "Hợp chất chứa Nitrogen: Amine",
+    "subject": "hoa_hoc",
+    "grade": "12",
+    "scope": "BOTH",
+    "duration": 15,
+    "estimatedMinutes": 15,
+    "visualModelId": "chem-lab-simulator",
+    "visualModelIds": [
+      "chem-lab-simulator"
+    ],
+    "questionCount": 10,
+    "searchKeywords": "hoa-hoc-12-amine hop chat chua nitrogen: amine hoa_hoc 12 hoa hoc 12 chuong 15 amine aniline hsa tsa iupac tinh base va phan ung tao phuc xanh lam cua alkylamine phan ung voi nitrous acid (hono) phan biet bac i alkyl vs aryl phan ung the o vong thom cua aniline phan dang & vi du mau — dang 1: amine tac dung voi dung dich acid (hcl / h2so4) phan dang & vi du mau — dang 2: dieu che aniline tu benzene va phan ung the br2 phan dang & vi du mau — dang 3: so sanh luc base va nhan biet amine bang thuoc thu",
+    "subjectIndex": 16,
+    "totalInSubject": 28
+  },
+  {
+    "file": "hoa-hoc-12-amino-acid-peptide-protein.json",
+    "id": "hoa-hoc-12-amino-acid-peptide-protein",
+    "title": "Hợp chất chứa Nitrogen: Amino acid, Peptide và Protein",
+    "subject": "hoa_hoc",
+    "grade": "12",
+    "scope": "BOTH",
+    "duration": 25,
+    "estimatedMinutes": 25,
+    "visualModelId": "chem-lab-simulator",
+    "visualModelIds": [
+      "chem-lab-simulator",
+      "chem-organic-3d-lab"
+    ],
+    "questionCount": 11,
+    "searchKeywords": "hoa-hoc-12-amino-acid-peptide-protein hop chat chua nitrogen: amino acid, peptide va protein hoa_hoc 12 hoa hoc 12 chuong 15 amino acid peptide protein enzyme hsa tsa iupac nam α-amino acid trong tam bay ester hoa amino acid trong moi truong hcl khi thuy phan peptide trong kiem phan dang & vi du mau — dang 1: amino acid tac dung noi tiep voi hcl roi naoh (hoac nguoc lai) phan dang & vi du mau — dang 2: thuy phan peptide mach ho bang kiem (bao toan khoi luong) phan dang & vi du mau — dang 3: du doan chieu dien di dua vao diem dang dien (pi)",
+    "subjectIndex": 17,
+    "totalInSubject": 28
+  },
+  {
+    "file": "hoa-hoc-12-dai-cuong-ve-kim-loai.json",
+    "id": "hoa-hoc-12-dai-cuong-ve-kim-loai",
+    "title": "Đại cương về kim loại, hợp kim và ăn mòn kim loại",
+    "subject": "hoa_hoc",
+    "grade": "12",
+    "scope": "BOTH",
+    "duration": 18,
+    "estimatedMinutes": 18,
+    "visualModelId": "chem-lab-simulator",
+    "visualModelIds": [
+      "chem-lab-simulator"
+    ],
+    "questionCount": 11,
+    "searchKeywords": "hoa-hoc-12-dai-cuong-ve-kim-loai dai cuong ve kim loai, hop kim va an mon kim loai hoa_hoc 12 hoa hoc 12 hsa tsa iupac kim loai an mon dien hoa ba phuong phap tach kim loai pho bien ba dieu kien dong thoi xay ra an mon dien hoa thanh phan hop kim & quang trong tam phan dang & vi du mau — dang 1: tang giam khoi luong khi kim loai tac dung dung dich muoi phan dang & vi du mau — dang 2: nhiet luyen khu oxide kim loai bang co / h2 / c phan dang & vi du mau — dang 3: phan biet an mon dien hoa va an mon hoa hoc",
+    "subjectIndex": 18,
+    "totalInSubject": 28
+  },
+  {
+    "file": "hoa-hoc-12-dien-phan.json",
+    "id": "hoa-hoc-12-dien-phan",
+    "title": "Điện phân dung dịch, điện phân nóng chảy và ứng dụng",
+    "subject": "hoa_hoc",
+    "grade": "12",
+    "scope": "BOTH",
+    "duration": 18,
+    "estimatedMinutes": 18,
+    "visualModelId": "chem-lab-simulator",
+    "visualModelIds": [
+      "chem-lab-simulator",
+      "chem-electrolysis-graph-lab"
+    ],
+    "questionCount": 11,
+    "searchKeywords": "hoa-hoc-12-dien-phan dien phan dung dich, dien phan nong chay va ung dung hoa_hoc 12 hoa hoc 12 hsa tsa iupac dien phan faraday dinh luat faraday tinh so mol electron trao doi thu tu uu tien dien phan tai cathode (−) va anode tro (+) dien phan nong chay al2o3 (xuc tac cryolite na3alf6) dien phan dung dich nacl bao hoa (co mang ngan & khong mang ngan) phan dang & vi du mau — dang 1: tinh luong chat dien phan theo dinh luat faraday phan dang & vi du mau — dang 2: dien phan hon hop ion / nuoc tham gia o giai doan sau phan dang & vi du mau — dang 3: san xuat nhom (dien phan nong chay al2o3) va tieu hao anode",
+    "subjectIndex": 19,
+    "totalInSubject": 28
+  },
+  {
+    "file": "hoa-hoc-12-disaccharide-va-polysaccharide.json",
+    "id": "hoa-hoc-12-disaccharide-va-polysaccharide",
+    "title": "Carbohydrate: Disaccharide và Polysaccharide",
+    "subject": "hoa_hoc",
+    "grade": "12",
+    "scope": "BOTH",
+    "duration": 20,
+    "estimatedMinutes": 20,
+    "visualModelId": "chem-lab-simulator",
+    "visualModelIds": [
+      "chem-lab-simulator"
+    ],
+    "questionCount": 10,
+    "searchKeywords": "hoa-hoc-12-disaccharide-va-polysaccharide carbohydrate: disaccharide va polysaccharide hoa_hoc 12 hoa hoc 12 chuong 14 saccharose maltose tinh bot cellulose hsa tsa iupac thuy phan disaccharide (saccharose va maltose) thuy phan polysaccharide (tinh bot va cellulose) nitro hoa cellulose (che tao thuoc sung khong khoi) phan dang & vi du mau — dang 1: thuy phan tinh bot / cellulose qua chuoi hieu suat phan dang & vi du mau — dang 2: thuy phan khong hoan toan saccharose ket hop trang bac phan dang & vi du mau — dang 3: nitro hoa cellulose dieu che cellulose trinitrate",
+    "subjectIndex": 20,
+    "totalInSubject": 28
+  },
+  {
+    "file": "hoa-hoc-12-ester-va-xa-phong-hoa.json",
+    "id": "hoa-hoc-12-ester-va-xa-phong-hoa",
+    "title": "Ester và Phản ứng xà phòng hóa",
+    "subject": "hoa_hoc",
+    "grade": "12",
+    "scope": "BOTH",
+    "duration": 20,
+    "estimatedMinutes": 20,
+    "visualModelId": "chem-organic-3d-lab",
+    "visualModelIds": [
+      "chem-organic-3d-lab",
+      "chem-lab-simulator"
+    ],
+    "questionCount": 11,
+    "searchKeywords": "hoa-hoc-12-ester-va-xa-phong-hoa ester va phan ung xa phong hoa hoa_hoc 12 hoa hoc 12 chuong 13 ester xa phong hoa hsa tsa iupac danh phap iupac cua ester thuy phan ester trong moi truong acid (thuan nghich) xa phong hoa ester thuong (mot chieu) bay 1 — ester cua phenol (ti le 1 : 2 naoh) bay 2 — ester goc vinyl (tao aldehyde) phan dang & vi du mau — dang 1: xa phong hoa ester thuong bang bao toan khoi luong phan dang & vi du mau — dang 2: ester cua phenol (ti le 1 : 2 naoh) phan dang & vi du mau — dang 3: phan ung ester hoa co hieu suat",
+    "subjectIndex": 21,
+    "totalInSubject": 28
+  },
+  {
+    "file": "hoa-hoc-12-kim-loai-chuyen-tiep.json",
+    "id": "hoa-hoc-12-kim-loai-chuyen-tiep",
+    "title": "Dãy kim loại chuyển tiếp thứ nhất và Chuẩn độ Fe2+ bằng KMnO4",
+    "subject": "hoa_hoc",
+    "grade": "12",
+    "scope": "BOTH",
+    "duration": 16,
+    "estimatedMinutes": 16,
+    "visualModelId": "chem-lab-simulator",
+    "visualModelIds": [
+      "chem-lab-simulator"
+    ],
+    "questionCount": 11,
+    "searchKeywords": "hoa-hoc-12-kim-loai-chuyen-tiep day kim loai chuyen tiep thu nhat va chuan do fe2+ bang kmno4 hoa_hoc 12 hoa hoc 12 hsa tsa iupac kim loai chuyen tiep chuan do ngoai le cau hinh electron & quy tac tao ion m(n+) phuong trinh chuan do fe2+ bang thuoc tim kmno4 (moi truong h2so4 loang) phan dang & vi du mau — dang 1: viet cau hinh electron nguyen tu va cation kim loai chuyen tiep phan dang & vi du mau — dang 2: chuan do dung dich fe2+ bang kmno4 (tinh nong do mol) phan dang & vi du mau — dang 3: xac dinh do tinh khiet mau muoi fe(ii) co pha loang dinh muc",
+    "subjectIndex": 22,
+    "totalInSubject": 28
+  },
+  {
+    "file": "hoa-hoc-12-lipid-va-chat-giat-rua.json",
+    "id": "hoa-hoc-12-lipid-va-chat-giat-rua",
+    "title": "Lipid, Chất béo và Chất giặt rửa",
+    "subject": "hoa_hoc",
+    "grade": "12",
+    "scope": "BOTH",
+    "duration": 20,
+    "estimatedMinutes": 20,
+    "visualModelId": "chem-lab-simulator",
+    "visualModelIds": [
+      "chem-lab-simulator"
+    ],
+    "questionCount": 11,
+    "searchKeywords": "hoa-hoc-12-lipid-va-chat-giat-rua lipid, chat beo va chat giat rua hoa_hoc 12 hoa hoc 12 chuong 13 lipid chat beo xa phong chat giat rua hsa tsa iupac hydrogen hoa chat beo long thanh ran xa phong hoa chat beo (ti le 1 : 3 naoh) cac acid beo va triglyceride trong tam phan dang & vi du mau — dang 1: xa phong hoa chat beo bang bao toan khoi luong phan dang & vi du mau — dang 2: chi so acid va chi so xa phong hoa cua chat beo phan dang & vi du mau — dang 3: hydrogen hoa va cong br2 vao chat beo khong no",
+    "subjectIndex": 23,
+    "totalInSubject": 28
+  },
+  {
+    "file": "hoa-hoc-12-monosaccharide-glucose-fructose.json",
+    "id": "hoa-hoc-12-monosaccharide-glucose-fructose",
+    "title": "Carbohydrate: Monosaccharide (Glucose và Fructose)",
+    "subject": "hoa_hoc",
+    "grade": "12",
+    "scope": "BOTH",
+    "duration": 18,
+    "estimatedMinutes": 18,
+    "visualModelId": "chem-organic-3d-lab",
+    "visualModelIds": [
+      "chem-organic-3d-lab",
+      "chem-lab-simulator"
+    ],
+    "questionCount": 10,
+    "searchKeywords": "hoa-hoc-12-monosaccharide-glucose-fructose carbohydrate: monosaccharide (glucose va fructose) hoa_hoc 12 hoa hoc 12 chuong 14 carbohydrate glucose fructose hsa tsa iupac oxi hoa glucose bang nuoc bromine (phan biet glucose va fructose) phan ung trang bac voi thuoc thu tollens phan ung rieng cua nhom -oh hemiacetal (dang mach vong) len men ruou va len men lactic tu glucose phan dang & vi du mau — dang 1: phan ung trang bac cua glucose va fructose phan dang & vi du mau — dang 2: phan biet va dinh luong hon hop glucose – fructose bang nuoc br2 phan dang & vi du mau — dang 3: len men ruou tu glucose va do ruou",
+    "subjectIndex": 24,
+    "totalInSubject": 28
+  },
+  {
+    "file": "hoa-hoc-12-nguyen-to-nhom-ia-iia.json",
+    "id": "hoa-hoc-12-nguyen-to-nhom-ia-iia",
+    "title": "Nguyên tố nhóm IA, nhóm IIA và Nước cứng",
+    "subject": "hoa_hoc",
+    "grade": "12",
+    "scope": "BOTH",
+    "duration": 18,
+    "estimatedMinutes": 18,
+    "visualModelId": "chem-lab-simulator",
+    "visualModelIds": [
+      "chem-lab-simulator"
+    ],
+    "questionCount": 10,
+    "searchKeywords": "hoa-hoc-12-nguyen-to-nhom-ia-iia nguyen to nhom ia, nhom iia va nuoc cung hoa_hoc 12 hoa hoc 12 hsa tsa iupac nhom ia nhom iia solvay nuoc cung quy trinh solvay san xuat nahco3 va na2co3 can bang xam thuc da voi & tao thach nhu ba dang thach cao & lam mem nuoc cung phan dang & vi du mau — dang 1: bao toan nguyen to na trong quy trinh solvay phan dang & vi du mau — dang 2: tinh luong hoa chat lam mem nuoc cung phan dang & vi du mau — dang 3: kim loai kiem / kiem tho tac dung voi h2o (bao toan electron)",
+    "subjectIndex": 25,
+    "totalInSubject": 28
+  },
+  {
+    "file": "hoa-hoc-12-phuc-chat-va-ung-dung.json",
+    "id": "hoa-hoc-12-phuc-chat-va-ung-dung",
+    "title": "Sơ lược về phức chất, phản ứng thế phối tử và ứng dụng",
+    "subject": "hoa_hoc",
+    "grade": "12",
+    "scope": "BOTH",
+    "duration": 15,
+    "estimatedMinutes": 15,
+    "visualModelId": "chem-organic-3d-lab",
+    "visualModelIds": [
+      "chem-organic-3d-lab",
+      "chem-lab-simulator"
+    ],
+    "questionCount": 10,
+    "searchKeywords": "hoa-hoc-12-phuc-chat-va-ung-dung so luoc ve phuc chat, phan ung the phoi tu va ung dung hoa_hoc 12 hoa hoc 12 hsa tsa iupac phuc chat the phoi tu dang hinh hoc co ban cua phuc chat chuoi phan ung the phoi tu doi mau cua phuc aqua cu2+ phan dang & vi du mau — dang 1: xac dinh nguyen tu trung tam, phoi tu va so phoi tri phan dang & vi du mau — dang 2: giai thich hien tuong the phoi tu va can bang tao phuc phan dang & vi du mau — dang 3: tinh toan dinh luong tao phuc va ung dung sinh hoc – y hoc",
+    "subjectIndex": 26,
+    "totalInSubject": 28
+  },
+  {
+    "file": "hoa-hoc-12-pin-dien-galvani.json",
+    "id": "hoa-hoc-12-pin-dien-galvani",
+    "title": "Pin điện Galvani và Thế điện cực chuẩn",
+    "subject": "hoa_hoc",
+    "grade": "12",
+    "scope": "BOTH",
+    "duration": 15,
+    "estimatedMinutes": 15,
+    "visualModelId": "chem-lab-simulator",
+    "visualModelIds": [
+      "chem-lab-simulator"
+    ],
+    "questionCount": 10,
+    "searchKeywords": "hoa-hoc-12-pin-dien-galvani pin dien galvani va the dien cuc chuan hoa_hoc 12 hoa hoc 12 hsa tsa iupac pin galvani the dien cuc phan ung tong quat trong pin galvani zn–cu suc dien dong chuan cua pin galvani vai tro cau muoi (kcl / kno3 bao hoa) phan dang & vi du mau — dang 1: du doan chieu phan ung oxi hoa – khu bang quy tac alpha phan dang & vi du mau — dang 2: xac dinh cuc, phuong trinh dien cuc va tinh suc dien dong chuan phan dang & vi du mau — dang 3: lien he bien thien khoi luong dien cuc khi pin hoat dong",
+    "subjectIndex": 27,
+    "totalInSubject": 28
+  },
+  {
+    "file": "hoa-hoc-12-polymer.json",
+    "id": "hoa-hoc-12-polymer",
+    "title": "Đại cương Polymer và Vật liệu Polymer",
+    "subject": "hoa_hoc",
+    "grade": "12",
+    "scope": "BOTH",
+    "duration": 25,
+    "estimatedMinutes": 25,
+    "visualModelId": "chem-lab-simulator",
+    "visualModelIds": [
+      "chem-lab-simulator"
+    ],
+    "questionCount": 10,
+    "searchKeywords": "hoa-hoc-12-polymer dai cuong polymer va vat lieu polymer hoa_hoc 12 hoa hoc 12 chuong 16 polymer chat deo to cao su keo dan hsa tsa iupac phan ung cat mach polymer (thuy phan to polyamide) phan ung giu nguyen mach polymer he so polymer hoa va dong trung hop phan dang & vi du mau — dang 1: tinh he so polymer hoa (n) va khoi luong mat xich phan dang & vi du mau — dang 2: ti le mat xich trong cao su dong trung hop (buna-s / buna-n) phan dang & vi du mau — dang 3: phan loai phan ung tong hop & bien tinh mach polymer",
+    "subjectIndex": 28,
+    "totalInSubject": 28
+  },
+  {
+    "file": "van-10-12-bien-phap-tu-tu.json",
+    "id": "van-10-12-bien-phap-tu-tu",
+    "title": "Biện pháp tu từ Từ vựng & Cú pháp (Chuẩn GDPT 2018)",
+    "subject": "ngu_van",
+    "grade": "10",
+    "scope": "BOTH",
+    "duration": 20,
+    "estimatedMinutes": 20,
+    "visualModelId": "lit-vietnamese-arena",
+    "visualModelIds": [
+      "lit-vietnamese-arena",
+      "literature-outline-lab"
+    ],
+    "questionCount": 10,
+    "searchKeywords": "van-10-12-bien-phap-tu-tu bien phap tu tu tu vung & cu phap (chuan gdpt 2018) ngu_van 10 ngu van 10-12 bien phap tu tu gdpt 2018 an du - hoan du meo vang 5 giay phan biet an du vs. hoan du",
+    "subjectIndex": 1,
+    "totalInSubject": 20
+  },
+  {
+    "file": "van-10-12-phuong-thuc-bieu-dat-va-phong-cach-ngon-ngu.json",
+    "id": "van-10-12-phuong-thuc-bieu-dat-va-phong-cach-ngon-ngu",
+    "title": "6 Phương thức biểu đạt & 6 Phong cách ngôn ngữ",
+    "subject": "ngu_van",
+    "grade": "10",
+    "scope": "BOTH",
+    "duration": 18,
+    "estimatedMinutes": 18,
+    "visualModelId": "literature-outline-lab",
+    "visualModelIds": [
+      "literature-outline-lab"
+    ],
+    "questionCount": 10,
+    "searchKeywords": "van-10-12-phuong-thuc-bieu-dat-va-phong-cach-ngon-ngu 6 phuong thuc bieu dat & 6 phong cach ngon ngu ngu_van 10 ngu van 10-12 ptbd phong cach ngon ngu hsa & tsa meo phan biet 3 cap de nham nhat",
+    "subjectIndex": 2,
+    "totalInSubject": 20
+  },
+  {
+    "file": "van-10-12-giai-ma-the-loai-van-hoc.json",
+    "id": "van-10-12-giai-ma-the-loai-van-hoc",
+    "title": "Giải mã Đặc trưng Thể loại Văn học ngoài SGK (Thơ, Truyện, Kí, Kịch)",
+    "subject": "ngu_van",
+    "grade": "11",
+    "scope": "BOTH",
+    "duration": 20,
+    "estimatedMinutes": 20,
+    "visualModelId": "literature-outline-lab",
+    "visualModelIds": [
+      "literature-outline-lab"
+    ],
+    "questionCount": 10,
+    "searchKeywords": "van-10-12-giai-ma-the-loai-van-hoc giai ma dac trung the loai van hoc ngoai sgk (tho, truyen, ki, kich) ngu_van 11 ngu van 10-12 tho - truyen ki - kich gdpt 2018 danh doi nghe thuat giua ngoi thu nhat (han tri) vs ngoi thu ba (toan tri)",
+    "subjectIndex": 3,
+    "totalInSubject": 20
+  },
+  {
+    "file": "van-10-12-thao-tac-lap-luan-va-cau-truc-nghi-luan.json",
+    "id": "van-10-12-thao-tac-lap-luan-va-cau-truc-nghi-luan",
+    "title": "6 Thao tác lập luận & Cấu trúc Văn bản Nghị luận – Thông tin",
+    "subject": "ngu_van",
+    "grade": "11",
+    "scope": "BOTH",
+    "duration": 20,
+    "estimatedMinutes": 20,
+    "visualModelId": "literature-outline-lab",
+    "visualModelIds": [
+      "literature-outline-lab"
+    ],
+    "questionCount": 10,
+    "searchKeywords": "van-10-12-thao-tac-lap-luan-va-cau-truc-nghi-luan 6 thao tac lap luan & cau truc van ban nghi luan – thong tin ngu_van 11 ngu van 10-12 thao tac lap luan nghi luan van ban thong tin phan biet giai thich vs. chung minh trong 3 giay",
+    "subjectIndex": 4,
+    "totalInSubject": 20
+  },
+  {
+    "file": "ngu-van-hsa-01.json",
+    "id": "ngu-van-hsa-01",
+    "title": "Chuyên đề HSA 01: Bắt lỗi ngữ pháp – logic – quy chiếu câu đơn",
+    "subject": "ngu_van",
+    "grade": "12",
+    "scope": "HSA_ONLY",
+    "duration": 15,
+    "estimatedMinutes": 15,
+    "visualModelId": "lit-vietnamese-arena",
+    "visualModelIds": [
+      "lit-vietnamese-arena",
+      "literature-outline-lab"
+    ],
+    "questionCount": 10,
+    "searchKeywords": "ngu-van-hsa-01 chuyen de hsa 01: bat loi ngu phap – logic – quy chieu cau don ngu_van 12 ngu van 12 hsa sua loi cau ngu phap logic quy chieu cong thuc kiem tra nong cot cau c–v quy tac tuong thich chu the trang ngu rut gon quy tac loai tru loi mo ho quy chieu kiem tra logic tap hop va dinh luong",
+    "subjectIndex": 5,
+    "totalInSubject": 20
+  },
+  {
+    "file": "ngu-van-hsa-02.json",
+    "id": "ngu-van-hsa-02",
+    "title": "Chuyên đề HSA 02: Phân biệt từ Hán Việt học thuật & hành chính dễ nhầm",
+    "subject": "ngu_van",
+    "grade": "12",
+    "scope": "HSA_ONLY",
+    "duration": 15,
+    "estimatedMinutes": 15,
+    "visualModelId": "lit-vietnamese-arena",
+    "visualModelIds": [
+      "lit-vietnamese-arena",
+      "literature-outline-lab"
+    ],
+    "questionCount": 10,
+    "searchKeywords": "ngu-van-hsa-02 chuyen de hsa 02: phan biet tu han viet hoc thuat & hanh chinh de nham ngu_van 12 ngu van 12 hsa tu han viet hoc thuat hanh chinh cong thuc chiet tu nghia han viet quy tac phan biet mai vs. mai quy tac chinh ta trung vs. chung",
+    "subjectIndex": 6,
+    "totalInSubject": 20
+  },
+  {
+    "file": "ngu-van-hsa-03.json",
+    "id": "ngu-van-hsa-03",
+    "title": "Chuyên đề HSA 03: Chọn từ/cụm từ khác nhóm nghĩa (Phễu 3 tầng)",
+    "subject": "ngu_van",
+    "grade": "12",
+    "scope": "HSA_ONLY",
+    "duration": 15,
+    "estimatedMinutes": 15,
+    "visualModelId": "lit-vietnamese-arena",
+    "visualModelIds": [
+      "lit-vietnamese-arena",
+      "literature-outline-lab"
+    ],
+    "questionCount": 10,
+    "searchKeywords": "ngu-van-hsa-03 chuyen de hsa 03: chon tu/cum tu khac nhom nghia (pheu 3 tang) ngu_van 12 ngu van 12 hsa tu khac loai pheu 3 tang ngu nghia thu tu uu tien cua pheu 3 tang kiem tra trat tu chinh – phu trong tu ghep han viet phan biet tu lay gia (tu ghep ngau hop am)",
+    "subjectIndex": 7,
+    "totalInSubject": 20
+  },
+  {
+    "file": "ngu-van-hsa-04.json",
+    "id": "ngu-van-hsa-04",
+    "title": "Chuyên đề HSA 04: Điền từ đúng sắc thái phong cách & ngữ cảnh",
+    "subject": "ngu_van",
+    "grade": "12",
+    "scope": "HSA_ONLY",
+    "duration": 15,
+    "estimatedMinutes": 15,
+    "visualModelId": "lit-vietnamese-arena",
+    "visualModelIds": [
+      "lit-vietnamese-arena",
+      "literature-outline-lab"
+    ],
+    "questionCount": 10,
+    "searchKeywords": "ngu-van-hsa-04 chuyen de hsa 04: dien tu dung sac thai phong cach & ngu canh ngu_van 12 ngu van 12 hsa dien tu sac thai phong cach collocation quy trinh 3 buoc chon tu dung ngu canh quy tac dong nhat sac thai trong cau truc song hanh tin hieu quan he tu dao chieu",
+    "subjectIndex": 8,
+    "totalInSubject": 20
+  },
+  {
+    "file": "ngu-van-hsa-05.json",
+    "id": "ngu-van-hsa-05",
+    "title": "Chuyên đề HSA 05: Đọc hiểu Thơ trữ tình & Thơ hiện đại ngoài SGK",
+    "subject": "ngu_van",
+    "grade": "12",
+    "scope": "HSA_ONLY",
+    "duration": 15,
+    "estimatedMinutes": 15,
+    "visualModelId": "lit-vietnamese-arena",
+    "visualModelIds": [
+      "lit-vietnamese-arena",
+      "literature-outline-lab",
+      "tsa-reading-split-lab"
+    ],
+    "questionCount": 10,
+    "searchKeywords": "ngu-van-hsa-05 chuyen de hsa 05: doc hieu tho tru tinh & tho hien dai ngoai sgk ngu_van 12 ngu van 12 hsa doc hieu tho tho hien dai ngoai sgk cong thuc giai ma hinh anh bieu tuong trong tho hien dai quy tac nhan dien nhanh the tho nguyen tac 3 buoc tra loi cau hoi tac dung tu tu",
+    "subjectIndex": 9,
+    "totalInSubject": 20
+  },
+  {
+    "file": "ngu-van-hsa-06.json",
+    "id": "ngu-van-hsa-06",
+    "title": "Chuyên đề HSA 06: Đọc hiểu Truyện ngắn & Kí văn học ngoài SGK",
+    "subject": "ngu_van",
+    "grade": "12",
+    "scope": "HSA_ONLY",
+    "duration": 15,
+    "estimatedMinutes": 15,
+    "visualModelId": "literature-outline-lab",
+    "visualModelIds": [
+      "literature-outline-lab"
+    ],
+    "questionCount": 10,
+    "searchKeywords": "ngu-van-hsa-06 chuyen de hsa 06: doc hieu truyen ngan & ki van hoc ngoai sgk ngu_van 12 ngu van 12 hsa doc hieu truyen ngan ki van hoc ngoai sgk phan biet ngoi ke va diem nhin tran thuat cong thuc giai ma chi tiet nghe thuat dac trung cot loi cua ki van hoc",
+    "subjectIndex": 10,
+    "totalInSubject": 20
+  },
+  {
+    "file": "ngu-van-hsa-07.json",
+    "id": "ngu-van-hsa-07",
+    "title": "Chuyên đề HSA 07: Đọc hiểu Văn nghị luận xã hội & văn học ngoài SGK",
+    "subject": "ngu_van",
+    "grade": "12",
+    "scope": "HSA_ONLY",
+    "duration": 15,
+    "estimatedMinutes": 15,
+    "visualModelId": "literature-outline-lab",
+    "visualModelIds": [
+      "literature-outline-lab"
+    ],
+    "questionCount": 10,
+    "searchKeywords": "ngu-van-hsa-07 chuyen de hsa 07: doc hieu van nghi luan xa hoi & van hoc ngoai sgk ngu_van 12 ngu van 12 hsa doc hieu nghi luan thao tac lap luan luan diem cong thuc nhan dien cau truc lap luan chuan phan biet thao tac bac bo vs. binh luan xac dinh cau chu de theo 3 kieu doan pho bien",
+    "subjectIndex": 11,
+    "totalInSubject": 20
+  },
+  {
+    "file": "ngu-van-hsa-08.json",
+    "id": "ngu-van-hsa-08",
+    "title": "Chuyên đề HSA 08: Đọc hiểu Văn bản thông tin tổng hợp & Chùm 5 câu HSA",
+    "subject": "ngu_van",
+    "grade": "12",
+    "scope": "HSA_ONLY",
+    "duration": 15,
+    "estimatedMinutes": 15,
+    "visualModelId": "literature-outline-lab",
+    "visualModelIds": [
+      "literature-outline-lab"
+    ],
+    "questionCount": 10,
+    "searchKeywords": "ngu-van-hsa-08 chuyen de hsa 08: doc hieu van ban thong tin tong hop & chum 5 cau hsa ngu_van 12 ngu van 12 hsa van ban thong tin chum 5 cau doc hieu tong hop nguyen tac 3 khong khi lam doc hieu van ban thong tin tac dung chuan cua so lieu & trich dan khoa hoc cong thuc dat nhan de / tim y chinh toan bai",
+    "subjectIndex": 12,
+    "totalInSubject": 20
+  },
+  {
+    "file": "ngu-van-tsa-01.json",
+    "id": "ngu-van-tsa-01",
+    "title": "Chuyên đề TSA 01: Đọc quét cấu trúc văn bản Khoa học – Công nghệ (800–1.000 từ)",
+    "subject": "ngu_van",
+    "grade": "12",
+    "scope": "TSA_ONLY",
+    "duration": 18,
+    "estimatedMinutes": 18,
+    "visualModelId": "literature-outline-lab",
+    "visualModelIds": [
+      "literature-outline-lab",
+      "tsa-reading-split-lab"
+    ],
+    "questionCount": 10,
+    "searchKeywords": "ngu-van-tsa-01 chuyen de tsa 01: doc quet cau truc van ban khoa hoc – cong nghe (800–1.000 tu) ngu_van 12 tsa doc hieu khoa hoc skimming & scanning van ban dai quy trinh 3 buoc doc quet van ban kh–cn nguyen tac doi chieu cap so sanh (sic vs gan) bay du bao ket luan",
+    "subjectIndex": 13,
+    "totalInSubject": 20
+  },
+  {
+    "file": "ngu-van-tsa-02.json",
+    "id": "ngu-van-tsa-02",
+    "title": "Chuyên đề TSA 02: Đọc hiểu văn bản Kinh tế – Chính sách & Số liệu (800–1.000 từ)",
+    "subject": "ngu_van",
+    "grade": "12",
+    "scope": "TSA_ONLY",
+    "duration": 18,
+    "estimatedMinutes": 18,
+    "visualModelId": "literature-outline-lab",
+    "visualModelIds": [
+      "literature-outline-lab",
+      "tsa-reading-split-lab"
+    ],
+    "questionCount": 10,
+    "searchKeywords": "ngu-van-tsa-02 chuyen de tsa 02: doc hieu van ban kinh te – chinh sach & so lieu (800–1.000 tu) ngu_van 12 tsa kinh te - chinh sach doc so lieu van ban dai cong thuc doc so lieu chinh sach co che giu nguon thu noi dia phan biet ban chat tin chi carbon chuan vs. tay xanh",
+    "subjectIndex": 14,
+    "totalInSubject": 20
+  },
+  {
+    "file": "ngu-van-tsa-03.json",
+    "id": "ngu-van-tsa-03",
+    "title": "Chuyên đề TSA 03: Chiến thuật giải bẫy Đúng/Sai All-or-Nothing Đọc hiểu TSA",
+    "subject": "ngu_van",
+    "grade": "12",
+    "scope": "TSA_ONLY",
+    "duration": 18,
+    "estimatedMinutes": 18,
+    "visualModelId": "literature-outline-lab",
+    "visualModelIds": [
+      "literature-outline-lab",
+      "tsa-reading-split-lab"
+    ],
+    "questionCount": 10,
+    "searchKeywords": "ngu-van-tsa-03 chuyen de tsa 03: chien thuat giai bay dung/sai all-or-nothing doc hieu tsa ngu_van 12 tsa dung/sai all-or-nothing chien thuat giai bay tu duy phan bien quy tac cham diem all-or-nothing cong thuc pha bay tuyet doi hoa cong thuc kiem tra nhan – qua",
+    "subjectIndex": 15,
+    "totalInSubject": 20
+  },
+  {
+    "file": "ngu-van-tsa-04.json",
+    "id": "ngu-van-tsa-04",
+    "title": "Chuyên đề TSA 04: Kỹ thuật trích xuất cụm từ giới hạn số tiếng & Kéo thả tóm tắt",
+    "subject": "ngu_van",
+    "grade": "12",
+    "scope": "TSA_ONLY",
+    "duration": 18,
+    "estimatedMinutes": 18,
+    "visualModelId": "literature-outline-lab",
+    "visualModelIds": [
+      "literature-outline-lab",
+      "tsa-reading-split-lab"
+    ],
+    "questionCount": 10,
+    "searchKeywords": "ngu-van-tsa-04 chuyen de tsa 04: ky thuat trich xuat cum tu gioi han so tieng & keo tha tom tat ngu_van 12 tsa dien tu gioi han tieng keo tha tom tat ky nang lam bai cong thuc kiem tra o dien tu gioi han tieng ban do tu noi trong keo – tha tom tat quy tac dem tieng tieng viet",
+    "subjectIndex": 16,
+    "totalInSubject": 20
+  },
+  {
+    "file": "van-10-12-chien-thuat-dien-tu-va-cau-don-hsa.json",
+    "id": "van-10-12-chien-thuat-dien-tu-va-cau-don-hsa",
+    "title": "Chiến thuật 4 Bước Điền Từ vào Chỗ Trống & Xử lý Câu Đơn HSA",
+    "subject": "ngu_van",
+    "grade": "12",
+    "scope": "HSA_ONLY",
+    "duration": 16,
+    "estimatedMinutes": 16,
+    "visualModelId": "lit-vietnamese-arena",
+    "visualModelIds": [
+      "lit-vietnamese-arena",
+      "literature-outline-lab"
+    ],
+    "questionCount": 10,
+    "searchKeywords": "van-10-12-chien-thuat-dien-tu-va-cau-don-hsa chien thuat 4 buoc dien tu vao cho trong & xu ly cau don hsa ngu_van 12 ngu van 10-12 chi hsa dien tu cho trong collocation phan biet dien tu hsa vs. dien tu tsa",
+    "subjectIndex": 17,
+    "totalInSubject": 20
+  },
+  {
+    "file": "van-10-12-chien-thuat-doc-hieu-van-ban-dai.json",
+    "id": "van-10-12-chien-thuat-doc-hieu-van-ban-dai",
+    "title": "Chiến thuật Đọc hiểu Văn bản Dài (800–1.000 từ) & Bóc bẫy 5 Dạng Câu hỏi",
+    "subject": "ngu_van",
+    "grade": "12",
+    "scope": "BOTH",
+    "duration": 22,
+    "estimatedMinutes": 22,
+    "visualModelId": "literature-outline-lab",
+    "visualModelIds": [
+      "literature-outline-lab"
+    ],
+    "questionCount": 10,
+    "searchKeywords": "van-10-12-chien-thuat-doc-hieu-van-ban-dai chien thuat doc hieu van ban dai (800–1.000 tu) & boc bay 5 dang cau hoi ngu_van 12 ngu van 10-12 skimming scanning all-or-nothing tsa luat sinh tu tsa: all-or-nothing (tat ca hoac khong)",
+    "subjectIndex": 18,
+    "totalInSubject": 20
+  },
+  {
+    "file": "van-10-12-chuan-hoa-han-viet-va-tu-khac-loai.json",
+    "id": "van-10-12-chuan-hoa-han-viet-va-tu-khac-loai",
+    "title": "Chuẩn hóa Từ Hán Việt & Thuật toán Phễu 3 Tầng Tìm Từ Khác Loại",
+    "subject": "ngu_van",
+    "grade": "12",
+    "scope": "HSA_ONLY",
+    "duration": 20,
+    "estimatedMinutes": 20,
+    "visualModelId": "lit-vietnamese-arena",
+    "visualModelIds": [
+      "lit-vietnamese-arena",
+      "literature-outline-lab"
+    ],
+    "questionCount": 10,
+    "searchKeywords": "van-10-12-chuan-hoa-han-viet-va-tu-khac-loai chuan hoa tu han viet & thuat toan pheu 3 tang tim tu khac loai ngu_van 12 ngu van 10-12 chi hsa han viet tim tu khac loai quy trinh pheu 3 tang tim tu khac loai",
+    "subjectIndex": 19,
+    "totalInSubject": 20
+  },
+  {
+    "file": "van-10-12-sua-loi-ngu-phap-logic-quy-chieu.json",
+    "id": "van-10-12-sua-loi-ngu-phap-logic-quy-chieu",
+    "title": "Sửa lỗi Sai Ngữ pháp, Logic & Quy chiếu Câu Tiếng Việt",
+    "subject": "ngu_van",
+    "grade": "12",
+    "scope": "HSA_ONLY",
+    "duration": 18,
+    "estimatedMinutes": 18,
+    "visualModelId": "lit-vietnamese-arena",
+    "visualModelIds": [
+      "lit-vietnamese-arena",
+      "literature-outline-lab"
+    ],
+    "questionCount": 10,
+    "searchKeywords": "van-10-12-sua-loi-ngu-phap-logic-quy-chieu sua loi sai ngu phap, logic & quy chieu cau tieng viet ngu_van 12 ngu van 10-12 chi hsa sua loi cau ngu phap - logic meo cat loc 3 giay (ky thuat xoa trang ngu)",
+    "subjectIndex": 20,
+    "totalInSubject": 20
+  },
+  {
+    "file": "lich-su-10-cac-cuoc-cach-mang-cong-nghiep.json",
+    "id": "lich-su-10-cac-cuoc-cach-mang-cong-nghiep",
+    "title": "Các cuộc cách mạng công nghiệp trong lịch sử thế giới",
+    "subject": "lich_su",
+    "grade": "10",
+    "scope": "HSA_ONLY",
+    "duration": 15,
+    "estimatedMinutes": 15,
+    "visualModelId": "history-master-lab",
+    "visualModelIds": [
+      "history-master-lab"
+    ],
+    "questionCount": 7,
+    "searchKeywords": "lich-su-10-cac-cuoc-cach-mang-cong-nghiep cac cuoc cach mang cong nghiep trong lich su the gioi lich_su 10 lich su 10 hsa q02 cach mang cong nghiep cong nghiep 4.0 4 buoc nhay vot luc luong san xuat moc thoi gian 4 cuoc cmcn",
+    "subjectIndex": 1,
+    "totalInSubject": 22
+  },
+  {
+    "file": "lich-su-10-hien-thuc-lich-su-va-vai-tro-su-hoc.json",
+    "id": "lich-su-10-hien-thuc-lich-su-va-vai-tro-su-hoc",
+    "title": "Hiện thực lịch sử, nhận thức lịch sử và vai trò của Sử học",
+    "subject": "lich_su",
+    "grade": "10",
+    "scope": "HSA_ONLY",
+    "duration": 15,
+    "estimatedMinutes": 15,
+    "visualModelId": "history-master-lab",
+    "visualModelIds": [
+      "history-master-lab"
+    ],
+    "questionCount": 7,
+    "searchKeywords": "lich-su-10-hien-thuc-lich-su-va-vai-tro-su-hoc hien thuc lich su, nhan thuc lich su va vai tro cua su hoc lich_su 10 lich su 10 hsa q02 su hoc di san van hoa truc thoi gian su hoc & bao ton di san hanh lang phap li di san van hoa viet nam",
+    "subjectIndex": 2,
+    "totalInSubject": 22
+  },
+  {
+    "file": "lich-su-10-van-minh-dong-nam-a-va-dai-viet.json",
+    "id": "lich-su-10-van-minh-dong-nam-a-va-dai-viet",
+    "title": "Văn minh Đông Nam Á và văn minh Đại Việt",
+    "subject": "lich_su",
+    "grade": "10",
+    "scope": "HSA_ONLY",
+    "duration": 15,
+    "estimatedMinutes": 15,
+    "visualModelId": "history-master-lab",
+    "visualModelIds": [
+      "history-master-lab"
+    ],
+    "questionCount": 7,
+    "searchKeywords": "lich-su-10-van-minh-dong-nam-a-va-dai-viet van minh dong nam a va van minh dai viet lich_su 10 lich su 10 hsa q02 dong nam a van minh dai viet tien trinh van minh dong nam a co – trung dai tien trinh van minh dai viet",
+    "subjectIndex": 3,
+    "totalInSubject": 22
+  },
+  {
+    "file": "lich-su-10-van-minh-the-gioi-co-trung-dai.json",
+    "id": "lich-su-10-van-minh-the-gioi-co-trung-dai",
+    "title": "Một số nền văn minh thế giới thời cổ – trung đại",
+    "subject": "lich_su",
+    "grade": "10",
+    "scope": "HSA_ONLY",
+    "duration": 15,
+    "estimatedMinutes": 15,
+    "visualModelId": "history-master-lab",
+    "visualModelIds": [
+      "history-master-lab"
+    ],
+    "questionCount": 7,
+    "searchKeywords": "lich-su-10-van-minh-the-gioi-co-trung-dai mot so nen van minh the gioi thoi co – trung dai lich_su 10 lich su 10 hsa q02 van minh phuong dong van minh phuong tay phuc hung tien trinh van minh phuong dong co dai tien trinh van minh phuong tay co – trung dai",
+    "subjectIndex": 4,
+    "totalInSubject": 22
+  },
+  {
+    "file": "lich-su-11-cach-mang-tu-san-va-cntb.json",
+    "id": "lich-su-11-cach-mang-tu-san-va-cntb",
+    "title": "Cách mạng tư sản và sự phát triển của chủ nghĩa tư bản",
+    "subject": "lich_su",
+    "grade": "11",
+    "scope": "HSA_ONLY",
+    "duration": 15,
+    "estimatedMinutes": 15,
+    "visualModelId": "history-master-lab",
+    "visualModelIds": [
+      "history-master-lab"
+    ],
+    "questionCount": 7,
+    "searchKeywords": "lich-su-11-cach-mang-tu-san-va-cntb cach mang tu san va su phat trien cua chu nghia tu ban lich_su 11 lich su 11 hsa q02 cach mang tu san chu nghia tu ban hien dai cac cuoc cach mang tu san tieu bieu cac giai doan phat trien cua chu nghia tu ban",
+    "subjectIndex": 5,
+    "totalInSubject": 22
+  },
+  {
+    "file": "lich-su-11-cai-cach-lon-truoc-1858.json",
+    "id": "lich-su-11-cai-cach-lon-truoc-1858",
+    "title": "Một số cuộc cải cách lớn trong lịch sử Việt Nam (trước 1858)",
+    "subject": "lich_su",
+    "grade": "11",
+    "scope": "HSA_ONLY",
+    "duration": 15,
+    "estimatedMinutes": 15,
+    "visualModelId": "history-master-lab",
+    "visualModelIds": [
+      "history-master-lab"
+    ],
+    "questionCount": 7,
+    "searchKeywords": "lich-su-11-cai-cach-lon-truoc-1858 mot so cuoc cai cach lon trong lich su viet nam (truoc 1858) lich_su 11 lich su 11 hsa q02 cai cach ho quy ly le thanh tong minh mang tien trinh 3 cuoc cai cach lon truoc nam 1858",
+    "subjectIndex": 6,
+    "totalInSubject": 22
+  },
+  {
+    "file": "lich-su-11-chien-tranh-bao-ve-to-quoc-truoc-1945.json",
+    "id": "lich-su-11-chien-tranh-bao-ve-to-quoc-truoc-1945",
+    "title": "Chiến tranh bảo vệ Tổ quốc trong lịch sử Việt Nam (trước 1945)",
+    "subject": "lich_su",
+    "grade": "11",
+    "scope": "HSA_ONLY",
+    "duration": 12,
+    "estimatedMinutes": 12,
+    "visualModelId": "history-master-lab",
+    "visualModelIds": [
+      "history-master-lab"
+    ],
+    "questionCount": 5,
+    "searchKeywords": "lich-su-11-chien-tranh-bao-ve-to-quoc-truoc-1945 chien tranh bao ve to quoc trong lich su viet nam (truoc 1945) lich_su 11 lich su 11 hsa q02 bao ve to quoc bach dang mong-nguyen cac cuoc khang chien bao ve to quoc thang loi (938 – 1789) cac cuoc khang chien khong thanh cong",
+    "subjectIndex": 7,
+    "totalInSubject": 22
+  },
+  {
+    "file": "lich-su-11-chien-tranh-giai-phong-dan-toc-truoc-1945.json",
+    "id": "lich-su-11-chien-tranh-giai-phong-dan-toc-truoc-1945",
+    "title": "Khởi nghĩa và chiến tranh giải phóng dân tộc (trước 1945)",
+    "subject": "lich_su",
+    "grade": "11",
+    "scope": "HSA_ONLY",
+    "duration": 12,
+    "estimatedMinutes": 12,
+    "visualModelId": "history-master-lab",
+    "visualModelIds": [
+      "history-master-lab"
+    ],
+    "questionCount": 5,
+    "searchKeywords": "lich-su-11-chien-tranh-giai-phong-dan-toc-truoc-1945 khoi nghia va chien tranh giai phong dan toc (truoc 1945) lich_su 11 lich su 11 hsa q02 giai phong dan toc lam son binh ngo dai cao cac cuoc khoi nghia tieu bieu thoi bac thuoc (tk i – x) chien tranh giai phong dan toc tieu bieu (tk xv & xviii)",
+    "subjectIndex": 8,
+    "totalInSubject": 22
+  },
+  {
+    "file": "lich-su-11-chu-nghia-xa-hoi-1917-den-nay.json",
+    "id": "lich-su-11-chu-nghia-xa-hoi-1917-den-nay",
+    "title": "Chủ nghĩa xã hội từ năm 1917 đến nay",
+    "subject": "lich_su",
+    "grade": "11",
+    "scope": "HSA_ONLY",
+    "duration": 15,
+    "estimatedMinutes": 15,
+    "visualModelId": "history-master-lab",
+    "visualModelIds": [
+      "history-master-lab"
+    ],
+    "questionCount": 7,
+    "searchKeywords": "lich-su-11-chu-nghia-xa-hoi-1917-den-nay chu nghia xa hoi tu nam 1917 den nay lich_su 11 lich su 11 hsa q02 cnxh lien xo doi moi hinh thanh & mo rong cnxh (1917 – 1975) cai cach, doi moi & buoc ngoat (1978 – 1991)",
+    "subjectIndex": 9,
+    "totalInSubject": 22
+  },
+  {
+    "file": "lich-su-11-chu-quyen-bien-dong.json",
+    "id": "lich-su-11-chu-quyen-bien-dong",
+    "title": "Lịch sử bảo vệ chủ quyền của Việt Nam ở Biển Đông",
+    "subject": "lich_su",
+    "grade": "11",
+    "scope": "HSA_ONLY",
+    "duration": 15,
+    "estimatedMinutes": 15,
+    "visualModelId": "history-master-lab",
+    "visualModelIds": [
+      "history-master-lab"
+    ],
+    "questionCount": 8,
+    "searchKeywords": "lich-su-11-chu-quyen-bien-dong lich su bao ve chu quyen cua viet nam o bien dong lich_su 11 lich su 11 hsa q02 bien dong hoang sa truong sa unclos 1982 xac lap & thuc thi chu quyen thoi phong kien – can dai co so phap ly & quan ly hanh chinh hien dai (1982 – 2012)",
+    "subjectIndex": 10,
+    "totalInSubject": 22
+  },
+  {
+    "file": "lich-su-11-gianh-doc-lap-dong-nam-a.json",
+    "id": "lich-su-11-gianh-doc-lap-dong-nam-a",
+    "title": "Quá trình giành độc lập dân tộc ở Đông Nam Á",
+    "subject": "lich_su",
+    "grade": "11",
+    "scope": "HSA_ONLY",
+    "duration": 15,
+    "estimatedMinutes": 15,
+    "visualModelId": "history-master-lab",
+    "visualModelIds": [
+      "history-master-lab"
+    ],
+    "questionCount": 7,
+    "searchKeywords": "lich-su-11-gianh-doc-lap-dong-nam-a qua trinh gianh doc lap dan toc o dong nam a lich_su 11 lich su 11 hsa q02 dong nam a xiem asean qua trinh xam luoc & cai cach o xiem (tk xvi – dau tk xx) gianh doc lap & tai thiet (1945 – thap nien 70 tk xx)",
+    "subjectIndex": 11,
+    "totalInSubject": 22
+  },
+  {
+    "file": "lich-su-12-asean-nhung-chang-duong-lich-su.json",
+    "id": "lich-su-12-asean-nhung-chang-duong-lich-su",
+    "title": "ASEAN: Những chặng đường lịch sử",
+    "subject": "lich_su",
+    "grade": "12",
+    "scope": "HSA_ONLY",
+    "duration": 15,
+    "estimatedMinutes": 15,
+    "visualModelId": "history-master-lab",
+    "visualModelIds": [
+      "history-master-lab"
+    ],
+    "questionCount": 10,
+    "searchKeywords": "lich-su-12-asean-nhung-chang-duong-lich-su asean: nhung chang duong lich su lich_su 12 lich su 12 hsa q02 asean cong dong asean asean 2045 timor-leste 4 giai doan phat trien cua asean (1967–nay) buoc ngoat cap nhat thuc te asean (2025–2026)",
+    "subjectIndex": 12,
+    "totalInSubject": 22
+  },
+  {
+    "file": "lich-su-12-bao-ve-to-quoc-sau-1975.json",
+    "id": "lich-su-12-bao-ve-to-quoc-sau-1975",
+    "title": "Đấu tranh bảo vệ Tổ quốc từ sau tháng 4/1975 đến nay",
+    "subject": "lich_su",
+    "grade": "12",
+    "scope": "HSA_ONLY",
+    "duration": 15,
+    "estimatedMinutes": 15,
+    "visualModelId": "history-master-lab",
+    "visualModelIds": [
+      "history-master-lab"
+    ],
+    "questionCount": 9,
+    "searchKeywords": "lich-su-12-bao-ve-to-quoc-sau-1975 dau tranh bao ve to quoc tu sau thang 4/1975 den nay lich_su 12 lich su 12 hsa q02 bao ve to quoc sau 1975 bien gioi tay nam bien gioi phia bac chu quyen bien dao bao ve bien gioi tay nam (1975–1979) bao ve bien gioi phia bac (1979–1989) dau tranh bao ve chu quyen bien, dao",
+    "subjectIndex": 13,
+    "totalInSubject": 22
+  },
+  {
+    "file": "lich-su-12-cach-mang-thang-tam-1945.json",
+    "id": "lich-su-12-cach-mang-thang-tam-1945",
+    "title": "Cách mạng tháng Tám năm 1945",
+    "subject": "lich_su",
+    "grade": "12",
+    "scope": "HSA_ONLY",
+    "duration": 15,
+    "estimatedMinutes": 15,
+    "visualModelId": "history-master-lab",
+    "visualModelIds": [
+      "history-master-lab"
+    ],
+    "questionCount": 10,
+    "searchKeywords": "lich-su-12-cach-mang-thang-tam-1945 cach mang thang tam nam 1945 lich_su 12 lich su 12 hsa q02 cach mang thang tam 1945 tuyen ngon doc lap thoi co tu cao trao khang nhat den thoi co tong khoi nghia (1945) tien trinh gianh chinh quyen toan quoc (14/8 – 2/9/1945)",
+    "subjectIndex": 14,
+    "totalInSubject": 22
+  },
+  {
+    "file": "lich-su-12-cong-cuoc-doi-moi-1986-den-nay.json",
+    "id": "lich-su-12-cong-cuoc-doi-moi-1986-den-nay",
+    "title": "Công cuộc Đổi mới ở Việt Nam từ năm 1986 đến nay",
+    "subject": "lich_su",
+    "grade": "12",
+    "scope": "HSA_ONLY",
+    "duration": 15,
+    "estimatedMinutes": 15,
+    "visualModelId": "history-master-lab",
+    "visualModelIds": [
+      "history-master-lab"
+    ],
+    "questionCount": 10,
+    "searchKeywords": "lich-su-12-cong-cuoc-doi-moi-1986-den-nay cong cuoc doi moi o viet nam tu nam 1986 den nay lich_su 12 lich su 12 hsa q02 cong cuoc doi moi 1986 dai hoi vi dai hoi xiv ky nguyen vuon minh khoi dau doi moi & thoat khung hoang (1986–1995) day manh cnh–hdh & hoi nhap sau rong (1996–2025) buoc ngoat dai hoi xiv (thang 1/2026)",
+    "subjectIndex": 15,
+    "totalInSubject": 22
+  },
+  {
+    "file": "lich-su-12-ho-chi-minh-trong-lich-su.json",
+    "id": "lich-su-12-ho-chi-minh-trong-lich-su",
+    "title": "Hồ Chí Minh trong lịch sử Việt Nam",
+    "subject": "lich_su",
+    "grade": "12",
+    "scope": "HSA_ONLY",
+    "duration": 15,
+    "estimatedMinutes": 15,
+    "visualModelId": "history-master-lab",
+    "visualModelIds": [
+      "history-master-lab"
+    ],
+    "questionCount": 9,
+    "searchKeywords": "lich-su-12-ho-chi-minh-trong-lich-su ho chi minh trong lich su viet nam lich_su 12 lich su 12 hsa q02 ho chi minh anh hung giai phong dan toc nha van hoa kiet xuat unesco 24c/18.65 hanh trinh tim duong cuu nuoc & lap dang (1911–1930) lanh dao gianh doc lap & khang chien (1941–1969) ton vinh tam voc quoc te (unesco 1987)",
+    "subjectIndex": 16,
+    "totalInSubject": 22
+  },
+  {
+    "file": "lich-su-12-khang-chien-chong-my-1954-1968.json",
+    "id": "lich-su-12-khang-chien-chong-my-1954-1968",
+    "title": "Kháng chiến chống Mỹ, cứu nước (1954–1968)",
+    "subject": "lich_su",
+    "grade": "12",
+    "scope": "HSA_ONLY",
+    "duration": 15,
+    "estimatedMinutes": 15,
+    "visualModelId": "history-master-lab",
+    "visualModelIds": [
+      "history-master-lab"
+    ],
+    "questionCount": 9,
+    "searchKeywords": "lich-su-12-khang-chien-chong-my-1954-1968 khang chien chong my, cuu nuoc (1954–1968) lich_su 12 lich su 12 hsa q02 khang chien chong my 1954–1968 dong khoi mau than 1968 tu dong khoi den danh bai chien tranh dac biet & chien tranh cuc bo (1959–1968)",
+    "subjectIndex": 17,
+    "totalInSubject": 22
+  },
+  {
+    "file": "lich-su-12-khang-chien-chong-my-1969-1975.json",
+    "id": "lich-su-12-khang-chien-chong-my-1969-1975",
+    "title": "Kháng chiến chống Mỹ, cứu nước (1969–1975)",
+    "subject": "lich_su",
+    "grade": "12",
+    "scope": "HSA_ONLY",
+    "duration": 15,
+    "estimatedMinutes": 15,
+    "visualModelId": "history-master-lab",
+    "visualModelIds": [
+      "history-master-lab"
+    ],
+    "questionCount": 10,
+    "searchKeywords": "lich-su-12-khang-chien-chong-my-1969-1975 khang chien chong my, cuu nuoc (1969–1975) lich_su 12 lich su 12 hsa q02 khang chien chong my 1969–1975 hiep dinh pa-ri xuan 1975 danh bai viet nam hoa chien tranh & ky hiep dinh pa-ri (1969–1973) tong tien cong va noi day xuan 1975",
+    "subjectIndex": 18,
+    "totalInSubject": 22
+  },
+  {
+    "file": "lich-su-12-khang-chien-chong-phap-1945-1950.json",
+    "id": "lich-su-12-khang-chien-chong-phap-1945-1950",
+    "title": "Kháng chiến chống thực dân Pháp (1945–1950)",
+    "subject": "lich_su",
+    "grade": "12",
+    "scope": "HSA_ONLY",
+    "duration": 15,
+    "estimatedMinutes": 15,
+    "visualModelId": "history-master-lab",
+    "visualModelIds": [
+      "history-master-lab"
+    ],
+    "questionCount": 10,
+    "searchKeywords": "lich-su-12-khang-chien-chong-phap-1945-1950 khang chien chong thuc dan phap (1945–1950) lich_su 12 lich su 12 hsa q02 khang chien chong phap 1945–1950 viet bac 1947 bien gioi 1950 bao ve chinh quyen & phat dong toan quoc khang chien (1945–1946) chuyen the chien luoc (1947–1950)",
+    "subjectIndex": 19,
+    "totalInSubject": 22
+  },
+  {
+    "file": "lich-su-12-khang-chien-chong-phap-1951-1954.json",
+    "id": "lich-su-12-khang-chien-chong-phap-1951-1954",
+    "title": "Kháng chiến chống thực dân Pháp (1951–1954)",
+    "subject": "lich_su",
+    "grade": "12",
+    "scope": "HSA_ONLY",
+    "duration": 15,
+    "estimatedMinutes": 15,
+    "visualModelId": "history-master-lab",
+    "visualModelIds": [
+      "history-master-lab"
+    ],
+    "questionCount": 9,
+    "searchKeywords": "lich-su-12-khang-chien-chong-phap-1951-1954 khang chien chong thuc dan phap (1951–1954) lich_su 12 lich su 12 hsa q02 khang chien chong phap 1951–1954 dien bien phu gio-ne-vo buoc phat trien toan dien & quyet chien chien luoc (1951–1954)",
+    "subjectIndex": 20,
+    "totalInSubject": 22
+  },
+  {
+    "file": "lich-su-12-lich-su-doi-ngoai-can-hien-dai.json",
+    "id": "lich-su-12-lich-su-doi-ngoai-can-hien-dai",
+    "title": "Lịch sử đối ngoại của Việt Nam thời cận – hiện đại",
+    "subject": "lich_su",
+    "grade": "12",
+    "scope": "HSA_ONLY",
+    "duration": 15,
+    "estimatedMinutes": 15,
+    "visualModelId": "history-master-lab",
+    "visualModelIds": [
+      "history-master-lab"
+    ],
+    "questionCount": 9,
+    "searchKeywords": "lich-su-12-lich-su-doi-ngoai-can-hien-dai lich su doi ngoai cua viet nam thoi can – hien dai lich_su 12 lich su 12 hsa q02 doi ngoai viet nam hiep dinh gio-ne-vo hiep dinh pa-ri ngoai giao cay tre 16 doi tac chien luoc toan dien doi ngoai gianh doc lap & khang chien (dau tk xx – 1975) pha the bao vay & hoi nhap da phuong (1975–2025) dinh cao vi the doi ngoai (cuoi nam 2026)",
+    "subjectIndex": 21,
+    "totalInSubject": 22
+  },
+  {
+    "file": "lich-su-12-the-gioi-trong-va-sau-chien-tranh-lanh.json",
+    "id": "lich-su-12-the-gioi-trong-va-sau-chien-tranh-lanh",
+    "title": "Thế giới trong và sau Chiến tranh lạnh",
+    "subject": "lich_su",
+    "grade": "12",
+    "scope": "HSA_ONLY",
+    "duration": 15,
+    "estimatedMinutes": 15,
+    "visualModelId": "history-master-lab",
+    "visualModelIds": [
+      "history-master-lab"
+    ],
+    "questionCount": 9,
+    "searchKeywords": "lich-su-12-the-gioi-trong-va-sau-chien-tranh-lanh the gioi trong va sau chien tranh lanh lich_su 12 lich su 12 hsa q02 trat tu hai cuc i-an-ta chien tranh lanh lien hop quoc da cuc hinh thanh trat tu hai cuc & lien hop quoc (1945) dien bien & cham dut chien tranh lanh (1947–1991)",
+    "subjectIndex": 22,
+    "totalInSubject": 22
+  },
+  {
+    "file": "dia-li-10-chuyen-de-01-trai-dat-thach-quyen.json",
+    "id": "dia-li-10-chuyen-de-01-trai-dat-thach-quyen",
+    "title": "Chuyên đề 1: Hệ quả chuyển động của Trái Đất và Cấu trúc Thạch quyển",
+    "subject": "dia_li",
+    "grade": "10",
+    "scope": "HSA_ONLY",
+    "duration": 15,
+    "estimatedMinutes": 15,
+    "visualModelId": "geography-atlas-lab",
+    "visualModelIds": [
+      "geography-atlas-lab"
+    ],
+    "questionCount": 7,
+    "searchKeywords": "dia-li-10-chuyen-de-01-trai-dat-thach-quyen chuyen de 1: he qua chuyen dong cua trai dat va cau truc thach quyen dia_li 10 dia li lop 10 chuyen de 1 hsa q03 goc nhap xa 12h trua & gio mui quoc te",
+    "subjectIndex": 1,
+    "totalInSubject": 24
+  },
+  {
+    "file": "dia-li-10-chuyen-de-02-khi-quyen-thuy-quyen.json",
+    "id": "dia-li-10-chuyen-de-02-khi-quyen-thuy-quyen",
+    "title": "Chuyên đề 2: Khí quyển và Thủy quyển",
+    "subject": "dia_li",
+    "grade": "10",
+    "scope": "HSA_ONLY",
+    "duration": 15,
+    "estimatedMinutes": 15,
+    "visualModelId": "geography-atlas-lab",
+    "visualModelIds": [
+      "geography-atlas-lab"
+    ],
+    "questionCount": 7,
+    "searchKeywords": "dia-li-10-chuyen-de-02-khi-quyen-thuy-quyen chuyen de 2: khi quyen va thuy quyen dia_li 10 dia li lop 10 chuyen de 2 hsa q03 bien thien nhiet do theo hieu ung phon",
+    "subjectIndex": 2,
+    "totalInSubject": 24
+  },
+  {
+    "file": "dia-li-10-chuyen-de-03-tho-nhuong-sinh-quyen-quy-luat.json",
+    "id": "dia-li-10-chuyen-de-03-tho-nhuong-sinh-quyen-quy-luat",
+    "title": "Chuyên đề 3: Thổ nhưỡng, Sinh quyển và Các quy luật của Vỏ địa lí",
+    "subject": "dia_li",
+    "grade": "10",
+    "scope": "HSA_ONLY",
+    "duration": 15,
+    "estimatedMinutes": 15,
+    "visualModelId": "geography-atlas-lab",
+    "visualModelIds": [
+      "geography-atlas-lab"
+    ],
+    "questionCount": 7,
+    "searchKeywords": "dia-li-10-chuyen-de-03-tho-nhuong-sinh-quyen-quy-luat chuyen de 3: tho nhuong, sinh quyen va cac quy luat cua vo dia li dia_li 10 dia li lop 10 chuyen de 3 hsa q03 hai quy luat phan hoa khong gian vo dia li",
+    "subjectIndex": 3,
+    "totalInSubject": 24
+  },
+  {
+    "file": "dia-li-10-chuyen-de-04-dan-cu-do-thi-hoa-nguon-luc.json",
+    "id": "dia-li-10-chuyen-de-04-dan-cu-do-thi-hoa-nguon-luc",
+    "title": "Chuyên đề 4: Địa lí Dân cư, Đô thị hóa và Các nguồn lực phát triển kinh tế – xã hội",
+    "subject": "dia_li",
+    "grade": "10",
+    "scope": "HSA_ONLY",
+    "duration": 15,
+    "estimatedMinutes": 15,
+    "visualModelId": "geography-atlas-lab",
+    "visualModelIds": [
+      "geography-atlas-lab"
+    ],
+    "questionCount": 7,
+    "searchKeywords": "dia-li-10-chuyen-de-04-dan-cu-do-thi-hoa-nguon-luc chuyen de 4: dia li dan cu, do thi hoa va cac nguon luc phat trien kinh te – xa hoi dia_li 10 dia li lop 10 chuyen de 4 hsa q03 gia tang tu nhien & mat do dan so",
+    "subjectIndex": 4,
+    "totalInSubject": 24
+  },
+  {
+    "file": "dia-li-10-ky-nang-bieu-do-va-10-cong-thuc-phan-1.json",
+    "id": "dia-li-10-ky-nang-bieu-do-va-10-cong-thuc-phan-1",
+    "title": "Kỹ năng Nhận diện 5 Loại Biểu đồ & 10 Công thức Tính nhanh Địa lí (Phần 1: Địa lí Toán học & Nhận diện 5 Biểu đồ)",
+    "subject": "dia_li",
+    "grade": "10",
+    "scope": "HSA_ONLY",
+    "duration": 15,
+    "estimatedMinutes": 15,
+    "visualModelId": "geography-atlas-lab",
+    "visualModelIds": [
+      "geography-atlas-lab"
+    ],
+    "questionCount": 5,
+    "searchKeywords": "dia-li-10-ky-nang-bieu-do-va-10-cong-thuc-phan-1 ky nang nhan dien 5 loai bieu do & 10 cong thuc tinh nhanh dia li (phan 1: dia li toan hoc & nhan dien 5 bieu do) dia_li 10 dia li bieu do dia li toan hoc gio mui goc nhap xa gio dia phuong & gio mui goc nhap xa luc 12h trua ban kinh bieu do tron quy mo & co cau",
+    "subjectIndex": 5,
+    "totalInSubject": 24
+  },
+  {
+    "file": "dia-li-10-ky-nang-bieu-do-va-10-cong-thuc-phan-2.json",
+    "id": "dia-li-10-ky-nang-bieu-do-va-10-cong-thuc-phan-2",
+    "title": "Kỹ năng Nhận diện 5 Loại Biểu đồ & 10 Công thức Tính nhanh Địa lí (Phần 2: 10 Công thức Tính nhanh & Số liệu 2024–2025)",
+    "subject": "dia_li",
+    "grade": "10",
+    "scope": "HSA_ONLY",
+    "duration": 15,
+    "estimatedMinutes": 15,
+    "visualModelId": "geography-atlas-lab",
+    "visualModelIds": [
+      "geography-atlas-lab"
+    ],
+    "questionCount": 5,
+    "searchKeywords": "dia-li-10-ky-nang-bieu-do-va-10-cong-thuc-phan-2 ky nang nhan dien 5 loai bieu do & 10 cong thuc tinh nhanh dia li (phan 2: 10 cong thuc tinh nhanh & so lieu 2024–2025) dia_li 10 dia li cong thuc dia li tinh toan so lieu tra loi ngan mat do dan so & ti suat gia tang tu nhien nang suat, bqlt & binh quan dien can can xnk, ti trong & toc do tang truong",
+    "subjectIndex": 6,
+    "totalInSubject": 24
+  },
+  {
+    "file": "dia-li-10-ma-tran-va-6-bay-de-thi-phan-1.json",
+    "id": "dia-li-10-ma-tran-va-6-bay-de-thi-phan-1",
+    "title": "Giải mã Ma trận Đề thi Địa lí (THPT & HSA) và 6 Bẫy Từ Khóa (Phần 1: Cấu trúc Đề thi & Chiến thuật Làm bài)",
+    "subject": "dia_li",
+    "grade": "10",
+    "scope": "HSA_ONLY",
+    "duration": 15,
+    "estimatedMinutes": 15,
+    "visualModelId": "geography-atlas-lab",
+    "visualModelIds": [
+      "geography-atlas-lab"
+    ],
+    "questionCount": 5,
+    "searchKeywords": "dia-li-10-ma-tran-va-6-bay-de-thi-phan-1 giai ma ma tran de thi dia li (thpt & hsa) va 6 bay tu khoa (phan 1: cau truc de thi & chien thuat lam bai) dia_li 10 dia li ma tran de thi hsa q03 chien thuat thi co cau diem tot nghiep thpt (10,0 diem) phan bo khoi lop trong hsa dia li",
+    "subjectIndex": 7,
+    "totalInSubject": 24
+  },
+  {
+    "file": "dia-li-10-ma-tran-va-6-bay-de-thi-phan-2.json",
+    "id": "dia-li-10-ma-tran-va-6-bay-de-thi-phan-2",
+    "title": "Giải mã Ma trận Đề thi Địa lí (THPT & HSA) và 6 Bẫy Từ Khóa (Phần 2: 6 Bẫy Kinh Điển & Cách Hóa Giải)",
+    "subject": "dia_li",
+    "grade": "10",
+    "scope": "HSA_ONLY",
+    "duration": 15,
+    "estimatedMinutes": 15,
+    "visualModelId": "geography-atlas-lab",
+    "visualModelIds": [
+      "geography-atlas-lab"
+    ],
+    "questionCount": 5,
+    "searchKeywords": "dia-li-10-ma-tran-va-6-bay-de-thi-phan-2 giai ma ma tran de thi dia li (thpt & hsa) va 6 bay tu khoa (phan 2: 6 bay kinh dien & cach hoa giai) dia_li 10 dia li chong bay hsa q03 thuat ngu nong nghiep phan biet quy mo vs. toc do tang truong he so bien thien nhiet hieu ung phon",
+    "subjectIndex": 8,
+    "totalInSubject": 24
+  },
+  {
+    "file": "dia-li-11-chuyen-de-05-toan-cau-hoa-khu-vuc-hoa-phan-1.json",
+    "id": "dia-li-11-chuyen-de-05-toan-cau-hoa-khu-vuc-hoa-phan-1",
+    "title": "Chuyên đề 5: Toàn cầu hóa, Khu vực hóa kinh tế và An ninh toàn cầu (Phần 1: Toàn cầu hóa, Khu vực hóa & Các Tổ chức Quốc tế)",
+    "subject": "dia_li",
+    "grade": "11",
+    "scope": "HSA_ONLY",
+    "duration": 15,
+    "estimatedMinutes": 15,
+    "visualModelId": "geography-atlas-lab",
+    "visualModelIds": [
+      "geography-atlas-lab"
+    ],
+    "questionCount": 5,
+    "searchKeywords": "dia-li-11-chuyen-de-05-toan-cau-hoa-khu-vuc-hoa-phan-1 chuyen de 5: toan cau hoa, khu vuc hoa kinh te va an ninh toan cau (phan 1: toan cau hoa, khu vuc hoa & cac to chuc quoc te) dia_li 11 dia li lop 11 chuyen de 5 toan cau hoa hsa q03 thuong mai quoc te & toan cau hoa ti trong thanh phan thuong mai toan cau",
+    "subjectIndex": 9,
+    "totalInSubject": 24
+  },
+  {
+    "file": "dia-li-11-chuyen-de-05-toan-cau-hoa-khu-vuc-hoa-phan-2.json",
+    "id": "dia-li-11-chuyen-de-05-toan-cau-hoa-khu-vuc-hoa-phan-2",
+    "title": "Chuyên đề 5: Toàn cầu hóa, Khu vực hóa kinh tế và An ninh toàn cầu (Phần 2: 4 Vấn đề An ninh Phi truyền thống)",
+    "subject": "dia_li",
+    "grade": "11",
+    "scope": "HSA_ONLY",
+    "duration": 15,
+    "estimatedMinutes": 15,
+    "visualModelId": "geography-atlas-lab",
+    "visualModelIds": [
+      "geography-atlas-lab"
+    ],
+    "questionCount": 5,
+    "searchKeywords": "dia-li-11-chuyen-de-05-toan-cau-hoa-khu-vuc-hoa-phan-2 chuyen de 5: toan cau hoa, khu vuc hoa kinh te va an ninh toan cau (phan 2: 4 van de an ninh phi truyen thong) dia_li 11 dia li lop 11 chuyen de 5 an ninh toan cau hsa q03 ti le giam / tang hien tuong toan cau 4 tru cot an ninh phi truyen thong",
+    "subjectIndex": 10,
+    "totalInSubject": 24
+  },
+  {
+    "file": "dia-li-11-chuyen-de-06-cac-khu-vuc-va-nen-kinh-te-lon-phan-1.json",
+    "id": "dia-li-11-chuyen-de-06-cac-khu-vuc-va-nen-kinh-te-lon-phan-1",
+    "title": "Chuyên đề 6: Địa lí các Khu vực và Nền kinh tế lớn (Phần 1: 4 Khu vực trọng tâm — Mỹ La-tinh, EU, Đông Nam Á & Tây Nam Á)",
+    "subject": "dia_li",
+    "grade": "11",
+    "scope": "HSA_ONLY",
+    "duration": 15,
+    "estimatedMinutes": 15,
+    "visualModelId": "geography-atlas-lab",
+    "visualModelIds": [
+      "geography-atlas-lab"
+    ],
+    "questionCount": 5,
+    "searchKeywords": "dia-li-11-chuyen-de-06-cac-khu-vuc-va-nen-kinh-te-lon-phan-1 chuyen de 6: dia li cac khu vuc va nen kinh te lon (phan 1: 4 khu vuc trong tam — my la-tinh, eu, dong nam a & tay nam a) dia_li 11 dia li lop 11 chuyen de 6 khu vuc kinh te hsa q03 phan biet eu-27 va eurozone-21 asean mo rong 11 thanh vien",
+    "subjectIndex": 11,
+    "totalInSubject": 24
+  },
+  {
+    "file": "dia-li-11-chuyen-de-06-cac-khu-vuc-va-nen-kinh-te-lon-phan-2.json",
+    "id": "dia-li-11-chuyen-de-06-cac-khu-vuc-va-nen-kinh-te-lon-phan-2",
+    "title": "Chuyên đề 6: Địa lí các Khu vực và Nền kinh tế lớn (Phần 2: 6 Nền kinh tế Trụ cột — Mỹ, Nga, Nhật, Trung, Úc, Nam Phi)",
+    "subject": "dia_li",
+    "grade": "11",
+    "scope": "HSA_ONLY",
+    "duration": 15,
+    "estimatedMinutes": 15,
+    "visualModelId": "geography-atlas-lab",
+    "visualModelIds": [
+      "geography-atlas-lab"
+    ],
+    "questionCount": 5,
+    "searchKeywords": "dia-li-11-chuyen-de-06-cac-khu-vuc-va-nen-kinh-te-lon-phan-2 chuyen de 6: dia li cac khu vuc va nen kinh te lon (phan 2: 6 nen kinh te tru cot — my, nga, nhat, trung, uc, nam phi) dia_li 11 dia li lop 11 chuyen de 6 cuong quoc kinh te hsa q03 bay phan bo khong gian dong – tay gdp binh quan dau nguoi",
+    "subjectIndex": 12,
+    "totalInSubject": 24
+  },
+  {
+    "file": "dia-li-12-chuyen-de-07-vi-tri-34-tinh-va-thien-nhien-am-gio-mua-phan-1.json",
+    "id": "dia-li-12-chuyen-de-07-vi-tri-34-tinh-va-thien-nhien-am-gio-mua-phan-1",
+    "title": "Chuyên đề 7: Vị trí địa lí, Phạm vi lãnh thổ và Thiên nhiên nhiệt đới ẩm gió mùa (Phần 1: Vị trí địa lí, 34 Tỉnh/TP & Vùng biển)",
+    "subject": "dia_li",
+    "grade": "12",
+    "scope": "HSA_ONLY",
+    "duration": 15,
+    "estimatedMinutes": 15,
+    "visualModelId": "geography-atlas-lab",
+    "visualModelIds": [
+      "geography-atlas-lab"
+    ],
+    "questionCount": 5,
+    "searchKeywords": "dia-li-12-chuyen-de-07-vi-tri-34-tinh-va-thien-nhien-am-gio-mua-phan-1 chuyen de 7: vi tri dia li, pham vi lanh tho va thien nhien nhiet doi am gio mua (phan 1: vi tri dia li, 34 tinh/tp & vung bien) dia_li 12 dia li lop 12 chuyen de 7 34 tinh thanh hsa q03 co cau hanh chinh moi theo nq 202/2025/qh15 5 bo phan vung bien viet nam",
+    "subjectIndex": 13,
+    "totalInSubject": 24
+  },
+  {
+    "file": "dia-li-12-chuyen-de-07-vi-tri-34-tinh-va-thien-nhien-am-gio-mua-phan-2.json",
+    "id": "dia-li-12-chuyen-de-07-vi-tri-34-tinh-va-thien-nhien-am-gio-mua-phan-2",
+    "title": "Chuyên đề 7: Vị trí địa lí, Phạm vi lãnh thổ và Thiên nhiên nhiệt đới ẩm gió mùa (Phần 2: Cơ chế Gió mùa & 4 Thành phần Tự nhiên)",
+    "subject": "dia_li",
+    "grade": "12",
+    "scope": "HSA_ONLY",
+    "duration": 15,
+    "estimatedMinutes": 15,
+    "visualModelId": "geography-atlas-lab",
+    "visualModelIds": [
+      "geography-atlas-lab"
+    ],
+    "questionCount": 5,
+    "searchKeywords": "dia-li-12-chuyen-de-07-vi-tri-34-tinh-va-thien-nhien-am-gio-mua-phan-2 chuyen de 7: vi tri dia li, pham vi lanh tho va thien nhien nhiet doi am gio mua (phan 2: co che gio mua & 4 thanh phan tu nhien) dia_li 12 dia li lop 12 chuyen de 7 gio mua hsa q03 can bang am co che 2 giai doan gio mua tay nam",
+    "subjectIndex": 14,
+    "totalInSubject": 24
+  },
+  {
+    "file": "dia-li-12-chuyen-de-08-phan-hoa-thien-nhien-va-tai-nguyen-phan-1.json",
+    "id": "dia-li-12-chuyen-de-08-phan-hoa-thien-nhien-va-tai-nguyen-phan-1",
+    "title": "Chuyên đề 8: Sự phân hóa đa dạng của thiên nhiên và Vấn đề sử dụng hợp lí tài nguyên (Phần 1: Phân hóa Bắc – Nam, Đông – Tây & 3 Đai cao)",
+    "subject": "dia_li",
+    "grade": "12",
+    "scope": "HSA_ONLY",
+    "duration": 15,
+    "estimatedMinutes": 15,
+    "visualModelId": "geography-atlas-lab",
+    "visualModelIds": [
+      "geography-atlas-lab"
+    ],
+    "questionCount": 5,
+    "searchKeywords": "dia-li-12-chuyen-de-08-phan-hoa-thien-nhien-va-tai-nguyen-phan-1 chuyen de 8: su phan hoa da dang cua thien nhien va van de su dung hop li tai nguyen (phan 1: phan hoa bac – nam, dong – tay & 3 dai cao) dia_li 12 dia li lop 12 chuyen de 8 phan hoa thien nhien hsa q03 3 dai cao tu nhien viet nam bien thien nhiet do theo do cao & phon",
+    "subjectIndex": 15,
+    "totalInSubject": 24
+  },
+  {
+    "file": "dia-li-12-chuyen-de-08-phan-hoa-thien-nhien-va-tai-nguyen-phan-2.json",
+    "id": "dia-li-12-chuyen-de-08-phan-hoa-thien-nhien-va-tai-nguyen-phan-2",
+    "title": "Chuyên đề 8: Sự phân hóa đa dạng của thiên nhiên và Vấn đề sử dụng hợp lí tài nguyên (Phần 2: Tài nguyên Rừng, Đa dạng sinh học & Thiên tai)",
+    "subject": "dia_li",
+    "grade": "12",
+    "scope": "HSA_ONLY",
+    "duration": 15,
+    "estimatedMinutes": 15,
+    "visualModelId": "geography-atlas-lab",
+    "visualModelIds": [
+      "geography-atlas-lab"
+    ],
+    "questionCount": 5,
+    "searchKeywords": "dia-li-12-chuyen-de-08-phan-hoa-thien-nhien-va-tai-nguyen-phan-2 chuyen de 8: su phan hoa da dang cua thien nhien va van de su dung hop li tai nguyen (phan 2: tai nguyen rung, da dang sinh hoc & thien tai) dia_li 12 dia li lop 12 chuyen de 8 tai nguyen rung thien tai hsa q03 ti trong rung tu nhien (2025) nhip dieu mua bao tu bac vao nam",
+    "subjectIndex": 16,
+    "totalInSubject": 24
+  },
+  {
+    "file": "dia-li-12-chuyen-de-09-dan-cu-lao-dong-do-thi-hoa-chuyen-dich-phan-1.json",
+    "id": "dia-li-12-chuyen-de-09-dan-cu-lao-dong-do-thi-hoa-chuyen-dich-phan-1",
+    "title": "Chuyên đề 9: Địa lí Dân cư, Lao động – Việc làm, Đô thị hóa và Chuyển dịch cơ cấu kinh tế (Phần 1: Dân cư, Lao động & Việc làm 2025)",
+    "subject": "dia_li",
+    "grade": "12",
+    "scope": "HSA_ONLY",
+    "duration": 15,
+    "estimatedMinutes": 15,
+    "visualModelId": "geography-atlas-lab",
+    "visualModelIds": [
+      "geography-atlas-lab"
+    ],
+    "questionCount": 5,
+    "searchKeywords": "dia-li-12-chuyen-de-09-dan-cu-lao-dong-do-thi-hoa-chuyen-dich-phan-1 chuyen de 9: dia li dan cu, lao dong – viec lam, do thi hoa va chuyen dich co cau kinh te (phan 1: dan cu, lao dong & viec lam 2025) dia_li 12 dia li lop 12 chuyen de 9 dan cu lao dong 2025 hsa q03 thong so dan cu – lao dong viet nam 2025 danh gia nang suat lao dong qua co cau",
+    "subjectIndex": 17,
+    "totalInSubject": 24
+  },
+  {
+    "file": "dia-li-12-chuyen-de-09-dan-cu-lao-dong-do-thi-hoa-chuyen-dich-phan-2.json",
+    "id": "dia-li-12-chuyen-de-09-dan-cu-lao-dong-do-thi-hoa-chuyen-dich-phan-2",
+    "title": "Chuyên đề 9: Địa lí Dân cư, Lao động – Việc làm, Đô thị hóa và Chuyển dịch cơ cấu kinh tế (Phần 2: Đô thị hóa, 6 Thành phố TW & Chuyển dịch Cơ cấu 2025)",
+    "subject": "dia_li",
+    "grade": "12",
+    "scope": "HSA_ONLY",
+    "duration": 15,
+    "estimatedMinutes": 15,
+    "visualModelId": "geography-atlas-lab",
+    "visualModelIds": [
+      "geography-atlas-lab"
+    ],
+    "questionCount": 5,
+    "searchKeywords": "dia-li-12-chuyen-de-09-dan-cu-lao-dong-do-thi-hoa-chuyen-dich-phan-2 chuyen de 9: dia li dan cu, lao dong – viec lam, do thi hoa va chuyen dich co cau kinh te (phan 2: do thi hoa, 6 thanh pho tw & chuyen dich co cau 2025) dia_li 12 dia li lop 12 chuyen de 9 do thi hoa 6 thanh pho tw hsa q03 co cau gdp viet nam nam 2025 mat do dan so sieu do thi",
+    "subjectIndex": 18,
+    "totalInSubject": 24
+  },
+  {
+    "file": "dia-li-12-chuyen-de-10-cac-nganh-kinh-te-viet-nam-phan-1.json",
+    "id": "dia-li-12-chuyen-de-10-cac-nganh-kinh-te-viet-nam-phan-1",
+    "title": "Chuyên đề 10: Địa lí các ngành kinh tế Việt Nam (Phần 1: Nông – Lâm – Thủy sản & Công nghiệp – Điện lực)",
+    "subject": "dia_li",
+    "grade": "12",
+    "scope": "HSA_ONLY",
+    "duration": 15,
+    "estimatedMinutes": 15,
+    "visualModelId": "geography-atlas-lab",
+    "visualModelIds": [
+      "geography-atlas-lab"
+    ],
+    "questionCount": 5,
+    "searchKeywords": "dia-li-12-chuyen-de-10-cac-nganh-kinh-te-viet-nam-phan-1 chuyen de 10: dia li cac nganh kinh te viet nam (phan 1: nong – lam – thuy san & cong nghiep – dien luc) dia_li 12 dia li lop 12 chuyen de 10 nong nghiep cong nghiep hsa q03 nang suat lua & ti trong thuy san nuoi trong 2025 co cau san luong dien 10t/2026 (evn)",
+    "subjectIndex": 19,
+    "totalInSubject": 24
+  },
+  {
+    "file": "dia-li-12-chuyen-de-10-cac-nganh-kinh-te-viet-nam-phan-2.json",
+    "id": "dia-li-12-chuyen-de-10-cac-nganh-kinh-te-viet-nam-phan-2",
+    "title": "Chuyên đề 10: Địa lí các ngành kinh tế Việt Nam (Phần 2: Giao thông, Chuyển đổi số, Thương mại & Du lịch)",
+    "subject": "dia_li",
+    "grade": "12",
+    "scope": "HSA_ONLY",
+    "duration": 15,
+    "estimatedMinutes": 15,
+    "visualModelId": "geography-atlas-lab",
+    "visualModelIds": [
+      "geography-atlas-lab"
+    ],
+    "questionCount": 5,
+    "searchKeywords": "dia-li-12-chuyen-de-10-cac-nganh-kinh-te-viet-nam-phan-2 chuyen de 10: dia li cac nganh kinh te viet nam (phan 2: giao thong, chuyen doi so, thuong mai & du lich) dia_li 12 dia li lop 12 chuyen de 10 dich vu ngoai thuong hsa q03 ngoai thuong hang hoa viet nam 2025 phan tach can can thuong mai 2025",
+    "subjectIndex": 20,
+    "totalInSubject": 24
+  },
+  {
+    "file": "dia-li-12-chuyen-de-11-vung-kinh-te-mien-bac-va-mien-trung-phan-1.json",
+    "id": "dia-li-12-chuyen-de-11-vung-kinh-te-mien-bac-va-mien-trung-phan-1",
+    "title": "Chuyên đề 11: Địa lí 6 Vùng kinh tế – xã hội Việt Nam — Miền Bắc & Miền Trung (Phần 1: Trung du miền núi phía Bắc & Đồng bằng sông Hồng)",
+    "subject": "dia_li",
+    "grade": "12",
+    "scope": "HSA_ONLY",
+    "duration": 15,
+    "estimatedMinutes": 15,
+    "visualModelId": "geography-atlas-lab",
+    "visualModelIds": [
+      "geography-atlas-lab"
+    ],
+    "questionCount": 5,
+    "searchKeywords": "dia-li-12-chuyen-de-11-vung-kinh-te-mien-bac-va-mien-trung-phan-1 chuyen de 11: dia li 6 vung kinh te – xa hoi viet nam — mien bac & mien trung (phan 1: trung du mien nui phia bac & dong bang song hong) dia_li 12 dia li lop 12 chuyen de 11 td&mnpb dbsh hsa q03 cau truc 2 vung phia bac (nq 306/nq-cp) ti so mat do dan so hai phong moi vs. phu tho moi",
+    "subjectIndex": 21,
+    "totalInSubject": 24
+  },
+  {
+    "file": "dia-li-12-chuyen-de-11-vung-kinh-te-mien-bac-va-mien-trung-phan-2.json",
+    "id": "dia-li-12-chuyen-de-11-vung-kinh-te-mien-bac-va-mien-trung-phan-2",
+    "title": "Chuyên đề 11: Địa lí 6 Vùng kinh tế – xã hội Việt Nam — Miền Bắc & Miền Trung (Phần 2: Bắc Trung Bộ & Duyên hải Nam Trung Bộ)",
+    "subject": "dia_li",
+    "grade": "12",
+    "scope": "HSA_ONLY",
+    "duration": 15,
+    "estimatedMinutes": 15,
+    "visualModelId": "geography-atlas-lab",
+    "visualModelIds": [
+      "geography-atlas-lab"
+    ],
+    "questionCount": 5,
+    "searchKeywords": "dia-li-12-chuyen-de-11-vung-kinh-te-mien-bac-va-mien-trung-phan-2 chuyen de 11: dia li 6 vung kinh te – xa hoi viet nam — mien bac & mien trung (phan 2: bac trung bo & duyen hai nam trung bo) dia_li 12 dia li lop 12 chuyen de 11 bac trung bo nam trung bo hsa q03 cau truc lien hoan dong – tay bac trung bo vung dong luc bac trung bo (nq 306/nq-cp)",
+    "subjectIndex": 22,
+    "totalInSubject": 24
+  },
+  {
+    "file": "dia-li-12-chuyen-de-12-vung-phia-nam-va-kinh-te-bien-dao-phan-1.json",
+    "id": "dia-li-12-chuyen-de-12-vung-phia-nam-va-kinh-te-bien-dao-phan-1",
+    "title": "Chuyên đề 12: Địa lí 6 Vùng kinh tế – xã hội Việt Nam — Phía Nam & Kinh tế Biển Đảo (Phần 1: Tây Nguyên, Đông Nam Bộ & ĐBSCL)",
+    "subject": "dia_li",
+    "grade": "12",
+    "scope": "HSA_ONLY",
+    "duration": 15,
+    "estimatedMinutes": 15,
+    "visualModelId": "geography-atlas-lab",
+    "visualModelIds": [
+      "geography-atlas-lab"
+    ],
+    "questionCount": 5,
+    "searchKeywords": "dia-li-12-chuyen-de-12-vung-phia-nam-va-kinh-te-bien-dao-phan-1 chuyen de 12: dia li 6 vung kinh te – xa hoi viet nam — phia nam & kinh te bien dao (phan 1: tay nguyen, dong nam bo & dbscl) dia_li 12 dia li lop 12 chuyen de 12 tay nguyen dong nam bo dbscl hsa q03 cau truc 3 vung phia nam (nq 306/nq-cp) mat do dan so lam dong moi & ti trong tp.hcm",
+    "subjectIndex": 23,
+    "totalInSubject": 24
+  },
+  {
+    "file": "dia-li-12-chuyen-de-12-vung-phia-nam-va-kinh-te-bien-dao-phan-2.json",
+    "id": "dia-li-12-chuyen-de-12-vung-phia-nam-va-kinh-te-bien-dao-phan-2",
+    "title": "Chuyên đề 12: Địa lí 6 Vùng kinh tế – xã hội Việt Nam — Phía Nam & Kinh tế Biển Đảo (Phần 2: Kinh tế Biển Đảo & 13 Đặc khu Hải đảo)",
+    "subject": "dia_li",
+    "grade": "12",
+    "scope": "HSA_ONLY",
+    "duration": 15,
+    "estimatedMinutes": 15,
+    "visualModelId": "geography-atlas-lab",
+    "visualModelIds": [
+      "geography-atlas-lab"
+    ],
+    "questionCount": 5,
+    "searchKeywords": "dia-li-12-chuyen-de-12-vung-phia-nam-va-kinh-te-bien-dao-phan-2 chuyen de 12: dia li 6 vung kinh te – xa hoi viet nam — phia nam & kinh te bien dao (phan 2: kinh te bien dao & 13 dac khu hai dao) dia_li 12 dia li lop 12 chuyen de 12 kinh te bien dao 13 dac khu hsa q03 phan bo 13 dac khu hai dao (01/7/2025) phan biet chu quyen vs. quyen chu quyen (unclos 1982)",
+    "subjectIndex": 24,
+    "totalInSubject": 24
+  },
+  {
+    "file": "khtn-tsa-01-thu-nguyen-don-vi-cscn.json",
+    "id": "khtn-tsa-01-thu-nguyen-don-vi-cscn",
+    "title": "Mô-đun 1: Thứ nguyên, đơn vị SI & chữ số có nghĩa (Chủ đề 1 & 4 TSA)",
+    "subject": "khtn_tsa",
+    "grade": "12",
+    "scope": "TSA_ONLY",
+    "duration": 20,
+    "estimatedMinutes": 20,
+    "visualModelId": "phys-instrument-si-lab",
+    "visualModelIds": [
+      "phys-instrument-si-lab",
+      "tsa-bio-experiment-lab"
+    ],
+    "questionCount": 9,
+    "searchKeywords": "khtn-tsa-01-thu-nguyen-don-vi-cscn mo-dun 1: thu nguyen, don vi si & chu so co nghia (chu de 1 & 4 tsa) khtn_tsa 12 khtn tsa thu nguyen don vi si chu so co nghia thu nguyen co ban & dan xuat thuong gap quy tac lam tron chu so co nghia (cscn)",
+    "subjectIndex": 1,
+    "totalInSubject": 12
+  },
+  {
+    "file": "khtn-tsa-02-bang-da-bien-do-thi.json",
+    "id": "khtn-tsa-02-bang-da-bien-do-thi",
+    "title": "Mô-đun 2: Bảng số liệu đa biến & Phân tích đồ thị (Chủ đề 2, 5, 10 TSA)",
+    "subject": "khtn_tsa",
+    "grade": "12",
+    "scope": "TSA_ONLY",
+    "duration": 20,
+    "estimatedMinutes": 20,
+    "visualModelId": "science-chart-blitz",
+    "visualModelIds": [
+      "science-chart-blitz",
+      "tsa-bio-experiment-lab"
+    ],
+    "questionCount": 9,
+    "searchKeywords": "khtn-tsa-02-bang-da-bien-do-thi mo-dun 2: bang so lieu da bien & phan tich do thi (chu de 2, 5, 10 tsa) khtn_tsa 12 khtn tsa bang da bien do thi thuc nghiem bao hoa phuong trinh michaelis–menten (do thi bao hoa enzyme) do doc trung binh tren doan [x1, x2]",
+    "subjectIndex": 2,
+    "totalInSubject": 12
+  },
+  {
+    "file": "khtn-tsa-03-so-do-quy-trinh-chuyen-hoa.json",
+    "id": "khtn-tsa-03-so-do-quy-trinh-chuyen-hoa",
+    "title": "Mô-đun 3: Sơ đồ quy trình & Chuỗi chuyển hóa (Chủ đề 6 & 9 TSA)",
+    "subject": "khtn_tsa",
+    "grade": "12",
+    "scope": "TSA_ONLY",
+    "duration": 20,
+    "estimatedMinutes": 20,
+    "visualModelId": "chem-lab-simulator",
+    "visualModelIds": [
+      "chem-lab-simulator",
+      "tsa-bio-experiment-lab"
+    ],
+    "questionCount": 9,
+    "searchKeywords": "khtn-tsa-03-so-do-quy-trinh-chuyen-hoa mo-dun 3: so do quy trinh & chuoi chuyen hoa (chu de 6 & 9 tsa) khtn_tsa 12 khtn tsa so do quy trinh tuan hoan chuoi chuyen hoa hieu suat tich luy sau n luot tuan hoan (khong nap them) can bang nad+ / nadh trong len men lactic",
+    "subjectIndex": 3,
+    "totalInSubject": 12
+  },
+  {
+    "file": "khtn-tsa-04-thiet-ke-thi-nghiem-doi-chung.json",
+    "id": "khtn-tsa-04-thiet-ke-thi-nghiem-doi-chung",
+    "title": "Mô-đun 4: Phân tích thiết kế thí nghiệm khoa học (Chủ đề 8 TSA)",
+    "subject": "khtn_tsa",
+    "grade": "12",
+    "scope": "TSA_ONLY",
+    "duration": 20,
+    "estimatedMinutes": 20,
+    "visualModelId": "phys-circuit-lever-lab",
+    "visualModelIds": [
+      "phys-circuit-lever-lab",
+      "tsa-bio-experiment-lab",
+      "tsa-hypothesis-conflict-lab"
+    ],
+    "questionCount": 9,
+    "searchKeywords": "khtn-tsa-04-thiet-ke-thi-nghiem-doi-chung mo-dun 4: phan tich thiet ke thi nghiem khoa hoc (chu de 8 tsa) khtn_tsa 12 khtn tsa thiet ke thi nghiem doi chung bien gay nhieu nguyen tac vang thiet ke thuc nghiem hop le",
+    "subjectIndex": 4,
+    "totalInSubject": 12
+  },
+  {
+    "file": "khtn-tsa-05-gia-thuyet-xung-dot.json",
+    "id": "khtn-tsa-05-gia-thuyet-xung-dot",
+    "title": "Mô-đun 5: Giả thuyết & Quan điểm khoa học xung đột (Chủ đề 3 & 7 TSA)",
+    "subject": "khtn_tsa",
+    "grade": "12",
+    "scope": "TSA_ONLY",
+    "duration": 18,
+    "estimatedMinutes": 18,
+    "visualModelId": "tsa-bio-experiment-lab",
+    "visualModelIds": [
+      "tsa-bio-experiment-lab",
+      "tsa-hypothesis-conflict-lab"
+    ],
+    "questionCount": 9,
+    "searchKeywords": "khtn-tsa-05-gia-thuyet-xung-dot mo-dun 5: gia thuyet & quan diem khoa hoc xung dot (chu de 3 & 7 tsa) khtn_tsa 12 khtn tsa gia thuyet xung dot phan bien khoa hoc ma tran phan dinh 2 gia thuyet (g1 vs g2)",
+    "subjectIndex": 5,
+    "totalInSubject": 12
+  },
+  {
+    "file": "khtn-tsa-06-sinh-hoc-ung-dung-vi-sinh.json",
+    "id": "khtn-tsa-06-sinh-hoc-ung-dung-vi-sinh",
+    "title": "Mô-đun 6: Sinh học ứng dụng, Miễn dịch & Hardy–Weinberg (Chủ đề 3, 9, 10 TSA)",
+    "subject": "khtn_tsa",
+    "grade": "12",
+    "scope": "TSA_ONLY",
+    "duration": 22,
+    "estimatedMinutes": 22,
+    "visualModelId": "math-stats-bayes",
+    "visualModelIds": [
+      "math-stats-bayes",
+      "tsa-bio-experiment-lab"
+    ],
+    "questionCount": 9,
+    "searchKeywords": "khtn-tsa-06-sinh-hoc-ung-dung-vi-sinh mo-dun 6: sinh hoc ung dung, mien dich & hardy–weinberg (chu de 3, 9, 10 tsa) khtn_tsa 12 khtn tsa vi sinh mien dich hardy-weinberg xac suat can bang hardy–weinberg & xac suat mang allele lan o nguoi binh thuong",
+    "subjectIndex": 6,
+    "totalInSubject": 12
+  },
+  {
+    "file": "khtn-tsa-07-thuc-nghiem-co-nhiet-va-dien.json",
+    "id": "khtn-tsa-07-thuc-nghiem-co-nhiet-va-dien",
+    "title": "TSA Phần 3: Tình huống Thực nghiệm Vật lí (Mạch điện & Động cơ nhiệt)",
+    "subject": "khtn_tsa",
+    "grade": "12",
+    "scope": "TSA_ONLY",
+    "duration": 15,
+    "estimatedMinutes": 15,
+    "visualModelId": "tsa-bio-experiment-lab",
+    "visualModelIds": [
+      "tsa-bio-experiment-lab",
+      "phys-circuit-lever-lab",
+      "phys12-modern-lab"
+    ],
+    "questionCount": 9,
+    "searchKeywords": "khtn-tsa-07-thuc-nghiem-co-nhiet-va-dien tsa phan 3: tinh huong thuc nghiem vat li (mach dien & dong co nhiet) khtn_tsa 12 tsa khoa hoc thuc nghiem ly mach dien do thi p-v xac dinh (e, r) tu do thi u–i thuc nghiem hieu suat dong co nhiet & cong chu trinh p–v",
+    "subjectIndex": 7,
+    "totalInSubject": 12
+  },
+  {
+    "file": "khtn-tsa-08-thuc-nghiem-chuan-do-va-pin-dien.json",
+    "id": "khtn-tsa-08-thuc-nghiem-chuan-do-va-pin-dien",
+    "title": "TSA Phần 3: Tình huống Thực nghiệm Hóa học (Chuẩn độ pH & Pin điện)",
+    "subject": "khtn_tsa",
+    "grade": "12",
+    "scope": "TSA_ONLY",
+    "duration": 15,
+    "estimatedMinutes": 15,
+    "visualModelId": "tsa-bio-experiment-lab",
+    "visualModelIds": [
+      "tsa-bio-experiment-lab",
+      "chem-lab-simulator"
+    ],
+    "questionCount": 9,
+    "searchKeywords": "khtn-tsa-08-thuc-nghiem-chuan-do-va-pin-dien tsa phan 3: tinh huong thuc nghiem hoa hoc (chuan do ph & pin dien) khtn_tsa 12 tsa khoa hoc thuc nghiem hoa chuan do ph pin dien cong thuc chuan do trung hoa suc dien dong chuan cua pin galvani",
+    "subjectIndex": 8,
+    "totalInSubject": 12
+  },
+  {
+    "file": "khtn-tsa-09-phan-tich-pho-ir-ms-va-tach-chiet.json",
+    "id": "khtn-tsa-09-phan-tich-pho-ir-ms-va-tach-chiet",
+    "title": "TSA Phần 3: Phân tích Phổ IR – MS & Quy trình Tách chiết Hữu cơ",
+    "subject": "khtn_tsa",
+    "grade": "12",
+    "scope": "TSA_ONLY",
+    "duration": 15,
+    "estimatedMinutes": 15,
+    "visualModelId": "chem-tools-lab",
+    "visualModelIds": [
+      "chem-tools-lab",
+      "tsa-bio-experiment-lab"
+    ],
+    "questionCount": 9,
+    "searchKeywords": "khtn-tsa-09-phan-tich-pho-ir-ms-va-tach-chiet tsa phan 3: phan tich pho ir – ms & quy trinh tach chiet huu co khtn_tsa 12 tsa khoa hoc pho ir pho ms tach chiet xac dinh phan tu khoi tu pho ms dau hieu nhan nhanh nhom chuc tren pho ir",
+    "subjectIndex": 9,
+    "totalInSubject": 12
+  },
+  {
+    "file": "khtn-tsa-10-sinh-hoc-thuc-nghiem-enzyme-di-truyen.json",
+    "id": "khtn-tsa-10-sinh-hoc-thuc-nghiem-enzyme-di-truyen",
+    "title": "TSA Phần 3: Sinh học Thực nghiệm (Động học Enzyme, Quang hợp & Di truyền)",
+    "subject": "khtn_tsa",
+    "grade": "12",
+    "scope": "TSA_ONLY",
+    "duration": 15,
+    "estimatedMinutes": 15,
+    "visualModelId": "science-chart-blitz",
+    "visualModelIds": [
+      "science-chart-blitz",
+      "tsa-bio-experiment-lab"
+    ],
+    "questionCount": 11,
+    "searchKeywords": "khtn-tsa-10-sinh-hoc-thuc-nghiem-enzyme-di-truyen tsa phan 3: sinh hoc thuc nghiem (dong hoc enzyme, quang hop & di truyen) khtn_tsa 12 tsa khoa hoc sinh hoc enzyme di truyen phuong trinh tong quat quang hop & ho hap hieu khi can bang hardy–weinberg (di truyen quan the)",
+    "subjectIndex": 10,
+    "totalInSubject": 12
+  },
+  {
+    "file": "khtn-tsa-11-meo-sinh-hoc-thuc-nghiem.json",
+    "id": "khtn-tsa-11-meo-sinh-hoc-thuc-nghiem",
+    "title": "TSA Thực chiến: 5 Mẹo Tư duy Sinh học Thực nghiệm & Phả hệ 20 giây",
+    "subject": "khtn_tsa",
+    "grade": "12",
+    "scope": "TSA_ONLY",
+    "duration": 16,
+    "estimatedMinutes": 16,
+    "visualModelId": "science-chart-blitz",
+    "visualModelIds": [
+      "science-chart-blitz",
+      "tsa-bio-experiment-lab"
+    ],
+    "questionCount": 5,
+    "searchKeywords": "khtn-tsa-11-meo-sinh-hoc-thuc-nghiem tsa thuc chien: 5 meo tu duy sinh hoc thuc nghiem & pha he 20 giay khtn_tsa 12 tsa khoa hoc sinh hoc thuc nghiem tham thau enzyme pcr & dien di pha he hardy-weinberg phuong trinh dong hoc enzyme michaelis–menten thong so dna mach kep & khuech dai pcr xac suat nguoi binh thuong mang gen di hop (hardy–weinberg)",
+    "subjectIndex": 11,
+    "totalInSubject": 12
+  },
+  {
+    "file": "khtn-tsa-12-ngu-lieu-khoa-hoc-kinh-te-2026.json",
+    "id": "khtn-tsa-12-ngu-lieu-khoa-hoc-kinh-te-2026",
+    "title": "TSA Thực chiến: Phân tích Ngữ liệu Khoa học – Công nghệ & Kinh tế Xanh (2025–2026)",
+    "subject": "khtn_tsa",
+    "grade": "12",
+    "scope": "TSA_ONLY",
+    "duration": 18,
+    "estimatedMinutes": 18,
+    "visualModelId": "science-chart-blitz",
+    "visualModelIds": [
+      "science-chart-blitz",
+      "tsa-bio-experiment-lab",
+      "tsa-reading-split-lab"
+    ],
+    "questionCount": 5,
+    "searchKeywords": "khtn-tsa-12-ngu-lieu-khoa-hoc-kinh-te-2026 tsa thuc chien: phan tich ngu lieu khoa hoc – cong nghe & kinh te xanh (2025–2026) khtn_tsa 12 tsa khoa hoc ngu lieu 2026 ban dan c=set+1 nang luong ai pue & water footprint pin the ran ssb cbam & net zero chi so hieu qua su dung dien nang trung tam du lieu (pue) cong thuc chien luoc ban dan viet nam",
+    "subjectIndex": 12,
+    "totalInSubject": 12
+  }
+]

@@ -36,8 +36,7 @@
       "Bẫy bóng đập tường bật ngược lại: $\\Delta p = m(-v_2 - v_1)$, mang dấu âm nếu chọn chiều dương là chiều bay tới.",
       "Với câu điền số vận tốc sau va chạm đàn hồi khi vật nhỏ đập vào vật lớn hơn ($m_1 < m_2$), vật nhỏ bật ngược chiều dương nên phải điền dấu âm `-`.",
       "**Nhận diện 5 giây:** Hệ hai vật nối bằng dây cáp/lò xo cùng chuyển động (như xe tải kéo xe con), hoặc thanh rắn cân bằng có trục quay.",
-      "**Bản chất & Mẹo:** Tìm gia tốc chung $a$ qua $d = v_0 t + \\frac{1}{2}at^2$, rồi tách riêng vật bị kéo viết $F_{\\text{kéo}} - F_{\\text{cản}} = m a$. Khi dây cáp độ cứng $k$ kéo xe sau (bỏ qua cản): $F_{\\text{đh}} = k\\Delta l = m_{\\text{xe sau}}\\cdot a$. Cân bằng quay: $\\sum M_{\\text{cùng}} = \\sum M_{\\text{ngược}}$ ($M = F\\cdot d$).",
-      "**Bẫy chết người:** Quên đổi **tấn** sang **kg** ($2\\text{ tấn} = 2000\\text{ kg}$), hoặc lấy sai cánh tay đòn $d$ (phải là khoảng cách **vuông góc** từ trục quay đến giá của lực)."
+      "**Bản chất & Mẹo:** Tìm gia tốc chung $a$ qua $d = v_0 t + \\frac{1}{2}at^2$, rồi tách riêng vật bị kéo viết $F_{\\text{kéo}} - F_{\\text{cản}} = m a$. Khi dây cáp độ cứng $k$ kéo xe sau (bỏ qua cản): $F_{\\text{đh}} = k\\Delta l = m_{\\text{xe sau}}\\cdot a$. Cân bằng quay: $\\sum M_{\\text{cùng}} = \\sum M_{\\text{ngược}}$ ($M = F\\cdot d$)."
     ],
     "miniExample": "Bi $1\\text{ kg}$ tốc độ $6\\text{ m/s}$ va chạm đàn hồi trực diện với bi $2\\text{ kg}$ đứng yên cho $v_1' = \\frac{1 - 2}{1 + 2}\\cdot 6 = -2\\text{ m/s}$."
   },

@@ -43,9 +43,7 @@
       "Cộng vế với vế $2Z + N = S$ và $2Z - N = D$ để ra ngay $4Z = S + D$, không mất thời gian thế ẩn.",
       "Phân biệt kỹ 'electron lớp ngoài cùng' (chỉ tính lớp $n$ lớn nhất) và 'electron hóa trị' (với nguyên tố nhóm B phải tính cả phân lớp $d$ chưa bão hòa).",
       "Với bài oxide cao nhất $R_2\\text{O}_n$: lập thẳng tỉ lệ $\\%\\text{O} = \\frac{16n}{2R + 16n}$ (hoặc $\\frac{16(n/2)}{R + 16(n/2)}$ khi $n$ chẵn).",
-      "**Nhận diện 5 giây:** Xác định vị trí bảng tuần hoàn từ cấu hình electron, so sánh bán kính/độ âm điện/tính acid-base hydroxide, hoặc giải thích nhiệt độ sôi, độ tan qua **liên kết hydrogen** và **tương tác Van der Waals**.",
-      "**Bản chất & Mẹo:** Liên kết hydrogen (H gắn F, O, N) làm tăng vọt nhiệt độ sôi ($\\text{HF}$ $19,5^\\circ\\text{C}$). Van der Waals tồn tại giữa mọi phân tử và **tăng theo $M$** (nên $\\text{HCl} < \\text{HBr} < \\text{HI}$).",
-      "**Bẫy chết người:** Nghĩ $\\text{HF}$ có tính acid mạnh nhất nhóm halogen — thực tế trong nước, $\\text{HF}$ là **acid yếu** do năng lượng liên kết $\\text{H-F}$ quá lớn ($565\\text{ kJ/mol}$), trong khi $\\text{HCl, HBr, HI}$ là acid mạnh."
+      "**Nhận diện 5 giây:** Xác định vị trí bảng tuần hoàn từ cấu hình electron, so sánh bán kính/độ âm điện/tính acid-base hydroxide, hoặc giải thích nhiệt độ sôi, độ tan qua **liên kết hydrogen** và **tương tác Van der Waals**."
     ],
     "miniExample": "Nguyên tử X có tổng số hạt là 52, hạt mang điện nhiều hơn không mang điện là 16. Ta có $4Z = 52 + 16 = 68 \\Rightarrow Z = 17$ (Chlorine, $[\\text{Ne}]3s^2 3p^5$): Chu kì 3, nhóm VIIA, chỉ có 1 electron độc thân ở $3p^5$."
   },
@@ -55,8 +53,7 @@
       "Luôn đối chiếu trực tiếp xu hướng trên bảng số liệu đề bài cung cấp trước khi kết luận.",
       "Cảnh giác các từ tuyệt đối hóa như 'tất cả', 'luôn luôn' (ví dụ: Fluorine thuộc nhóm VIIA nhưng không có hóa trị VII với oxygen).",
       "Khi đếm electron độc thân của phân lớp $p$ hay $d$, vẽ nháp nhanh 3 ô lượng tử ($p$) hoặc 5 ô ($d$) theo quy tắc Hund.",
-      "**Bản chất (Cẩm nang TSA):** Hydrogen bond tăng mạnh nhiệt độ sôi ($\\text{HF}$ bất thường); Van der Waals tăng theo phân tử khối $M$ và kích thước phân tử.",
-      "**Bẫy Đúng/Sai:** $\\text{HF}$ là acid **yếu** trong nước dù $F$ có độ âm điện lớn nhất."
+      "**Bản chất (Cẩm nang TSA):** Hydrogen bond tăng mạnh nhiệt độ sôi ($\\text{HF}$ bất thường); Van der Waals tăng theo phân tử khối $M$ và kích thước phân tử."
     ],
     "miniExample": "Cho dãy độ âm điện Chu kì 3: $\\text{Na}(0,93), \\text{Mg}(1,31), \\text{Al}(1,61), \\text{Si}(1,90), \\text{P}(2,19), \\text{S}(2,58), \\text{Cl}(3,16)$. Độ âm điện tăng đều từ trái sang phải $\\Rightarrow$ bán kính giảm, tính phi kim tăng, $\\text{HClO}_4$ là acid mạnh nhất dãy."
   },
@@ -122,9 +119,9 @@
       "explanation": "Bước 1: Vì $R$ thuộc nhóm VIA nên hóa trị cao nhất với oxygen là VI, công thức oxide cao nhất là $R\\text{O}_3$. Ta có $\\frac{3 \\times 16}{R + 48} = 0,60 \\Rightarrow R + 48 = 80 \\Rightarrow R = 32$ (Sulfur, $\\text{S}$).\nBước 2: Oxide là $\\text{SO}_3$ ($M = 80\\text{ g/mol}$), suy ra $n_{\\text{SO}_3} = \\frac{8,0}{80} = 0,1\\text{ mol}$. Phản ứng $\\text{SO}_3 + \\text{H}_2\\text{O} \\rightarrow \\text{H}_2\\text{SO}_4$ cho $n_{\\text{H}_2\\text{SO}_4} = 0,1\\text{ mol}$.\nBước 3: Trung hòa $\\text{H}_2\\text{SO}_4 + 2\\text{NaOH} \\rightarrow \\text{Na}_2\\text{SO}_4 + 2\\text{H}_2\\text{O} \\Rightarrow n_{\\text{NaOH}} = 2 \\times 0,1 = 0,2\\text{ mol} \\Rightarrow V_{\\text{NaOH}} = \\frac{0,2}{1} = 0,2\\text{ L} = 200\\text{ mL}$. Chốt từ khóa: $R\\text{O}_3 \\rightarrow \\text{H}_2\\text{SO}_4$ (2 nấc)."
     }
   ],
-  "visualModelId": "chem-periodic-trends",
+  "visualModelId": "chem-tools-lab",
   "visualModelIds": [
-    "chem-periodic-trends",
+    "chem-tools-lab",
     "chem-lab-simulator"
   ]
 }

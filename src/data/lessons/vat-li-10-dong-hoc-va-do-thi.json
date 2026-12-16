@@ -36,9 +36,7 @@
       "Bẫy đếm phát biểu hay gặp: *\"Tại đỉnh quỹ đạo ném xiên, vận tốc và gia tốc đều bằng 0\"* $\\Rightarrow$ **SAI** vì $v = v_0\\cos\\alpha \\ne 0$ và gia tốc luôn bằng $\\vec{g}$ hướng xuống.",
       "Nhớ chia $3{,}6$ để đổi $\\text{km/h} \\to \\text{m/s}$.",
       "**Nhận diện 5 giây:** Đồ thị $(x-t)$ hoặc $(v-t)$, hỏi quãng đường, độ dịch chuyển, gia tốc hoặc thời điểm gặp nhau.",
-      "**Bản chất dễ hiểu:** Trên $(x-t)$, độ dốc là $v$. Trên $(v-t)$, độ dốc là $a$, diện tích giới hạn với trục $Ot$ là độ dịch chuyển $\\Delta x$.",
-      "**Mẹo giải nhanh:** Khi vật đổi chiều trên $(v-t)$, quãng đường $s$ = **tổng trị tuyệt đối** diện tích trên và dưới $Ot$; độ dịch chuyển $d$ = phần trên trừ phần dưới. Dùng $v^2 - v_0^2 = 2ad$ để bỏ qua bước tìm $t$.",
-      "**Bẫy chết người:** Nhầm quãng đường ($s \\ge 0$, luôn tăng) với độ dịch chuyển ($d$, có thể âm hoặc bằng $0$ khi quay về vị trí cũ)."
+      "**Bản chất dễ hiểu:** Trên $(x-t)$, độ dốc là $v$. Trên $(v-t)$, độ dốc là $a$, diện tích giới hạn với trục $Ot$ là độ dịch chuyển $\\Delta x$."
     ],
     "miniExample": "Ô tô chạy $72\\text{ km/h} = 20\\text{ m/s}$ hãm phanh chậm dần đều với $|a| = 4\\text{ m/s}^2$ đi thêm được $s = \\frac{0 - 20^2}{2(-4)} = 50\\text{ m}$."
   },
@@ -48,8 +46,7 @@
       "Khi đọc đồ thị $v-t$ trong TSA, dùng diện tích tam giác/hình thang để tính nhanh độ dịch chuyển $d$.",
       "Nếu đường $v-t$ xuống dưới trục hoành ($v < 0$), diện tích mang dấu **âm** khi tính độ dịch chuyển $d$, nhưng lấy **dương** khi cộng quãng đường $s$.",
       "**Đọc đồ thị $(x-t), (v-t)$:** Độ dốc $(x-t) \\to v$; độ dốc $(v-t) \\to a$; diện tích $(v-t) \\to d$.",
-      "**Mẹo đổi chiều:** Quãng đường cộng trị tuyệt đối các phần diện tích; độ dịch chuyển lấy phần dương trừ phần âm.",
-      "**Bẫy Đúng/Sai:** Khẳng định độ dịch chuyển bằng quãng đường khi đồ thị $(v-t)$ cắt qua trục thời gian."
+      "**Mẹo đổi chiều:** Quãng đường cộng trị tuyệt đối các phần diện tích; độ dịch chuyển lấy phần dương trừ phần âm."
     ],
     "miniExample": "Đồ thị $s - t^2$ của vật rơi tự do là đường thẳng đi qua gốc $O$ có hệ số góc $k = \\frac{1}{2}g$."
   },

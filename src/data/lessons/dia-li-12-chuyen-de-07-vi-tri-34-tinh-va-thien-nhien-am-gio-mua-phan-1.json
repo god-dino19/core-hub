@@ -6,7 +6,7 @@
   "scope": "HSA_ONLY",
   "examScope": "HSA_ONLY",
   "estimatedMinutes": 15,
-  "visualModelId": "geo-climate-wind-sim",
+  "visualModelId": "geography-atlas-lab",
   "tags": [
     "Địa lí",
     "Lớp 12",
@@ -100,7 +100,6 @@
     }
   ],
   "visualModelIds": [
-    "geo-climate-wind-sim",
     "geography-atlas-lab"
   ]
 }

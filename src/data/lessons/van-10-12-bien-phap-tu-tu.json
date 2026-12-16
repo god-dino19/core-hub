@@ -26,8 +26,7 @@
       "Thí sinh hay mất điểm vì chọn đáp án nêu đúng tên biện pháp nhưng **sai thái độ/tác dụng** (vd: tác dụng thực là phê phán sự vô cảm nhưng đáp án nhiễu ghi là ca ngợi hiện đại).",
       "Chú ý các biện pháp mới của GDPT 2018 như **Chêm xen, Nói mỉa, Nghịch ngữ**.",
       "**6 PTBĐ (theo mục đích chính):** Tự sự (kể sự việc), Miêu tả (tính từ, từ láy tái hiện), Biểu cảm (cảm thán, câu hỏi tu từ), Nghị luận (luận điểm, lý lẽ, bằng chứng), Thuyết minh (định nghĩa *\"là\"*, số liệu, thuật ngữ), Hành chính – công vụ (khuôn mẫu pháp lí).",
-      "**6 Thao tác lập luận:** Giải thích (*\"là gì\"*), Phân tích (chia tách bản chất), Chứng minh (dẫn chứng/số liệu), Bác bỏ (chỉ ra cái sai), Bình luận (đánh giá đúng/sai & mở rộng), So sánh (tìm giống/khác). **5 Kết cấu đoạn:** Diễn dịch (chủ đề đầu), Quy nạp (chủ đề cuối), Tổng–phân–hợp, Móc xích (kế thừa dây chuyền), Song hành (bình đẳng, không câu chủ đề). **6 Phong cách:** Sinh hoạt, Nghệ thuật, Báo chí, Chính luận, Hành chính, Khoa học.",
-      "**Mẹo Biện pháp tu từ:** **Ẩn dụ** (tương đồng — thử chèn chữ **\"NHƯ\"** vào giữa) vs **Hoán dụ** (tương cận — bộ phận chỉ toàn thể, dấu hiệu chỉ sự vật); **Điệp** (âm, vần, thanh, ngữ cách quãng/nối tiếp/vòng tròn); **Đảo ngữ**; **Chơi chữ** (đồng âm/đa nghĩa); **Nói quá**; **Nói giảm nói tránh**."
+      "**6 Thao tác lập luận:** Giải thích (*\"là gì\"*), Phân tích (chia tách bản chất), Chứng minh (dẫn chứng/số liệu), Bác bỏ (chỉ ra cái sai), Bình luận (đánh giá đúng/sai & mở rộng), So sánh (tìm giống/khác). **5 Kết cấu đoạn:** Diễn dịch (chủ đề đầu), Quy nạp (chủ đề cuối), Tổng–phân–hợp, Móc xích (kế thừa dây chuyền), Song hành (bình đẳng, không câu chủ đề). **6 Phong cách:** Sinh hoạt, Nghệ thuật, Báo chí, Chính luận, Hành chính, Khoa học."
     ],
     "miniExample": "Cụm từ *\"xác ướp hóa\" di sản* đặt trong ngoặc kép mang tính châm biếm, phê phán cách trùng tu giả tạo làm mất sức sống tự nhiên."
   },
@@ -163,9 +162,9 @@
       "explanation": "Đáp án B: Ở (1), Bác Hồ được ví như *mặt trời* vì sự tương đồng về nguồn sáng dẫn đường và sức sống (Ẩn dụ). Ở (2), *áo chàm* là trang phục đặc trưng gắn liền với người dân Việt Bắc (Hoán dụ lấy dấu hiệu sự vật chỉ con người)."
     }
   ],
-  "visualModelId": "lit-rhetoric-decoder",
+  "visualModelId": "lit-vietnamese-arena",
   "visualModelIds": [
-    "lit-rhetoric-decoder",
+    "lit-vietnamese-arena",
     "literature-outline-lab"
   ]
 }

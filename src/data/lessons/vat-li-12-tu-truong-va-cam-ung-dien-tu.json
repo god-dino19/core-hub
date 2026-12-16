@@ -5,7 +5,7 @@
   "grade": "12",
   "scope": "BOTH",
   "examScope": "BOTH",
-  "visualModelId": "phys-em-nuclear-lab",
+  "visualModelId": "phys12-modern-lab",
   "estimatedMinutes": 22,
   "tags": [
     "Vật lí 12",
@@ -50,6 +50,11 @@
       "label": "Phân dạng & Ví dụ mẫu — Dạng 4: Máy biến áp lí tưởng & Truyền tải điện năng đi xa",
       "latex": "\\frac{U_1}{U_2} = \\frac{N_1}{N_2} = \\frac{I_2}{I_1}, \\quad \\mathcal{P}_{hp} = \\frac{\\mathcal{P}^2}{U^2} R",
       "note": "**Phương pháp 3 bước:**\n- **Bước 1:** Xác định máy tăng áp ($N_2 > N_1$) hay hạ áp ($N_2 < N_1$), chú ý máy biến áp chỉ hoạt động với dòng xoay chiều.\n- **Bước 2:** Dùng tỉ số $\\frac{U_1}{U_2} = \\frac{N_1}{N_2}$ để tìm điện áp đầu ra $U_2$.\n- **Bước 3:** Với bài toán truyền tải, công suất hao phí $\\mathcal{P}_{hp}$ tỉ lệ nghịch với $U^2$: tăng điện áp $k$ lần thì hao phí giảm $k^2$ lần."
+    },
+    {
+      "label": "Bẫy đổi đơn vị SI sống còn",
+      "latex": "T(\\text{K}) = t(^\\circ\\text{C}) + 273 \\quad ; \\quad 1\\text{ lít} = 10^{-3}\\text{ m}^3 \\quad ; \\quad 1\\text{ cm}^2 = 10^{-4}\\text{ m}^2",
+      "note": "Bắt buộc quy đổi về Kelvin (K), m³, m², Pa, giây (s) trước khi thay vào công thức để tránh lệch $10^3$–$10^4$ lần."
     }
   ],
   "hsaStream": {
@@ -58,9 +63,7 @@
       "Bẫy điền số: **quên nhân số vòng $N$** hoặc **quên đổi $S$** từ $\\text{cm}^2 \\to 10^{-4}\\text{ m}^2$.",
       "Tăng điện áp truyền tải $k$ lần giúp giảm hao phí tỏa nhiệt trên dây $k^2$ lần.",
       "**Nhận diện 5 giây:** Khung dây quay đều trong từ trường hoặc từ thông $\\Phi(t)$ biến thiên, tính $e_c$, $I_c$ hoặc lực từ $F = BIL\\sin\\theta$.",
-      "**Bản chất & Mẹo:** $e_c = -\\frac{\\Delta\\Phi}{\\Delta t}$ (Lenz: chống lại sự biến thiên). Khung $N$ vòng quay $\\omega$: $\\Phi_0 = NBS$, $E_0 = \\omega NBS$. Trên đồ thị $\\Phi(t)$ là đoạn thẳng, $|e_c|$ chính là trị tuyệt đối **độ dốc** đoạn thẳng đó.",
-      "**Bẫy chết người:** Nhầm góc giữa $\\vec{B}$ và **mặt phẳng khung** ($\\beta$) với góc $\\alpha$ giữa $\\vec{B}$ và **pháp tuyến $\\vec{n}$** ($\\alpha = 90^\\circ - \\beta$); nhầm giá trị hiệu dụng $I, U$ (trên ampe kế/vôn kế) với cực đại $I_0, U_0$ (lệch $\\sqrt{2}$ lần).",
-      "**Vuông pha $\\Phi(t)$ và $e(t)$:** Suất điện động $e$ trễ pha $\\frac{\\pi}{2}$ so với $\\Phi$. Nếu tại $t=0$, $\\Phi = \\frac{\\Phi_0}{2}$ và đang giảm ($\\varphi_\\Phi = +\\frac{\\pi}{3}$) thì pha ban đầu của $e$ là $\\varphi_e = +\\frac{\\pi}{3} - \\frac{\\pi}{2} = -\\frac{\\pi}{6}$; hệ thức độc lập $\\left(\\frac{\\Phi}{\\Phi_0}\\right)^2 + \\left(\\frac{e}{E_0}\\right)^2 = 1$."
+      "**Bản chất & Mẹo:** $e_c = -\\frac{\\Delta\\Phi}{\\Delta t}$ (Lenz: chống lại sự biến thiên). Khung $N$ vòng quay $\\omega$: $\\Phi_0 = NBS$, $E_0 = \\omega NBS$. Trên đồ thị $\\Phi(t)$ là đoạn thẳng, $|e_c|$ chính là trị tuyệt đối **độ dốc** đoạn thẳng đó."
     ],
     "miniExample": "Khung $N = 100$ vòng, $S = 200\\text{ cm}^2 = 0{,}02\\text{ m}^2$ có $B$ giảm đều từ $0{,}5\\text{ T}$ về $0$ trong $0{,}1\\text{ s}$ sinh $|e_c| = 100\\cdot 0{,}02\\cdot \\frac{0{,}5}{0{,}1} = 10\\text{ V}$."
   },
@@ -85,7 +88,8 @@
         "$0{,}4\\text{ N}$"
       ],
       "correctIndex": 1,
-      "explanation": "$F = BIL\\sin\\alpha = 0{,}2\\cdot 4\\cdot 0{,}5\\cdot \\sin 30^\\circ = 0{,}2\\text{ N}$. Phương án $0{,}4\\text{ N}$ quên nhân $\\sin 30^\\circ$; $0{,}35\\text{ N}$ nhầm thành $\\cos 30^\\circ$; $0{,}1\\text{ N}$ chia sai."
+      "explanation": "$F = BIL\\sin\\alpha = 0{,}2\\cdot 4\\cdot 0{,}5\\cdot \\sin 30^\\circ = 0{,}2\\text{ N}$. Phương án $0{,}4\\text{ N}$ quên nhân $\\sin 30^\\circ$; $0{,}35\\text{ N}$ nhầm thành $\\cos 30^\\circ$; $0{,}1\\text{ N}$ chia sai.",
+      "passage": "**Ngữ liệu đồ thị $\\Phi(t) - e(t)$:** Một khung dây dẫn phẳng gồm $N = 100$ vòng, diện tích mỗi vòng $S = 200\\text{ cm}^2$, đặt vuông góc với đường sức từ của từ trường đều có cảm ứng từ $B(t)$ biến đổi tuyến tính theo thời gian: trong $0,2\\text{ s}$ đầu $B$ tăng đều từ $0$ lên $0,4\\text{ T}$; từ $0,2\\text{ s}$ đến $0,5\\text{ s}$ $B$ giữ không đổi; từ $0,5\\text{ s}$ đến $0,7\\text{ s}$ $B$ giảm đều về $0$."
     },
     {
       "id": "vl12-c14-q2",
@@ -97,7 +101,8 @@
         "$100\\text{ V}$"
       ],
       "correctIndex": 2,
-      "explanation": "Đổi $S = 0{,}02\\text{ m}^2 \\Rightarrow |e_c| = 100\\cdot 0{,}02\\cdot \\frac{0{,}5}{0{,}1} = 10\\text{ V}$. Phương án $1\\text{ V}$ quên nhân $\\Delta t$ hoặc sai hệ số $10$; $100\\text{ V}$ quên đổi $\\text{cm}^2$ sang $\\text{m}^2$."
+      "explanation": "Đổi $S = 0{,}02\\text{ m}^2 \\Rightarrow |e_c| = 100\\cdot 0{,}02\\cdot \\frac{0{,}5}{0{,}1} = 10\\text{ V}$. Phương án $1\\text{ V}$ quên nhân $\\Delta t$ hoặc sai hệ số $10$; $100\\text{ V}$ quên đổi $\\text{cm}^2$ sang $\\text{m}^2$.",
+      "passage": "**Ngữ liệu đồ thị $\\Phi(t) - e(t)$:** Một khung dây dẫn phẳng gồm $N = 100$ vòng, diện tích mỗi vòng $S = 200\\text{ cm}^2$, đặt vuông góc với đường sức từ của từ trường đều có cảm ứng từ $B(t)$ biến đổi tuyến tính theo thời gian: trong $0,2\\text{ s}$ đầu $B$ tăng đều từ $0$ lên $0,4\\text{ T}$; từ $0,2\\text{ s}$ đến $0,5\\text{ s}$ $B$ giữ không đổi; từ $0,5\\text{ s}$ đến $0,7\\text{ s}$ $B$ giảm đều về $0$."
     },
     {
       "id": "vl12-c14-q3",
@@ -209,7 +214,6 @@
     }
   ],
   "visualModelIds": [
-    "phys-em-nuclear-lab",
     "phys12-modern-lab"
   ]
 }

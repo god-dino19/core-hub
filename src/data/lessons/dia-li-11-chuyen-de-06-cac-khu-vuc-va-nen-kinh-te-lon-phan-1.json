@@ -6,7 +6,7 @@
   "scope": "HSA_ONLY",
   "examScope": "HSA_ONLY",
   "estimatedMinutes": 15,
-  "visualModelId": "geo-chart-advisor",
+  "visualModelId": "geography-atlas-lab",
   "tags": [
     "Địa lí",
     "Lớp 11",
@@ -84,10 +84,21 @@
       ],
       "correctIndex": 1,
       "explanation": "Đông Nam Á lục địa mang tính chất nhiệt đới gió mùa (phía bắc có mùa đông lạnh), trong khi Đông Nam Á hải đảo nằm gần Xích đạo nên có khí hậu xích đạo và cận xích đạo nóng ẩm quanh năm."
+    },
+    {
+      "id": "dl11-cd6p1-q5",
+      "question": "[M3] Cơ chế điều chỉnh biên giới carbon (CBAM) của Liên minh châu Âu (EU) tác động trực tiếp nhất đến nhóm ngành xuất khẩu nào của Việt Nam từ năm 2026–2027?",
+      "options": [
+        "Sắt thép, nhôm, xi măng, phân bón, điện và hydrogen.",
+        "Dệt may, da giày và đồ gỗ nội thất.",
+        "Thủy sản đông lạnh và gạo xuất khẩu.",
+        "Phần mềm, dịch vụ logistics và du lịch."
+      ],
+      "correctIndex": 0,
+      "explanation": "CBAM áp dụng giai đoạn đầu cho 6 nhóm hàng phát thải carbon cao gồm sắt thép, nhôm, xi măng, phân bón, điện và hydrogen (trong đó sắt thép và nhôm của Việt Nam chịu tác động trực tiếp nhất). B, C thuộc nhóm có thể mở rộng sau hoặc chưa nằm trong danh mục CBAM giai đoạn đầu."
     }
   ],
   "visualModelIds": [
-    "geo-chart-advisor",
     "geography-atlas-lab"
   ]
 }

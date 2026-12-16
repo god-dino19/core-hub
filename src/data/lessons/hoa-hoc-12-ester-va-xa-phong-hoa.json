@@ -6,7 +6,7 @@
   "scope": "BOTH",
   "examScope": "BOTH",
   "estimatedMinutes": 20,
-  "visualModelId": "chem-molecule-3d",
+  "visualModelId": "chem-organic-3d-lab",
   "tags": [
     "Hóa học 12",
     "Chương 13",
@@ -65,10 +65,7 @@
       "Phổ IR của ester: có đỉnh $\\text{C}=\\text{O}$ sắc nhọn vùng $1750\\text{–}1715\\text{ cm}^{-1}$ và hoàn toàn vắng mặt dải rộng $\\text{O}-\\text{H}$ vùng $3600\\text{–}2500\\text{ cm}^{-1}$.",
       "Nếu thấy $n_{\\text{NaOH phản ứng}} = 2 n_{\\text{ester đơn chức}}$ (hoặc $3 n_{\\text{hợp chất}}$ với aspirin), nghĩ ngay đến ester của phenol tạo muối + $\\text{H}_2\\text{O}$.",
       "Tính khối lượng chất rắn khan: dùng thẳng $m_{\\text{rắn}} = m_{\\text{ester}} + m_{\\text{NaOH ban đầu}} - m_{\\text{alcohol}}$ (hoặc $- m_{\\text{H}_2\\text{O}}$ nếu là ester của phenol).",
-      "**Nhận diện 5 giây:** Thủy phân ester trong kiềm/acid, chỉ số xà phòng hóa chất béo, hoặc phân biệt Glucose, Fructose, Saccharose, Tinh bột, Cellulose.",
-      "**Mẹo giải nhanh:** (1) Chất rắn khan sau xà phòng hóa: $m_{\\text{rắn}} = m_{\\text{muối}} + m_{\\text{kiềm dư}}$ (không cộng alcohol bay hơi). (2) Ester của phenol $\\text{RCOOC}_6\\text{H}_4\\text{R}'$: $1\\text{ mol}$ phản ứng tối đa $2\\text{ mol NaOH}$ và sinh $1\\text{ mol H}_2\\text{O}$ (không tạo alcohol). (3) Glucose & Fructose đều tráng bạc trong $\\text{NH}_3$ (kiềm), nhưng dùng **nước $\\text{Br}_2$** phân biệt được vì chỉ Glucose làm mất màu $\\text{Br}_2$.",
-      "**Bẫy chết người:** (1) Nhầm Fructose làm mất màu nước $\\text{Br}_2$; (2) Quên cộng $m_{\\text{NaOH/KOH dư}}$ khi tính khối lượng chất rắn khan; (3) Nghĩ Tinh bột và Cellulose là đồng phân của nhau (chỉ số $n$ khác nhau nên **không** phải đồng phân).",
-      "**Phân biệt đồng phân Ester bằng phổ MS (mảnh cơ bản):** Với $\\text{C}_4\\text{H}_8\\text{O}_2$ ($m/z\\text{ }M^+ = 88$), phổ IR có $1742\\text{ cm}^{-1}$ và $1241\\text{ cm}^{-1}$, không có dải $2500\\text{–}3600\\text{ cm}^{-1}$: nếu mảnh cơ bản $m/z = 43$ ($\\text{CH}_3\\text{CO}^+$) là **ethyl acetate**, còn $m/z = 57$ ($\\text{C}_2\\text{H}_5\\text{CO}^+$) là methyl propanoate."
+      "**Nhận diện 5 giây:** Thủy phân ester trong kiềm/acid, chỉ số xà phòng hóa chất béo, hoặc phân biệt Glucose, Fructose, Saccharose, Tinh bột, Cellulose."
     ],
     "miniExample": "**Ngữ liệu Aspirin**: Aspirin (acetylsalicylic acid, $\\text{CH}_3\\text{COO}-\\text{C}_6\\text{H}_4-\\text{COOH}$, $M = 180$) là hợp chất tạp chức (chứa $-\\text{COOH}$ và ester của phenol). Khi đun nóng 1 mol aspirin với $\\text{NaOH}$ dư, phản ứng cần tối đa **3 mol** $\\text{NaOH}$ (1 mol trung hòa $-\\text{COOH}$ và 2 mol thủy phân nhóm ester của phenol)."
   },
@@ -93,7 +90,8 @@
         "74"
       ],
       "correctIndex": 1,
-      "explanation": "Bước 1: Từ phổ IR (có peak $\\text{C}=\\text{O}$ ở $1740\\text{ cm}^{-1}$, không có $\\text{O}-\\text{H}$) và $M_X = 88 \\implies X$ là ester no, đơn chức, mạch hở $\\text{C}_4\\text{H}_8\\text{O}_2$.\nBước 2: Ta có $n_{\\text{NaOH ban đầu}} = 0,15 \\times 1,0 = 0,15\\text{ mol} > n_X = 0,1\\text{ mol} \\implies \\text{NaOH}$ dư.\nBước 3: Áp dụng bảo toàn khối lượng: $m_X + m_{\\text{NaOH ban đầu}} = m_{\\text{rắn khan}} + m_{\\text{alcohol}}$.\nThay số: $0,1 \\times 88 + 0,15 \\times 40 = 10,2 + m_{\\text{alcohol}} \\implies m_{\\text{alcohol}} = 14,8 - 10,2 = 4,6\\text{ g}$.\nBước 4: $M_{\\text{alcohol}} = \\frac{4,6}{0,1} = 46$ ($\\text{C}_2\\text{H}_5\\text{OH}$).\nCác phương án nhiễu 32 ($\\text{CH}_3\\text{OH}$), 60 ($\\text{C}_3\\text{H}_7\\text{OH}$), 74 ($\\text{C}_4\\text{H}_9\\text{OH}$) sai do tính nhầm lượng $\\text{NaOH}$ dư hoặc quên cộng $\\text{NaOH}$ dư vào rắn khan.\n**Chốt từ khóa**: Bảo toàn khối lượng tính luôn cả lượng $\\text{NaOH}$ dư trong rắn khan."
+      "explanation": "Bước 1: Từ phổ IR (có peak $\\text{C}=\\text{O}$ ở $1740\\text{ cm}^{-1}$, không có $\\text{O}-\\text{H}$) và $M_X = 88 \\implies X$ là ester no, đơn chức, mạch hở $\\text{C}_4\\text{H}_8\\text{O}_2$.\nBước 2: Ta có $n_{\\text{NaOH ban đầu}} = 0,15 \\times 1,0 = 0,15\\text{ mol} > n_X = 0,1\\text{ mol} \\implies \\text{NaOH}$ dư.\nBước 3: Áp dụng bảo toàn khối lượng: $m_X + m_{\\text{NaOH ban đầu}} = m_{\\text{rắn khan}} + m_{\\text{alcohol}}$.\nThay số: $0,1 \\times 88 + 0,15 \\times 40 = 10,2 + m_{\\text{alcohol}} \\implies m_{\\text{alcohol}} = 14,8 - 10,2 = 4,6\\text{ g}$.\nBước 4: $M_{\\text{alcohol}} = \\frac{4,6}{0,1} = 46$ ($\\text{C}_2\\text{H}_5\\text{OH}$).\nCác phương án nhiễu 32 ($\\text{CH}_3\\text{OH}$), 60 ($\\text{C}_3\\text{H}_7\\text{OH}$), 74 ($\\text{C}_4\\text{H}_9\\text{OH}$) sai do tính nhầm lượng $\\text{NaOH}$ dư hoặc quên cộng $\\text{NaOH}$ dư vào rắn khan.\n**Chốt từ khóa**: Bảo toàn khối lượng tính luôn cả lượng $\\text{NaOH}$ dư trong rắn khan.",
+      "passage": "**Ngữ liệu thực nghiệm (Phổ IR & Thủy phân Ester):** Cho ester đơn chức mạch hở $X$ có phân tử khối $M = 88$ (tín hiệu $m/z = 88$ trên phổ MS). Phổ hồng ngoại (IR) của $X$ xuất hiện peak hấp thụ mạnh, nhọn tại $1740\\text{ cm}^{-1}$ ($\\text{C=O}$) và không có dải tù rộng quanh $3300\\text{ cm}^{-1}$. Đun nóng $8,8\\text{ g}$ $X$ với $150\\text{ mL}$ $\\text{NaOH}\\; 1\\text{ M}$ đến phản ứng hoàn toàn, cô cạn dung dịch thu được $9,6\\text{ g}$ chất rắn khan."
     },
     {
       "id": "hh12-c13-1-q2",
@@ -105,7 +103,8 @@
         "Aspirin là hợp chất hữu cơ tạp chức và làm mất màu nước bromine ở điều kiện thường."
       ],
       "correctIndex": 1,
-      "explanation": "Phân tử aspirin chứa hai loại nhóm chức khác nhau là carboxylic acid ($-\\text{COOH}$) và ester ($-\\text{COO}-$) nên thuộc loại **hợp chất hữu cơ tạp chức**. Aspirin không có nhóm aldehyde ($-\\text{CHO}$) nên **không phản ứng với thuốc thử Tollens**.\nPhương án A, C sai vì gọi sai loại chức và nhầm là tráng bạc được; phương án D sai vì aspirin không có nối đôi $\\text{C}=\\text{C}$ mạch hở hay nhóm $-\\text{OH}$ phenol tự do để làm mất màu nước $\\text{Br}_2$ ở điều kiện thường.\n**Chốt từ khóa**: Nhiều nhóm chức khác loại = tạp chức; không có $-\\text{CHO}$ = không tráng bạc."
+      "explanation": "Phân tử aspirin chứa hai loại nhóm chức khác nhau là carboxylic acid ($-\\text{COOH}$) và ester ($-\\text{COO}-$) nên thuộc loại **hợp chất hữu cơ tạp chức**. Aspirin không có nhóm aldehyde ($-\\text{CHO}$) nên **không phản ứng với thuốc thử Tollens**.\nPhương án A, C sai vì gọi sai loại chức và nhầm là tráng bạc được; phương án D sai vì aspirin không có nối đôi $\\text{C}=\\text{C}$ mạch hở hay nhóm $-\\text{OH}$ phenol tự do để làm mất màu nước $\\text{Br}_2$ ở điều kiện thường.\n**Chốt từ khóa**: Nhiều nhóm chức khác loại = tạp chức; không có $-\\text{CHO}$ = không tráng bạc.",
+      "passage": "**Ngữ liệu thực nghiệm (Phổ IR & Thủy phân Ester):** Cho ester đơn chức mạch hở $X$ có phân tử khối $M = 88$ (tín hiệu $m/z = 88$ trên phổ MS). Phổ hồng ngoại (IR) của $X$ xuất hiện peak hấp thụ mạnh, nhọn tại $1740\\text{ cm}^{-1}$ ($\\text{C=O}$) và không có dải tù rộng quanh $3300\\text{ cm}^{-1}$. Đun nóng $8,8\\text{ g}$ $X$ với $150\\text{ mL}$ $\\text{NaOH}\\; 1\\text{ M}$ đến phản ứng hoàn toàn, cô cạn dung dịch thu được $9,6\\text{ g}$ chất rắn khan."
     },
     {
       "id": "hh12-c13-1-q3",
@@ -217,9 +216,7 @@
     }
   ],
   "visualModelIds": [
-    "chem-molecule-3d",
-    "chem-lab-simulator",
-    "chem-isomer-iupac-lab",
-    "chem-electrophoresis-ir-lab"
+    "chem-organic-3d-lab",
+    "chem-lab-simulator"
   ]
 }

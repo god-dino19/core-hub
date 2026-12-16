@@ -5,7 +5,7 @@
   "grade": "12",
   "scope": "BOTH",
   "examScope": "BOTH",
-  "visualModelId": "lit-text-highlighter",
+  "visualModelId": "literature-outline-lab",
   "estimatedMinutes": 22,
   "tags": [
     "Ngữ văn 10-12",
@@ -36,9 +36,7 @@
       "Với câu **Điền từ giới hạn số tiếng**, trích nguyên văn 100% từ trong bài đọc, không tự biến đổi từ loại và đếm kỹ số tiếng.",
       "Sử dụng **Trạm Đọc Hiểu & Bóc Tách Văn Bản** bên trên để luyện tô màu từ khóa tuyệt đối hóa bẫy Đúng/Sai.",
       "**Ma trận TSA Phần 2:** 30 phút / 20 câu (2 bài dài 800–1.000 từ × 10 câu), chấm **All-or-Nothing** cho Đúng/Sai, Kéo-Thả & IRT theo độ khó.",
-      "**Quy trình đọc tốc độ 3 giai đoạn:** (1) *Macro-Skimming* 60–90s (tiêu đề, sapo, câu đầu/cuối từng đoạn); (2) Đọc câu hỏi tách *từ khóa cố định* (tên riêng, số liệu) & *từ khóa linh hoạt*; (3) *Micro-Scanning* ziczac đối chiếu nguyên văn, tự dự đoán trước khi nhìn phương án.",
-      "**Phá 3 bẫy All-or-Nothing Đúng/Sai:** (1) *Từ tuyệt đối* (*hoàn toàn, luôn luôn, duy nhất, tất cả*) thường **Sai**; (2) *Tráo nhân–quả / Râu ông nọ cắm cằm bà kia*: tách Chủ thể + Hành động đối chiếu câu gốc; (3) *Out-of-Scope*: đúng ngoài đời nhưng văn bản không nêu $\\to$ **Sai**.",
-      "**Mẹo Kéo-Thả & Điền từ giới hạn số tiếng:** Kéo-Thả soi từ loại và từ nối (*tuy nhiên, do đó, mặt khác*), điền ô chắc chắn trước. Điền từ giới hạn tiếng (*không quá 2–3 tiếng*) phải **trích nguyên văn** từ bài đọc, không đổi từ loại, không dư dấu câu/khoảng trắng."
+      "**Quy trình đọc tốc độ 3 giai đoạn:** (1) *Macro-Skimming* 60–90s (tiêu đề, sapo, câu đầu/cuối từng đoạn); (2) Đọc câu hỏi tách *từ khóa cố định* (tên riêng, số liệu) & *từ khóa linh hoạt*; (3) *Micro-Scanning* ziczac đối chiếu nguyên văn, tự dự đoán trước khi nhìn phương án."
     ],
     "miniExample": "Mệnh đề *\"Tất cả các trung tâm dữ liệu AI đều có thể vận hành 24/7 chỉ bằng năng lượng mặt trời\"* mắc bẫy từ tuyệt đối hóa (*\"Tất cả\", \"chỉ bằng\"*) $\\Rightarrow$ **Sai**."
   },
@@ -165,7 +163,6 @@
     }
   ],
   "visualModelIds": [
-    "lit-text-highlighter",
     "literature-outline-lab"
   ]
 }

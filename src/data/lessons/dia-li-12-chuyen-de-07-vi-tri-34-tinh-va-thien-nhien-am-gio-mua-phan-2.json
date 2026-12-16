@@ -6,7 +6,7 @@
   "scope": "HSA_ONLY",
   "examScope": "HSA_ONLY",
   "estimatedMinutes": 15,
-  "visualModelId": "geo-climate-wind-sim",
+  "visualModelId": "geography-atlas-lab",
   "tags": [
     "Địa lí",
     "Lớp 12",
@@ -85,10 +85,21 @@
       ],
       "correctIndex": 1,
       "explanation": "Nền nhiệt ẩm cao làm phong hóa đá mẹ mạnh, mưa nhiều theo mùa rửa trôi các chất bazơ dễ tan, để lại các oxit sắt (Fe₂O₃) và nhôm (Al₂O₃) tạo màu đỏ vàng và tính chua."
+    },
+    {
+      "id": "dl12-cd7p2-q5",
+      "question": "[M3] Theo bản đồ 34 đơn vị hành chính cấp tỉnh sau Nghị quyết 202/2025/QH15, vì sao vùng Duyên hải Nam Trung Bộ và Tây Nguyên hiện nay có 100% số tỉnh, thành phố đều giáp biển?",
+      "options": [
+        "Do các tỉnh Tây Nguyên cũ đã hợp nhất với các tỉnh duyên hải (như Lâm Đồng mới, Đắk Lắk mới, Gia Lai mới, Quảng Ngãi mới).",
+        "Do mực nước Biển Đông dâng cao ngập toàn bộ cao nguyên.",
+        "Do vùng chỉ còn giữ lại 2 tỉnh ven biển là Khánh Hòa và Đà Nẵng.",
+        "Do các tỉnh nội địa Tây Nguyên được chuyển toàn bộ sang vùng Đông Nam Bộ."
+      ],
+      "correctIndex": 0,
+      "explanation": "6 đơn vị của vùng gồm TP. Đà Nẵng, Quảng Ngãi (+Kon Tum), Gia Lai (+Bình Định), Đắk Lắk (+Phú Yên), Khánh Hòa (+Ninh Thuận) và Lâm Đồng (+Đắk Nông, Bình Thuận) đều mở hành lang ra Biển Đông, xóa bỏ tình trạng không giáp biển của Tây Nguyên."
     }
   ],
   "visualModelIds": [
-    "geo-climate-wind-sim",
     "geography-atlas-lab"
   ]
 }

@@ -5,7 +5,7 @@
   "title": "Tư duy TSA: Mô hình hóa Thực tế & Tối ưu hóa Hàm số",
   "scope": "TSA_ONLY",
   "estimatedMinutes": 15,
-  "visualModelId": "math-optimization-sim",
+  "visualModelId": "math-graph-explorer",
   "tags": [
     "Toán TSA",
     "Mô hình hóa",
@@ -44,8 +44,7 @@
     "focus": "Mô hình hóa nhanh tình huống thực tế thành hàm 1 biến, thử mô phỏng trực quan ở Phòng Lab Cắt hộp & Rào vườn ngay phía trên.",
     "tips": [
       "Nếu bài toán có hai ẩn $x, y$ liên hệ bởi ràng buộc (ví dụ $xy = 100$ hoặc $2x + y = 120$), hãy rút ngay $y$ theo $x$ để đưa về hàm 1 biến.",
-      "Với câu điền đáp án TSA, kiểm tra kỹ đề hỏi giá trị của $x$ tối ưu hay giá trị $f(x)_{\\max}/f(x)_{\\min}$!",
-      "**Cơ chế chấm TSA (IRT 2 tham số & All-or-Nothing):** Câu khó mang trọng số cao hơn; câu nhiều ý (Đúng/Sai, Kéo-Thả, Chọn nhiều) sai 1 ý là mất trắng toàn bộ câu."
+      "Với câu điền đáp án TSA, kiểm tra kỹ đề hỏi giá trị của $x$ tối ưu hay giá trị $f(x)_{\\max}/f(x)_{\\min}$!"
     ],
     "miniExample": "Một rạp chiếu phim bán vé $100\\text{ nghìn}$ được $200\\text{ khách}$. Cứ giảm $5\\text{ nghìn}$ thì thêm $20\\text{ khách}$. Gọi số lần giảm là $x$: $R(x) = (100 - 5x)(200 + 20x) = -100x^2 + 1000x + 20000$, đạt max tại $x = 5$ (giá vé $75\\text{ nghìn}$)."
   },
@@ -172,7 +171,6 @@
     }
   ],
   "visualModelIds": [
-    "math-optimization-sim",
     "math-graph-explorer"
   ]
 }

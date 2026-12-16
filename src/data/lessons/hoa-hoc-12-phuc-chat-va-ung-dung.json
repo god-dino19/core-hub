@@ -6,7 +6,7 @@
   "scope": "BOTH",
   "examScope": "BOTH",
   "estimatedMinutes": 15,
-  "visualModelId": "chem-molecule-3d",
+  "visualModelId": "chem-organic-3d-lab",
   "tags": [
     "Hóa học 12",
     "HSA",
@@ -49,8 +49,7 @@
       "Cách tính nhanh điện tích nguyên tử trung tâm: Tổng điện tích phức = (Số oxi hóa nguyên tử trung tâm) + (Tổng điện tích các phối tử).",
       "Ví dụ: $[\\text{PtCl}_4]^{2-}$ có $4\\text{Cl}^-$ (tổng $-4$) mà ion phức là $-2$ nên nguyên tử trung tâm là $\\text{Pt}^{2+}$; $[\\text{Fe(CO)}_5]$ có phối tử $\\text{CO}$ trung hòa nên nguyên tử trung tâm là $\\text{Fe}$ (số oxi hóa $0$).",
       "**Nhận diện 5 giây:** Tính $E^\\circ_{\\text{pin}}$, điện phân Faraday, mạ điện, nước cứng, ăn mòn điện hóa và phức chất.",
-      "**Bản chất & Mẹo:** Pin Galvani: Anode ($-$) oxi hóa, Cathode ($+$) khử, $E^\\circ_{\\text{pin}} = E^\\circ_{\\text{cathode}} - E^\\circ_{\\text{anode}}$. Điện phân: $m = \\frac{A\\cdot I\\cdot t}{n\\cdot F}$ ($F = 96500$, $t$ giây). Mạ điện 4 bước: đổi $S(\\text{cm}^2), d(\\text{cm}) \\to V = S\\cdot d \\to m = V\\cdot D \\to t = \\frac{mnF}{AI}$. Nước cứng tạm thời ($\\text{HCO}_3^-$) mềm hóa bằng đun sôi hoặc $\\text{Ca(OH)}_2$ vừa đủ; vĩnh cửu ($\\text{Cl}^-, \\text{SO}_4^{2-}$) dùng $\\text{Na}_2\\text{CO}_3 / \\text{Na}_3\\text{PO}_4$.",
-      "**Bẫy chết người:** Đảo ngược cực Pin điện và Bình điện phân: Pin Galvani Anode là cực âm, Bình điện phân Anode nối cực dương nguồn — nhưng **bản chất không đổi**: Anode luôn là oxi hóa, Cathode luôn là khử!"
+      "**Bản chất & Mẹo:** Pin Galvani: Anode ($-$) oxi hóa, Cathode ($+$) khử, $E^\\circ_{\\text{pin}} = E^\\circ_{\\text{cathode}} - E^\\circ_{\\text{anode}}$. Điện phân: $m = \\frac{A\\cdot I\\cdot t}{n\\cdot F}$ ($F = 96500$, $t$ giây). Mạ điện 4 bước: đổi $S(\\text{cm}^2), d(\\text{cm}) \\to V = S\\cdot d \\to m = V\\cdot D \\to t = \\frac{mnF}{AI}$. Nước cứng tạm thời ($\\text{HCO}_3^-$) mềm hóa bằng đun sôi hoặc $\\text{Ca(OH)}_2$ vừa đủ; vĩnh cửu ($\\text{Cl}^-, \\text{SO}_4^{2-}$) dùng $\\text{Na}_2\\text{CO}_3 / \\text{Na}_3\\text{PO}_4$."
     ],
     "miniExample": "Ba phức $[\\text{Cu(H}_2\\text{O)}_6]^{2+}$ (xanh), $[\\text{Cu(NH}_3)_4(\\text{H}_2\\text{O)}_2]^{2+}$ (xanh lam đậm) và $[\\text{CuCl}_4]^{2-}$ (vàng) đều có chung nguyên tử trung tâm $\\text{Cu}^{2+}$, màu sắc khác nhau là do khác nhau về phối tử."
   },
@@ -187,7 +186,7 @@
     }
   ],
   "visualModelIds": [
-    "chem-molecule-3d",
+    "chem-organic-3d-lab",
     "chem-lab-simulator"
   ]
 }

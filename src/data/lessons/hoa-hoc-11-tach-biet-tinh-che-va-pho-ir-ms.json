@@ -6,7 +6,7 @@
   "scope": "BOTH",
   "examScope": "BOTH",
   "estimatedMinutes": 15,
-  "visualModelId": "chem-glassware-lab",
+  "visualModelId": "chem-tools-lab",
   "tags": [
     "Hóa học 11",
     "Tách biệt tinh chế",
@@ -35,9 +35,7 @@
       "Làm muối từ nước biển / tinh chế đường phèn $\\rightarrow$ Kết tinh.",
       "Nấu rượu thủ công (tách ethanol $78,3\\ ^\\circ\\text{C}$ khỏi nước $100\\ ^\\circ\\text{C}$) / tách tinh dầu $\\rightarrow$ Chưng cất.",
       "Ngâm rượu thuốc $\\rightarrow$ Chiết lỏng–rắn; tách nhũ tương dầu–nước $\\rightarrow$ Chiết lỏng–lỏng.",
-      "**Nhận diện 5 giây:** Cho phổ IR (số sóng $\\text{cm}^{-1}$) và phổ MS ($m/z$, peak $M^+$) tìm công thức cấu tạo chất hữu cơ.",
-      "**Bản chất & Mẹo \"Quét 2 điểm vàng 1700 và 3000\":** Phổ MS lấy peak $M^+$ lớn nhất (bỏ peak đồng vị nhỏ $M+1^+$) để chốt $M$. Phổ IR: (1) Quanh $1850-1650\\text{ cm}^{-1}$ (gần $1700$) nhọn mạnh là $\\text{C=O}$; (2) $3700-3200\\text{ cm}^{-1}$ bầu rộng đỉnh tù là $-\\text{OH}$ alcohol (hoặc $\\text{N-H}$); (3) $3200-2700\\text{ cm}^{-1}$ chân rất rộng phủ trùm $\\text{C-H}$ + có $\\text{C=O}$ là $-\\text{COOH}$; (4) 2 vạch nhọn nhỏ $2720-2820\\text{ cm}^{-1}$ là $\\text{C-H}$ của $-\\text{CHO}$; (5) $2300-2000\\text{ cm}^{-1}$ là $\\text{C}\\equiv\\text{C}$ / $\\text{C}\\equiv\\text{N}$.",
-      "**Bẫy chết người:** Nhầm peak nhọn $\\text{C-H}$ ($\\sim 2980\\text{ cm}^{-1}$) với $-\\text{OH}$ acid. Nhớ: $-\\text{OH}$ luôn có **chân rộng, đỉnh tù**; nếu chỉ có $\\text{C=O}$ ở $1750$ mà không có chân rộng $3000-3500$ thì là **ester** hoặc **ketone**."
+      "**Nhận diện 5 giây:** Cho phổ IR (số sóng $\\text{cm}^{-1}$) và phổ MS ($m/z$, peak $M^+$) tìm công thức cấu tạo chất hữu cơ."
     ],
     "miniExample": "Tách ethanol ($t^\\circ_s = 78,3\\ ^\\circ\\text{C}$) khỏi nước ($100\\ ^\\circ\\text{C}$) dùng phương pháp chưng cất."
   },
@@ -87,10 +85,34 @@
       ],
       "correctIndex": 1,
       "explanation": "Phân tích từng phát biểu:\n- (a) Đúng: nguyên tắc tách 2 lớp lỏng không trộn lẫn bằng phễu chiết.\n- (b) Sai: ngược quy trình chuẩn (phải hòa tan bão hòa ở nhiệt độ cao, lọc nóng bỏ tạp không tan rồi để nguội/làm lạnh để chất rắn kết tinh).\n- (c) Đúng: chất ít bị pha tĩnh giữ lại sẽ đi theo pha động nhanh hơn.\n- (d) Sai: peak cao nhất 100% là mảnh ion bền nhất sau khi phân mảnh, không nhất thiết là $[\\text{M}^+]$ (ví dụ với ethane $\\text{C}_2\\text{H}_6$, peak cao nhất là $[\\text{C}_2\\text{H}_4]^+$ ở $m/z = 28$ chứ không phải $m/z = 30$).\nVậy có 2 phát biểu đúng (a, c). Chọn B."
+    },
+    {
+      "id": "hh11-ir-q4",
+      "question": "[M2] Trên phổ khối lượng (MS) của hợp chất hữu cơ X (chỉ chứa C, H, O), peak ion phân tử $[\\text{M}^+]$ có giá trị $m/z = 60$. Công thức phân tử nào sau đây phù hợp với X?",
+      "options": [
+        "$\\text{C}_2\\text{H}_4\\text{O}_2$ hoặc $\\text{C}_3\\text{H}_8\\text{O}$",
+        "$\\text{C}_2\\text{H}_6\\text{O}$",
+        "$\\text{C}_4\\text{H}_{10}\\text{O}$",
+        "$\\text{C}_3\\text{H}_6\\text{O}_2$"
+      ],
+      "correctIndex": 0,
+      "explanation": "$M(\\text{C}_2\\text{H}_4\\text{O}_2) = 24 + 4 + 32 = 60$ và $M(\\text{C}_3\\text{H}_8\\text{O}) = 36 + 8 + 16 = 60$. $\\text{C}_2\\text{H}_6\\text{O}$ có $M = 46$; $\\text{C}_4\\text{H}_{10}\\text{O}$ có $M = 74$; $\\text{C}_3\\text{H}_6\\text{O}_2$ có $M = 74$."
+    },
+    {
+      "id": "hh11-ir-q5",
+      "question": "[M3] Kết hợp phổ IR và MS của chất Y ($m/z = 60$): phổ IR có dải hấp thụ tù, rộng ở $3300\\text{ cm}^{-1}$ và KHÔNG có peak sắc nhọn quanh $1710\\text{ cm}^{-1}$. Chất Y có thể là:",
+      "options": [
+        "Propan-1-ol ($\\text{CH}_3\\text{CH}_2\\text{CH}_2\\text{OH}$)",
+        "Acetic acid ($\\text{CH}_3\\text{COOH}$)",
+        "Methyl formate ($\\text{HCOOCH}_3$)",
+        "Acetone ($\\text{CH}_3\\text{COCH}_3$)"
+      ],
+      "correctIndex": 0,
+      "explanation": "Peak tù rộng vùng $3300\\text{ cm}^{-1}$ đặc trưng cho liên kết $\\text{O-H}$ của alcohol, và không có peak $1710\\text{ cm}^{-1}$ loại bỏ nhóm $\\text{C=O}$ (loại B và C). Acetone có $M = 58 \\neq 60$."
     }
   ],
   "visualModelIds": [
-    "chem-glassware-lab",
+    "chem-tools-lab",
     "chem-lab-simulator"
   ]
 }

@@ -6,7 +6,7 @@
   "scope": "HSA_ONLY",
   "examScope": "HSA_ONLY",
   "estimatedMinutes": 15,
-  "visualModelId": "geo-chart-advisor",
+  "visualModelId": "geography-atlas-lab",
   "tags": [
     "Địa lí",
     "Chống bẫy",
@@ -83,10 +83,21 @@
       ],
       "correctIndex": 0,
       "explanation": "Lên sườn đón gió 2.000 m giảm (2.000/100) × 0,6 = 12°C → đỉnh núi còn 26 − 12 = 14°C. Xuống sườn khuất gió 2.000 m tăng (2.000/100) × 1,0 = 20°C → chân núi khuất gió đạt 14 + 20 = 34°C."
+    },
+    {
+      "id": "dl10-mt2-q5",
+      "question": "[M3] Trong một đề thi Địa lí, biểu đồ thể hiện đồng thời sản lượng điện (tỉ kWh) và tốc độ tăng trưởng sản lượng điện (%) qua 5 năm. Lỗi kỹ thuật nào sau đây khiến thí sinh bị trừ điểm ba-rem?",
+      "options": [
+        "Chấm điểm của đường nằm lệch sang mép phải cột thay vì chính giữa cột đơn.",
+        "Dựng 2 trục tung ở hai bên (trục trái tỉ kWh, trục phải %).",
+        "Đặt cột đầu tiên cách trục tung trái khoảng $0,5\\text{–}1,0\\text{ cm}$.",
+        "Ghi đầy đủ tên biểu đồ, đơn vị trên hai trục và chú giải."
+      ],
+      "correctIndex": 0,
+      "explanation": "Trong biểu đồ kết hợp cột – đường, điểm biểu diễn của đường bắt buộc chấm chính giữa cột đơn (hoặc chính giữa khe tiếp xúc của cột ghép). B, C, D đều là quy chuẩn vẽ đúng."
     }
   ],
   "visualModelIds": [
-    "geo-chart-advisor",
     "geography-atlas-lab"
   ]
 }

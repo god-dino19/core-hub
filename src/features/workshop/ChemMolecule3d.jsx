@@ -167,6 +167,7 @@ export default function ChemMolecule3d() {
             ref={canvasRef}
             width={480}
             height={260}
+            style={{ touchAction: 'none' }}
             onPointerDown={(e) => {
               dragRef.current = { active: true, x: e.clientX, y: e.clientY };
             }}

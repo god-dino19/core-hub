@@ -6,7 +6,7 @@
   "scope": "BOTH",
   "examScope": "BOTH",
   "estimatedMinutes": 16,
-  "visualModelId": "chem-titration-lab",
+  "visualModelId": "chem-lab-simulator",
   "tags": [
     "Hóa học 12",
     "HSA",
@@ -49,9 +49,7 @@
       "Bước 1: Tính $V_{\\text{tb}}(\\text{KMnO}_4)$ sau 3 lần chuẩn độ. Bước 2: Tính $n_{\\text{KMnO}_4}$. Bước 3: Nhân 5 theo bảo toàn electron ($n_{\\text{Fe}^{2+}} = 5n_{\\text{KMnO}_4}$).",
       "Nếu mẫu $\\text{FeSO}_4\\cdot 7\\text{H}_2\\text{O}$ được định mức thành $250\\text{ mL}$ rồi lấy $25,0\\text{ mL}$ đi chuẩn độ thì nhớ nhân hệ số pha loãng ($10$ lần) khi tính khối lượng mẫu ban đầu.",
       "**Nhận diện 5 giây:** Tính $E^\\circ_{\\text{pin}}$, điện phân Faraday, mạ điện, nước cứng, ăn mòn điện hóa và phức chất.",
-      "**Bản chất & Mẹo:** Pin Galvani: Anode ($-$) oxi hóa, Cathode ($+$) khử, $E^\\circ_{\\text{pin}} = E^\\circ_{\\text{cathode}} - E^\\circ_{\\text{anode}}$. Điện phân: $m = \\frac{A\\cdot I\\cdot t}{n\\cdot F}$ ($F = 96500$, $t$ giây). Mạ điện 4 bước: đổi $S(\\text{cm}^2), d(\\text{cm}) \\to V = S\\cdot d \\to m = V\\cdot D \\to t = \\frac{mnF}{AI}$. Nước cứng tạm thời ($\\text{HCO}_3^-$) mềm hóa bằng đun sôi hoặc $\\text{Ca(OH)}_2$ vừa đủ; vĩnh cửu ($\\text{Cl}^-, \\text{SO}_4^{2-}$) dùng $\\text{Na}_2\\text{CO}_3 / \\text{Na}_3\\text{PO}_4$.",
-      "**Bẫy chết người:** Đảo ngược cực Pin điện và Bình điện phân: Pin Galvani Anode là cực âm, Bình điện phân Anode nối cực dương nguồn — nhưng **bản chất không đổi**: Anode luôn là oxi hóa, Cathode luôn là khử!",
-      "**Bẫy $\\text{Zn}$ & Màu sắc phức chất:** $\\text{Zn}$ ($Z=30$) thuộc nhóm IIB **không** xếp vào kim loại chuyển tiếp dãy thứ nhất ($\\text{Sc} \\to \\text{Cu}$). Liên kết giữa phối tử và nguyên tử trung tâm là **liên kết cộng hóa trị kiểu cho–nhận**, không phải liên kết ion; màu phức phụ thuộc bản chất phối tử ($[\\text{Cu}(\\text{H}_2\\text{O})_6]^{2+}$ xanh lam, $[\\text{Cu}(\\text{NH}_3)_4(\\text{H}_2\\text{O})_2]^{2+}$ xanh lam thẫm, $[\\text{CuCl}_4]^{2-}$ vàng)."
+      "**Bản chất & Mẹo:** Pin Galvani: Anode ($-$) oxi hóa, Cathode ($+$) khử, $E^\\circ_{\\text{pin}} = E^\\circ_{\\text{cathode}} - E^\\circ_{\\text{anode}}$. Điện phân: $m = \\frac{A\\cdot I\\cdot t}{n\\cdot F}$ ($F = 96500$, $t$ giây). Mạ điện 4 bước: đổi $S(\\text{cm}^2), d(\\text{cm}) \\to V = S\\cdot d \\to m = V\\cdot D \\to t = \\frac{mnF}{AI}$. Nước cứng tạm thời ($\\text{HCO}_3^-$) mềm hóa bằng đun sôi hoặc $\\text{Ca(OH)}_2$ vừa đủ; vĩnh cửu ($\\text{Cl}^-, \\text{SO}_4^{2-}$) dùng $\\text{Na}_2\\text{CO}_3 / \\text{Na}_3\\text{PO}_4$."
     ],
     "miniExample": "Chuẩn độ $5,0\\text{ mL}$ $\\text{FeSO}_4$ (thêm $5\\text{ mL}$ $\\text{H}_2\\text{SO}_4\\ 10\\%$) bằng $\\text{KMnO}_4\\ 0,02\\text{ M}$ qua 3 lần thu được $4,95; 5,00; 5,05\\text{ mL}$. $V_{\\text{tb}} = 5,00\\text{ mL} \\implies n_{\\text{KMnO}_4} = 10^{-4}\\text{ mol} \\implies n_{\\text{Fe}^{2+}} = 5 \\times 10^{-4}\\text{ mol} \\implies C_M = 0,10\\text{ M}$."
   },
@@ -200,7 +198,6 @@
     }
   ],
   "visualModelIds": [
-    "chem-titration-lab",
     "chem-lab-simulator"
   ]
 }

@@ -6,7 +6,7 @@
   "examScope": "HSA_ONLY",
   "title": "Chuyên đề HSA 01: Bắt lỗi ngữ pháp – logic – quy chiếu câu đơn",
   "estimatedMinutes": 15,
-  "visualModelId": "lit-sentence-xray",
+  "visualModelId": "lit-vietnamese-arena",
   "tags": [
     "Ngữ văn 12",
     "HSA",
@@ -44,9 +44,7 @@
       "Đừng chỉ đọc bằng tai; hãy dùng bút chì gạch chân ranh giới giữa Trạng ngữ, Chủ ngữ và Vị ngữ.",
       "Cảnh giác với các câu văn dài có dấu gạch ngang chêm xen hoặc mệnh đề *mà...* vì chúng rất hay giấu lỗi thiếu Vị ngữ.",
       "Với câu có số liệu tăng/giảm phần trăm, luôn nhẩm nhanh phép tính tỷ lệ trước khi kết luận câu đúng.",
-      "**Dạng 1 — Mẹo cắt Trạng ngữ kiểm tra CN–VN (10 giây):** Khi câu mở đầu bằng giới từ (*Qua..., Với..., Bằng..., Trong..., Thông qua..., Dưới...*) + cụm danh từ, hãy che phần TN đó lại; nếu sau dấu phẩy là động từ không có chủ thể $\\to$ **lỗi thiếu Chủ ngữ**.",
-      "**Lỗi thiếu Vị ngữ & Chập cấu trúc:** Soi cụm danh từ kéo dài chứa *\"mà...\"* hoặc cặp quan hệ từ (*Tuy... nhưng..., Vì... nên...*) xem có đủ nòng cốt CN–VN không. **Chập cấu trúc:** vừa có giới từ mở đầu (*Với, Trong, Ở...*), vừa nối trực tiếp động từ qua chữ *\"của\"* (vd: *\"Với tấm lòng nhân đạo của Nguyễn Du đã...\"*).",
-      "**Lỗi logic định lượng, bao hàm & quy chiếu:** Kiểm tra phép tính ẩn (diện tích $\\times \\frac{1}{2}$, năng suất $\\times 2 \\Rightarrow$ sản lượng giữ nguyên, không tăng gấp đôi; tổng các phần không vượt quá $1$); không xếp khác cấp độ ngang hàng (*\"báo in, phương tiện truyền thông\"*); tránh mơ hồ đại từ (*\"cậu ấy\"* khi có 2 tên người đứng trước)."
+      "**Dạng 1 — Mẹo cắt Trạng ngữ kiểm tra CN–VN (10 giây):** Khi câu mở đầu bằng giới từ (*Qua..., Với..., Bằng..., Trong..., Thông qua..., Dưới...*) + cụm danh từ, hãy che phần TN đó lại; nếu sau dấu phẩy là động từ không có chủ thể $\\to$ **lỗi thiếu Chủ ngữ**."
     ],
     "miniExample": "Câu *\"Nhờ sự hỗ trợ kịp thời của các tình nguyện viên đã giúp bà con vùng lũ sớm ổn định cuộc sống\"* sai vì thiếu Chủ ngữ (chỉ cần bỏ *\"Nhờ\"* hoặc bỏ *\"đã giúp\"* thay bằng *\"mà bà con... đã sớm ổn định\"*)."
   },
@@ -173,7 +171,7 @@
     }
   ],
   "visualModelIds": [
-    "lit-sentence-xray",
+    "lit-vietnamese-arena",
     "literature-outline-lab"
   ]
 }

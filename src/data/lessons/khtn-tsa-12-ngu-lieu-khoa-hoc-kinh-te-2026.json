@@ -102,6 +102,7 @@
   ],
   "visualModelIds": [
     "science-chart-blitz",
-    "tsa-bio-experiment-lab"
+    "tsa-bio-experiment-lab",
+    "tsa-reading-split-lab"
   ]
 }

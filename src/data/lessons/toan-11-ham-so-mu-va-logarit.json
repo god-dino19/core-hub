@@ -43,8 +43,7 @@
       "Với câu rút gọn chứa biến $a, b$, gán thử $a = 2, b = 3$ trên Casio để đối chiếu $4$ đáp án.",
       "Với BPT đếm nghiệm nguyên, nhập vế trái vào `Table` với `Step = 1` để đếm trực tiếp số nguyên thỏa mãn (các dòng báo `ERROR` là nằm ngoài tập xác định).",
       "**Bản chất Lãi kép & Mũ-Logarit:** Gửi một lần $P_0$ lãi suất $r$/kỳ sau $n$ kỳ thu $T_n = P_0(1+r)^n$. Vay $A$ trả góp đều $X$ cuối mỗi kỳ trong $n$ kỳ: $X = \\frac{A\\cdot r(1+r)^n}{(1+r)^n - 1}$.",
-      "**Mẹo Casio vòng lặp Ans:** Nhập $A$ bấm `=`, nhập $\\text{Ans}\\times(1+r) - X$ bấm `=` đến khi về $0$ để kiểm tra nhanh số tháng trả nợ.",
-      "**Bẫy chết người:** Lệch đơn vị kỳ hạn lãi suất! Đề cho lãi suất **năm** (ví dụ $6\\%$/năm) nhưng ghép lãi theo **tháng/quý** thì phải chia $r_{\\text{tháng}} = \\frac{6\\%}{12} = 0,5\\% = 0,005$ trước khi thay vào $(1 + 0,005)^{24}$. Nhầm giữa gửi đầu kỳ và trả cuối kỳ."
+      "**Mẹo Casio vòng lặp Ans:** Nhập $A$ bấm `=`, nhập $\\text{Ans}\\times(1+r) - X$ bấm `=` đến khi về $0$ để kiểm tra nhanh số tháng trả nợ."
     ],
     "miniExample": "Phân rã phóng xạ $m(t) = 64\\cdot 2^{-t/8}$ còn $2\\text{ g}$ khi $2^{-t/8} = 2^{-5} \\Leftrightarrow t = 40$ ngày."
   },
@@ -53,8 +52,6 @@
     "tips": [
       "Khi giải BPT tích $(2^{x^2-4x}-1)(\\log_{1/2}(x+2)+2) \\ge 0$, luôn đặt điều kiện xác định $x + 2 > 0$ trước tiên rồi lập bảng xét dấu từng nhân tử.",
       "Nhớ kỹ: cơ số $\\frac{1}{2} < 1$ làm hàm $\\log_{1/2}(u)$ nghịch biến (dương khi $0 < u < 1$, âm khi $u > 1$).",
-      "**Nhận diện 5 giây:** Mệnh đề kéo theo $P \\Rightarrow Q$, bài toán \"ít nhất bao nhiêu phần tử để chắc chắn có $k$ phần tử cùng tính chất\" (Dirichlet), hoặc gửi tiết kiệm / vay trả góp.",
-      "**Bản chất Logic & Dirichlet:** (1) $P \\Rightarrow Q$ chỉ **sai** duy nhất khi $P$ đúng và $Q$ sai; mệnh đề phản đảo $\\overline{Q} \\Rightarrow \\overline{P}$ tương đương logic với $P \\Rightarrow Q$ (còn đảo $Q \\Rightarrow P$ thì không). (2) Dirichlet: xét trường hợp xui xẻo nhất mỗi nhóm có tối đa $k-1$ phần tử rồi cộng 1 $\\Rightarrow m(k-1) + 1$.",
       "**Mẹo Lãi kép & Trả góp:** Công thức trả góp $X = \\frac{A\\cdot r(1+r)^n}{(1+r)^n - 1}$; kiểm tra nhanh bằng vòng lặp $\\text{Ans}\\times(1+r) - X$ trên Casio.",
       "**Bẫy chết người:** Đề cho lãi suất $6\\%$/năm nhưng ghép lãi theo tháng phải đổi $r_{\\text{tháng}} = 0,005$; đồng thời phân biệt gửi đầu kỳ vs trả cuối kỳ."
     ],
@@ -71,7 +68,7 @@
         "$\\frac{21}{2}$"
       ],
       "correctIndex": 1,
-      "explanation": "Ta có $a^3\\sqrt{a} = a^{3 + \\frac{1}{2}} = a^{\\frac{7}{2}} \\Rightarrow \\log_a(a^{\\frac{7}{2}}) = \\frac{7}{2}$, còn $a^{2\\log_a 3} = a^{\\log_a 3^2} = 9$. Suy ra $P = \\frac{7}{2} + 9 = \\frac{25}{2}$. Phương án A ($\\\\frac{19}{2}$) sai vì tính nhầm $a^{2\\log_a 3} = 2\\cdot 3 = 6$; C ($12$) bỏ sót $\\sqrt{a}$; D ($\\\\frac{21}{2}$) sai do nhân nhầm số mũ."
+      "explanation": "Ta có $a^3\\sqrt{a} = a^{3 + \\frac{1}{2}} = a^{\\frac{7}{2}} \\Rightarrow \\log_a(a^{\\frac{7}{2}}) = \\frac{7}{2}$, còn $a^{2\\log_a 3} = a^{\\log_a 3^2} = 9$. Suy ra $P = \\frac{7}{2} + 9 = \\frac{25}{2}$. Phương án A ($\\frac{19}{2}$) sai vì tính nhầm $a^{2\\log_a 3} = 2\\cdot 3 = 6$; C ($12$) bỏ sót $\\sqrt{a}$; D ($\\frac{21}{2}$) sai do nhân nhầm số mũ."
     },
     {
       "id": "t11-cd14-q2",
@@ -95,7 +92,30 @@
         "a) Sai, b) Sai, c) Đúng, d) Đúng"
       ],
       "correctIndex": 0,
-      "explanation": "Ý (a) đúng vì $x^2 - 4 > 0 \\Leftrightarrow |x| > 2$. Ý (b) sai vì đặt $t = 2^x > 0$ có $t^2 - 5t + 4 = 0 \\Leftrightarrow t = 1$ hoặc $t = 4$, suy ra $x = 0$ hoặc $x = 2$, nên tổng nghiệm là $0 + 2 = 2$ (số $5$ là tổng $t_1 + t_2$). Ý (c) đúng vì cơ số $\\frac{1}{3} \\in (0; 1)$ nên đổi chiều kèm chặn dương: $0 < x - 1 \\le (\\frac{1}{3})^{-1} = 3 \\Leftrightarrow 1 < x \\le 4$. Ý (d) đúng vì cơ số $\\frac{2}{3} \\in (0; 1)$."
+      "explanation": "Ý (a) đúng vì $x^2 - 4 > 0 \\Leftrightarrow |x| > 2$. Ý (b) sai vì đặt $t = 2^x > 0$ có $t^2 - 5t + 4 = 0 \\Leftrightarrow t = 1$ hoặc $t = 4$, suy ra $x = 0$ hoặc $x = 2$, nên tổng nghiệm là $0 + 2 = 2$ (số $5$ là tổng $t_1 + t_2$). Ý (c) đúng vì cơ số $\\frac{1}{3} \\in (0; 1)$ nên đổi chiều kèm chặn dương: $0 < x - 1 \\le (\\frac{1}{3})^{-1} = 3 \\Leftrightarrow 1 < x \\le 4$. Ý (d) đúng vì cơ số $\\frac{2}{3} \\in (0; 1)$.",
+      "type": "true_false_matrix",
+      "statements": [
+        {
+          "id": "a",
+          "text": "Tập xác định của hàm số $y = \\log_2(x^2 - 4)$ là $(-\\infty; -2) \\cup (2; +\\infty)$.",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Tổng các nghiệm của phương trình $4^x - 5\\cdot 2^x + 4 = 0$ bằng $5$.",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "Tập nghiệm của bất phương trình $\\log_{\\frac{1}{3}}(x - 1) \\ge -1$ là $(1; 4]$.",
+          "correct": true
+        },
+        {
+          "id": "d",
+          "text": "Hàm số $y = \\left(\\frac{2}{3}\\right)^x$ nghịch biến trên $\\mathbb{R}$.",
+          "correct": true
+        }
+      ]
     },
     {
       "id": "t11-cd14-q4",

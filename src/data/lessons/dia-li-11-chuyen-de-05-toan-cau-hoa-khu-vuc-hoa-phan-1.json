@@ -6,7 +6,7 @@
   "scope": "HSA_ONLY",
   "examScope": "HSA_ONLY",
   "estimatedMinutes": 15,
-  "visualModelId": "geo-chart-advisor",
+  "visualModelId": "geography-atlas-lab",
   "tags": [
     "Địa lí",
     "Lớp 11",
@@ -84,10 +84,21 @@
       ],
       "correctIndex": 1,
       "explanation": "Việt Nam gia nhập APEC năm 1998 (trước WTO 2007 và sau UN 1977) và đăng cai APEC 2027 tại Phú Quốc."
+    },
+    {
+      "id": "dl11-cd5p1-q5",
+      "question": "[M2] Trong bối cảnh tái cấu trúc chuỗi cung ứng toàn cầu theo chiến lược \"China + 1\", lợi thế nổi bật nhất giúp Việt Nam thu hút dòng vốn FDI thế hệ mới là gì?",
+      "options": [
+        "Mạng lưới 16 FTA thế hệ mới cùng hệ thống cảng nước sâu và 3 Khu thương mại tự do (FTZ) đang hình thành.",
+        "Giá nhân công rẻ nhất thế giới và không chịu bất kỳ quy chuẩn xanh nào.",
+        "Tỉ lệ nội địa hóa ngành điện tử và ô tô đã đạt trên 90%.",
+        "Không phụ thuộc vào nguồn nguyên liệu nhập khẩu từ bên ngoài."
+      ],
+      "correctIndex": 0,
+      "explanation": "Việt Nam hưởng lợi từ 16 FTA, vị trí địa kinh tế hàng hải và cụm cảng nước sâu/FTZ. B sai vì CBAM/quy chuẩn xanh đang siết chặt; C sai vì tỉ lệ nội địa hóa điện tử (20–35%) và ô tô (5–20%) còn khiêm tốn; D sai vì khâu gia công vẫn phụ thuộc nhập khẩu linh kiện."
     }
   ],
   "visualModelIds": [
-    "geo-chart-advisor",
     "geography-atlas-lab"
   ]
 }
