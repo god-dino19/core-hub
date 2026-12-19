@@ -1,19 +1,5 @@
-import { useState, useCallback, useEffect, lazy, Suspense } from 'react';
+import { useState, useCallback, useEffect, useMemo, lazy, Suspense } from 'react';
 import {
-  LayoutDashboard,
-  BookOpen,
-  FlaskConical,
-  Swords,
-  Compass,
-  Sun,
-  Moon,
-  CalendarClock,
-  Hexagon,
-  Search,
-  PanelLeftClose,
-  PanelLeftOpen,
-  Menu,
-  X,
   MonitorCheck,
   ShieldAlert,
   GraduationCap,
@@ -21,9 +7,13 @@ import {
   Settings as SettingsIcon,
 } from 'lucide-react';
 import { useProgress } from './hooks/useProgress';
-import { STUDY_FLOW_MODES } from './data/subjects';
+import { LESSONS_META } from './data/lessons';
+import { WORKSHOP_PLUGINS } from './features/workshop/registry';
+import WorkspaceShell from './layouts/WorkspaceShell';
+import { WORKSPACE_SPACES } from './layouts/spaces';
 import ErrorBoundary from './components/ErrorBoundary';
 import CommandPalette from './components/CommandPalette';
+import CasioQuickDrawer from './components/labs/CasioQuickDrawer';
 import Dashboard from './pages/Dashboard';
 
 const Roadmap = lazy(() => import('./pages/Roadmap'));
@@ -37,32 +27,34 @@ const Settings = lazy(() => import('./pages/Settings'));
 
 function PageLoader() {
   return (
-    <div className="bento-card p-10 flex flex-col items-center justify-center gap-3 text-zinc-500 dark:text-[#8B949E]">
-      <div className="w-6 h-6 rounded-full border-2 border-violet-500 border-t-transparent animate-spin" />
+    <div className="studio-card p-10 flex flex-col items-center justify-center gap-3 text-[var(--text-muted)]">
+      <div className="w-6 h-6 rounded-full border-2 border-[var(--accent)] border-t-transparent animate-spin" />
       <span className="text-xs font-mono font-semibold">Đang tải phân hệ...</span>
     </div>
   );
 }
 
-const SPACES = [
-  { id: 'dashboard', hash: '#/dashboard', label: 'Hôm nay', Icon: LayoutDashboard },
-  { id: 'learn', hash: '#/learn', label: 'Học tập', Icon: BookOpen },
-  { id: 'labs', hash: '#/labs', label: 'Phòng Lab', Icon: FlaskConical },
-  { id: 'arena', hash: '#/arena', label: 'Phòng Thi & Vá Lỗi', Icon: Swords },
-  { id: 'hub', hash: '#/hub', label: 'Hướng nghiệp & Dữ liệu', Icon: Compass },
-];
-
 function parseHashRoute() {
   const raw = window.location.hash || '#/dashboard';
-  const cleaned = raw.replace(/^#\/?/, '');
-  const [spaceRaw, ...rest] = cleaned.split('/').filter(Boolean);
+  const [pathPart, queryPart = ''] = raw.replace(/^#\/?/, '').split('?');
+  const [spaceRaw, ...rest] = pathPart.split('/').filter(Boolean);
   const param = rest.join('/') || null;
+  const params = new URLSearchParams(queryPart);
+  const presetId = params.get('preset') || null;
 
-  if (spaceRaw === 'learn') return { space: 'learn', lessonId: param, labId: null };
-  if (spaceRaw === 'labs') return { space: 'labs', lessonId: null, labId: param };
-  if (spaceRaw === 'arena') return { space: 'arena', lessonId: null, labId: null };
-  if (spaceRaw === 'hub') return { space: 'hub', lessonId: null, labId: null };
-  return { space: 'dashboard', lessonId: null, labId: null };
+  if (spaceRaw === 'learn' || spaceRaw === 'study') {
+    return { space: 'learn', lessonId: param, labId: null, presetId: null };
+  }
+  if (spaceRaw === 'labs') {
+    return { space: 'labs', lessonId: null, labId: param, presetId };
+  }
+  if (spaceRaw === 'arena') {
+    return { space: 'arena', lessonId: null, labId: null, presetId: null };
+  }
+  if (spaceRaw === 'hub' || spaceRaw === 'admission') {
+    return { space: 'hub', lessonId: null, labId: null, presetId: null };
+  }
+  return { space: 'dashboard', lessonId: null, labId: null, presetId: null };
 }
 
 function getNearestCountdown(examDates) {
@@ -72,15 +64,16 @@ function getNearestCountdown(examDates) {
   const hsa = new Date(`${examDates?.hsaDate || '2027-04-03'}T00:00:00`);
   const tsaDays = Math.max(0, Math.ceil((tsa - today) / (1000 * 60 * 60 * 24)));
   const hsaDays = Math.max(0, Math.ceil((hsa - today) / (1000 * 60 * 60 * 24)));
-  return tsaDays <= hsaDays
-    ? { label: 'TSA', days: tsaDays }
-    : { label: 'HSA', days: hsaDays };
+  return tsaDays <= hsaDays ? { label: 'TSA', days: tsaDays } : { label: 'HSA', days: hsaDays };
 }
 
 export default function App() {
   const {
     progressMap,
     notesMap,
+    bookmarksMap,
+    masteredLabs,
+    sidebarCollapsed,
     practiceMap,
     mockHistory,
     mistakes,
@@ -88,6 +81,7 @@ export default function App() {
     lastLessonId,
     studyFlowMode,
     theme,
+    auditBadgeEnabled,
     examDates,
     targets,
     roadmapStages,
@@ -109,6 +103,10 @@ export default function App() {
     deleteErrorLogItem,
     setStudyFlowMode,
     toggleTheme,
+    toggleBookmark,
+    markLabMastered,
+    setSidebarCollapsed,
+    toggleAuditBadge,
     setExamDates,
     setTargets,
     toggleRoadmapTask,
@@ -120,9 +118,10 @@ export default function App() {
   } = useProgress();
 
   const [route, setRoute] = useState(parseHashRoute);
-  const [sidebarCollapsed, setSidebarCollapsed] = useState(false);
-  const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [searchOpen, setSearchOpen] = useState(false);
+  const [casioOpen, setCasioOpen] = useState(false);
+  const [readerFocusMode, setReaderFocusMode] = useState(false);
+  const [katexWarningsCount, setKatexWarningsCount] = useState(0);
 
   const [roadmapSubject, setRoadmapSubject] = useState('ALL');
   const [arenaSubTab, setArenaSubTab] = useState('exam'); // 'exam' | 'mistakes'
@@ -133,7 +132,12 @@ export default function App() {
       window.location.hash = '#/dashboard';
     }
     const onHashChange = () => {
-      setRoute(parseHashRoute());
+      const next = parseHashRoute();
+      setRoute(next);
+      setCasioOpen(false);
+      if (next.space !== 'learn' || !next.lessonId) {
+        setReaderFocusMode(false);
+      }
     };
     window.addEventListener('hashchange', onHashChange);
     return () => window.removeEventListener('hashchange', onHashChange);
@@ -156,17 +160,17 @@ export default function App() {
     } else {
       setRoute(parseHashRoute());
     }
-    setMobileMenuOpen(false);
     window.scrollTo({ top: 0, behavior: 'smooth' });
   }, []);
 
   const handleSelectSpace = useCallback(
     (spaceId) => {
-      const target = SPACES.find((s) => s.id === spaceId);
+      const target = WORKSPACE_SPACES.find((s) => s.id === spaceId);
       if (!target) return;
       if (spaceId === 'learn') {
         setRoadmapSubject('ALL');
       }
+      setReaderFocusMode(false);
       navigateTo(target.hash);
     },
     [navigateTo]
@@ -192,6 +196,18 @@ export default function App() {
     [progressMap, setLastLessonId, setStatus, navigateTo]
   );
 
+  const handleOpenLab = useCallback(
+    (labId, presetId = null) => {
+      if (!labId) {
+        navigateTo('#/labs');
+        return;
+      }
+      const query = presetId ? `?preset=${encodeURIComponent(presetId)}` : '';
+      navigateTo(`#/labs/${labId}${query}`);
+    },
+    [navigateTo]
+  );
+
   const handleOpenErrorStation = useCallback(() => {
     setArenaSubTab('mistakes');
     navigateTo('#/arena');
@@ -200,10 +216,12 @@ export default function App() {
   const handleCommandAction = useCallback(
     (target) => {
       if (!target) return;
-      if (target.space === 'learn' && target.lessonId) {
+      if (target.space === 'casio') {
+        setCasioOpen(true);
+      } else if (target.space === 'learn' && target.lessonId) {
         handleOpenLesson(target.lessonId);
       } else if (target.space === 'labs') {
-        navigateTo(target.labId ? `#/labs/${target.labId}` : '#/labs');
+        handleOpenLab(target.labId || null, target.presetId || null);
       } else if (target.space === 'hub') {
         setHubSubTab(target.subTab || 'corpus');
         navigateTo('#/hub');
@@ -212,387 +230,283 @@ export default function App() {
         navigateTo('#/arena');
       }
     },
-    [handleOpenLesson, navigateTo]
+    [handleOpenLesson, handleOpenLab, navigateTo]
   );
 
   const nearest = getNearestCountdown(examDates);
   const unmasteredErrorsCount = errorLog.filter((e) => !e.mastered).length;
 
-  const renderSidebarLinks = (collapsed = false) => (
-    <nav aria-label="Điều hướng chính" className="flex-1 px-2.5 py-3 space-y-1">
-      {SPACES.map(({ id, label, Icon }) => {
-        const active = route.space === id;
-        return (
-          <button
-            key={id}
-            type="button"
-            title={collapsed ? label : undefined}
-            onClick={() => handleSelectSpace(id)}
-            className={`w-full flex items-center gap-3 px-3 py-2.5 rounded-xl text-sm font-semibold transition cursor-pointer ${
-              collapsed ? 'justify-center' : ''
-            } ${
-              active
-                ? 'bg-violet-500/15 text-violet-600 dark:text-violet-300 border border-violet-500/30'
-                : 'text-zinc-600 dark:text-[#8B949E] hover:bg-zinc-100 dark:hover:bg-[#1A2030] hover:text-zinc-900 dark:hover:text-[#E6EDF3] border border-transparent'
-            }`}
-          >
-            <Icon className="w-4 h-4 shrink-0" />
-            {!collapsed && <span className="truncate">{label}</span>}
-            {!collapsed && id === 'arena' && unmasteredErrorsCount > 0 && (
-              <span className="ml-auto text-[10px] font-mono font-bold px-1.5 py-0.5 rounded-md bg-rose-500/15 text-rose-500">
-                {unmasteredErrorsCount}
-              </span>
-            )}
-          </button>
-        );
-      })}
-    </nav>
+  const breadcrumb = useMemo(() => {
+    const spaceMeta = WORKSPACE_SPACES.find((s) => s.id === route.space);
+    const items = ['CoreHub', spaceMeta?.label || 'Tổng quan'];
+    if (route.space === 'learn' && route.lessonId) {
+      const lesson = LESSONS_META.find((l) => l.id === route.lessonId);
+      if (lesson) items.push(lesson.title);
+    } else if (route.space === 'labs' && route.labId) {
+      const lab = WORKSHOP_PLUGINS.find((p) => p.id === route.labId);
+      if (lab) items.push(lab.title);
+    } else if (route.space === 'arena') {
+      items.push(arenaSubTab === 'exam' ? 'Phòng thi thử' : 'Sổ tay lỗ hổng');
+    } else if (route.space === 'hub') {
+      items.push(
+        hubSubTab === 'careers'
+          ? 'Tính điểm & Xét tuyển'
+          : hubSubTab === 'corpus'
+            ? 'Cẩm nang 34 Tỉnh/TP'
+            : 'Cài đặt & Sao lưu'
+      );
+    }
+    return items;
+  }, [route, arenaSubTab, hubSubTab]);
+
+  const auditStats = useMemo(
+    () => ({
+      lessons: LESSONS_META.length,
+      labs: WORKSHOP_PLUGINS.length,
+      katexWarnings: katexWarningsCount,
+    }),
+    [katexWarningsCount]
   );
 
   return (
-    <div className="min-h-screen flex bg-[#FAF9F6] dark:bg-[#0B0E14] text-zinc-900 dark:text-[#E6EDF3]">
-      {/* Desktop Left Sidebar */}
-      <aside
-        className={`hidden lg:flex flex-col shrink-0 border-r border-zinc-200 dark:border-white/[0.08] bg-white dark:bg-[#121620] sticky top-0 h-screen transition-all duration-200 ${
-          sidebarCollapsed ? 'w-[68px]' : 'w-[240px]'
-        }`}
+    <>
+      <WorkspaceShell
+        activeSpace={route.space}
+        breadcrumb={breadcrumb}
+        sidebarCollapsed={sidebarCollapsed}
+        onToggleSidebar={() => setSidebarCollapsed((c) => !c)}
+        onSelectSpace={handleSelectSpace}
+        onOpenSearch={() => setSearchOpen(true)}
+        onOpenCasio={() => setCasioOpen(true)}
+        studyFlowMode={studyFlowMode}
+        onSetStudyFlowMode={setStudyFlowMode}
+        nearestCountdown={nearest}
+        onClickCountdown={() => {
+          setHubSubTab('settings');
+          navigateTo('#/hub');
+        }}
+        theme={theme}
+        onToggleTheme={toggleTheme}
+        flowStats={flowStats}
+        unmasteredErrorsCount={unmasteredErrorsCount}
+        auditBadgeEnabled={auditBadgeEnabled}
+        auditStats={auditStats}
+        focusMode={readerFocusMode && route.space === 'learn' && Boolean(route.lessonId)}
       >
-        <div className="h-14 px-3.5 flex items-center justify-between border-b border-zinc-200 dark:border-white/[0.08]">
-          <button
-            type="button"
-            onClick={() => handleSelectSpace('dashboard')}
-            className="flex items-center gap-2.5 text-left cursor-pointer min-w-0"
-          >
-            <div className="w-8 h-8 rounded-lg prism-gradient text-white flex items-center justify-center shrink-0">
-              <Hexagon className="w-4 h-4" />
-            </div>
-            {!sidebarCollapsed && (
-              <div className="min-w-0">
-                <div className="text-sm font-extrabold tracking-tight truncate">Core-Hub</div>
-                <div className="text-[10px] font-mono text-zinc-500 dark:text-[#8B949E]">
-                  HSA × TSA • 2027
-                </div>
-              </div>
-            )}
-          </button>
-          <button
-            type="button"
-            onClick={() => setSidebarCollapsed((c) => !c)}
-            aria-label={sidebarCollapsed ? 'Mở rộng thanh bên' : 'Thu gọn thanh bên'}
-            className="p-1.5 rounded-lg text-zinc-500 dark:text-[#8B949E] hover:bg-zinc-100 dark:hover:bg-[#1A2030] cursor-pointer"
-          >
-            {sidebarCollapsed ? (
-              <PanelLeftOpen className="w-4 h-4" />
-            ) : (
-              <PanelLeftClose className="w-4 h-4" />
-            )}
-          </button>
-        </div>
-
-        {renderSidebarLinks(sidebarCollapsed)}
-
-        {!sidebarCollapsed && (
-          <div className="p-3 border-t border-zinc-200 dark:border-white/[0.08] text-xs space-y-1.5">
-            <div className="flex items-center justify-between text-zinc-500 dark:text-[#8B949E]">
-              <span>Tiến độ luồng</span>
-              <span className="font-mono font-bold text-zinc-900 dark:text-[#E6EDF3]">
-                {flowStats.pct}%
-              </span>
-            </div>
-            <div className="w-full h-1.5 rounded-full bg-zinc-200 dark:bg-white/10 overflow-hidden">
-              <div
-                className="h-full prism-gradient transition-all duration-300"
-                style={{ width: `${flowStats.pct}%` }}
+        <ErrorBoundary fallbackTitle="Không thể hiển thị phân hệ này">
+          <Suspense fallback={<PageLoader />}>
+            {route.space === 'dashboard' && (
+              <Dashboard
+                progressMap={progressMap}
+                bookmarksMap={bookmarksMap}
+                masteredLabs={masteredLabs}
+                streak={streak}
+                todayCount={todayCount}
+                weeklyActivity={weeklyActivity}
+                flowStats={flowStats}
+                lastLessonId={lastLessonId}
+                studyFlowMode={studyFlowMode}
+                examDates={examDates}
+                targets={targets}
+                roadmapStages={roadmapStages}
+                errorLog={errorLog}
+                completedSinceBackup={completedSinceBackup}
+                lastBackupAt={lastBackupAt}
+                onExportData={exportData}
+                onSetTargets={setTargets}
+                onToggleRoadmapTask={toggleRoadmapTask}
+                onAddRoadmapTask={addRoadmapTask}
+                onOpenLesson={handleOpenLesson}
+                onOpenSubject={handleOpenSubject}
+                onOpenLab={handleOpenLab}
+                onOpenArena={() => {
+                  setArenaSubTab('exam');
+                  navigateTo('#/arena');
+                }}
+                onOpenErrorStation={handleOpenErrorStation}
+                onOpenCareer={() => {
+                  setHubSubTab('careers');
+                  navigateTo('#/hub');
+                }}
               />
-            </div>
-            <div className="text-[11px] font-mono text-zinc-500 dark:text-[#8B949E]">
-              {flowStats.completed}/{flowStats.total} bài xong
-            </div>
-          </div>
-        )}
-      </aside>
+            )}
 
-      {/* Mobile Drawer */}
-      {mobileMenuOpen && (
-        <div
-          className="fixed inset-0 z-50 lg:hidden bg-black/60 flex"
-          onClick={() => setMobileMenuOpen(false)}
-        >
-          <aside
-            className="w-64 h-full bg-white dark:bg-[#121620] border-r border-zinc-200 dark:border-white/[0.08] flex flex-col"
-            onClick={(e) => e.stopPropagation()}
-          >
-            <div className="h-14 px-4 flex items-center justify-between border-b border-zinc-200 dark:border-white/[0.08]">
-              <span className="font-extrabold text-sm">Core-Hub • 2027</span>
-              <button
-                type="button"
-                onClick={() => setMobileMenuOpen(false)}
-                className="p-1.5 rounded-lg text-zinc-500 hover:bg-zinc-100 dark:hover:bg-[#1A2030] cursor-pointer"
-              >
-                <X className="w-4 h-4" />
-              </button>
-            </div>
-            {renderSidebarLinks(false)}
-          </aside>
-        </div>
-      )}
-
-      {/* Right Column: Minimal Topbar + Main Workspace */}
-      <div className="flex-1 flex flex-col min-w-0">
-        <header className="sticky top-0 z-30 h-14 border-b border-zinc-200 dark:border-white/[0.08] bg-[#FAF9F6] dark:bg-[#0B0E14] px-4 sm:px-6 flex items-center justify-between gap-3">
-          <div className="flex items-center gap-2.5 min-w-0">
-            <button
-              type="button"
-              onClick={() => setMobileMenuOpen(true)}
-              aria-label="Mở menu"
-              className="lg:hidden p-2 rounded-lg border border-zinc-200 dark:border-white/[0.08] bg-white dark:bg-[#121620] cursor-pointer"
-            >
-              <Menu className="w-4 h-4" />
-            </button>
-
-            {/* Ctrl+K Search Trigger */}
-            <button
-              type="button"
-              onClick={() => setSearchOpen(true)}
-              className="inline-flex items-center gap-2 px-3 py-1.5 rounded-lg border border-zinc-200 dark:border-white/[0.08] bg-white dark:bg-[#121620] hover:bg-zinc-50 dark:hover:bg-[#1A2030] text-xs text-zinc-500 dark:text-[#8B949E] cursor-pointer transition min-w-[160px] sm:min-w-[260px]"
-            >
-              <Search className="w-3.5 h-3.5 shrink-0" />
-              <span className="truncate">Tìm bài học, lab, mẹo...</span>
-              <kbd className="ml-auto hidden sm:inline-block px-1.5 py-0.5 rounded border border-zinc-200 dark:border-white/10 text-[10px] font-mono">
-                Ctrl K
-              </kbd>
-            </button>
-          </div>
-
-          <div className="flex items-center gap-2 shrink-0">
-            {/* Flow Switcher */}
-            <div className="hidden sm:inline-flex p-0.5 rounded-lg border border-zinc-200 dark:border-white/[0.08] bg-white dark:bg-[#121620]">
-              {STUDY_FLOW_MODES.map((m) => {
-                const active = studyFlowMode === m.id;
-                const activeCls =
-                  m.id === 'HSA_ONLY'
-                    ? 'bg-[#06B6D4] text-white'
-                    : m.id === 'TSA_ONLY'
-                      ? 'bg-[#F43F5E] text-white'
-                      : 'bg-[#8B5CF6] text-white';
-                return (
-                  <button
-                    key={m.id}
-                    type="button"
-                    onClick={() => setStudyFlowMode(m.id)}
-                    className={`px-2.5 py-1 rounded-md text-[11px] font-bold transition cursor-pointer whitespace-nowrap ${
-                      active
-                        ? activeCls
-                        : 'text-zinc-600 dark:text-[#8B949E] hover:text-zinc-900 dark:hover:text-[#E6EDF3]'
-                    }`}
-                  >
-                    {m.shortLabel}
-                  </button>
-                );
-              })}
-            </div>
-
-            {/* Countdown Pill */}
-            <button
-              type="button"
-              onClick={() => {
-                setHubSubTab('settings');
-                navigateTo('#/hub');
-              }}
-              title="Nhấn để chỉnh ngày thi mục tiêu"
-              className="hidden md:inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg border border-cyan-500/30 bg-cyan-500/10 text-cyan-700 dark:text-cyan-300 font-mono text-[11px] font-bold cursor-pointer"
-            >
-              <CalendarClock className="w-3.5 h-3.5" />
-              {nearest.label}: {nearest.days}d
-            </button>
-
-            {/* Theme Toggle */}
-            <button
-              type="button"
-              onClick={toggleTheme}
-              aria-label="Chuyển giao diện Sáng/Tối"
-              className="p-2 rounded-lg border border-zinc-200 dark:border-white/[0.08] bg-white dark:bg-[#121620] hover:bg-zinc-50 dark:hover:bg-[#1A2030] cursor-pointer transition"
-            >
-              {theme === 'dark' ? (
-                <Sun className="w-4 h-4 text-amber-400" />
+            {route.space === 'learn' &&
+              (route.lessonId ? (
+                <LessonView
+                  key={route.lessonId}
+                  lessonId={route.lessonId}
+                  onBack={() => {
+                    setReaderFocusMode(false);
+                    navigateTo('#/learn');
+                  }}
+                  onSelectLesson={handleOpenLesson}
+                  onOpenLab={handleOpenLab}
+                  masteredLabs={masteredLabs}
+                  onMarkLabMastered={markLabMastered}
+                  status={progressMap[route.lessonId] || 'not_started'}
+                  onChangeStatus={(st) => setStatus(route.lessonId, st)}
+                  note={notesMap[route.lessonId] || ''}
+                  onSaveNote={(text) => saveNote(route.lessonId, text)}
+                  isBookmarked={Boolean(bookmarksMap?.[route.lessonId])}
+                  onToggleBookmark={() => toggleBookmark(route.lessonId)}
+                  savedPractice={practiceMap[route.lessonId]}
+                  onSavePractice={(ans, chk) => saveLessonPractice(route.lessonId, ans, chk)}
+                  onAddMistake={addMistake}
+                  onRecordError={recordError}
+                  focusMode={readerFocusMode}
+                  onToggleFocusMode={() => setReaderFocusMode((v) => !v)}
+                  onOpenCasio={() => setCasioOpen(true)}
+                  onReportKatexWarnings={setKatexWarningsCount}
+                />
               ) : (
-                <Moon className="w-4 h-4 text-violet-600" />
-              )}
-            </button>
-          </div>
-        </header>
-
-        <main className="flex-1 max-w-6xl w-full mx-auto px-4 sm:px-6 py-6">
-          <ErrorBoundary fallbackTitle="Không thể hiển thị phân hệ này">
-            <Suspense fallback={<PageLoader />}>
-              {route.space === 'dashboard' && (
-                <Dashboard
+                <Roadmap
                   progressMap={progressMap}
-                  streak={streak}
-                  todayCount={todayCount}
-                  weeklyActivity={weeklyActivity}
-                  flowStats={flowStats}
-                  lastLessonId={lastLessonId}
+                  bookmarksMap={bookmarksMap}
                   studyFlowMode={studyFlowMode}
-                  examDates={examDates}
-                  targets={targets}
-                  roadmapStages={roadmapStages}
-                  errorLog={errorLog}
-                  completedSinceBackup={completedSinceBackup}
-                  lastBackupAt={lastBackupAt}
-                  onExportData={exportData}
-                  onSetTargets={setTargets}
-                  onToggleRoadmapTask={toggleRoadmapTask}
-                  onAddRoadmapTask={addRoadmapTask}
+                  selectedSubject={roadmapSubject}
+                  onSelectSubject={setRoadmapSubject}
                   onOpenLesson={handleOpenLesson}
-                  onOpenSubject={handleOpenSubject}
+                  onOpenLab={handleOpenLab}
+                  errorLog={errorLog}
                   onOpenErrorStation={handleOpenErrorStation}
                 />
-              )}
+              ))}
 
-              {route.space === 'learn' &&
-                (route.lessonId ? (
-                  <LessonView
-                    key={route.lessonId}
-                    lessonId={route.lessonId}
-                    onBack={() => navigateTo('#/learn')}
-                    onSelectLesson={handleOpenLesson}
-                    status={progressMap[route.lessonId] || 'not_started'}
-                    onChangeStatus={(st) => setStatus(route.lessonId, st)}
-                    note={notesMap[route.lessonId] || ''}
-                    onSaveNote={(text) => saveNote(route.lessonId, text)}
-                    savedPractice={practiceMap[route.lessonId]}
-                    onSavePractice={(ans, chk) => saveLessonPractice(route.lessonId, ans, chk)}
+            {route.space === 'labs' && (
+              <LabsHub
+                initialLabId={route.labId}
+                initialPreset={route.presetId}
+                masteredLabs={masteredLabs}
+                onMarkLabMastered={markLabMastered}
+                errorLog={errorLog}
+                mockHistory={mockHistory}
+                onOpenLesson={handleOpenLesson}
+                onOpenLab={handleOpenLab}
+                onOpenCasio={() => setCasioOpen(true)}
+              />
+            )}
+
+            {route.space === 'arena' && (
+              <div className="space-y-4">
+                <div className="inline-flex p-1 rounded-lg border border-[var(--border)] bg-[var(--bg-surface)]">
+                  <button
+                    type="button"
+                    onClick={() => setArenaSubTab('exam')}
+                    className={`inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-md text-xs font-bold cursor-pointer transition ${
+                      arenaSubTab === 'exam'
+                        ? 'bg-[var(--accent)] text-white'
+                        : 'text-[var(--text-secondary)] hover:text-[var(--text-primary)]'
+                    }`}
+                  >
+                    <MonitorCheck className="w-3.5 h-3.5" />
+                    Phòng Thi Thử
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => setArenaSubTab('mistakes')}
+                    className={`inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-md text-xs font-bold cursor-pointer transition ${
+                      arenaSubTab === 'mistakes'
+                        ? 'bg-[var(--accent)] text-white'
+                        : 'text-[var(--text-secondary)] hover:text-[var(--text-primary)]'
+                    }`}
+                  >
+                    <ShieldAlert className="w-3.5 h-3.5" />
+                    Trạm Vá Lỗ Hổng ({unmasteredErrorsCount})
+                  </button>
+                </div>
+                {arenaSubTab === 'exam' ? (
+                  <MockExamRoom
+                    mockHistory={mockHistory}
+                    onSaveMockResult={addMockResult}
                     onAddMistake={addMistake}
                     onRecordError={recordError}
+                    onOpenSubject={handleOpenSubject}
+                    onOpenLesson={handleOpenLesson}
+                    onOpenLab={handleOpenLab}
                   />
                 ) : (
-                  <Roadmap
-                    progressMap={progressMap}
-                    studyFlowMode={studyFlowMode}
-                    selectedSubject={roadmapSubject}
-                    onSelectSubject={setRoadmapSubject}
-                    onOpenLesson={handleOpenLesson}
+                  <MistakeLog
+                    mistakes={mistakes}
                     errorLog={errorLog}
-                    onOpenErrorStation={handleOpenErrorStation}
+                    onAddMistake={addMistake}
+                    onMarkReviewed={markMistakeReviewed}
+                    onDeleteMistake={deleteMistake}
+                    onAttemptErrorReview={attemptErrorReview}
+                    onDeleteErrorLogItem={deleteErrorLogItem}
+                    onOpenLesson={handleOpenLesson}
                   />
-                ))}
+                )}
+              </div>
+            )}
 
-              {route.space === 'labs' && <LabsHub initialLabId={route.labId} />}
-
-              {route.space === 'arena' && (
-                <div className="space-y-4">
-                  <div className="inline-flex p-1 rounded-xl border border-zinc-200 dark:border-white/[0.08] bg-white dark:bg-[#121620]">
-                    <button
-                      type="button"
-                      onClick={() => setArenaSubTab('exam')}
-                      className={`inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg text-xs font-bold cursor-pointer transition ${
-                        arenaSubTab === 'exam'
-                          ? 'bg-[#8B5CF6] text-white'
-                          : 'text-zinc-600 dark:text-[#8B949E]'
-                      }`}
-                    >
-                      <MonitorCheck className="w-3.5 h-3.5" />
-                      Phòng Thi Thử
-                    </button>
-                    <button
-                      type="button"
-                      onClick={() => setArenaSubTab('mistakes')}
-                      className={`inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg text-xs font-bold cursor-pointer transition ${
-                        arenaSubTab === 'mistakes'
-                          ? 'bg-[#F43F5E] text-white'
-                          : 'text-zinc-600 dark:text-[#8B949E]'
-                      }`}
-                    >
-                      <ShieldAlert className="w-3.5 h-3.5" />
-                      Trạm Vá Lỗ Hổng ({unmasteredErrorsCount})
-                    </button>
-                  </div>
-                  {arenaSubTab === 'exam' ? (
-                    <MockExamRoom
-                      mockHistory={mockHistory}
-                      onSaveMockResult={addMockResult}
-                      onAddMistake={addMistake}
-                      onRecordError={recordError}
-                    />
-                  ) : (
-                    <MistakeLog
-                      mistakes={mistakes}
-                      errorLog={errorLog}
-                      onAddMistake={addMistake}
-                      onMarkReviewed={markMistakeReviewed}
-                      onDeleteMistake={deleteMistake}
-                      onAttemptErrorReview={attemptErrorReview}
-                      onDeleteErrorLogItem={deleteErrorLogItem}
-                      onOpenLesson={handleOpenLesson}
-                    />
-                  )}
+            {route.space === 'hub' && (
+              <div className="space-y-4">
+                <div className="inline-flex flex-wrap p-1 rounded-lg border border-[var(--border)] bg-[var(--bg-surface)]">
+                  <button
+                    type="button"
+                    onClick={() => setHubSubTab('careers')}
+                    className={`inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-md text-xs font-bold cursor-pointer transition ${
+                      hubSubTab === 'careers'
+                        ? 'bg-[var(--accent)] text-white'
+                        : 'text-[var(--text-secondary)] hover:text-[var(--text-primary)]'
+                    }`}
+                  >
+                    <GraduationCap className="w-3.5 h-3.5" />
+                    Tính điểm &amp; Xét tuyển
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => setHubSubTab('corpus')}
+                    className={`inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-md text-xs font-bold cursor-pointer transition ${
+                      hubSubTab === 'corpus'
+                        ? 'bg-[var(--accent)] text-white'
+                        : 'text-[var(--text-secondary)] hover:text-[var(--text-primary)]'
+                    }`}
+                  >
+                    <Globe2 className="w-3.5 h-3.5" />
+                    Cẩm nang &amp; 34 Tỉnh/TP
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => setHubSubTab('settings')}
+                    className={`inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-md text-xs font-bold cursor-pointer transition ${
+                      hubSubTab === 'settings'
+                        ? 'bg-[var(--accent)] text-white'
+                        : 'text-[var(--text-secondary)] hover:text-[var(--text-primary)]'
+                    }`}
+                  >
+                    <SettingsIcon className="w-3.5 h-3.5" />
+                    Cài đặt &amp; Sao lưu
+                  </button>
                 </div>
-              )}
+                {hubSubTab === 'careers' && (
+                  <CareerMap
+                    targets={targets}
+                    onSetTargets={setTargets}
+                    onSetStudyFlowMode={setStudyFlowMode}
+                  />
+                )}
+                {hubSubTab === 'corpus' && <ExamPlaybook />}
+                {hubSubTab === 'settings' && (
+                  <Settings
+                    examDates={examDates}
+                    onSetExamDates={setExamDates}
+                    onExportData={exportData}
+                    onImportData={importData}
+                    onResetData={resetData}
+                    auditBadgeEnabled={auditBadgeEnabled}
+                    onToggleAuditBadge={toggleAuditBadge}
+                    auditStats={auditStats}
+                  />
+                )}
+              </div>
+            )}
+          </Suspense>
+        </ErrorBoundary>
+      </WorkspaceShell>
 
-              {route.space === 'hub' && (
-                <div className="space-y-4">
-                  <div className="inline-flex flex-wrap p-1 rounded-xl border border-zinc-200 dark:border-white/[0.08] bg-white dark:bg-[#121620]">
-                    <button
-                      type="button"
-                      onClick={() => setHubSubTab('careers')}
-                      className={`inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg text-xs font-bold cursor-pointer transition ${
-                        hubSubTab === 'careers'
-                          ? 'bg-[#8B5CF6] text-white'
-                          : 'text-zinc-600 dark:text-[#8B949E]'
-                      }`}
-                    >
-                      <GraduationCap className="w-3.5 h-3.5" />
-                      Ngành nghề &amp; Quy chế
-                    </button>
-                    <button
-                      type="button"
-                      onClick={() => setHubSubTab('corpus')}
-                      className={`inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg text-xs font-bold cursor-pointer transition ${
-                        hubSubTab === 'corpus'
-                          ? 'bg-[#06B6D4] text-white'
-                          : 'text-zinc-600 dark:text-[#8B949E]'
-                      }`}
-                    >
-                      <Globe2 className="w-3.5 h-3.5" />
-                      Cẩm nang &amp; 34 Tỉnh/TP
-                    </button>
-                    <button
-                      type="button"
-                      onClick={() => setHubSubTab('settings')}
-                      className={`inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg text-xs font-bold cursor-pointer transition ${
-                        hubSubTab === 'settings'
-                          ? 'bg-[#8B5CF6] text-white'
-                          : 'text-zinc-600 dark:text-[#8B949E]'
-                      }`}
-                    >
-                      <SettingsIcon className="w-3.5 h-3.5" />
-                      Cài đặt &amp; Sao lưu
-                    </button>
-                  </div>
-                  {hubSubTab === 'careers' && (
-                    <CareerMap
-                      targets={targets}
-                      onSetTargets={setTargets}
-                      onSetStudyFlowMode={setStudyFlowMode}
-                    />
-                  )}
-                  {hubSubTab === 'corpus' && <ExamPlaybook />}
-                  {hubSubTab === 'settings' && (
-                    <Settings
-                      examDates={examDates}
-                      onSetExamDates={setExamDates}
-                      onExportData={exportData}
-                      onImportData={importData}
-                      onResetData={resetData}
-                    />
-                  )}
-                </div>
-              )}
-            </Suspense>
-          </ErrorBoundary>
-        </main>
-      </div>
+      <CasioQuickDrawer isOpen={casioOpen} onClose={() => setCasioOpen(false)} />
 
       {searchOpen && (
         <CommandPalette
@@ -601,6 +515,6 @@ export default function App() {
           onSelectAction={handleCommandAction}
         />
       )}
-    </div>
+    </>
   );
 }

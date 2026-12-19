@@ -3,41 +3,107 @@
 @custom-variant dark (&:where(.dark, .dark *));
 
 @theme {
-  --font-sans: 'Plus Jakarta Sans', 'Inter', system-ui, -apple-system, sans-serif;
+  --font-display: 'Plus Jakarta Sans', 'Be Vietnam Pro', system-ui, sans-serif;
+  --font-sans: 'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
   --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
 }
 
 @layer base {
   :root {
-    --canvas-bg: #FAF9F6;
-    --bento-bg: #FFFFFF;
-    --bento-hover: #F4F4F5;
-    --bento-border: #E4E4E7;
-    --text-primary: #18181B;
-    --text-secondary: #52525B;
-    --bento-shadow: 0 1px 2px rgba(24, 24, 27, 0.04);
+    --bg-page: #faf9f6;
+    --bg-surface: #ffffff;
+    --bg-subtle: #f2efe9;
+    --border: #e2ddd5;
+    --border-strong: #1e293b;
+    --text-primary: #0f172a;
+    --text-secondary: #334155;
+    --text-muted: #64748b;
+    --accent: #c2410c;
+    --accent-text: #c2410c;
+    --accent-hover: #9a3412;
+    --accent-soft: #fff1ea;
+    --accent-contrast: #ffffff;
+
+    /* Per-subject subtle coding */
+    --subj-toan: #2563eb;
+    --subj-vat-li: #0284c7;
+    --subj-hoa-hoc: #0d9488;
+    --subj-ngu-van: #b45309;
+    --subj-lich-su: #9f1239;
+    --subj-dia-li: #0f766e;
+    --subj-khtn-tsa: #4f46e5;
+    --subj-lien-mon: #c2410c;
+
+    /* Compatibility aliases for lazy-loaded lab widgets */
+    --canvas-bg: var(--bg-page);
+    --bento-bg: var(--bg-surface);
+    --bento-hover: var(--bg-subtle);
+    --bento-border: var(--border);
+    --bento-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
   }
 
   .dark {
-    --canvas-bg: #0B0E14;
-    --bento-bg: #121620;
-    --bento-hover: #1A2030;
-    --bento-border: rgba(255, 255, 255, 0.08);
-    --text-primary: #E6EDF3;
-    --text-secondary: #8B949E;
-    --bento-shadow: 0 1px 3px rgba(0, 0, 0, 0.28);
+    --bg-page: #0b0f17;
+    --bg-surface: #121826;
+    --bg-subtle: #1a2334;
+    --border: #253047;
+    --border-strong: #fb923c;
+    --text-primary: #f8fafc;
+    --text-secondary: #cbd5e1;
+    --text-muted: #94a3b8;
+    --accent: #ea580c;
+    --accent-text: #fb923c;
+    --accent-hover: #f97316;
+    --accent-soft: #2a1912;
+    --accent-contrast: #ffffff;
+
+    --subj-toan: #60a5fa;
+    --subj-vat-li: #38bdf8;
+    --subj-hoa-hoc: #2dd4bf;
+    --subj-ngu-van: #fbbf24;
+    --subj-lich-su: #fb7185;
+    --subj-dia-li: #2dd4bf;
+    --subj-khtn-tsa: #818cf8;
+    --subj-lien-mon: #fb923c;
+
+    --canvas-bg: var(--bg-page);
+    --bento-bg: var(--bg-surface);
+    --bento-hover: var(--bg-subtle);
+    --bento-border: var(--border);
+    --bento-shadow: 0 1px 3px rgba(0, 0, 0, 0.32);
   }
 
   html,
   body {
-    background-color: var(--canvas-bg);
+    background-color: var(--bg-page);
     color: var(--text-primary);
     font-family: var(--font-sans);
+    font-size: 15.5px;
+    line-height: 1.75;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
     margin: 0;
     min-height: 100vh;
+    overflow-x: hidden;
     transition: background-color 180ms ease, color 180ms ease;
+  }
+
+  h1 {
+    font-family: var(--font-display);
+    letter-spacing: -0.02em;
+    text-wrap: balance;
+  }
+
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+    letter-spacing: -0.005em;
+    text-wrap: balance;
+  }
+
+  input[type='range'] {
+    accent-color: var(--accent);
   }
 
   code,
@@ -46,126 +112,7 @@
   samp {
     font-family: var(--font-mono);
   }
-}
 
-@layer components {
-  .bento-card {
-    background-color: var(--bento-bg);
-    border-radius: 14px;
-    border: 1px solid var(--bento-border);
-    box-shadow: var(--bento-shadow);
-    transition: background-color 150ms ease, border-color 150ms ease;
-  }
-
-  .dark .bento-card {
-    box-shadow: var(--bento-shadow);
-  }
-
-  .bento-card-hover:hover {
-    background-color: var(--bento-hover);
-    border-color: rgba(139, 92, 246, 0.35);
-  }
-
-  button:not(:disabled):active {
-    transform: scale(0.99);
-  }
-
-  .bento-hsa:hover {
-    background-color: var(--bento-hover);
-    border-color: rgba(6, 182, 212, 0.4);
-  }
-
-  .bento-tsa:hover {
-    background-color: var(--bento-hover);
-    border-color: rgba(244, 63, 94, 0.4);
-  }
-
-  .prism-gradient {
-    background: #8B5CF6;
-  }
-
-  .hsa-gradient {
-    background: #06B6D4;
-  }
-
-  .tsa-gradient {
-    background: #F43F5E;
-  }
-
-  /* Stitch-aligned range sliders */
-  .slider-cyan,
-  .slider-coral {
-    -webkit-appearance: none;
-    appearance: none;
-    height: 6px;
-    border-radius: 9999px;
-    outline: none;
-  }
-
-  .slider-cyan::-webkit-slider-thumb,
-  .slider-coral::-webkit-slider-thumb {
-    -webkit-appearance: none;
-    appearance: none;
-    width: 18px;
-    height: 18px;
-    border-radius: 9999px;
-    cursor: pointer;
-    border: 2px solid #ffffff;
-    box-shadow: 0 2px 8px rgba(15, 23, 42, 0.28);
-    transition: transform 150ms ease;
-  }
-
-  .dark .slider-cyan::-webkit-slider-thumb,
-  .dark .slider-coral::-webkit-slider-thumb {
-    border-color: #0f131d;
-    box-shadow: 0 0 10px rgba(0, 0, 0, 0.55);
-  }
-
-  .slider-cyan::-webkit-slider-thumb {
-    background: #06B6D4;
-  }
-
-  .slider-coral::-webkit-slider-thumb {
-    background: #F43F5E;
-  }
-
-  .slider-cyan::-webkit-slider-thumb:hover,
-  .slider-coral::-webkit-slider-thumb:hover {
-    transform: scale(1.12);
-  }
-}
-
-/* Custom scrollbar for dark & light */
-::-webkit-scrollbar {
-  width: 7px;
-  height: 7px;
-}
-
-::-webkit-scrollbar-track {
-  background: transparent;
-}
-
-::-webkit-scrollbar-thumb {
-  background: rgba(148, 163, 184, 0.28);
-  border-radius: 9999px;
-}
-
-::-webkit-scrollbar-thumb:hover {
-  background: rgba(139, 92, 246, 0.55);
-}
-
-/* KaTeX dark mode readability */
-.dark .katex {
-  color: #F1F5F9;
-}
-
-.katex-display {
-  overflow-x: auto;
-  overflow-y: hidden;
-  padding: 0.35rem 0;
-}
-
-@layer base {
   button:not(:disabled),
   [role="button"]:not([aria-disabled="true"]),
   a[href] {
@@ -177,9 +124,212 @@
   input:focus-visible,
   select:focus-visible,
   textarea:focus-visible {
-    outline: 2px solid #8b5cf6;
+    outline: 2px solid var(--accent);
     outline-offset: 2px;
   }
+}
+
+@layer components {
+  .studio-card {
+    background-color: var(--bg-surface);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    transition: border-color 150ms ease, background-color 150ms ease;
+  }
+
+  .studio-card-hover:hover {
+    border-color: var(--text-muted);
+    background-color: var(--bg-surface);
+  }
+
+  .studio-card-featured {
+    background-color: var(--bg-surface);
+    border: 1.5px solid var(--border-strong);
+    border-radius: 10px;
+  }
+
+  .studio-subtle {
+    background-color: var(--bg-subtle);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+  }
+
+  .btn-primary {
+    background-color: #c2410c;
+    color: #ffffff;
+    border: 1px solid transparent;
+    border-radius: 8px;
+    font-weight: 600;
+    transition: background-color 150ms ease, transform 120ms ease;
+  }
+
+  .btn-primary:hover:not(:disabled) {
+    background-color: #9a3412;
+  }
+
+  .dark .btn-primary {
+    background-color: #ea580c;
+    color: #ffffff;
+  }
+
+  .dark .btn-primary:hover:not(:disabled) {
+    background-color: #f97316;
+  }
+
+  .btn-secondary {
+    background-color: var(--bg-surface);
+    color: var(--text-primary);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    font-weight: 600;
+    transition: background-color 150ms ease, border-color 150ms ease;
+  }
+
+  .btn-secondary:hover:not(:disabled) {
+    background-color: var(--bg-subtle);
+    border-color: var(--text-muted);
+  }
+
+  .reader-prose {
+    font-family: var(--font-sans);
+    font-size: 16px;
+    line-height: 1.75;
+    max-width: 72ch;
+    color: var(--text-secondary);
+  }
+
+  /* Legacy class remap so all 14 existing lazy-loaded labs inherit Swiss Academic Studio cleanly without purple/pink neon */
+  .bento-card {
+    background-color: var(--bg-surface);
+    border-radius: 10px;
+    border: 1px solid var(--border);
+    box-shadow: none;
+    transition: background-color 150ms ease, border-color 150ms ease;
+  }
+
+  .dark .bento-card {
+    box-shadow: none;
+  }
+
+  .bento-card-hover:hover {
+    background-color: var(--bg-subtle);
+    border-color: var(--text-muted);
+  }
+
+  .bento-hsa:hover,
+  .bento-tsa:hover {
+    background-color: var(--bg-subtle);
+    border-color: var(--accent);
+  }
+
+  .prism-gradient {
+    background-color: #c2410c;
+    color: #ffffff;
+  }
+
+  .dark .prism-gradient {
+    background-color: #ea580c;
+    color: #ffffff;
+  }
+
+  .hsa-gradient {
+    background-color: #0284c7;
+    color: #ffffff;
+  }
+
+  .tsa-gradient {
+    background-color: #9f1239;
+    color: #ffffff;
+  }
+
+  button:not(:disabled):active {
+    transform: scale(0.99);
+  }
+
+  /* Crisp academic range sliders */
+  input[type='range'].studio-slider,
+  .slider-cyan,
+  .slider-coral,
+  .slider-rose {
+    -webkit-appearance: none;
+    appearance: none;
+    height: 5px;
+    border-radius: 9999px;
+    outline: none;
+    background: var(--border);
+  }
+
+  input[type='range'].studio-slider::-webkit-slider-thumb,
+  .slider-cyan::-webkit-slider-thumb,
+  .slider-coral::-webkit-slider-thumb,
+  .slider-rose::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 16px;
+    height: 16px;
+    border-radius: 9999px;
+    cursor: pointer;
+    border: 2px solid var(--bg-surface);
+    background: var(--accent);
+    box-shadow: 0 1px 3px rgba(15, 23, 42, 0.25);
+    transition: transform 120ms ease;
+  }
+
+  .slider-cyan::-webkit-slider-thumb {
+    background: #0284c7;
+  }
+
+  .slider-coral::-webkit-slider-thumb,
+  .slider-rose::-webkit-slider-thumb {
+    background: #c2410c;
+  }
+
+  input[type='range'].studio-slider::-webkit-slider-thumb:hover,
+  .slider-cyan::-webkit-slider-thumb:hover,
+  .slider-coral::-webkit-slider-thumb:hover,
+  .slider-rose::-webkit-slider-thumb:hover {
+    transform: scale(1.12);
+  }
+}
+
+/* Tabular numerals helper */
+.tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Subtle scrollbar */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(100, 116, 139, 0.3);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(194, 65, 12, 0.5);
+}
+
+/* KaTeX theme compatibility */
+.katex {
+  font-size: 1.03em;
+}
+
+.dark .katex {
+  color: #f1f5f9;
+}
+
+.katex-display {
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 0.45rem 0;
+  margin: 0.5rem 0;
 }
 
 @media (prefers-reduced-motion: reduce) {

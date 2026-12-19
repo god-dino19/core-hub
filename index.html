@@ -1,16 +1,38 @@
 <!doctype html>
-<html lang="vi" class="dark">
+<html lang="vi">
   <head>
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Core-Hub — Nền tảng Tự học & Luyện thi HSA • TSA • Đại học 2027</title>
+    <title>CoreHub — Nền tảng Luyện thi HSA &amp; TSA Chuẩn Học Thuật</title>
+    <meta
+      name="description"
+      content="Nền tảng tự học và luyện thi Đánh giá năng lực HSA & Tư duy TSA với 166 bài học chuẩn hóa, 19 phòng Lab mô phỏng, phòng thi thử và chiến lược xét tuyển Đại học."
+    />
+    <meta property="og:title" content="CoreHub — Nền tảng Luyện thi HSA & TSA" />
+    <meta
+      property="og:description"
+      content="Không gian học tập tối giản chuẩn học thuật cho kỳ thi HSA & TSA."
+    />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
       rel="stylesheet"
     />
+    <script>
+      (function () {
+        try {
+          var raw = localStorage.getItem('core_hub_v2');
+          if (raw) {
+            var parsed = JSON.parse(raw);
+            if (parsed && parsed.theme === 'dark') {
+              document.documentElement.classList.add('dark');
+            }
+          }
+        } catch (e) {}
+      })();
+    </script>
   </head>
   <body>
     <div id="root"></div>

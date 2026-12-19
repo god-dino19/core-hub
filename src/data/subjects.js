@@ -6,7 +6,8 @@ export const SUBJECTS = [
     scope: 'BOTH',
     badge: 'Lõi chung',
     description: 'Tư duy định lượng HSA (50 câu) & Tư duy Toán học TSA (40 câu).',
-    accent: 'violet',
+    accent: 'blue',
+    accentHex: '#2563EB',
     iconName: 'Sigma',
   },
   {
@@ -16,7 +17,8 @@ export const SUBJECTS = [
     scope: 'BOTH',
     badge: 'HSA Q01/Q02/Q03/Q08 • TSA',
     description: 'Cơ, Điện, Nhiệt, Hạt nhân & Đọc đồ thị thực nghiệm.',
-    accent: 'cyan',
+    accent: 'sky',
+    accentHex: '#0284C7',
     iconName: 'Atom',
   },
   {
@@ -26,8 +28,20 @@ export const SUBJECTS = [
     scope: 'BOTH',
     badge: 'HSA Q01/Q02/Q03 • TSA',
     description: 'Pin điện, cân bằng, hữu cơ & Phổ IR / quy trình thực nghiệm.',
-    accent: 'emerald',
+    accent: 'teal',
+    accentHex: '#0D9488',
     iconName: 'FlaskConical',
+  },
+  {
+    id: 'ngu_van',
+    name: 'Văn & Đọc hiểu',
+    shortName: 'Đọc hiểu',
+    scope: 'BOTH',
+    badge: 'HSA Văn • TSA Đọc',
+    description: 'Định tính 50 câu HSA & Đọc hiểu khoa học 20 câu TSA.',
+    accent: 'amber',
+    accentHex: '#B45309',
+    iconName: 'BookOpenText',
   },
   {
     id: 'lich_su',
@@ -36,7 +50,8 @@ export const SUBJECTS = [
     scope: 'HSA_ONLY',
     badge: 'Chỉ HSA Q02/Q08',
     description: 'Mảng KHXH trong tổ hợp Q02/Q08 HSA: Tiến trình 1919–nay & ASEAN.',
-    accent: 'cyan',
+    accent: 'rose',
+    accentHex: '#9F1239',
     iconName: 'Landmark',
   },
   {
@@ -47,18 +62,9 @@ export const SUBJECTS = [
     examScope: 'HSA_ONLY',
     badge: 'Chỉ HSA Q03/Q08',
     description: 'Địa lí đại cương 10, Thế giới 11 & Địa lí Việt Nam 12 (cập nhật 34 tỉnh/TP).',
-    accent: 'cyan',
+    accent: 'teal',
+    accentHex: '#0F766E',
     iconName: 'Globe2',
-  },
-  {
-    id: 'ngu_van',
-    name: 'Ngữ văn & Đọc hiểu',
-    shortName: 'Đọc hiểu',
-    scope: 'BOTH',
-    badge: 'HSA Văn • TSA Đọc',
-    description: 'Định tính 50 câu HSA & Đọc hiểu khoa học 20 câu TSA.',
-    accent: 'pink',
-    iconName: 'BookOpenText',
   },
   {
     id: 'khtn_tsa',
@@ -67,12 +73,14 @@ export const SUBJECTS = [
     scope: 'TSA_ONLY',
     badge: 'Chỉ TSA',
     description: 'Đọc bảng số liệu, thiết kế thí nghiệm & giải quyết vấn đề TSA.',
-    accent: 'coral',
+    accent: 'indigo',
+    accentHex: '#4F46E5',
     iconName: 'Microscope',
   },
 ];
 
 export const SUBJECT_MAP = Object.fromEntries(SUBJECTS.map((s) => [s.id, s]));
+export const SUBJECT_ACCENT_HEX = Object.fromEntries(SUBJECTS.map((s) => [s.id, s.accentHex]));
 
 export const GRADE_LEVELS = [
   { id: '10', label: 'Lớp 10' },

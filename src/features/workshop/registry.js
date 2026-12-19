@@ -1,289 +1,444 @@
 import { lazy } from 'react';
 
 /**
- * Kiến trúc 19 Siêu Lab Lazy-Load (Code-split độc lập):
- * category: 'lab' (Mô phỏng 2D/3D trực quan) | 'tool' (Phản xạ & Casio)
+ * CoreHub v2 — 16 Upgraded & Smart Interactive Labs (Lazy-Loaded)
+ * Every lab uses unified LabShell + pure computation engines in src/utils/labEngines/*.ts
  */
 export const WORKSHOP_PLUGINS = [
-  // === TOÁN HỌC (5) ===
+  // === TOÁN HỌC (4) ===
   {
-    id: 'math-graph-explorer',
+    id: 'geometry-3d',
     subjectId: 'toan',
     subjectLabel: 'Toán học',
+    difficulty: 'M3',
+    examFocus: 'BOTH',
+    flagship: true,
     category: 'lab',
-    badge: '2D Pro • 5 Chế độ',
-    title: 'Siêu Lab Đồ Thị 2D & Tối Ưu Thực Tế (Hàm số, QHTT, Conic, Lượng giác)',
+    badge: 'M3 Flagship • 3D Oxyz & Khoảng cách',
+    title: 'Phòng Lab Hình học Không gian 3D & Hệ trục Oxyz',
     description:
-      'Khảo sát hàm bậc 3 & phân thức 1/1–2/1, Quy hoạch tuyến tính, Ba đường Conic, Đường tròn lượng giác & Mô phỏng cắt bìa/rào vườn tối ưu V max / S max.',
-    component: lazy(() => import('./MathGraphExplorerSuper')),
+      'Xoay 360° cảm ứng (Pointer Events), chọn mặt phẳng phụ/đường cao/đoạn vuông góc chung, tính thể tích V, d(A,(P)), góc giữa đường–mặt và xuất lệnh GeoGebra.',
+    defaultPreset: 'pyramid-sa',
+    presets: [
+      { id: 'pyramid-sa', label: 'Chóp S.ABCD (SA ⊥ đáy)' },
+      { id: 'regular-pyramid', label: 'Chóp tứ giác đều' },
+      { id: 'prism-standing', label: "Lăng trụ đứng ABC.A'B'C'" },
+      { id: 'cube-oxyz', label: 'Lập phương Oxyz' },
+      { id: 'tetrahedron-ortho', label: 'Tứ diện vuông O.ABC' },
+    ],
+    component: lazy(() => import('../../components/labs/Geometry3DStudioLab')),
   },
   {
-    id: 'math-3d-geometry',
+    id: 'calculus-ghep-truc',
     subjectId: 'toan',
     subjectLabel: 'Toán học',
+    difficulty: 'M3',
+    examFocus: 'BOTH',
+    flagship: true,
     category: 'lab',
-    badge: '3D Touch • Oxyz',
-    title: 'Phòng Lab Không Gian 3D (8 Khối Kinh Điển & Hệ Trục Oxyz)',
+    badge: 'M3 Smart • Hàm hợp & Tương giao',
+    title: 'Khảo sát Hàm số, Tương giao y = m & Ghép trục Hàm hợp f(u(x))',
     description:
-      'Xoay 360° mượt trên cả chuột & cảm ứng (Pointer Events), dựng hình 3 bước, chiếu phẳng đáy 2D và máy vẽ tọa độ Oxyz tự do.',
-    component: lazy(() => import('./Math3dGeometry')),
+      'Vẽ đồ thị hàm bậc 3, trùng phương, phân thức tiệm cận xiên, thanh trượt y = m đếm nghiệm realtime và tự động dựng Bảng biến thiên Ghép trục 3 tầng x → u(x) → f(u).',
+    defaultPreset: 'ghep-truc-quad',
+    presets: [
+      { id: 'cubic-m', label: 'Bậc 3 & y = m' },
+      { id: 'quartic-w', label: 'Trùng phương W' },
+      { id: 'rational-oblique', label: 'Phân thức + Tiệm cận' },
+      { id: 'ghep-truc-quad', label: 'Ghép trục f(x² − 2x)' },
+      { id: 'ghep-truc-sin', label: 'Ghép trục f(2sin x)' },
+    ],
+    component: lazy(() => import('../../components/labs/CalculusGhepTrucLab')),
   },
   {
-    id: 'math-stats-bayes',
+    id: 'prob-stats-bayes',
     subjectId: 'toan',
     subjectLabel: 'Toán học',
+    difficulty: 'M2',
+    examFocus: 'BOTH',
+    flagship: false,
     category: 'lab',
-    badge: 'Histogram • Bayes • Monte Carlo',
-    title: 'Siêu Lab Thống Kê Ghép Nhóm, Sơ Đồ Bayes & Monte Carlo',
+    badge: 'M2/M3 • Bayes & Thống kê GDPT 2018',
+    title: 'Xác suất Điều kiện, Sơ đồ Cây Bayes & Thống kê Ghép nhóm',
     description:
-      'Vẽ Histogram kèm Q₁, Q₂, Q₃, tương tác sơ đồ cây Bayes và tung đồng xu/xúc xắc 1.000 lần kiểm chứng luật số lớn.',
-    component: lazy(() => import('./MathStatsBayesSuper')),
+      'Tương tác thanh trượt P(A), P(B|A), P(B|¬A) cập nhật tức thì sơ đồ cây Bayes & P(A|B); vẽ Histogram + Boxplot tính Q₁, Q₂, Q₃, IQR và độ lệch chuẩn mẫu ghép nhóm.',
+    defaultPreset: 'bayes-medical',
+    presets: [
+      { id: 'bayes-medical', label: 'Bayes Xét nghiệm Y khoa' },
+      { id: 'bayes-factory', label: 'Bayes 2 Nhà máy Phế phẩm' },
+      { id: 'stats-scores', label: 'Thống kê Điểm thi HSA' },
+      { id: 'stats-skewed', label: 'Mẫu lệch phải & Outlier' },
+    ],
+    component: lazy(() => import('../../components/labs/ProbStatsBayesLab')),
   },
   {
-    id: 'casio-master-academy',
+    id: 'casio-master',
     subjectId: 'toan',
     subjectLabel: 'Toán học',
+    difficulty: 'M1',
+    examFocus: 'BOTH',
+    flagship: false,
     category: 'tool',
-    badge: 'Casio 580 vs 880 • Search',
-    title: 'Học Viện Bấm Máy Casio fx-580VN X & fx-880BTG',
+    badge: 'M1/M2 Smart • fx-880BTG vs fx-580VN X',
+    title: 'Phòng tập Casio Master: Chuỗi phím & Quy trình 60s',
     description:
-      'Tìm kiếm thao tác nhanh (Verify ON, PreAns, Spreadsheet, Prime Factor, σx vs sx, Cross Product) kèm bài tập thực hành song song.',
-    component: lazy(() => import('./CasioMasterAcademy')),
-  },
-  {
-    id: 'math-hsa-syntax',
-    subjectId: 'toan',
-    subjectLabel: 'Toán học',
-    category: 'tool',
-    badge: 'HSA 90s • Quét bẫy 25s',
-    title: 'Trạm Cú Pháp Điền Số HSA & Quét Bẫy ĐKXĐ / Tham Số m',
-    description:
-      'Rèn cú pháp điền số chuẩn HSA (90s/câu) và luyện phản xạ 25s phát hiện bẫy logarit, mẫu số, biên căn thức.',
-    component: lazy(() => import('./MathHsaSyntaxSuper')),
-  },
-  {
-    id: 'math-composite-axis-lab',
-    subjectId: 'toan',
-    subjectLabel: 'Toán học',
-    category: 'lab',
-    badge: 'M3 • Hàm hợp & Ghép trục',
-    title: 'Phòng Lab Ghép Trục Hàm Hợp f(u(x)) & Tương Giao y = m',
-    description:
-      'Bảng ghép trục 3 hàng tự động chèn điểm cực trị, đồ thị SVG và thanh trượt y = m đếm tức thì số nghiệm thực & số cực trị.',
-    component: lazy(() => import('./MathCompositeAxisLab')),
-  },
-  {
-    id: 'math-markov-state-lab',
-    subjectId: 'toan',
-    subjectLabel: 'Toán học',
-    category: 'lab',
-    badge: 'M3 • Xác suất Trạng thái',
-    title: 'Phòng Lab Xác Suất Trạng Thái & Chuỗi Markov',
-    description:
-      'Mô phỏng 3 bài toán M3 kinh điển (Truyền bóng A–B–C, Hình vuông ABCD, Hệ 2 trạng thái p, q) kèm biểu đồ hội tụ và công thức truy hồi.',
-    component: lazy(() => import('./MathMarkovStateLab')),
+      'Mô phỏng chuỗi phím song song fx-880BTG và fx-580VN X cho 6 kỹ thuật ăn điểm: TABLE 45 dòng, SOLVE giới hạn, tích phân ẩn a–b, vectơ Oxyz và thống kê Freq: ON.',
+    defaultPreset: 'casio-02',
+    presets: [
+      { id: 'casio-02', label: 'TABLE Quét 45 dòng' },
+      { id: 'casio-03', label: 'SOLVE & Giới hạn' },
+      { id: 'casio-04', label: 'Tích phân & Ẩn a, b' },
+      { id: 'casio-05', label: 'Vectơ Oxyz 3D' },
+      { id: 'casio-06', label: 'Thống kê Freq: ON' },
+    ],
+    component: lazy(() => import('../../components/labs/CasioMasterLab')),
   },
 
-  // === VẬT LÍ (4) ===
+  // === VẬT LÍ (3) ===
   {
-    id: 'phys12-modern-lab',
+    id: 'physics-oscillation-wave',
     subjectId: 'vat_li',
     subjectLabel: 'Vật lí',
+    difficulty: 'M3',
+    examFocus: 'BOTH',
+    flagship: true,
     category: 'lab',
-    badge: 'Lab Pro • 4 Tab Lí 12',
-    title: 'Siêu Lab Vật Lí 12 (Nhiệt, Piston p–V, Từ Trường & Phóng Xạ)',
+    badge: 'M3 Flagship • Pha & Giao thoa',
+    title: 'Dao động Điều hòa, Vòng tròn Pha & Giao thoa Sóng 2D',
     description:
-      'Đồ thị chuyển thể T(Q), Xi-lanh Piston khí lí tưởng, chu trình p–V, cảm ứng điện từ 3D Φ–e và phân rã phóng xạ N(t).',
-    component: lazy(() => import('./Phys12ModernSuper')),
+      'Đồng bộ vòng tròn lượng giác Fresnel với đồ thị x(t)–v(t)–a(t), quét cung thời gian Δt và mô phỏng bản đồ cực đại/cực tiểu giao thoa 2 nguồn cùng pha – ngược pha.',
+    defaultPreset: 'shm-phasor',
+    presets: [
+      { id: 'shm-phasor', label: 'Vòng tròn Pha & x(t)' },
+      { id: 'shm-transition', label: 'Quét góc Δφ (A/2 → −A/2)' },
+      { id: 'wave-inphase', label: 'Giao thoa 2 nguồn cùng pha' },
+      { id: 'wave-antiphase', label: 'Giao thoa 2 nguồn ngược pha' },
+    ],
+    component: lazy(() => import('../../components/labs/PhysicsOscillationWaveLab')),
   },
   {
-    id: 'phys-wave-optics-lab',
+    id: 'physics-thermal-gas',
     subjectId: 'vat_li',
     subjectLabel: 'Vật lí',
+    difficulty: 'M3',
+    examFocus: 'HSA',
+    flagship: true,
     category: 'lab',
-    badge: 'Lab 2D • 3 Tab Sóng & Quang',
-    title: 'Siêu Lab Dao Động, Sóng Cơ & Giao Thoa Khe Young',
+    badge: 'M3 Smart • Lí 12 GDPT 2018',
+    title: 'Vật lí Nhiệt, Piston Khí lí tưởng p–V & Đồ thị Chuyển thể T(Q)',
     description:
-      'Con lắc đồng bộ vòng tròn pha, giao thoa sóng 2 nguồn – sóng dừng và kéo bước sóng λ (380–760 nm) đo khoảng vân Khe Young.',
-    component: lazy(() => import('./PhysicsWaveOpticsLab')),
+      'Kéo piston mô phỏng 4 đẳng quá trình (Boyle, Charles, Gay-Lussac, Đoạn nhiệt) tính công A, nội năng ΔU, nhiệt lượng Q và vẽ đường chuyển thể 5 giai đoạn nước đá → hơi.',
+    defaultPreset: 'isothermal',
+    presets: [
+      { id: 'isothermal', label: 'Đẳng nhiệt (Boyle)' },
+      { id: 'isobaric', label: 'Đẳng áp (Charles)' },
+      { id: 'isochoric', label: 'Đẳng tích (Gay-Lussac)' },
+      { id: 'adiabatic', label: 'Đoạn nhiệt (Q = 0)' },
+      { id: 'heating-curve', label: 'Chuyển thể T(Q) Nước đá → Hơi' },
+    ],
+    component: lazy(() => import('../../components/labs/PhysicsThermalGasLab')),
   },
   {
-    id: 'phys-circuit-lever-lab',
+    id: 'physics-em-nuclear',
     subjectId: 'vat_li',
     subjectLabel: 'Vật lí',
+    difficulty: 'M2',
+    examFocus: 'BOTH',
+    flagship: false,
     category: 'lab',
-    badge: 'Thực nghiệm • Mạch & Đòn bẩy',
-    title: 'Phòng Lab Mạch Điện Thực Hành & Thí Nghiệm Đòn Bẩy',
+    badge: 'M2/M3 • RLC & Phóng xạ',
+    title: 'Mạch Điện xoay chiều RLC (Cộng hưởng) & Phân rã Hạt nhân',
     description:
-      'Kéo biến trở R xem Ampe kế, Vôn kế, công suất cực đại và thí nghiệm đòn bẩy thước chia 0.1–0.9 m chuẩn TSA.',
-    component: lazy(() => import('./PhysicsCircuitLeverLab')),
-  },
-  {
-    id: 'phys-instrument-si-lab',
-    subjectId: 'vat_li',
-    subjectLabel: 'Vật lí',
-    category: 'tool',
-    badge: 'TSA • 3 Tab Dụng cụ & SI',
-    title: 'Trạm Đọc Thước Kẹp Vernier, Thứ Nguyên SI & Dải Sóng Điện Từ',
-    description:
-      'Thực hành đọc thước kẹp 0.02/0.05 mm, đồng hồ kim, quy đổi SI, đọc độ dốc đồ thị TSA và tra cứu dải sóng điện từ.',
-    component: lazy(() => import('./PhysicsInstrumentSiLab')),
+      'Giản đồ vectơ Fresnel U_R–U_L–U_C cùng đường cong cộng hưởng I(f) theo tần số f; chuyển nhanh sang đường cong phân rã phóng xạ N(t), độ phóng xạ H(t) và năng lượng liên kết riêng.',
+    defaultPreset: 'rlc-resonance',
+    presets: [
+      { id: 'rlc-resonance', label: 'Mạch RLC Cộng hưởng (50 Hz)' },
+      { id: 'rlc-inductive', label: 'Mạch RLC Cảm kháng (ZL > ZC)' },
+      { id: 'nuclear-po210', label: 'Phóng xạ Po-210 (T = 138 ngày)' },
+      { id: 'nuclear-u235', label: 'Hạt nhân U-235 (E_lk/A)' },
+    ],
+    component: lazy(() => import('../../components/labs/PhysicsEmNuclearLab')),
   },
 
   // === HÓA HỌC (3) ===
   {
-    id: 'chem-lab-simulator',
+    id: 'chem-ph-equilibrium',
     subjectId: 'hoa_hoc',
     subjectLabel: 'Hóa học',
+    difficulty: 'M3',
+    examFocus: 'BOTH',
+    flagship: true,
     category: 'lab',
-    badge: 'Lab Pro • 5 Tab Hóa 12',
-    title: 'Siêu Lab Hóa Học (Chuẩn Độ pH, Pin Điện, Điện Di & Phổ IR/MS)',
+    badge: 'M3 Flagship • Chuẩn độ & Le Chatelier',
+    title: 'Đường cong Chuẩn độ pH & Chuyển dịch Cân bằng Le Chatelier',
     description:
-      'Chuẩn độ Acid–Base, cân bằng Le Chatelier, Pin Galvani & điện phân Faraday, điện di Amino Acid và giải mã phổ IR/MS.',
-    component: lazy(() => import('./ChemLabSuper')),
+      'Vẽ đường cong pH theo V_titrant cho acid mạnh/yếu, mô phỏng màu chỉ thị Phenolphthalein/Methyl đỏ tại từng giọt và dự báo chuyển dịch cân bằng khi đổi T, P, nồng độ.',
+    defaultPreset: 'weak-acid-strong-base',
+    presets: [
+      { id: 'strong-acid-strong-base', label: 'Chuẩn độ HCl + NaOH' },
+      { id: 'weak-acid-strong-base', label: 'Chuẩn độ CH₃COOH + NaOH' },
+      { id: 'strong-base-strong-acid', label: 'Chuẩn độ NaOH + HCl' },
+      { id: 'le-chatelier-haber', label: 'Cân bằng Haber N₂ + 3H₂ ⇌ 2NH₃' },
+      { id: 'le-chatelier-caco3', label: 'Nhiệt phân CaCO₃ ⇌ CaO + CO₂' },
+    ],
+    component: lazy(() => import('../../components/labs/ChemPhEquilibriumLab')),
   },
   {
-    id: 'chem-organic-3d-lab',
+    id: 'chem-electrochem',
     subjectId: 'hoa_hoc',
     subjectLabel: 'Hóa học',
+    difficulty: 'M2',
+    examFocus: 'BOTH',
+    flagship: false,
     category: 'lab',
-    badge: '3D Touch • IUPAC & Chuỗi',
-    title: 'Siêu Lab Hóa Hữu Cơ 3D, Danh Pháp IUPAC & Chuỗi Chuyển Hóa',
+    badge: 'M2/M3 • Pin Galvani & Điện phân',
+    title: 'Pin Galvani (Suất điện động E°_pin) & Đồ thị Điện phân 3 Giai đoạn',
     description:
-      'Xoay 360° phân tử 3D (Pointer Events), gọi tên IUPAC & kiểm tra đồng phân cis–trans, điền chuỗi chuyển hóa Ester–Alcohol–Acid.',
-    component: lazy(() => import('./ChemOrganic3dLab')),
+      'Chọn cặp điện cực tính tự động E°_pin, xác định Anode/Cathode, chiều electron và vẽ đồ thị tổng số mol khí điện phân CuSO₄ + NaCl theo cường độ dòng I và thời gian t.',
+    defaultPreset: 'galvani-zncu',
+    presets: [
+      { id: 'galvani-zncu', label: 'Pin Galvani Zn − Cu' },
+      { id: 'galvani-feag', label: 'Pin Galvani Fe − Ag' },
+      { id: 'elec-cuso4', label: 'Điện phân CuSO₄' },
+      { id: 'elec-mix', label: 'Điện phân CuSO₄ + NaCl (3 GĐ)' },
+      { id: 'elec-nacl', label: 'Điện phân NaCl (màng ngăn)' },
+    ],
+    component: lazy(() => import('../../components/labs/ChemElectrochemLab')),
   },
   {
-    id: 'chem-tools-lab',
+    id: 'chem-organic-spectra',
     subjectId: 'hoa_hoc',
     subjectLabel: 'Hóa học',
-    category: 'tool',
-    badge: '2 Tab • Dụng cụ & Tuần hoàn',
-    title: 'Bộ Dụng Cụ Tinh Chế & Bảng Tuần Hoàn Thông Minh',
-    description:
-      'Tương tác bộ chưng cất ống sinh hàn, phễu chiết, sắc kí cột và so sánh trực quan bán kính nguyên tử, độ âm điện Pauling.',
-    component: lazy(() => import('./ChemToolsLab')),
-  },
-  {
-    id: 'chem-electrolysis-graph-lab',
-    subjectId: 'hoa_hoc',
-    subjectLabel: 'Hóa học',
+    difficulty: 'M3',
+    examFocus: 'HSA',
+    flagship: true,
     category: 'lab',
-    badge: 'M3 • Đồ thị Điện phân',
-    title: 'Phòng Lab Đồ Thị Điện Phân CuSO₄ + NaCl (3 Giai Đoạn)',
+    badge: 'M3 Smart • Phổ IR & MS GDPT 2018',
+    title: 'Giải Phổ Hồng ngoại (IR), Phổ Khối lượng (MS) & Nhận diện Nhóm chức',
     description:
-      'Mô phỏng đồ thị tổng số mol khí (Cl₂, O₂, H₂) và khối lượng Cu theo thời gian t kèm điểm gãy chuyển giai đoạn & bảo toàn e.',
-    component: lazy(() => import('./ChemElectrolysisGraphLab')),
+      'Click trực tiếp lên từng peak phổ IR (4000 → 400 cm⁻¹) và mảnh ion MS (m/z, M⁺) để suy luận công thức cấu tạo Ethanol, Acetic acid, Ethyl acetate và Acetone.',
+    defaultPreset: 'ethanol',
+    presets: [
+      { id: 'ethanol', label: 'Ethanol (C₂H₅OH)' },
+      { id: 'acetic-acid', label: 'Acetic acid (CH₃COOH)' },
+      { id: 'ethyl-acetate', label: 'Ethyl acetate (CH₃COOC₂H₅)' },
+      { id: 'acetone', label: 'Acetone (CH₃COCH₃)' },
+    ],
+    component: lazy(() => import('../../components/labs/ChemOrganicSpectraLab')),
   },
 
   // === NGỮ VĂN & ĐỌC HIỂU (2) ===
   {
-    id: 'literature-outline-lab',
+    id: 'reading-split-studio',
     subjectId: 'ngu_van',
-    subjectLabel: 'Ngữ văn & Đọc hiểu',
+    subjectLabel: 'Văn & Đọc hiểu',
+    difficulty: 'M3',
+    examFocus: 'BOTH',
+    flagship: true,
     category: 'lab',
-    badge: '3 Tab • Dàn ý & Đọc hiểu',
-    title: 'Xưởng Dàn Ý, Bóc Tách Đa Sắc & Skimming 90s',
+    badge: 'M3 Flagship • Split-Screen 50/50',
+    title: 'Xưởng Đọc hiểu Split-Screen & Bút tô Dẫn chứng 3 Màu',
     description:
-      'Khung dàn ý THPT ngoài SGK, tô màu bóc tách luận điểm/bẫy văn bản và rèn Phễu 3 tầng + Skimming 90s.',
-    component: lazy(() => import('./LiteratureOutlineSuper')),
+      'Không gian chia đôi 50/50 chuẩn phòng thi CBT: tô màu Luận điểm / Số liệu / Phản biện ngay trên ngữ liệu, tìm kiếm từ khóa và đối chiếu bẫy suy luận quá mức.',
+    defaultPreset: 'perovskite',
+    presets: [
+      { id: 'perovskite', label: 'Khoa học: Pin mặt trời Perovskite' },
+      { id: 'cbam', label: 'Kinh tế: Cơ chế biên giới carbon CBAM' },
+      { id: 'literary-clock', label: 'Nghị luận Văn học: Thời gian & Ký ức' },
+    ],
+    component: lazy(() => import('../../components/labs/ReadingSplitStudioLab')),
   },
   {
-    id: 'lit-vietnamese-arena',
+    id: 'language-error-surgeon',
     subjectId: 'ngu_van',
-    subjectLabel: 'Ngữ văn & Đọc hiểu',
+    subjectLabel: 'Văn & Đọc hiểu',
+    difficulty: 'M2',
+    examFocus: 'HSA',
+    flagship: false,
     category: 'tool',
-    badge: '4 Tab • 100 Hán Việt & HSA',
-    title: 'Đấu Trường Tiếng Việt Học Thuật (X-Quang 3s & 100 Hán Việt)',
+    badge: 'M2 • Phẫu thuật Câu & Hán Việt',
+    title: 'Phẫu thuật Lỗi Ngữ pháp Tiếng Việt & Cặp Hán Việt dễ nhầm',
     description:
-      'Máy X-Quang che trạng ngữ bắt lỗi câu 3s, từ điển 100 cặp Hán Việt + 30 câu HSA, giải mã tu từ và đoán nghĩa ngữ cảnh.',
-    component: lazy(() => import('./LitVietnameseArena')),
+      'Click đúng cụm từ lỗi trong câu để soi cấu trúc Trạng ngữ – Chủ ngữ – Vị ngữ, phân biệt Hán Việt (yếu điểm vs điểm yếu, cứu cánh vs cứu vãn) và sửa lỗi logic quy chiếu.',
+    defaultPreset: 'missing-subject',
+    presets: [
+      { id: 'missing-subject', label: 'Bẫy thiếu Chủ ngữ sau giới từ' },
+      { id: 'han-viet-trap', label: 'Bẫy nghĩa Hán Việt kinh điển' },
+      { id: 'logic-mismatch', label: 'Lỗi Logic & Quy chiếu' },
+    ],
+    component: lazy(() => import('../../components/labs/LanguageErrorSurgeonLab')),
+  },
+
+  // === KHOA HỌC THỰC NGHIỆM & TSA (2) ===
+  {
+    id: 'tsa-data-chart-lab',
+    subjectId: 'khtn_tsa',
+    subjectLabel: 'KHTN / TSA',
+    difficulty: 'M3',
+    examFocus: 'TSA',
+    flagship: true,
+    category: 'lab',
+    badge: 'M3 Smart • Biểu đồ & Bẫy Trục Tung',
+    title: 'Phòng Lab Đọc Biểu đồ, Bẫy Cắt trục tung & Thang Log₁₀ (TSA)',
+    description:
+      'Bật/tắt chế độ cắt trục tung (truncated Y-axis) và thang tuyến tính vs Log₁₀ để phát hiện ngụy biện thị giác, tính tốc độ tăng trưởng % và kiểm chứng dữ liệu thực nghiệm.',
+    defaultPreset: 'pv-efficiency',
+    presets: [
+      { id: 'pv-efficiency', label: 'Hiệu suất Pin Quang điện (Bẫy cắt trục)' },
+      { id: 'bacteria-log', label: 'Tăng trưởng Vi khuẩn (Tuyến tính vs Log₁₀)' },
+      { id: 'market-share', label: 'Thị phần Năng lượng tái tạo (%)' },
+    ],
+    component: lazy(() => import('../../components/labs/TsaDataChartLab')),
   },
   {
-    id: 'tsa-reading-split-lab',
-    subjectId: 'ngu_van',
-    subjectLabel: 'Ngữ văn & Đọc hiểu',
+    id: 'tsa-logic-venn',
+    subjectId: 'khtn_tsa',
+    subjectLabel: 'KHTN / TSA',
+    difficulty: 'M2',
+    examFocus: 'TSA',
+    flagship: false,
     category: 'lab',
-    badge: 'TSA/HSA • Split-Screen 1.000 từ',
-    title: 'Phòng Đọc Hiểu Split-Screen 1.000 Từ & Soi Dẫn Chứng CBT',
+    badge: 'M2/M3 • Venn 3 Tập & Mệnh đề',
+    title: 'Suy luận Mệnh đề (P ⇒ Q), Bảng Chân trị & Biểu đồ Venn 3 Tập hợp',
     description:
-      'Giao diện chia đôi 55%/45%, Highlight 2 màu, đồng hồ 15 phút, đủ 5 định dạng câu hỏi TSA và nút Soi dẫn chứng phát sáng đoạn gốc.',
-    component: lazy(() => import('./TsaReadingSplitLab')),
+      'Chạm trực tiếp vào 7 vùng biểu đồ Venn để tính bao hàm – loại trừ |A∪B∪C| và kiểm chứng bảng chân trị Phản đảo (P⇒Q ≡ ¬Q⇒¬P) chống ngụy biện mệnh đề đảo.',
+    defaultPreset: 'venn-3set',
+    presets: [
+      { id: 'venn-3set', label: 'Biểu đồ Venn 3 tập hợp' },
+      { id: 'logic-contrapositive', label: 'Phản đảo (P⇒Q ≡ ¬Q⇒¬P)' },
+      { id: 'logic-converse-trap', label: 'Ngụy biện Đảo (Q⇒P)' },
+      { id: 'logic-disjunction', label: 'Biến đổi (¬P ∨ Q)' },
+    ],
+    component: lazy(() => import('../../components/labs/TsaLogicVennLab')),
   },
 
   // === LỊCH SỬ (1) ===
   {
-    id: 'history-master-lab',
+    id: 'history-sync-matrix',
     subjectId: 'lich_su',
     subjectLabel: 'Lịch sử',
+    difficulty: 'M2',
+    examFocus: 'HSA',
+    flagship: false,
     category: 'lab',
-    badge: '5 Tab • HSA Q02',
-    title: 'Siêu Lab Lịch Sử (Bản Đồ Chiến Dịch, Timeline & Tư Liệu Gốc)',
+    badge: 'M2 • Đồng đại Việt Nam – Thế giới',
+    title: 'Ma trận Trục Thời gian Đồng đại (Việt Nam × Thế giới) & Nguyên nhân – Kết quả',
     description:
-      'Thẻ nhớ 4 dòng, bản đồ SVG chiến dịch 1947–1975 & Biển Đông, xếp chuỗi thời gian, bảng đối chiếu chống bẫy & soi tư liệu gốc.',
-    component: lazy(() => import('./HistoryMasterLab')),
+      'Đối chiếu song song sự kiện Việt Nam và bối cảnh Quốc tế theo từng giai đoạn (1945–1954, 1954–1975, Đổi mới – ASEAN), lọc nhanh để né bẫy tráo mốc thời gian HSA.',
+    defaultPreset: 'khang-chien-phap',
+    presets: [
+      { id: 'khang-chien-phap', label: 'Kháng chiến chống Pháp (1945–1954)' },
+      { id: 'khang-chien-my', label: 'Kháng chiến chống Mỹ (1954–1975)' },
+      { id: 'doi-moi-asean', label: 'Đổi mới & Hội nhập ASEAN (1986–2025)' },
+    ],
+    component: lazy(() => import('../../components/labs/HistorySyncMatrixLab')),
   },
 
-  // === ĐỊA LÍ (1) ===
+  // === LIÊN MÔN META-LAB (1) ===
   {
-    id: 'geography-atlas-lab',
-    subjectId: 'dia_li',
-    subjectLabel: 'Địa lí',
-    category: 'lab',
-    badge: '3 Tab • Atlas 34 Tỉnh & Gió mùa',
-    title: 'Siêu Lab Địa Lí (Atlas 34 Tỉnh/TP, Gió Mùa 2D & 10 Công Thức)',
-    description:
-      'Tra cứu 34 tỉnh/TP + 13 đặc khu, mô phỏng 2D gió mùa – Phơn – 3 đai cao, máy chọn biểu đồ 5s và máy tính 10 công thức Địa lí.',
-    component: lazy(() => import('./GeographyAtlasSuper')),
-  },
-
-  // === KHOA HỌC THỰC NGHIỆM TSA (3) ===
-  {
-    id: 'tsa-bio-experiment-lab',
-    subjectId: 'khtn_tsa',
-    subjectLabel: 'Khoa học Thực nghiệm',
-    category: 'lab',
-    badge: 'Lab Pro • Sinh TSA',
-    title: 'Phòng Lab Thí Nghiệm Sinh Học Đa Biến TSA',
-    description:
-      'Động học Enzyme Catalase đa biến, Thẩm thấu màng sinh chất, Cân bằng Hardy–Weinberg & 3 bước đọc Phả hệ.',
-    component: lazy(() => import('../../components/visuals/TsaBioExperimentLab')),
-  },
-  {
-    id: 'tsa-hypothesis-conflict-lab',
-    subjectId: 'khtn_tsa',
-    subjectLabel: 'Khoa học Thực nghiệm',
-    category: 'lab',
-    badge: 'TSA Phần 3 • Giả thuyết & Đối chứng',
-    title: 'Đấu Trường Giả Thuyết Xung Đột & Thiết Kế Đối Chứng',
-    description:
-      'Phân loại dữ kiện thực nghiệm cho 2 giả thuyết đối lập (K–Pg, Kháng kháng sinh, H₂O₂) và xưởng ghép Biến độc lập – Đối chứng âm.',
-    component: lazy(() => import('./TsaHypothesisConflictLab')),
-  },
-  {
-    id: 'science-chart-blitz',
-    subjectId: 'khtn_tsa',
-    subjectLabel: 'Khoa học Thực nghiệm',
+    id: 'error-autopsy-pacer',
+    subjectId: 'lien_mon',
+    subjectLabel: 'Liên môn',
+    difficulty: 'M3',
+    examFocus: 'BOTH',
+    flagship: true,
     category: 'tool',
-    badge: 'TSA Phần 3 • 45s Blitz',
-    title: 'Trạm Đọc Nhanh Bảng Số Liệu Đa Biến & Thang Log₁₀ (45s)',
+    badge: 'M3 Meta-Lab • Giải phẫu Lỗi & Nhịp 90s',
+    title: 'Trạm Giải phẫu Lỗi sai (Error Autopsy) & Chiến thuật Nhịp độ Phòng thi',
     description:
-      'Luyện tốc độ xác định biến độc lập, biến kiểm soát và bẫy thang logarit chuyên trị Phần 3 Tư duy Khoa học TSA.',
-    component: lazy(() => import('./ScienceChartBlitz')),
-  },
-  {
-    id: 'exam-blitz-60s-lab',
-    subjectId: 'khtn_tsa',
-    subjectLabel: 'Khoa học Thực nghiệm',
-    category: 'tool',
-    badge: 'Arena • 60s Né bẫy',
-    title: 'Đấu Trường Phản Xạ Bẫy 60s (HSA + TSA)',
-    description:
-      'Bấm giờ 60 giây luyện phản xạ nhận diện các bẫy kinh điển ở Toán, Lý, Hóa, Văn, Địa.',
-    component: lazy(() => import('../../components/visuals/ExamBlitz60sLab')),
+      'Đọc trực tiếp Sổ tay Lỗ hổng và lịch sử thi thử của bạn để vẽ ma trận Tốc độ × Độ chính xác (4 góc phần tư), cảnh báo câu ngốn thời gian và mở thẳng Lab vá lỗi.',
+    defaultPreset: 'overview',
+    presets: [
+      { id: 'overview', label: 'Toàn cảnh Lỗ hổng của tôi' },
+      { id: 'quadrant', label: 'Ma trận Tốc độ × Chính xác' },
+      { id: 'pacing-90s', label: 'Chiến thuật Nhịp 90s / câu' },
+    ],
+    component: lazy(() => import('../../components/labs/ErrorAutopsyPacerLab')),
   },
 ];
+
+/**
+ * Exhaustive alias map so all 166 untouched JSON lessons and legacy hashes
+ * seamlessly resolve to the exact 16-Lab architecture with an optimal preset.
+ */
+export const LEGACY_LAB_ALIAS_MAP = {
+  // Toán
+  'math-calculus-m3': { id: 'calculus-ghep-truc', preset: 'cubic-m' },
+  'math-graph-explorer': { id: 'calculus-ghep-truc', preset: 'cubic-m' },
+  'math-composite-axis-lab': { id: 'calculus-ghep-truc', preset: 'ghep-truc-quad' },
+  'math-3d-geometry': { id: 'geometry-3d', preset: 'pyramid-sa' },
+  'math-stats-bayes': { id: 'prob-stats-bayes', preset: 'stats-scores' },
+  'math-markov-state-lab': { id: 'prob-stats-bayes', preset: 'bayes-factory' },
+  'math-hsa-syntax': { id: 'casio-master', preset: 'casio-03' },
+  'casio-master-academy': { id: 'casio-master', preset: 'casio-02' },
+
+  // Vật lí
+  'phys-rlc-oscillation-m3': { id: 'physics-oscillation-wave', preset: 'shm-phasor' },
+  'phys-wave-optics-lab': { id: 'physics-oscillation-wave', preset: 'wave-inphase' },
+  'phys12-modern-lab': { id: 'physics-thermal-gas', preset: 'heating-curve' },
+  'phys-circuit-lever-lab': { id: 'physics-em-nuclear', preset: 'rlc-resonance' },
+  'phys-instrument-si-lab': { id: 'physics-em-nuclear', preset: 'rlc-inductive' },
+
+  // Hóa học
+  'chem-equilibrium-titration-m3': { id: 'chem-ph-equilibrium', preset: 'weak-acid-strong-base' },
+  'chem-lab-simulator': { id: 'chem-ph-equilibrium', preset: 'strong-acid-strong-base' },
+  'chem-electrolysis-graph-lab': { id: 'chem-electrochem', preset: 'elec-mix' },
+  'chem-organic-3d-lab': { id: 'chem-organic-spectra', preset: 'ethanol' },
+  'chem-tools-lab': { id: 'chem-organic-spectra', preset: 'acetic-acid' },
+
+  // Văn & Đọc hiểu
+  'reading-logic-m3': { id: 'reading-split-studio', preset: 'perovskite' },
+  'tsa-reading-split-lab': { id: 'reading-split-studio', preset: 'perovskite' },
+  'literature-outline-lab': { id: 'reading-split-studio', preset: 'literary-clock' },
+  'lit-vietnamese-arena': { id: 'language-error-surgeon', preset: 'han-viet-trap' },
+
+  // Lịch sử, Địa lí & KHTN/TSA
+  'history-master-lab': { id: 'history-sync-matrix', preset: 'khang-chien-phap' },
+  'geography-atlas-lab': { id: 'tsa-data-chart-lab', preset: 'market-share' },
+  'tsa-data-logic-m3': { id: 'tsa-data-chart-lab', preset: 'pv-efficiency' },
+  'science-chart-blitz': { id: 'tsa-data-chart-lab', preset: 'pv-efficiency' },
+  'tsa-bio-experiment-lab': { id: 'tsa-data-chart-lab', preset: 'bacteria-log' },
+  'tsa-hypothesis-conflict-lab': { id: 'tsa-logic-venn', preset: 'logic-contrapositive' },
+  'exam-blitz-60s-lab': { id: 'error-autopsy-pacer', preset: 'pacing-90s' },
+};
 
 export const WORKSHOP_PLUGIN_MAP = Object.fromEntries(
   WORKSHOP_PLUGINS.map((plugin) => [plugin.id, plugin])
 );
+
+export function resolveWorkshopPluginWithPreset(labId, explicitPreset = null) {
+  if (!labId) return { plugin: null, preset: null };
+  if (WORKSHOP_PLUGIN_MAP[labId]) {
+    const plugin = WORKSHOP_PLUGIN_MAP[labId];
+    return { plugin, preset: explicitPreset || plugin.defaultPreset || null };
+  }
+  const alias = LEGACY_LAB_ALIAS_MAP[labId];
+  if (!alias) return { plugin: null, preset: null };
+  const plugin = WORKSHOP_PLUGIN_MAP[alias.id] || null;
+  return {
+    plugin,
+    preset: explicitPreset || alias.preset || plugin?.defaultPreset || null,
+  };
+}
+
+export function resolveWorkshopPlugin(labId) {
+  return resolveWorkshopPluginWithPreset(labId).plugin;
+}
+
+export function getDefaultLabForSubject(subjectId) {
+  const mapping = {
+    toan: { id: 'geometry-3d', preset: 'pyramid-sa' },
+    vat_li: { id: 'physics-oscillation-wave', preset: 'shm-phasor' },
+    hoa_hoc: { id: 'chem-ph-equilibrium', preset: 'weak-acid-strong-base' },
+    ngu_van: { id: 'reading-split-studio', preset: 'perovskite' },
+    lich_su: { id: 'history-sync-matrix', preset: 'khang-chien-phap' },
+    dia_li: { id: 'tsa-data-chart-lab', preset: 'market-share' },
+    khtn_tsa: { id: 'tsa-data-chart-lab', preset: 'pv-efficiency' },
+    lien_mon: { id: 'error-autopsy-pacer', preset: 'overview' },
+  };
+  const target = mapping[subjectId] || mapping.lien_mon;
+  return {
+    plugin: WORKSHOP_PLUGIN_MAP[target.id],
+    preset: target.preset,
+  };
+}

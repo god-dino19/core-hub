@@ -7,6 +7,7 @@ import {
   GitBranch,
   CheckCircle2,
   XCircle,
+  Bookmark,
   BookmarkPlus,
   Clock,
   StickyNote,
@@ -18,24 +19,33 @@ import {
   RotateCcw,
   AlertTriangle,
   ListChecks,
+  Maximize2,
+  Minimize2,
+  Calculator,
+  ExternalLink,
 } from 'lucide-react';
 import MathMarkdown from '../components/MathMarkdown';
-import ErrorBoundary from '../components/ErrorBoundary';
+import LabErrorBoundary from '../components/labs/LabErrorBoundary';
 import {
   LESSONS_META,
   LESSON_ORDER_MAP,
   loadLessonById,
   matchesFlowMode,
 } from '../data/lessons';
-import { SUBJECT_MAP } from '../data/subjects';
-import { WORKSHOP_PLUGIN_MAP } from '../features/workshop/registry';
-import LabGuideBanner from '../components/visuals/LabGuideBanner';
+import { SUBJECT_MAP, SUBJECT_ACCENT_HEX } from '../data/subjects';
+import {
+  resolveWorkshopPluginWithPreset,
+  getDefaultLabForSubject,
+} from '../features/workshop/registry';
+import { sanitizeFormulaLatex, sanitizeLessonMarkdown } from '../utils/contentSanitizer';
 
 const STATUS_OPTIONS = [
-  { id: 'not_started', label: 'Chưa học', cls: 'bg-zinc-500/15 text-zinc-600 dark:text-zinc-300 border-zinc-500/30' },
-  { id: 'in_progress', label: 'Đang học', cls: 'bg-amber-500/15 text-amber-600 dark:text-amber-300 border-amber-500/30' },
-  { id: 'completed', label: 'Đã xong', cls: 'bg-emerald-500/15 text-emerald-600 dark:text-emerald-300 border-emerald-500/30' },
+  { id: 'not_started', label: 'Chưa học' },
+  { id: 'in_progress', label: 'Đang học' },
+  { id: 'completed', label: 'Thành thạo' },
 ];
+
+const STEM_SUBJECTS = new Set(['toan', 'vat_li', 'hoa_hoc', 'khtn_tsa']);
 
 function splitNoteAndTrap(noteText) {
   if (!noteText || typeof noteText !== 'string') return { main: '', trap: '' };
@@ -50,7 +60,9 @@ function splitNoteAndTrap(noteText) {
 function isPracticeAnswered(q, ans) {
   if (!q) return false;
   if (q.type === 'true_false_matrix' && Array.isArray(q.statements)) {
-    return Boolean(ans && typeof ans === 'object' && q.statements.every((st) => typeof ans[st.id] === 'boolean'));
+    return Boolean(
+      ans && typeof ans === 'object' && q.statements.every((st) => typeof ans[st.id] === 'boolean')
+    );
   }
   if (q.type === 'fill_in') {
     return typeof ans === 'string' && ans.trim().length > 0;
@@ -64,7 +76,10 @@ function isPracticeCorrect(q, ans) {
     return Boolean(ans && q.statements.every((st) => ans[st.id] === st.correct));
   }
   if (q.type === 'fill_in') {
-    const norm = String(ans ?? '').trim().replace(/\s+/g, ' ').toLowerCase();
+    const norm = String(ans ?? '')
+      .trim()
+      .replace(/\s+/g, ' ')
+      .toLowerCase();
     return (q.accepted || []).some((a) => String(a).trim().toLowerCase() === norm);
   }
   return ans === q.correctIndex;
@@ -72,17 +87,16 @@ function isPracticeCorrect(q, ans) {
 
 function LessonSkeleton() {
   return (
-    <div className="max-w-3xl space-y-5 animate-pulse">
-      <div className="bento-card p-6 space-y-3">
-        <div className="h-4 w-32 rounded bg-zinc-200 dark:bg-white/10" />
-        <div className="h-7 w-3/4 rounded bg-zinc-200 dark:bg-white/10" />
-        <div className="h-4 w-1/2 rounded bg-zinc-200 dark:bg-white/10" />
+    <div className="max-w-[72ch] mx-auto space-y-5 animate-pulse">
+      <div className="studio-card p-6 space-y-3">
+        <div className="h-4 w-32 rounded bg-[var(--bg-subtle)]" />
+        <div className="h-7 w-3/4 rounded bg-[var(--bg-subtle)]" />
+        <div className="h-4 w-1/2 rounded bg-[var(--bg-subtle)]" />
       </div>
-      <div className="bento-card p-6 space-y-3">
-        <div className="h-5 w-48 rounded bg-zinc-200 dark:bg-white/10" />
-        <div className="h-4 w-full rounded bg-zinc-200 dark:bg-white/10" />
-        <div className="h-4 w-5/6 rounded bg-zinc-200 dark:bg-white/10" />
-        <div className="h-4 w-4/6 rounded bg-zinc-200 dark:bg-white/10" />
+      <div className="studio-card p-6 space-y-3">
+        <div className="h-5 w-48 rounded bg-[var(--bg-subtle)]" />
+        <div className="h-4 w-full rounded bg-[var(--bg-subtle)]" />
+        <div className="h-4 w-5/6 rounded bg-[var(--bg-subtle)]" />
       </div>
     </div>
   );
@@ -93,14 +107,23 @@ export default function LessonView({
   studyFlowMode = 'BOTH',
   onBack,
   onSelectLesson,
+  onOpenLab,
+  masteredLabs = {},
+  onMarkLabMastered,
   status = 'not_started',
   onChangeStatus,
   note = '',
   onSaveNote,
+  isBookmarked = false,
+  onToggleBookmark,
   savedPractice,
   onSavePractice,
   onAddMistake,
   onRecordError,
+  focusMode = false,
+  onToggleFocusMode,
+  onOpenCasio,
+  onReportKatexWarnings,
 }) {
   const [lesson, setLesson] = useState(null);
   const [loading, setLoading] = useState(true);
@@ -124,6 +147,11 @@ export default function LessonView({
         if (data) {
           const hasH = Boolean(data.hsaStream) && data.scope !== 'TSA_ONLY';
           setStreamTab(hasH ? 'HSA' : 'TSA');
+          const mdReport = sanitizeLessonMarkdown(data.essence3Min || '');
+          const formulaWarnCount = (data.coreFormulas || []).reduce((acc, item) => {
+            return acc + (sanitizeFormulaLatex(item.latex || '').hasWarning ? 1 : 0);
+          }, 0);
+          onReportKatexWarnings?.(mdReport.warnings.length + formulaWarnCount);
         }
         setLoading(false);
       })
@@ -136,7 +164,7 @@ export default function LessonView({
     return () => {
       cancelled = true;
     };
-  }, [lessonId]);
+  }, [lessonId, onReportKatexWarnings]);
 
   const subjectLessons = useMemo(() => {
     if (!lesson) return [];
@@ -151,14 +179,14 @@ export default function LessonView({
 
   if (!lesson) {
     return (
-      <div className="bento-card p-8 text-center space-y-4 max-w-2xl">
-        <p className="text-zinc-600 dark:text-[#8B949E]">Không tìm thấy bài học này.</p>
+      <div className="studio-card p-8 text-center space-y-4 max-w-2xl mx-auto">
+        <p className="text-[var(--text-secondary)]">Không tìm thấy bài học này.</p>
         <button
           type="button"
           onClick={onBack}
-          className="inline-flex items-center gap-2 px-4 py-2 rounded-xl prism-gradient text-white font-semibold cursor-pointer"
+          className="btn-primary inline-flex items-center gap-2 px-4 py-2 rounded-lg cursor-pointer text-sm"
         >
-          <ArrowLeft className="w-4 h-4" /> Quay lại kho bài học
+          <ArrowLeft className="w-4 h-4" /> Quay lại thư viện bài học
         </button>
       </div>
     );
@@ -167,7 +195,9 @@ export default function LessonView({
   const hasHSA = Boolean(lesson.hsaStream) && lesson.scope !== 'TSA_ONLY';
   const hasTSA = Boolean(lesson.tsaStream) && lesson.scope !== 'HSA_ONLY';
   const subject = SUBJECT_MAP[lesson.subject];
+  const accent = SUBJECT_ACCENT_HEX[lesson.subject] || '#C2410C';
   const orderMeta = LESSON_ORDER_MAP[lesson.id];
+  const isStem = STEM_SUBJECTS.has(lesson.subject);
 
   const currentSubjIdx = subjectLessons.findIndex((l) => l.id === lesson.id);
   const prevLesson = currentSubjIdx > 0 ? subjectLessons[currentSubjIdx - 1] : null;
@@ -181,10 +211,21 @@ export default function LessonView({
     ...(lesson.visualModelId ? [lesson.visualModelId] : []),
     ...(lesson.visualModel ? [lesson.visualModel] : []),
   ];
-  const visualPlugins = [...new Set(rawVisualIds)]
-    .map((id) => WORKSHOP_PLUGIN_MAP[id])
-    .filter(Boolean);
-  const activeVisualPlugin = visualPlugins[activeVisualIdx] || visualPlugins[0] || null;
+  const seenPluginIds = new Set();
+  const visualEntries = rawVisualIds
+    .map((id) => resolveWorkshopPluginWithPreset(id))
+    .filter(({ plugin }) => {
+      if (!plugin || seenPluginIds.has(plugin.id)) return false;
+      seenPluginIds.add(plugin.id);
+      return true;
+    });
+  if (visualEntries.length === 0) {
+    const fallback = getDefaultLabForSubject(lesson.subject);
+    if (fallback?.plugin) visualEntries.push(fallback);
+  }
+  const activeVisualEntry = visualEntries[activeVisualIdx] || visualEntries[0] || null;
+  const activeVisualPlugin = activeVisualEntry?.plugin || null;
+  const activeVisualPreset = activeVisualEntry?.preset || activeVisualPlugin?.defaultPreset || null;
   const VisualModelComponent = activeVisualPlugin?.component;
 
   const handleSelectAnswer = (qId, val) => {
@@ -255,152 +296,231 @@ export default function LessonView({
   };
 
   const tocItems = [
-    ...(!cheatMode ? [{ id: 'sec-block1', label: '1. Bản chất 3 phút' }] : []),
-    ...(!cheatMode && VisualModelComponent ? [{ id: 'sec-lab', label: 'Lab Trực quan' }] : []),
+    ...(!cheatMode ? [{ id: 'sec-block1', label: '1. Bản chất cốt lõi' }] : []),
+    ...(!cheatMode && VisualModelComponent ? [{ id: 'sec-lab', label: 'Lab trực quan' }] : []),
     { id: 'sec-block2', label: '2. Công thức & Bẫy' },
-    ...(hasHSA || hasTSA ? [{ id: 'sec-block3', label: '3. Phân luồng HSA/TSA' }] : []),
-    ...(!cheatMode ? [{ id: 'sec-block4', label: `4. Luyện tập (${(lesson.practice || []).length})` }] : []),
+    ...(hasHSA || hasTSA ? [{ id: 'sec-block3', label: '3. Trọng tâm HSA / TSA' }] : []),
+    ...(!cheatMode ? [{ id: 'sec-block4', label: `4. Mini Check (${(lesson.practice || []).length})` }] : []),
     { id: 'sec-notes', label: 'Ghi chú cá nhân' },
   ];
 
   return (
-    <div className="flex items-start gap-8">
+    <div className={`flex items-start gap-8 ${focusMode ? 'justify-center' : ''}`}>
       {/* Main Reader Column */}
-      <div className="flex-1 min-w-0 max-w-3xl space-y-6 leading-7">
-        {/* Top Bar */}
-        <div className="bento-card p-5 sm:p-6 space-y-4">
+      <article className="flex-1 min-w-0 max-w-[72ch] space-y-6">
+        {/* Header Card */}
+        <div
+          className="studio-card p-5 sm:p-6 space-y-4"
+          style={{ borderLeftWidth: '3px', borderLeftColor: accent }}
+        >
           <div className="flex flex-wrap items-center justify-between gap-2">
             <button
               type="button"
               onClick={onBack}
-              className="inline-flex items-center gap-1.5 text-xs font-semibold text-violet-500 hover:underline cursor-pointer"
+              className="inline-flex items-center gap-1.5 text-xs font-bold text-[var(--accent)] hover:underline cursor-pointer"
             >
-              <ArrowLeft className="w-4 h-4" /> Quay lại Lộ trình &amp; Bài học
+              <ArrowLeft className="w-4 h-4" /> Thư viện bài học
             </button>
 
-            <button
-              type="button"
-              onClick={() => setCheatMode((v) => !v)}
-              className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-bold border transition cursor-pointer ${
-                cheatMode
-                  ? 'bg-amber-500 text-white border-transparent'
-                  : 'border-amber-500/40 bg-amber-500/10 text-amber-600 dark:text-amber-300'
-              }`}
-            >
-              <Zap className="w-3.5 h-3.5" />
-              {cheatMode ? 'Đang bật: Tờ Phao 60s (Xem đầy đủ)' : 'Chế độ Tờ Phao (Ôn nhanh 60s)'}
-            </button>
+            <div className="flex flex-wrap items-center gap-1.5">
+              {isStem && onOpenCasio && (
+                <button
+                  type="button"
+                  onClick={onOpenCasio}
+                  className="btn-secondary inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-xs cursor-pointer"
+                  title="Mở bảng bấm nhanh Casio fx-880BTG / fx-580VN X"
+                >
+                  <Calculator className="w-3.5 h-3.5 text-[var(--accent)]" />
+                  Casio
+                </button>
+              )}
+
+              <button
+                type="button"
+                onClick={onToggleBookmark}
+                className={`inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg text-xs font-bold border transition cursor-pointer ${
+                  isBookmarked
+                    ? 'bg-[var(--accent-soft)] border-[var(--accent)] text-[var(--accent)]'
+                    : 'border-[var(--border)] bg-[var(--bg-surface)] text-[var(--text-secondary)] hover:bg-[var(--bg-subtle)]'
+                }`}
+              >
+                <Bookmark className={`w-3.5 h-3.5 ${isBookmarked ? 'fill-current' : ''}`} />
+                {isBookmarked ? 'Đã lưu' : 'Lưu'}
+              </button>
+
+              <button
+                type="button"
+                onClick={() => setCheatMode((v) => !v)}
+                className={`inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg text-xs font-bold border transition cursor-pointer ${
+                  cheatMode
+                    ? 'bg-amber-600 text-white border-transparent'
+                    : 'border-[var(--border)] bg-[var(--bg-surface)] text-[var(--text-secondary)] hover:bg-[var(--bg-subtle)]'
+                }`}
+              >
+                <Zap className="w-3.5 h-3.5" />
+                {cheatMode ? 'Đang bật Ôn nhanh' : 'Ôn nhanh 60s'}
+              </button>
+
+              {onToggleFocusMode && (
+                <button
+                  type="button"
+                  onClick={onToggleFocusMode}
+                  className={`inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg text-xs font-bold border transition cursor-pointer ${
+                    focusMode
+                      ? 'bg-[var(--accent)] text-white border-transparent'
+                      : 'border-[var(--border)] bg-[var(--bg-surface)] text-[var(--text-secondary)] hover:bg-[var(--bg-subtle)]'
+                  }`}
+                >
+                  {focusMode ? (
+                    <>
+                      <Minimize2 className="w-3.5 h-3.5" /> Thoát tập trung
+                    </>
+                  ) : (
+                    <>
+                      <Maximize2 className="w-3.5 h-3.5" /> Reader Mode
+                    </>
+                  )}
+                </button>
+              )}
+            </div>
           </div>
 
           <div className="flex flex-wrap items-center gap-2">
             {orderMeta && (
-              <span className="px-2.5 py-0.5 rounded-lg text-xs font-mono font-extrabold prism-gradient text-white">
+              <span
+                className="px-2 py-0.5 rounded text-xs font-mono font-bold tabular-nums text-white"
+                style={{ backgroundColor: accent }}
+              >
                 Bài {String(orderMeta.subjectIndex).padStart(2, '0')}/{orderMeta.totalInSubject}
               </span>
             )}
-            <span className="px-2.5 py-0.5 rounded-full text-xs font-semibold bg-violet-500/15 text-violet-600 dark:text-violet-300 border border-violet-500/30">
+            <span className="px-2.5 py-0.5 rounded text-xs font-semibold bg-[var(--bg-subtle)] text-[var(--text-secondary)]">
               {subject?.name || lesson.subject} • Lớp {lesson.grade}
             </span>
-            <span className="px-2.5 py-0.5 rounded-full text-xs font-mono font-semibold bg-zinc-500/10 text-zinc-600 dark:text-[#8B949E] border border-zinc-500/20 inline-flex items-center gap-1">
-              <Clock className="w-3.5 h-3.5" /> {lesson.estimatedMinutes || 15} phút
+            <span className="px-2.5 py-0.5 rounded text-xs font-mono tabular-nums text-[var(--text-muted)] border border-[var(--border)] inline-flex items-center gap-1">
+              <Clock className="w-3 h-3" /> {lesson.estimatedMinutes || 15} phút
             </span>
-            {lesson.scope === 'BOTH' && (
-              <span className="px-2.5 py-0.5 rounded-full text-xs font-semibold prism-gradient text-white">
-                Học 1 được 2 (HSA × TSA)
-              </span>
-            )}
-            {lesson.scope === 'HSA_ONLY' && (
-              <span className="px-2.5 py-0.5 rounded-full text-xs font-semibold hsa-gradient text-white">
-                Chuyên biệt HSA
-              </span>
-            )}
-            {lesson.scope === 'TSA_ONLY' && (
-              <span className="px-2.5 py-0.5 rounded-full text-xs font-semibold tsa-gradient text-white">
-                Chuyên biệt TSA
-              </span>
-            )}
+            <span className="px-2 py-0.5 rounded text-[11px] font-mono font-semibold border border-[var(--border)] text-[var(--text-muted)]">
+              {lesson.scope === 'BOTH'
+                ? 'HSA × TSA'
+                : lesson.scope === 'HSA_ONLY'
+                  ? 'Chuyên HSA'
+                  : 'Chuyên TSA'}
+            </span>
           </div>
 
-          <h1 className="text-xl sm:text-2xl font-extrabold tracking-tight leading-snug">
+          <h1 className="text-2xl sm:text-[28px] font-display font-extrabold tracking-tight leading-tight text-[var(--text-primary)]">
             {lesson.title}
           </h1>
 
           <div className="flex flex-wrap items-center gap-2 pt-1">
-            {STATUS_OPTIONS.map((opt) => (
-              <button
-                key={opt.id}
-                type="button"
-                onClick={() => onChangeStatus?.(opt.id)}
-                className={`px-3 py-1 rounded-lg text-xs font-bold border transition cursor-pointer ${
-                  status === opt.id
-                    ? `${opt.cls} ring-2 ring-violet-500/40`
-                    : 'border-zinc-200 dark:border-white/[0.08] text-zinc-500 dark:text-[#8B949E]'
-                }`}
-              >
-                {opt.label}
-              </button>
-            ))}
+            {STATUS_OPTIONS.map((opt) => {
+              const active = status === opt.id;
+              return (
+                <button
+                  key={opt.id}
+                  type="button"
+                  onClick={() => onChangeStatus?.(opt.id)}
+                  className={`px-3 py-1 rounded-md text-xs font-bold border transition cursor-pointer ${
+                    active
+                      ? opt.id === 'completed'
+                        ? 'bg-emerald-600/15 border-emerald-600 text-emerald-700 dark:text-emerald-300'
+                        : opt.id === 'in_progress'
+                          ? 'bg-amber-600/15 border-amber-600 text-amber-700 dark:text-amber-300'
+                          : 'bg-[var(--bg-subtle)] border-[var(--text-primary)] text-[var(--text-primary)]'
+                      : 'border-[var(--border)] text-[var(--text-muted)] hover:text-[var(--text-primary)]'
+                  }`}
+                >
+                  {opt.label}
+                </button>
+              );
+            })}
           </div>
         </div>
 
-        {/* KHỐI 1: Bản chất trong 3 phút */}
+        {/* KHỐI 1: Bản chất cốt lõi */}
         {!cheatMode && (
-          <section id="sec-block1" className="bento-card p-6 space-y-3 border-l-4 border-l-violet-500">
-            <div className="flex items-center gap-2.5">
-              <div className="w-8 h-8 rounded-lg prism-gradient text-white flex items-center justify-center shrink-0">
-                <Sparkles className="w-4 h-4" />
-              </div>
+          <section id="sec-block1" className="studio-card p-6 sm:p-7 space-y-4">
+            <div className="flex items-center gap-2.5 pb-3 border-b border-[var(--border)]">
+              <Sparkles className="w-4 h-4 text-[var(--accent)] shrink-0" />
               <div>
-                <span className="text-[11px] font-mono uppercase tracking-wider text-violet-500 font-bold">
+                <div className="text-[11px] font-mono uppercase tracking-wider text-[var(--accent)] font-bold">
                   Khối 1 / 4
-                </span>
-                <h2 className="text-lg font-bold">Bản chất trong 3 phút</h2>
+                </div>
+                <h2 className="text-lg font-display font-bold text-[var(--text-primary)]">
+                  Bản chất cốt lõi
+                </h2>
               </div>
             </div>
             <MathMarkdown content={lesson.essence3Min} />
           </section>
         )}
 
-        {/* LAB NHÚNG THU GỌN MẶC ĐỊNH */}
-        {!cheatMode && VisualModelComponent && (
-          <section id="sec-lab" className="bento-card overflow-hidden border-l-4 border-l-cyan-500">
-            <button
-              type="button"
-              onClick={() => setLabOpen((o) => !o)}
-              className="w-full p-4 sm:p-5 flex items-center justify-between gap-3 text-left hover:bg-zinc-50 dark:hover:bg-[#1A2030] cursor-pointer transition"
-            >
-              <div className="flex items-center gap-2.5 min-w-0">
-                <FlaskConical className="w-4 h-4 text-cyan-500 shrink-0" />
+        {/* Contextual Lab Deep-Link + Inline Expandable Stage */}
+        {!cheatMode && VisualModelComponent && activeVisualPlugin && (
+          <section
+            id="sec-lab"
+            className="studio-card overflow-hidden"
+            style={{ borderLeftWidth: '3px', borderLeftColor: accent }}
+          >
+            <div className="p-4 sm:p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+              <div className="flex items-start gap-2.5 min-w-0">
+                <FlaskConical className="w-4 h-4 text-[var(--accent-text)] shrink-0 mt-0.5" />
                 <div className="min-w-0">
-                  <div className="text-[11px] font-mono font-bold text-cyan-500 uppercase">
-                    Phòng Lab Trực Quan
+                  <div className="flex flex-wrap items-center gap-2 text-[11px] font-mono font-bold text-[var(--accent-text)] uppercase">
+                    <span>Mở Lab thực hành của bài này</span>
+                    <span className="px-1.5 py-0.5 rounded bg-[var(--bg-subtle)] text-[var(--text-secondary)]">
+                      {activeVisualPlugin.difficulty}
+                    </span>
+                    {masteredLabs?.[activeVisualPlugin.id] && (
+                      <span className="text-emerald-700 dark:text-emerald-300">✓ Đã thực hành</span>
+                    )}
                   </div>
-                  <div className="text-sm font-bold truncate">
-                    Mở Phòng Lab Trực Quan: {activeVisualPlugin.title}
+                  <div className="text-sm font-bold text-[var(--text-primary)] mt-0.5">
+                    {activeVisualPlugin.title}
                   </div>
+                  <p className="text-xs text-[var(--text-muted)] line-clamp-1 mt-0.5">
+                    {activeVisualPlugin.description}
+                  </p>
                 </div>
               </div>
-              <div className="flex items-center gap-2 shrink-0">
-                <span className="hidden sm:inline-block px-2 py-0.5 rounded-md text-[11px] font-mono bg-cyan-500/15 text-cyan-600 dark:text-cyan-300">
-                  {activeVisualPlugin.badge}
-                </span>
-                {labOpen ? <ChevronUp className="w-4 h-4" /> : <ChevronDown className="w-4 h-4" />}
+
+              <div className="flex flex-wrap items-center gap-2 shrink-0">
+                {onOpenLab && (
+                  <button
+                    type="button"
+                    onClick={() => onOpenLab(activeVisualPlugin.id, activeVisualPreset)}
+                    className="btn-primary inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs cursor-pointer"
+                  >
+                    <ExternalLink className="w-3.5 h-3.5" />
+                    Mở trong Lab Hub
+                  </button>
+                )}
+                <button
+                  type="button"
+                  onClick={() => setLabOpen((o) => !o)}
+                  className="btn-secondary inline-flex items-center gap-1 px-3 py-1.5 rounded-lg text-xs cursor-pointer"
+                >
+                  {labOpen ? 'Thu gọn' : 'Thực hành tại đây'}
+                  {labOpen ? <ChevronUp className="w-3.5 h-3.5" /> : <ChevronDown className="w-3.5 h-3.5" />}
+                </button>
               </div>
-            </button>
+            </div>
 
             {labOpen && (
-              <div className="p-5 pt-2 border-t border-zinc-200 dark:border-white/[0.08] space-y-4">
-                {visualPlugins.length > 1 && (
+              <div className="p-4 sm:p-5 pt-3 border-t border-[var(--border)] space-y-4">
+                {visualEntries.length > 1 && (
                   <div className="flex flex-wrap gap-2">
-                    {visualPlugins.map((vp, idx) => (
+                    {visualEntries.map(({ plugin: vp }, idx) => (
                       <button
                         key={vp.id}
                         type="button"
                         onClick={() => setActiveVisualIdx(idx)}
                         className={`px-3 py-1.5 rounded-lg text-xs font-bold border transition cursor-pointer ${
-                          idx === activeVisualIdx || (activeVisualIdx >= visualPlugins.length && idx === 0)
-                            ? 'hsa-gradient text-white border-transparent'
-                            : 'border-zinc-200 dark:border-white/[0.08] text-zinc-600 dark:text-[#8B949E]'
+                          idx === activeVisualIdx ||
+                          (activeVisualIdx >= visualEntries.length && idx === 0)
+                            ? 'bg-[var(--accent)] text-white border-transparent'
+                            : 'border-[var(--border)] text-[var(--text-secondary)]'
                         }`}
                       >
                         {vp.title}
@@ -408,63 +528,70 @@ export default function LessonView({
                     ))}
                   </div>
                 )}
-                <ErrorBoundary fallbackTitle="Không thể hiển thị Lab trực quan">
-                  <LabGuideBanner labId={activeVisualPlugin.id} />
+                <LabErrorBoundary
+                  key={activeVisualPlugin.id}
+                  labTitle={activeVisualPlugin.title}
+                >
                   <Suspense
                     fallback={
-                      <div className="p-6 text-center text-xs font-mono text-zinc-500">
+                      <div className="p-6 text-center text-xs font-mono text-[var(--text-muted)]">
                         Đang nạp Phòng Lab...
                       </div>
                     }
                   >
-                    <VisualModelComponent />
+                    <VisualModelComponent
+                      initialPreset={activeVisualPreset}
+                      isMastered={Boolean(masteredLabs?.[activeVisualPlugin.id])}
+                      onMarkMastered={() => onMarkLabMastered?.(activeVisualPlugin.id)}
+                    />
                   </Suspense>
-                </ErrorBoundary>
+                </LabErrorBoundary>
               </div>
             )}
           </section>
         )}
 
-        {/* KHỐI 2: Trục công thức 2 cột + Tách khung cảnh báo lỗi sai */}
-        <section id="sec-block2" className="bento-card p-6 space-y-4">
-          <div className="flex items-center gap-2.5">
-            <div className="w-8 h-8 rounded-lg hsa-gradient text-white flex items-center justify-center shrink-0">
-              <Sigma className="w-4 h-4" />
-            </div>
+        {/* KHỐI 2: Công thức & Bẫy hay gặp */}
+        <section id="sec-block2" className="studio-card p-6 sm:p-7 space-y-4">
+          <div className="flex items-center gap-2.5 pb-3 border-b border-[var(--border)]">
+            <Sigma className="w-4 h-4 text-[var(--accent)] shrink-0" />
             <div>
-              <span className="text-[11px] font-mono uppercase tracking-wider text-cyan-500 font-bold">
+              <div className="text-[11px] font-mono uppercase tracking-wider text-[var(--accent)] font-bold">
                 Khối 2 / 4
-              </span>
-              <h2 className="text-lg font-bold">Trục công thức &amp; Cảnh báo bẫy</h2>
+              </div>
+              <h2 className="text-lg font-display font-bold text-[var(--text-primary)]">
+                Công thức &amp; Bẫy hay gặp trong đề
+              </h2>
             </div>
           </div>
 
           <div className="grid sm:grid-cols-2 gap-3.5">
             {(lesson.coreFormulas || []).map((item, idx) => {
               const { main, trap } = splitNoteAndTrap(item.note);
+              const cleanLatex = sanitizeFormulaLatex(item.latex || '').latex;
               return (
                 <div
                   key={idx}
-                  className="rounded-xl border border-zinc-200 dark:border-white/[0.08] bg-zinc-50 dark:bg-[#0B0E14] p-4 flex flex-col justify-between gap-2.5"
+                  className="studio-subtle p-4 flex flex-col justify-between gap-2.5"
                 >
                   <div className="space-y-2">
-                    <div className="text-xs font-bold uppercase tracking-wide text-cyan-600 dark:text-cyan-300">
+                    <div className="text-xs font-bold uppercase tracking-wide text-[var(--text-primary)]">
                       {item.label}
                     </div>
                     <div className="overflow-x-auto py-1">
-                      <MathMarkdown content={`$$${item.latex}$$`} />
+                      <MathMarkdown content={`$$${cleanLatex}$$`} />
                     </div>
                     {main && (
-                      <div className="text-xs text-zinc-600 dark:text-[#8B949E] leading-relaxed">
+                      <div className="text-xs text-[var(--text-secondary)] leading-relaxed">
                         <MathMarkdown content={main} inline />
                       </div>
                     )}
                   </div>
                   {trap && (
-                    <div className="rounded-lg border border-amber-500/35 bg-amber-500/10 p-2.5 text-xs text-amber-800 dark:text-amber-200 flex items-start gap-2">
-                      <AlertTriangle className="w-3.5 h-3.5 shrink-0 mt-0.5 text-amber-500" />
+                    <div className="rounded-lg border border-amber-500/40 bg-amber-500/10 p-2.5 text-xs text-amber-900 dark:text-amber-200 flex items-start gap-2">
+                      <AlertTriangle className="w-3.5 h-3.5 shrink-0 mt-0.5 text-amber-600 dark:text-amber-400" />
                       <div>
-                        <span className="font-bold mr-1">Lỗi sai kinh điển:</span>
+                        <span className="font-bold mr-1">Bẫy hay gặp:</span>
                         <MathMarkdown content={trap} inline />
                       </div>
                     </div>
@@ -475,31 +602,31 @@ export default function LessonView({
           </div>
         </section>
 
-        {/* KHỐI 3: Phân luồng HSA / TSA (ẩn tab thừa) */}
+        {/* KHỐI 3: Phân luồng HSA / TSA */}
         {(hasHSA || hasTSA) && (
-          <section id="sec-block3" className="bento-card p-6 space-y-4">
-            <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <section id="sec-block3" className="studio-card p-6 sm:p-7 space-y-4">
+            <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-3 border-b border-[var(--border)]">
               <div className="flex items-center gap-2.5">
-                <div className="w-8 h-8 rounded-lg tsa-gradient text-white flex items-center justify-center shrink-0">
-                  <GitBranch className="w-4 h-4" />
-                </div>
+                <GitBranch className="w-4 h-4 text-[var(--accent)] shrink-0" />
                 <div>
-                  <span className="text-[11px] font-mono uppercase tracking-wider text-rose-500 font-bold">
+                  <div className="text-[11px] font-mono uppercase tracking-wider text-[var(--accent)] font-bold">
                     Khối 3 / 4
-                  </span>
-                  <h2 className="text-lg font-bold">Chiến thuật tách luồng đề thi</h2>
+                  </div>
+                  <h2 className="text-lg font-display font-bold text-[var(--text-primary)]">
+                    Chiến thuật &amp; Ví dụ chuẩn HSA / TSA
+                  </h2>
                 </div>
               </div>
 
               {hasHSA && hasTSA && (
-                <div className="inline-flex p-1 rounded-xl bg-zinc-100 dark:bg-[#0B0E14] border border-zinc-200 dark:border-white/[0.08]">
+                <div className="inline-flex p-0.5 rounded-lg bg-[var(--bg-subtle)] border border-[var(--border)]">
                   <button
                     type="button"
                     onClick={() => setStreamTab('HSA')}
-                    className={`px-3.5 py-1.5 rounded-lg text-xs font-bold transition cursor-pointer ${
+                    className={`px-3 py-1 rounded-md text-xs font-bold transition cursor-pointer ${
                       streamTab === 'HSA'
-                        ? 'hsa-gradient text-white'
-                        : 'text-zinc-600 dark:text-[#8B949E]'
+                        ? 'bg-[#0284C7] text-white'
+                        : 'text-[var(--text-secondary)]'
                     }`}
                   >
                     Luồng HSA
@@ -507,10 +634,10 @@ export default function LessonView({
                   <button
                     type="button"
                     onClick={() => setStreamTab('TSA')}
-                    className={`px-3.5 py-1.5 rounded-lg text-xs font-bold transition cursor-pointer ${
+                    className={`px-3 py-1 rounded-md text-xs font-bold transition cursor-pointer ${
                       streamTab === 'TSA'
-                        ? 'tsa-gradient text-white'
-                        : 'text-zinc-600 dark:text-[#8B949E]'
+                        ? 'bg-[#9F1239] text-white'
+                        : 'text-[var(--text-secondary)]'
                     }`}
                   >
                     Luồng TSA
@@ -520,11 +647,11 @@ export default function LessonView({
             </div>
 
             {streamTab === 'HSA' && hasHSA && (
-              <div className="rounded-xl border border-cyan-500/30 bg-cyan-500/5 p-4 space-y-3">
-                <div className="text-sm font-semibold text-cyan-700 dark:text-cyan-300">
+              <div className="studio-subtle p-4 space-y-3" style={{ borderLeftWidth: '3px', borderLeftColor: '#0284C7' }}>
+                <div className="text-sm font-bold text-[var(--text-primary)]">
                   <MathMarkdown content={lesson.hsaStream.focus} inline />
                 </div>
-                <ul className="space-y-1.5 text-sm list-disc pl-5">
+                <ul className="space-y-1.5 text-sm list-disc pl-5 text-[var(--text-secondary)]">
                   {lesson.hsaStream.tips.map((tip, i) => (
                     <li key={i}>
                       <MathMarkdown content={tip} inline />
@@ -532,8 +659,10 @@ export default function LessonView({
                   ))}
                 </ul>
                 {lesson.hsaStream.miniExample && (
-                  <div className="rounded-lg bg-zinc-100 dark:bg-[#0B0E14] p-3 text-sm border border-cyan-500/20">
-                    <span className="font-bold text-cyan-600 dark:text-cyan-300 mr-1.5">Ví dụ nhanh:</span>
+                  <div className="rounded-lg bg-[var(--bg-surface)] p-3 text-sm border border-[var(--border)]">
+                    <span className="font-bold text-[#0284C7] dark:text-sky-300 mr-1.5">
+                      Ví dụ chuẩn:
+                    </span>
                     <MathMarkdown content={lesson.hsaStream.miniExample} inline />
                   </div>
                 )}
@@ -541,11 +670,11 @@ export default function LessonView({
             )}
 
             {streamTab === 'TSA' && hasTSA && (
-              <div className="rounded-xl border border-rose-500/30 bg-rose-500/5 p-4 space-y-3">
-                <div className="text-sm font-semibold text-rose-700 dark:text-rose-300">
+              <div className="studio-subtle p-4 space-y-3" style={{ borderLeftWidth: '3px', borderLeftColor: '#9F1239' }}>
+                <div className="text-sm font-bold text-[var(--text-primary)]">
                   <MathMarkdown content={lesson.tsaStream.focus} inline />
                 </div>
-                <ul className="space-y-1.5 text-sm list-disc pl-5">
+                <ul className="space-y-1.5 text-sm list-disc pl-5 text-[var(--text-secondary)]">
                   {lesson.tsaStream.tips.map((tip, i) => (
                     <li key={i}>
                       <MathMarkdown content={tip} inline />
@@ -553,8 +682,10 @@ export default function LessonView({
                   ))}
                 </ul>
                 {lesson.tsaStream.miniExample && (
-                  <div className="rounded-lg bg-zinc-100 dark:bg-[#0B0E14] p-3 text-sm border border-rose-500/20">
-                    <span className="font-bold text-rose-600 dark:text-rose-300 mr-1.5">Ví dụ TSA:</span>
+                  <div className="rounded-lg bg-[var(--bg-surface)] p-3 text-sm border border-[var(--border)]">
+                    <span className="font-bold text-[#9F1239] dark:text-rose-300 mr-1.5">
+                      Ví dụ TSA:
+                    </span>
                     <MathMarkdown content={lesson.tsaStream.miniExample} inline />
                   </div>
                 )}
@@ -563,21 +694,23 @@ export default function LessonView({
           </section>
         )}
 
-        {/* KHỐI 4: Luyện tập tương tác thật */}
+        {/* KHỐI 4: Mini Check tương tác */}
         {!cheatMode && (
-          <section id="sec-block4" className="bento-card p-6 space-y-4">
-            <div className="flex flex-wrap items-center justify-between gap-2">
+          <section id="sec-block4" className="studio-card p-6 sm:p-7 space-y-4">
+            <div className="flex flex-wrap items-center justify-between gap-2 pb-3 border-b border-[var(--border)]">
               <div>
-                <span className="text-[11px] font-mono uppercase tracking-wider text-pink-500 font-bold">
+                <div className="text-[11px] font-mono uppercase tracking-wider text-[var(--accent)] font-bold">
                   Khối 4 / 4
-                </span>
-                <h2 className="text-lg font-bold">Luyện tập tại chỗ</h2>
+                </div>
+                <h2 className="text-lg font-display font-bold text-[var(--text-primary)]">
+                  Mini Check tại chỗ ({(lesson.practice || []).length} câu)
+                </h2>
               </div>
               {Object.keys(checkedMap).length > 0 && (
                 <button
                   type="button"
                   onClick={handleResetPractice}
-                  className="px-3 py-1.5 rounded-lg border border-zinc-200 dark:border-white/[0.08] text-xs font-semibold hover:bg-zinc-100 dark:hover:bg-[#1A2030] cursor-pointer"
+                  className="btn-secondary px-3 py-1.5 rounded-lg text-xs cursor-pointer"
                 >
                   Làm lại toàn bộ
                 </button>
@@ -592,22 +725,18 @@ export default function LessonView({
                 const answered = isPracticeAnswered(q, chosen);
 
                 return (
-                  <div
-                    key={q.id}
-                    className="rounded-xl border border-zinc-200 dark:border-white/[0.08] bg-zinc-50 dark:bg-[#0B0E14] p-4 space-y-3"
-                  >
+                  <div key={q.id} className="studio-subtle p-4 space-y-3">
                     {q.passage && (
-                      <div className="rounded-lg border border-cyan-500/25 bg-cyan-500/5 p-3 text-xs sm:text-sm leading-relaxed">
+                      <div className="rounded-lg border border-[var(--border)] bg-[var(--bg-surface)] p-3 text-xs sm:text-sm leading-relaxed">
                         <MathMarkdown content={q.passage} />
                       </div>
                     )}
 
-                    <div className="font-semibold text-sm sm:text-base">
-                      <span className="font-mono text-violet-500 mr-2">Câu {idx + 1}.</span>
+                    <div className="font-semibold text-[15px] text-[var(--text-primary)]">
+                      <span className="font-mono text-[var(--accent)] mr-2">Câu {idx + 1}.</span>
                       <MathMarkdown content={q.question} inline />
                     </div>
 
-                    {/* True/False Matrix */}
                     {q.type === 'true_false_matrix' && Array.isArray(q.statements) ? (
                       <div className="space-y-2">
                         {q.statements.map((st) => {
@@ -615,10 +744,10 @@ export default function LessonView({
                           return (
                             <div
                               key={st.id}
-                              className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 p-2.5 rounded-lg border border-zinc-200 dark:border-white/[0.08] bg-white dark:bg-[#121620]"
+                              className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 p-2.5 rounded-lg border border-[var(--border)] bg-[var(--bg-surface)]"
                             >
-                              <div className="text-xs sm:text-sm flex-1">
-                                <span className="font-mono font-bold text-violet-500 mr-1.5">
+                              <div className="text-xs sm:text-sm flex-1 text-[var(--text-primary)]">
+                                <span className="font-mono font-bold text-[var(--accent)] mr-1.5">
                                   {st.id})
                                 </span>
                                 <MathMarkdown content={st.text} inline />
@@ -627,15 +756,18 @@ export default function LessonView({
                                 {[true, false].map((boolVal) => {
                                   const selected = stVal === boolVal;
                                   let btnCls =
-                                    'border-zinc-200 dark:border-white/[0.08] text-zinc-600 dark:text-[#8B949E]';
+                                    'border-[var(--border)] text-[var(--text-secondary)]';
                                   if (isChecked) {
                                     if (st.correct === boolVal) {
-                                      btnCls = 'border-emerald-500 bg-emerald-500/15 text-emerald-600 dark:text-emerald-300';
+                                      btnCls =
+                                        'border-emerald-600 bg-emerald-600/15 text-emerald-700 dark:text-emerald-300';
                                     } else if (selected) {
-                                      btnCls = 'border-rose-500 bg-rose-500/15 text-rose-600 dark:text-rose-300';
+                                      btnCls =
+                                        'border-rose-600 bg-rose-600/15 text-rose-700 dark:text-rose-300';
                                     }
                                   } else if (selected) {
-                                    btnCls = 'border-violet-500 bg-violet-500/15 text-violet-600 dark:text-violet-300';
+                                    btnCls =
+                                      'border-[var(--accent)] bg-[var(--accent-soft)] text-[var(--accent)]';
                                   }
                                   return (
                                     <button
@@ -667,23 +799,26 @@ export default function LessonView({
                           value={typeof chosen === 'string' ? chosen : ''}
                           onChange={(e) => handleSelectAnswer(q.id, e.target.value)}
                           placeholder="Nhập đáp án số / chuỗi ngắn..."
-                          className="w-full sm:w-72 px-3 py-2 rounded-lg border border-zinc-200 dark:border-white/[0.08] bg-white dark:bg-[#121620] font-mono text-sm focus:outline-none focus:border-violet-500"
+                          className="w-full sm:w-72 px-3 py-2 rounded-lg border border-[var(--border)] bg-[var(--bg-surface)] font-mono text-sm text-[var(--text-primary)] focus:outline-none focus:border-[var(--accent)]"
                         />
                       </div>
                     ) : (
-                      <div className="grid sm:grid-cols-2 gap-2.5">
+                      <div className="grid sm:grid-cols-2 gap-2">
                         {(q.options || []).map((opt, optIdx) => {
                           const active = chosen === optIdx;
                           let cls =
-                            'border-zinc-200 dark:border-white/[0.08] hover:border-violet-400/50 bg-white dark:bg-[#121620]';
+                            'border-[var(--border)] hover:border-[var(--accent)] bg-[var(--bg-surface)] text-[var(--text-primary)]';
                           if (isChecked) {
                             if (optIdx === q.correctIndex) {
-                              cls = 'border-emerald-500 bg-emerald-500/15 text-emerald-700 dark:text-emerald-300';
+                              cls =
+                                'border-emerald-600 bg-emerald-600/15 text-emerald-800 dark:text-emerald-200';
                             } else if (active) {
-                              cls = 'border-rose-500 bg-rose-500/15 text-rose-700 dark:text-rose-300';
+                              cls =
+                                'border-rose-600 bg-rose-600/15 text-rose-800 dark:text-rose-200';
                             }
                           } else if (active) {
-                            cls = 'border-violet-500 bg-violet-500/15 text-violet-700 dark:text-violet-200';
+                            cls =
+                              'border-[var(--accent)] bg-[var(--accent-soft)] text-[var(--accent)]';
                           }
                           return (
                             <button
@@ -691,12 +826,14 @@ export default function LessonView({
                               type="button"
                               disabled={isChecked}
                               onClick={() => handleSelectAnswer(q.id, optIdx)}
-                              className={`text-left px-3.5 py-2.5 rounded-lg border text-sm transition cursor-pointer flex items-center gap-2 ${cls}`}
+                              className={`text-left px-3.5 py-2.5 rounded-lg border text-sm transition cursor-pointer flex items-start gap-2 ${cls}`}
                             >
-                              <span className="font-mono font-bold text-xs opacity-75">
+                              <span className="font-mono font-bold text-xs opacity-80 mt-0.5 shrink-0">
                                 {String.fromCharCode(65 + optIdx)}.
                               </span>
-                              <MathMarkdown content={opt} inline />
+                              <span className="min-w-0">
+                                <MathMarkdown content={opt} inline />
+                              </span>
                             </button>
                           );
                         })}
@@ -704,13 +841,13 @@ export default function LessonView({
                     )}
 
                     <div className="flex flex-wrap items-center justify-between gap-2 pt-1">
-                      <div className="flex items-center gap-2">
+                      <div>
                         {!isChecked ? (
                           <button
                             type="button"
                             disabled={!answered}
                             onClick={() => handleCheckQuestion(q.id)}
-                            className="px-4 py-1.5 rounded-lg prism-gradient text-white text-xs font-bold disabled:opacity-40 cursor-pointer"
+                            className="btn-primary px-4 py-1.5 rounded-lg text-xs disabled:opacity-40 cursor-pointer"
                           >
                             Kiểm tra
                           </button>
@@ -718,7 +855,7 @@ export default function LessonView({
                           <button
                             type="button"
                             onClick={() => handleResetSingleQuestion(q.id)}
-                            className="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg border border-zinc-200 dark:border-white/[0.08] text-xs font-semibold hover:bg-zinc-100 dark:hover:bg-[#1A2030] cursor-pointer"
+                            className="btn-secondary inline-flex items-center gap-1 px-3 py-1.5 rounded-lg text-xs cursor-pointer"
                           >
                             <RotateCcw className="w-3 h-3" /> Làm lại câu này
                           </button>
@@ -730,7 +867,7 @@ export default function LessonView({
                           type="button"
                           disabled={Boolean(pushedIds[q.id])}
                           onClick={() => handlePushMistake(q)}
-                          className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-rose-500/40 bg-rose-500/10 text-rose-600 dark:text-rose-300 text-xs font-semibold disabled:opacity-50 cursor-pointer"
+                          className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-rose-500/40 bg-rose-500/10 text-rose-700 dark:text-rose-300 text-xs font-semibold disabled:opacity-50 cursor-pointer"
                         >
                           <BookmarkPlus className="w-3.5 h-3.5" />
                           {pushedIds[q.id] ? 'Đã lưu vào Sổ tay' : 'Đẩy vào Sổ tay'}
@@ -742,8 +879,8 @@ export default function LessonView({
                       <div
                         className={`rounded-lg p-3 text-xs sm:text-sm flex items-start gap-2 ${
                           isCorrect
-                            ? 'bg-emerald-500/10 border border-emerald-500/30 text-emerald-700 dark:text-emerald-300'
-                            : 'bg-rose-500/10 border border-rose-500/30 text-rose-700 dark:text-rose-300'
+                            ? 'bg-emerald-500/10 border border-emerald-600/35 text-emerald-800 dark:text-emerald-200'
+                            : 'bg-rose-500/10 border border-rose-600/35 text-rose-800 dark:text-rose-200'
                         }`}
                       >
                         {isCorrect ? (
@@ -753,7 +890,7 @@ export default function LessonView({
                         )}
                         <div>
                           <span className="font-bold mr-1">
-                            {isCorrect ? 'Chính xác!' : 'Chưa đúng:'}
+                            {isCorrect ? 'Chính xác:' : 'Chưa đúng:'}
                           </span>
                           <MathMarkdown content={q.explanation} inline />
                         </div>
@@ -767,19 +904,19 @@ export default function LessonView({
         )}
 
         {/* Ghi chú cá nhân */}
-        <section id="sec-notes" className="bento-card p-6 space-y-3">
+        <section id="sec-notes" className="studio-card p-6 space-y-3">
           <div className="flex items-center justify-between">
-            <div className="flex items-center gap-2 text-sm font-bold">
-              <StickyNote className="w-4 h-4 text-violet-500" />
-              Ghi chú riêng cho bài học này
+            <div className="flex items-center gap-2 text-sm font-display font-bold text-[var(--text-primary)]">
+              <StickyNote className="w-4 h-4 text-[var(--accent)]" />
+              Ghi chú riêng cho bài học
             </div>
             <button
               type="button"
               onClick={handleSaveNote}
-              className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg prism-gradient text-white text-xs font-bold cursor-pointer"
+              className="btn-primary inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg text-xs cursor-pointer"
             >
               <Save className="w-3.5 h-3.5" />
-              {noteSavedFlash ? 'Đã lưu!' : 'Lưu ghi chú'}
+              {noteSavedFlash ? 'Đã lưu' : 'Lưu ghi chú'}
             </button>
           </div>
           <textarea
@@ -787,25 +924,27 @@ export default function LessonView({
             value={noteDraft}
             onChange={(e) => setNoteDraft(e.target.value)}
             placeholder="Ghi lại mẹo bấm máy, lỗi hay nhầm hoặc công thức cần nhớ..."
-            className="w-full rounded-xl border border-zinc-200 dark:border-white/[0.08] bg-zinc-50 dark:bg-[#0B0E14] p-3 text-sm focus:outline-none focus:border-violet-500"
+            className="w-full rounded-lg border border-[var(--border)] bg-[var(--bg-subtle)] p-3 text-sm text-[var(--text-primary)] placeholder:text-[var(--text-muted)] focus:outline-none focus:border-[var(--accent)]"
           />
         </section>
 
-        {/* Điều hướng Bài trước / Bài tiếp theo (theo studyFlowMode) */}
+        {/* Prev / Next Navigation */}
         {(prevLesson || nextLesson) && (
           <div className="flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-3 pt-1">
             {prevLesson ? (
               <button
                 type="button"
                 onClick={() => onSelectLesson?.(prevLesson.id)}
-                className="bento-card bento-card-hover px-4 py-3 text-left flex items-center gap-2.5 cursor-pointer"
+                className="studio-card studio-card-hover px-4 py-3 text-left flex items-center gap-2.5 cursor-pointer"
               >
-                <ArrowLeft className="w-4 h-4 text-violet-500 shrink-0" />
+                <ArrowLeft className="w-4 h-4 text-[var(--accent)] shrink-0" />
                 <div className="min-w-0">
-                  <div className="text-[11px] font-mono text-zinc-500 dark:text-[#8B949E]">
-                    Bài trước (Bài {String(prevLesson.subjectIndex).padStart(2, '0')})
+                  <div className="text-[11px] font-mono text-[var(--text-muted)]">
+                    Bài trước ({String(prevLesson.subjectIndex).padStart(2, '0')})
                   </div>
-                  <div className="text-xs sm:text-sm font-bold truncate">{prevLesson.title}</div>
+                  <div className="text-xs sm:text-sm font-bold truncate text-[var(--text-primary)]">
+                    {prevLesson.title}
+                  </div>
                 </div>
               </button>
             ) : (
@@ -816,42 +955,46 @@ export default function LessonView({
               <button
                 type="button"
                 onClick={() => onSelectLesson?.(nextLesson.id)}
-                className="bento-card bento-card-hover px-4 py-3 text-right flex items-center justify-end gap-2.5 cursor-pointer"
+                className="studio-card studio-card-hover px-4 py-3 text-right flex items-center justify-end gap-2.5 cursor-pointer"
               >
                 <div className="min-w-0">
-                  <div className="text-[11px] font-mono text-cyan-500 font-bold">
-                    Bài tiếp theo (Bài {String(nextLesson.subjectIndex).padStart(2, '0')})
+                  <div className="text-[11px] font-mono text-[var(--accent)] font-bold">
+                    Bài tiếp ({String(nextLesson.subjectIndex).padStart(2, '0')})
                   </div>
-                  <div className="text-xs sm:text-sm font-bold truncate">{nextLesson.title}</div>
+                  <div className="text-xs sm:text-sm font-bold truncate text-[var(--text-primary)]">
+                    {nextLesson.title}
+                  </div>
                 </div>
-                <ArrowRight className="w-4 h-4 text-cyan-500 shrink-0" />
+                <ArrowRight className="w-4 h-4 text-[var(--accent)] shrink-0" />
               </button>
             )}
           </div>
         )}
-      </div>
+      </article>
 
-      {/* Right Sticky TOC (Desktop only) */}
-      <aside className="hidden xl:block w-56 shrink-0 sticky top-20 space-y-3">
-        <div className="bento-card p-4 space-y-2.5">
-          <div className="flex items-center gap-1.5 text-[11px] font-mono font-bold uppercase tracking-wider text-zinc-500 dark:text-[#8B949E]">
-            <ListChecks className="w-3.5 h-3.5" />
-            Mục lục bài học
+      {/* Sticky Right TOC (Desktop) */}
+      {!focusMode && (
+        <aside className="hidden xl:block w-56 shrink-0 sticky top-20 space-y-3">
+          <div className="studio-card p-4 space-y-2.5">
+            <div className="flex items-center gap-1.5 text-[11px] font-mono font-bold uppercase tracking-wider text-[var(--text-muted)]">
+              <ListChecks className="w-3.5 h-3.5 text-[var(--accent)]" />
+              Mục lục bài học
+            </div>
+            <nav className="space-y-1">
+              {tocItems.map((item) => (
+                <button
+                  key={item.id}
+                  type="button"
+                  onClick={() => scrollToSection(item.id)}
+                  className="w-full text-left px-2.5 py-1.5 rounded-md text-xs font-medium text-[var(--text-secondary)] hover:bg-[var(--bg-subtle)] hover:text-[var(--text-primary)] transition cursor-pointer"
+                >
+                  {item.label}
+                </button>
+              ))}
+            </nav>
           </div>
-          <nav className="space-y-1">
-            {tocItems.map((item) => (
-              <button
-                key={item.id}
-                type="button"
-                onClick={() => scrollToSection(item.id)}
-                className="w-full text-left px-2.5 py-1.5 rounded-lg text-xs font-medium text-zinc-600 dark:text-[#8B949E] hover:bg-zinc-100 dark:hover:bg-[#1A2030] hover:text-zinc-900 dark:hover:text-[#E6EDF3] transition cursor-pointer"
-              >
-                {item.label}
-              </button>
-            ))}
-          </nav>
-        </div>
-      </aside>
+        </aside>
+      )}
     </div>
   );
 }

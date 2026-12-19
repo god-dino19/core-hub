@@ -39,7 +39,11 @@ const DEFAULT_STATE = {
   completedDatesMap: {},
   lastLessonId: null,
   studyFlowMode: 'BOTH',
-  theme: 'dark',
+  theme: 'light',
+  bookmarksMap: {},
+  masteredLabs: {},
+  sidebarCollapsed: false,
+  auditBadgeEnabled: false,
   examDates: {
     tsaDate: '2027-03-20',
     hsaDate: '2027-04-03',
@@ -158,6 +162,11 @@ function sanitizeState(raw) {
             lastWrongAt,
             nextReviewAt,
             mastered: Boolean(item.mastered) || consecutiveCorrect >= 2,
+            timeSpentSec: Number.isFinite(Number(item.timeSpentSec))
+              ? Math.max(0, Number(item.timeSpentSec))
+              : undefined,
+            linkedLabId: typeof item.linkedLabId === 'string' ? item.linkedLabId : undefined,
+            linkedLabPreset: typeof item.linkedLabPreset === 'string' ? item.linkedLabPreset : undefined,
           };
         })
     : [];
@@ -192,7 +201,28 @@ function sanitizeState(raw) {
     ? raw.studyFlowMode
     : 'BOTH';
 
-  const theme = raw.theme === 'light' ? 'light' : 'dark';
+  const theme = raw.theme === 'dark' ? 'dark' : 'light';
+
+  const bookmarksMap = {};
+  if (isPlainObject(raw.bookmarksMap)) {
+    for (const [lessonId, val] of Object.entries(raw.bookmarksMap)) {
+      if (typeof lessonId === 'string' && val) {
+        bookmarksMap[lessonId] = true;
+      }
+    }
+  }
+
+  const masteredLabs = {};
+  if (isPlainObject(raw.masteredLabs)) {
+    for (const [labId, val] of Object.entries(raw.masteredLabs)) {
+      if (typeof labId === 'string' && val) {
+        masteredLabs[labId] = typeof val === 'string' ? val : today;
+      }
+    }
+  }
+
+  const sidebarCollapsed = Boolean(raw.sidebarCollapsed);
+  const auditBadgeEnabled = Boolean(raw.auditBadgeEnabled);
 
   const rawTsa =
     isPlainObject(raw.examDates) && DATE_REGEX.test(raw.examDates.tsaDate)
@@ -245,6 +275,10 @@ function sanitizeState(raw) {
     lastLessonId: typeof raw.lastLessonId === 'string' ? raw.lastLessonId : null,
     studyFlowMode,
     theme,
+    bookmarksMap,
+    masteredLabs,
+    sidebarCollapsed,
+    auditBadgeEnabled,
     examDates,
     targets,
     roadmapStages,
@@ -417,53 +451,70 @@ export function useProgress() {
     }));
   }, []);
 
-  const recordError = useCallback(({ questionId, lessonId = null, subjectId = 'toan', source = 'lesson' }) => {
-    if (!questionId) return;
-    const today = getLocalDateKey();
-    const nextReview = shiftDateString(today, 1);
+  const recordError = useCallback(
+    ({
+      questionId,
+      lessonId = null,
+      subjectId = 'toan',
+      source = 'lesson',
+      timeSpentSec = undefined,
+      linkedLabId = undefined,
+      linkedLabPreset = undefined,
+    }) => {
+      if (!questionId) return;
+      const today = getLocalDateKey();
+      const nextReview = shiftDateString(today, 1);
 
-    setState((prev) => {
-      const list = prev.errorLog || [];
-      const existingIdx = list.findIndex(
-        (item) => item.questionId === questionId && (item.lessonId || null) === (lessonId || null)
-      );
-
-      let nextErrorLog;
-      if (existingIdx >= 0) {
-        nextErrorLog = list.map((item, idx) =>
-          idx === existingIdx
-            ? {
-                ...item,
-                wrongCount: (item.wrongCount || 1) + 1,
-                consecutiveCorrect: 0,
-                lastWrongAt: today,
-                nextReviewAt: nextReview,
-                mastered: false,
-              }
-            : item
+      setState((prev) => {
+        const list = prev.errorLog || [];
+        const existingIdx = list.findIndex(
+          (item) => item.questionId === questionId && (item.lessonId || null) === (lessonId || null)
         );
-      } else {
-        const entry = {
-          questionId,
-          lessonId: lessonId || null,
-          subjectId: subjectId || 'toan',
-          source: source === 'exam' ? 'exam' : 'lesson',
-          wrongCount: 1,
-          consecutiveCorrect: 0,
-          lastWrongAt: today,
-          nextReviewAt: nextReview,
-          mastered: false,
-        };
-        nextErrorLog = [entry, ...list];
-      }
 
-      return {
-        ...prev,
-        errorLog: nextErrorLog,
-        studyDates: Array.from(new Set([...prev.studyDates, today])).sort(),
-      };
-    });
-  }, []);
+        let nextErrorLog;
+        if (existingIdx >= 0) {
+          nextErrorLog = list.map((item, idx) =>
+            idx === existingIdx
+              ? {
+                  ...item,
+                  wrongCount: (item.wrongCount || 1) + 1,
+                  consecutiveCorrect: 0,
+                  lastWrongAt: today,
+                  nextReviewAt: nextReview,
+                  mastered: false,
+                  timeSpentSec: timeSpentSec ?? item.timeSpentSec,
+                  linkedLabId: linkedLabId ?? item.linkedLabId,
+                  linkedLabPreset: linkedLabPreset ?? item.linkedLabPreset,
+                }
+              : item
+          );
+        } else {
+          const entry = {
+            questionId,
+            lessonId: lessonId || null,
+            subjectId: subjectId || 'toan',
+            source: source === 'exam' ? 'exam' : 'lesson',
+            wrongCount: 1,
+            consecutiveCorrect: 0,
+            lastWrongAt: today,
+            nextReviewAt: nextReview,
+            mastered: false,
+            ...(Number.isFinite(Number(timeSpentSec)) ? { timeSpentSec: Number(timeSpentSec) } : {}),
+            ...(linkedLabId ? { linkedLabId } : {}),
+            ...(linkedLabPreset ? { linkedLabPreset } : {}),
+          };
+          nextErrorLog = [entry, ...list];
+        }
+
+        return {
+          ...prev,
+          errorLog: nextErrorLog,
+          studyDates: Array.from(new Set([...prev.studyDates, today])).sort(),
+        };
+      });
+    },
+    []
+  );
 
   const attemptErrorReview = useCallback((questionId, lessonId, isCorrect) => {
     if (!questionId) return;
@@ -516,6 +567,46 @@ export function useProgress() {
     setState((prev) => ({
       ...prev,
       theme: prev.theme === 'dark' ? 'light' : 'dark',
+    }));
+  }, []);
+
+  const toggleBookmark = useCallback((lessonId) => {
+    if (!lessonId) return;
+    setState((prev) => {
+      const next = { ...(prev.bookmarksMap || {}) };
+      if (next[lessonId]) {
+        delete next[lessonId];
+      } else {
+        next[lessonId] = true;
+      }
+      return { ...prev, bookmarksMap: next };
+    });
+  }, []);
+
+  const markLabMastered = useCallback((labId) => {
+    if (!labId) return;
+    const today = getLocalDateKey();
+    setState((prev) => ({
+      ...prev,
+      masteredLabs: {
+        ...(prev.masteredLabs || {}),
+        [labId]: today,
+      },
+      studyDates: Array.from(new Set([...prev.studyDates, today])).sort(),
+    }));
+  }, []);
+
+  const setSidebarCollapsed = useCallback((val) => {
+    setState((prev) => ({
+      ...prev,
+      sidebarCollapsed: typeof val === 'function' ? Boolean(val(prev.sidebarCollapsed)) : Boolean(val),
+    }));
+  }, []);
+
+  const toggleAuditBadge = useCallback(() => {
+    setState((prev) => ({
+      ...prev,
+      auditBadgeEnabled: !prev.auditBadgeEnabled,
     }));
   }, []);
 
@@ -715,6 +806,10 @@ export function useProgress() {
     deleteErrorLogItem,
     setStudyFlowMode,
     toggleTheme,
+    toggleBookmark,
+    markLabMastered,
+    setSidebarCollapsed,
+    toggleAuditBadge,
     setExamDates,
     setTargets,
     toggleRoadmapTask,

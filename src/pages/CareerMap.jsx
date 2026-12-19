@@ -32,6 +32,7 @@ import {
   estimateHsaConversions,
   estimateTsaConversions,
 } from '../data/careerMapData';
+import { computePriorityDecay, simulateScoreGap } from '../utils/admissionCalc';
 
 const CIRCULAR_95_2026_RULES = [
   {
@@ -150,6 +151,54 @@ const Q02_BADGE_STYLE = {
   blindspot: 'bg-rose-500/15 text-rose-700 dark:text-rose-300 border-rose-500/30',
 };
 
+const UNIVERSITY_PRESETS = [
+  {
+    id: 'hust',
+    label: 'HUST • ĐH Bách khoa HN',
+    exam: 'TSA',
+    hsaScore: 118,
+    tsaScore: 78,
+    part3: 'Q02',
+    note: 'CNTT / Khoa học Máy tính / Tự động hóa HUST: TSA chủ lực ~75–84 điểm (không xét HSA).',
+  },
+  {
+    id: 'uet',
+    label: 'UET • ĐH Công nghệ ĐHQGHN',
+    exam: 'HSA',
+    hsaScore: 116,
+    tsaScore: 72,
+    part3: 'Q02',
+    note: 'CNTT / AI / Vi mạch UET: HSA chủ lực ~110–122 điểm, bắt buộc Phần 3 có Lí + Hóa (Q01/Q02/Q03).',
+  },
+  {
+    id: 'kma',
+    label: 'KMA • Học viện KT Mật mã',
+    exam: 'HSA',
+    hsaScore: 102,
+    tsaScore: 64,
+    part3: 'Q02',
+    note: 'An toàn thông tin / CNTT KMA: xét cả HSA (~98–106đ, tổ hợp Lí–Hóa) và TSA (~60–66đ).',
+  },
+  {
+    id: 'annd',
+    label: 'Học viện ANND (BCA)',
+    exam: 'HSA',
+    hsaScore: 110,
+    tsaScore: 70,
+    part3: 'Q02',
+    note: 'Khối Công an dùng kỳ thi riêng Bộ Công an (CA1/CA2) + điểm THPT, tham chiếu nền tảng Toán–Văn–Sử/Lí tương đương HSA ~110đ.',
+  },
+  {
+    id: 'custom',
+    label: 'Tự tùy chỉnh mục tiêu',
+    exam: null,
+    hsaScore: null,
+    tsaScore: null,
+    part3: null,
+    note: 'Tự kéo thanh trượt HSA / TSA bên dưới để mô phỏng ngưỡng bách phân vị theo nguyện vọng cá nhân.',
+  },
+];
+
 export default function CareerMap({ targets, onSetTargets, onSetStudyFlowMode }) {
   const [activeSubTab, setActiveSubTab] = useState('groups');
   const [searchQuery, setSearchQuery] = useState('');
@@ -159,9 +208,33 @@ export default function CareerMap({ targets, onSetTargets, onSetStudyFlowMode })
   // Calculator states
   const hsaScore = targets?.hsaScore ?? 105;
   const tsaScore = targets?.tsaScore ?? 65;
+  const [uniPresetId, setUniPresetId] = useState('uet');
   const [part3Code, setPart3Code] = useState('Q02');
   const [priorityArea, setPriorityArea] = useState('KV1');
   const [priorityInputScore, setPriorityInputScore] = useState(27.0);
+  const [certBonusInput, setCertBonusInput] = useState(0.5);
+
+  const handleApplyUniPreset = (preset) => {
+    setUniPresetId(preset.id);
+    if (preset.hsaScore !== null && preset.tsaScore !== null) {
+      onSetTargets?.({ hsaScore: preset.hsaScore, tsaScore: preset.tsaScore });
+    }
+    if (preset.part3) setPart3Code(preset.part3);
+    if (preset.exam) setGapExam(preset.exam);
+  };
+
+  // Gap-closing simulator state
+  const [gapExam, setGapExam] = useState('HSA');
+  const [hsaSections, setHsaSections] = useState({
+    math: 34,
+    lit: 32,
+    part3: 29,
+  });
+  const [tsaSections, setTsaSections] = useState({
+    math: 26,
+    reading: 13,
+    science: 24,
+  });
 
   // Trap checklist state
   const [checkedTraps, setCheckedTraps] = useState({});
@@ -208,29 +281,49 @@ export default function CareerMap({ targets, onSetTargets, onSetStudyFlowMode })
     [tsaScore]
   );
 
-  const actualPriorityBonus = useMemo(() => {
-    const area = PRIORITY_AREAS.find((a) => a.id === priorityArea) || PRIORITY_AREAS[0];
-    const score = Math.max(0, Math.min(30, Number(priorityInputScore) || 0));
-    if (score < 22.5) return area.base;
-    const decayed = ((30 - score) / 7.5) * area.base;
-    return Math.max(0, Number(decayed.toFixed(2)));
-  }, [priorityArea, priorityInputScore]);
+  const priorityResult = useMemo(
+    () => computePriorityDecay(priorityInputScore, priorityArea, certBonusInput),
+    [priorityInputScore, priorityArea, certBonusInput]
+  );
+  const actualPriorityBonus = priorityResult.bonusApplied;
+
+  const gapReport = useMemo(() => {
+    if (gapExam === 'HSA') {
+      return simulateScoreGap({
+        examType: 'HSA',
+        targetTotal: hsaScore,
+        currentSections: [
+          { subject: 'Tư duy Định lượng (Toán)', current: hsaSections.math, max: 50 },
+          { subject: 'Tư duy Định tính (Văn)', current: hsaSections.lit, max: 50 },
+          { subject: 'Phần 3 (Khoa học / Anh)', current: hsaSections.part3, max: 50 },
+        ],
+      });
+    }
+    return simulateScoreGap({
+      examType: 'TSA',
+      targetTotal: tsaScore,
+      currentSections: [
+        { subject: 'Tư duy Toán học', current: tsaSections.math, max: 40 },
+        { subject: 'Tư duy Đọc hiểu', current: tsaSections.reading, max: 20 },
+        { subject: 'Tư duy Khoa học / GQVĐ', current: tsaSections.science, max: 40 },
+      ],
+    });
+  }, [gapExam, hsaScore, tsaScore, hsaSections, tsaSections]);
 
   const selectedPart3Info = HSA_PART3_OPTIONS.find((o) => o.id === part3Code) || HSA_PART3_OPTIONS[0];
   const checkedTrapsCount = Object.values(checkedTraps).filter(Boolean).length;
 
   return (
     <div className="space-y-6">
-      {/* Header Bento Card */}
-      <section className="bento-card p-6 sm:p-7 space-y-5 relative overflow-hidden">
-        <div className="pointer-events-none absolute -top-24 -right-24 h-64 w-64 rounded-full bg-violet-500/12 dark:bg-violet-500/15 blur-3xl" />
-        <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-4 relative z-10">
+      {/* Header Card */}
+      <section className="studio-card p-6 sm:p-7 space-y-5">
+        <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-4">
           <div className="space-y-1.5">
-            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-violet-500/10 border border-violet-400/30 text-violet-700 dark:text-violet-300 text-xs font-mono font-bold">
+            <div className="inline-flex items-center gap-2 px-2.5 py-1 rounded bg-[var(--accent-soft)] text-[var(--accent)] text-[11px] font-mono font-bold">
               <Compass className="w-3.5 h-3.5" />
-              THÔNG TƯ 95/2026/TT-BGDĐT (SỬA ĐỔI TT 06) • TUYỂN SINH 2027–2028
+              THÔNG TƯ 95/2026/TT-BGDĐT • TUYỂN SINH 2027–2028
             </div>
-            <h1 className="text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-900 dark:text-white">
+            <h1 className="text-2xl sm:text-3xl font-display font-extrabold tracking-tight text-[var(--text-primary)]">
               Bản Đồ Ngành Nghề &amp; Chiến Lược Xét Tuyển HSA – TSA
             </h1>
             <p className="text-sm text-slate-600 dark:text-slate-400 max-w-3xl">
@@ -467,18 +560,52 @@ export default function CareerMap({ targets, onSetTargets, onSetStudyFlowMode })
       {/* TAB 2: ĐỊNH VỊ ĐIỂM & ĐỘ VÊNH QUY ĐỔI */}
       {activeSubTab === 'calculator' && (
         <div className="space-y-6">
+          {/* Quick Target University Presets */}
+          <section className="studio-card p-4 sm:p-5 space-y-3">
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <div className="text-xs font-mono font-bold uppercase tracking-wider text-[var(--accent-text)]">
+                Mục tiêu trường đại học trọng điểm (Áp nhanh điểm chuẩn)
+              </div>
+              <span className="text-[11px] font-mono text-[var(--text-muted)]">
+                Đồng bộ trực tiếp với Dashboard &amp; Mô phỏng bù điểm
+              </span>
+            </div>
+            <div className="flex flex-wrap gap-2">
+              {UNIVERSITY_PRESETS.map((up) => {
+                const active = uniPresetId === up.id;
+                return (
+                  <button
+                    key={up.id}
+                    type="button"
+                    onClick={() => handleApplyUniPreset(up)}
+                    className={`px-3 py-1.5 rounded-lg text-xs font-bold border transition cursor-pointer ${
+                      active
+                        ? 'bg-[var(--accent)] text-white border-transparent'
+                        : 'border-[var(--border)] bg-[var(--bg-subtle)] text-[var(--text-secondary)] hover:text-[var(--text-primary)]'
+                    }`}
+                  >
+                    {up.label}
+                  </button>
+                );
+              })}
+            </div>
+            <p className="text-xs text-[var(--text-secondary)]">
+              {(UNIVERSITY_PRESETS.find((u) => u.id === uniPresetId) || UNIVERSITY_PRESETS[0]).note}
+            </p>
+          </section>
+
           {/* Interactive Score & Part 3 Selector */}
           <section className="grid grid-cols-1 lg:grid-cols-12 gap-5">
             {/* Left: HSA & TSA Sliders (synced with Dashboard targets) */}
-            <div className="lg:col-span-7 bento-card p-5 sm:p-6 space-y-5">
+            <div className="lg:col-span-7 studio-card p-5 sm:p-6 space-y-5">
               <div className="flex items-center justify-between gap-2">
                 <div className="flex items-center gap-2">
-                  <SlidersHorizontal className="w-4 h-4 text-violet-500" />
-                  <h2 className="text-base sm:text-lg font-extrabold text-slate-900 dark:text-white">
+                  <SlidersHorizontal className="w-4 h-4 text-[var(--accent-text)]" />
+                  <h2 className="text-base sm:text-lg font-display font-extrabold text-[var(--text-primary)]">
                     Mô Phỏng Quy Đổi Bách Phân Vị &amp; Độ Vênh Trường
                   </h2>
                 </div>
-                <span className="font-mono text-[11px] text-slate-400">Đồng bộ mục tiêu Dashboard</span>
+                <span className="font-mono text-[11px] text-[var(--text-muted)]">Đồng bộ mục tiêu Dashboard</span>
               </div>
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
@@ -619,8 +746,8 @@ export default function CareerMap({ targets, onSetTargets, onSetStudyFlowMode })
             {/* Right: Part 3 Code Check + Priority Decay Calculator */}
             <div className="lg:col-span-5 space-y-5">
               {/* Part 3 HSA Selector */}
-              <div className="bento-card p-5 space-y-3">
-                <div className="text-xs font-mono font-bold uppercase tracking-wider text-violet-600 dark:text-violet-300">
+              <div className="studio-card p-5 space-y-3">
+                <div className="text-xs font-mono font-bold uppercase tracking-wider text-[var(--accent-text)]">
                   Kiểm tra vùng mù Mã Phần 3 HSA
                 </div>
                 <div className="flex flex-wrap gap-1.5">
@@ -629,17 +756,17 @@ export default function CareerMap({ targets, onSetTargets, onSetStudyFlowMode })
                       key={opt.id}
                       type="button"
                       onClick={() => setPart3Code(opt.id)}
-                      className={`px-3 py-1.5 rounded-xl text-xs font-bold transition cursor-pointer border ${
+                      className={`px-3 py-1.5 rounded-lg text-xs font-bold transition cursor-pointer border ${
                         part3Code === opt.id
-                          ? 'prism-gradient text-white border-transparent'
-                          : 'bg-slate-100 dark:bg-white/5 text-slate-700 dark:text-slate-300 border-slate-200 dark:border-white/10'
+                          ? 'bg-[var(--accent)] text-white border-transparent'
+                          : 'bg-[var(--bg-subtle)] text-[var(--text-secondary)] border-[var(--border)]'
                       }`}
                     >
                       {opt.label}
                     </button>
                   ))}
                 </div>
-                <div className="p-3 rounded-xl bg-violet-500/10 border border-violet-500/25 text-xs text-slate-700 dark:text-slate-200 leading-relaxed">
+                <div className="p-3 rounded-lg bg-[var(--accent-soft)] border border-[var(--accent)]/30 text-xs text-[var(--text-primary)] leading-relaxed">
                   {selectedPart3Info.note}
                 </div>
               </div>
@@ -681,13 +808,148 @@ export default function CareerMap({ targets, onSetTargets, onSetStudyFlowMode })
                     />
                   </div>
                 </div>
-                <div className="p-3 rounded-xl bg-amber-500/10 border border-amber-500/25 flex items-center justify-between">
-                  <span className="text-xs text-slate-700 dark:text-slate-200">Điểm ưu tiên thực tế được cộng:</span>
-                  <span className="font-mono text-base font-extrabold text-amber-600 dark:text-amber-300">
+                <div className="space-y-1">
+                  <label className="block text-[11px] font-semibold text-[var(--text-muted)]">
+                    Điểm cộng chứng chỉ QT (IELTS/SAT — TT 95 trần 0,50đ)
+                  </label>
+                  <input
+                    type="range"
+                    min={0}
+                    max={0.5}
+                    step={0.05}
+                    value={certBonusInput}
+                    onChange={(e) => setCertBonusInput(Number(e.target.value))}
+                    className="w-full"
+                  />
+                  <div className="text-[11px] font-mono tabular-nums text-[var(--text-secondary)]">
+                    Chứng chỉ: +{certBonusInput.toFixed(2)}đ (tự động giới hạn ≤ 0,50đ)
+                  </div>
+                </div>
+                <div className="p-3 rounded-lg bg-amber-500/10 border border-amber-500/30 flex items-center justify-between">
+                  <span className="text-xs text-[var(--text-primary)]">
+                    Ưu tiên thực tế ({priorityResult.finalScore30}/30):
+                  </span>
+                  <span className="font-mono text-base font-extrabold tabular-nums text-amber-700 dark:text-amber-300">
                     +{actualPriorityBonus}đ
                   </span>
                 </div>
               </div>
+            </div>
+          </section>
+
+          {/* Interactive Score Gap-Closing Simulator */}
+          <section className="studio-card p-5 sm:p-6 space-y-4">
+            <div className="flex flex-wrap items-center justify-between gap-3 pb-3 border-b border-[var(--border)]">
+              <div>
+                <h2 className="text-base sm:text-lg font-display font-extrabold text-[var(--text-primary)]">
+                  Mô phỏng Chiến lược Tăng điểm: Cần tăng thêm ở môn nào?
+                </h2>
+                <p className="text-xs text-[var(--text-secondary)]">
+                  Kéo điểm hiện tại từng phần để hệ thống tự tính dư địa và phân bổ điểm cần bù để chạm mục tiêu{' '}
+                  <strong className="font-mono tabular-nums">
+                    {gapExam === 'HSA' ? `${hsaScore}/150` : `${tsaScore}/100`}
+                  </strong>.
+                </p>
+              </div>
+              <div className="inline-flex p-0.5 rounded-lg bg-[var(--bg-subtle)] border border-[var(--border)]">
+                {['HSA', 'TSA'].map((ex) => (
+                  <button
+                    key={ex}
+                    type="button"
+                    onClick={() => setGapExam(ex)}
+                    className={`px-3 py-1 rounded-md text-xs font-bold cursor-pointer ${
+                      gapExam === ex
+                        ? 'bg-[var(--accent)] text-white'
+                        : 'text-[var(--text-secondary)]'
+                    }`}
+                  >
+                    {ex}
+                  </button>
+                ))}
+              </div>
+            </div>
+
+            <div className="grid md:grid-cols-3 gap-3.5">
+              {gapExam === 'HSA' ? (
+                <>
+                  {[
+                    { key: 'math', label: 'Định lượng (Toán /50)', max: 50, color: '#2563EB' },
+                    { key: 'lit', label: 'Định tính (Văn /50)', max: 50, color: '#B45309' },
+                    { key: 'part3', label: 'Phần 3 (KHTN / Anh /50)', max: 50, color: '#0D9488' },
+                  ].map((item) => (
+                    <div key={item.key} className="studio-subtle p-3.5 space-y-2" style={{ borderLeftWidth: '3px', borderLeftColor: item.color }}>
+                      <div className="flex justify-between text-xs font-bold">
+                        <span>{item.label}</span>
+                        <span className="font-mono tabular-nums">{hsaSections[item.key]}/{item.max}</span>
+                      </div>
+                      <input
+                        type="range"
+                        min={0}
+                        max={item.max}
+                        value={hsaSections[item.key]}
+                        onChange={(e) =>
+                          setHsaSections((prev) => ({ ...prev, [item.key]: Number(e.target.value) }))
+                        }
+                        className="w-full"
+                      />
+                    </div>
+                  ))}
+                </>
+              ) : (
+                <>
+                  {[
+                    { key: 'math', label: 'Tư duy Toán (/40)', max: 40, color: '#2563EB' },
+                    { key: 'reading', label: 'Đọc hiểu (/20)', max: 20, color: '#B45309' },
+                    { key: 'science', label: 'Khoa học / GQVĐ (/40)', max: 40, color: '#4F46E5' },
+                  ].map((item) => (
+                    <div key={item.key} className="studio-subtle p-3.5 space-y-2" style={{ borderLeftWidth: '3px', borderLeftColor: item.color }}>
+                      <div className="flex justify-between text-xs font-bold">
+                        <span>{item.label}</span>
+                        <span className="font-mono tabular-nums">{tsaSections[item.key]}/{item.max}</span>
+                      </div>
+                      <input
+                        type="range"
+                        min={0}
+                        max={item.max}
+                        value={tsaSections[item.key]}
+                        onChange={(e) =>
+                          setTsaSections((prev) => ({ ...prev, [item.key]: Number(e.target.value) }))
+                        }
+                        className="w-full"
+                      />
+                    </div>
+                  ))}
+                </>
+              )}
+            </div>
+
+            <div className="flex flex-wrap items-center justify-between gap-2 text-xs">
+              <span className="font-mono tabular-nums text-[var(--text-secondary)]">
+                Tổng hiện tại: <strong className="text-[var(--text-primary)]">{gapReport.currentTotal}</strong> • Khoảng cách tới mục tiêu:{' '}
+                <strong className={gapReport.gap === 0 ? 'text-emerald-600 dark:text-emerald-400' : 'text-[var(--accent)]'}>
+                  {gapReport.gap === 0 ? 'Đã đạt mục tiêu' : `+${gapReport.gap} điểm`}
+                </strong>
+              </span>
+            </div>
+
+            <div className="grid md:grid-cols-3 gap-3">
+              {gapReport.suggestions.map((sg) => (
+                <div key={sg.subject} className="studio-card p-3.5 space-y-1.5">
+                  <div className="flex items-center justify-between gap-2 text-xs font-bold">
+                    <span className="truncate">{sg.subject}</span>
+                    <span
+                      className={`font-mono tabular-nums px-2 py-0.5 rounded text-[11px] shrink-0 ${
+                        sg.recommendedGain > 0
+                          ? 'bg-[var(--accent-soft)] text-[var(--accent)]'
+                          : 'bg-emerald-500/15 text-emerald-700 dark:text-emerald-300'
+                      }`}
+                    >
+                      {sg.recommendedGain > 0 ? `+${sg.recommendedGain}đ` : 'Đạt'}
+                    </span>
+                  </div>
+                  <p className="text-[11px] text-[var(--text-muted)] leading-relaxed">{sg.reason}</p>
+                </div>
+              ))}
             </div>
           </section>
 

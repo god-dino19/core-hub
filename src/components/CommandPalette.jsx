@@ -7,6 +7,8 @@ import {
   Compass,
   Globe2,
   BookOpenCheck,
+  Calculator,
+  ClipboardCheck,
   CornerDownLeft,
 } from 'lucide-react';
 import { LESSONS_META } from '../data/lessons';
@@ -21,13 +23,39 @@ function stripAccents(str) {
     .toLowerCase();
 }
 
+const EXAM_QUICK_ITEMS = [
+  {
+    kind: 'exam',
+    id: 'exam-hsa-full',
+    title: 'Đề thi thử HSA chuẩn hóa (ĐHQGHN)',
+    subtitle: 'Phòng thi thử • Bấm giờ + phím tắt 1-4 / N / P / F',
+    searchText: stripAccents('de thi thu hsa dhqghn phong thi bam gio'),
+    target: { space: 'arena', subTab: 'exam' },
+  },
+  {
+    kind: 'exam',
+    id: 'exam-tsa-full',
+    title: 'Đề thi thử TSA chuẩn hóa (Bách Khoa)',
+    subtitle: 'Phòng thi thử • Tư duy Toán, Đọc hiểu, Khoa học',
+    searchText: stripAccents('de thi thu tsa bach khoa hust phong thi bam gio'),
+    target: { space: 'arena', subTab: 'exam' },
+  },
+  {
+    kind: 'casio',
+    id: 'casio-drawer',
+    title: 'Mở Casio fx-880BTG / fx-580VN X Quick Solver',
+    subtitle: 'Tra nhanh lệnh SOLVE, TABLE, tích phân, phương sai, số phức',
+    searchText: stripAccents('casio fx880 fx580 may tinh cam tay solve table tich phan'),
+    target: { space: 'casio' },
+  },
+];
+
 export default function CommandPalette({ isOpen, onClose, onSelectAction }) {
   const [query, setQuery] = useState('');
   const [activeIdx, setActiveIdx] = useState(0);
   const [extraIndex, setExtraIndex] = useState(null);
   const inputRef = useRef(null);
 
-  // Lazy-load heavy search corpora only when user opens Ctrl+K
   useEffect(() => {
     if (!isOpen || extraIndex) return;
     let cancelled = false;
@@ -55,8 +83,10 @@ export default function CommandPalette({ isOpen, onClose, onSelectAction }) {
           kind: 'corpus',
           id: `rep-${sec.id}`,
           title: sec.title,
-          subtitle: `Kho Ngữ liệu 34 Tỉnh/TP • ${sec.badge || 'HSA/TSA'}`,
-          searchText: stripAccents(`${sec.title} ${sec.badge || ''} ${(sec.content || '').slice(0, 300)}`),
+          subtitle: `Ngữ liệu 34 Tỉnh/TP • ${sec.badge || 'HSA/TSA'}`,
+          searchText: stripAccents(
+            `${sec.title} ${sec.badge || ''} ${(sec.content || '').slice(0, 300)}`
+          ),
           target: { space: 'hub', subTab: 'corpus' },
         }));
         const hanViet = (hvMod.HAN_VIET_100_PAIRS || []).map((hv) => ({
@@ -65,20 +95,36 @@ export default function CommandPalette({ isOpen, onClose, onSelectAction }) {
           title: hv.pair,
           subtitle: hv.meaningA,
           searchText: stripAccents(`${hv.pair} ${hv.meaningA} ${hv.meaningB} ${hv.example}`),
-          target: { space: 'labs', labId: 'lit-vietnamese-arena' },
+          target: { space: 'labs', labId: 'language-error-surgeon', presetId: 'han-viet-trap' },
         }));
-        const labs = (regMod.WORKSHOP_PLUGINS || []).map((p) => ({
-          kind: 'lab',
-          id: `lab-${p.id}`,
-          title: p.title,
-          subtitle: `${p.subjectLabel} • ${p.badge}`,
-          searchText: stripAccents(`${p.id} ${p.title} ${p.subjectLabel} ${p.description}`),
-          target: { space: 'labs', labId: p.id },
-        }));
-        setExtraIndex([...labs, ...topics, ...corpus, ...hanViet]);
+        const labs = [];
+        for (const p of regMod.WORKSHOP_PLUGINS || []) {
+          const presetLabels = (p.presets || []).map((pr) => pr.label).join(' ');
+          labs.push({
+            kind: 'lab',
+            id: `lab-${p.id}`,
+            title: p.title,
+            subtitle: `${p.subjectLabel} • ${p.difficulty}${p.flagship ? ' Flagship' : ''} • ${p.examFocus || 'BOTH'}`,
+            searchText: stripAccents(
+              `${p.id} ${p.title} ${p.subjectLabel} ${p.difficulty} ${p.examFocus || ''} ${p.badge || ''} ${p.description} ${presetLabels}`
+            ),
+            target: { space: 'labs', labId: p.id, presetId: p.defaultPreset || null },
+          });
+          for (const pr of p.presets || []) {
+            labs.push({
+              kind: 'lab',
+              id: `lab-${p.id}-${pr.id}`,
+              title: `${pr.label} — ${p.subjectLabel}`,
+              subtitle: `Preset Lab: ${p.title}`,
+              searchText: stripAccents(`${pr.id} ${pr.label} ${p.id} ${p.title} ${p.subjectLabel}`),
+              target: { space: 'labs', labId: p.id, presetId: pr.id },
+            });
+          }
+        }
+        setExtraIndex([...EXAM_QUICK_ITEMS, ...labs, ...topics, ...corpus, ...hanViet]);
       })
       .catch(() => {
-        if (!cancelled) setExtraIndex([]);
+        if (!cancelled) setExtraIndex(EXAM_QUICK_ITEMS);
       });
     return () => {
       cancelled = true;
@@ -102,7 +148,7 @@ export default function CommandPalette({ isOpen, onClose, onSelectAction }) {
       target: { space: 'learn', lessonId: l.id },
     }));
 
-    const pool = extraIndex ? [...lessonItems, ...extraIndex] : lessonItems;
+    const pool = extraIndex ? [...EXAM_QUICK_ITEMS, ...lessonItems, ...extraIndex.slice(EXAM_QUICK_ITEMS.length)] : [...EXAM_QUICK_ITEMS, ...lessonItems];
     if (!q) {
       return pool.slice(0, 12);
     }
@@ -139,49 +185,52 @@ export default function CommandPalette({ isOpen, onClose, onSelectAction }) {
   if (!isOpen) return null;
 
   const KIND_META = {
-    lesson: { label: 'Bài học', Icon: BookOpen, cls: 'text-violet-500 bg-violet-500/10' },
-    lab: { label: 'Phòng Lab', Icon: FlaskConical, cls: 'text-cyan-500 bg-cyan-500/10' },
-    playbook: { label: 'Bí kíp', Icon: Compass, cls: 'text-amber-500 bg-amber-500/10' },
-    corpus: { label: '34 Tỉnh/TP', Icon: Globe2, cls: 'text-emerald-500 bg-emerald-500/10' },
-    hanviet: { label: 'Hán Việt', Icon: BookOpenCheck, cls: 'text-rose-500 bg-rose-500/10' },
+    lesson: { label: 'Bài học', Icon: BookOpen, cls: 'text-[#2563EB] bg-blue-500/10 dark:text-blue-300' },
+    lab: { label: 'Lab', Icon: FlaskConical, cls: 'text-[var(--accent)] bg-[var(--accent-soft)]' },
+    exam: { label: 'Thi thử', Icon: ClipboardCheck, cls: 'text-[#0D9488] bg-teal-500/10 dark:text-teal-300' },
+    casio: { label: 'Casio', Icon: Calculator, cls: 'text-[#B45309] bg-amber-500/10 dark:text-amber-300' },
+    playbook: { label: 'Bí kíp', Icon: Compass, cls: 'text-[#4F46E5] bg-indigo-500/10 dark:text-indigo-300' },
+    corpus: { label: '34 Tỉnh/TP', Icon: Globe2, cls: 'text-[#0F766E] bg-emerald-500/10 dark:text-emerald-300' },
+    hanviet: { label: 'Hán Việt', Icon: BookOpenCheck, cls: 'text-[#9F1239] bg-rose-500/10 dark:text-rose-300' },
   };
 
   return (
     <div
-      className="fixed inset-0 z-50 flex items-start justify-center bg-black/60 pt-16 sm:pt-24 px-4"
+      className="fixed inset-0 z-50 flex items-start justify-center bg-black/50 pt-16 sm:pt-24 px-4"
       onClick={onClose}
       role="dialog"
       aria-modal="true"
       aria-label="Tìm kiếm toàn cục"
     >
       <div
-        className="w-full max-w-2xl rounded-2xl border border-zinc-200 dark:border-white/10 bg-white dark:bg-[#121620] shadow-2xl overflow-hidden"
+        className="w-full max-w-2xl rounded-xl border border-[var(--border)] bg-[var(--bg-surface)] shadow-2xl overflow-hidden"
         onClick={(e) => e.stopPropagation()}
         onKeyDown={handleKeyDown}
       >
-        <div className="flex items-center gap-3 px-4 py-3.5 border-b border-zinc-200 dark:border-white/10">
-          <Search className="w-4 h-4 text-zinc-400 shrink-0" />
+        <div className="flex items-center gap-3 px-4 py-3.5 border-b border-[var(--border)]">
+          <Search className="w-4 h-4 text-[var(--text-muted)] shrink-0" />
           <input
             ref={inputRef}
             type="text"
             value={query}
             onChange={handleQueryChange}
-            placeholder="Tìm 166 bài học, 47 Lab, mẹo 7 môn, 100 Hán Việt, 34 tỉnh/TP (gõ không dấu OK)..."
-            className="w-full bg-transparent text-sm text-zinc-900 dark:text-[#E6EDF3] placeholder:text-zinc-400 dark:placeholder:text-[#8B949E] focus:outline-none"
+            placeholder="Tìm 166 bài học, 16 Lab & preset, đề thi thử, Casio (gõ không dấu OK)..."
+            className="w-full bg-transparent text-sm text-[var(--text-primary)] placeholder:text-[var(--text-muted)] focus:outline-none"
           />
           <button
             type="button"
             onClick={onClose}
-            className="p-1 rounded-lg text-zinc-400 hover:text-zinc-700 dark:hover:text-white cursor-pointer"
+            aria-label="Đóng tìm kiếm"
+            className="p-1 rounded-lg text-[var(--text-muted)] hover:text-[var(--text-primary)] hover:bg-[var(--bg-subtle)] cursor-pointer"
           >
             <X className="w-4 h-4" />
           </button>
         </div>
 
-        <div className="max-h-96 overflow-y-auto divide-y divide-zinc-100 dark:divide-white/5">
+        <div className="max-h-96 overflow-y-auto divide-y divide-[var(--border)]">
           {results.length === 0 ? (
-            <div className="p-8 text-center text-sm text-zinc-500 dark:text-[#8B949E]">
-              Không tìm thấy kết quả phù hợp với "{query}".
+            <div className="p-8 text-center text-sm text-[var(--text-muted)]">
+              Không tìm thấy kết quả phù hợp với &ldquo;{query}&rdquo;.
             </div>
           ) : (
             results.map((item, idx) => {
@@ -198,9 +247,7 @@ export default function CommandPalette({ isOpen, onClose, onSelectAction }) {
                     onClose();
                   }}
                   className={`w-full px-4 py-3 text-left flex items-center justify-between gap-3 transition cursor-pointer ${
-                    active
-                      ? 'bg-zinc-100 dark:bg-[#1A2030]'
-                      : 'hover:bg-zinc-50 dark:hover:bg-[#1A2030]/60'
+                    active ? 'bg-[var(--bg-subtle)]' : 'hover:bg-[var(--bg-subtle)]/60'
                   }`}
                 >
                   <div className="flex items-start gap-3 min-w-0">
@@ -208,19 +255,19 @@ export default function CommandPalette({ isOpen, onClose, onSelectAction }) {
                       <Icon className="w-4 h-4" />
                     </span>
                     <div className="min-w-0">
-                      <div className="text-sm font-semibold text-zinc-900 dark:text-[#E6EDF3] truncate">
+                      <div className="text-sm font-semibold text-[var(--text-primary)] truncate">
                         {item.title}
                       </div>
-                      <div className="text-xs text-zinc-500 dark:text-[#8B949E] truncate">
+                      <div className="text-xs text-[var(--text-muted)] truncate">
                         {item.subtitle}
                       </div>
                     </div>
                   </div>
                   <div className="flex items-center gap-2 shrink-0">
-                    <span className="text-[10px] font-mono px-2 py-0.5 rounded-md border border-zinc-200 dark:border-white/10 text-zinc-500 dark:text-[#8B949E]">
+                    <span className="text-[10px] font-mono px-2 py-0.5 rounded border border-[var(--border)] text-[var(--text-muted)]">
                       {meta.label}
                     </span>
-                    {active && <CornerDownLeft className="w-3.5 h-3.5 text-violet-500" />}
+                    {active && <CornerDownLeft className="w-3.5 h-3.5 text-[var(--accent)]" />}
                   </div>
                 </button>
               );
@@ -228,9 +275,9 @@ export default function CommandPalette({ isOpen, onClose, onSelectAction }) {
           )}
         </div>
 
-        <div className="px-4 py-2 border-t border-zinc-200 dark:border-white/10 flex items-center justify-between text-[11px] font-mono text-zinc-500 dark:text-[#8B949E] bg-zinc-50 dark:bg-[#0B0E14]">
+        <div className="px-4 py-2 border-t border-[var(--border)] flex items-center justify-between text-[11px] font-mono text-[var(--text-muted)] bg-[var(--bg-subtle)]">
           <span>↑↓ Di chuyển • Enter Mở • Esc Đóng</span>
-          <span>{results.length} kết quả</span>
+          <span className="tabular-nums">{results.length} kết quả</span>
         </div>
       </div>
     </div>

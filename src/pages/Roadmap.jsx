@@ -12,17 +12,19 @@ import {
   ShieldAlert,
   FileText,
   X,
-  Microscope,
+  Bookmark,
+  Columns2,
 } from 'lucide-react';
 import { LESSONS_META, LESSON_ORDER_MAP, matchesFlowMode } from '../data/lessons';
-import { SUBJECTS, SUBJECT_MAP, GRADE_LEVELS } from '../data/subjects';
+import { SUBJECTS, SUBJECT_MAP, GRADE_LEVELS, SUBJECT_ACCENT_HEX } from '../data/subjects';
 import MathMarkdown from '../components/MathMarkdown';
 
-const SCOPE_OPTIONS = [
-  { id: 'ALL', label: 'Tất cả phạm vi' },
-  { id: 'BOTH', label: 'BOTH (Học 1 được 2)' },
-  { id: 'HSA_ONLY', label: 'HSA_ONLY' },
-  { id: 'TSA_ONLY', label: 'TSA_ONLY' },
+const MASTERY_OPTIONS = [
+  { id: 'ALL', label: 'Tất cả' },
+  { id: 'not_started', label: 'Chưa học' },
+  { id: 'in_progress', label: 'Cần ôn / Đang học' },
+  { id: 'completed', label: 'Thành thạo' },
+  { id: 'bookmarked', label: 'Đã lưu' },
 ];
 
 const PLAYBOOK_ID_MAP = {
@@ -44,9 +46,24 @@ function buildSubGroupsForSubject(subjId, subjLessons) {
     );
     const casio = subjLessons.filter((l) => String(l.id).startsWith('toan-casio-'));
     const tsaMath = subjLessons.filter((l) => String(l.id).startsWith('toan-tsa-'));
-    if (core.length > 0) subGroups.push({ key: 'toan-core', label: 'Tầng 1 · Lõi Toán Chung THPT (Lớp 10–11–12)', lessons: core });
-    if (casio.length > 0) subGroups.push({ key: 'toan-casio', label: 'Tầng 2 · Học viện Casio & Chiến thuật HSA', lessons: casio });
-    if (tsaMath.length > 0) subGroups.push({ key: 'toan-tsa', label: 'Tầng 3 · Chuyên sâu Tư duy Toán TSA', lessons: tsaMath });
+    if (core.length > 0)
+      subGroups.push({
+        key: 'toan-core',
+        label: 'Lõi Toán Chung THPT (Lớp 10–11–12)',
+        lessons: core,
+      });
+    if (casio.length > 0)
+      subGroups.push({
+        key: 'toan-casio',
+        label: 'Chiến thuật Casio & Điền số HSA',
+        lessons: casio,
+      });
+    if (tsaMath.length > 0)
+      subGroups.push({
+        key: 'toan-tsa',
+        label: 'Chuyên sâu Tư duy Toán TSA',
+        lessons: tsaMath,
+      });
     return subGroups;
   }
 
@@ -56,16 +73,18 @@ function buildSubGroupsForSubject(subjId, subjLessons) {
     );
     const hsa = subjLessons.filter((l) => String(l.id).startsWith('ngu-van-hsa-'));
     const tsa = subjLessons.filter((l) => String(l.id).startsWith('ngu-van-tsa-'));
-    if (thpt.length > 0) subGroups.push({ key: 'nv-thpt', label: 'Tầng 1 · Ngữ văn THPT', lessons: thpt });
-    if (hsa.length > 0) subGroups.push({ key: 'nv-hsa', label: 'Tầng 2 · Tư duy Định tính HSA', lessons: hsa });
-    if (tsa.length > 0) subGroups.push({ key: 'nv-tsa', label: 'Tầng 3 · Tư duy Đọc hiểu TSA', lessons: tsa });
+    if (thpt.length > 0) subGroups.push({ key: 'nv-thpt', label: 'Ngữ văn THPT', lessons: thpt });
+    if (hsa.length > 0)
+      subGroups.push({ key: 'nv-hsa', label: 'Tư duy Định tính HSA', lessons: hsa });
+    if (tsa.length > 0)
+      subGroups.push({ key: 'nv-tsa', label: 'Tư duy Đọc hiểu TSA', lessons: tsa });
     return subGroups;
   }
 
   const bucketOrder = [
-    { key: '10', label: 'Phần 1 · Lớp 10 (Nền tảng)' },
-    { key: '11', label: 'Phần 2 · Lớp 11 (Trọng tâm sớm)' },
-    { key: '12', label: 'Phần 3 · Lớp 12 (Chuyên sâu)' },
+    { key: '10', label: 'Lớp 10 • Nền tảng' },
+    { key: '11', label: 'Lớp 11 • Trọng tâm sớm' },
+    { key: '12', label: 'Lớp 12 • Chuyên sâu' },
   ];
   for (const bucket of bucketOrder) {
     const items = subjLessons.filter((l) => String(l.grade) === bucket.key);
@@ -78,10 +97,12 @@ function buildSubGroupsForSubject(subjId, subjLessons) {
 
 export default function Roadmap({
   progressMap = {},
+  bookmarksMap = {},
   studyFlowMode = 'BOTH',
   selectedSubject: controlledSubject,
   onSelectSubject,
   onOpenLesson,
+  onOpenLab,
   errorLog = [],
   onOpenErrorStation,
 }) {
@@ -90,9 +111,8 @@ export default function Roadmap({
   const setSelectedSubject = onSelectSubject || setLocalSubject;
 
   const [selectedGrade, setSelectedGrade] = useState('ALL');
-  const [selectedScope, setSelectedScope] = useState('ALL');
+  const [masteryFilter, setMasteryFilter] = useState('ALL');
 
-  // Playbook Quick Cheat-Sheet Drawer
   const [cheatSheetOpen, setCheatSheetOpen] = useState(false);
   const [cheatSheetData, setCheatSheetData] = useState(null);
   const [cheatSheetLoading, setCheatSheetLoading] = useState(false);
@@ -122,10 +142,18 @@ export default function Roadmap({
     return flowLessons.filter((lesson) => {
       if (selectedSubject !== 'ALL' && lesson.subject !== selectedSubject) return false;
       if (selectedGrade !== 'ALL' && String(lesson.grade) !== selectedGrade) return false;
-      if (selectedScope !== 'ALL' && lesson.scope !== selectedScope) return false;
+      const st = progressMap[lesson.id] || 'not_started';
+      if (masteryFilter === 'bookmarked' && !bookmarksMap?.[lesson.id]) return false;
+      if (
+        masteryFilter !== 'ALL' &&
+        masteryFilter !== 'bookmarked' &&
+        st !== masteryFilter
+      ) {
+        return false;
+      }
       return true;
     });
-  }, [flowLessons, selectedSubject, selectedGrade, selectedScope]);
+  }, [flowLessons, selectedSubject, selectedGrade, masteryFilter, progressMap, bookmarksMap]);
 
   const groupedBySubject = useMemo(() => {
     const groups = [];
@@ -158,105 +186,105 @@ export default function Roadmap({
 
   return (
     <div className="space-y-6">
-      {/* Header Banner */}
-      <div className="bento-card p-6 flex flex-col md:flex-row md:items-center justify-between gap-4">
-        <div className="space-y-1.5">
-          <div className="inline-flex items-center gap-2 text-xs font-mono font-bold uppercase tracking-wider text-violet-500">
-            <Layers className="w-4 h-4" /> Lộ trình theo từng môn &amp; thứ tự bài học
+      {/* Header */}
+      <div className="studio-card p-5 sm:p-6 flex flex-col md:flex-row md:items-center justify-between gap-4">
+        <div className="space-y-1">
+          <div className="inline-flex items-center gap-2 text-[11px] font-mono font-bold uppercase tracking-wider text-[var(--accent)]">
+            <Layers className="w-4 h-4" /> Thư viện Học &amp; Reader Mode
           </div>
-          <h1 className="text-2xl font-extrabold tracking-tight">
-            Lộ trình &amp; Bài học
+          <h1 className="text-2xl font-display font-extrabold tracking-tight text-[var(--text-primary)]">
+            Thư viện 166 Bài học
           </h1>
-          <p className="text-sm text-zinc-600 dark:text-[#8B949E]">
-            Phân luồng 3 tầng theo môn và đánh số{' '}
-            <span className="font-mono font-bold text-violet-500">Bài 01, Bài 02...</span> ({completedCount}/{totalCount} hoàn thành).
+          <p className="text-sm text-[var(--text-secondary)] tabular-nums">
+            Đã thành thạo <strong>{completedCount}/{totalCount}</strong> bài ({completedPct}%) • Lọc nhanh theo môn, khối lớp và mức nắm vững.
           </p>
         </div>
 
-        <div className="flex flex-col sm:items-end gap-2 text-xs font-mono min-w-[200px]">
-          <span className="px-3 py-1.5 rounded-xl bg-violet-500/15 border border-violet-500/30 text-violet-600 dark:text-violet-300 font-bold">
-            Luồng: {studyFlowMode === 'BOTH' ? 'Học 1 được 2' : studyFlowMode === 'HSA_ONLY' ? 'Chỉ HSA' : 'Chỉ TSA'} ({completedPct}%)
-          </span>
-          <div className="w-full h-1.5 rounded-full bg-zinc-200 dark:bg-white/10 overflow-hidden">
-            <div
-              className="h-full prism-gradient transition-all duration-300"
-              style={{ width: `${completedPct}%` }}
-            />
-          </div>
+        <div className="flex flex-wrap items-center gap-2 shrink-0">
+          {onOpenLab && (
+            <button
+              type="button"
+              onClick={() => onOpenLab('reading-split-studio', 'perovskite')}
+              className="btn-secondary inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg text-xs cursor-pointer"
+            >
+              <Columns2 className="w-3.5 h-3.5 text-[#B45309] dark:text-amber-400" />
+              Đọc hiểu Split-Screen
+            </button>
+          )}
         </div>
       </div>
 
       {unmasteredErrorsCount > 0 && onOpenErrorStation && (
-        <div className="bento-card p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-rose-500/30 bg-rose-500/5">
-          <div className="flex items-center gap-2.5 text-xs sm:text-sm">
-            <ShieldAlert className="w-4 h-4 text-rose-500 shrink-0" />
+        <div className="studio-card p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-rose-500/30 bg-rose-500/5">
+          <div className="flex items-center gap-2.5 text-xs sm:text-sm text-[var(--text-primary)]">
+            <ShieldAlert className="w-4 h-4 text-rose-700 dark:text-rose-300 shrink-0" />
             <span>
-              Bạn đang có <strong className="font-mono text-rose-500">{unmasteredErrorsCount}</strong> câu làm sai chưa vá trong{' '}
-              <strong>Trạm Vá Lỗ Hổng (Error Log)</strong>.
+              Có <strong className="font-mono tabular-nums text-rose-700 dark:text-rose-300">{unmasteredErrorsCount}</strong> câu sai chưa vá trong Trạm vá lỗ hổng.
             </span>
           </div>
           <button
             type="button"
             onClick={onOpenErrorStation}
-            className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl tsa-gradient text-white text-xs font-bold shrink-0 cursor-pointer"
+            className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg bg-rose-700 hover:bg-rose-800 text-white text-xs font-bold shrink-0 cursor-pointer transition"
           >
-            Vá lỗ hổng ngay <ArrowRight className="w-3.5 h-3.5" />
+            Vá lỗi ngay <ArrowRight className="w-3.5 h-3.5" />
           </button>
         </div>
       )}
 
-      {/* Bộ lọc 3 tầng */}
-      <div className="bento-card p-5 space-y-4">
+      {/* 2-Tier Filter + Mastery Filter */}
+      <div className="studio-card p-5 space-y-4">
         <div className="space-y-2">
-          <div className="text-xs font-bold uppercase tracking-wider text-zinc-500 dark:text-[#8B949E]">
-            1. Môn học / Mảng năng lực
+          <div className="text-[11px] font-mono font-bold uppercase tracking-wider text-[var(--text-muted)]">
+            Tầng 1 • Môn học
           </div>
           <div className="flex flex-wrap gap-2">
             <button
               type="button"
               onClick={() => setSelectedSubject('ALL')}
-              className={`px-3 py-1.5 rounded-xl text-xs font-bold border transition cursor-pointer ${
+              className={`px-3 py-1.5 rounded-lg text-xs font-bold border transition cursor-pointer ${
                 selectedSubject === 'ALL'
-                  ? 'prism-gradient text-white border-transparent'
-                  : 'border-zinc-200 dark:border-white/[0.08] text-zinc-600 dark:text-[#8B949E] hover:border-violet-400/50'
+                  ? 'bg-[var(--accent)] text-white dark:text-[#0B0F17] border-transparent'
+                  : 'border-[var(--border)] bg-[var(--bg-surface)] text-[var(--text-secondary)] hover:bg-[var(--bg-subtle)]'
               }`}
             >
               Tất cả ({flowLessons.length})
             </button>
             {SUBJECTS.filter((subj) => matchesFlowMode(subj.scope, studyFlowMode)).map((subj) => {
               const count = flowLessons.filter((l) => l.subject === subj.id).length;
+              const active = selectedSubject === subj.id;
               return (
                 <button
                   key={subj.id}
                   type="button"
                   onClick={() => setSelectedSubject(subj.id)}
-                  className={`px-3 py-1.5 rounded-xl text-xs font-bold border transition cursor-pointer inline-flex items-center gap-1.5 ${
-                    selectedSubject === subj.id
-                      ? 'prism-gradient text-white border-transparent'
-                      : 'border-zinc-200 dark:border-white/[0.08] text-zinc-600 dark:text-[#8B949E] hover:border-violet-400/50'
+                  className={`px-3 py-1.5 rounded-lg text-xs font-bold border transition cursor-pointer inline-flex items-center gap-1.5 ${
+                    active
+                      ? 'bg-[var(--accent)] text-white dark:text-[#0B0F17] border-transparent'
+                      : 'border-[var(--border)] bg-[var(--bg-surface)] text-[var(--text-secondary)] hover:bg-[var(--bg-subtle)]'
                   }`}
                 >
                   <span>{subj.name}</span>
-                  <span className="font-mono opacity-75">({count})</span>
+                  <span className="font-mono tabular-nums opacity-75">({count})</span>
                 </button>
               );
             })}
           </div>
         </div>
 
-        <div className="grid sm:grid-cols-2 gap-4 pt-2 border-t border-zinc-200 dark:border-white/[0.08]">
+        <div className="grid md:grid-cols-2 gap-4 pt-3 border-t border-[var(--border)]">
           <div className="space-y-2">
-            <div className="text-xs font-bold uppercase tracking-wider text-zinc-500 dark:text-[#8B949E]">
-              2. Khối lớp
+            <div className="text-[11px] font-mono font-bold uppercase tracking-wider text-[var(--text-muted)]">
+              Tầng 2 • Giai đoạn / Khối lớp
             </div>
-            <div className="flex flex-wrap gap-2">
+            <div className="flex flex-wrap gap-1.5">
               <button
                 type="button"
                 onClick={() => setSelectedGrade('ALL')}
-                className={`px-3 py-1.5 rounded-xl text-xs font-bold border cursor-pointer ${
+                className={`px-2.5 py-1 rounded-md text-xs font-semibold border cursor-pointer transition ${
                   selectedGrade === 'ALL'
-                    ? 'bg-cyan-500/20 border-cyan-500/50 text-cyan-700 dark:text-cyan-300'
-                    : 'border-zinc-200 dark:border-white/[0.08] text-zinc-600 dark:text-[#8B949E]'
+                    ? 'bg-[var(--text-primary)] text-[var(--bg-page)] border-transparent'
+                    : 'border-[var(--border)] text-[var(--text-secondary)] hover:bg-[var(--bg-subtle)]'
                 }`}
               >
                 Tất cả lớp
@@ -266,10 +294,10 @@ export default function Roadmap({
                   key={g.id}
                   type="button"
                   onClick={() => setSelectedGrade(g.id)}
-                  className={`px-3 py-1.5 rounded-xl text-xs font-bold border cursor-pointer ${
+                  className={`px-2.5 py-1 rounded-md text-xs font-semibold border cursor-pointer transition ${
                     selectedGrade === g.id
-                      ? 'bg-cyan-500/20 border-cyan-500/50 text-cyan-700 dark:text-cyan-300'
-                      : 'border-zinc-200 dark:border-white/[0.08] text-zinc-600 dark:text-[#8B949E]'
+                      ? 'bg-[var(--text-primary)] text-[var(--bg-page)] border-transparent'
+                      : 'border-[var(--border)] text-[var(--text-secondary)] hover:bg-[var(--bg-subtle)]'
                   }`}
                 >
                   {g.label}
@@ -279,22 +307,22 @@ export default function Roadmap({
           </div>
 
           <div className="space-y-2">
-            <div className="text-xs font-bold uppercase tracking-wider text-zinc-500 dark:text-[#8B949E]">
-              3. Phạm vi kỳ thi
+            <div className="text-[11px] font-mono font-bold uppercase tracking-wider text-[var(--text-muted)]">
+              Mức độ thành thạo
             </div>
-            <div className="flex flex-wrap gap-2">
-              {SCOPE_OPTIONS.map((sc) => (
+            <div className="flex flex-wrap gap-1.5">
+              {MASTERY_OPTIONS.map((opt) => (
                 <button
-                  key={sc.id}
+                  key={opt.id}
                   type="button"
-                  onClick={() => setSelectedScope(sc.id)}
-                  className={`px-3 py-1.5 rounded-xl text-xs font-bold border cursor-pointer ${
-                    selectedScope === sc.id
-                      ? 'bg-rose-500/20 border-rose-500/50 text-rose-700 dark:text-rose-300'
-                      : 'border-zinc-200 dark:border-white/[0.08] text-zinc-600 dark:text-[#8B949E]'
+                  onClick={() => setMasteryFilter(opt.id)}
+                  className={`px-2.5 py-1 rounded-md text-xs font-semibold border cursor-pointer transition ${
+                    masteryFilter === opt.id
+                      ? 'bg-[var(--accent-soft)] text-[var(--accent)] border-[var(--accent)]'
+                      : 'border-[var(--border)] text-[var(--text-secondary)] hover:bg-[var(--bg-subtle)]'
                   }`}
                 >
-                  {sc.label}
+                  {opt.label}
                 </button>
               ))}
             </div>
@@ -302,120 +330,118 @@ export default function Roadmap({
         </div>
       </div>
 
-      {/* Tờ Phao Tổng Hợp 7 Môn (khi chọn 1 môn cụ thể) */}
+      {/* Quick Cheat-Sheet Bar when a single subject is active */}
       {activeSubjectObj && (
-        <div className="bento-card p-4 sm:p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-l-4 border-l-cyan-500">
-          <div className="space-y-1">
-            <div className="inline-flex items-center gap-1.5 text-xs font-mono font-bold text-cyan-600 dark:text-cyan-300">
-              <FileText className="w-4 h-4" />
-              TỜ PHAO CẨM NANG • {activeSubjectObj.name.toUpperCase()}
+        <div
+          className="studio-card p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3"
+          style={{
+            borderLeftWidth: '3px',
+            borderLeftColor: SUBJECT_ACCENT_HEX[activeSubjectObj.id] || '#C2410C',
+          }}
+        >
+          <div className="space-y-0.5">
+            <div className="inline-flex items-center gap-1.5 text-[11px] font-mono font-bold text-[var(--text-muted)] uppercase">
+              <FileText className="w-3.5 h-3.5" />
+              Cẩm nang nhanh • {activeSubjectObj.name}
             </div>
-            <p className="text-xs sm:text-sm text-zinc-600 dark:text-[#8B949E]">
-              Mở nhanh toàn bộ thuật toán nhận diện 5 giây, thao tác Casio &amp; bẫy kinh điển môn {activeSubjectObj.name} ngay tại đây.
+            <p className="text-xs sm:text-sm text-[var(--text-secondary)]">
+              Tổng hợp thuật toán nhận diện nhanh, thao tác Casio &amp; bẫy thường gặp môn {activeSubjectObj.name}.
             </p>
           </div>
-          <div className="flex flex-wrap items-center gap-2 shrink-0">
-            {(activeSubjectObj.id === 'vat_li' || activeSubjectObj.id === 'hoa_hoc') &&
-              matchesFlowMode('TSA_ONLY', studyFlowMode) && (
-                <button
-                  type="button"
-                  onClick={() => setSelectedSubject('khtn_tsa')}
-                  className="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl border border-rose-500/30 bg-rose-500/10 text-rose-600 dark:text-rose-300 text-xs font-bold cursor-pointer"
-                >
-                  <Microscope className="w-3.5 h-3.5" />
-                  Xem Thực nghiệm TSA
-                </button>
-              )}
-            <button
-              type="button"
-              onClick={() => openCheatSheet(activeSubjectObj.id)}
-              className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl hsa-gradient text-white text-xs font-bold cursor-pointer"
-            >
-              <FileText className="w-3.5 h-3.5" />
-              Mở Tờ phao {activeSubjectObj.shortName}
-            </button>
-          </div>
+          <button
+            type="button"
+            onClick={() => openCheatSheet(activeSubjectObj.id)}
+            className="btn-secondary inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg text-xs shrink-0 cursor-pointer"
+          >
+            <FileText className="w-3.5 h-3.5" />
+            Mở Tờ phao {activeSubjectObj.shortName}
+          </button>
         </div>
       )}
 
-      {/* Danh sách bài học */}
+      {/* Lessons List */}
       {groupedBySubject.length === 0 ? (
-        <div className="bento-card p-10 text-center space-y-3 border-dashed">
-          <div className="w-12 h-12 mx-auto rounded-xl bg-violet-500/10 border border-violet-500/30 text-violet-400 flex items-center justify-center">
-            <Inbox className="w-6 h-6" />
+        <div className="studio-card p-10 text-center space-y-3 border-dashed">
+          <div className="w-11 h-11 mx-auto rounded-lg bg-[var(--bg-subtle)] text-[var(--text-muted)] flex items-center justify-center">
+            <Inbox className="w-5 h-5" />
           </div>
-          <h3 className="text-lg font-bold">Không có bài học khớp bộ lọc hiện tại</h3>
+          <h3 className="text-base font-display font-bold text-[var(--text-primary)]">
+            Không có bài học khớp bộ lọc hiện tại
+          </h3>
           <button
             type="button"
             onClick={() => {
               setSelectedSubject('ALL');
               setSelectedGrade('ALL');
-              setSelectedScope('ALL');
+              setMasteryFilter('ALL');
             }}
-            className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl prism-gradient text-white text-xs font-bold cursor-pointer"
+            className="btn-primary inline-flex items-center gap-1.5 px-4 py-2 rounded-lg text-xs cursor-pointer"
           >
-            <Sparkles className="w-3.5 h-3.5" /> Xem toàn bộ lộ trình
+            <Sparkles className="w-3.5 h-3.5" /> Xem tất cả bài học
           </button>
         </div>
       ) : (
         <div className="space-y-8">
           {groupedBySubject.map(({ subject, total, done, subGroups }) => {
-            const subjPct = total > 0 ? Math.min(100, Math.max(0, Math.round((done / total) * 100))) : 0;
+            const subjPct = total > 0 ? Math.round((done / total) * 100) : 0;
+            const accent = SUBJECT_ACCENT_HEX[subject.id] || '#C2410C';
             return (
               <section key={subject.id} className="space-y-4">
-                <div className="bento-card p-4 sm:p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-l-4 border-l-violet-500">
+                <div
+                  className="studio-card p-4 sm:p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-3"
+                  style={{ borderLeftWidth: '3px', borderLeftColor: accent }}
+                >
                   <div>
                     <div className="flex flex-wrap items-center gap-2">
-                      <h2 className="text-lg sm:text-xl font-extrabold">
-                        Lộ trình {subject.name}
+                      <h2 className="text-lg font-display font-extrabold text-[var(--text-primary)]">
+                        {subject.name}
                       </h2>
-                      <span className="px-2 py-0.5 rounded-full text-[11px] font-mono font-bold bg-violet-500/15 text-violet-600 dark:text-violet-300 border border-violet-500/30">
+                      <span className="px-2 py-0.5 rounded text-[11px] font-mono font-bold tabular-nums bg-[var(--bg-subtle)] text-[var(--text-secondary)]">
                         {total} bài
                       </span>
                     </div>
-                    <p className="text-xs text-zinc-500 dark:text-[#8B949E] mt-0.5">
-                      {subject.description}
-                    </p>
+                    <p className="text-xs text-[var(--text-muted)] mt-0.5">{subject.description}</p>
                   </div>
 
                   <div className="flex items-center gap-3">
                     <button
                       type="button"
                       onClick={() => openCheatSheet(subject.id)}
-                      className="px-3 py-1.5 rounded-lg border border-cyan-500/30 bg-cyan-500/10 text-cyan-700 dark:text-cyan-300 text-xs font-bold cursor-pointer whitespace-nowrap"
+                      className="btn-secondary px-3 py-1.5 rounded-lg text-xs cursor-pointer whitespace-nowrap"
                     >
                       Tờ phao {subject.shortName}
                     </button>
-                    <div className="min-w-[150px] space-y-1">
-                      <div className="flex items-center justify-between text-xs font-mono">
-                        <span className="text-zinc-500 dark:text-[#8B949E]">Xong</span>
-                        <span className="font-bold text-violet-500">
+                    <div className="min-w-[130px] space-y-1">
+                      <div className="flex items-center justify-between text-[11px] font-mono tabular-nums">
+                        <span className="text-[var(--text-muted)]">Hoàn thành</span>
+                        <span className="font-bold text-[var(--text-primary)]">
                           {done}/{total} ({subjPct}%)
                         </span>
                       </div>
-                      <div className="h-1.5 rounded-full bg-zinc-200 dark:bg-white/10 overflow-hidden">
+                      <div className="h-1.5 rounded-full bg-[var(--bg-subtle)] overflow-hidden">
                         <div
-                          className="h-full prism-gradient transition-all duration-300"
-                          style={{ width: `${subjPct}%` }}
+                          className="h-full transition-all duration-300"
+                          style={{ width: `${subjPct}%`, backgroundColor: accent }}
                         />
                       </div>
                     </div>
                   </div>
                 </div>
 
-                <div className="space-y-5 pl-0 sm:pl-2">
+                <div className="space-y-5">
                   {subGroups.map((sg) => (
-                    <div key={sg.key} className="space-y-3">
-                      <div className="flex items-center gap-2">
-                        <span className="px-3 py-1 rounded-lg text-xs font-mono font-bold bg-cyan-500/15 text-cyan-700 dark:text-cyan-300 border border-cyan-500/30">
-                          {sg.label} • {sg.lessons.length} bài
+                    <div key={sg.key} className="space-y-2.5">
+                      <div className="flex items-center gap-3">
+                        <span className="text-xs font-mono font-bold text-[var(--text-secondary)]">
+                          {sg.label} ({sg.lessons.length})
                         </span>
-                        <div className="flex-1 h-px bg-zinc-200 dark:bg-white/10" />
+                        <div className="flex-1 h-px bg-[var(--border)]" />
                       </div>
 
-                      <div className="grid md:grid-cols-2 gap-3.5">
+                      <div className="grid md:grid-cols-2 gap-3">
                         {sg.lessons.map((lesson) => {
                           const st = progressMap[lesson.id] || 'not_started';
+                          const saved = Boolean(bookmarksMap?.[lesson.id]);
                           const subj = SUBJECT_MAP[lesson.subject];
                           const meta = LESSON_ORDER_MAP[lesson.id];
                           const numStr = String(meta?.subjectIndex || 1).padStart(2, '0');
@@ -425,41 +451,51 @@ export default function Roadmap({
                               key={lesson.id}
                               type="button"
                               onClick={() => onOpenLesson?.(lesson.id)}
-                              className="bento-card bento-card-hover p-4 sm:p-5 text-left flex flex-col justify-between gap-3.5 cursor-pointer group"
+                              className="studio-card studio-card-hover p-4 text-left flex flex-col justify-between gap-3 cursor-pointer group"
                             >
                               <div className="space-y-2">
                                 <div className="flex items-center justify-between gap-2">
                                   <div className="flex flex-wrap items-center gap-1.5">
-                                    <span className="px-2.5 py-0.5 rounded-lg text-[11px] font-mono font-extrabold prism-gradient text-white">
+                                    <span
+                                      className="px-2 py-0.5 rounded text-[11px] font-mono font-bold tabular-nums text-white"
+                                      style={{ backgroundColor: accent }}
+                                    >
                                       Bài {numStr}
                                     </span>
-                                    <span className="px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-cyan-500/15 text-cyan-700 dark:text-cyan-300 border border-cyan-500/30">
-                                      {subj?.shortName || lesson.subject} • Lớp {lesson.grade}
+                                    <span className="px-2 py-0.5 rounded text-[11px] font-semibold bg-[var(--bg-subtle)] text-[var(--text-secondary)]">
+                                      {subj?.shortName || lesson.subject} • L{lesson.grade}
                                     </span>
-                                    <span className="px-2 py-0.5 rounded-full text-[11px] font-mono font-semibold bg-violet-500/10 text-violet-600 dark:text-violet-300 border border-violet-500/25">
+                                    <span className="px-1.5 py-0.5 rounded text-[10px] font-mono font-semibold border border-[var(--border)] text-[var(--text-muted)]">
                                       {lesson.scope}
                                     </span>
                                   </div>
-                                  {st === 'completed' ? (
-                                    <CheckCircle2 className="w-5 h-5 text-emerald-500 shrink-0" />
-                                  ) : st === 'in_progress' ? (
-                                    <CircleDot className="w-5 h-5 text-amber-500 shrink-0" />
-                                  ) : (
-                                    <Circle className="w-5 h-5 text-zinc-400/60 shrink-0" />
-                                  )}
+                                  <div className="flex items-center gap-1.5 shrink-0">
+                                    {saved && (
+                                      <Bookmark className="w-3.5 h-3.5 fill-current text-[var(--accent)]" />
+                                    )}
+                                    {st === 'completed' ? (
+                                      <CheckCircle2 className="w-4 h-4 text-emerald-600 dark:text-emerald-400" />
+                                    ) : st === 'in_progress' ? (
+                                      <CircleDot className="w-4 h-4 text-amber-600 dark:text-amber-400" />
+                                    ) : (
+                                      <Circle className="w-4 h-4 text-[var(--text-muted)]/50" />
+                                    )}
+                                  </div>
                                 </div>
 
-                                <h3 className="text-base font-bold group-hover:text-violet-500 transition-colors leading-snug">
+                                <h3 className="text-[15px] font-display font-bold text-[var(--text-primary)] group-hover:text-[var(--accent)] transition-colors leading-snug">
                                   {lesson.title}
                                 </h3>
                               </div>
 
-                              <div className="flex items-center justify-between pt-2.5 border-t border-zinc-200 dark:border-white/[0.08] text-xs">
-                                <span className="inline-flex items-center gap-1.5 text-zinc-500 dark:text-[#8B949E] font-mono">
-                                  <Clock className="w-3.5 h-3.5" /> {lesson.duration || lesson.estimatedMinutes || 15} phút • {lesson.questionCount || 5} câu
+                              <div className="flex items-center justify-between pt-2.5 border-t border-[var(--border)] text-xs">
+                                <span className="inline-flex items-center gap-1.5 text-[var(--text-muted)] font-mono tabular-nums">
+                                  <Clock className="w-3.5 h-3.5" />{' '}
+                                  {lesson.duration || lesson.estimatedMinutes || 15}p •{' '}
+                                  {lesson.questionCount || 5} câu
                                 </span>
-                                <span className="inline-flex items-center gap-1 font-bold text-violet-500">
-                                  <BookOpen className="w-3.5 h-3.5" /> Mở bài <ArrowRight className="w-3.5 h-3.5" />
+                                <span className="inline-flex items-center gap-1 font-bold text-[var(--accent)]">
+                                  <BookOpen className="w-3.5 h-3.5" /> Mở bài
                                 </span>
                               </div>
                             </button>
@@ -475,54 +511,57 @@ export default function Roadmap({
         </div>
       )}
 
-      {/* Drawer Tờ Phao Cẩm Nang */}
+      {/* Cheat-Sheet Slide-Over */}
       {cheatSheetOpen && (
         <div
-          className="fixed inset-0 z-50 bg-black/60 flex justify-end"
+          className="fixed inset-0 z-50 bg-black/50 flex justify-end"
           onClick={() => setCheatSheetOpen(false)}
           role="dialog"
           aria-modal="true"
         >
           <div
-            className="w-full max-w-2xl h-full bg-white dark:bg-[#121620] border-l border-zinc-200 dark:border-white/[0.08] flex flex-col overflow-hidden"
+            className="w-full max-w-2xl h-full bg-[var(--bg-surface)] border-l border-[var(--border)] flex flex-col overflow-hidden"
             onClick={(e) => e.stopPropagation()}
           >
-            <div className="px-5 py-4 border-b border-zinc-200 dark:border-white/[0.08] flex items-center justify-between gap-3">
+            <div className="px-5 py-4 border-b border-[var(--border)] flex items-center justify-between gap-3">
               <div>
-                <div className="text-[11px] font-mono font-bold text-cyan-500 uppercase">
-                  Tờ Phao Cẩm Nang Nhanh
+                <div className="text-[11px] font-mono font-bold text-[var(--accent)] uppercase">
+                  Tờ phao cẩm nang nhanh
                 </div>
-                <h2 className="text-lg font-extrabold">
-                  {cheatSheetData ? `${cheatSheetData.label} (${cheatSheetData.badge})` : 'Đang tải...'}
+                <h2 className="text-lg font-display font-extrabold text-[var(--text-primary)]">
+                  {cheatSheetData
+                    ? `${cheatSheetData.label} (${cheatSheetData.badge})`
+                    : 'Đang tải...'}
                 </h2>
               </div>
               <button
                 type="button"
                 onClick={() => setCheatSheetOpen(false)}
-                className="p-2 rounded-lg border border-zinc-200 dark:border-white/[0.08] hover:bg-zinc-100 dark:hover:bg-[#1A2030] cursor-pointer"
+                aria-label="Đóng tờ phao"
+                className="btn-secondary p-2 rounded-lg cursor-pointer"
               >
                 <X className="w-4 h-4" />
               </button>
             </div>
 
-            <div className="flex-1 overflow-y-auto p-5 space-y-5">
+            <div className="flex-1 overflow-y-auto p-5 space-y-4">
               {cheatSheetLoading ? (
-                <div className="py-12 text-center text-sm font-mono text-zinc-500">
+                <div className="py-12 text-center text-sm font-mono text-[var(--text-muted)]">
                   Đang nạp tờ phao...
                 </div>
               ) : cheatSheetData ? (
                 <>
                   {cheatSheetData.intro && (
-                    <div className="p-4 rounded-xl bg-zinc-50 dark:bg-[#0B0E14] border border-zinc-200 dark:border-white/[0.08] text-sm">
+                    <div className="studio-subtle p-4 text-sm">
                       <MathMarkdown content={cheatSheetData.intro} />
                     </div>
                   )}
                   {(cheatSheetData.topics || []).map((t, idx) => (
                     <div
                       key={idx}
-                      className="p-4 rounded-xl border border-zinc-200 dark:border-white/[0.08] space-y-2"
+                      className="studio-card p-4 space-y-2"
                     >
-                      <h3 className="text-sm font-extrabold text-violet-600 dark:text-violet-300">
+                      <h3 className="text-sm font-display font-bold text-[var(--accent)]">
                         {t.title}
                       </h3>
                       <MathMarkdown content={t.content} />
@@ -530,7 +569,7 @@ export default function Roadmap({
                   ))}
                 </>
               ) : (
-                <div className="py-12 text-center text-sm text-zinc-500">
+                <div className="py-12 text-center text-sm text-[var(--text-muted)]">
                   Chưa có dữ liệu tờ phao cho môn này.
                 </div>
               )}

@@ -1,27 +1,52 @@
+import { useMemo } from 'react';
 import ReactMarkdown from 'react-markdown';
 import remarkMath from 'remark-math';
 import rehypeKatex from 'rehype-katex';
+import {
+  sanitizeLessonMarkdown,
+  parseSafeTableRow,
+  slugifyHeading,
+} from '../utils/contentSanitizer';
 
 /**
- * Renders Markdown + LaTeX ($...$ and $$...$$) using react-markdown, remark-math, and rehype-katex.
- * Styled for both Obsidian Dark Mode and Crisp Light Mode.
+ * Renders Markdown + LaTeX ($...$ and $$...$$) cleanly with Swiss Academic typography,
+ * sanitized delimiters, pipe-safe GFM tables, and graceful KaTeX fallback (throwOnError: false).
  */
 export default function MathMarkdown({ content, className = '', inline = false }) {
-  if (!content || typeof content !== 'string') return null;
+  const { markdown } = useMemo(() => {
+    if (inline) {
+      return { markdown: typeof content === 'string' ? content : '' };
+    }
+    return sanitizeLessonMarkdown(content);
+  }, [content, inline]);
+
+  if (!markdown || typeof markdown !== 'string') return null;
 
   const components = {
-    h1: ({ children }) => (
-      <h1 className="mt-4 mb-2 text-xl font-extrabold tracking-tight text-slate-900 dark:text-white">
-        {children}
-      </h1>
-    ),
-    h2: ({ children }) => (
-      <h2 className="mt-4 mb-2 text-lg font-bold tracking-tight text-slate-900 dark:text-slate-100">
-        {children}
-      </h2>
-    ),
+    h1: ({ children }) => {
+      const id = slugifyHeading(String(children ?? ''));
+      return (
+        <h1
+          id={id}
+          className="mt-6 mb-2.5 text-xl font-bold tracking-tight text-[var(--text-primary)] scroll-mt-20"
+        >
+          {children}
+        </h1>
+      );
+    },
+    h2: ({ children }) => {
+      const id = slugifyHeading(String(children ?? ''));
+      return (
+        <h2
+          id={id}
+          className="mt-5 mb-2 text-lg font-bold tracking-tight text-[var(--text-primary)] scroll-mt-20"
+        >
+          {children}
+        </h2>
+      );
+    },
     h3: ({ children }) => (
-      <h3 className="mt-3 mb-1.5 text-base font-bold text-slate-900 dark:text-slate-100">
+      <h3 className="mt-4 mb-1.5 text-[15.5px] font-bold text-[var(--text-primary)]">
         {children}
       </h3>
     ),
@@ -29,29 +54,29 @@ export default function MathMarkdown({ content, className = '', inline = false }
       inline ? (
         <span>{children}</span>
       ) : (
-        <p className="leading-relaxed text-slate-700 dark:text-slate-300 [&:not(:last-child)]:mb-3">
+        <p className="leading-[1.75] text-[var(--text-secondary)] [&:not(:last-child)]:mb-3.5">
           {children}
         </p>
       ),
     strong: ({ children }) => (
-      <strong className="font-semibold text-slate-900 dark:text-white">{children}</strong>
+      <strong className="font-semibold text-[var(--text-primary)]">{children}</strong>
     ),
     em: ({ children }) => (
-      <em className="italic text-slate-800 dark:text-slate-200">{children}</em>
+      <em className="italic text-[var(--text-primary)]">{children}</em>
     ),
     ul: ({ children }) => (
-      <ul className="my-2.5 list-disc space-y-1.5 pl-5 text-slate-700 dark:text-slate-300">
+      <ul className="my-2.5 list-disc space-y-1.5 pl-5 text-[var(--text-secondary)]">
         {children}
       </ul>
     ),
     ol: ({ children }) => (
-      <ol className="my-2.5 list-decimal space-y-1.5 pl-5 text-slate-700 dark:text-slate-300">
+      <ol className="my-2.5 list-decimal space-y-1.5 pl-5 text-[var(--text-secondary)]">
         {children}
       </ol>
     ),
-    li: ({ children }) => <li className="leading-relaxed">{children}</li>,
+    li: ({ children }) => <li className="leading-[1.7]">{children}</li>,
     blockquote: ({ children }) => (
-      <blockquote className="my-3 rounded-r-xl border-l-4 border-violet-500 bg-violet-500/10 px-4 py-2.5 text-sm text-slate-700 dark:text-slate-200">
+      <blockquote className="my-4 rounded-lg border border-[var(--border)] bg-[var(--bg-subtle)] px-4 py-3 text-[15px] text-[var(--text-secondary)]">
         {children}
       </blockquote>
     ),
@@ -59,21 +84,26 @@ export default function MathMarkdown({ content, className = '', inline = false }
       const isBlock = Boolean(codeClassName && codeClassName.includes('language-'));
       if (isBlock) {
         return (
-          <code className={`font-mono ${codeClassName}`} {...props}>
+          <code className={`font-mono text-xs ${codeClassName}`} {...props}>
             {children}
           </code>
         );
       }
       return (
         <code
-          className="rounded-md border border-slate-200 dark:border-white/10 bg-slate-100 dark:bg-slate-800/80 px-1.5 py-0.5 font-mono text-[0.88em] text-violet-600 dark:text-violet-300"
+          className="rounded border border-[var(--border)] bg-[var(--bg-subtle)] px-1.5 py-0.5 font-mono text-[0.86em] text-[var(--accent)]"
           {...props}
         >
           {children}
         </code>
       );
     },
-    hr: () => <hr className="my-4 border-slate-200 dark:border-white/10" />,
+    pre: ({ children }) => (
+      <pre className="my-3 overflow-x-auto rounded-lg border border-[var(--border)] bg-[var(--bg-subtle)] p-3.5 font-mono text-xs text-[var(--text-primary)]">
+        {children}
+      </pre>
+    ),
+    hr: () => <hr className="my-5 border-[var(--border)]" />,
   };
 
   const Wrapper = inline ? 'span' : 'div';
@@ -82,7 +112,7 @@ export default function MathMarkdown({ content, className = '', inline = false }
     <ReactMarkdown
       key={key}
       remarkPlugins={[remarkMath]}
-      rehypePlugins={[rehypeKatex]}
+      rehypePlugins={[[rehypeKatex, { throwOnError: false, strict: false }]]}
       components={components}
     >
       {text}
@@ -91,14 +121,14 @@ export default function MathMarkdown({ content, className = '', inline = false }
 
   if (inline) {
     return (
-      <Wrapper className={`math-markdown text-[15px] leading-relaxed ${className}`}>
-        {renderMarkdownSegment(content, 'inline')}
+      <Wrapper className={`math-markdown leading-relaxed ${className}`}>
+        {renderMarkdownSegment(markdown, 'inline')}
       </Wrapper>
     );
   }
 
-  // Split content into prose segments and GFM Markdown table blocks
-  const lines = content.split(/\r?\n/);
+  // Split content into prose segments and pipe-safe GFM Markdown table blocks
+  const lines = markdown.split(/\r?\n/);
   const blocks = [];
   let i = 0;
   let proseBuf = [];
@@ -119,31 +149,10 @@ export default function MathMarkdown({ content, className = '', inline = false }
         bodyLines.push(lines[i]);
         i += 1;
       }
-      const parseCells = (row) => {
-        const trimmed = row.trim().replace(/^\|/, '').replace(/\|$/, '');
-        const cells = [];
-        let current = '';
-        let inMath = false;
-        for (let idx = 0; idx < trimmed.length; idx += 1) {
-          const ch = trimmed[idx];
-          const prev = idx > 0 ? trimmed[idx - 1] : '';
-          if (ch === '$' && prev !== '\\') {
-            inMath = !inMath;
-            current += ch;
-          } else if (ch === '|' && !inMath && prev !== '\\') {
-            cells.push(current.trim());
-            current = '';
-          } else {
-            current += ch;
-          }
-        }
-        cells.push(current.trim());
-        return cells;
-      };
       blocks.push({
         type: 'table',
-        headers: parseCells(headerLine),
-        rows: bodyLines.map(parseCells),
+        headers: parseSafeTableRow(headerLine),
+        rows: bodyLines.map(parseSafeTableRow),
       });
     } else {
       proseBuf.push(lines[i]);
@@ -155,22 +164,24 @@ export default function MathMarkdown({ content, className = '', inline = false }
   }
 
   return (
-    <Wrapper className={`math-markdown text-[15px] leading-relaxed [&_.katex-display]:overflow-x-auto [&_.katex-display]:overflow-y-hidden [&_.katex-display]:py-1 ${className}`}>
+    <Wrapper
+      className={`math-markdown text-[15.5px] leading-[1.72] [&_.katex-display]:overflow-x-auto [&_.katex-display]:overflow-y-hidden [&_.katex-display]:py-1.5 ${className}`}
+    >
       {blocks.map((block, idx) =>
         block.type === 'prose' ? (
           renderMarkdownSegment(block.text, `prose-${idx}`)
         ) : (
           <div
             key={`table-${idx}`}
-            className="my-3 overflow-x-auto rounded-xl border border-slate-200 dark:border-white/15"
+            className="my-4 overflow-x-auto rounded-lg border border-[var(--border)] bg-[var(--bg-surface)]"
           >
-            <table className="w-full border-collapse text-left text-xs sm:text-sm">
+            <table className="w-full border-collapse text-left text-xs sm:text-sm tabular">
               <thead>
-                <tr className="bg-slate-100 dark:bg-slate-800/80 border-b border-slate-200 dark:border-white/15">
+                <tr className="bg-[var(--bg-subtle)] border-b border-[var(--border)]">
                   {block.headers.map((h, hIdx) => (
                     <th
                       key={hIdx}
-                      className="px-3 py-2.5 font-bold text-slate-900 dark:text-white border-r last:border-r-0 border-slate-200 dark:border-white/10"
+                      className="px-3.5 py-2.5 font-semibold text-[var(--text-primary)] border-r last:border-r-0 border-[var(--border)]"
                     >
                       {renderMarkdownSegment(h, `th-${idx}-${hIdx}`)}
                     </th>
@@ -181,12 +192,12 @@ export default function MathMarkdown({ content, className = '', inline = false }
                 {block.rows.map((row, rIdx) => (
                   <tr
                     key={rIdx}
-                    className="border-b last:border-b-0 border-slate-200 dark:border-white/10 odd:bg-white/60 even:bg-slate-50/60 dark:odd:bg-slate-950/40 dark:even:bg-slate-900/40"
+                    className="border-b last:border-b-0 border-[var(--border)] hover:bg-[var(--bg-subtle)]/50 transition-colors"
                   >
                     {row.map((cell, cIdx) => (
                       <td
                         key={cIdx}
-                        className="px-3 py-2 align-top text-slate-700 dark:text-slate-300 border-r last:border-r-0 border-slate-200 dark:border-white/10"
+                        className="px-3.5 py-2.5 align-top text-[var(--text-secondary)] border-r last:border-r-0 border-[var(--border)]"
                       >
                         {renderMarkdownSegment(cell, `td-${idx}-${rIdx}-${cIdx}`)}
                       </td>
