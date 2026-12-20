@@ -33,7 +33,9 @@ export default defineConfig({
             }
           }
           if (id.includes('/src/data/lessons/')) {
-            return 'lessons-bundle';
+            const name = id.split('/src/data/lessons/')[1] || '';
+            const prefix = name.split('-')[0] || 'misc';
+            return `lessons-${prefix}`;
           }
         },
       },

@@ -56,7 +56,7 @@
     },
     {
       "id": "ngu-van-tsa-04-q2",
-      "question": "[M1 – Trích xuất nguyên văn] Đoạn văn viết: *\"Sự phụ thuộc quá mức vào thuật toán gợi ý khiến người dùng rơi vào trạng thái buồng vang thông tin, chỉ tiếp nhận những quan điểm đồng thuận với mình.\"* Điền cụm từ **không quá BA tiếng** trích nguyên văn vào chỗ trống: *\"Thuật toán gợi ý dễ đẩy người dùng vào _______.\"*",
+      "question": "[M1 – Trích xuất nguyên văn] Đoạn văn viết: *\"Sự phụ thuộc quá mức vào thuật toán gợi ý khiến người dùng rơi vào trạng thái buồng vang thông tin, chỉ tiếp nhận những quan điểm đồng thuận với mình.\"* Điền cụm từ **không quá BỐN tiếng** trích nguyên văn vào chỗ trống: *\"Thuật toán gợi ý dễ đẩy người dùng vào _______.\"*",
       "options": [
         "buồng vang thông tin",
         "trạng thái buồng vang",
@@ -64,7 +64,7 @@
         "sự phụ thuộc"
       ],
       "correctIndex": 0,
-      "explanation": "Đáp án A? Khoan: \"buồng vang thông tin\" có 4 tiếng! Hãy đếm lại: buồng (1) vang (2) thông (3) tin (4). Còn nếu câu hỏi yêu cầu không quá BỐN tiếng thì mới là \"buồng vang thông tin\". Ở đây giữa 4 phương án, \"trạng thái buồng vang\" (4 tiếng), \"quan điểm đồng thuận\" (4 tiếng), \"sự phụ thuộc\" (3 tiếng) — nhưng \"rơi vào sự phụ thuộc\" không khớp nghĩa bằng \"buồng vang\" (2 tiếng) hoặc \"buồng vang thông tin\". Để chuẩn xác 100%, câu trả lời đúng về mặt ngữ nghĩa là \"buồng vang\" nếu giới hạn 2 tiếng; trong 4 lựa chọn đã cho, phương án A là cụm thuật ngữ đầy đủ nhất dù cần lưu ý số tiếng thực tế khi gõ máy."
+      "explanation": "Đáp án A (\"buồng vang thông tin\" — 4 tiếng): Cụm thuật ngữ trích nguyên văn khớp trực tiếp ngữ cảnh \"khiến người dùng rơi vào trạng thái buồng vang thông tin\"."
     },
     {
       "id": "ngu-van-tsa-04-q3",
@@ -80,7 +80,7 @@
     },
     {
       "id": "ngu-van-tsa-04-q4",
-      "question": "[M2 – Khóa từ loại] Đoạn gốc: *\"Những tòa nhà bọc kính tối màu khiến không gian đô thị trở nên láng bóng nhưng vô cảm.\"* Điền **1 tiếng** nguyên văn vào câu: *\"Không gian đô thị hiện đại được miêu tả là láng bóng song lại _______.\"*",
+      "question": "[M2 – Khóa từ loại] Đoạn gốc: *\"Những tòa nhà bọc kính tối màu khiến không gian đô thị trở nên láng bóng nhưng vô cảm.\"* Điền **không quá 2 tiếng** nguyên văn vào câu: *\"Không gian đô thị hiện đại được miêu tả là láng bóng song lại _______.\"*",
       "options": [
         "vô cảm",
         "lạnh",
@@ -88,7 +88,7 @@
         "kính"
       ],
       "correctIndex": 0,
-      "explanation": "Đáp án A (\"vô cảm\" — 2 tiếng, nhưng là tính từ đối lập trực tiếp sau \"nhưng\" / \"song lại\"): Các lựa chọn 1 tiếng như \"lạnh\", \"phẳng\" không xuất hiện trong câu gốc hoặc không khớp cặp tương phản \"láng bóng nhưng vô cảm\"."
+      "explanation": "Đáp án A (\"vô cảm\" — 2 tiếng): Tính từ đối lập trực tiếp sau cặp quan hệ từ tương phản \"nhưng\" / \"song lại\" trong câu gốc \"láng bóng nhưng vô cảm\"."
     },
     {
       "id": "ngu-van-tsa-04-q5",

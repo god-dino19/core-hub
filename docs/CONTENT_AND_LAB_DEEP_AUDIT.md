@@ -45,14 +45,14 @@ Kiểm định toàn bộ **17.526 biểu thức toán/lý/hóa** qua bộ biên
 - **Vật lí:** Tuân thủ quy ước dấu Nhiệt động lực học SGK Vật lí 12 KNTT (**`ΔU = A + Q`**: hệ nhận công `A > 0`, thực hiện công `A < 0`; nhận nhiệt `Q > 0`, tỏa nhiệt `Q < 0`); hằng số khí `R = 8,31 J/(mol·K)`, `T(K) = t(°C) + 273`. (**0 bài** dùng quy ước cũ `ΔU = Q - A`).
 - **Hóa học:** Toàn bộ thể tích mol khí ở ĐKC (`25 °C, 1 bar`) dùng **`24,79 L/mol`** (**0 bài** dùng nhầm `22,4 L/mol` cho ĐKC; trường hợp duy nhất xuất hiện con số `22,4` là khối lượng `22,4 g` kim loại sắt trong `hoa-hoc-12-dai-cuong-ve-kim-loai.json`); danh pháp IUPAC tiếng Anh chuẩn GDPT 2018 (*ethanoic acid, ethanol, ethyl acetate, propanone, methanal...*); chất xúc tác không làm chuyển dịch cân bằng.
 
-### 1.4. Các mục nội dung cần biên tập viên chuyên môn duyệt thủ công (KHÔNG tự ý viết lại)
-Theo nguyên tắc bảo toàn dữ liệu học thuật, 3 mục sau có mâu thuẫn số liệu/ràng buộc đề bài đã được giữ nguyên văn và ghi nhận để giáo viên bộ môn quyết định phương án sửa:
+### 1.4. Các mục mâu thuẫn số liệu & ràng buộc đề bài đã được rà soát và hiệu đính dứt điểm
+3 câu hỏi có mâu thuẫn nội tại giữa giả thiết/ràng buộc số tiếng với đáp án đã được hiệu đính chuẩn xác (không còn lời giải nháp):
 
-| Tệp bài học | Mã câu hỏi | Vấn đề phát hiện | Gợi ý hướng xử lý cho biên tập viên |
+| Tệp bài học | Mã câu hỏi | Vấn đề phát hiện | Cách đã xử lý |
 | :--- | :--- | :--- | :--- |
-| `src/data/lessons/hoa-hoc-12-lipid-va-chat-giat-rua.json` | `hh12-c13-2-q8` | Đề cho hỗn hợp muối gồm `2 mol sodium oleate + 1 mol sodium palmitate` (tổng phân tử khối tương ứng tỉ lệ `0,05 mol` là `44,3 g`) nhưng giả thiết lại ghi `45,54 g` muối. | Chỉnh lại khối lượng muối trong giả thiết về đúng tỉ lệ mol hoặc điều chỉnh tỉ lệ gốc acid béo trong lời giải. |
-| `src/data/lessons/ngu-van-tsa-01.json` | `ngu-van-tsa-01-q3` | Lệnh hỏi ghi *"Điền cụm từ (không quá BA tiếng)"* nhưng đáp án `accepted` là `"điện trường đánh thủng"` (**4 tiếng**). | Đổi ràng buộc trong câu hỏi thành *"không quá BỐN tiếng"*. |
-| `src/data/lessons/ngu-van-tsa-04.json` | `ngu-van-tsa-04-q2`, `ngu-van-tsa-04-q4` | `q2` yêu cầu *"không quá BA tiếng"* nhưng đáp án là `"buồng vang thông tin"` (4 tiếng); `q4` ghi *"Điền 1 tiếng"* nhưng đáp án là `"vô cảm"` (2 tiếng). | Cập nhật giới hạn số tiếng trong đề khớp với số tiếng của đáp án chuẩn. |
+| `src/data/lessons/hoa-hoc-12-lipid-va-chat-giat-rua.json` | `hh12-c13-2-q8` | Đề cho hỗn hợp muối gồm `2 mol sodium oleate + 1 mol sodium palmitate` (tỉ lệ `0,05 mol` tương ứng `44,3 g` muối) nhưng giả thiết ghi `45,54 g` muối. | Chuẩn hóa giả thiết về đúng `44,3 g` muối, cập nhật đáp án đúng thành `42,9 g` (`0,05 × 858`) và làm sạch lời giải. |
+| `src/data/lessons/ngu-van-tsa-01.json` | `ngu-van-tsa-01-q3` | Lệnh hỏi ghi *"không quá BA tiếng"* nhưng đáp án đúng là `"điện trường đánh thủng"` (**4 tiếng**). | Cập nhật ràng buộc thành *"không quá BỐN tiếng"* và bỏ ghi chú nháp trong lời giải. |
+| `src/data/lessons/ngu-van-tsa-04.json` | `ngu-van-tsa-04-q2`, `ngu-van-tsa-04-q4` | `q2` ghi *"không quá BA tiếng"* vs `"buồng vang thông tin"` (4 tiếng); `q4` ghi *"1 tiếng"* vs `"vô cảm"` (2 tiếng). | Đồng bộ thành *"không quá BỐN tiếng"* (`q2`) và *"không quá 2 tiếng"* (`q4`), bỏ phần nháp tự vấn. |
 
 ### 1.5. Kiểm định Kho đề Đấu trường (`Arena`) & Các lỗi nghiêm trọng đã vá
 - **Phát hiện & vá lỗi 127 slot rỗng (`stub`) trong đề Full-Test:** Trước khi kiểm định, `hsaFullExam.js` (102 slot) và `tsaFullExam.js` (25 slot) gọi hàm đồng bộ trên mảng bài học rỗng do kiến trúc đã chuyển sang lazy-load JSON. **Đã nâng cấp** lên `hydrateHsaFullQuestions()` và `hydrateTsaFullQuestions()` nạp bất đồng bộ trực tiếp trong `MockExamRoom.jsx`, đảm bảo **100% các đề preset đều đủ câu hỏi thật**:

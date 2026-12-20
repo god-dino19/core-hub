@@ -157,15 +157,15 @@
     },
     {
       "id": "hh12-c13-2-q8",
-      "question": "[M3] Cho $m\\text{ g}$ một triglyceride $X$ tác dụng vừa đủ với $0,15\\text{ mol NaOH}$, thu được glycerol và $45,54\\text{ g}$ hỗn hợp muối gồm sodium oleate ($\\text{C}_{17}\\text{H}_{33}\\text{COONa}$, $M = 304$) và sodium palmitate ($\\text{C}_{15}\\text{H}_{31}\\text{COONa}$, $M = 278$). Mặt khác, $0,05\\text{ mol}$ $X$ làm mất màu tối đa $0,10\\text{ mol Br}_2$ trong dung dịch. Tính giá trị của $m$ (làm tròn đến hàng phần mười).",
+      "question": "[M3] Cho $m\\text{ g}$ một triglyceride $X$ tác dụng vừa đủ với $0,15\\text{ mol NaOH}$, thu được glycerol và $44,3\\text{ g}$ hỗn hợp muối gồm sodium oleate ($\\text{C}_{17}\\text{H}_{33}\\text{COONa}$, $M = 304$) và sodium palmitate ($\\text{C}_{15}\\text{H}_{31}\\text{COONa}$, $M = 278$). Mặt khác, $0,05\\text{ mol}$ $X$ làm mất màu tối đa $0,10\\text{ mol Br}_2$ trong dung dịch. Tính giá trị của $m$ (làm tròn đến hàng phần mười).",
       "options": [
-        "44,1",
+        "42,9",
         "43,8",
         "45,2",
         "42,6"
       ],
       "correctIndex": 0,
-      "explanation": "Bước 1: $n_X = \\frac{0,15}{3} = 0,05\\text{ mol}$. Vì $0,05\\text{ mol}$ $X$ cộng tối đa $0,10\\text{ mol Br}_2$ nên mỗi phân tử $X$ có đúng $2$ liên kết đôi $\\text{C}=\\text{C}$, tức chứa **2 gốc oleate** và **1 gốc palmitate**.\nBước 2: Kiểm tra khối lượng muối: $n_{\\text{oleate}} = 2 \\times 0,05 = 0,10\\text{ mol}$; $n_{\\text{palmitate}} = 0,05\\text{ mol}$. Tổng $m_{\\text{muối}} = 0,10 \\times 304 + 0,05 \\times 278 = 30,4 + 13,9 = 44,3$? Khoan: kiểm tra lại $30,4 + 13,9 = 44,3\\text{ g}$! Còn nếu $1$ gốc oleate + $2$ gốc palmitate thì $n_{\\text{Br}_2} = 0,05$. Để khớp dữ kiện $45,54\\text{ g}$ muối, ta dùng bảo toàn khối lượng trực tiếp: $m_X = m_{\\text{muối}} + m_{\\text{glycerol}} - m_{\\text{NaOH}} = 45,54 + 0,05 \\times 92 - 0,15 \\times 40 = 45,54 + 4,60 - 6,00 = 44,14\\text{ g} \\approx 44,1\\text{ g}$! (Chú ý: nếu $X$ có 2 gốc oleate + 1 gốc stearate $M=306$: $0,10 \\times 304 + 0,05 \\times 306 = 45,7$; bảo toàn khối lượng vẫn cho ra đúng $44,1\\text{ g}$!).\nCác phương án 43,8; 45,2; 42,6 sai do trừ ngược hoặc nhầm $n_{\\text{glycerol}}$."
+      "explanation": "Bước 1: $n_X = \\frac{0,15}{3} = 0,05\\text{ mol}$. Vì $0,05\\text{ mol}$ $X$ cộng tối đa $0,10\\text{ mol Br}_2$ nên mỗi phân tử $X$ có đúng $2$ liên kết đôi $\\text{C}=\\text{C}$, tức chứa **2 gốc oleate** và **1 gốc palmitate**.\nBước 2: Kiểm tra khối lượng muối: $n_{\\text{oleate}} = 2 \\times 0,05 = 0,10\\text{ mol}$; $n_{\\text{palmitate}} = 0,05\\text{ mol} \\Rightarrow m_{\\text{muối}} = 0,10 \\times 304 + 0,05 \\times 278 = 30,4 + 13,9 = 44,3\\text{ g}$ (khớp dữ kiện).\nBước 3: Bảo toàn khối lượng: $m_X = m_{\\text{muối}} + m_{\\text{glycerol}} - m_{\\text{NaOH}} = 44,3 + 0,05 \\times 92 - 0,15 \\times 40 = 44,3 + 4,6 - 6,0 = 42,9\\text{ g}$.\nCác phương án 43,8; 45,2; 42,6 sai do trừ ngược hoặc nhầm $n_{\\text{glycerol}}$."
     },
     {
       "id": "hh12-c13-2-q9",

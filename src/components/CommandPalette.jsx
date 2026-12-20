@@ -14,6 +14,7 @@ import {
 } from 'lucide-react';
 import { LESSONS_META } from '../data/lessons';
 import { SUBJECT_MAP } from '../data/subjects';
+import { WORKSHOP_PLUGINS } from '../features/workshop/registry';
 import { PROBLEM_SIGNALS, SIGNAL_SUBJECT_LABELS } from '../data/problemSignals';
 
 function stripAccents(str) {
@@ -83,9 +84,8 @@ export default function CommandPalette({ isOpen, onClose, onSelectAction }) {
     Promise.all([
       import('../data/playbookData'),
       import('../features/exam/hsaVietnameseExam'),
-      import('../features/workshop/registry'),
     ])
-      .then(([playbookMod, hvMod, regMod]) => {
+      .then(([playbookMod, hvMod]) => {
         if (cancelled) return;
         const topics = [];
         for (const subj of playbookMod.PLAYBOOK_SUBJECTS || []) {
@@ -119,7 +119,7 @@ export default function CommandPalette({ isOpen, onClose, onSelectAction }) {
           target: { space: 'labs', labId: 'language-error-surgeon', presetId: 'han-viet-trap' },
         }));
         const labs = [];
-        for (const p of regMod.WORKSHOP_PLUGINS || []) {
+        for (const p of WORKSHOP_PLUGINS || []) {
           const presetLabels = (p.presets || []).map((pr) => pr.label).join(' ');
           labs.push({
             kind: 'lab',
