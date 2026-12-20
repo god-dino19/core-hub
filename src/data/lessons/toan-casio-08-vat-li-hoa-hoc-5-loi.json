@@ -25,17 +25,17 @@
     {
       "label": "Phân dạng & Ví dụ mẫu — Dạng 1: Giải hệ phương trình bảo toàn Hóa học 3–4 ẩn (Equation)",
       "latex": "\\begin{cases} \\sum n_i = n_{\\text{hh}} \\\\ \\sum M_i n_i = m_{\\text{hh}} \\\\ \\sum k_i n_i = n_e \\end{cases} \\xrightarrow{\\text{Simul Equation (3 Unknowns)}} (x, y, z)",
-      "note": "**Phương pháp 3 bước:** Bước 1: Lập đủ 3 phương trình tuyến tính từ các định luật bảo toàn (số mol hỗn hợp, bảo toàn khối lượng, bảo toàn electron hoặc bảo toàn điện tích). Bước 2: Mở `MENU 9 → 1 → 3` (580) hoặc `HOME → Equation → Simul Equation → 3 Unknowns` (880), nhập chính xác ma trận hệ số. Bước 3: Bấm `=` / `EXE` đọc nghiệm $(x, y, z)$ và kiểm tra tất cả nghiệm đều dương.\\n\\n"
+      "note": "**Phương pháp 3 bước:** Bước 1: Lập đủ 3 phương trình tuyến tính từ các định luật bảo toàn (số mol hỗn hợp, bảo toàn khối lượng, bảo toàn electron hoặc bảo toàn điện tích). Bước 2: Mở `MENU 9 → 1 → 3` (580) hoặc `HOME → Equation → Simul Equation → 3 Unknowns` (880), nhập chính xác ma trận hệ số. Bước 3: Bấm `=` / `EXE` đọc nghiệm $(x, y, z)$ và kiểm tra tất cả nghiệm đều dương."
     },
     {
       "label": "Phân dạng & Ví dụ mẫu — Dạng 2: Tra hằng số Vật lí (CONST) và quy đổi đơn vị SI (CONV)",
       "latex": "E = \\frac{hc}{\\lambda} \\;(\\text{J}) \\xrightarrow{\\text{CONV: J} \\to \\text{eV}} E\\;(\\text{eV})",
-      "note": "**Phương pháp 3 bước:** Bước 1: Gọi trực tiếp các hằng số chuẩn ($h, c, e, N_A, R, k$) bằng `[SHIFT] [7]` (`CONST` trên 580) hoặc `[CATALOG] → Scientific Const` (880) để không gõ thiếu chữ số. Bước 2: Tính toán đại lượng theo hệ đơn vị chuẩn SI ($\text{J}, \\text{m}, \\text{s}, \\text{Pa}$). Bước 3: Dùng `[SHIFT] [8]` (`CONV` trên 580) hoặc `[CATALOG] → Unit Conversion` (880) để quy đổi sang đơn vị đề yêu cầu ($\\text{eV}, \\text{atm}, \\text{mmHg}$).\\n\\n"
+      "note": "**Phương pháp 3 bước:** Bước 1: Gọi trực tiếp các hằng số chuẩn ($h, c, e, N_A, R, k$) bằng `[SHIFT] [7]` (`CONST` trên 580) hoặc `[CATALOG] → Scientific Const` (880) để không gõ thiếu chữ số. Bước 2: Tính toán đại lượng theo hệ đơn vị chuẩn SI ($\text{J}, \\text{m}, \\text{s}, \\text{Pa}$). Bước 3: Dùng `[SHIFT] [8]` (`CONV` trên 580) hoặc `[CATALOG] → Unit Conversion` (880) để quy đổi sang đơn vị đề yêu cầu ($\\text{eV}, \\text{atm}, \\text{mmHg}$)."
     },
     {
       "label": "Phân dạng & Ví dụ mẫu — Dạng 3: Tránh 5 lỗi bấm máy chết người trong phòng thi",
       "latex": "\\text{Rad/Deg} \\neq \\text{đề} \\quad | \\quad \\text{Làm tròn sớm} \\quad | \\quad \\text{Frequency: OFF} \\quad | \\quad \\text{Step thô} \\quad | \\quad \\text{SOLVE mẫu } 0",
-      "note": "**Phương pháp 3 bước:** Bước 1: Trước khi bấm bài Lượng giác/Vi tích phân, liếc thanh trạng thái xác nhận `R` hay `D`; trước khi bấm Thống kê ghép nhóm, xác nhận `Freq` đang `ON`. Bước 2: Mọi kết quả trung gian dài đều phải lưu vào `A, B, C` (`STO` / `VARIABLE`), tuyệt đối không tự làm tròn giữa chừng. Bước 3: Khi quét `TABLE` luôn dùng `Step = (End - Start)/44`, và khi `SOLVE` luôn chọn `x0` nằm trong tập xác định.\\n\\n"
+      "note": "**Phương pháp 3 bước:** Bước 1: Trước khi bấm bài Lượng giác/Vi tích phân, liếc thanh trạng thái xác nhận `R` hay `D`; trước khi bấm Thống kê ghép nhóm, xác nhận `Freq` đang `ON`. Bước 2: Mọi kết quả trung gian dài đều phải lưu vào `A, B, C` (`STO` / `VARIABLE`), tuyệt đối không tự làm tròn giữa chừng. Bước 3: Khi quét `TABLE` luôn dùng `Step = (End - Start)/44`, và khi `SOLVE` luôn chọn `x0` nằm trong tập xác định."
     }
   ],
   "hsaStream": {
@@ -49,7 +49,7 @@
     "focus": "Trọng tâm TSA: Quy đổi đơn vị chuẩn SI bằng `CONV` và giữ đúng chữ số có nghĩa (CSCN).",
     "tips": [
       "Khi tính động năng/bước sóng de Broglie hay năng lượng photon, gọi trực tiếp $h, c, e$ từ `CONST` để đảm bảo độ chính xác đến 4–5 CSCN.",
-      "**Tối ưu Casio 580VN X ↔ 880BTG:** Thành thạo `TABLE` quét nghiệm/tích phân khuyết tham số, `STO -> A` cho xác suất Bayes, `Vector` cho $Oxyz$, `Statistics` ($sigma_x$) cho mẫu ghép nhóm, và `PreAns` cho dãy truy hồi."
+      "**Tối ưu Casio 580VN X ↔ 880BTG:** Thành thạo `TABLE` quét nghiệm/tích phân khuyết tham số, `STO -> A` cho xác suất Bayes, `Vector` cho $Oxyz$, `Statistics` ($\\sigma_x$) cho mẫu ghép nhóm, và `PreAns` cho dãy truy hồi."
     ],
     "miniExample": "Đổi $1\\text{ atm} = 101325\\text{ Pa}$ hoặc $1\\text{ eV} = 1{,}602176634\\times 10^{-19}\\text{ J}$ trực tiếp qua `CONV`."
   },

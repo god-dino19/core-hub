@@ -439,9 +439,11 @@ export default function Geometry3DStudioLab({
         </div>
         <div className="studio-subtle p-3 space-y-1.5">
           <div className="flex justify-between text-xs font-semibold">
-            <span className="text-[var(--text-secondary)]">Chiều cao h</span>
+            <span className="text-[var(--text-secondary)]">
+              {presetId === 'cube-oxyz' ? 'Chiều cao h (= cạnh a)' : 'Chiều cao h'}
+            </span>
             <span className="font-mono font-bold tabular-nums text-[var(--text-primary)]">
-              h = {heightH.toFixed(1)}
+              h = {(presetId === 'cube-oxyz' ? sideA : heightH).toFixed(1)}
             </span>
           </div>
           <input
@@ -449,10 +451,16 @@ export default function Geometry3DStudioLab({
             min={1}
             max={5}
             step={0.2}
-            value={heightH}
+            disabled={presetId === 'cube-oxyz'}
+            value={presetId === 'cube-oxyz' ? sideA : heightH}
             onChange={(e) => setHeightH(Number(e.target.value))}
-            className="w-full studio-slider"
+            className="w-full studio-slider disabled:opacity-45"
           />
+          {presetId === 'cube-oxyz' && (
+            <div className="text-[10px] font-mono text-[var(--text-muted)]">
+              Hình lập phương luôn có h = a.
+            </div>
+          )}
         </div>
       </div>
 

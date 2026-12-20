@@ -27,17 +27,17 @@
     {
       "label": "Phân dạng & Ví dụ mẫu — Dạng 1: Đọc Box-Plot (Hộp râu) & Phát hiện giá trị ngoại lệ (Outlier)",
       "latex": "\\Delta_Q = Q_3 - Q_1 \\implies \\text{Miền bình thường: } [Q_1 - 1{,}5\\Delta_Q;\\; Q_3 + 1{,}5\\Delta_Q]",
-      "note": "**Phương pháp 3 bước:** Bước 1: Đọc 5 mốc từ trái sang phải (hoặc dưới lên trên) của Box-Plot: $\\text{Min} - Q_1 - Q_2\\text{ (Trung vị)} - Q_3 - \\text{Max}$. Bước 2: Tính khoảng biến thiên $R = \\text{Max} - \\text{Min}$ và khoảng tứ phân vị $\\Delta_Q = Q_3 - Q_1$ (độ dài phần hộp). Bước 3: Tính hai ngưỡng $L = Q_1 - 1{,}5\\Delta_Q$ và $U = Q_3 + 1{,}5\\Delta_Q$; mọi điểm nằm ngoài $[L; U]$ đều là giá trị ngoại lệ.\\n\\n"
+      "note": "**Phương pháp 3 bước:** Bước 1: Đọc 5 mốc từ trái sang phải (hoặc dưới lên trên) của Box-Plot: $\\text{Min} - Q_1 - Q_2\\text{ (Trung vị)} - Q_3 - \\text{Max}$. Bước 2: Tính khoảng biến thiên $R = \\text{Max} - \\text{Min}$ và khoảng tứ phân vị $\\Delta_Q = Q_3 - Q_1$ (độ dài phần hộp). Bước 3: Tính hai ngưỡng $L = Q_1 - 1{,}5\\Delta_Q$ và $U = Q_3 + 1{,}5\\Delta_Q$; mọi điểm nằm ngoài $[L; U]$ đều là giá trị ngoại lệ."
     },
     {
       "label": "Phân dạng & Ví dụ mẫu — Dạng 2: Phân tích Biểu đồ Tròn / Cột chồng (Bẫy % vs Giá trị tuyệt đối)",
       "latex": "\\text{Giá trị tuyệt đối} = \\text{Tỉ trọng (\\%)} \\times \\text{Tổng quy mô năm đó}",
-      "note": "**Phương pháp 3 bước:** Bước 1: Đọc kỹ đơn vị trục tung/nhãn số liệu (là `%` hay `triệu đồng / người`) và tổng quy mô $T_1, T_2$ của từng năm/đối tượng. Bước 2: Quy đổi mọi tỉ trọng `%` về giá trị tuyệt đối $G_i = p_i\\% \\times T_i$ trước khi so sánh tăng/giảm. Bước 3: Tính tỉ lệ thay đổi $\\frac{G_2 - G_1}{G_1} \\times 100\\%$ (tránh nhầm với hiệu phần trăm $p_2\\% - p_1\\%$).\\n\\n"
+      "note": "**Phương pháp 3 bước:** Bước 1: Đọc kỹ đơn vị trục tung/nhãn số liệu (là `%` hay `triệu đồng / người`) và tổng quy mô $T_1, T_2$ của từng năm/đối tượng. Bước 2: Quy đổi mọi tỉ trọng `%` về giá trị tuyệt đối $G_i = p_i\\% \\times T_i$ trước khi so sánh tăng/giảm. Bước 3: Tính tỉ lệ thay đổi $\\frac{G_2 - G_1}{G_1} \\times 100\\%$ (tránh nhầm với hiệu phần trăm $p_2\\% - p_1\\%$)."
     },
     {
       "label": "Phân dạng & Ví dụ mẫu — Dạng 3: Nội suy Tứ phân vị $Q_1, Q_2, Q_3$ & So sánh Độ lệch chuẩn mẫu ghép nhóm",
       "latex": "Q_r = u_m + \\frac{\\frac{rN}{4} - C}{n_m}\\cdot(u_{m+1} - u_m) \\quad (r \\in \\{1, 2, 3\\})",
-      "note": "**Phương pháp 3 bước:** Bước 1: Tính tổng tần số $N$ và vị trí mục tiêu $\\frac{rN}{4}$ ($r=1$ cho $Q_1$, $r=2$ cho $Q_2$, $r=3$ cho $Q_3$). Bước 2: Cộng dồn tần số tích lũy để xác định nhóm $[u_m; u_{m+1})$ đầu tiên có tích lũy $\\ge \\frac{rN}{4}$; lấy $C$ là tích lũy của các nhóm đứng trước nó. Bước 3: Thay vào công thức nội suy tuyến tính (hoặc dùng `1-Var` trên Casio nếu cần tính nhanh $\\bar{x}, \\sigma_x$).\\n\\n"
+      "note": "**Phương pháp 3 bước:** Bước 1: Tính tổng tần số $N$ và vị trí mục tiêu $\\frac{rN}{4}$ ($r=1$ cho $Q_1$, $r=2$ cho $Q_2$, $r=3$ cho $Q_3$). Bước 2: Cộng dồn tần số tích lũy để xác định nhóm $[u_m; u_{m+1})$ đầu tiên có tích lũy $\\ge \\frac{rN}{4}$; lấy $C$ là tích lũy của các nhóm đứng trước nó. Bước 3: Thay vào công thức nội suy tuyến tính (hoặc dùng `1-Var` trên Casio nếu cần tính nhanh $\\bar{x}, \\sigma_x$)."
     }
   ],
   "tsaStream": {

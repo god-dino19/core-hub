@@ -1,16 +1,44 @@
 import { useState } from 'react';
 import MathMarkdown from '../../components/MathMarkdown';
-import { CheckCircle2, XCircle, RotateCcw, Lightbulb, AlertTriangle } from 'lucide-react';
+import {
+  CheckCircle2,
+  XCircle,
+  RotateCcw,
+  Lightbulb,
+  AlertTriangle,
+  Radar,
+  BookOpen,
+  FlaskConical,
+} from 'lucide-react';
+import { PROBLEM_SIGNAL_MAP } from '../../data/problemSignals';
 import {
   isQuestionCorrect,
   getQuestionScore,
   getTrueFalseCorrectCount,
 } from './examUtils';
 
-export default function QuestionRenderer({ question, value, onChange, showSolution = false }) {
+export default function QuestionRenderer({
+  question,
+  value,
+  onChange,
+  showSolution = false,
+  onOpenSignal,
+  onOpenLesson,
+  onOpenLab,
+}) {
   const [dragToken, setDragToken] = useState(null);
 
   if (!question) return null;
+
+  // Zero-spoiler rule: signal data is only read when the solution is revealed.
+  const primarySignal =
+    showSolution && question.primarySignalId ? PROBLEM_SIGNAL_MAP[question.primarySignalId] || null : null;
+  const triggerPhrases =
+    showSolution && Array.isArray(question.triggerPhrases) ? question.triggerPhrases : [];
+  const promptHighlights =
+    showSolution && triggerPhrases.length > 0
+      ? triggerPhrases.map((p) => ({ phrase: p, signalId: primarySignal?.id }))
+      : null;
 
   const wordCount =
     question.type === 'fill_in' && typeof value === 'string' && value.trim()
@@ -40,7 +68,7 @@ export default function QuestionRenderer({ question, value, onChange, showSoluti
       </div>
 
       <div className="text-[15.5px] font-semibold text-[var(--text-primary)] leading-relaxed">
-        <MathMarkdown content={question.prompt} />
+        <MathMarkdown content={question.prompt} signalHighlights={promptHighlights} />
       </div>
 
       {/* 1. single_choice */}
@@ -229,7 +257,7 @@ export default function QuestionRenderer({ question, value, onChange, showSoluti
               <div className="studio-subtle p-4 text-sm leading-loose text-[var(--text-primary)]">
                 {question.segments.map((seg, i) => (
                   <span key={i}>
-                    {seg}
+                    <MathMarkdown content={seg} inline />
                     {i < question.correct.length && (
                       <span
                         onDragOver={(e) => e.preventDefault()}
@@ -400,6 +428,69 @@ export default function QuestionRenderer({ question, value, onChange, showSoluti
                   <p className="text-amber-900 dark:text-amber-200 leading-relaxed">
                     {question.trapWarning}
                   </p>
+                </div>
+              )}
+            </div>
+          )}
+
+          {primarySignal && (
+            <div className="rounded-lg border border-amber-500/40 bg-amber-500/5 p-3 text-xs space-y-2">
+              <div className="flex flex-wrap items-center justify-between gap-2">
+                <div className="font-mono font-bold text-[10px] uppercase text-amber-800 dark:text-amber-300 inline-flex items-center gap-1">
+                  <Radar className="w-3.5 h-3.5" /> Tín hiệu nhận diện dạng bài
+                </div>
+                <span className="font-semibold text-[var(--text-primary)]">
+                  {question.problemType || primarySignal.problemType}
+                </span>
+              </div>
+              {triggerPhrases.length > 0 && (
+                <div className="flex flex-wrap items-center gap-1.5">
+                  <span className="text-[var(--text-muted)]">Từ khóa trong đề:</span>
+                  {triggerPhrases.map((p) => (
+                    <span
+                      key={p}
+                      className="px-1.5 py-0.5 rounded bg-amber-300/45 dark:bg-amber-500/30 font-semibold text-[var(--text-primary)]"
+                    >
+                      &ldquo;{p}&rdquo;
+                    </span>
+                  ))}
+                </div>
+              )}
+              <p className="text-[var(--text-primary)]">
+                <strong>Bước 1:</strong> {primarySignal.firstMove}
+              </p>
+              <p className="text-[var(--text-secondary)]">
+                <strong>Dễ nhầm:</strong> {primarySignal.confusionPair}
+              </p>
+              {(onOpenSignal || onOpenLesson || onOpenLab) && (
+                <div className="flex flex-wrap gap-2 pt-1">
+                  {onOpenSignal && (
+                    <button
+                      type="button"
+                      onClick={() => onOpenSignal(primarySignal.id)}
+                      className="btn-secondary inline-flex items-center gap-1 px-2.5 py-1 rounded-md text-xs cursor-pointer"
+                    >
+                      <Radar className="w-3.5 h-3.5 text-amber-600" /> Mở thẻ Từ khóa
+                    </button>
+                  )}
+                  {onOpenLesson && primarySignal.linkedLessonId && (
+                    <button
+                      type="button"
+                      onClick={() => onOpenLesson(question.linkedLessonId || primarySignal.linkedLessonId)}
+                      className="btn-secondary inline-flex items-center gap-1 px-2.5 py-1 rounded-md text-xs cursor-pointer"
+                    >
+                      <BookOpen className="w-3.5 h-3.5 text-[#0284C7] dark:text-sky-300" /> Ôn bài học
+                    </button>
+                  )}
+                  {onOpenLab && primarySignal.linkedLabId && (
+                    <button
+                      type="button"
+                      onClick={() => onOpenLab(primarySignal.linkedLabId, primarySignal.linkedLabPreset || null)}
+                      className="btn-secondary inline-flex items-center gap-1 px-2.5 py-1 rounded-md text-xs cursor-pointer"
+                    >
+                      <FlaskConical className="w-3.5 h-3.5 text-[var(--accent-text)]" /> Mở Lab Preset
+                    </button>
+                  )}
                 </div>
               )}
             </div>

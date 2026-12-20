@@ -21,7 +21,10 @@ import {
   BookOpen,
   FlaskConical,
 } from 'lucide-react';
-import { EXAM_PRESETS, DEMO_QUESTIONS } from '../features/exam/demoExam';
+import { DEMO_QUESTIONS, EXAM_PRESETS } from '../features/exam/demoExam';
+import { hydrateHsaFullQuestions } from '../features/exam/hsaFullExam';
+import { hydrateTsaFullQuestions } from '../features/exam/tsaFullExam';
+import { enrichQuestionWithSignals } from '../utils/examSignalEnricher.ts';
 import QuestionRenderer from '../features/exam/QuestionRenderer';
 import MathMarkdown from '../components/MathMarkdown';
 import { SUBJECTS, SUBJECT_MAP, SUBJECT_ACCENT_HEX } from '../data/subjects';
@@ -84,7 +87,7 @@ function loadSavedActiveExam() {
 
 function convertLessonQToExamQ(lesson, q) {
   if (q.type === 'true_false_matrix' && Array.isArray(q.statements)) {
-    return {
+    return enrichQuestionWithSignals({
       id: `${lesson.id}__${q.id}`,
       type: 'true_false_matrix',
       subject: lesson.subject,
@@ -93,10 +96,12 @@ function convertLessonQToExamQ(lesson, q) {
       prompt: q.question,
       statements: q.statements,
       explanation: q.explanation,
-    };
+      linkedLessonId: lesson.id,
+      linkedLabId: lesson.visualModelId || null,
+    });
   }
   if (q.type === 'fill_in') {
-    return {
+    return enrichQuestionWithSignals({
       id: `${lesson.id}__${q.id}`,
       type: 'fill_in',
       subject: lesson.subject,
@@ -105,9 +110,11 @@ function convertLessonQToExamQ(lesson, q) {
       prompt: q.question,
       accepted: q.accepted || [],
       explanation: q.explanation,
-    };
+      linkedLessonId: lesson.id,
+      linkedLabId: lesson.visualModelId || null,
+    });
   }
-  return {
+  return enrichQuestionWithSignals({
     id: `${lesson.id}__${q.id}`,
     type: 'single_choice',
     subject: lesson.subject,
@@ -117,7 +124,9 @@ function convertLessonQToExamQ(lesson, q) {
     options: q.options || [],
     correct: q.correctIndex ?? 0,
     explanation: q.explanation,
-  };
+    linkedLessonId: lesson.id,
+    linkedLabId: lesson.visualModelId || null,
+  });
 }
 
 function shuffleArray(arr) {
@@ -147,6 +156,7 @@ export default function MockExamRoom({
   onOpenSubject,
   onOpenLesson,
   onOpenLab,
+  onOpenSignal,
 }) {
   const [selectMode, setSelectMode] = useState('presets'); // 'presets' | 'quick15' | 'm3'
   const [quickSubject, setQuickSubject] = useState('toan');
@@ -310,6 +320,30 @@ export default function MockExamRoom({
     setPendingRecovery(null);
     setEndTimestamp(Date.now() + durSec * 1000);
     setSecondsLeft(durSec);
+  };
+
+  const handleLaunchPreset = async (preset) => {
+    if (preset?.id === 'HSA_FULL_150') {
+      setBuildingExam(true);
+      try {
+        const hydrated = await hydrateHsaFullQuestions();
+        startExam(preset, hydrated);
+      } finally {
+        setBuildingExam(false);
+      }
+      return;
+    }
+    if (preset?.id === 'TSA_FULL_100') {
+      setBuildingExam(true);
+      try {
+        const hydrated = await hydrateTsaFullQuestions();
+        startExam(preset, hydrated);
+      } finally {
+        setBuildingExam(false);
+      }
+      return;
+    }
+    startExam(preset);
   };
 
   const handleRecoverExam = () => {
@@ -626,10 +660,11 @@ export default function MockExamRoom({
 
                   <button
                     type="button"
-                    onClick={() => startExam(preset)}
-                    className="btn-primary w-full py-2.5 rounded-lg text-sm font-bold cursor-pointer"
+                    disabled={buildingExam}
+                    onClick={() => handleLaunchPreset(preset)}
+                    className="btn-primary w-full py-2.5 rounded-lg text-sm font-bold disabled:opacity-60 cursor-pointer"
                   >
-                    Bắt đầu làm bài
+                    {buildingExam ? 'Đang nạp đề chuẩn...' : 'Bắt đầu làm bài'}
                   </button>
                 </div>
               );
@@ -1327,6 +1362,9 @@ export default function MockExamRoom({
                     value={answers[qId]}
                     onChange={() => {}}
                     showSolution
+                    onOpenSignal={onOpenSignal}
+                    onOpenLesson={onOpenLesson}
+                    onOpenLab={onOpenLab}
                   />
                 </div>
               );

@@ -24,17 +24,17 @@
     {
       "label": "Phân dạng & Ví dụ mẫu — Dạng 1: Kiểm tra nguyên hàm F(x) của hàm số f(x) bằng d/dx",
       "latex": "\\left.\\frac{d}{dx}\\left[F(x)\\right]\\right|_{x=x_0} - f(x_0) \\approx 0 \\quad (| \\cdot | < 10^{-8})",
-      "note": "**Phương pháp 3 bước:** Bước 1: Chọn một điểm thử không đặc biệt $x_0$ thuộc tập xác định (ví dụ $x_0 = 2{,}3$, hoặc $x_0 = 0{,}7$ nếu có $\\sin, \\cos$ ở chế độ `R`). Bước 2: Nhập biểu thức $\\frac{d}{dx}[F(x)]|_{x=x_0} - f(x_0)$ cho từng đáp án $F(x)$. Bước 3: Đáp án nào cho kết quả xấp xỉ $0$ (dạng $10^{-9}$ đến $10^{-12}$) là nguyên hàm đúng.\\n\\n"
+      "note": "**Phương pháp 3 bước:** Bước 1: Chọn một điểm thử không đặc biệt $x_0$ thuộc tập xác định (ví dụ $x_0 = 2{,}3$, hoặc $x_0 = 0{,}7$ nếu có $\\sin, \\cos$ ở chế độ `R`). Bước 2: Nhập biểu thức $\\frac{d}{dx}[F(x)]|_{x=x_0} - f(x_0)$ cho từng đáp án $F(x)$. Bước 3: Đáp án nào cho kết quả xấp xỉ $0$ (dạng $10^{-9}$ đến $10^{-12}$) là nguyên hàm đúng."
     },
     {
       "label": "Phân dạng & Ví dụ mẫu — Dạng 2: Tìm tham số nguyên a, b trong tích phân I = a + b·ln(c)",
       "latex": "I = \\int_{\\alpha}^{\\beta} f(x)\\,dx \\to A \\implies \\text{TABLE: } Y = A - X\\ln c \\in \\mathbb{Z}",
-      "note": "**Phương pháp 3 bước:** Bước 1: Bấm tích phân $\\int_{\\alpha}^{\\beta} f(x)\\,dx$ và lưu kết quả vào biến nhớ `A`. Bước 2: Vào `TABLE` nhập hàm $f(X) = A - X\\ln c$ (nếu hệ số là phân số $\\frac{p}{q}$ thì nhân thêm mẫu dự kiến), quét $X$ nguyên từ `-10` đến `10` với `Step = 1`. Bước 3: Dòng nào cho giá trị $f(X)$ là **số nguyên** thì chốt ngay $b = X$ và $a = f(X)$.\\n\\n"
+      "note": "**Phương pháp 3 bước:** Bước 1: Bấm tích phân $\\int_{\\alpha}^{\\beta} f(x)\\,dx$ và lưu kết quả vào biến nhớ `A`. Bước 2: Vào `TABLE` nhập hàm $f(X) = A - X\\ln c$ (nếu hệ số là phân số $\\frac{p}{q}$ thì nhân thêm mẫu dự kiến), quét $X$ nguyên từ `-10` đến `10` với `Step = 1`. Bước 3: Dòng nào cho giá trị $f(X)$ là **số nguyên** thì chốt ngay $b = X$ và $a = f(X)$."
     },
     {
       "label": "Phân dạng & Ví dụ mẫu — Dạng 3: Diện tích hình phẳng & Thể tích tròn xoay (kết hợp tìm cận SOLVE)",
       "latex": "S = \\int_A^B |f(x) - g(x)|\\,dx \\qquad | \\qquad V = \\pi \\int_A^B [f(x)]^2\\,dx",
-      "note": "**Phương pháp 3 bước:** Bước 1: Nếu đề chưa cho cận, giải phương trình hoành độ giao điểm $f(x) - g(x) = 0$ bằng `MENU 9` / `Equation` hoặc `SOLVE`, lưu hai nghiệm ngoài cùng vào biến `A` và `B` ($A < B$). Bước 2: Nhập công thức tích phân $\\int_A^B |f(x) - g(x)|\\,dx$ (phím `Abs`) hoặc $\\pi\\int_A^B |f^2(x) - g^2(x)|\\,dx$. Bước 3: Bấm `=` / `EXE` (đợi 2–5 giây để máy tính tích phân số) và đổi sang phân số hoặc thập phân.\\n\\n"
+      "note": "**Phương pháp 3 bước:** Bước 1: Nếu đề chưa cho cận, giải phương trình hoành độ giao điểm $f(x) - g(x) = 0$ bằng `MENU 9` / `Equation` hoặc `SOLVE`, lưu hai nghiệm ngoài cùng vào biến `A` và `B` ($A < B$). Bước 2: Nhập công thức tích phân $\\int_A^B |f(x) - g(x)|\\,dx$ (phím `Abs`) hoặc $\\pi\\int_A^B |f^2(x) - g^2(x)|\\,dx$. Bước 3: Bấm `=` / `EXE` (đợi 2–5 giây để máy tính tích phân số) và đổi sang phân số hoặc thập phân."
     }
   ],
   "hsaStream": {

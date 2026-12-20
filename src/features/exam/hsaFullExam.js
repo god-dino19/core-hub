@@ -1,33 +1,91 @@
-import { LESSONS } from '../../data/lessons';
+import { loadLessonsBySubject } from '../../data/lessons';
 import { HSA_VIETNAMESE_IDS } from './hsaVietnameseExam';
 import { DOC_HIEU_HSA_IDS } from './readingComprehensionExam';
+import { enrichQuestionWithSignals } from '../../utils/examSignalEnricher.ts';
 
-function collectLessonQuestions(subjectId, count, offset = 0, idPrefix = 'hsa-l') {
-  const pool = [];
-  for (const lesson of LESSONS) {
-    if (lesson.subject !== subjectId) continue;
-    for (const q of lesson.practice || []) {
-      pool.push({
-        id: `${idPrefix}-${lesson.id}-${q.id}`,
-        type: 'single_choice',
-        subject: subjectId,
-        label: `${lesson.title}`,
-        prompt: q.question,
-        options: q.options,
-        correct: q.correctIndex,
-        explanation: q.explanation,
-      });
-    }
-  }
-  const sliced = [];
-  for (let i = 0; i < count; i++) {
-    const item = pool[(offset + i) % pool.length];
-    sliced.push({
-      ...item,
-      id: `${idPrefix}-${String(i + 1).padStart(2, '0')}`,
+function makeStubIds(count, idPrefix) {
+  return Array.from({ length: count }, (_, i) => ({
+    id: `${idPrefix}-${String(i + 1).padStart(2, '0')}`,
+  }));
+}
+
+function mapLessonQuestion(lesson, q, examId) {
+  if (q.type === 'true_false_matrix' && Array.isArray(q.statements)) {
+    return enrichQuestionWithSignals({
+      id: examId,
+      type: 'true_false_matrix',
+      subject: lesson.subject,
+      label: lesson.title,
+      passage: q.passage || null,
+      prompt: q.question,
+      statements: q.statements,
+      explanation: q.explanation,
+      linkedLessonId: lesson.id,
+      linkedLabId: lesson.visualModelId || null,
     });
   }
-  return sliced;
+  if (q.type === 'fill_in') {
+    return enrichQuestionWithSignals({
+      id: examId,
+      type: 'fill_in',
+      subject: lesson.subject,
+      label: lesson.title,
+      passage: q.passage || null,
+      prompt: q.question,
+      accepted: q.accepted || [],
+      explanation: q.explanation,
+      linkedLessonId: lesson.id,
+      linkedLabId: lesson.visualModelId || null,
+    });
+  }
+  return enrichQuestionWithSignals({
+    id: examId,
+    type: 'single_choice',
+    subject: lesson.subject,
+    label: lesson.title,
+    passage: q.passage || null,
+    prompt: q.question,
+    options: q.options || [],
+    correct: q.correctIndex ?? 0,
+    explanation: q.explanation,
+    linkedLessonId: lesson.id,
+    linkedLabId: lesson.visualModelId || null,
+  });
+}
+
+function buildHydratedSlice(lessons, count, offset, idPrefix) {
+  const pool = [];
+  for (const lesson of lessons) {
+    for (const q of lesson.practice || []) {
+      pool.push({ lesson, q });
+    }
+  }
+  const out = {};
+  if (pool.length === 0) return out;
+  for (let i = 0; i < count; i += 1) {
+    const picked = pool[(offset + i) % pool.length];
+    const examId = `${idPrefix}-${String(i + 1).padStart(2, '0')}`;
+    out[examId] = mapLessonQuestion(picked.lesson, picked.q, examId);
+  }
+  return out;
+}
+
+export async function hydrateHsaFullQuestions() {
+  const [toan, vatLi, hoaHoc, lichSu, diaLi] = await Promise.all([
+    loadLessonsBySubject('toan'),
+    loadLessonsBySubject('vat_li'),
+    loadLessonsBySubject('hoa_hoc'),
+    loadLessonsBySubject('lich_su'),
+    loadLessonsBySubject('dia_li'),
+  ]);
+  return {
+    ...HSA_FULL_QUESTIONS,
+    ...buildHydratedSlice(toan, 35, 0, 'hsa-p1-mc'),
+    ...buildHydratedSlice(vatLi, 17, 0, 'hsa-p3-ly'),
+    ...buildHydratedSlice(hoaHoc, 17, 0, 'hsa-p3-hoa'),
+    ...buildHydratedSlice(lichSu, 16, 0, 'hsa-p3-su'),
+    ...buildHydratedSlice(diaLi, 17, 0, 'hsa-p3-dia'),
+  };
 }
 
 // 15 câu điền đáp án Định lượng (Toán học HSA Phần 1)
@@ -39,8 +97,8 @@ const HSA_MATH_FILL_15 = [
     label: 'Định lượng HSA • Điền đáp án (Câu 36)',
     prompt: 'Cho hàm số $y = x^3 - 3x^2 - 9x + 5$. Tính tổng bình phương giá trị cực đại và giá trị cực tiểu của hàm số.',
     maxWords: 1,
-    accepted: ['585', '585.0'],
-    explanation: "$y' = 3x^2 - 6x - 9 = 0 \\iff x = -1$ hoặc $x = 3$. Tại $x = -1$, $y_{\\text{CĐ}} = 10$; tại $x = 3$, $y_{\\text{CT}} = -22$. Tổng bình phương: $10^2 + (-22)^2 = 100 + 484 = 584$? Kiểm tra lại: $(-1)^3 - 3(-1)^2 - 9(-1) + 5 = -1 - 3 + 9 + 5 = 10$; $3^3 - 3(9) - 27 + 5 = -22$. $10^2 + (-22)^2 = 584$.",
+    accepted: ['584'],
+    explanation: "$y' = 3x^2 - 6x - 9 = 0 \\iff x = -1$ hoặc $x = 3$. Tại $x = -1$, $y_{\\text{CĐ}} = 10$; tại $x = 3$, $y_{\\text{CT}} = -22$. Tổng bình phương: $10^2 + (-22)^2 = 100 + 484 = 584$.",
   },
   {
     id: 'hsa-math-fill-02',
@@ -183,10 +241,6 @@ const HSA_MATH_FILL_15 = [
     explanation: 'Số hạng chứa $x^3$ là $C_5^2 (2x)^3 \\cdot 1^2 = 10 \\cdot 8 x^3 = 80x^3$. Hệ số là $80$.',
   },
 ];
-// Fix fill-01 accepted value to exact 584
-HSA_MATH_FILL_15[0].accepted = ['584'];
-HSA_MATH_FILL_15[0].explanation =
-  "$y' = 3x^2 - 6x - 9 = 0 \\iff x = -1$ hoặc $x = 3$. Tại $x = -1$, $y_{\\text{CĐ}} = 10$; tại $x = 3$, $y_{\\text{CT}} = -22$. Tổng bình phương: $10^2 + (-22)^2 = 100 + 484 = 584$.";
 
 // 2 chùm đọc hiểu HSA bổ sung (Chùm 4 & Chùm 5 = 10 câu)
 const PASSAGE_AI_CHIP = `[1] Trong thập kỷ vừa qua, sự bùng nổ của các mô hình trí tuệ nhân tạo tạo sinh (Generative AI) đã đẩy nhu cầu tính toán lên mức tăng trưởng theo hàm mũ. Tuy nhiên, kiến trúc máy tính truyền thống Von Neumann — nơi bộ nhớ (RAM) và bộ xử lý (CPU/GPU) nằm tách rời nhau — đang vấp phải "bức tường bộ nhớ" (memory wall): phần lớn thời gian và năng lượng không tiêu tốn cho phép tính, mà bị đốt cháy trong quá trình vận chuyển dữ liệu qua lại giữa hai khu vực này.
@@ -364,21 +418,16 @@ const HSA_READING_EXTRA_10 = [
   },
 ];
 
-// Build question pools for HSA Full-Test
-const HSA_P1_MC_35 = collectLessonQuestions('toan', 35, 0, 'hsa-p1-mc');
-const HSA_P3_LY_17 = collectLessonQuestions('vat_li', 17, 0, 'hsa-p3-ly');
-const HSA_P3_HOA_17 = collectLessonQuestions('hoa_hoc', 17, 0, 'hsa-p3-hoa');
-const HSA_P3_SU_16 = collectLessonQuestions('lich_su', 16, 0, 'hsa-p3-su');
-const HSA_P3_DIA_17 = collectLessonQuestions('dia_li', 17, 0, 'hsa-p3-dia');
+// Static ID placeholders hydrated lazily via hydrateHsaFullQuestions()
+const HSA_P1_MC_35 = makeStubIds(35, 'hsa-p1-mc');
+const HSA_P3_LY_17 = makeStubIds(17, 'hsa-p3-ly');
+const HSA_P3_HOA_17 = makeStubIds(17, 'hsa-p3-hoa');
+const HSA_P3_SU_16 = makeStubIds(16, 'hsa-p3-su');
+const HSA_P3_DIA_17 = makeStubIds(17, 'hsa-p3-dia');
 
 export const HSA_FULL_QUESTIONS = {
-  ...Object.fromEntries(HSA_P1_MC_35.map((q) => [q.id, q])),
   ...Object.fromEntries(HSA_MATH_FILL_15.map((q) => [q.id, q])),
   ...Object.fromEntries(HSA_READING_EXTRA_10.map((q) => [q.id, q])),
-  ...Object.fromEntries(HSA_P3_LY_17.map((q) => [q.id, q])),
-  ...Object.fromEntries(HSA_P3_HOA_17.map((q) => [q.id, q])),
-  ...Object.fromEntries(HSA_P3_SU_16.map((q) => [q.id, q])),
-  ...Object.fromEntries(HSA_P3_DIA_17.map((q) => [q.id, q])),
 };
 
 const HSA_P1_IDS = [

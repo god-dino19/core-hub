@@ -26,17 +26,17 @@
     {
       "label": "Phân dạng & Ví dụ mẫu — Dạng 1: Quy hoạch Tuyến tính (Tìm max/min F = ax + by trên miền đa giác)",
       "latex": "\\text{Hệ BPT} \\xrightarrow{\\text{Giao đường biên}} \\text{Đỉnh } V_k(x_k; y_k) \\in \\Omega \\implies \\max/\\min F(V_k)",
-      "note": "**Phương pháp 3 bước:** Bước 1: Lập hệ bất phương trình ràng buộc từ đề bài (đừng quên $x \\ge 0, y \\ge 0$) và hàm mục tiêu $F(x; y) = ax + by$. Bước 2: Tìm tọa độ tất cả các đỉnh của miền đa giác nghiệm $\\Omega$ bằng cách giải hệ giao của từng cặp đường thẳng biên (dùng `Simul Equation` trên Casio), loại các giao điểm không thỏa mãn các BPT còn lại. Bước 3: Thay từng đỉnh hợp lệ vào $F(x; y)$ để chọn $\\max$ hoặc $\\min$ (nếu $x, y$ phải nguyên mà đỉnh tối ưu lẻ, xét các điểm nguyên lân cận trong $\\Omega$).\\n\\n"
+      "note": "**Phương pháp 3 bước:** Bước 1: Lập hệ bất phương trình ràng buộc từ đề bài (đừng quên $x \\ge 0, y \\ge 0$) và hàm mục tiêu $F(x; y) = ax + by$. Bước 2: Tìm tọa độ tất cả các đỉnh của miền đa giác nghiệm $\\Omega$ bằng cách giải hệ giao của từng cặp đường thẳng biên (dùng `Simul Equation` trên Casio), loại các giao điểm không thỏa mãn các BPT còn lại. Bước 3: Thay từng đỉnh hợp lệ vào $F(x; y)$ để chọn $\\max$ hoặc $\\min$ (nếu $x, y$ phải nguyên mà đỉnh tối ưu lẻ, xét các điểm nguyên lân cận trong $\\Omega$)."
     },
     {
       "label": "Phân dạng & Ví dụ mẫu — Dạng 2: Đo đạc góc nâng – góc hạ gián tiếp (Tam giác vuông & Định lý Sin)",
       "latex": "h = AB \\cdot \\frac{\\sin\\alpha \\cdot \\sin\\beta}{\\sin(\\beta - \\alpha)} \\qquad (\\text{tiến lại gần } AB, \\text{ góc tăng } \\alpha \\to \\beta)",
-      "note": "**Phương pháp 3 bước:** Bước 1: Vẽ hình chiếu vuông góc $CD$ (chiều cao tháp/núi) và hai điểm quan sát $A, B$ thẳng hàng với chân $D$. Bước 2: Dùng tính chất góc ngoài tam giác tính góc đỉnh $\\widehat{ACB} = \\beta - \\alpha$, rồi áp dụng định lý Sin trong $\\triangle ABC$ để tìm cạnh chéo $BC$. Bước 3: Trong tam giác vuông $BCD$, tính chiều cao $CD = BC\\cdot \\sin\\beta$ (nếu mắt người cao $h_0$ thì cộng thêm $h_0$).\\n\\n"
+      "note": "**Phương pháp 3 bước:** Bước 1: Vẽ hình chiếu vuông góc $CD$ (chiều cao tháp/núi) và hai điểm quan sát $A, B$ thẳng hàng với chân $D$. Bước 2: Dùng tính chất góc ngoài tam giác tính góc đỉnh $\\widehat{ACB} = \\beta - \\alpha$, rồi áp dụng định lý Sin trong $\\triangle ABC$ để tìm cạnh chéo $BC$. Bước 3: Trong tam giác vuông $BCD$, tính chiều cao $CD = BC\\cdot \\sin\\beta$ (nếu mắt người cao $h_0$ thì cộng thêm $h_0$)."
     },
     {
       "label": "Phân dạng & Ví dụ mẫu — Dạng 3: Thể tích khối ghép thực tế & Quy đổi đơn vị (Trụ + Nón / Lăng trụ)",
       "latex": "V_{\\text{ghép}} = \\sum V_{\\text{thành phần}}, \\qquad V_{\\text{trụ}} = \\pi R^2 h, \\qquad V_{\\text{nón}} = \\frac{1}{3}\\pi R^2 h_{\\text{nón}}",
-      "note": "**Phương pháp 3 bước:** Bước 1: Đưa mọi kích thước về **cùng một đơn vị** trước khi tính (nếu đề hỏi **lít**, nên đổi hết về $\\text{dm}$ vì $1\\text{ dm}^3 = 1$ lít; nếu hỏi $\\text{m}^3$, đổi về $\\text{m}$). Bước 2: Tách vật thể thành tổng (hoặc hiệu) các khối cơ bản: hình trụ, hình nón, hình chỏm cầu, lăng trụ đứng đáy thang. Bước 3: Tính thể tích từng khối rồi cộng lại và làm tròn theo đúng yêu cầu.\\n\\n"
+      "note": "**Phương pháp 3 bước:** Bước 1: Đưa mọi kích thước về **cùng một đơn vị** trước khi tính (nếu đề hỏi **lít**, nên đổi hết về $\\text{dm}$ vì $1\\text{ dm}^3 = 1$ lít; nếu hỏi $\\text{m}^3$, đổi về $\\text{m}$). Bước 2: Tách vật thể thành tổng (hoặc hiệu) các khối cơ bản: hình trụ, hình nón, hình chỏm cầu, lăng trụ đứng đáy thang. Bước 3: Tính thể tích từng khối rồi cộng lại và làm tròn theo đúng yêu cầu."
     }
   ],
   "tsaStream": {

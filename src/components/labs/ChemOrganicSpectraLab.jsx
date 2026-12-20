@@ -18,13 +18,18 @@ export default function ChemOrganicSpectraLab({
   const validPreset = IR_MS_COMPOUNDS.some((c) => c.id === initialPreset)
     ? initialPreset
     : 'acetic-acid';
+  const initComp = IR_MS_COMPOUNDS.find((c) => c.id === validPreset) || IR_MS_COMPOUNDS[1];
   const [compoundId, setCompoundId] = useState(validPreset);
   const [selectedBand, setSelectedBand] = useState(0);
 
-  // Interactive Mystery Matcher state
-  const [probeM, setProbeM] = useState(60);
-  const [probeOH, setProbeOH] = useState(true);
-  const [probeCO, setProbeCO] = useState(true);
+  // Interactive Mystery Matcher state initialized to match active preset
+  const [probeM, setProbeM] = useState(initComp.molarMass);
+  const [probeOH, setProbeOH] = useState(
+    initComp.irBands.some((b) => b.waveNumber >= 2900 && b.shape === 'broad')
+  );
+  const [probeCO, setProbeCO] = useState(
+    initComp.irBands.some((b) => b.waveNumber >= 1680 && b.waveNumber <= 1760)
+  );
 
   const comp = IR_MS_COMPOUNDS.find((c) => c.id === compoundId) || IR_MS_COMPOUNDS[1];
   const matched = useMemo(() => matchIrMsCompound(probeM, probeOH, probeCO), [probeM, probeOH, probeCO]);
@@ -62,8 +67,11 @@ export default function ChemOrganicSpectraLab({
         }
       }}
       onReset={() => {
-        setCompoundId('acetic-acid');
+        const target = IR_MS_COMPOUNDS.find((c) => c.id === compoundId) || IR_MS_COMPOUNDS[1];
         setSelectedBand(0);
+        setProbeM(target.molarMass);
+        setProbeOH(target.irBands.some((b) => b.waveNumber >= 2900 && b.shape === 'broad'));
+        setProbeCO(target.irBands.some((b) => b.waveNumber >= 1680 && b.waveNumber <= 1760));
       }}
       isMastered={isMastered}
       onMarkMastered={onMarkMastered}

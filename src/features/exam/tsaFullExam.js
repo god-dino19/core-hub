@@ -1,4 +1,4 @@
-import { LESSONS } from '../../data/lessons';
+import { loadLessonsBySubject } from '../../data/lessons';
 import { TSA_MATH_IDS } from './tsaMathExam';
 import { TSA_SCIENCE_IDS } from './tsaScienceExam';
 import {
@@ -6,33 +6,87 @@ import {
   PASSAGE_PEROVSKITE,
   PASSAGE_CBAM,
 } from './readingComprehensionExam';
+import { enrichQuestionWithSignals } from '../../utils/examSignalEnricher.ts';
 
-function collectLessonQuestions(subjectIds, count, offset = 0, idPrefix = 'tsa-l') {
-  const pool = [];
-  for (const lesson of LESSONS) {
-    if (!subjectIds.includes(lesson.subject)) continue;
-    for (const q of lesson.practice || []) {
-      pool.push({
-        id: `${idPrefix}-${lesson.id}-${q.id}`,
-        type: 'single_choice',
-        subject: lesson.subject,
-        label: `${lesson.title}`,
-        prompt: q.question,
-        options: q.options,
-        correct: q.correctIndex,
-        explanation: q.explanation,
-      });
-    }
-  }
-  const sliced = [];
-  for (let i = 0; i < count; i++) {
-    const item = pool[(offset + i) % pool.length];
-    sliced.push({
-      ...item,
-      id: `${idPrefix}-${String(i + 1).padStart(2, '0')}`,
+function makeStubIds(count, idPrefix) {
+  return Array.from({ length: count }, (_, i) => ({
+    id: `${idPrefix}-${String(i + 1).padStart(2, '0')}`,
+  }));
+}
+
+function mapLessonQuestion(lesson, q, examId) {
+  if (q.type === 'true_false_matrix' && Array.isArray(q.statements)) {
+    return enrichQuestionWithSignals({
+      id: examId,
+      type: 'true_false_matrix',
+      subject: lesson.subject,
+      label: lesson.title,
+      passage: q.passage || null,
+      prompt: q.question,
+      statements: q.statements,
+      explanation: q.explanation,
+      linkedLessonId: lesson.id,
+      linkedLabId: lesson.visualModelId || null,
     });
   }
-  return sliced;
+  if (q.type === 'fill_in') {
+    return enrichQuestionWithSignals({
+      id: examId,
+      type: 'fill_in',
+      subject: lesson.subject,
+      label: lesson.title,
+      passage: q.passage || null,
+      prompt: q.question,
+      accepted: q.accepted || [],
+      explanation: q.explanation,
+      linkedLessonId: lesson.id,
+      linkedLabId: lesson.visualModelId || null,
+    });
+  }
+  return enrichQuestionWithSignals({
+    id: examId,
+    type: 'single_choice',
+    subject: lesson.subject,
+    label: lesson.title,
+    passage: q.passage || null,
+    prompt: q.question,
+    options: q.options || [],
+    correct: q.correctIndex ?? 0,
+    explanation: q.explanation,
+    linkedLessonId: lesson.id,
+    linkedLabId: lesson.visualModelId || null,
+  });
+}
+
+function buildHydratedSlice(lessons, count, offset, idPrefix) {
+  const pool = [];
+  for (const lesson of lessons) {
+    for (const q of lesson.practice || []) {
+      pool.push({ lesson, q });
+    }
+  }
+  const out = {};
+  if (pool.length === 0) return out;
+  for (let i = 0; i < count; i += 1) {
+    const picked = pool[(offset + i) % pool.length];
+    const examId = `${idPrefix}-${String(i + 1).padStart(2, '0')}`;
+    out[examId] = mapLessonQuestion(picked.lesson, picked.q, examId);
+  }
+  return out;
+}
+
+export async function hydrateTsaFullQuestions() {
+  const [toan, khtn, vatLi, hoaHoc] = await Promise.all([
+    loadLessonsBySubject('toan'),
+    loadLessonsBySubject('khtn_tsa'),
+    loadLessonsBySubject('vat_li'),
+    loadLessonsBySubject('hoa_hoc'),
+  ]);
+  return {
+    ...TSA_FULL_QUESTIONS,
+    ...buildHydratedSlice(toan, 15, 40, 'tsa-p1-mc'),
+    ...buildHydratedSlice([...khtn, ...vatLi, ...hoaHoc], 10, 20, 'tsa-p3-sci'),
+  };
 }
 
 // 13 câu Tư duy Toán TSA bổ sung (đủ 5 định dạng)
@@ -85,12 +139,12 @@ const TSA_MATH_EXTRA_13 = [
     segments: [
       'Mặt cầu $(S)$ có tâm $I$ tọa độ là ',
       ' và bán kính $R$ bằng ',
-      '. Khoảng cách từ tâm $I$ đến mặt phẳng $(Oxy)$ bằng ',
+      '. Khoảng cách từ tâm $I$ đến mặt phẳng $(Oyz)$ bằng ',
       '.',
     ],
-    wordBank: ['(2; -1; 3)', '(-2; 1; -3)', '3', '9'],
-    correct: ['(2; -1; 3)', '3', '3'],
-    explanation: 'Tâm $I(2; -1; 3)$, $R = \\sqrt{2^2 + (-1)^2 + 3^2 - 5} = \\sqrt{9} = 3$. Khoảng cách đến $(Oxy)$ là $|z_I| = 3$.',
+    wordBank: ['(2; -1; 3)', '(-2; 1; -3)', '3', '2', '9'],
+    correct: ['(2; -1; 3)', '3', '2'],
+    explanation: 'Tâm $I(2; -1; 3)$, $R = \\sqrt{2^2 + (-1)^2 + 3^2 - 5} = \\sqrt{9} = 3$. Khoảng cách từ tâm $I$ đến mặt phẳng $(Oyz)$ là $|x_I| = 2$.',
   },
   {
     id: 'tsa-math-17',
@@ -153,8 +207,8 @@ const TSA_MATH_EXTRA_13 = [
       'Thể tích khối tứ diện $ACB\'D\'$ bằng $\\frac{a^3}{3}$.',
       'Mặt phẳng $(BDA\')$ vuông góc với đường chéo $AC\'$.',
     ],
-    correct: [0, 2, 3],
-    explanation: '$AC\' = a\\sqrt{3}$ (đúng). $AB\' \\parallel DC\'$ nên góc giữa $AB\'$ và $CD\'$ là góc giữa $DC\'$ và $CD\'$, bằng $90^\\circ$? Khoan: $DC\'$ và $CD\'$ là 2 đường chéo của hình vuông $CDD\'C\'$ nên vuông góc! Vậy B cũng đúng? Kiểm tra: $AB\'$ nằm trên $(ABB\'A\')$, $DC\'$ nằm trên $(DCC\'D\')$, $AB\' \\parallel DC\'$ đúng! Suy ra góc giữa $AB\'$ và $CD\'$ bằng $90^\\circ$. Vậy cả 4 đều đúng!',
+    correct: [0, 1, 2, 3],
+    explanation: 'Cả 4 phát biểu đều đúng: $AC\' = a\\sqrt{3}$; $AB\' \\parallel DC\'$ mà $DC\' \\perp CD\'$ (hai đường chéo hình vuông $CDD\'C\'$) nên $AB\' \\perp CD\'$ (góc $90^\\circ$); $V_{ACB\'D\'} = a^3 - 4\\cdot\\frac{a^3}{6} = \\frac{a^3}{3}$; và $AC\' \\perp (BDA\')$.',
   },
   {
     id: 'tsa-math-22',
@@ -202,7 +256,6 @@ const TSA_MATH_EXTRA_13 = [
     explanation: 'Cực đại $y( -1 ) = 3$, cực tiểu $y(1) = -1$. Để cắt tại 3 điểm phân biệt thì $-1 < m < 3$. Các giá trị nguyên là $0, 1, 2$ ($3$ giá trị).',
   },
 ];
-TSA_MATH_EXTRA_13[8].correct = [0, 1, 2, 3];
 
 // 10 câu Đọc hiểu TSA bổ sung (5 cho Bài 1 Perovskite + 5 cho Bài 2 CBAM -> đủ 20 câu Phần 2)
 const TSA_READING_EXTRA_10 = [
@@ -607,15 +660,13 @@ const TSA_SCIENCE_EXTRA_15 = [
   },
 ];
 
-const TSA_P1_MC_15 = collectLessonQuestions(['toan'], 15, 40, 'tsa-p1-mc');
-const TSA_P3_SCI_10 = collectLessonQuestions(['khtn_tsa', 'vat_li', 'hoa_hoc'], 10, 20, 'tsa-p3-sci');
+const TSA_P1_MC_15 = makeStubIds(15, 'tsa-p1-mc');
+const TSA_P3_SCI_10 = makeStubIds(10, 'tsa-p3-sci');
 
 export const TSA_FULL_QUESTIONS = {
   ...Object.fromEntries(TSA_MATH_EXTRA_13.map((q) => [q.id, q])),
-  ...Object.fromEntries(TSA_P1_MC_15.map((q) => [q.id, q])),
   ...Object.fromEntries(TSA_READING_EXTRA_10.map((q) => [q.id, q])),
   ...Object.fromEntries(TSA_SCIENCE_EXTRA_15.map((q) => [q.id, q])),
-  ...Object.fromEntries(TSA_P3_SCI_10.map((q) => [q.id, q])),
 };
 
 const TSA_P1_IDS = [

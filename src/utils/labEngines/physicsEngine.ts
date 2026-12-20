@@ -138,6 +138,30 @@ export function computeShmTransition(
   };
 }
 
+/**
+ * Exact max/min travel distance in SHM for duration dt >= 0:
+ * Split dt = k*(T/2) + r, phi = (2π/T)*r ∈ [0, π)
+ *   S_max = 2Ak + 2A·sin(phi/2)
+ *   S_min = 2Ak + 2A·(1 - cos(phi/2))
+ */
+export function computeShmMaxMinDistance(
+  A: number,
+  T: number,
+  dt: number
+): { sMax: number; sMin: number } {
+  const safeA = Math.max(0, A);
+  const safeT = Math.max(1e-6, T);
+  const safeDt = Math.max(0, dt);
+  const halfT = safeT / 2;
+  const k = Math.floor(safeDt / halfT);
+  const rem = safeDt - k * halfT;
+  const phi = (2 * Math.PI * rem) / safeT;
+  return {
+    sMax: 2 * safeA * k + 2 * safeA * Math.sin(phi / 2),
+    sMin: 2 * safeA * k + 2 * safeA * (1 - Math.cos(phi / 2)),
+  };
+}
+
 export function computeWaveInterferencePoint(
   d1: number,
   d2: number,
@@ -314,13 +338,15 @@ export function computeRlcCircuit(
   C_uF: number,
   freqHz: number
 ): RlcResult {
-  const f = Math.max(1, freqHz);
+  const f = Math.max(1e-3, Number.isFinite(freqHz) ? freqHz : 1);
   const omega = 2 * Math.PI * f;
-  const C = Math.max(0.1, C_uF) * 1e-6;
-  const zL = omega * L_H;
+  const safeL = Math.max(0, Number.isFinite(L_H) ? L_H : 0);
+  const C = Math.max(1e-4, Number.isFinite(C_uF) ? C_uF : 1) * 1e-6;
+  const zL = omega * safeL;
   const zC = 1 / (omega * C);
-  const safeR = Math.max(1, R);
-  const zTotal = Math.hypot(safeR, zL - zC);
+  const safeR = Math.max(0, Number.isFinite(R) ? R : 0);
+  const rawZ = Math.hypot(safeR, zL - zC);
+  const zTotal = Math.max(1e-6, rawZ);
   const currentI = U / zTotal;
   const uR = currentI * safeR;
   const uL = currentI * zL;
@@ -328,7 +354,7 @@ export function computeRlcCircuit(
   const phiRad = Math.atan2(zL - zC, safeR);
   const cosPhi = safeR / zTotal;
   const powerW = U * currentI * cosPhi;
-  const fResonance = L_H > 0 ? 1 / (2 * Math.PI * Math.sqrt(L_H * C)) : 0;
+  const fResonance = safeL > 0 ? 1 / (2 * Math.PI * Math.sqrt(safeL * C)) : 0;
   const isResonant = Math.abs(zL - zC) / zTotal < 0.03;
 
   return {
@@ -361,7 +387,9 @@ export function computeNuclearDecay(
   const decayedFraction = 1 - remainingFraction;
   const nParent = n0 * remainingFraction;
   const nDaughter = n0 * decayedFraction;
-  const ratioDaughterToParent = remainingFraction > 1e-12 ? decayedFraction / remainingFraction : Infinity;
+  // Cap cleanly to avoid Infinity in UI readouts when t >> T
+  const ratioDaughterToParent =
+    remainingFraction > 1e-12 ? decayedFraction / remainingFraction : 1e12;
   const bindingEnergyMeV = massDefectU * 931.5;
   const bindingPerNucleonMeV = massNumberA > 0 ? bindingEnergyMeV / massNumberA : 0;
 

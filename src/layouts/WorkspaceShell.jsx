@@ -8,6 +8,7 @@ import {
   CalendarClock,
   ChevronRight,
   ShieldCheck,
+  Sparkles,
 } from 'lucide-react';
 import { STUDY_FLOW_MODES } from '../data/subjects';
 import { WORKSPACE_SPACES } from './spaces';
@@ -20,6 +21,7 @@ export default function WorkspaceShell({
   onSelectSpace,
   onOpenSearch,
   onOpenCasio,
+  onOpenSignals,
   studyFlowMode,
   onSetStudyFlowMode,
   nearestCountdown,
@@ -121,7 +123,20 @@ export default function WorkspaceShell({
         </nav>
 
         {/* Casio Quick Trigger in Sidebar */}
-        <div className="px-2.5 pb-2">
+        <div className="px-2.5 pb-2 space-y-1.5">
+          {onOpenSignals && (
+            <button
+              type="button"
+              onClick={onOpenSignals}
+              title={sidebarCollapsed ? 'Từ khóa & Dạng bài' : undefined}
+              className={`w-full flex items-center gap-2.5 px-3 py-2 rounded-lg border border-[var(--border)] bg-[var(--bg-subtle)] hover:border-[var(--accent)] text-xs font-semibold text-[var(--text-secondary)] hover:text-[var(--text-primary)] transition cursor-pointer ${
+                sidebarCollapsed ? 'justify-center' : ''
+              }`}
+            >
+              <Sparkles className="w-4 h-4 shrink-0 text-[var(--accent)]" />
+              {!sidebarCollapsed && <span className="truncate">Từ khóa &amp; Dạng bài</span>}
+            </button>
+          )}
           <button
             type="button"
             onClick={onOpenCasio}

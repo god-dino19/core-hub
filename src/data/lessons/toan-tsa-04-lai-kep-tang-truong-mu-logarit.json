@@ -26,17 +26,17 @@
     {
       "label": "Phân dạng & Ví dụ mẫu — Dạng 1: Lãi kép gửi một lần & Khấu hao tài sản",
       "latex": "T_n = A(1 + r)^n \\;(\\text{tăng}) \\qquad | \\qquad T_n = A(1 - r)^n \\;(\\text{khấu hao giảm})",
-      "note": "**Phương pháp 3 bước:** Bước 1: Quy đổi lãi suất $r$ và tổng số kì hạn $n$ về **cùng một đơn vị thời gian** (tháng, quý hoặc năm). Bước 2: Thay vào $T_n = A(1 \\pm r)^n$ (dấu $+$ cho gửi tiết kiệm/tăng trưởng; dấu $-$ cho khấu hao/giảm giá). Bước 3: Nếu tìm $n$, dùng $\\log_{1\\pm r}(T_n / A)$ rồi làm tròn lên $\\lceil n \\rceil$ khi đề yêu cầu *\"ít nhất / vượt quá\"*.\\n\\n"
+      "note": "**Phương pháp 3 bước:** Bước 1: Quy đổi lãi suất $r$ và tổng số kì hạn $n$ về **cùng một đơn vị thời gian** (tháng, quý hoặc năm). Bước 2: Thay vào $T_n = A(1 \\pm r)^n$ (dấu $+$ cho gửi tiết kiệm/tăng trưởng; dấu $-$ cho khấu hao/giảm giá). Bước 3: Nếu tìm $n$, dùng $\\log_{1\\pm r}(T_n / A)$ rồi làm tròn lên $\\lceil n \\rceil$ khi đề yêu cầu *\"ít nhất / vượt quá\"*."
     },
     {
       "label": "Phân dạng & Ví dụ mẫu — Dạng 2: Gửi tiết kiệm định kì & Vay trả góp ngân hàng",
       "latex": "\\text{Gửi đầu kì: } T_n = \\frac{A(1+r)}{r}\\left[(1+r)^n - 1\\right] \\qquad | \\qquad \\text{Trả góp: } X = \\frac{A\\cdot r(1+r)^n}{(1+r)^n - 1}",
-      "note": "**Phương pháp 3 bước:** Bước 1: Phân biệt rõ **gửi đều đặn đầu mỗi kì** (tích lũy tăng dần) hay **vay một cục rồi trả góp cuối mỗi kì** (dư nợ giảm về $0$). Bước 2: Quy đổi $r$ và $n$ về cùng đơn vị kì hạn (thường là tháng). Bước 3: Nhập nguyên biểu thức phân số vào Casio (nếu tìm $n$ hoặc $r$, dùng `SOLVE`).\\n\\n"
+      "note": "**Phương pháp 3 bước:** Bước 1: Phân biệt rõ **gửi đều đặn đầu mỗi kì** (tích lũy tăng dần) hay **vay một cục rồi trả góp cuối mỗi kì** (dư nợ giảm về $0$). Bước 2: Quy đổi $r$ và $n$ về cùng đơn vị kì hạn (thường là tháng). Bước 3: Nhập nguyên biểu thức phân số vào Casio (nếu tìm $n$ hoặc $r$, dùng `SOLVE`)."
     },
     {
       "label": "Phân dạng & Ví dụ mẫu — Dạng 3: Mô hình Tăng trưởng mũ & Phân rã phóng xạ liên tục",
       "latex": "N(t) = N_0 \\cdot e^{kt} \\qquad | \\qquad m(t) = m_0 \\cdot 2^{-t/T}",
-      "note": "**Phương pháp 3 bước:** Bước 1: Xác định đại lượng ban đầu $N_0$ (tại $t = 0$) và dữ kiện tại thời điểm mốc $t_1$ để tìm hằng số tăng trưởng $k$ (hoặc chu kỳ bán rã $T$). Bước 2: Nếu nhận ra tỉ lệ lũy thừa đẹp (ví dụ sau $t_1$ tăng gấp $2$ hoặc giảm một nửa), viết thẳng dưới dạng $N_0 \\cdot 2^{\\pm t/t_1}$ để không phải tính $k$ lẻ. Bước 3: Thay $t$ cần tìm vào bấm máy hoặc lấy $\\ln$ để giải $t$.\\n\\n"
+      "note": "**Phương pháp 3 bước:** Bước 1: Xác định đại lượng ban đầu $N_0$ (tại $t = 0$) và dữ kiện tại thời điểm mốc $t_1$ để tìm hằng số tăng trưởng $k$ (hoặc chu kỳ bán rã $T$). Bước 2: Nếu nhận ra tỉ lệ lũy thừa đẹp (ví dụ sau $t_1$ tăng gấp $2$ hoặc giảm một nửa), viết thẳng dưới dạng $N_0 \\cdot 2^{\\pm t/t_1}$ để không phải tính $k$ lẻ. Bước 3: Thay $t$ cần tìm vào bấm máy hoặc lấy $\\ln$ để giải $t$."
     }
   ],
   "tsaStream": {

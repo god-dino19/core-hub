@@ -1,4 +1,4 @@
-import { useMemo } from 'react';
+import { useMemo, Children, Fragment } from 'react';
 import ReactMarkdown from 'react-markdown';
 import remarkMath from 'remark-math';
 import rehypeKatex from 'rehype-katex';
@@ -7,18 +7,84 @@ import {
   parseSafeTableRow,
   slugifyHeading,
 } from '../utils/contentSanitizer';
+import { findHighlightSpans } from '../utils/problemSignalMatcher';
 
 /**
  * Renders Markdown + LaTeX ($...$ and $$...$$) cleanly with Swiss Academic typography,
- * sanitized delimiters, pipe-safe GFM tables, and graceful KaTeX fallback (throwOnError: false).
+ * sanitized delimiters, pipe-safe GFM tables, graceful KaTeX fallback (throwOnError: false),
+ * and optional text-node-only Problem Signal highlighting (never touches KaTeX nodes).
  */
-export default function MathMarkdown({ content, className = '', inline = false }) {
+export default function MathMarkdown({
+  content,
+  className = '',
+  inline = false,
+  signalHighlights = null,
+  onSignalClick = null,
+  signalAccent = null,
+}) {
   const { markdown } = useMemo(() => {
     if (inline) {
       return { markdown: typeof content === 'string' ? content : '' };
     }
     return sanitizeLessonMarkdown(content);
   }, [content, inline]);
+
+  const activeHighlights =
+    Array.isArray(signalHighlights) && signalHighlights.length > 0 ? signalHighlights : null;
+
+  const renderHighlightedChildren = (children) => {
+    if (!activeHighlights) return children;
+    return Children.map(children, (child, cIdx) => {
+      if (typeof child !== 'string' || !child.trim()) return child;
+      const spans = findHighlightSpans(child, activeHighlights);
+      if (spans.length === 0) return child;
+      const nodes = [];
+      let cursor = 0;
+      spans.forEach((sp, sIdx) => {
+        if (sp.start > cursor) {
+          nodes.push(
+            <Fragment key={`t-${cIdx}-${sIdx}`}>{child.slice(cursor, sp.start)}</Fragment>
+          );
+        }
+        const matchedText = child.slice(sp.start, sp.end);
+        const style = signalAccent
+          ? { borderBottomColor: signalAccent }
+          : { borderBottomColor: 'var(--accent)' };
+        if (onSignalClick && sp.signalId) {
+          nodes.push(
+            <button
+              key={`s-${cIdx}-${sIdx}`}
+              type="button"
+              onClick={(e) => {
+                e.stopPropagation();
+                onSignalClick(sp.signalId);
+              }}
+              style={style}
+              title="Nhấn để xem Dạng bài, Bước 1 & Bẫy kinh điển"
+              className="inline border-b-2 bg-[var(--accent-soft)]/70 hover:bg-[var(--accent-soft)] rounded-sm px-0.5 font-medium text-[var(--text-primary)] cursor-pointer transition align-baseline"
+            >
+              {matchedText}
+            </button>
+          );
+        } else {
+          nodes.push(
+            <mark
+              key={`m-${cIdx}-${sIdx}`}
+              style={style}
+              className="inline border-b-2 bg-[var(--accent-soft)]/70 rounded-sm px-0.5 font-semibold text-[var(--text-primary)]"
+            >
+              {matchedText}
+            </mark>
+          );
+        }
+        cursor = sp.end;
+      });
+      if (cursor < child.length) {
+        nodes.push(<Fragment key={`e-${cIdx}`}>{child.slice(cursor)}</Fragment>);
+      }
+      return <Fragment key={`wrap-${cIdx}`}>{nodes}</Fragment>;
+    });
+  };
 
   if (!markdown || typeof markdown !== 'string') return null;
 
@@ -50,19 +116,25 @@ export default function MathMarkdown({ content, className = '', inline = false }
         {children}
       </h3>
     ),
-    p: ({ children }) =>
-      inline ? (
-        <span>{children}</span>
+    p: ({ children }) => {
+      const rendered = renderHighlightedChildren(children);
+      return inline ? (
+        <span>{rendered}</span>
       ) : (
         <p className="leading-[1.75] text-[var(--text-secondary)] [&:not(:last-child)]:mb-3.5">
-          {children}
+          {rendered}
         </p>
-      ),
+      );
+    },
     strong: ({ children }) => (
-      <strong className="font-semibold text-[var(--text-primary)]">{children}</strong>
+      <strong className="font-semibold text-[var(--text-primary)]">
+        {renderHighlightedChildren(children)}
+      </strong>
     ),
     em: ({ children }) => (
-      <em className="italic text-[var(--text-primary)]">{children}</em>
+      <em className="italic text-[var(--text-primary)]">
+        {renderHighlightedChildren(children)}
+      </em>
     ),
     ul: ({ children }) => (
       <ul className="my-2.5 list-disc space-y-1.5 pl-5 text-[var(--text-secondary)]">
@@ -74,10 +146,12 @@ export default function MathMarkdown({ content, className = '', inline = false }
         {children}
       </ol>
     ),
-    li: ({ children }) => <li className="leading-[1.7]">{children}</li>,
+    li: ({ children }) => (
+      <li className="leading-[1.7]">{renderHighlightedChildren(children)}</li>
+    ),
     blockquote: ({ children }) => (
       <blockquote className="my-4 rounded-lg border border-[var(--border)] bg-[var(--bg-subtle)] px-4 py-3 text-[15px] text-[var(--text-secondary)]">
-        {children}
+        {renderHighlightedChildren(children)}
       </blockquote>
     ),
     code: ({ className: codeClassName, children, ...props }) => {

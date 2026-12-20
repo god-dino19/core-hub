@@ -106,68 +106,67 @@ export function solveTitrationPoint(
 
   if (mode === 'strong-acid-strong-base') {
     pHEq = 7.0;
-    const diff = cA * vA - cT * vT;
-    if (Math.abs(diff) < 1e-7) {
+    // Exact quadratic charge balance: [H+] - [OH-] = (cA*vA - cT*vT)/vTot
+    const delta = (cA * vA - cT * vT) / vTot;
+    const h = (delta + Math.sqrt(delta * delta + 4 * Kw)) / 2;
+    pH = -Math.log10(Math.max(1e-14, h));
+    if (Math.abs(cA * vA - cT * vT) < 1e-7) {
       pH = 7.0;
       regionLabel = 'Điểm tương đương (pH = 7,00)';
-    } else if (diff > 0) {
-      const h = diff / vTot;
-      pH = -Math.log10(Math.max(1e-14, h));
+    } else if (delta > 0) {
       regionLabel = 'Trước tương đương (dư H⁺)';
     } else {
-      const oh = -diff / vTot;
-      pH = 14 + Math.log10(Math.max(1e-14, oh));
       regionLabel = 'Sau tương đương (dư OH⁻)';
     }
   } else if (mode === 'strong-base-strong-acid') {
     pHEq = 7.0;
-    const diff = cA * vA - cT * vT;
-    if (Math.abs(diff) < 1e-7) {
+    const delta = (cT * vT - cA * vA) / vTot;
+    const h = (delta + Math.sqrt(delta * delta + 4 * Kw)) / 2;
+    pH = -Math.log10(Math.max(1e-14, h));
+    if (Math.abs(cA * vA - cT * vT) < 1e-7) {
       pH = 7.0;
       regionLabel = 'Điểm tương đương (pH = 7,00)';
-    } else if (diff > 0) {
-      const oh = diff / vTot;
-      pH = 14 + Math.log10(Math.max(1e-14, oh));
+    } else if (delta < 0) {
       regionLabel = 'Trước tương đương (dư OH⁻)';
     } else {
-      const h = -diff / vTot;
-      pH = -Math.log10(Math.max(1e-14, h));
       regionLabel = 'Sau tương đương (dư H⁺)';
     }
   } else {
-    // Weak acid (CH3COOH) + Strong base (NaOH)
+    // Weak acid (CH3COOH) + Strong base (NaOH): exact charge-balance bisection on pH ∈ [0, 14]
+    // [H+] + cB - Kw/[H+] - cA_dil * Ka / ([H+] + Ka) = 0
     const Ka = Math.pow(10, -pKa);
     const Kb = Kw / Ka;
     const cSaltEq = (cA * vA) / (vA + vEqMl);
     const ohEq = (-Kb + Math.sqrt(Kb * Kb + 4 * Kb * cSaltEq)) / 2;
     pHEq = 14 + Math.log10(Math.max(1e-14, ohEq));
 
+    const cADil = (cA * vA) / vTot;
+    const cBDil = (cT * vT) / vTot;
+    const chargeBalance = (phVal: number) => {
+      const h = Math.pow(10, -phVal);
+      return h + cBDil - Kw / h - (cADil * Ka) / (h + Ka);
+    };
+    let lo = 0;
+    let hi = 14;
+    for (let iter = 0; iter < 60; iter += 1) {
+      const mid = (lo + hi) / 2;
+      if (chargeBalance(mid) > 0) lo = mid;
+      else hi = mid;
+    }
+    pH = (lo + hi) / 2;
+
     const nAcid = cA * vA;
     const nBase = cT * vT;
-
     if (vT < 1e-6) {
-      // Pure weak acid: [H+]^2 + Ka*[H+] - Ka*cA = 0
-      const h = (-Ka + Math.sqrt(Ka * Ka + 4 * Ka * cA)) / 2;
-      pH = -Math.log10(Math.max(1e-14, h));
       regionLabel = 'Acid yếu ban đầu (CH₃COOH)';
     } else if (nBase < nAcid - 1e-6) {
-      // Buffer region: solve exact quadratic for H+
-      const cHA = (nAcid - nBase) / vTot;
-      const cAminus = nBase / vTot;
-      // [H+]^2 + (Ka + cAminus)[H+] - Ka*cHA = 0
-      const bCoef = Ka + cAminus;
-      const h = (-bCoef + Math.sqrt(bCoef * bCoef + 4 * Ka * cHA)) / 2;
-      pH = -Math.log10(Math.max(1e-14, h));
       regionLabel =
         Math.abs(vT - vEqMl / 2) < 0.8
           ? `Điểm bán tương đương (pH ≈ pKa = ${pKa.toFixed(2)})`
           : 'Vùng đệm CH₃COOH / CH₃COO⁻';
     } else if (Math.abs(nBase - nAcid) <= 1e-6) {
-      pH = pHEq;
       regionLabel = `Điểm tương đương kiềm (pH = ${pHEq.toFixed(2)} > 7)`;
     } else {
-      const oh = (nBase - nAcid) / vTot;
-      pH = 14 + Math.log10(Math.max(1e-14, oh));
       regionLabel = 'Sau tương đương (dư NaOH)';
     }
   }
@@ -265,17 +264,19 @@ export function evaluateEquilibriumShift(
     reasons.push('Xúc tác làm giảm năng lượng hoạt hóa Ea cho CẢ hai chiều → tăng tốc độ đạt cân bằng nhưng KHÔNG chuyển dịch cân bằng.');
   }
 
+  const opposingFactors = score === 0 && tempDelta !== 'none' && pressureDelta !== 'none' && deltaH_kJ !== 0 && deltaNGas !== 0;
   const direction = score > 0 ? 'forward' : score < 0 ? 'reverse' : 'unchanged';
-  const directionLabel =
-    direction === 'forward'
+  const directionLabel = opposingFactors
+    ? 'Hai yếu tố ngược chiều — phụ thuộc độ lớn thay đổi T và P'
+    : direction === 'forward'
       ? 'Chuyển dịch theo CHIỀU THUẬN (→)'
       : direction === 'reverse'
         ? 'Chuyển dịch theo CHIỀU NGHỊCH (←)'
         : 'KHÔNG chuyển dịch (Cân bằng giữ nguyên)';
 
   const kcChange =
-    tempDelta === 'none'
-      ? 'Kc KHÔNG đổi (Kc chỉ phụ thuộc nhiệt độ T)'
+    tempDelta === 'none' || deltaH_kJ === 0
+      ? 'Kc KHÔNG đổi (Kc chỉ phụ thuộc nhiệt độ T và ΔrH ≠ 0)'
       : (tempDelta === 'increase' && deltaH_kJ > 0) || (tempDelta === 'decrease' && deltaH_kJ < 0)
         ? 'Kc TĂNG'
         : 'Kc GIẢM';
@@ -296,17 +297,35 @@ export function computeGalvaniCell(id1: string, id2: string): GalvaniCellResult 
   const [anode, cathode] = c1.e0 <= c2.e0 ? [c1, c2] : [c2, c1];
   const eCell = Math.round((cathode.e0 - anode.e0) * 100) / 100;
 
+  const gcd = (x: number, y: number): number => (y === 0 ? x : gcd(y, x % y));
+  const eA = anode.electrons;
+  const eC = cathode.electrons;
+  const lcm = (eA * eC) / gcd(eA, eC);
+  const kA = lcm / eA;
+  const kC = lcm / eC;
+  const fmtCoef = (k: number, sym: string) => (k === 1 ? sym : `${k}${sym}`);
+  const anodeOx = anode.id === 'H' ? fmtCoef(kA, 'H₂') : fmtCoef(kA, anode.metal);
+  const anodeIonOut = anode.id === 'H' ? fmtCoef(kA * 2, 'H⁺') : fmtCoef(kA, anode.ion);
+  const cathodeIonIn = cathode.id === 'H' ? fmtCoef(kC * 2, 'H⁺') : fmtCoef(kC, cathode.ion);
+  const cathodeRed = cathode.id === 'H' ? fmtCoef(kC, 'H₂') : fmtCoef(kC, cathode.metal);
+
   return {
     anode,
     cathode,
     eCell,
     electronFlow: `${anode.metal} (−) ──e⁻──▶ ${cathode.metal} (+)`,
-    anodeReaction: `${anode.metal} → ${anode.ion} + ${anode.electrons}e⁻ (Oxi hóa)`,
-    cathodeReaction: `${cathode.ion} + ${cathode.electrons}e⁻ → ${cathode.metal} (Khử)`,
+    anodeReaction:
+      anode.id === 'H'
+        ? 'H₂ → 2H⁺ + 2e⁻ (Oxi hóa)'
+        : `${anode.metal} → ${anode.ion} + ${anode.electrons}e⁻ (Oxi hóa)`,
+    cathodeReaction:
+      cathode.id === 'H'
+        ? '2H⁺ + 2e⁻ → H₂ (Khử)'
+        : `${cathode.ion} + ${cathode.electrons}e⁻ → ${cathode.metal} (Khử)`,
     overallReaction:
       anode.id === cathode.id
         ? 'Hai điện cực giống nhau → E°_pin = 0 V (không sinh dòng điện).'
-        : `${anode.metal} + ${cathode.ion} → ${anode.ion} + ${cathode.metal}`,
+        : `${anodeOx} + ${cathodeIonIn} → ${anodeIonOut} + ${cathodeRed}`,
   };
 }
 
@@ -408,7 +427,7 @@ export const IR_MS_COMPOUNDS: IrMsCompound[] = [
     molarMass: 46,
     functionalGroup: '−OH (Alcohol)',
     irBands: [
-      { waveNumber: 3350, label: 'O−H (tù, rộng 3200–3600)', shape: 'broad' },
+      { waveNumber: 3350, label: 'O−H (tù, rộng 3200–3550)', shape: 'broad' },
       { waveNumber: 2970, label: 'C−H no (~2950)', shape: 'sharp' },
       { waveNumber: 1050, label: 'C−O (~1050)', shape: 'sharp' },
     ],
@@ -423,7 +442,7 @@ export const IR_MS_COMPOUNDS: IrMsCompound[] = [
   },
   {
     id: 'acetic-acid',
-    name: 'Acetic acid (Carboxylic acid)',
+    name: 'Ethanoic acid (Acetic acid)',
     formula: 'CH₃COOH',
     molarMass: 60,
     functionalGroup: '−COOH (Carboxylic acid)',
@@ -462,7 +481,7 @@ export const IR_MS_COMPOUNDS: IrMsCompound[] = [
   },
   {
     id: 'acetone',
-    name: 'Acetone (Ketone)',
+    name: 'Propanone (Acetone)',
     formula: 'CH₃COCH₃',
     molarMass: 58,
     functionalGroup: 'C=O (Ketone)',

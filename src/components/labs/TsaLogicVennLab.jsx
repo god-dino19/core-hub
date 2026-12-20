@@ -27,6 +27,7 @@ export default function TsaLogicVennLab({
   onMarkMastered,
 }) {
   const validPreset = PRESETS.some((p) => p.id === initialPreset) ? initialPreset : 'venn-3set';
+  const initMeta = PRESETS.find((x) => x.id === validPreset) || PRESETS[0];
   const [presetId, setPresetId] = useState(validPreset);
 
   // Venn params
@@ -40,7 +41,7 @@ export default function TsaLogicVennLab({
   const [nABC, setNABC] = useState(2);
 
   // Logic comparator
-  const [opB, setOpB] = useState('NOTQ_IMP_NOTP');
+  const [opB, setOpB] = useState(initMeta.opB || 'NOTQ_IMP_NOTP');
   const isVenn = presetId === 'venn-3set';
 
   const handleSelectPreset = (id) => {
@@ -110,6 +111,16 @@ export default function TsaLogicVennLab({
               <div>Chỉ 2 tập: AB={venn.abOnly}, BC={venn.bcOnly}, CA={venn.caOnly}</div>
               <div>Cả 3 tập (ABC): <strong>{venn.abc}</strong></div>
             </div>
+            {!venn.isValid && (
+              <div className="rounded-lg border border-rose-500/40 bg-rose-500/10 p-2.5 text-xs text-rose-800 dark:text-rose-200 space-y-1">
+                <div className="font-bold">Dữ liệu tập hợp chưa hợp lệ:</div>
+                <ul className="list-disc pl-4 space-y-0.5">
+                  {venn.warnings.map((w, i) => (
+                    <li key={i}>{w}</li>
+                  ))}
+                </ul>
+              </div>
+            )}
           </div>
         ) : (
           <div className="space-y-2.5">

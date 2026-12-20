@@ -25,17 +25,17 @@
     {
       "label": "Phân dạng & Ví dụ mẫu — Dạng 1: Tính số hạng u_n và tổng S_n của dãy truy hồi (Ans / Spreadsheet)",
       "latex": "u_{n+1} = f(u_n), \\quad S_n = S_{n-1} + u_n \\quad (\\text{580: } X = X+1 : A = f(A) : B = B+A)",
-      "note": "**Phương pháp 3 bước:** Bước 1: Trên 580VN X, gán giá trị đầu `1 → X`, `u₁ → A`, `u₁ → B` (tổng), rồi nhập biểu thức ghép bằng dấu hai chấm `:` là `X = X + 1 : A = f(A) : B = B + A` (hoặc dùng `Ans` nếu chỉ tính $u_n$). Trên 880BTG, mở `Spreadsheet` đặt `A1 = u₁`, `B1 = A1`, `A2 = f(A1)`, `B2 = B1 + A2`. Bước 2: Bấm `=` liên tiếp trên 580 đến khi `X` đạt $n$; hoặc dùng `TOOLS → Fill Formula` kéo xuống dòng $n$ trên 880. Bước 3: Đọc kết quả $u_n$ (biến `A` hoặc cột `A`) và tổng $S_n$ (biến `B` hoặc cột `B`).\\n\\n"
+      "note": "**Phương pháp 3 bước:** Bước 1: Trên 580VN X, gán giá trị đầu `1 → X`, `u₁ → A`, `u₁ → B` (tổng), rồi nhập biểu thức ghép bằng dấu hai chấm `:` là `X = X + 1 : A = f(A) : B = B + A` (hoặc dùng `Ans` nếu chỉ tính $u_n$). Trên 880BTG, mở `Spreadsheet` đặt `A1 = u₁`, `B1 = A1`, `A2 = f(A1)`, `B2 = B1 + A2`. Bước 2: Bấm `=` liên tiếp trên 580 đến khi `X` đạt $n$; hoặc dùng `TOOLS → Fill Formula` kéo xuống dòng $n$ trên 880. Bước 3: Đọc kết quả $u_n$ (biến `A` hoặc cột `A`) và tổng $S_n$ (biến `B` hoặc cột `B`)."
     },
     {
       "label": "Phân dạng & Ví dụ mẫu — Dạng 2: Tìm chữ số tận cùng & số dư đồng dư bằng chu kỳ (÷R / Remainder)",
       "latex": "a^n \\equiv r \\pmod m \\quad (\\text{lặp } \\text{Ans} \\times a \\bmod m \\text{ tìm chu kỳ } T)",
-      "note": "**Phương pháp 3 bước:** Bước 1: Dùng phép chia lấy dư `÷R` (580) hoặc `Remainder(x, m)` (880) để tính số dư của $a^1, a^2, a^3\\dots$ khi chia cho $m$ (hoặc $10, 100$ nếu tìm 1–2 chữ số tận cùng). Bước 2: Xác định chu kỳ lặp $T$ nhỏ nhất sao cho $a^T \\equiv 1 \\pmod m$ (hoặc lặp lại số dư ban đầu). Bước 3: Lấy số mũ $n$ chia có dư cho $T$: $n = qT + k$, từ đó suy ra $a^n \\equiv a^k \\pmod m$.\\n\\n"
+      "note": "**Phương pháp 3 bước:** Bước 1: Dùng phép chia lấy dư `÷R` (580) hoặc `Remainder(x, m)` (880) để tính số dư của $a^1, a^2, a^3\\dots$ khi chia cho $m$ (hoặc $10, 100$ nếu tìm 1–2 chữ số tận cùng). Bước 2: Xác định chu kỳ lặp $T$ nhỏ nhất sao cho $a^T \\equiv 1 \\pmod m$ (hoặc lặp lại số dư ban đầu). Bước 3: Lấy số mũ $n$ chia có dư cho $T$: $n = qT + k$, từ đó suy ra $a^n \\equiv a^k \\pmod m$."
     },
     {
       "label": "Phân dạng & Ví dụ mẫu — Dạng 3: Phân tích thừa số nguyên tố (FACT) và tìm ƯCLN, BCNN (GCD, LCM)",
       "latex": "N = p_1^{\\alpha_1} p_2^{\\alpha_2}\\cdots p_k^{\\alpha_k} \\implies \\text{Số ước dương } = (\\alpha_1+1)(\\alpha_2+1)\\cdots(\\alpha_k+1)",
-      "note": "**Phương pháp 3 bước:** Bước 1: Nhập số nguyên dương $N$, bấm `=` rồi `SHIFT + FACT` (580) hoặc `EXE → FORMAT → Prime Factor` (880) để phân tích ra thừa số nguyên tố. Bước 2: Khi cần tìm ƯCLN hoặc BCNN của hai số $a, b$, gọi `GCD(a, b)` hoặc `LCM(a, b)` trong `ALPHA × / ÷` (580) hoặc `CATALOG → Numeric Calc` (880). Bước 3: Từ các số mũ $\\alpha_i$ vừa phân tích, tính số ước dương hoặc ghép điều kiện chia hết.\\n\\n"
+      "note": "**Phương pháp 3 bước:** Bước 1: Nhập số nguyên dương $N$, bấm `=` rồi `SHIFT + FACT` (580) hoặc `EXE → FORMAT → Prime Factor` (880) để phân tích ra thừa số nguyên tố. Bước 2: Khi cần tìm ƯCLN hoặc BCNN của hai số $a, b$, gọi `GCD(a, b)` hoặc `LCM(a, b)` trong `ALPHA × / ÷` (580) hoặc `CATALOG → Numeric Calc` (880). Bước 3: Từ các số mũ $\\alpha_i$ vừa phân tích, tính số ước dương hoặc ghép điều kiện chia hết."
     }
   ],
   "hsaStream": {

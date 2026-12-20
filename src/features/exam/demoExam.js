@@ -9,6 +9,7 @@ import { HSA_VIETNAMESE_QUESTIONS, HSA_VIETNAMESE_IDS } from './hsaVietnameseExa
 import { HSA_FULL_PRESET_BASE, HSA_FULL_QUESTIONS } from './hsaFullExam';
 import { TSA_FULL_PRESET, TSA_FULL_QUESTIONS } from './tsaFullExam';
 import { M3_ARENA_PRESET, M3_ARENA_QUESTIONS } from './m3Arena2027Exam';
+import { enrichQuestionMap } from '../../utils/examSignalEnricher.ts';
 
 export const EXAM_PRESETS = [
   M3_ARENA_PRESET,
@@ -118,7 +119,7 @@ export const EXAM_PRESETS = [
   },
 ];
 
-export const DEMO_QUESTIONS = {
+export const DEMO_QUESTIONS = enrichQuestionMap({
   'q-single': {
     id: 'q-single',
     type: 'single_choice',
@@ -219,4 +220,4 @@ export const DEMO_QUESTIONS = {
   ...HSA_FULL_QUESTIONS,
   ...TSA_FULL_QUESTIONS,
   ...M3_ARENA_QUESTIONS,
-};
+});

@@ -43,6 +43,19 @@ function parseHashRoute() {
   const presetId = params.get('preset') || null;
 
   if (spaceRaw === 'learn' || spaceRaw === 'study') {
+    if (param === 'signals') {
+      return {
+        space: 'learn',
+        lessonId: null,
+        labId: null,
+        presetId: null,
+        signalsView: true,
+        signalMode: params.get('mode') === 'drill' ? 'drill' : 'hub',
+        signalId: params.get('id') || null,
+        signalQuery: params.get('q') || '',
+        signalSubject: params.get('subject') || 'all',
+      };
+    }
     return { space: 'learn', lessonId: param, labId: null, presetId: null };
   }
   if (spaceRaw === 'labs') {
@@ -208,6 +221,29 @@ export default function App() {
     [navigateTo]
   );
 
+  const handleOpenSignal = useCallback(
+    (signalId = null, opts = {}) => {
+      const qs = new URLSearchParams();
+      if (opts.mode === 'drill') qs.set('mode', 'drill');
+      if (signalId) qs.set('id', signalId);
+      if (opts.query) qs.set('q', opts.query);
+      if (opts.subject && opts.subject !== 'all') qs.set('subject', opts.subject);
+      const query = qs.toString();
+      setReaderFocusMode(false);
+      navigateTo(`#/learn/signals${query ? `?${query}` : ''}`);
+    },
+    [navigateTo]
+  );
+
+  const handleChangeLearnSubTab = useCallback(
+    (tab) => {
+      if (tab === 'signals') navigateTo('#/learn/signals');
+      else if (tab === 'drill') navigateTo('#/learn/signals?mode=drill');
+      else navigateTo('#/learn');
+    },
+    [navigateTo]
+  );
+
   const handleOpenErrorStation = useCallback(() => {
     setArenaSubTab('mistakes');
     navigateTo('#/arena');
@@ -218,6 +254,8 @@ export default function App() {
       if (!target) return;
       if (target.space === 'casio') {
         setCasioOpen(true);
+      } else if (target.space === 'signals') {
+        handleOpenSignal(target.signalId || null, { mode: target.mode });
       } else if (target.space === 'learn' && target.lessonId) {
         handleOpenLesson(target.lessonId);
       } else if (target.space === 'labs') {
@@ -230,7 +268,7 @@ export default function App() {
         navigateTo('#/arena');
       }
     },
-    [handleOpenLesson, handleOpenLab, navigateTo]
+    [handleOpenLesson, handleOpenLab, handleOpenSignal, navigateTo]
   );
 
   const nearest = getNearestCountdown(examDates);
@@ -239,7 +277,9 @@ export default function App() {
   const breadcrumb = useMemo(() => {
     const spaceMeta = WORKSPACE_SPACES.find((s) => s.id === route.space);
     const items = ['CoreHub', spaceMeta?.label || 'Tổng quan'];
-    if (route.space === 'learn' && route.lessonId) {
+    if (route.space === 'learn' && route.signalsView) {
+      items.push(route.signalMode === 'drill' ? 'Luyện Bắt Dạng 15s' : 'Từ khóa & Dạng bài');
+    } else if (route.space === 'learn' && route.lessonId) {
       const lesson = LESSONS_META.find((l) => l.id === route.lessonId);
       if (lesson) items.push(lesson.title);
     } else if (route.space === 'labs' && route.labId) {
@@ -278,6 +318,7 @@ export default function App() {
         onSelectSpace={handleSelectSpace}
         onOpenSearch={() => setSearchOpen(true)}
         onOpenCasio={() => setCasioOpen(true)}
+        onOpenSignals={() => handleOpenSignal()}
         studyFlowMode={studyFlowMode}
         onSetStudyFlowMode={setStudyFlowMode}
         nearestCountdown={nearest}
@@ -354,6 +395,7 @@ export default function App() {
                   onSavePractice={(ans, chk) => saveLessonPractice(route.lessonId, ans, chk)}
                   onAddMistake={addMistake}
                   onRecordError={recordError}
+                  onOpenSignal={handleOpenSignal}
                   focusMode={readerFocusMode}
                   onToggleFocusMode={() => setReaderFocusMode((v) => !v)}
                   onOpenCasio={() => setCasioOpen(true)}
@@ -370,6 +412,16 @@ export default function App() {
                   onOpenLab={handleOpenLab}
                   errorLog={errorLog}
                   onOpenErrorStation={handleOpenErrorStation}
+                  subTab={
+                    route.signalsView ? (route.signalMode === 'drill' ? 'drill' : 'signals') : 'lessons'
+                  }
+                  onChangeSubTab={handleChangeLearnSubTab}
+                  initialSignalId={route.signalId || null}
+                  initialSignalQuery={route.signalQuery || ''}
+                  initialSignalSubject={route.signalSubject || 'all'}
+                  onStartDrill={(subj) => handleOpenSignal(null, { mode: 'drill', subject: subj })}
+                  onRecordError={recordError}
+                  onAddMistake={addMistake}
                 />
               ))}
 
@@ -424,6 +476,7 @@ export default function App() {
                     onOpenSubject={handleOpenSubject}
                     onOpenLesson={handleOpenLesson}
                     onOpenLab={handleOpenLab}
+                    onOpenSignal={handleOpenSignal}
                   />
                 ) : (
                   <MistakeLog

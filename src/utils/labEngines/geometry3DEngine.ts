@@ -125,10 +125,10 @@ export function planeFrom3Points(A: Vec3, B: Vec3, C: Vec3): PlaneEquation {
   if (len < 1e-12) {
     return { a: 0, b: 0, c: 1, d: 0, normal: { x: 0, y: 0, z: 1 }, equationStr: 'z = 0' };
   }
-  // Simplify by dividing by smallest non-zero abs component if clean
-  const a = Math.round(raw.x * 1000) / 1000;
-  const b = Math.round(raw.y * 1000) / 1000;
-  const c = Math.round(raw.z * 1000) / 1000;
+  // Preserve precision when raw normal is very small; round gently otherwise
+  const a = len > 1e-3 ? Math.round(raw.x * 1000) / 1000 : raw.x;
+  const b = len > 1e-3 ? Math.round(raw.y * 1000) / 1000 : raw.y;
+  const c = len > 1e-3 ? Math.round(raw.z * 1000) / 1000 : raw.z;
   const d = -(a * A.x + b * A.y + c * A.z);
 
   const terms: string[] = [];
@@ -612,7 +612,7 @@ export function buildSolidPreset(
         planeEq: planeA1BD,
         oxyzNotes: [
           `Cạnh a = ${fmtNum(side)} → Đường chéo AC' = a√3 = ${fmtNum(side * Math.sqrt(3))}`,
-          `d(AC', BD) = ${fmtNum(dSkew)} (chú ý AC' ⊥ BD tại hình chiếu O)`,
+          `d(AC', BD) = ${fmtNum(dSkew)} = a/√6 (AC' và BD chéo nhau, vuông góc; hình chiếu cắt nhau tại O)`,
           `Mẹo TSA: d(A, (A'BD)) = a√3/3 = ${fmtNum((side * Math.sqrt(3)) / 3)}; d(C', (A'BD)) = 2a√3/3`,
         ],
       },

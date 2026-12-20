@@ -84,10 +84,10 @@ export default function CasioMasterLab({
       trapWarning="5 lỗi bấm máy chết người: (1) Quên chuyển Radian khi bấm tích phân/đạo hàm lượng giác; (2) Làm tròn trung gian quá sớm; (3) Quên bật Frequency: ON; (4) Step trong TABLE quá lớn bỏ qua cực trị; (5) Dùng SOLVE khi PT có mẫu số triệt tiêu."
       microCheck={{
         type: 'short',
-        question: mod.practice.prompt.replace(/\$[^$]+\$/g, (m) => m.replaceAll('$', '')),
+        question: mod.practice.prompt,
         accepted: mod.practice.accepted,
         placeholder: mod.practice.placeholder,
-        explanation: mod.practice.explanation.replaceAll('$', ''),
+        explanation: mod.practice.explanation,
       }}
       stageToolbar={
         <div className="flex flex-wrap items-center justify-between gap-2 w-full">

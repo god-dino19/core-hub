@@ -10,9 +10,11 @@ import {
   Calculator,
   ClipboardCheck,
   CornerDownLeft,
+  Sparkles,
 } from 'lucide-react';
 import { LESSONS_META } from '../data/lessons';
 import { SUBJECT_MAP } from '../data/subjects';
+import { PROBLEM_SIGNALS, SIGNAL_SUBJECT_LABELS } from '../data/problemSignals';
 
 function stripAccents(str) {
   return String(str || '')
@@ -48,7 +50,26 @@ const EXAM_QUICK_ITEMS = [
     searchText: stripAccents('casio fx880 fx580 may tinh cam tay solve table tich phan'),
     target: { space: 'casio' },
   },
+  {
+    kind: 'signal',
+    id: 'signal-drill',
+    title: 'Luyện Bắt Dạng Bài (15s)',
+    subtitle: 'Speed classifier • nhìn đề → chọn đúng dạng trong 15 giây',
+    searchText: stripAccents('luyen bat dang bai 15s speed classifier tu khoa nhan dien de drill'),
+    target: { space: 'signals', mode: 'drill' },
+  },
 ];
+
+const SIGNAL_ITEMS = PROBLEM_SIGNALS.map((s) => ({
+  kind: 'signal',
+  id: `signal-${s.id}`,
+  title: s.problemType,
+  subtitle: `${SIGNAL_SUBJECT_LABELS[s.subject]} • ${s.topic} • ${s.tier} • “${s.signalPhrases.slice(0, 2).join('”, “')}”`,
+  searchText: stripAccents(
+    `dang bai tu khoa ${s.problemType} ${s.topic} ${s.signalPhrases.join(' ')} ${s.exampleStem} ${s.methodOrFormula} ${SIGNAL_SUBJECT_LABELS[s.subject]}`
+  ),
+  target: { space: 'signals', signalId: s.id },
+}));
 
 export default function CommandPalette({ isOpen, onClose, onSelectAction }) {
   const [query, setQuery] = useState('');
@@ -148,7 +169,9 @@ export default function CommandPalette({ isOpen, onClose, onSelectAction }) {
       target: { space: 'learn', lessonId: l.id },
     }));
 
-    const pool = extraIndex ? [...EXAM_QUICK_ITEMS, ...lessonItems, ...extraIndex.slice(EXAM_QUICK_ITEMS.length)] : [...EXAM_QUICK_ITEMS, ...lessonItems];
+    const pool = extraIndex
+      ? [...EXAM_QUICK_ITEMS, ...lessonItems, ...SIGNAL_ITEMS, ...extraIndex.slice(EXAM_QUICK_ITEMS.length)]
+      : [...EXAM_QUICK_ITEMS, ...lessonItems, ...SIGNAL_ITEMS];
     if (!q) {
       return pool.slice(0, 12);
     }
@@ -192,6 +215,7 @@ export default function CommandPalette({ isOpen, onClose, onSelectAction }) {
     playbook: { label: 'Bí kíp', Icon: Compass, cls: 'text-[#4F46E5] bg-indigo-500/10 dark:text-indigo-300' },
     corpus: { label: '34 Tỉnh/TP', Icon: Globe2, cls: 'text-[#0F766E] bg-emerald-500/10 dark:text-emerald-300' },
     hanviet: { label: 'Hán Việt', Icon: BookOpenCheck, cls: 'text-[#9F1239] bg-rose-500/10 dark:text-rose-300' },
+    signal: { label: 'Dạng bài & Từ khóa', Icon: Sparkles, cls: 'text-[#B45309] bg-amber-500/15 dark:text-amber-300' },
   };
 
   return (
@@ -214,7 +238,7 @@ export default function CommandPalette({ isOpen, onClose, onSelectAction }) {
             type="text"
             value={query}
             onChange={handleQueryChange}
-            placeholder="Tìm 166 bài học, 16 Lab & preset, đề thi thử, Casio (gõ không dấu OK)..."
+            placeholder="Tìm 166 bài học, 107 dạng bài & từ khóa, 16 Lab, đề thi thử, Casio (gõ không dấu OK)..."
             className="w-full bg-transparent text-sm text-[var(--text-primary)] placeholder:text-[var(--text-muted)] focus:outline-none"
           />
           <button

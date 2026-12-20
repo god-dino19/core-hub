@@ -28,7 +28,9 @@ export default function CalculusGhepTrucLab({
   const graphPreset =
     CALCULUS_PRESETS.find((p) => p.id === presetId) || CALCULUS_PRESETS[0];
 
-  const [mValue, setMValue] = useState(graphPreset.defaultM);
+  const [mValue, setMValue] = useState(
+    activeMeta.mode === 'ghep-truc' ? 0 : graphPreset.defaultM
+  );
   const [showArea, setShowArea] = useState(true);
   const [boundA, setBoundA] = useState(graphPreset.integralBounds[0]);
   const [boundB, setBoundB] = useState(graphPreset.integralBounds[1]);
@@ -152,8 +154,8 @@ export default function CalculusGhepTrucLab({
       ctx.stroke();
     }
 
-    // Shaded Area between f(x) and g(x) on [boundA, boundB]
-    if (showArea) {
+    // Shaded Area between f(x) and g(x) on [boundA, boundB] (skip if crossing discontinuity)
+    if (showArea && Number.isFinite(integral?.enclosedArea)) {
       const lo = Math.min(boundA, boundB);
       const hi = Math.max(boundA, boundB);
       const steps = 120;
@@ -182,6 +184,24 @@ export default function CalculusGhepTrucLab({
       }
       ctx.closePath();
       ctx.fill();
+    }
+
+    // Vertical asymptote dashed guide for rational-oblique (x = 1)
+    if (graphPreset.id === 'rational-oblique') {
+      ctx.save();
+      const vx = toX(1);
+      ctx.strokeStyle = '#9F1239';
+      ctx.lineWidth = 1.6;
+      ctx.setLineDash([5, 4]);
+      ctx.beginPath();
+      ctx.moveTo(vx, 0);
+      ctx.lineTo(vx, h);
+      ctx.stroke();
+      ctx.setLineDash([]);
+      ctx.fillStyle = '#9F1239';
+      ctx.font = '700 10px "JetBrains Mono", monospace';
+      ctx.fillText('TCĐ: x = 1', vx + 5, 16);
+      ctx.restore();
     }
 
     // Secondary curve g(x)
@@ -263,7 +283,7 @@ export default function CalculusGhepTrucLab({
       ctx.lineWidth = 1.5;
       ctx.stroke();
     }
-  }, [activeMeta.mode, graphPreset, mValue, showArea, boundA, boundB, extrema, rootsM]);
+  }, [activeMeta.mode, graphPreset, mValue, showArea, boundA, boundB, extrema, rootsM, integral]);
 
   useEffect(() => {
     drawGraph();

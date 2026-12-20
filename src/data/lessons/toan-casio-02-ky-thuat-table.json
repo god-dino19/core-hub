@@ -24,17 +24,17 @@
     {
       "label": "Phân dạng & Ví dụ mẫu — Dạng 1: Tìm GTLN – GTNN của hàm số trên đoạn [a; b]",
       "latex": "\\text{Start} = a, \\quad \\text{End} = b, \\quad \\text{Step} = \\frac{b - a}{44} \\;\\;(\\text{thu hẹp quanh } x_0)",
-      "note": "**Phương pháp 3 bước:** Bước 1: Tắt $g(x)$ trên 580VN X (`SHIFT MENU → Table → f(x)`), vào `TABLE` nhập $f(x)$. Bước 2: Đặt `Start = a`, `End = b`, `Step = (b - a)/44`, quét cột `f(x)` tìm giá trị lớn nhất/nhỏ nhất thô tại $x_0$. Bước 3: Nếu cực trị không rơi vào điểm đẹp, thu hẹp khoảng $[x_0 - \\text{Step}; x_0 + \\text{Step}]$ và chia tiếp cho 44 để lấy 4–5 chữ số thập phân.\\n\\n"
+      "note": "**Phương pháp 3 bước:** Bước 1: Tắt $g(x)$ trên 580VN X (`SHIFT MENU → Table → f(x)`), vào `TABLE` nhập $f(x)$. Bước 2: Đặt `Start = a`, `End = b`, `Step = (b - a)/44`, quét cột `f(x)` tìm giá trị lớn nhất/nhỏ nhất thô tại $x_0$. Bước 3: Nếu cực trị không rơi vào điểm đẹp, thu hẹp khoảng $[x_0 - \\text{Step}; x_0 + \\text{Step}]$ và chia tiếp cho 44 để lấy 4–5 chữ số thập phân."
     },
     {
       "label": "Phân dạng & Ví dụ mẫu — Dạng 2: Đếm số nghiệm phương trình f(x) = 0 qua đổi dấu",
       "latex": "f(x_k) \\cdot f(x_{k+1}) < 0 \\;\\;\\text{hoặc}\\;\\; f(x_k) = 0 \\implies \\text{có nghiệm trong } [x_k; x_{k+1}]",
-      "note": "**Phương pháp 3 bước:** Bước 1: Chuyển hết về một vế $f(x) = 0$ và nhập $f(x)$ vào `TABLE`. Bước 2: Chọn miền quét `[Start; End]` phù hợp tập xác định (ví dụ $[-5; 5]$ hoặc $[-10; 10]$) với `Step = (End - Start)/44`. Bước 3: Đếm số lần cột `f(x)` đổi dấu từ dương sang âm (hoặc ngược lại) và các dòng có `f(x) = 0` để kết luận số nghiệm.\\n\\n"
+      "note": "**Phương pháp 3 bước:** Bước 1: Chuyển hết về một vế $f(x) = 0$ và nhập $f(x)$ vào `TABLE`. Bước 2: Chọn miền quét `[Start; End]` phù hợp tập xác định (ví dụ $[-5; 5]$ hoặc $[-10; 10]$) với `Step = (End - Start)/44`. Bước 3: Đếm số lần cột `f(x)` đổi dấu từ dương sang âm (hoặc ngược lại) và các dòng có `f(x) = 0` để kết luận số nghiệm."
     },
     {
       "label": "Phân dạng & Ví dụ mẫu — Dạng 3: Dò khoảng đơn điệu và nhận diện đồ thị hàm số",
       "latex": "f(x_{k+1}) > f(x_k) \\text{ (đồng biến)} \\quad | \\quad f(x_{k+1}) < f(x_k) \\text{ (nghịch biến)}",
-      "note": "**Phương pháp 3 bước:** Bước 1: Đọc 2–3 điểm đặc biệt trên đồ thị đề bài (giao $Oy$ tại $x=0$, cực trị, tiệm cận). Bước 2: Nhập hàm số ở từng đáp án vào `TABLE` (hoặc quét đồng thời $f(x), g(x)$) trên khoảng chứa các điểm đặc biệt với `Step = 0,5` hoặc `1`. Bước 3: Loại các đáp án không đi qua điểm đặc biệt hoặc sai chiều tăng/giảm.\\n\\n"
+      "note": "**Phương pháp 3 bước:** Bước 1: Đọc 2–3 điểm đặc biệt trên đồ thị đề bài (giao $Oy$ tại $x=0$, cực trị, tiệm cận). Bước 2: Nhập hàm số ở từng đáp án vào `TABLE` (hoặc quét đồng thời $f(x), g(x)$) trên khoảng chứa các điểm đặc biệt với `Step = 0,5` hoặc `1`. Bước 3: Loại các đáp án không đi qua điểm đặc biệt hoặc sai chiều tăng/giảm."
     }
   ],
   "hsaStream": {
@@ -49,7 +49,7 @@
     "focus": "Trọng tâm TSA: Soi đồ thị đối chiếu điểm đi qua, tiệm cận và bảng biến thiên cho câu Đúng/Sai nhiều ý.",
     "tips": [
       "Với câu nhận diện đồ thị, thay $x = 0, x = 1, x = -1$ vào `TABLE` đối chiếu 3 điểm đặc biệt trên hình là loại được ngay 3 đáp án sai.",
-      "**Tối ưu Casio 580VN X ↔ 880BTG:** Thành thạo `TABLE` quét nghiệm/tích phân khuyết tham số, `STO -> A` cho xác suất Bayes, `Vector` cho $Oxyz$, `Statistics` ($sigma_x$) cho mẫu ghép nhóm, và `PreAns` cho dãy truy hồi."
+      "**Tối ưu Casio 580VN X ↔ 880BTG:** Thành thạo `TABLE` quét nghiệm/tích phân khuyết tham số, `STO -> A` cho xác suất Bayes, `Vector` cho $Oxyz$, `Statistics` ($\\sigma_x$) cho mẫu ghép nhóm, và `PreAns` cho dãy truy hồi."
     ],
     "miniExample": "Kiểm tra tiệm cận ngang: nhập `CALC` tại $x = 10^9$ và $x = -10^9$."
   },

@@ -24,17 +24,17 @@
     {
       "label": "Phân dạng & Ví dụ mẫu — Dạng 1: Tính số trung bình, phương sai và độ lệch chuẩn mẫu ghép nhóm",
       "latex": "\\bar{x} = \\frac{1}{n}\\sum n_i c_i; \\qquad \\sigma^2_x = \\frac{1}{n}\\sum n_i(c_i - \\bar{x})^2; \\qquad \\sigma_x = \\sqrt{\\sigma^2_x}",
-      "note": "**Phương pháp 3 bước:** Bước 1: Bật `Frequency: On` (`SHIFT MENU → ▼ → 3 → 1` trên 580; `Statistics → 1-Variable → TOOLS → Frequency: On` trên 880). Bước 2: Tính giá trị đại diện $c_i = \\frac{a_i + b_i}{2}$ của từng nhóm nhập vào cột `x`, tần số $n_i$ nhập vào cột `Freq`. Bước 3: Mở `1-Var Results` (`OPTN → 2` trên 580; `EXE` trên 880) đọc trực tiếp $\\bar{x}, \\sigma^2_x, \\sigma_x$.\\n\\n"
+      "note": "**Phương pháp 3 bước:** Bước 1: Bật `Frequency: On` (`SHIFT MENU → ▼ → 3 → 1` trên 580; `Statistics → 1-Variable → TOOLS → Frequency: On` trên 880). Bước 2: Tính giá trị đại diện $c_i = \\frac{a_i + b_i}{2}$ của từng nhóm nhập vào cột `x`, tần số $n_i$ nhập vào cột `Freq`. Bước 3: Mở `1-Var Results` (`OPTN → 2` trên 580; `EXE` trên 880) đọc trực tiếp $\\bar{x}, \\sigma^2_x, \\sigma_x$."
     },
     {
       "label": "Phân dạng & Ví dụ mẫu — Dạng 2: Tìm khoảng biến thiên và khoảng tứ phân vị (R, ΔQ) mẫu ghép nhóm",
       "latex": "R = u_{k+1} - u_1; \\qquad Q_r = u_m + \\frac{\\frac{rn}{4} - C}{n_m}\\cdot(u_{m+1} - u_m) \\quad (r \\in \\{1, 2, 3\\})",
-      "note": "**Phương pháp 3 bước:** Bước 1: Tính cỡ mẫu $n = \\sum n_i$ (đọc nhanh ở dòng `n =` trong `1-Var` của Casio) và xác định các tần số tích lũy $C$ để tìm nhóm $[u_m; u_{m+1})$ chứa $Q_1, Q_2, Q_3$. Bước 2: Chuyển về chế độ tính toán thường (`Calculate`) để bấm công thức nội suy tuyến tính $Q_1, Q_3$ (không dùng `Q1, Q3` có sẵn của Casio vì Casio tính trên giá trị đại diện rời rạc). Bước 3: Tính khoảng tứ phân vị $\\Delta_Q = Q_3 - Q_1$.\\n\\n"
+      "note": "**Phương pháp 3 bước:** Bước 1: Tính cỡ mẫu $n = \\sum n_i$ (đọc nhanh ở dòng `n =` trong `1-Var` của Casio) và xác định các tần số tích lũy $C$ để tìm nhóm $[u_m; u_{m+1})$ chứa $Q_1, Q_2, Q_3$. Bước 2: Chuyển về chế độ tính toán thường (`Calculate`) để bấm công thức nội suy tuyến tính $Q_1, Q_3$ (không dùng `Q1, Q3` có sẵn của Casio vì Casio tính trên giá trị đại diện rời rạc). Bước 3: Tính khoảng tứ phân vị $\\Delta_Q = Q_3 - Q_1$."
     },
     {
       "label": "Phân dạng & Ví dụ mẫu — Dạng 3: So sánh độ phân tán giữa hai mẫu số liệu (cùng đơn vị)",
       "latex": "\\sigma_A < \\sigma_B \\implies \\text{Mẫu } A \\text{ đồng đều (ít phân tán) hơn mẫu } B",
-      "note": "**Phương pháp 3 bước:** Bước 1: Nhập lần lượt mẫu $A$ và mẫu $B$ vào `Statistics (1-Var)` (hoặc dùng `Spreadsheet` trên 880BTG để tính song song). Bước 2: Ghi nhận $\\bar{x}_A, \\sigma_A$ và $\\bar{x}_B, \\sigma_B$ (lưu ý chỉ đọc $\\sigma_x$, không đọc $s_x$). Bước 3: Kết luận mẫu nào có $\\sigma_x$ (hoặc $\\Delta_Q$) nhỏ hơn thì dữ liệu tập trung, ổn định hơn.\\n\\n"
+      "note": "**Phương pháp 3 bước:** Bước 1: Nhập lần lượt mẫu $A$ và mẫu $B$ vào `Statistics (1-Var)` (hoặc dùng `Spreadsheet` trên 880BTG để tính song song). Bước 2: Ghi nhận $\\bar{x}_A, \\sigma_A$ và $\\bar{x}_B, \\sigma_B$ (lưu ý chỉ đọc $\\sigma_x$, không đọc $s_x$). Bước 3: Kết luận mẫu nào có $\\sigma_x$ (hoặc $\\Delta_Q$) nhỏ hơn thì dữ liệu tập trung, ổn định hơn."
     }
   ],
   "hsaStream": {

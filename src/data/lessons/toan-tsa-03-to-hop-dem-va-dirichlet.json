@@ -26,17 +26,17 @@
     {
       "label": "Phân dạng & Ví dụ mẫu — Dạng 1: Nguyên lý Dirichlet (Tìm số phần tử tối thiểu 'chắc chắn có')",
       "latex": "N_{\\min} = \\sum_{i=1}^{k} \\min(n_i, m - 1) + 1",
-      "note": "**Phương pháp 3 bước:** Bước 1: Xác định số nhóm (chuồng) $k$ và ngưỡng cần đạt $m$ phần tử cùng nhóm. Bước 2: Giả sử trường hợp *\"xui xẻo nhất\"*: lấy tối đa $m - 1$ phần tử ở mỗi nhóm (những nhóm nào có tổng số lượng $< m$ thì lấy sạch toàn bộ). Bước 3: Cộng thêm $1$ phần tử nữa để chắc chắn có ít nhất một nhóm đạt đủ $m$ phần tử.\\n\\n"
+      "note": "**Phương pháp 3 bước:** Bước 1: Xác định số nhóm (chuồng) $k$ và ngưỡng cần đạt $m$ phần tử cùng nhóm. Bước 2: Giả sử trường hợp *\"xui xẻo nhất\"*: lấy tối đa $m - 1$ phần tử ở mỗi nhóm (những nhóm nào có tổng số lượng $< m$ thì lấy sạch toàn bộ). Bước 3: Cộng thêm $1$ phần tử nữa để chắc chắn có ít nhất một nhóm đạt đủ $m$ phần tử."
     },
     {
       "label": "Phân dạng & Ví dụ mẫu — Dạng 2: Đếm bằng Nguyên lý Bao hàm – Loại trừ (2 tập và 3 tập)",
       "latex": "|A \\cup B| = |A| + |B| - |A \\cap B| \\quad | \\quad \\text{Không thuộc } A, B: \\; |U| - |A \\cup B|",
-      "note": "**Phương pháp 3 bước:** Bước 1: Đặt tập $A, B, C$ ứng với từng điều kiện đề bài (ví dụ chia hết cho $2, 3, 5$) trong tập vũ trụ $U$. Bước 2: Tính kích thước từng tập đơn $|A|, |B|, |C|$ và các tập giao đôi $|A\\cap B|, \\dots$, giao ba $|A\\cap B\\cap C|$ bằng $\\lfloor N/d \\rfloor$. Bước 3: Thay vào công thức Bao hàm – Loại trừ để tìm $|A \\cup B \\cup C|$, hoặc lấy $|U| - |A \\cup B \\cup C|$ nếu đề hỏi phần bù.\\n\\n"
+      "note": "**Phương pháp 3 bước:** Bước 1: Đặt tập $A, B, C$ ứng với từng điều kiện đề bài (ví dụ chia hết cho $2, 3, 5$) trong tập vũ trụ $U$. Bước 2: Tính kích thước từng tập đơn $|A|, |B|, |C|$ và các tập giao đôi $|A\\cap B|, \\dots$, giao ba $|A\\cap B\\cap C|$ bằng $\\lfloor N/d \\rfloor$. Bước 3: Thay vào công thức Bao hàm – Loại trừ để tìm $|A \\cup B \\cup C|$, hoặc lấy $|U| - |A \\cup B \\cup C|$ nếu đề hỏi phần bù."
     },
     {
       "label": "Phân dạng & Ví dụ mẫu — Dạng 3: Chia kẹo Euler có ràng buộc cận dưới (Đổi biến về ≥ 0)",
       "latex": "\\sum_{i=1}^k x_i = n \\; (x_i \\ge a_i) \\xrightarrow{y_i = x_i - a_i \\ge 0} \\sum_{i=1}^k y_i = n - \\sum a_i \\implies \\binom{n - \\sum a_i + k - 1}{k - 1}",
-      "note": "**Phương pháp 3 bước:** Bước 1: Lập phương trình tổng $x_1 + x_2 + \\dots + x_k = n$ và liệt kê ràng buộc cận dưới $x_i \\ge a_i$ (nếu nguyên dương thì $a_i = 1$). Bước 2: Đổi biến $y_i = x_i - a_i \\ge 0$, tính tổng mới $n' = n - \\sum a_i$. Bước 3: Áp dụng công thức $\\binom{n' + k - 1}{k - 1}$ bằng phím `nCr` trên Casio.\\n\\n"
+      "note": "**Phương pháp 3 bước:** Bước 1: Lập phương trình tổng $x_1 + x_2 + \\dots + x_k = n$ và liệt kê ràng buộc cận dưới $x_i \\ge a_i$ (nếu nguyên dương thì $a_i = 1$). Bước 2: Đổi biến $y_i = x_i - a_i \\ge 0$, tính tổng mới $n' = n - \\sum a_i$. Bước 3: Áp dụng công thức $\\binom{n' + k - 1}{k - 1}$ bằng phím `nCr` trên Casio."
     }
   ],
   "tsaStream": {

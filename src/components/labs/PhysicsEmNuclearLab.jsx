@@ -18,17 +18,18 @@ export default function PhysicsEmNuclearLab({
   onMarkMastered,
 }) {
   const validPreset = PRESETS.some((p) => p.id === initialPreset) ? initialPreset : 'rlc-resonance';
+  const initMeta = PRESETS.find((x) => x.id === validPreset) || PRESETS[0];
   const [presetId, setPresetId] = useState(validPreset);
-  const [R, setR] = useState(80);
-  const [L, setL] = useState(0.32);
-  const [C, setC] = useState(31.8);
-  const [freq, setFreq] = useState(50);
+  const [R, setR] = useState(initMeta.R ?? 80);
+  const [L, setL] = useState(initMeta.L ?? 0.318);
+  const [C, setC] = useState(initMeta.C ?? 31.8);
+  const [freq, setFreq] = useState(initMeta.f ?? 50);
 
   // Nuclear params
-  const [halfLife, setHalfLife] = useState(138);
-  const [elapsed, setElapsed] = useState(276);
-  const [massA, setMassA] = useState(210);
-  const [deltaM, setDeltaM] = useState(1.766);
+  const [halfLife, setHalfLife] = useState(initMeta.T ?? 138);
+  const [elapsed, setElapsed] = useState(initMeta.t ?? 276);
+  const [massA, setMassA] = useState(initMeta.A ?? 210);
+  const [deltaM, setDeltaM] = useState(initMeta.dm ?? 1.766);
 
   const isNuclear = presetId.startsWith('nuclear');
 
@@ -98,7 +99,7 @@ export default function PhysicsEmNuclearLab({
               <div className="studio-subtle p-2.5">
                 <div className="text-[10px] font-mono text-[var(--accent)]">TỈ SỐ N_CON / N_MẸ</div>
                 <div className="font-mono text-base font-extrabold tabular-nums text-[var(--accent)]">
-                  {nuc.ratioDaughterToParent.toFixed(2)}
+                  {nuc.ratioDaughterToParent >= 9999 ? '>9999' : nuc.ratioDaughterToParent.toFixed(2)}
                 </div>
               </div>
             </div>
@@ -177,7 +178,7 @@ export default function PhysicsEmNuclearLab({
               {(() => {
                 const ox = 45;
                 const oy = 115;
-                const scale = 150 / Math.max(240, rlc.uR, rlc.uL, rlc.uC);
+                const scale = 82 / Math.max(240, rlc.uR, rlc.uL, rlc.uC, Math.abs(rlc.uL - rlc.uC));
                 const urX = ox + rlc.uR * scale;
                 const uNetY = oy - (rlc.uL - rlc.uC) * scale;
                 return (
@@ -290,7 +291,19 @@ export default function PhysicsEmNuclearLab({
                 <span>Chu kì bán rã T</span>
                 <span className="font-mono font-bold">{halfLife} ngày</span>
               </div>
-              <input type="range" min={10} max={300} step={2} value={halfLife} onChange={(e) => setHalfLife(Number(e.target.value))} className="w-full studio-slider" />
+              <input
+                type="range"
+                min={10}
+                max={300}
+                step={2}
+                value={halfLife}
+                onChange={(e) => {
+                  const nextT = Number(e.target.value);
+                  setHalfLife(nextT);
+                  setElapsed((prev) => Math.min(prev, nextT * 4));
+                }}
+                className="w-full studio-slider"
+              />
             </div>
           </div>
         </div>

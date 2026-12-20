@@ -64,11 +64,12 @@ export default function TsaDataChartLab({
   const validPreset = DATASETS.some((d) => d.id === initialPreset)
     ? initialPreset
     : 'pv-efficiency';
+  const initDs = DATASETS.find((d) => d.id === validPreset) || DATASETS[0];
   const [presetId, setPresetId] = useState(validPreset);
-  const [useLogScale, setUseLogScale] = useState(false);
-  const [truncateAxis, setTruncateAxis] = useState(true);
-  const [compareA, setCompareA] = useState(10);
-  const [compareB, setCompareB] = useState(15);
+  const [useLogScale, setUseLogScale] = useState(validPreset === 'bacteria-log');
+  const [truncateAxis, setTruncateAxis] = useState(initDs.defaultTruncate);
+  const [compareA, setCompareA] = useState(initDs.v1);
+  const [compareB, setCompareB] = useState(initDs.v2);
 
   const ds = DATASETS.find((d) => d.id === presetId) || DATASETS[0];
 
@@ -141,7 +142,8 @@ export default function TsaDataChartLab({
             </div>
             {truncateAxis && !useLogScale && (
               <div className="text-amber-700 dark:text-amber-300 font-sans font-semibold pt-1">
-                ▲ Cảnh báo thị giác: Trục Y đang bị cắt cụt (không bắt đầu từ 0), cột cuối trông cao gấp 4–5 lần dù thực tế chỉ tăng 25%!
+                ▲ Cảnh báo thị giác: Trục Y đang bị cắt cụt (không bắt đầu từ 0), cột cuối trông cao vượt trội dù thực tế chỉ tăng{' '}
+                {(((ds.points[ds.points.length - 1].y - ds.points[0].y) / Math.max(1e-6, ds.points[0].y)) * 100).toFixed(1)}%!
               </div>
             )}
           </div>

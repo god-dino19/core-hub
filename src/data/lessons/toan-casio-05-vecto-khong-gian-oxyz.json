@@ -24,17 +24,17 @@
     {
       "label": "Phân dạng & Ví dụ mẫu — Dạng 1: Tính diện tích tam giác và thể tích tứ diện Oxyz",
       "latex": "S_{\\triangle ABC} = \\frac{1}{2}\\text{Abs}(\\text{VctA} \\times \\text{VctB}); \\qquad V_{ABCD} = \\frac{1}{6}\\text{Abs}(\\text{DotP}(\\text{VctA} \\times \\text{VctB}, \\text{VctC}))",
-      "note": "**Phương pháp 3 bước:** Bước 1: Tính nhẩm tọa độ $\\overrightarrow{AB}, \\overrightarrow{AC}, \\overrightarrow{AD}$ rồi nhập lần lượt vào `VctA`, `VctB`, `VctC` (3 chiều) trong Vector App. Bước 2: Bấm `0.5 × Abs(VctA × VctB)` để ra diện tích tam giác $ABC$. Bước 3: Bấm `Abs(DotP(VctA × VctB, VctC)) ÷ 6` để ra thể tích tứ diện $ABCD$ (hoặc bỏ $\\div 6$ nếu tính thể tích hình hộp).\\n\\n"
+      "note": "**Phương pháp 3 bước:** Bước 1: Tính nhẩm tọa độ $\\overrightarrow{AB}, \\overrightarrow{AC}, \\overrightarrow{AD}$ rồi nhập lần lượt vào `VctA`, `VctB`, `VctC` (3 chiều) trong Vector App. Bước 2: Bấm `0.5 × Abs(VctA × VctB)` để ra diện tích tam giác $ABC$. Bước 3: Bấm `Abs(DotP(VctA × VctB, VctC)) ÷ 6` để ra thể tích tứ diện $ABCD$ (hoặc bỏ $\\div 6$ nếu tính thể tích hình hộp)."
     },
     {
       "label": "Phân dạng & Ví dụ mẫu — Dạng 2: Khoảng cách từ điểm đến đường thẳng và giữa hai đường thẳng chéo nhau",
       "latex": "d(M, d) = \\frac{\\text{Abs}(\\text{VctA} \\times \\text{VctB})}{\\text{Abs}(\\text{VctB})}; \\qquad d(d_1, d_2) = \\frac{\\text{Abs}(\\text{DotP}(\\text{VctA} \\times \\text{VctB}, \\text{VctC}))}{\\text{Abs}(\\text{VctA} \\times \\text{VctB})}",
-      "note": "**Phương pháp 3 bước:** Bước 1: Với $d(M, d)$, gán `VctA` $= \\overrightarrow{AM}$ ($A \\in d$), `VctB` $= \\vec{u}_d$. Với $d(d_1, d_2)$, gán `VctA` $= \\vec{u}_1$, `VctB` $= \\vec{u}_2$, `VctC` $= \\overrightarrow{M_1M_2}$. Bước 2: Nhập biểu thức tỉ số có `Abs(...)` như công thức trên. Bước 3: Bấm `=` / `EXE` để lấy kết quả thập phân (hoặc bình phương kết quả để nhận diện dạng $\\sqrt{a}/b$).\\n\\n"
+      "note": "**Phương pháp 3 bước:** Bước 1: Với $d(M, d)$, gán `VctA` $= \\overrightarrow{AM}$ ($A \\in d$), `VctB` $= \\vec{u}_d$. Với $d(d_1, d_2)$, gán `VctA` $= \\vec{u}_1$, `VctB` $= \\vec{u}_2$, `VctC` $= \\overrightarrow{M_1M_2}$. Bước 2: Nhập biểu thức tỉ số có `Abs(...)` như công thức trên. Bước 3: Bấm `=` / `EXE` để lấy kết quả thập phân (hoặc bình phương kết quả để nhận diện dạng $\\sqrt{a}/b$)."
     },
     {
       "label": "Phân dạng & Ví dụ mẫu — Dạng 3: Kiểm tra vuông góc, đồng phẳng và tính góc (Angle)",
       "latex": "\\vec{u} \\perp \\vec{v} \\iff \\text{DotP}(\\text{VctA}, \\text{VctB}) = 0 \\quad | \\quad \\alpha = \\text{Angle}(\\text{VctA}, \\text{VctB})",
-      "note": "**Phương pháp 3 bước:** Bước 1: Kiểm tra đơn vị góc (`D` nếu đề hỏi độ, `R` nếu hỏi radian), nhập hai vectơ vào `VctA, VctB`. Bước 2: Gọi `Angle(VctA, VctB)` trong `OPTN` (580) hoặc `CATALOG → Vector` (880) để lấy góc giữa hai vectơ. Bước 3: Nếu tính góc giữa hai đường thẳng (luôn $\\le 90^\\circ$), lấy $180^\\circ - \\alpha$ nếu $\\alpha > 90^\\circ$; nếu tính góc đường thẳng – mặt phẳng thì lấy $|90^\\circ - \\alpha|$.\\n\\n"
+      "note": "**Phương pháp 3 bước:** Bước 1: Kiểm tra đơn vị góc (`D` nếu đề hỏi độ, `R` nếu hỏi radian), nhập hai vectơ vào `VctA, VctB`. Bước 2: Gọi `Angle(VctA, VctB)` trong `OPTN` (580) hoặc `CATALOG → Vector` (880) để lấy góc giữa hai vectơ. Bước 3: Nếu tính góc giữa hai đường thẳng (luôn $\\le 90^\\circ$), lấy $180^\\circ - \\alpha$ nếu $\\alpha > 90^\\circ$; nếu tính góc đường thẳng – mặt phẳng thì lấy $|90^\\circ - \\alpha|$."
     }
   ],
   "hsaStream": {

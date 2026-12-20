@@ -21,9 +21,10 @@ export default function ChemElectrochemLab({
   onMarkMastered,
 }) {
   const validPreset = PRESETS.some((p) => p.id === initialPreset) ? initialPreset : 'galvani-zncu';
+  const initMeta = PRESETS.find((x) => x.id === validPreset) || PRESETS[0];
   const [presetId, setPresetId] = useState(validPreset);
-  const [leftId, setLeftId] = useState('Zn');
-  const [rightId, setRightId] = useState('Cu');
+  const [leftId, setLeftId] = useState(initMeta.a || 'Zn');
+  const [rightId, setRightId] = useState(initMeta.c || 'Cu');
   const [currentA, setCurrentA] = useState(10);
   const [timeSec, setTimeSec] = useState(3860);
 
@@ -118,6 +119,9 @@ export default function ChemElectrochemLab({
               <div className="text-[var(--accent)] font-bold">{cell.electronFlow}</div>
               <div>Anode (−): {cell.anodeReaction}</div>
               <div>Cathode (+): {cell.cathodeReaction}</div>
+              <div className="pt-1 border-t border-[var(--border)] text-[#0D9488] font-bold">
+                PTPƯ: {cell.overallReaction}
+              </div>
             </div>
           </div>
         )

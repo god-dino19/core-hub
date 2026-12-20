@@ -34,11 +34,12 @@ export default function ProbStatsBayesLab({
   onMarkMastered,
 }) {
   const validPreset = PRESETS.some((p) => p.id === initialPreset) ? initialPreset : 'bayes-medical';
+  const initMeta = PRESETS.find((x) => x.id === validPreset) || PRESETS[0];
   const [presetId, setPresetId] = useState(validPreset);
-  const [pA, setPA] = useState(0.02);
-  const [pBA, setPBA] = useState(0.95);
-  const [pBNotA, setPBNotA] = useState(0.05);
-  const [bins, setBins] = useState(DEFAULT_BINS);
+  const [pA, setPA] = useState(initMeta.pA ?? 0.02);
+  const [pBA, setPBA] = useState(initMeta.pBA ?? 0.95);
+  const [pBNotA, setPBNotA] = useState(initMeta.pBNotA ?? 0.05);
+  const [bins, setBins] = useState(validPreset === 'stats-skewed' ? SKEWED_BINS : DEFAULT_BINS);
 
   const isBayes = presetId.startsWith('bayes');
 

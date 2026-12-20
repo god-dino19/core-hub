@@ -40,6 +40,8 @@ export interface Venn3Counts {
   abc: number;
   unionTotal: number;
   outside: number;
+  isValid: boolean;
+  warnings: string[];
 }
 
 export interface GrowthComparison {
@@ -158,13 +160,33 @@ export function computeVenn3(
   nCA: number,
   nABC: number
 ): Venn3Counts {
-  const abc = Math.max(0, nABC);
-  const abOnly = Math.max(0, nAB - abc);
-  const bcOnly = Math.max(0, nBC - abc);
-  const caOnly = Math.max(0, nCA - abc);
-  const onlyA = Math.max(0, nA - abOnly - caOnly - abc);
-  const onlyB = Math.max(0, nB - abOnly - bcOnly - abc);
-  const onlyC = Math.max(0, nC - bcOnly - caOnly - abc);
+  const warnings: string[] = [];
+  const abcRaw = nABC;
+  const abOnlyRaw = nAB - abcRaw;
+  const bcOnlyRaw = nBC - abcRaw;
+  const caOnlyRaw = nCA - abcRaw;
+  const onlyARaw = nA - abOnlyRaw - caOnlyRaw - abcRaw;
+  const onlyBRaw = nB - abOnlyRaw - bcOnlyRaw - abcRaw;
+  const onlyCRaw = nC - bcOnlyRaw - caOnlyRaw - abcRaw;
+  const unionRaw = onlyARaw + onlyBRaw + onlyCRaw + abOnlyRaw + bcOnlyRaw + caOnlyRaw + abcRaw;
+  const outsideRaw = totalU - unionRaw;
+
+  if (abcRaw < 0) warnings.push('Phần giao cả 3 tập n(A∩B∩C) không thể âm.');
+  if (abOnlyRaw < 0) warnings.push(`Vùng chỉ (A∩B) bị âm (${abOnlyRaw}): cần n(A∩B) ≥ n(A∩B∩C).`);
+  if (bcOnlyRaw < 0) warnings.push(`Vùng chỉ (B∩C) bị âm (${bcOnlyRaw}): cần n(B∩C) ≥ n(A∩B∩C).`);
+  if (caOnlyRaw < 0) warnings.push(`Vùng chỉ (C∩A) bị âm (${caOnlyRaw}): cần n(C∩A) ≥ n(A∩B∩C).`);
+  if (onlyARaw < 0) warnings.push(`Vùng chỉ A bị âm (${onlyARaw}): tổng các phần giao vượt quá n(A).`);
+  if (onlyBRaw < 0) warnings.push(`Vùng chỉ B bị âm (${onlyBRaw}): tổng các phần giao vượt quá n(B).`);
+  if (onlyCRaw < 0) warnings.push(`Vùng chỉ C bị âm (${onlyCRaw}): tổng các phần giao vượt quá n(C).`);
+  if (outsideRaw < 0) warnings.push(`Hợp n(A∪B∪C) = ${unionRaw} vượt quá tổng không gian U = ${totalU}.`);
+
+  const abc = Math.max(0, abcRaw);
+  const abOnly = Math.max(0, abOnlyRaw);
+  const bcOnly = Math.max(0, bcOnlyRaw);
+  const caOnly = Math.max(0, caOnlyRaw);
+  const onlyA = Math.max(0, onlyARaw);
+  const onlyB = Math.max(0, onlyBRaw);
+  const onlyC = Math.max(0, onlyCRaw);
   const unionTotal = onlyA + onlyB + onlyC + abOnly + bcOnly + caOnly + abc;
   const outside = Math.max(0, totalU - unionTotal);
 
@@ -178,6 +200,8 @@ export function computeVenn3(
     abc,
     unionTotal,
     outside,
+    isValid: warnings.length === 0,
+    warnings,
   };
 }
 
@@ -260,20 +284,48 @@ export function computeLinearRegression(points: { x: number; y: number }[]): Reg
 
 /**
  * Normalizes short-answer responses for HSA/TSA exams:
- * - trims and collapses whitespace
+ * - normalizes Unicode minus signs (−, –, —) to ASCII '-'
+ * - trims and collapses whitespace, lowercases
  * - normalizes decimal comma to dot (e.g. "2,5" -> "2.5")
- * - strips spaces around minus sign or slash if purely numeric ("- 2,5" -> "-2.5")
+ * - strips common trailing STEM/exam units attached to pure numbers ("25 cm" -> "25", "12,5%" -> "12.5")
+ * - normalizes "-0", "-0.0", "+3.50", ".5", "- 1.25", "2 / 15"
  */
 export function normalizeShortAnswer(raw: string): string {
-  const trimmed = String(raw ?? '')
+  const cleaned = String(raw ?? '')
+    .replace(/[−–—]/g, '-')
     .trim()
     .replace(/\s+/g, ' ')
     .toLowerCase();
+  if (!cleaned) return '';
+
   // Replace decimal comma between digits: 2,5 -> 2.5
-  const decFixed = trimmed.replace(/(\d),(\d)/g, '$1.$2');
-  // Normalize numeric expressions like "- 1.5" or "2 / 15"
-  if (/^-?\s*\d+(?:\.\d+)?(?:\s*\/\s*-?\d+(?:\.\d+)?)?$/.test(decFixed)) {
-    return decFixed.replace(/\s+/g, '');
+  let decFixed = cleaned.replace(/(\d),(\d)/g, '$1.$2');
+
+  // Strip common trailing STEM units when preceded strictly by a number or fraction
+  const unitStripRe =
+    /^([+-]?\s*(?:\d+(?:\.\d+)?|\.\d+)(?:\s*\/\s*[+-]?\s*\d+(?:\.\d+)?)?)\s*(?:cm\/s|km\/h|m\/s²|m\/s|cm²|cm³|dm³|m²|m³|mm|cm|dm|km|kg|mg|ml|lít|lit|mol|mev|kpa|atm|ohm|giây|phút|giờ|ngày|độ|°c|ev|hz|pa|kj|°|%|g|m|l|s|v|a|w|j|k|ω)$/i;
+  const unitMatch = decFixed.match(unitStripRe);
+  if (unitMatch) {
+    decFixed = unitMatch[1];
+  }
+
+  // Pure numeric or fraction normalization
+  if (/^[+-]?\s*(?:\d+(?:\.\d+)?|\.\d+)(?:\s*\/\s*[+-]?\s*\d+(?:\.\d+)?)?$/.test(decFixed)) {
+    const compact = decFixed.replace(/\s+/g, '').replace(/^\+/, '');
+    if (compact.includes('/')) {
+      const [nStr, dStr] = compact.split('/');
+      const normPart = (s: string) => {
+        const num = Number(s);
+        if (!Number.isFinite(num)) return s;
+        return Object.is(num, -0) || num === 0 ? '0' : String(num);
+      };
+      return `${normPart(nStr)}/${normPart(dStr)}`;
+    }
+    const num = Number(compact);
+    if (Number.isFinite(num)) {
+      return Object.is(num, -0) || num === 0 ? '0' : String(num);
+    }
+    return compact;
   }
   return decFixed;
 }

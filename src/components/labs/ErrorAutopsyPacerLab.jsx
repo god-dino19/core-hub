@@ -168,10 +168,19 @@ export default function ErrorAutopsyPacerLab({
               const x = 52 + ((clampedSec - 30) / 100) * 468;
               const y = 196 - (Math.max(0, Math.min(100, pt.accuracy)) / 100) * 176;
               const col = SUBJECT_ACCENT_HEX[pt.subjId] || '#C2410C';
+              const flipLeft = x > 390;
               return (
                 <g key={pt.subjId}>
                   <circle cx={x} cy={y} r="7" fill={col} />
-                  <text x={x + 10} y={y + 4} fontSize="10.5" fontFamily="Plus Jakarta Sans" fontWeight="700" fill="var(--text-primary)">
+                  <text
+                    x={flipLeft ? x - 10 : x + 10}
+                    y={y + 4}
+                    textAnchor={flipLeft ? 'end' : 'start'}
+                    fontSize="10.5"
+                    fontFamily="Plus Jakarta Sans"
+                    fontWeight="700"
+                    fill="var(--text-primary)"
+                  >
                     {SUBJECT_MAP[pt.subjId]?.shortName || pt.subjId} ({pt.avgSec}s)
                   </text>
                 </g>

@@ -29,7 +29,7 @@ const CASES = [
     errorIdx: 1,
     errorType: 'Dùng sai từ Hán Việt "chuẩn đoán" thay vì "chẩn đoán"',
     fix: 'Chẩn (khám, xem xét) + đoán (phán đoán) → "chẩn đoán" (KHÔNG có từ "chuẩn đoán").',
-    trap: 'Các cặp Hán Việt dễ sai nhất HSA: chẩn đoán (≠ chuẩn đoán), tham quan (≠ thăm quan), sáng lạn (≠ xán lạn), bổ sung (≠ bổ xung), điểm yếu (≠ yếu điểm = điểm quan trọng).',
+    trap: 'Các cặp Hán Việt dễ sai nhất HSA: chẩn đoán (≠ chuẩn đoán), tham quan (≠ thăm quan), xán lạn (≠ sáng lạn), bổ sung (≠ bổ xung), điểm yếu (≠ yếu điểm = điểm quan trọng).',
   },
   {
     id: 'logic-mismatch',
@@ -67,10 +67,16 @@ export default function LanguageErrorSurgeonLab({
   const [hvQuery, setHvQuery] = useState('');
 
   const cur = CASES.find((c) => c.id === caseId) || CASES[0];
+  const strip = (s) =>
+    String(s || '')
+      .normalize('NFD')
+      .replace(/[\u0300-\u036f]/g, '')
+      .replace(/đ/g, 'd')
+      .replace(/Đ/g, 'D')
+      .toLowerCase();
+  const qNorm = strip(hvQuery.trim());
   const filteredHv = HAN_VIET_PAIRS.filter(
-    (p) =>
-      !hvQuery.trim() ||
-      `${p.a} ${p.b} ${p.meanA} ${p.meanB}`.toLowerCase().includes(hvQuery.trim().toLowerCase())
+    (p) => !qNorm || strip(`${p.a} ${p.b} ${p.meanA} ${p.meanB}`).includes(qNorm)
   );
 
   return (

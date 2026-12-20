@@ -12,6 +12,7 @@ import {
   Activity,
 } from 'lucide-react';
 import { normalizeShortAnswer } from '../../utils/labEngines/logicDataEngine';
+import MathMarkdown from '../MathMarkdown';
 
 /**
  * Unified 3-Zone Pedagogical LabShell for all 16 CoreHub v2 Labs:
@@ -236,7 +237,7 @@ export default function LabShell({
               </div>
 
               <p className="text-xs sm:text-[13px] font-semibold text-[var(--text-primary)] leading-relaxed">
-                {microCheck.question}
+                <MathMarkdown content={microCheck.question} inline />
               </p>
 
               {microCheck.type === 'short' ? (
@@ -279,7 +280,9 @@ export default function LabShell({
                         <span className="font-mono font-bold shrink-0">
                           {String.fromCharCode(65 + idx)}.
                         </span>
-                        <span>{opt}</span>
+                        <span className="min-w-0">
+                          <MathMarkdown content={opt} inline />
+                        </span>
                       </button>
                     );
                   })}
@@ -326,7 +329,7 @@ export default function LabShell({
                   )}
                   <div className="leading-relaxed">
                     <strong>{isCorrect ? 'Chính xác! ' : 'Chưa đúng: '}</strong>
-                    {microCheck.explanation}
+                    <MathMarkdown content={microCheck.explanation} inline />
                   </div>
                 </div>
               )}

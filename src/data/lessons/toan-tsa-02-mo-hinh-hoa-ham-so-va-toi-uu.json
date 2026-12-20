@@ -27,17 +27,17 @@
     {
       "label": "Phân dạng & Ví dụ mẫu — Dạng 1: Tối ưu Doanh thu / Lợi nhuận (Hàm bậc 2)",
       "latex": "R(x) = (p_0 + \\Delta p \\cdot x)(q_0 - \\Delta q \\cdot x) = ax^2 + bx + c \\implies x_{\\text{opt}} = -\\frac{b}{2a}",
-      "note": "**Phương pháp 3 bước:** Bước 1: Gọi $x$ là số lần tăng (hoặc giảm) giá bán; biểu diễn giá bán mới $p(x)$ và sản lượng mới $q(x)$ theo $x$. Bước 2: Lập hàm mục tiêu Doanh thu $R(x) = p(x)\\cdot q(x)$ (hoặc Lợi nhuận $L(x) = [p(x) - c_0]\\cdot q(x)$ với $c_0$ là giá vốn). Bước 3: Tìm hoành độ đỉnh $x = -\\frac{b}{2a}$ (nếu $x$ cần nguyên thì kiểm tra 2 số nguyên gần nhất) và tính giá trị mà đề hỏi ($x$, giá bán, hay $R_{\\max}$).\\n\\n"
+      "note": "**Phương pháp 3 bước:** Bước 1: Gọi $x$ là số lần tăng (hoặc giảm) giá bán; biểu diễn giá bán mới $p(x)$ và sản lượng mới $q(x)$ theo $x$. Bước 2: Lập hàm mục tiêu Doanh thu $R(x) = p(x)\\cdot q(x)$ (hoặc Lợi nhuận $L(x) = [p(x) - c_0]\\cdot q(x)$ với $c_0$ là giá vốn). Bước 3: Tìm hoành độ đỉnh $x = -\\frac{b}{2a}$ (nếu $x$ cần nguyên thì kiểm tra 2 số nguyên gần nhất) và tính giá trị mà đề hỏi ($x$, giá bán, hay $R_{\\max}$)."
     },
     {
       "label": "Phân dạng & Ví dụ mẫu — Dạng 2: Tối ưu Thể tích / Diện tích vật liệu (Bậc 3 & Phân thức)",
       "latex": "V(x) = x(W - 2x)(H - 2x) \\quad | \\quad S_{\\text{tp}}(r) = 2\\pi r^2 + \\frac{2V}{r}",
-      "note": "**Phương pháp 3 bước:** Bước 1: Đặt biến kích thước $x$ (cạnh cắt, bán kính đáy) và tìm điều kiện chặn $0 < x < x_{\\max}$. Bước 2: Dùng ràng buộc hình học (chu vi, thể tích cố định) khử biến còn lại để đưa hàm mục tiêu về 1 biến $f(x)$. Bước 3: Tính đạo hàm $f'(x) = 0$ (hoặc dùng BĐT AM-GM cho dạng $ar^2 + \\frac{b}{r}$, hoặc quét `TABLE` trên Casio) để chốt giá trị tối ưu.\\n\\n"
+      "note": "**Phương pháp 3 bước:** Bước 1: Đặt biến kích thước $x$ (cạnh cắt, bán kính đáy) và tìm điều kiện chặn $0 < x < x_{\\max}$. Bước 2: Dùng ràng buộc hình học (chu vi, thể tích cố định) khử biến còn lại để đưa hàm mục tiêu về 1 biến $f(x)$. Bước 3: Tính đạo hàm $f'(x) = 0$ (hoặc dùng BĐT AM-GM cho dạng $ar^2 + \\frac{b}{r}$, hoặc quét `TABLE` trên Casio) để chốt giá trị tối ưu."
     },
     {
       "label": "Phân dạng & Ví dụ mẫu — Dạng 3: Tối ưu Thời gian / Chi phí di chuyển đường gấp khúc",
       "latex": "T(x) = \\frac{\\sqrt{x^2 + d^2}}{v_1} + \\frac{L - x}{v_2}, \\qquad 0 \\le x \\le L",
-      "note": "**Phương pháp 3 bước:** Bước 1: Chọn điểm trung gian $M$ cách hình chiếu $H$ một đoạn $x \\in [0; L]$; dùng định lý Pythagore tính đoạn đường chéo $\\sqrt{x^2 + d^2}$. Bước 2: Lập hàm tổng thời gian $T(x) = \\frac{s_1}{v_1} + \\frac{s_2}{v_2}$ (hoặc tổng chi phí $C(x) = c_1 s_1 + c_2 s_2$). Bước 3: Giải $T'(x) = \\frac{x}{v_1\\sqrt{x^2 + d^2}} - \\frac{1}{v_2} = 0$ (bình phương giải $x$, kiểm tra $x \\in [0; L]$) rồi tính $T_{\\min}$.\\n\\n"
+      "note": "**Phương pháp 3 bước:** Bước 1: Chọn điểm trung gian $M$ cách hình chiếu $H$ một đoạn $x \\in [0; L]$; dùng định lý Pythagore tính đoạn đường chéo $\\sqrt{x^2 + d^2}$. Bước 2: Lập hàm tổng thời gian $T(x) = \\frac{s_1}{v_1} + \\frac{s_2}{v_2}$ (hoặc tổng chi phí $C(x) = c_1 s_1 + c_2 s_2$). Bước 3: Giải $T'(x) = \\frac{x}{v_1\\sqrt{x^2 + d^2}} - \\frac{1}{v_2} = 0$ (bình phương giải $x$, kiểm tra $x \\in [0; L]$) rồi tính $T_{\\min}$."
     }
   ],
   "tsaStream": {

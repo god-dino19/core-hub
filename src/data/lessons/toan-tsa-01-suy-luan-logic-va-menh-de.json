@@ -26,17 +26,17 @@
     {
       "label": "Phân dạng & Ví dụ mẫu — Dạng 1: Chuyển đổi mệnh đề kéo theo & Điều kiện cần/đủ",
       "latex": "(P \\Rightarrow Q) \\iff (\\overline{Q} \\Rightarrow \\overline{P}) \\iff (\\overline{P} \\lor Q)",
-      "note": "**Phương pháp 3 bước:** Bước 1: Mã hóa phát biểu ngôn ngữ thành $P \\Rightarrow Q$ (nhớ: *\"P chỉ khi Q\"* hoặc *\"Nếu P thì Q\"* đều là $P \\Rightarrow Q$; *\"P khi và chỉ khi Q\"* là $P \\Leftrightarrow Q$). Bước 2: Xác định mệnh đề tương đương bằng phản đảo $\\overline{Q} \\Rightarrow \\overline{P}$, loại ngay mệnh đề đảo ($Q \\Rightarrow P$) và mệnh đề nghịch ($\\overline{P} \\Rightarrow \\overline{Q}$). Bước 3: Nếu đề hỏi phủ định của $P \\Rightarrow Q$, dùng công thức $\\overline{P \\Rightarrow Q} \\equiv P \\land \\overline{Q}$ ($P$ đúng nhưng $Q$ sai).\\n\\n"
+      "note": "**Phương pháp 3 bước:** Bước 1: Mã hóa phát biểu ngôn ngữ thành $P \\Rightarrow Q$ (nhớ: *\"P chỉ khi Q\"* hoặc *\"Nếu P thì Q\"* đều là $P \\Rightarrow Q$; *\"P khi và chỉ khi Q\"* là $P \\Leftrightarrow Q$). Bước 2: Xác định mệnh đề tương đương bằng phản đảo $\\overline{Q} \\Rightarrow \\overline{P}$, loại ngay mệnh đề đảo ($Q \\Rightarrow P$) và mệnh đề nghịch ($\\overline{P} \\Rightarrow \\overline{Q}$). Bước 3: Nếu đề hỏi phủ định của $P \\Rightarrow Q$, dùng công thức $\\overline{P \\Rightarrow Q} \\equiv P \\land \\overline{Q}$ ($P$ đúng nhưng $Q$ sai)."
     },
     {
       "label": "Phân dạng & Ví dụ mẫu — Dạng 2: Bài toán Nói thật – Nói dối (Phản chứng & Cặp mâu thuẫn)",
       "latex": "A \\text{ nói } X, \\; B \\text{ nói } \\overline{X} \\implies \\text{Đúng 1 người nói thật trong } \\{A, B\\}",
-      "note": "**Phương pháp 3 bước:** Bước 1: Tìm hai phát biểu đối lập trực tiếp ($X$ và $\\overline{X}$) để khoanh vùng cặp chắc chắn có 1 thật – 1 dối (nếu đề cho tổng cộng chỉ 1 người nói thật thì mọi người ngoài cặp này đều nói dối). Bước 2: Nếu không có cặp đối lập, lần lượt giả sử từng đối tượng (ví dụ: quà ở hộp 1, 2, 3) hoặc từng người nói thật. Bước 3: Đếm số câu đúng/sai trong giả sử đó; trường hợp nào khớp đúng số lượng đề bài cho thì chốt nghiệm.\\n\\n"
+      "note": "**Phương pháp 3 bước:** Bước 1: Tìm hai phát biểu đối lập trực tiếp ($X$ và $\\overline{X}$) để khoanh vùng cặp chắc chắn có 1 thật – 1 dối (nếu đề cho tổng cộng chỉ 1 người nói thật thì mọi người ngoài cặp này đều nói dối). Bước 2: Nếu không có cặp đối lập, lần lượt giả sử từng đối tượng (ví dụ: quà ở hộp 1, 2, 3) hoặc từng người nói thật. Bước 3: Đếm số câu đúng/sai trong giả sử đó; trường hợp nào khớp đúng số lượng đề bài cho thì chốt nghiệm."
     },
     {
       "label": "Phân dạng & Ví dụ mẫu — Dạng 3: Bài toán Xếp lịch & Thứ tự (Khối liền kề + Loại trừ ô)",
       "latex": "\\text{Khối cố định } [A, B] \\xrightarrow{\\text{Ràng buộc biên}} \\text{Bảng vị trí } 1..n",
-      "note": "**Phương pháp 3 bước:** Bước 1: Kẻ bảng các vị trí $1, 2, \\dots, n$ (hoặc các ngày Thứ 2..Chủ nhật). Bước 2: Điền trước các dữ kiện cố định tuyệt đối (ví dụ *\"X ngồi ghế 2\"*) và gộp các dữ kiện *\"liền kề / ngay bên trái-phải\"* thành một khối cứng `[X, Y]`. Bước 3: Đặt khối cứng vào bảng và dùng các điều kiện phủ định (*\"không ở đầu/cuối\"*, *\"cách nhau 1 ghế\"*) để loại phương án sai.\\n\\n"
+      "note": "**Phương pháp 3 bước:** Bước 1: Kẻ bảng các vị trí $1, 2, \\dots, n$ (hoặc các ngày Thứ 2..Chủ nhật). Bước 2: Điền trước các dữ kiện cố định tuyệt đối (ví dụ *\"X ngồi ghế 2\"*) và gộp các dữ kiện *\"liền kề / ngay bên trái-phải\"* thành một khối cứng `[X, Y]`. Bước 3: Đặt khối cứng vào bảng và dùng các điều kiện phủ định (*\"không ở đầu/cuối\"*, *\"cách nhau 1 ghế\"*) để loại phương án sai."
     }
   ],
   "tsaStream": {

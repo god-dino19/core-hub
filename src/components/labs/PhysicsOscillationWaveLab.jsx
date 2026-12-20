@@ -95,7 +95,8 @@ export default function PhysicsOscillationWaveLab({
 
     // Hyperbola nodal & antinodal families
     const maxK = Math.floor(s1s2 / lambda);
-    for (let k = -maxK; k <= maxK; k += 1) {
+    const startK = inPhase ? -maxK : -maxK - 1;
+    for (let k = startK; k <= maxK; k += 1) {
       const dd = (inPhase ? k : k + 0.5) * lambda;
       if (Math.abs(dd) >= s1s2 - 0.05) continue;
       ctx.beginPath();
@@ -184,7 +185,11 @@ export default function PhysicsOscillationWaveLab({
       ctx.fill();
       ctx.fillStyle = isDark ? '#F8FAFC' : '#0F172A';
       ctx.font = '700 12px "JetBrains Mono", monospace';
-      ctx.fillText(`M (k=${wavePt.kRatio.toFixed(2)})`, mx + 9, my - 4);
+      ctx.fillText(`M (k=${wavePt.kRatio.toFixed(2)})`, Math.min(w - 105, mx + 9), Math.max(16, my - 4));
+    } else {
+      ctx.fillStyle = '#DC2626';
+      ctx.font = '700 11px "JetBrains Mono", monospace';
+      ctx.fillText('Lưu ý: (d₁, d₂, S₁S₂) không lập thành tam giác — điều chỉnh lại d₁ hoặc d₂!', 12, 20);
     }
   }, [isWave, lambda, s1s2, d1, d2, inPhase, wavePt]);
 
@@ -417,7 +422,19 @@ export default function PhysicsOscillationWaveLab({
                 <span>Chu kì T</span>
                 <span className="font-mono font-bold">{period.toFixed(1)} s</span>
               </div>
-              <input type="range" min={0.5} max={4} step={0.1} value={period} onChange={(e) => setPeriod(Number(e.target.value))} className="w-full studio-slider" />
+              <input
+                type="range"
+                min={0.5}
+                max={4}
+                step={0.1}
+                value={period}
+                onChange={(e) => {
+                  const nextT = Number(e.target.value);
+                  setPeriod(nextT);
+                  setTimeT((prev) => Math.min(prev, nextT * 2));
+                }}
+                className="w-full studio-slider"
+              />
             </div>
           </div>
 

@@ -1,6 +1,15 @@
-import { useState, useMemo } from 'react';
-import { Highlighter, Eraser, Search } from 'lucide-react';
+import { useState, useMemo, useRef } from 'react';
+import { Highlighter, Eraser, Search, Compass } from 'lucide-react';
 import LabShell from './LabShell';
+
+function stripAccents(str) {
+  return String(str || '')
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .replace(/đ/g, 'd')
+    .replace(/Đ/g, 'D')
+    .toLowerCase();
+}
 
 const PASSAGES = [
   {
@@ -28,6 +37,22 @@ const PASSAGES = [
         text: 'Các nhóm nghiên cứu đang giải quyết bài toán này bằng lớp đóng gói kính–polymer kép và thay thế một phần ion chì bằng thiếc ổn định mạng tinh thể.',
         role: 'claim',
       },
+      {
+        id: 's5',
+        text: 'Thử nghiệm lão hóa tăng tốc ở 85 °C và độ ẩm 85% cho thấy thế hệ pin mới duy trì trên 90% hiệu suất ban đầu sau hơn 3.000 giờ vận hành.',
+        role: 'data',
+      },
+      {
+        id: 's6',
+        text: 'Tuy nhiên, thời gian bảo hành thương mại dự kiến vẫn chỉ khoảng 10 năm — ngắn hơn đáng kể so với mốc 25–30 năm của pin silicon phổ thông.',
+        role: 'contrast',
+      },
+    ],
+    evidenceCues: [
+      { id: 'ec1', label: 'Giới hạn lý thuyết của silicon đơn lớp (29,4%)', sentenceId: 's1', kind: 'Số liệu' },
+      { id: 'ec2', label: 'Cơ chế vượt ngưỡng bằng kiến trúc Tandem', sentenceId: 's2', kind: 'Luận điểm' },
+      { id: 'ec3', label: 'Rào cản thương mại hóa lớn nhất (độ bền, không phải giá)', sentenceId: 's3', kind: 'Bẫy phủ định' },
+      { id: 'ec4', label: 'Độ chênh thời gian bảo hành so với silicon', sentenceId: 's6', kind: 'Ngoại lệ' },
     ],
     trap: 'Đề TSA rất hay đánh tráo nguyên nhân: "Rào cản thương mại hóa lớn nhất là chi phí chế tạo" → SAI! Văn bản khẳng định rõ "không nằm ở chi phí chế tạo mà ở độ bền suy giảm nhanh".',
     microCheck: {
@@ -67,6 +92,22 @@ const PASSAGES = [
         text: 'Nếu doanh nghiệp đã đóng thuế carbon tương đương trong nước, khoản thuế này sẽ được khấu trừ trực tiếp khi tính nghĩa vụ CBAM tại cửa khẩu EU.',
         role: 'claim',
       },
+      {
+        id: 'c5',
+        text: 'Các chuyên gia ước tính ngành thép xuất khẩu sang EU có thể phát sinh chi phí tuân thủ tăng thêm từ 8% đến 14% nếu chưa giảm cường độ phát thải.',
+        role: 'data',
+      },
+      {
+        id: 'c6',
+        text: 'Song quy định khấu trừ chỉ áp dụng khi hệ thống kiểm kê phát thải (MRV) trong nước được kiểm chứng độc lập theo chuẩn quốc tế.',
+        role: 'contrast',
+      },
+    ],
+    evidenceCues: [
+      { id: 'ce1', label: '6 nhóm hàng chịu thuế CBAM từ 2026', sentenceId: 'c1', kind: 'Số liệu' },
+      { id: 'ce2', label: 'Định nghĩa "rò rỉ carbon" (carbon leakage)', sentenceId: 'c2', kind: 'Khái niệm' },
+      { id: 'ce3', label: 'Tác động hai mặt lên doanh nghiệp Việt Nam', sentenceId: 'c3', kind: 'Phản biện' },
+      { id: 'ce4', label: 'Điều kiện bắt buộc để được khấu trừ thuế', sentenceId: 'c6', kind: 'Ngoại lệ' },
     ],
     trap: 'Bẫy suy diễn quá đà (Over-generalization): CBAM KHÔNG áp lên "mọi mặt hàng xuất khẩu" mà chỉ áp lên 6 nhóm hàng phát thải cao trong giai đoạn đầu.',
     microCheck: {
@@ -101,6 +142,16 @@ const PASSAGES = [
         text: 'Vì vậy, tốc độ lướt màn hình không đồng nghĩa với tốc độ hiểu; đôi khi dừng lại 30 giây để gạch chân một luận điểm giúp ta tiết kiệm hàng giờ đọc lại vô ích.',
         role: 'claim',
       },
+      {
+        id: 'l4',
+        text: 'Các khảo sát giáo dục cho thấy người đọc văn bản in hoặc ghi chú chủ động có khả năng tái hiện lập luận cốt lõi cao hơn rõ rệt so với nhóm chỉ lướt trên điện thoại.',
+        role: 'data',
+      },
+    ],
+    evidenceCues: [
+      { id: 'le1', label: 'Thực trạng tiêu thụ thông tin rời rạc < 15s', sentenceId: 'l1', kind: 'Số liệu' },
+      { id: 'le2', label: 'Tín hiệu phản biện "Tuy nhiên" & khái niệm đọc sâu', sentenceId: 'l2', kind: 'Phản biện' },
+      { id: 'le3', label: 'Câu kết luận thông điệp chính ("Vì vậy")', sentenceId: 'l3', kind: 'Luận điểm' },
     ],
     trap: 'Bẫy HSA Định tính: Phân biệt rõ thao tác lập luận BÁC BỎ / SO SÁNH với GIẢI THÍCH; câu 3 dùng kết từ "Vì vậy" đánh dấu câu KẾT LUẬN / THÔNG ĐIỆP chính.',
     microCheck: {
@@ -128,8 +179,21 @@ export default function ReadingSplitStudioLab({
   const [activeBrush, setActiveBrush] = useState('claim');
   const [marks, setMarks] = useState({}); // { sentenceId: 'claim' | 'data' | 'contrast' }
   const [keyword, setKeyword] = useState('');
+  const [flashSentenceId, setFlashSentenceId] = useState(null);
+  const sentenceRefs = useRef({});
 
   const passage = PASSAGES.find((p) => p.id === passageId) || PASSAGES[0];
+
+  const handleJumpToEvidence = (sentenceId) => {
+    setFlashSentenceId(sentenceId);
+    const el = sentenceRefs.current[sentenceId];
+    if (el) {
+      el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }
+    setTimeout(() => {
+      setFlashSentenceId((cur) => (cur === sentenceId ? null : cur));
+    }, 1800);
+  };
 
   const handleToggleSentence = (sid) => {
     setMarks((prev) => {
@@ -158,7 +222,7 @@ export default function ReadingSplitStudioLab({
     return c;
   }, [passage, marks]);
 
-  const kwLower = keyword.trim().toLowerCase();
+  const kwNorm = stripAccents(keyword.trim());
 
   return (
     <LabShell
@@ -254,28 +318,79 @@ export default function ReadingSplitStudioLab({
         <h3 className="text-base font-display font-extrabold text-[var(--text-primary)]">
           {passage.title}
         </h3>
-        <div className="space-y-2.5 reader-prose">
-          {passage.sentences.map((s, idx) => {
-            const mark = marks[s.id];
-            const tool = HIGHLIGHT_TOOLS.find((t) => t.id === mark);
-            const kwHit = kwLower && s.text.toLowerCase().includes(kwLower);
-            return (
-              <p
-                key={s.id}
-                onClick={() => handleToggleSentence(s.id)}
-                className={`p-3 rounded-lg border transition cursor-pointer select-none ${
-                  tool
-                    ? `${tool.bg} text-[var(--text-primary)]`
-                    : 'border-transparent hover:border-[var(--border)] bg-[var(--bg-page)]/60 text-[var(--text-secondary)]'
-                } ${kwHit ? 'ring-2 ring-[var(--accent)]' : ''}`}
-              >
-                <span className="font-mono text-[11px] font-bold text-[var(--accent)] mr-2">
-                  [{idx + 1}]
-                </span>
-                {s.text}
-              </p>
-            );
-          })}
+        {/* True 50/50 Split-Screen Stage with independent vertical scroll */}
+        <div className="grid lg:grid-cols-2 gap-3.5 items-start">
+          {/* Left Pane: Passage + 3-color highlighter */}
+          <div className="rounded-lg border border-[var(--border)] bg-[var(--bg-page)]/50 p-3 space-y-2.5 lg:max-h-[380px] lg:overflow-y-auto">
+            <div className="text-[10px] font-mono font-bold uppercase tracking-wider text-[var(--text-muted)]">
+              Ngữ liệu gốc (chạm từng câu để tô màu)
+            </div>
+            <div className="space-y-2 reader-prose text-[13.5px] leading-relaxed">
+              {passage.sentences.map((s, idx) => {
+                const mark = marks[s.id];
+                const tool = HIGHLIGHT_TOOLS.find((t) => t.id === mark);
+                const kwHit = kwNorm && stripAccents(s.text).includes(kwNorm);
+                const isFlashed = flashSentenceId === s.id;
+                return (
+                  <p
+                    key={s.id}
+                    ref={(el) => {
+                      if (el) sentenceRefs.current[s.id] = el;
+                    }}
+                    onClick={() => handleToggleSentence(s.id)}
+                    className={`p-2.5 rounded-lg border transition cursor-pointer select-none ${
+                      tool
+                        ? `${tool.bg} text-[var(--text-primary)]`
+                        : 'border-transparent hover:border-[var(--border)] bg-[var(--bg-surface)] text-[var(--text-secondary)]'
+                    } ${kwHit || isFlashed ? 'ring-2 ring-[var(--accent)]' : ''}`}
+                  >
+                    <span className="font-mono text-[11px] font-bold text-[var(--accent)] mr-1.5">
+                      [{idx + 1}]
+                    </span>
+                    {s.text}
+                  </p>
+                );
+              })}
+            </div>
+          </div>
+
+          {/* Right Pane: Independent-scroll Evidence Navigator */}
+          <div className="rounded-lg border border-[var(--border)] bg-[var(--bg-page)]/50 p-3 space-y-2.5 lg:max-h-[380px] lg:overflow-y-auto">
+            <div className="flex items-center gap-1.5 text-[10px] font-mono font-bold uppercase tracking-wider text-[var(--accent)]">
+              <Compass className="w-3.5 h-3.5" />
+              Định vị dẫn chứng 1 chạm (Split 50/50)
+            </div>
+            <div className="space-y-2">
+              {(passage.evidenceCues || []).map((cue) => {
+                const idx = passage.sentences.findIndex((s) => s.id === cue.sentenceId);
+                const active = flashSentenceId === cue.sentenceId;
+                return (
+                  <button
+                    key={cue.id}
+                    type="button"
+                    onClick={() => handleJumpToEvidence(cue.sentenceId)}
+                    className={`w-full text-left p-2.5 rounded-lg border transition cursor-pointer space-y-1 ${
+                      active
+                        ? 'border-[var(--accent)] bg-[var(--accent-soft)]'
+                        : 'border-[var(--border)] bg-[var(--bg-surface)] hover:border-[var(--accent)]'
+                    }`}
+                  >
+                    <div className="flex items-center justify-between gap-2">
+                      <span className="text-[10px] font-mono font-bold text-[var(--accent)]">
+                        {cue.kind}
+                      </span>
+                      <span className="text-[10px] font-mono px-1.5 py-0.5 rounded bg-[var(--bg-subtle)] text-[var(--text-secondary)]">
+                        Nhảy tới Câu [{idx + 1}] →
+                      </span>
+                    </div>
+                    <div className="text-xs font-semibold text-[var(--text-primary)] leading-snug">
+                      {cue.label}
+                    </div>
+                  </button>
+                );
+              })}
+            </div>
+          </div>
         </div>
       </div>
     </LabShell>

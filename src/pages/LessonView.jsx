@@ -23,6 +23,10 @@ import {
   Minimize2,
   Calculator,
   ExternalLink,
+  Radar,
+  X,
+  Lightbulb,
+  ArrowLeftRight,
 } from 'lucide-react';
 import MathMarkdown from '../components/MathMarkdown';
 import LabErrorBoundary from '../components/labs/LabErrorBoundary';
@@ -38,6 +42,34 @@ import {
   getDefaultLabForSubject,
 } from '../features/workshop/registry';
 import { sanitizeFormulaLatex, sanitizeLessonMarkdown } from '../utils/contentSanitizer';
+import { normalizeShortAnswer } from '../utils/labEngines/logicDataEngine';
+import {
+  getSignalsForLesson,
+  matchSignalsForText,
+  PROBLEM_SIGNAL_MAP,
+} from '../utils/problemSignalMatcher';
+
+function buildLessonSignals(lesson) {
+  if (!lesson) return [];
+  const out = [];
+  const seen = new Set();
+  const push = (s) => {
+    if (s && !seen.has(s.id)) {
+      seen.add(s.id);
+      out.push(s);
+    }
+  };
+  for (const s of getSignalsForLesson(lesson.id)) push(s);
+  const textBlob = [
+    lesson.essence3Min || '',
+    ...(lesson.hsaStream?.tips || []),
+    lesson.hsaStream?.miniExample || '',
+    ...(lesson.tsaStream?.tips || []),
+    lesson.tsaStream?.miniExample || '',
+  ].join(' ');
+  for (const m of matchSignalsForText(textBlob, lesson.subject, 6)) push(m.signal);
+  return out.slice(0, 8);
+}
 
 const STATUS_OPTIONS = [
   { id: 'not_started', label: 'Chưa học' },
@@ -76,11 +108,9 @@ function isPracticeCorrect(q, ans) {
     return Boolean(ans && q.statements.every((st) => ans[st.id] === st.correct));
   }
   if (q.type === 'fill_in') {
-    const norm = String(ans ?? '')
-      .trim()
-      .replace(/\s+/g, ' ')
-      .toLowerCase();
-    return (q.accepted || []).some((a) => String(a).trim().toLowerCase() === norm);
+    const norm = normalizeShortAnswer(String(ans ?? ''));
+    if (!norm) return false;
+    return (q.accepted || []).some((a) => normalizeShortAnswer(String(a)) === norm);
   }
   return ans === q.correctIndex;
 }
@@ -124,6 +154,7 @@ export default function LessonView({
   onToggleFocusMode,
   onOpenCasio,
   onReportKatexWarnings,
+  onOpenSignal,
 }) {
   const [lesson, setLesson] = useState(null);
   const [loading, setLoading] = useState(true);
@@ -137,6 +168,18 @@ export default function LessonView({
   const [noteSavedFlash, setNoteSavedFlash] = useState(false);
   const [pushedIds, setPushedIds] = useState({});
   const [activeVisualIdx, setActiveVisualIdx] = useState(0);
+  const [showSignals, setShowSignals] = useState(false);
+  const [activeSignal, setActiveSignal] = useState(null);
+  const lessonSignals = useMemo(() => buildLessonSignals(lesson), [lesson]);
+  const signalHighlights = useMemo(
+    () =>
+      lessonSignals.flatMap((s) =>
+        s.signalPhrases
+          .filter((p) => p && p.length >= 4)
+          .map((phrase) => ({ phrase, signalId: s.id }))
+      ),
+    [lessonSignals]
+  );
 
   useEffect(() => {
     let cancelled = false;
@@ -149,7 +192,7 @@ export default function LessonView({
           setStreamTab(hasH ? 'HSA' : 'TSA');
           const mdReport = sanitizeLessonMarkdown(data.essence3Min || '');
           const formulaWarnCount = (data.coreFormulas || []).reduce((acc, item) => {
-            return acc + (sanitizeFormulaLatex(item.latex || '').hasWarning ? 1 : 0);
+            return acc + (sanitizeFormulaLatex(item.latex || '').warning ? 1 : 0);
           }, 0);
           onReportKatexWarnings?.(mdReport.warnings.length + formulaWarnCount);
         }
@@ -361,6 +404,24 @@ export default function LessonView({
                 {cheatMode ? 'Đang bật Ôn nhanh' : 'Ôn nhanh 60s'}
               </button>
 
+              <button
+                type="button"
+                aria-pressed={showSignals}
+                onClick={() => {
+                  setShowSignals((v) => !v);
+                  setActiveSignal(null);
+                }}
+                title="Hiện từ khóa nhận diện dạng bài"
+                className={`inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg text-xs font-bold border transition cursor-pointer ${
+                  showSignals
+                    ? 'bg-amber-500/15 border-amber-500 text-amber-800 dark:text-amber-300'
+                    : 'border-[var(--border)] bg-[var(--bg-surface)] text-[var(--text-secondary)] hover:bg-[var(--bg-subtle)]'
+                }`}
+              >
+                <Radar className="w-3.5 h-3.5" />
+                {showSignals ? 'Đang hiện từ khóa dạng bài' : 'Hiện từ khóa nhận diện dạng bài'}
+              </button>
+
               {onToggleFocusMode && (
                 <button
                   type="button"
@@ -452,7 +513,40 @@ export default function LessonView({
                 </h2>
               </div>
             </div>
-            <MathMarkdown content={lesson.essence3Min} />
+            {showSignals && (
+              <div className="rounded-lg border border-amber-500/35 bg-amber-500/5 p-3 space-y-2">
+                <div className="text-[11px] font-mono font-bold uppercase tracking-wider text-amber-800 dark:text-amber-300 inline-flex items-center gap-1">
+                  <Radar className="w-3.5 h-3.5" /> Dạng bài gắn với bài học này
+                </div>
+                {lessonSignals.length === 0 ? (
+                  <p className="text-xs text-[var(--text-muted)]">
+                    Chưa có tín hiệu dạng bài được gắn trực tiếp cho bài này. Mở Kho Từ khóa để tra cứu ngược.
+                  </p>
+                ) : (
+                  <div className="flex flex-wrap gap-1.5">
+                    {lessonSignals.map((s) => (
+                      <button
+                        key={s.id}
+                        type="button"
+                        onClick={() => setActiveSignal(s)}
+                        className="px-2.5 py-1 rounded-md border border-amber-500/40 bg-[var(--bg-surface)] hover:bg-amber-500/10 text-xs font-semibold text-[var(--text-primary)] cursor-pointer transition text-left"
+                      >
+                        {s.problemType}
+                      </button>
+                    ))}
+                  </div>
+                )}
+                <p className="text-[11px] text-[var(--text-muted)]">
+                  Cụm từ gạch chân trong bài là tín hiệu nhận diện đề — nhấn vào để xem Dạng bài, Bước 1 và Bẫy.
+                </p>
+              </div>
+            )}
+            <MathMarkdown
+              content={lesson.essence3Min}
+              signalHighlights={showSignals ? signalHighlights : null}
+              onSignalClick={(sigId) => setActiveSignal(PROBLEM_SIGNAL_MAP[sigId] || null)}
+              signalAccent={accent}
+            />
           </section>
         )}
 
@@ -654,7 +748,13 @@ export default function LessonView({
                 <ul className="space-y-1.5 text-sm list-disc pl-5 text-[var(--text-secondary)]">
                   {lesson.hsaStream.tips.map((tip, i) => (
                     <li key={i}>
-                      <MathMarkdown content={tip} inline />
+                      <MathMarkdown
+                        content={tip}
+                        inline
+                        signalHighlights={showSignals ? signalHighlights : null}
+                        onSignalClick={(sigId) => setActiveSignal(PROBLEM_SIGNAL_MAP[sigId] || null)}
+                        signalAccent={accent}
+                      />
                     </li>
                   ))}
                 </ul>
@@ -677,7 +777,13 @@ export default function LessonView({
                 <ul className="space-y-1.5 text-sm list-disc pl-5 text-[var(--text-secondary)]">
                   {lesson.tsaStream.tips.map((tip, i) => (
                     <li key={i}>
-                      <MathMarkdown content={tip} inline />
+                      <MathMarkdown
+                        content={tip}
+                        inline
+                        signalHighlights={showSignals ? signalHighlights : null}
+                        onSignalClick={(sigId) => setActiveSignal(PROBLEM_SIGNAL_MAP[sigId] || null)}
+                        signalAccent={accent}
+                      />
                     </li>
                   ))}
                 </ul>
@@ -723,6 +829,11 @@ export default function LessonView({
                 const isChecked = Boolean(checkedMap[q.id]);
                 const isCorrect = isPracticeCorrect(q, chosen);
                 const answered = isPracticeAnswered(q, chosen);
+                const qSignal = isChecked
+                  ? matchSignalsForText(q.question || '', lesson.subject, 1)[0]?.signal ||
+                    lessonSignals[0] ||
+                    null
+                  : null;
 
                 return (
                   <div key={q.id} className="studio-subtle p-4 space-y-3">
@@ -896,11 +1007,95 @@ export default function LessonView({
                         </div>
                       </div>
                     )}
+                    {isChecked && qSignal && (
+                      <button
+                        type="button"
+                        onClick={() => setActiveSignal(qSignal)}
+                        className="w-full text-left rounded-lg border border-amber-500/35 bg-amber-500/5 hover:bg-amber-500/10 px-3 py-2 text-xs flex items-center gap-2 cursor-pointer transition"
+                      >
+                        <Radar className="w-3.5 h-3.5 text-amber-700 dark:text-amber-300 shrink-0" />
+                        <span className="font-bold text-amber-800 dark:text-amber-300 shrink-0">
+                          Tín hiệu dạng bài:
+                        </span>
+                        <span className="text-[var(--text-primary)] truncate">{qSignal.problemType}</span>
+                      </button>
+                    )}
                   </div>
                 );
               })}
             </div>
           </section>
+        )}
+
+        {activeSignal && (
+          <div
+            role="dialog"
+            aria-label="Thẻ nhận diện dạng bài"
+            className="fixed z-50 bottom-20 lg:bottom-6 right-3 left-3 sm:left-auto sm:w-[380px] studio-card p-4 space-y-3 shadow-2xl"
+            style={{ borderLeftWidth: '4px', borderLeftColor: accent }}
+          >
+            <div className="flex items-start justify-between gap-2">
+              <div className="min-w-0">
+                <div className="text-[10px] font-mono font-bold uppercase tracking-wider text-amber-700 dark:text-amber-300">
+                  Dạng bài • {activeSignal.topic} • {activeSignal.tier}
+                </div>
+                <div className="text-sm font-display font-bold text-[var(--text-primary)] leading-snug">
+                  {activeSignal.problemType}
+                </div>
+              </div>
+              <button
+                type="button"
+                onClick={() => setActiveSignal(null)}
+                aria-label="Đóng thẻ dạng bài"
+                className="p-1 rounded-md text-[var(--text-muted)] hover:text-[var(--text-primary)] hover:bg-[var(--bg-subtle)] cursor-pointer"
+              >
+                <X className="w-4 h-4" />
+              </button>
+            </div>
+            <div className="space-y-2 text-xs">
+              <div className="flex items-start gap-1.5">
+                <Lightbulb className="w-3.5 h-3.5 text-sky-700 dark:text-sky-300 shrink-0 mt-0.5" />
+                <span>
+                  <strong className="text-sky-800 dark:text-sky-200">Bước 1:</strong>{' '}
+                  <span className="text-[var(--text-primary)]">{activeSignal.firstMove}</span>
+                </span>
+              </div>
+              <div className="flex items-start gap-1.5">
+                <ArrowLeftRight className="w-3.5 h-3.5 text-indigo-700 dark:text-indigo-300 shrink-0 mt-0.5" />
+                <span>
+                  <strong className="text-indigo-800 dark:text-indigo-200">Dễ nhầm:</strong>{' '}
+                  <span className="text-[var(--text-secondary)]">{activeSignal.confusionPair}</span>
+                </span>
+              </div>
+              <div className="flex items-start gap-1.5">
+                <AlertTriangle className="w-3.5 h-3.5 text-amber-700 dark:text-amber-300 shrink-0 mt-0.5" />
+                <span>
+                  <strong className="text-amber-800 dark:text-amber-200">Bẫy:</strong>{' '}
+                  <span className="text-amber-900 dark:text-amber-200">{activeSignal.trapWarning}</span>
+                </span>
+              </div>
+            </div>
+            <div className="flex flex-wrap gap-2 pt-1">
+              {onOpenLab && activeSignal.linkedLabId && (
+                <button
+                  type="button"
+                  onClick={() => onOpenLab(activeSignal.linkedLabId, activeSignal.linkedLabPreset || null)}
+                  className="btn-primary inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs cursor-pointer"
+                >
+                  <FlaskConical className="w-3.5 h-3.5" /> Mở Lab
+                </button>
+              )}
+              {onOpenSignal && (
+                <button
+                  type="button"
+                  onClick={() => onOpenSignal(activeSignal.id)}
+                  className="btn-secondary inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs cursor-pointer"
+                >
+                  <Radar className="w-3.5 h-3.5 text-amber-600" /> Xem trong Kho Từ khóa
+                </button>
+              )}
+            </div>
+          </div>
         )}
 
         {/* Ghi chú cá nhân */}

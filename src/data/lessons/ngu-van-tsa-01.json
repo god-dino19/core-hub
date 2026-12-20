@@ -52,8 +52,7 @@
         "4,9 eV và 3,26 eV"
       ],
       "correctIndex": 0,
-      "explanation": "Đáp án A: Đoạn 2 nêu rõ silicon có độ rộng khe vùng khoảng 1,1 eV, SiC đạt 3,26 eV và GaN lên tới 3,4 eV. Chú ý đúng thứ tự \"GaN và Silicon lần lượt\".",
-      "passage": "**Ngữ liệu đọc hiểu:** \"Trí tuệ nhân tạo không thay thế tư duy phản biện của con người, mà phóng đại giá trị của người biết đặt câu hỏi đúng. Khi thông tin trở nên dư thừa, năng lực sàng lọc nguồn tin, kiểm chứng dữ kiện và giữ vững đạo đức học thuật mới là đường biên phân biệt giữa người làm chủ công nghệ và người bị thuật toán dẫn dắt.\""
+      "explanation": "Đáp án A: Đoạn 2 nêu rõ silicon có độ rộng khe vùng khoảng 1,1 eV, SiC đạt 3,26 eV và GaN lên tới 3,4 eV. Chú ý đúng thứ tự \"GaN và Silicon lần lượt\"."
     },
     {
       "id": "ngu-van-tsa-01-q2",
@@ -65,8 +64,7 @@
         "Silicon không thể hoạt động trong các bộ sạc USB-C công suất 65 W."
       ],
       "correctIndex": 1,
-      "explanation": "Đáp án B: Đoạn 1 chỉ rõ ở điện áp cao và tần số chuyển mạch lớn, linh kiện silicon tỏa nhiệt mạnh, giảm hiệu suất chuyển đổi năng lượng và đòi hỏi bộ tản nhiệt cồng kềnh.",
-      "passage": "**Ngữ liệu đọc hiểu:** \"Trí tuệ nhân tạo không thay thế tư duy phản biện của con người, mà phóng đại giá trị của người biết đặt câu hỏi đúng. Khi thông tin trở nên dư thừa, năng lực sàng lọc nguồn tin, kiểm chứng dữ kiện và giữ vững đạo đức học thuật mới là đường biên phân biệt giữa người làm chủ công nghệ và người bị thuật toán dẫn dắt.\""
+      "explanation": "Đáp án B: Đoạn 1 chỉ rõ ở điện áp cao và tần số chuyển mạch lớn, linh kiện silicon tỏa nhiệt mạnh, giảm hiệu suất chuyển đổi năng lượng và đòi hỏi bộ tản nhiệt cồng kềnh."
     },
     {
       "id": "ngu-van-tsa-01-q3",

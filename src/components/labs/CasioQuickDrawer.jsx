@@ -3,13 +3,22 @@ import { Calculator, X, Search, ExternalLink } from 'lucide-react';
 
 const CasioMasterAcademy = lazy(() => import('../../features/workshop/CasioMasterAcademy'));
 
+function stripAccents(str) {
+  return String(str || '')
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .replace(/đ/g, 'd')
+    .replace(/Đ/g, 'D')
+    .toLowerCase();
+}
+
 const QUICK_SOLVERS = [
   {
     id: 'verify',
     tag: 'Kiểm chứng',
     title: 'Verify ON (Thử Đúng/Sai biểu thức)',
     fx880: 'HOME → Verify → Nhập biểu thức → EXE (TRUE/FALSE)',
-    fx580: 'MENU → 4 (Verify) → Nhập biểu thức → =',
+    fx580: 'MENU → C (Verify) — hoặc bấm SHIFT + [x] trong Calculate để bật Verify',
     tip: 'Dùng để thử nhanh đẳng thức logarit, lượng giác hoặc kết quả rút gọn.',
   },
   {
@@ -18,7 +27,7 @@ const QUICK_SOLVERS = [
     title: 'Table f(x) (Dò nghiệm, min/max, tiệm cận)',
     fx880: 'HOME → Table → Define f(x) → Table Range (Start/End/Step)',
     fx580: 'MENU → 8 (Table) → Nhập f(x) → Chọn khoảng Start/End/Step',
-    tip: 'Mẹo chia 29 bước: Step = (End − Start) / 29 để tối đa độ mịn trên 1 bảng.',
+    tip: 'Tắt g(x) trong Setup để mở tối đa 45 dòng: Step = (End − Start) / 44 (nếu dùng 2 hàm f, g tối đa 30 dòng → chia 29).',
   },
   {
     id: 'solve',
@@ -65,14 +74,14 @@ const QUICK_SOLVERS = [
     tag: 'Lãi kép',
     title: 'Spreadsheet (Lập bảng lãi kép & trả góp)',
     fx880: 'HOME → Spreadsheet → Ô A2 = A1*(1+r)-X → TOOLS → Fill Formula',
-    fx580: 'Không có Spreadsheet; dùng công thức tổng quát cấp số nhân',
+    fx580: 'fx-580VN X không có Spreadsheet; dùng phím Ans lặp = cho dãy truy hồi',
     tip: 'Rất hiệu quả khi giải bài toán tài chính/tăng trưởng TSA nhiều kỳ.',
   },
   {
     id: 'prime',
     tag: 'Số học',
     title: 'Phân tích thừa số nguyên tố (FACT)',
-    fx880: 'Nhập số → EXE → TOOLS → Prime Factor',
+    fx880: 'Nhập số → EXE → FORMAT → Prime Factor',
     fx580: 'Nhập số → = → SHIFT → FACT (phím °\'")',
     tip: 'Đếm số ước nguyên dương nhanh từ số mũ: (a+1)(b+1)...',
   },
@@ -83,15 +92,12 @@ export default function CasioQuickDrawer({ isOpen, onClose }) {
   const [fullAcademy, setFullAcademy] = useState(false);
 
   const filtered = useMemo(() => {
-    const q = query.trim().toLowerCase();
+    const q = stripAccents(query.trim());
     if (!q) return QUICK_SOLVERS;
-    return QUICK_SOLVERS.filter(
-      (c) =>
-        c.title.toLowerCase().includes(q) ||
-        c.tag.toLowerCase().includes(q) ||
-        c.fx880.toLowerCase().includes(q) ||
-        c.fx580.toLowerCase().includes(q)
-    );
+    return QUICK_SOLVERS.filter((c) => {
+      const hay = stripAccents(`${c.title} ${c.tag} ${c.fx880} ${c.fx580} ${c.tip}`);
+      return q.split(/\s+/).every((tk) => hay.includes(tk));
+    });
   }, [query]);
 
   if (!isOpen) return null;

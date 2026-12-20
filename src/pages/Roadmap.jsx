@@ -14,10 +14,47 @@ import {
   X,
   Bookmark,
   Columns2,
+  Timer,
 } from 'lucide-react';
 import { LESSONS_META, LESSON_ORDER_MAP, matchesFlowMode } from '../data/lessons';
 import { SUBJECTS, SUBJECT_MAP, GRADE_LEVELS, SUBJECT_ACCENT_HEX } from '../data/subjects';
 import MathMarkdown from '../components/MathMarkdown';
+import ProblemSignalsHub from '../components/signals/ProblemSignalsHub';
+import SignalClassifierDrill from '../components/signals/SignalClassifierDrill';
+import { PROBLEM_SIGNALS } from '../utils/problemSignalMatcher';
+
+function LearnSubTabs({ active, onChange }) {
+  const tabs = [
+    { id: 'lessons', label: `Thư viện ${LESSONS_META.length} Bài học`, Icon: BookOpen },
+    { id: 'signals', label: `Từ khóa & Dạng bài (${PROBLEM_SIGNALS.length})`, Icon: Sparkles },
+    { id: 'drill', label: 'Luyện Bắt Dạng 15s', Icon: Timer },
+  ];
+  return (
+    <div
+      role="tablist"
+      aria-label="Phân hệ học tập"
+      className="flex flex-wrap gap-1 p-1 rounded-lg border border-[var(--border)] bg-[var(--bg-surface)] w-full sm:w-fit"
+    >
+      {tabs.map(({ id, label, Icon }) => (
+        <button
+          key={id}
+          type="button"
+          role="tab"
+          aria-selected={active === id}
+          onClick={() => onChange?.(id)}
+          className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-md text-xs font-bold cursor-pointer transition ${
+            active === id
+              ? 'bg-[var(--accent)] text-white'
+              : 'text-[var(--text-secondary)] hover:text-[var(--text-primary)]'
+          }`}
+        >
+          <Icon className="w-3.5 h-3.5" />
+          {label}
+        </button>
+      ))}
+    </div>
+  );
+}
 
 const MASTERY_OPTIONS = [
   { id: 'ALL', label: 'Tất cả' },
@@ -105,6 +142,14 @@ export default function Roadmap({
   onOpenLab,
   errorLog = [],
   onOpenErrorStation,
+  subTab = 'lessons',
+  onChangeSubTab,
+  initialSignalId = null,
+  initialSignalQuery = '',
+  initialSignalSubject = 'all',
+  onStartDrill,
+  onRecordError,
+  onAddMistake,
 }) {
   const [localSubject, setLocalSubject] = useState('ALL');
   const selectedSubject = controlledSubject !== undefined ? controlledSubject : localSubject;
@@ -184,8 +229,37 @@ export default function Roadmap({
 
   const activeSubjectObj = selectedSubject !== 'ALL' ? SUBJECT_MAP[selectedSubject] : null;
 
+  if (subTab === 'signals' || subTab === 'drill') {
+    return (
+      <div className="space-y-5">
+        <LearnSubTabs active={subTab} onChange={onChangeSubTab} />
+        {subTab === 'signals' ? (
+          <ProblemSignalsHub
+            key={`${initialSignalId || ''}|${initialSignalQuery || ''}`}
+            initialSignalId={initialSignalId}
+            initialQuery={initialSignalQuery}
+            onOpenLesson={onOpenLesson}
+            onOpenLab={onOpenLab}
+            onStartDrill={onStartDrill}
+          />
+        ) : (
+          <SignalClassifierDrill
+            key={initialSignalSubject}
+            initialSubject={initialSignalSubject}
+            onOpenLesson={onOpenLesson}
+            onOpenLab={onOpenLab}
+            onRecordError={onRecordError}
+            onAddMistake={onAddMistake}
+            onBackToHub={() => onChangeSubTab?.('signals')}
+          />
+        )}
+      </div>
+    );
+  }
+
   return (
     <div className="space-y-6">
+      <LearnSubTabs active="lessons" onChange={onChangeSubTab} />
       {/* Header */}
       <div className="studio-card p-5 sm:p-6 flex flex-col md:flex-row md:items-center justify-between gap-4">
         <div className="space-y-1">

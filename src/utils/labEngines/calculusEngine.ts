@@ -120,18 +120,37 @@ export function findExtrema(
       continue;
     }
     if ((prevD > 0 && curD <= 0) || (prevD < 0 && curD >= 0)) {
-      // Refine by bisection/midpoint
-      const xMid = x - dx / 2;
-      const yMid = fn(xMid);
-      if (Number.isFinite(yMid) && Math.abs(yMid) < 500) {
-        const leftY = fn(xMid - dx);
-        const rightY = fn(xMid + dx);
-        if (Number.isFinite(leftY) && Number.isFinite(rightY)) {
-          if (yMid >= leftY && yMid >= rightY) {
-            extrema.push({ x: Math.round(xMid * 1000) / 1000, y: Math.round(yMid * 1000) / 1000, kind: 'max' });
-          } else if (yMid <= leftY && yMid <= rightY) {
-            extrema.push({ x: Math.round(xMid * 1000) / 1000, y: Math.round(yMid * 1000) / 1000, kind: 'min' });
-          }
+      // Refine by bisection on derivative sign change (with vertical asymptote jump guard)
+      let lo = x - dx;
+      let hi = x;
+      for (let k = 0; k < 24; k += 1) {
+        const mid = (lo + hi) / 2;
+        const dMid = numericalDerivative(fn, mid, 1e-5);
+        if (!Number.isFinite(dMid)) break;
+        if ((prevD > 0 && dMid > 0) || (prevD < 0 && dMid < 0)) {
+          lo = mid;
+        } else {
+          hi = mid;
+        }
+      }
+      const xRef = (lo + hi) / 2;
+      const yRef = fn(xRef);
+      const leftY = fn(xRef - dx);
+      const rightY = fn(xRef + dx);
+      if (
+        Number.isFinite(yRef) &&
+        Math.abs(yRef) < 500 &&
+        Number.isFinite(leftY) &&
+        Number.isFinite(rightY) &&
+        Math.abs(leftY - yRef) < 50 &&
+        Math.abs(rightY - yRef) < 50
+      ) {
+        const rx = Math.round(xRef * 1000) / 1000;
+        const ry = Math.round(yRef * 1000) / 1000;
+        if (yRef >= leftY && yRef >= rightY) {
+          extrema.push({ x: rx, y: ry, kind: 'max' });
+        } else if (yRef <= leftY && yRef <= rightY) {
+          extrema.push({ x: rx, y: ry, kind: 'min' });
         }
       }
     }
@@ -148,10 +167,18 @@ export function countIntersectionsWithM(
   xMax: number,
   steps = 500
 ): number[] {
-  const roots: number[] = [];
+  const candidates: number[] = [];
   const dx = (xMax - xMin) / steps;
+  const dedupTol = Math.max(dx * 2.5, 1e-2);
+
+  // Check left endpoint
+  const yStart = fn(xMin) - m;
+  if (Number.isFinite(yStart) && Math.abs(yStart) < 1e-3) {
+    candidates.push(xMin);
+  }
+
   let prevX = xMin;
-  let prevVal = fn(prevX) - m;
+  let prevVal = yStart;
 
   for (let i = 1; i <= steps; i += 1) {
     const x = xMin + i * dx;
@@ -161,19 +188,51 @@ export function countIntersectionsWithM(
       prevVal = val;
       continue;
     }
-    if (Math.abs(val) < 1e-4) {
-      if (roots.length === 0 || Math.abs(x - roots[roots.length - 1]) > dx * 3) {
-        roots.push(Math.round(x * 1000) / 1000);
-      }
+    if (Math.abs(val) < 1e-3) {
+      candidates.push(x);
     } else if (prevVal * val < 0 && Math.abs(val - prevVal) < 25) {
-      // Linear interpolation for root
-      const r = prevX + (dx * Math.abs(prevVal)) / (Math.abs(prevVal) + Math.abs(val));
-      if (roots.length === 0 || Math.abs(r - roots[roots.length - 1]) > dx * 2) {
-        roots.push(Math.round(r * 1000) / 1000);
+      // Refine crossing by bisection so tangent roots aren't missed or skewed
+      let lo = prevX;
+      let hi = x;
+      let fLo = prevVal;
+      for (let k = 0; k < 20; k += 1) {
+        const mid = (lo + hi) / 2;
+        const fMid = fn(mid) - m;
+        if (!Number.isFinite(fMid)) break;
+        if (Math.abs(fMid) < 1e-7) {
+          lo = mid;
+          hi = mid;
+          break;
+        }
+        if (fLo * fMid <= 0) {
+          hi = mid;
+        } else {
+          lo = mid;
+          fLo = fMid;
+        }
       }
+      candidates.push((lo + hi) / 2);
     }
     prevX = x;
     prevVal = val;
+  }
+
+  // Also include local extrema / cusps where y = m is tangent to f(x)
+  const extrema = findExtrema(fn, xMin, xMax, 400);
+  for (const ext of extrema) {
+    const yExt = fn(ext.x);
+    if (Number.isFinite(yExt) && Math.abs(yExt - m) < 5e-3) {
+      candidates.push(ext.x);
+    }
+  }
+
+  // Sort & deduplicate close roots
+  candidates.sort((a, b) => a - b);
+  const roots: number[] = [];
+  for (const r of candidates) {
+    if (roots.length === 0 || Math.abs(r - roots[roots.length - 1]) > dedupTol) {
+      roots.push(Math.round(r * 1000) / 1000);
+    }
   }
 
   return roots;
@@ -312,7 +371,8 @@ export function buildGhepTrucTable(
     if (i < columns.length - 1) {
       const y1 = columns[i].fuVal;
       const y2 = columns[i + 1].fuVal;
-      if ((y1 - mLine) * (y2 - mLine) < -eps) {
+      // Only count strict interior crossings (endpoints are already counted above)
+      if (Math.abs(y1 - mLine) >= eps && Math.abs(y2 - mLine) >= eps && (y1 - mLine) * (y2 - mLine) < 0) {
         intersectionsWithM += 1;
       }
     }

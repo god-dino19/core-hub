@@ -39,7 +39,7 @@
     },
     {
       "label": "Phân dạng & Ví dụ mẫu — Dạng 1: Tìm khoảng đơn điệu & cực trị hàm tường minh",
-      "latex": "f'(x) = 0 \\Rightarrow \\text{Bảng xét dấu } f'(x) \\Rightarrow \\text{Đơn điệu & Cực trị}",
+      "latex": "f'(x) = 0 \\Rightarrow \\text{Bảng xét dấu } f'(x) \\Rightarrow \\text{Đơn điệu \\& Cực trị}",
       "note": "**Phương pháp 3 bước:**\n- **Bước 1:** Tìm tập xác định $D$, tính đạo hàm $f'(x)$ và giải $f'(x) = 0$ (cùng các điểm $f'(x)$ không xác định thuộc $D$).\n- **Bước 2:** Lập bảng xét dấu $f'(x)$ trên $D$ (lưu ý nghiệm bội chẵn không làm đổi dấu $f'(x)$).\n- **Bước 3:** Kết luận khoảng đồng biến/nghịch biến (dùng từ \"và\", không dùng $\\cup$) và phân biệt rõ $x_{CĐ}, y_{CĐ}, M(x_{CĐ}; y_{CĐ})$."
     },
     {
