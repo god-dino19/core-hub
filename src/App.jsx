@@ -8,6 +8,7 @@ import {
 } from 'lucide-react';
 import { useProgress } from './hooks/useProgress';
 import { LESSONS_META } from './data/lessons';
+import { findTsaSession, findHsaSession, calcDaysLeft } from './data/examSessions';
 import { WORKSHOP_PLUGINS } from './features/workshop/registry';
 import WorkspaceShell from './layouts/WorkspaceShell';
 import { WORKSPACE_SPACES } from './layouts/spaces';
@@ -70,14 +71,26 @@ function parseHashRoute() {
   return { space: 'dashboard', lessonId: null, labId: null, presetId: null };
 }
 
-function getNearestCountdown(examDates) {
-  const now = new Date();
-  const today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
-  const tsa = new Date(`${examDates?.tsaDate || '2027-03-20'}T00:00:00`);
-  const hsa = new Date(`${examDates?.hsaDate || '2027-04-03'}T00:00:00`);
-  const tsaDays = Math.max(0, Math.ceil((tsa - today) / (1000 * 60 * 60 * 24)));
-  const hsaDays = Math.max(0, Math.ceil((hsa - today) / (1000 * 60 * 60 * 24)));
-  return tsaDays <= hsaDays ? { label: 'TSA', days: tsaDays } : { label: 'HSA', days: hsaDays };
+function getNearestCountdown(examDates, studyFlowMode = 'BOTH') {
+  const tsaDate = examDates?.tsaDate || '2027-03-20';
+  const hsaDate = examDates?.hsaDate || '2027-04-10';
+  const tsaDays = calcDaysLeft(tsaDate);
+  const hsaDays = calcDaysLeft(hsaDate);
+  const tsaSession = findTsaSession(tsaDate);
+  const hsaSession = findHsaSession(hsaDate);
+  const tsaItem = {
+    label: tsaSession ? `TSA ${tsaSession.code}` : 'TSA',
+    days: tsaDays,
+  };
+  const hsaItem = {
+    label: hsaSession ? `HSA ${hsaSession.code}` : 'HSA',
+    days: hsaDays,
+  };
+  if (studyFlowMode === 'TSA_ONLY') return tsaItem;
+  if (studyFlowMode === 'HSA_ONLY') return hsaItem;
+  if (tsaDays === 0 && hsaDays > 0) return hsaItem;
+  if (hsaDays === 0 && tsaDays > 0) return tsaItem;
+  return tsaDays <= hsaDays ? tsaItem : hsaItem;
 }
 
 export default function App() {
@@ -271,7 +284,7 @@ export default function App() {
     [handleOpenLesson, handleOpenLab, handleOpenSignal, navigateTo]
   );
 
-  const nearest = getNearestCountdown(examDates);
+  const nearest = getNearestCountdown(examDates, studyFlowMode);
   const unmasteredErrorsCount = errorLog.filter((e) => !e.mastered).length;
 
   const breadcrumb = useMemo(() => {
@@ -354,6 +367,7 @@ export default function App() {
                 completedSinceBackup={completedSinceBackup}
                 lastBackupAt={lastBackupAt}
                 onExportData={exportData}
+                onSetExamDates={setExamDates}
                 onSetTargets={setTargets}
                 onToggleRoadmapTask={toggleRoadmapTask}
                 onAddRoadmapTask={addRoadmapTask}
@@ -367,6 +381,10 @@ export default function App() {
                 onOpenErrorStation={handleOpenErrorStation}
                 onOpenCareer={() => {
                   setHubSubTab('careers');
+                  navigateTo('#/hub');
+                }}
+                onOpenSettings={() => {
+                  setHubSubTab('settings');
                   navigateTo('#/hub');
                 }}
               />
@@ -536,6 +554,8 @@ export default function App() {
                 {hubSubTab === 'careers' && (
                   <CareerMap
                     targets={targets}
+                    examDates={examDates}
+                    onSetExamDates={setExamDates}
                     onSetTargets={setTargets}
                     onSetStudyFlowMode={setStudyFlowMode}
                   />

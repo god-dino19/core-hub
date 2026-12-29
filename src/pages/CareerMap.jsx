@@ -32,6 +32,7 @@ import {
   estimateHsaConversions,
   estimateTsaConversions,
 } from '../data/careerMapData';
+import { HSA_2027_KEY_FACTS } from '../data/examSessions';
 import { computePriorityDecay, simulateScoreGap } from '../utils/admissionCalc';
 
 const CIRCULAR_95_2026_RULES = [
@@ -199,7 +200,13 @@ const UNIVERSITY_PRESETS = [
   },
 ];
 
-export default function CareerMap({ targets, onSetTargets, onSetStudyFlowMode }) {
+export default function CareerMap({
+  targets,
+  examDates,
+  onSetExamDates,
+  onSetTargets,
+  onSetStudyFlowMode,
+}) {
   const [activeSubTab, setActiveSubTab] = useState('groups');
   const [searchQuery, setSearchQuery] = useState('');
   const [q02Filter, setQ02Filter] = useState('ALL'); // 'ALL' | 'full' | 'attention'
@@ -1047,38 +1054,109 @@ export default function CareerMap({ targets, onSetTargets, onSetStudyFlowMode })
             </div>
           </section>
 
-          {/* 2027 Exam Timeline & 2026 Stats */}
+          {/* 2027 Exam Timeline & Interactive Session Selector */}
           <section className="grid grid-cols-1 md:grid-cols-2 gap-5">
-            {[EXAM_TIMELINE_2027.tsa, EXAM_TIMELINE_2027.hsa].map((exam) => (
-              <div key={exam.name} className="bento-card p-5 space-y-3">
-                <div className="flex items-center justify-between gap-2">
-                  <div className="flex items-center gap-2">
-                    <CalendarClock className="w-4 h-4 text-violet-500" />
-                    <h3 className="text-sm sm:text-base font-extrabold text-slate-900 dark:text-white">{exam.name}</h3>
-                  </div>
-                  <span className="font-mono text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-slate-100 dark:bg-white/10 text-slate-700 dark:text-slate-200">
-                    {exam.fee}
-                  </span>
-                </div>
-                <p className="text-xs font-semibold text-violet-700 dark:text-violet-300">
-                  {exam.scale} • Giá trị: {exam.validity}
-                </p>
-                <p className="text-xs text-slate-600 dark:text-slate-300 leading-relaxed">{exam.stats2026}</p>
-                <div className="space-y-1.5 pt-1">
-                  {exam.sessions.map((s) => (
-                    <div
-                      key={s.label}
-                      className="flex flex-wrap items-center justify-between gap-2 px-3 py-2 rounded-xl bg-slate-50 dark:bg-slate-950/60 border border-slate-200/80 dark:border-white/10 text-xs"
-                    >
-                      <span className="font-bold text-slate-900 dark:text-white">
-                        {s.label}: <span className="font-mono text-cyan-700 dark:text-cyan-300">{s.date}</span>
-                      </span>
-                      <span className="text-[11px] text-slate-500 dark:text-slate-400">{s.note}</span>
+            {[EXAM_TIMELINE_2027.tsa, EXAM_TIMELINE_2027.hsa].map((exam) => {
+              const isTsa = exam.key === 'tsa';
+              const selectedIso = isTsa
+                ? examDates?.tsaDate || '2027-03-20'
+                : examDates?.hsaDate || '2027-04-10';
+              return (
+                <div key={exam.name} className="bento-card p-5 space-y-3">
+                  <div className="flex flex-wrap items-center justify-between gap-2">
+                    <div className="flex items-center gap-2">
+                      <CalendarClock className="w-4 h-4 text-violet-500 shrink-0" />
+                      <h3 className="text-sm sm:text-base font-extrabold text-slate-900 dark:text-white">
+                        {exam.name}
+                      </h3>
                     </div>
-                  ))}
+                    <span className="font-mono text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-slate-100 dark:bg-white/10 text-slate-700 dark:text-slate-200">
+                      {exam.fee}
+                    </span>
+                  </div>
+                  <p className="text-xs font-semibold text-violet-700 dark:text-violet-300 leading-relaxed">
+                    {exam.scale} • Giá trị: {exam.validity}
+                  </p>
+                  <p className="text-xs text-slate-600 dark:text-slate-300 leading-relaxed">
+                    {exam.stats2026}
+                  </p>
+                  <div className="space-y-1.5 pt-1">
+                    {exam.sessions.map((s) => {
+                      const isSelected = Boolean(s.isoDate && selectedIso === s.isoDate);
+                      return (
+                        <div
+                          key={s.label}
+                          className={`flex flex-wrap items-center justify-between gap-2 px-3 py-2 rounded-xl border text-xs transition ${
+                            isSelected
+                              ? 'bg-cyan-500/10 border-cyan-500/40'
+                              : 'bg-slate-50 dark:bg-slate-950/60 border-slate-200/80 dark:border-white/10'
+                          }`}
+                        >
+                          <div className="space-y-0.5">
+                            <div className="font-bold text-slate-900 dark:text-white">
+                              {s.label}:{' '}
+                              <span className="font-mono text-cyan-700 dark:text-cyan-300">
+                                {s.date}
+                              </span>
+                            </div>
+                            <div className="text-[11px] text-slate-500 dark:text-slate-400">
+                              {s.note}
+                            </div>
+                          </div>
+                          {s.isoDate && onSetExamDates && (
+                            <button
+                              type="button"
+                              onClick={() =>
+                                onSetExamDates(
+                                  isTsa ? { tsaDate: s.isoDate } : { hsaDate: s.isoDate }
+                                )
+                              }
+                              className={`px-2.5 py-1 rounded-lg font-mono text-[11px] font-bold transition cursor-pointer shrink-0 ${
+                                isSelected
+                                  ? 'bg-[var(--accent)] text-white'
+                                  : 'bg-white dark:bg-white/10 border border-slate-200 dark:border-white/10 text-slate-700 dark:text-slate-200 hover:border-[var(--accent)]'
+                              }`}
+                            >
+                              {isSelected ? 'Đang chọn ✓' : 'Chọn đợt này'}
+                            </button>
+                          )}
+                        </div>
+                      );
+                    })}
+                  </div>
                 </div>
-              </div>
-            ))}
+              );
+            })}
+          </section>
+
+          {/* HSA 2027: 10 Con Số Cần Nhớ (ĐHQGHN - VNU) */}
+          <section className="bento-card p-5 sm:p-6 space-y-3.5">
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <h2 className="text-sm sm:text-base font-extrabold text-slate-900 dark:text-white">
+                HSA 2027: 10 Con Số Trọng Tâm Cần Nhớ (Công bố ĐHQG Hà Nội — VNU)
+              </h2>
+              <span className="font-mono text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-cyan-500/15 text-cyan-700 dark:text-cyan-300 border border-cyan-500/30">
+                HSA 2027 • 701–705
+              </span>
+            </div>
+            <div className="grid grid-cols-2 sm:grid-cols-5 gap-2.5">
+              {HSA_2027_KEY_FACTS.map((item) => (
+                <div
+                  key={item.num}
+                  className="p-3 rounded-xl bg-slate-50/90 dark:bg-slate-950/60 border border-slate-200/80 dark:border-white/10 space-y-1"
+                >
+                  <div className="text-[10px] font-mono font-bold text-cyan-700 dark:text-cyan-300">
+                    #{item.num}
+                  </div>
+                  <div className="text-xs sm:text-sm font-extrabold text-slate-900 dark:text-white">
+                    {item.value}
+                  </div>
+                  <p className="text-[11px] text-slate-500 dark:text-slate-400 leading-snug">
+                    {item.detail}
+                  </p>
+                </div>
+              ))}
+            </div>
           </section>
 
           {/* 6 Circular 95/2026 Rules */}
@@ -1111,7 +1189,7 @@ export default function CareerMap({ targets, onSetTargets, onSetStudyFlowMode })
                 Biến Động Tuyển Sinh 2027 (Giữ / Bỏ HSA – TSA tại 9 Trường Tốp Đầu)
               </h2>
               <span className="font-mono text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-amber-500/15 text-amber-700 dark:text-amber-300 border border-amber-500/30">
-                Cập nhật 15/12/2026
+                Cập nhật 29/12/2026
               </span>
             </div>
             <div className="overflow-x-auto">

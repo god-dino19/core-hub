@@ -46,7 +46,9 @@ const DEFAULT_STATE = {
   auditBadgeEnabled: false,
   examDates: {
     tsaDate: '2027-03-20',
-    hsaDate: '2027-04-03',
+    hsaDate: '2027-04-10',
+    tsaDate2: '',
+    hsaDate2: '',
   },
   targets: {
     hsaScore: 115,
@@ -224,6 +226,13 @@ function sanitizeState(raw) {
   const sidebarCollapsed = Boolean(raw.sidebarCollapsed);
   const auditBadgeEnabled = Boolean(raw.auditBadgeEnabled);
 
+  const LEGACY_HSA_DATE_MIGRATION = {
+    '2028-03-18': '2027-04-10',
+    '2027-04-03': '2027-04-10',
+    '2027-03-06': '2027-03-13',
+    '2027-03-20': '2027-03-27',
+  };
+
   const rawTsa =
     isPlainObject(raw.examDates) && DATE_REGEX.test(raw.examDates.tsaDate)
       ? raw.examDates.tsaDate
@@ -232,10 +241,20 @@ function sanitizeState(raw) {
     isPlainObject(raw.examDates) && DATE_REGEX.test(raw.examDates.hsaDate)
       ? raw.examDates.hsaDate
       : DEFAULT_STATE.examDates.hsaDate;
+  const rawTsa2 =
+    isPlainObject(raw.examDates) && DATE_REGEX.test(raw.examDates.tsaDate2)
+      ? raw.examDates.tsaDate2
+      : '';
+  const rawHsa2 =
+    isPlainObject(raw.examDates) && DATE_REGEX.test(raw.examDates.hsaDate2)
+      ? raw.examDates.hsaDate2
+      : '';
 
   const examDates = {
     tsaDate: rawTsa === '2028-01-16' ? DEFAULT_STATE.examDates.tsaDate : rawTsa,
-    hsaDate: rawHsa === '2028-03-18' ? DEFAULT_STATE.examDates.hsaDate : rawHsa,
+    hsaDate: LEGACY_HSA_DATE_MIGRATION[rawHsa] || rawHsa,
+    tsaDate2: rawTsa2,
+    hsaDate2: rawHsa2,
   };
 
   const VALID_TRACKS = new Set(['DUAL', 'TSA_HUST', 'HSA_NEU_UET', 'BOTH_FTU_PTIT']);

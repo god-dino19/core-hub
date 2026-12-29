@@ -10,6 +10,13 @@ import {
   AlertTriangle,
   ShieldCheck,
 } from 'lucide-react';
+import {
+  TSA_2027_SESSIONS,
+  HSA_2027_SESSIONS,
+  HSA_MIN_GAP_DAYS,
+  calcDaysLeft,
+  getDaysBetweenDates,
+} from '../data/examSessions';
 
 const LESSON_JSON_SCHEMA = `{
   "id": "toan-12-khao-sat-ham-so",
@@ -99,73 +106,264 @@ export default function Settings({
         </button>
       </section>
 
-      {/* Ngày thi mục tiêu */}
-      <section className="studio-card p-6 space-y-4">
-        <div className="flex items-center gap-2 text-sm font-display font-bold text-[var(--text-primary)]">
-          <CalendarClock className="w-4 h-4 text-[var(--accent)]" /> Ngày thi mục tiêu (Đếm ngược)
+      {/* Chọn đợt thi & Ngày thi mục tiêu TSA / HSA 2027 */}
+      <section className="studio-card p-6 space-y-5">
+        <div className="flex flex-wrap items-center justify-between gap-2">
+          <div className="flex items-center gap-2 text-sm font-display font-bold text-[var(--text-primary)]">
+            <CalendarClock className="w-4 h-4 text-[var(--accent)]" />
+            Chọn đợt thi &amp; Ngày thi mục tiêu (TSA × HSA 2027)
+          </div>
+          <span className="text-[11px] font-mono text-[var(--text-muted)]">
+            Đồng bộ đếm ngược trên Trang chủ &amp; Thanh điều hướng
+          </span>
         </div>
-        <div className="grid sm:grid-cols-2 gap-4">
-          <div className="space-y-2">
-            <label className="block text-xs font-semibold text-[var(--text-secondary)]">
-              TSA 2027 (ĐHBK Hà Nội)
-            </label>
-            <input
-              type="date"
-              value={examDates?.tsaDate || '2027-03-20'}
-              onChange={(e) => onSetExamDates?.({ tsaDate: e.target.value })}
-              className="w-full rounded-lg border border-[var(--border)] bg-[var(--bg-subtle)] px-3 py-2 font-mono text-sm text-[var(--text-primary)]"
-            />
-            <div className="flex flex-wrap gap-1.5">
-              {[
-                { label: 'Đợt 1 (16/01)', date: '2027-01-16' },
-                { label: 'Đợt 2 (20/03)', date: '2027-03-20' },
-                { label: 'Đợt 3 (22/05)', date: '2027-05-22' },
-              ].map((p) => (
+
+        <div className="grid lg:grid-cols-2 gap-5">
+          {/* Cột TSA 2027 */}
+          <div className="studio-subtle p-4 space-y-3.5">
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <div>
+                <div className="text-xs font-display font-extrabold text-[#9F1239] dark:text-rose-300">
+                  TSA 2027 — ĐH Bách khoa Hà Nội (03 đợt)
+                </div>
+                <div className="text-[11px] font-mono text-[var(--text-muted)]">
+                  500.000đ/lượt • 150 phút • 11 tỉnh/thành
+                </div>
+              </div>
+              <span className="px-2 py-0.5 rounded bg-rose-500/15 text-[#9F1239] dark:text-rose-300 font-mono text-xs font-bold tabular-nums">
+                Còn {calcDaysLeft(examDates?.tsaDate || '2027-03-20')} ngày
+              </span>
+            </div>
+
+            <div className="space-y-1.5">
+              <div className="text-[11px] font-semibold text-[var(--text-secondary)]">
+                Chọn đợt thi TSA chính (Đếm ngược):
+              </div>
+              <div className="grid gap-1.5">
+                {TSA_2027_SESSIONS.map((s) => {
+                  const active = (examDates?.tsaDate || '2027-03-20') === s.date;
+                  return (
+                    <button
+                      key={s.id}
+                      type="button"
+                      onClick={() =>
+                        onSetExamDates?.({
+                          tsaDate: s.date,
+                          ...(examDates?.tsaDate2 === s.date ? { tsaDate2: '' } : {}),
+                        })
+                      }
+                      className={`w-full px-3 py-2 rounded-lg border text-left flex flex-wrap items-center justify-between gap-2 transition cursor-pointer ${
+                        active
+                          ? 'bg-[var(--accent)] text-white border-transparent font-bold'
+                          : 'bg-[var(--bg-surface)] border-[var(--border)] text-[var(--text-primary)] hover:border-[var(--accent)]'
+                      }`}
+                    >
+                      <span className="text-xs font-mono font-bold">
+                        {s.code} • {s.dateRange}
+                      </span>
+                      <span
+                        className={`text-[11px] ${
+                          active ? 'text-white/90' : 'text-[var(--text-muted)]'
+                        }`}
+                      >
+                        {s.regNote}
+                      </span>
+                    </button>
+                  );
+                })}
+              </div>
+            </div>
+
+            <div className="space-y-1.5">
+              <div className="text-[11px] font-semibold text-[var(--text-secondary)]">
+                Đợt TSA dự phòng (tùy chọn):
+              </div>
+              <div className="flex flex-wrap gap-1.5">
                 <button
-                  key={p.date}
                   type="button"
-                  onClick={() => onSetExamDates?.({ tsaDate: p.date })}
-                  className={`px-2 py-1 rounded text-[11px] font-mono border transition cursor-pointer ${
-                    examDates?.tsaDate === p.date
-                      ? 'bg-[var(--accent)] text-white dark:text-[#0B0F17] border-transparent'
-                      : 'border-[var(--border)] text-[var(--text-secondary)]'
+                  onClick={() => onSetExamDates?.({ tsaDate2: '' })}
+                  className={`px-2.5 py-1 rounded text-[11px] font-mono border transition cursor-pointer ${
+                    !examDates?.tsaDate2
+                      ? 'bg-[var(--text-primary)] text-[var(--bg-surface)] border-transparent font-bold'
+                      : 'bg-[var(--bg-surface)] border-[var(--border)] text-[var(--text-secondary)]'
                   }`}
                 >
-                  {p.label}
+                  Không chọn
                 </button>
-              ))}
+                {TSA_2027_SESSIONS.map((s) => {
+                  const isPrimary = (examDates?.tsaDate || '2027-03-20') === s.date;
+                  const active2 = examDates?.tsaDate2 === s.date;
+                  return (
+                    <button
+                      key={s.id}
+                      type="button"
+                      disabled={isPrimary}
+                      onClick={() => onSetExamDates?.({ tsaDate2: s.date })}
+                      className={`px-2.5 py-1 rounded text-[11px] font-mono border transition ${
+                        isPrimary
+                          ? 'opacity-40 cursor-not-allowed border-[var(--border)] text-[var(--text-muted)]'
+                          : active2
+                            ? 'bg-[#9F1239] text-white border-transparent font-bold cursor-pointer'
+                            : 'bg-[var(--bg-surface)] border-[var(--border)] text-[var(--text-secondary)] hover:border-[var(--accent)] cursor-pointer'
+                      }`}
+                    >
+                      {s.shortOption}
+                    </button>
+                  );
+                })}
+              </div>
+            </div>
+
+            <div className="pt-1 space-y-1">
+              <label className="block text-[11px] font-semibold text-[var(--text-muted)]">
+                Hoặc tự nhập ngày thi TSA khác (VD mùa 2028):
+              </label>
+              <input
+                type="date"
+                value={examDates?.tsaDate || '2027-03-20'}
+                onChange={(e) => onSetExamDates?.({ tsaDate: e.target.value })}
+                className="w-full rounded-lg border border-[var(--border)] bg-[var(--bg-surface)] px-3 py-1.5 font-mono text-xs text-[var(--text-primary)]"
+              />
             </div>
           </div>
 
-          <div className="space-y-2">
-            <label className="block text-xs font-semibold text-[var(--text-secondary)]">
-              HSA 2027 (ĐHQGHN)
-            </label>
-            <input
-              type="date"
-              value={examDates?.hsaDate || '2027-04-03'}
-              onChange={(e) => onSetExamDates?.({ hsaDate: e.target.value })}
-              className="w-full rounded-lg border border-[var(--border)] bg-[var(--bg-subtle)] px-3 py-2 font-mono text-sm text-[var(--text-primary)]"
-            />
-            <div className="flex flex-wrap gap-1.5">
-              {[
-                { label: 'Đợt 1 (~06/03)', date: '2027-03-06' },
-                { label: 'Đợt 2 (~20/03)', date: '2027-03-20' },
-                { label: 'Đợt 3 (~03/04)', date: '2027-04-03' },
-              ].map((p) => (
+          {/* Cột HSA 2027 */}
+          <div className="studio-subtle p-4 space-y-3.5">
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <div>
+                <div className="text-xs font-display font-extrabold text-[#0284C7] dark:text-sky-300">
+                  HSA 2027 — ĐHQG Hà Nội (05 đợt: 701 → 705)
+                </div>
+                <div className="text-[11px] font-mono text-[var(--text-muted)]">
+                  520.000đ/lượt • 150 câu / 195 phút • 07 tỉnh/thành
+                </div>
+              </div>
+              <span className="px-2 py-0.5 rounded bg-sky-500/15 text-[#0284C7] dark:text-sky-300 font-mono text-xs font-bold tabular-nums">
+                Còn {calcDaysLeft(examDates?.hsaDate || '2027-04-10')} ngày
+              </span>
+            </div>
+
+            <div className="space-y-1.5">
+              <div className="text-[11px] font-semibold text-[var(--text-secondary)]">
+                Lượt 1 — Chọn đợt thi HSA chính (Đếm ngược):
+              </div>
+              <div className="grid sm:grid-cols-2 gap-1.5">
+                {HSA_2027_SESSIONS.map((s) => {
+                  const active = (examDates?.hsaDate || '2027-04-10') === s.date;
+                  return (
+                    <button
+                      key={s.id}
+                      type="button"
+                      onClick={() => onSetExamDates?.({ hsaDate: s.date })}
+                      className={`px-3 py-2 rounded-lg border text-left transition cursor-pointer ${
+                        active
+                          ? 'bg-[#0284C7] text-white border-transparent font-bold'
+                          : 'bg-[var(--bg-surface)] border-[var(--border)] text-[var(--text-primary)] hover:border-[#0284C7]'
+                      }`}
+                    >
+                      <div className="text-xs font-mono font-bold">{s.code}</div>
+                      <div
+                        className={`text-[11px] font-mono ${
+                          active ? 'text-white/90' : 'text-[var(--text-muted)]'
+                        }`}
+                      >
+                        {s.dateRange}
+                      </div>
+                    </button>
+                  );
+                })}
+              </div>
+            </div>
+
+            <div className="space-y-1.5">
+              <div className="text-[11px] font-semibold text-[var(--text-secondary)]">
+                Lượt 2 HSA (Tối đa 02 lượt/năm • Bắt buộc cách Lượt 1 ≥ 28 ngày):
+              </div>
+              <div className="flex flex-wrap gap-1.5">
                 <button
-                  key={p.date}
                   type="button"
-                  onClick={() => onSetExamDates?.({ hsaDate: p.date })}
-                  className={`px-2 py-1 rounded text-[11px] font-mono border transition cursor-pointer ${
-                    examDates?.hsaDate === p.date
-                      ? 'bg-[var(--accent)] text-white dark:text-[#0B0F17] border-transparent'
-                      : 'border-[var(--border)] text-[var(--text-secondary)]'
+                  onClick={() => onSetExamDates?.({ hsaDate2: '' })}
+                  className={`px-2.5 py-1 rounded text-[11px] font-mono border transition cursor-pointer ${
+                    !examDates?.hsaDate2
+                      ? 'bg-[var(--text-primary)] text-[var(--bg-surface)] border-transparent font-bold'
+                      : 'bg-[var(--bg-surface)] border-[var(--border)] text-[var(--text-secondary)]'
                   }`}
                 >
-                  {p.label}
+                  Chỉ 1 lượt
                 </button>
-              ))}
+                {HSA_2027_SESSIONS.map((s) => {
+                  const primaryHsa = examDates?.hsaDate || '2027-04-10';
+                  const gap = getDaysBetweenDates(primaryHsa, s.date);
+                  const tooClose = gap !== null && gap < HSA_MIN_GAP_DAYS;
+                  const active2 = examDates?.hsaDate2 === s.date;
+                  return (
+                    <button
+                      key={s.id}
+                      type="button"
+                      disabled={tooClose}
+                      title={
+                        tooClose
+                          ? `Cách Lượt 1 ${gap} ngày (< 28 ngày — không đủ điều kiện đăng ký 2 đợt theo quy chế ĐHQGHN)`
+                          : `Cách Lượt 1 ${gap} ngày (hợp lệ ≥ 28 ngày)`
+                      }
+                      onClick={() => onSetExamDates?.({ hsaDate2: s.date })}
+                      className={`px-2.5 py-1 rounded text-[11px] font-mono border transition ${
+                        tooClose
+                          ? 'opacity-40 cursor-not-allowed border-[var(--border)] text-[var(--text-muted)] line-through'
+                          : active2
+                            ? 'bg-[#0284C7] text-white border-transparent font-bold cursor-pointer'
+                            : 'bg-[var(--bg-surface)] border-[var(--border)] text-[var(--text-secondary)] hover:border-[#0284C7] cursor-pointer'
+                      }`}
+                    >
+                      {s.code} ({s.dateRange.slice(0, 8)})
+                    </button>
+                  );
+                })}
+              </div>
+
+              {examDates?.hsaDate2 && (() => {
+                const gap = getDaysBetweenDates(
+                  examDates?.hsaDate || '2027-04-10',
+                  examDates.hsaDate2
+                );
+                const valid = gap === null || gap >= HSA_MIN_GAP_DAYS;
+                return (
+                  <div
+                    className={`rounded-lg px-3 py-2 text-[11px] font-mono border flex items-center justify-between gap-2 ${
+                      valid
+                        ? 'bg-emerald-500/10 border-emerald-600/30 text-emerald-700 dark:text-emerald-300'
+                        : 'bg-amber-500/10 border-amber-500/40 text-amber-800 dark:text-amber-300'
+                    }`}
+                  >
+                    <span>
+                      {valid
+                        ? `✓ Hợp lệ: 2 đợt HSA cách nhau ${gap} ngày (đạt chuẩn ≥ 28 ngày).`
+                        : `⚠ Chưa hợp lệ: 2 đợt HSA chỉ cách nhau ${gap} ngày (quy định tối thiểu 28 ngày).`}
+                    </span>
+                    {!valid && (
+                      <button
+                        type="button"
+                        onClick={() => onSetExamDates?.({ hsaDate2: '' })}
+                        className="underline font-bold shrink-0 cursor-pointer"
+                      >
+                        Bỏ Lượt 2
+                      </button>
+                    )}
+                  </div>
+                );
+              })()}
+            </div>
+
+            <div className="pt-1 space-y-1">
+              <label className="block text-[11px] font-semibold text-[var(--text-muted)]">
+                Hoặc tự nhập ngày thi HSA khác (VD mùa 2028):
+              </label>
+              <input
+                type="date"
+                value={examDates?.hsaDate || '2027-04-10'}
+                onChange={(e) => onSetExamDates?.({ hsaDate: e.target.value })}
+                className="w-full rounded-lg border border-[var(--border)] bg-[var(--bg-surface)] px-3 py-1.5 font-mono text-xs text-[var(--text-primary)]"
+              />
             </div>
           </div>
         </div>

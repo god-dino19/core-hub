@@ -1,5 +1,6 @@
 // Bản đồ Toàn diện Ngành nghề Đại học & Chiến lược Xét tuyển HSA – TSA (2026–2028)
-// Cập nhật theo Thông tư 95/2026/TT-BGDĐT (sửa đổi TT 06/2026/TT-BGDĐT) cho thế hệ 2k9–2k10 (tính đến 15/12/2026)
+// Cập nhật theo Thông tư 95/2026/TT-BGDĐT & thông báo HSA/TSA 2027 (tính đến 29/12/2026)
+import { TSA_2027_SESSIONS, HSA_2027_SESSIONS } from './examSessions';
 
 export const TARGET_SCHOOL_GROUPS = [
   {
@@ -30,29 +31,36 @@ export const TARGET_SCHOOL_GROUPS = [
 
 export const EXAM_TIMELINE_2027 = {
   tsa: {
-    name: 'TSA 2027 (ĐHBK Hà Nội — Đã công bố chính thức)',
+    key: 'tsa',
+    name: 'TSA 2027 (ĐHBK Hà Nội — 03 đợt chính thức)',
     scope: 'TSA_ONLY',
     fee: '500.000đ/lượt (tsa.hust.edu.vn)',
-    validity: '2 năm • Mở cho cả lớp 11 • Check-in CCCD tại 11 tỉnh/thành',
+    validity: '2 năm • Mở cho lớp 11 & 12 • 11 tỉnh/thành (Hà Nội, Hưng Yên, Hải Phòng, Quảng Ninh, Ninh Bình, Thái Nguyên, Sơn La, Thanh Hóa, Nghệ An, Hà Tĩnh, Đà Nẵng)',
     scale: 'Thang 100 (100 câu/150p: Toán 60p – Đọc hiểu 30p – Khoa học 60p, chấm IRT)',
-    stats2026: 'Gần 60.000 lượt thi, TB 54,96/100, thủ khoa 98,98/100; chỉ 13 TS >90, 175 TS >80, 1.577 TS >70.',
-    sessions: [
-      { label: 'Đợt 1', date: '16–17/01/2027', note: 'Đăng ký 05–15/12/2026 (chính thức)' },
-      { label: 'Đợt 2', date: '20–21/03/2027', note: 'Đăng ký 05–15/02/2027 (chính thức)' },
-      { label: 'Đợt 3', date: '22–23/05/2027', note: 'Đăng ký 05–15/04/2027 (chính thức)' },
-    ],
+    stats2026: 'Hơn 50 trường ĐH sử dụng. Mùa 2026 gần 60.000 lượt thi, TB 54,96/100, thủ khoa 98,98/100; chỉ 13 TS >90, 175 TS >80, 1.577 TS >70.',
+    sessions: TSA_2027_SESSIONS.map((s) => ({
+      id: s.id,
+      label: s.code,
+      date: s.dateRange,
+      isoDate: s.date,
+      note: s.regNote,
+    })),
   },
   hsa: {
-    name: 'HSA 2027 (ĐHQG Hà Nội — Dự báo theo QĐ 01/QĐ-ĐTSKT)',
+    key: 'hsa',
+    name: 'HSA 2027 (ĐHQG Hà Nội — 05 đợt dự kiến)',
     scope: 'HSA_ONLY',
-    fee: 'Tham chiếu 2026: 600.000đ/lượt (nộp trong 96h)',
-    validity: '2 năm (tối đa 2 lượt/năm, cách nhau ≥28 ngày • chỉ lớp 12 & TN)',
-    scale: 'Thang 150 (150 câu/195p: ĐL 75p – ĐT 60p – KH/Anh 60p)',
-    stats2026: '121.010 lượt đăng ký qua 6 đợt, TB 79,39/150, thủ khoa 133/150; mốc 105 thuộc tốp 5,21%, mốc 115 thuộc tốp 0,75%.',
-    sessions: [
-      { label: 'Lập TK & ĐK ca', date: 'Cuối 11/2026 – đầu 02/2027', note: 'Tính đến 15/12/2026 chưa công bố lịch chính thức 2027' },
-      { label: 'Dự báo 6 đợt', date: 'Tháng 3 – Tháng 5/2027', note: 'hsa.edu.vn / khaothi.vnu.edu.vn (ổn định cấu trúc 2026)' },
-    ],
+    fee: '520.000đ/lượt (hsa.edu.vn)',
+    validity: '2 năm • Tối đa 02 lượt/năm (cách nhau ≥ 28 ngày) • 07 tỉnh/thành (Hà Nội, Hưng Yên, Ninh Bình, Hải Phòng, Thái Nguyên, Thanh Hóa, Nghệ An)',
+    scale: 'Thang 150 (150 câu tính điểm / 195 phút làm bài, chưa tính câu thử nghiệm)',
+    stats2026: '12 đơn vị thuộc ĐHQGHN & gần 100 trường ngoài ĐHQGHN xét tuyển. Tham chiếu 2026: TB 79,39/150, thủ khoa 133/150; mốc 105 thuộc tốp 5,21%, mốc 115 thuộc tốp 0,75%.',
+    sessions: HSA_2027_SESSIONS.map((s) => ({
+      id: s.id,
+      label: s.code,
+      date: s.dateRange,
+      isoDate: s.date,
+      note: s.regNote,
+    })),
   },
 };
 

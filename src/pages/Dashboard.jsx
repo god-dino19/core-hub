@@ -27,6 +27,16 @@ import {
 import { LESSONS_META, LESSON_META_MAP, matchesFlowMode } from '../data/lessons';
 import { SUBJECTS, HSA_TARGETS, TSA_TARGETS, SUBJECT_ACCENT_HEX } from '../data/subjects';
 import { TARGET_SCHOOL_GROUPS } from '../data/careerMapData';
+import {
+  TSA_2027_SESSIONS,
+  HSA_2027_SESSIONS,
+  HSA_MIN_GAP_DAYS,
+  findTsaSession,
+  findHsaSession,
+  formatShortDateVi,
+  calcDaysLeft,
+  getDaysBetweenDates,
+} from '../data/examSessions';
 import { getLocalDateKey } from '../hooks/useProgress';
 import {
   WORKSHOP_PLUGINS,
@@ -44,15 +54,6 @@ const ICON_MAP = {
   Microscope,
 };
 
-function calcDaysLeft(dateStr) {
-  if (!dateStr) return 0;
-  const target = new Date(`${dateStr}T00:00:00`);
-  const now = new Date();
-  const today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
-  const diff = Math.ceil((target.getTime() - today.getTime()) / (1000 * 60 * 60 * 24));
-  return Math.max(0, diff);
-}
-
 export default function Dashboard({
   progressMap = {},
   bookmarksMap = {},
@@ -69,6 +70,7 @@ export default function Dashboard({
   errorLog = [],
   completedSinceBackup = 0,
   onExportData,
+  onSetExamDates,
   onSetTargets,
   onToggleRoadmapTask,
   onAddRoadmapTask,
@@ -78,6 +80,7 @@ export default function Dashboard({
   onOpenArena,
   onOpenErrorStation,
   onOpenCareer,
+  onOpenSettings,
 }) {
   const [newTaskInputs, setNewTaskInputs] = useState({});
 
@@ -112,8 +115,17 @@ export default function Dashboard({
     [targets?.targetSchoolGroup]
   );
 
-  const tsaDaysLeft = calcDaysLeft(examDates?.tsaDate);
-  const hsaDaysLeft = calcDaysLeft(examDates?.hsaDate);
+  const tsaDateVal = examDates?.tsaDate || '2027-03-20';
+  const hsaDateVal = examDates?.hsaDate || '2027-04-10';
+  const tsaDaysLeft = calcDaysLeft(tsaDateVal);
+  const hsaDaysLeft = calcDaysLeft(hsaDateVal);
+  const activeTsaSession = findTsaSession(tsaDateVal);
+  const activeHsaSession = findHsaSession(hsaDateVal);
+  const secondTsaSession = examDates?.tsaDate2 ? findTsaSession(examDates.tsaDate2) : null;
+  const secondHsaSession = examDates?.hsaDate2 ? findHsaSession(examDates.hsaDate2) : null;
+  const hsaGapDays = examDates?.hsaDate2
+    ? getDaysBetweenDates(hsaDateVal, examDates.hsaDate2)
+    : null;
 
   const today = getLocalDateKey();
   const unmasteredErrors = useMemo(() => errorLog.filter((e) => !e.mastered), [errorLog]);
@@ -456,25 +468,103 @@ export default function Dashboard({
           </p>
         </div>
 
-        {/* Countdown + 7-day Streak */}
-        <div className="studio-card p-5 space-y-4">
-          <div className="grid grid-cols-2 gap-3">
-            <div className="studio-subtle p-3">
-              <div className="flex items-center gap-1.5 text-[11px] font-mono text-[#9F1239] dark:text-rose-300 font-bold">
-                <CalendarClock className="w-3.5 h-3.5" /> TSA 2027
+        {/* Countdown + Chọn Đợt Thi TSA/HSA + 7-day Streak */}
+        <div className="studio-card p-5 space-y-3.5">
+          <div className="flex items-center justify-between gap-2">
+            <span className="inline-flex items-center gap-1.5 text-xs font-display font-bold text-[var(--text-primary)]">
+              <CalendarClock className="w-4 h-4 text-[var(--accent)]" />
+              Chọn đợt thi 2027
+            </span>
+            {onOpenSettings && (
+              <button
+                type="button"
+                onClick={onOpenSettings}
+                className="text-[11px] font-semibold text-[var(--accent-text)] hover:underline cursor-pointer"
+              >
+                Lượt 2 &amp; ngày khác →
+              </button>
+            )}
+          </div>
+
+          <div className="grid grid-cols-2 gap-2.5">
+            {/* TSA Session Selector Card */}
+            <div className="studio-subtle p-3 space-y-2">
+              <div className="flex items-baseline justify-between gap-1">
+                <span className="text-[11px] font-mono text-[#9F1239] dark:text-rose-300 font-bold">
+                  TSA 2027
+                </span>
+                <span className="text-xl font-mono font-extrabold tabular-nums text-[var(--text-primary)]">
+                  {tsaDaysLeft}d
+                </span>
               </div>
-              <div className="text-2xl font-mono font-extrabold tabular-nums mt-1 text-[var(--text-primary)]">
-                {tsaDaysLeft}d
-              </div>
+              <select
+                value={tsaDateVal}
+                onChange={(e) => onSetExamDates?.({ tsaDate: e.target.value })}
+                aria-label="Chọn đợt thi TSA 2027"
+                className="w-full px-2 py-1.5 rounded-md border border-[var(--border)] bg-[var(--bg-surface)] text-[11px] font-mono font-semibold text-[var(--text-primary)] cursor-pointer"
+              >
+                {TSA_2027_SESSIONS.map((s) => (
+                  <option key={s.id} value={s.date}>
+                    {s.shortOption}
+                  </option>
+                ))}
+                {!activeTsaSession && (
+                  <option value={tsaDateVal}>
+                    Khác • {formatShortDateVi(tsaDateVal)}
+                  </option>
+                )}
+              </select>
+              {examDates?.tsaDate2 && (
+                <div className="text-[10px] font-mono text-[var(--text-muted)] truncate">
+                  Dự phòng: {secondTsaSession ? secondTsaSession.code : formatShortDateVi(examDates.tsaDate2)}
+                </div>
+              )}
             </div>
-            <div className="studio-subtle p-3">
-              <div className="flex items-center gap-1.5 text-[11px] font-mono text-[#0284C7] dark:text-sky-300 font-bold">
-                <CalendarClock className="w-3.5 h-3.5" /> HSA 2027
+
+            {/* HSA Session Selector Card */}
+            <div className="studio-subtle p-3 space-y-2">
+              <div className="flex items-baseline justify-between gap-1">
+                <span className="text-[11px] font-mono text-[#0284C7] dark:text-sky-300 font-bold">
+                  HSA 2027
+                </span>
+                <span className="text-xl font-mono font-extrabold tabular-nums text-[var(--text-primary)]">
+                  {hsaDaysLeft}d
+                </span>
               </div>
-              <div className="text-2xl font-mono font-extrabold tabular-nums mt-1 text-[var(--text-primary)]">
-                {hsaDaysLeft}d
-              </div>
+              <select
+                value={hsaDateVal}
+                onChange={(e) => onSetExamDates?.({ hsaDate: e.target.value })}
+                aria-label="Chọn đợt thi HSA 2027"
+                className="w-full px-2 py-1.5 rounded-md border border-[var(--border)] bg-[var(--bg-surface)] text-[11px] font-mono font-semibold text-[var(--text-primary)] cursor-pointer"
+              >
+                {HSA_2027_SESSIONS.map((s) => (
+                  <option key={s.id} value={s.date}>
+                    {s.shortOption}
+                  </option>
+                ))}
+                {!activeHsaSession && (
+                  <option value={hsaDateVal}>
+                    Khác • {formatShortDateVi(hsaDateVal)}
+                  </option>
+                )}
+              </select>
+              {examDates?.hsaDate2 && (
+                <div
+                  className={`text-[10px] font-mono truncate ${
+                    hsaGapDays !== null && hsaGapDays < HSA_MIN_GAP_DAYS
+                      ? 'text-amber-700 dark:text-amber-300 font-bold'
+                      : 'text-[var(--text-muted)]'
+                  }`}
+                >
+                  Lượt 2: {secondHsaSession ? secondHsaSession.code : formatShortDateVi(examDates.hsaDate2)}
+                  {hsaGapDays !== null && hsaGapDays < HSA_MIN_GAP_DAYS ? ` (${hsaGapDays}d < 28d)` : ''}
+                </div>
+              )}
             </div>
+          </div>
+
+          <div className="text-[10px] font-mono text-[var(--text-muted)] leading-snug">
+            HSA: 05 đợt (701–705) • 520k/lượt • tối đa 02 lượt cách ≥ 28 ngày
           </div>
 
           <div className="flex items-center justify-between pt-1">
