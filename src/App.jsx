@@ -8,7 +8,13 @@ import {
 } from 'lucide-react';
 import { useProgress } from './hooks/useProgress';
 import { LESSONS_META } from './data/lessons';
-import { findTsaSession, findHsaSession, calcDaysLeft } from './data/examSessions';
+import {
+  DEFAULT_TSA_DATE,
+  DEFAULT_HSA_DATE,
+  findTsaSession,
+  findHsaSession,
+  calcDaysLeft,
+} from './data/examSessions';
 import { WORKSHOP_PLUGINS } from './features/workshop/registry';
 import WorkspaceShell from './layouts/WorkspaceShell';
 import { WORKSPACE_SPACES } from './layouts/spaces';
@@ -72,8 +78,8 @@ function parseHashRoute() {
 }
 
 function getNearestCountdown(examDates, studyFlowMode = 'BOTH') {
-  const tsaDate = examDates?.tsaDate || '2027-03-20';
-  const hsaDate = examDates?.hsaDate || '2027-04-10';
+  const tsaDate = examDates?.tsaDate || DEFAULT_TSA_DATE;
+  const hsaDate = examDates?.hsaDate || DEFAULT_HSA_DATE;
   const tsaDays = calcDaysLeft(tsaDate);
   const hsaDays = calcDaysLeft(hsaDate);
   const tsaSession = findTsaSession(tsaDate);

@@ -32,7 +32,11 @@ import {
   estimateHsaConversions,
   estimateTsaConversions,
 } from '../data/careerMapData';
-import { HSA_2027_KEY_FACTS } from '../data/examSessions';
+import {
+  DEFAULT_TSA_DATE,
+  DEFAULT_HSA_DATE,
+  HSA_2027_KEY_FACTS,
+} from '../data/examSessions';
 import { computePriorityDecay, simulateScoreGap } from '../utils/admissionCalc';
 
 const CIRCULAR_95_2026_RULES = [
@@ -1059,8 +1063,8 @@ export default function CareerMap({
             {[EXAM_TIMELINE_2027.tsa, EXAM_TIMELINE_2027.hsa].map((exam) => {
               const isTsa = exam.key === 'tsa';
               const selectedIso = isTsa
-                ? examDates?.tsaDate || '2027-03-20'
-                : examDates?.hsaDate || '2027-04-10';
+                ? examDates?.tsaDate || DEFAULT_TSA_DATE
+                : examDates?.hsaDate || DEFAULT_HSA_DATE;
               return (
                 <div key={exam.name} className="bento-card p-5 space-y-3">
                   <div className="flex flex-wrap items-center justify-between gap-2">

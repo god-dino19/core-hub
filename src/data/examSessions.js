@@ -1,3 +1,20 @@
+const ISO_DATE_REGEX = /^\d{4}-\d{2}-\d{2}$/;
+
+function parseIsoDateUtc(dateStr) {
+  if (typeof dateStr !== 'string' || !ISO_DATE_REGEX.test(dateStr)) return null;
+  const [y, m, d] = dateStr.split('-').map(Number);
+  const utcMs = Date.UTC(y, m - 1, d);
+  const check = new Date(utcMs);
+  if (
+    check.getUTCFullYear() !== y ||
+    check.getUTCMonth() !== m - 1 ||
+    check.getUTCDate() !== d
+  ) {
+    return null;
+  }
+  return utcMs;
+}
+
 export const TSA_2027_SESSIONS = [
   {
     id: 'tsa-1',
@@ -76,6 +93,23 @@ export const HSA_2027_SESSIONS = [
   },
 ];
 
+export const DEFAULT_TSA_DATE = TSA_2027_SESSIONS[1].date; // '2027-03-20' (Đợt 2)
+export const DEFAULT_HSA_DATE = HSA_2027_SESSIONS[2].date; // '2027-04-10' (Đợt 703)
+
+export const EXAM_META_2027 = {
+  tsa: {
+    shortTitle: 'TSA 2027 — ĐH Bách khoa Hà Nội (03 đợt)',
+    feeLabel: '500.000đ/lượt (tham chiếu, tsa.hust.edu.vn)',
+    summary: '500.000đ/lượt (tham chiếu) • 150 phút • 11 tỉnh/thành',
+  },
+  hsa: {
+    shortTitle: 'HSA 2027 — ĐHQG Hà Nội (05 đợt: 701 → 705)',
+    feeLabel: '520.000đ/lượt (hsa.edu.vn)',
+    summary: '520.000đ/lượt • 150 câu / 195 phút • 07 tỉnh/thành',
+    compactSummary: 'HSA: 05 đợt (701–705) • 520.000đ/lượt • tối đa 02 lượt cách ≥ 28 ngày',
+  },
+};
+
 export const HSA_2027_KEY_FACTS = [
   { num: '01', value: '05 đợt thi', detail: '701 → 705 (13/03 – 09/05/2027)' },
   { num: '02', value: '07 tỉnh/thành', detail: 'Hà Nội, Hưng Yên, Ninh Bình, Hải Phòng, Thái Nguyên, Thanh Hóa, Nghệ An' },
@@ -107,23 +141,29 @@ export function formatShortDateVi(dateStr) {
 }
 
 export function calcDaysLeft(dateStr) {
-  if (!dateStr) return 0;
-  const parts = dateStr.split('-').map(Number);
-  if (parts.length !== 3 || parts.some((n) => !Number.isFinite(n))) return 0;
-  const target = new Date(parts[0], parts[1] - 1, parts[2]);
+  const targetUtc = parseIsoDateUtc(dateStr);
+  if (targetUtc === null) return 0;
   const now = new Date();
-  const today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
-  const diff = Math.ceil((target.getTime() - today.getTime()) / 86400000);
+  const todayUtc = Date.UTC(now.getFullYear(), now.getMonth(), now.getDate());
+  const diff = Math.round((targetUtc - todayUtc) / 86400000);
   return Math.max(0, diff);
 }
 
+/**
+ * Signed day difference (endIso - startIso) with strict ISO calendar validation.
+ * Positive when endIso is after startIso; negative when before; null if invalid.
+ */
+export function getSignedDaysBetween(startIso, endIso) {
+  const startUtc = parseIsoDateUtc(startIso);
+  const endUtc = parseIsoDateUtc(endIso);
+  if (startUtc === null || endUtc === null) return null;
+  return Math.round((endUtc - startUtc) / 86400000);
+}
+
+/**
+ * Unsigned day distance between two valid ISO dates, or null if either is invalid.
+ */
 export function getDaysBetweenDates(dateA, dateB) {
-  if (!dateA || !dateB) return null;
-  const a = dateA.split('-').map(Number);
-  const b = dateB.split('-').map(Number);
-  if (a.length !== 3 || b.length !== 3) return null;
-  const utcA = Date.UTC(a[0], a[1] - 1, a[2]);
-  const utcB = Date.UTC(b[0], b[1] - 1, b[2]);
-  if (!Number.isFinite(utcA) || !Number.isFinite(utcB)) return null;
-  return Math.abs(Math.round((utcA - utcB) / 86400000));
+  const diff = getSignedDaysBetween(dateA, dateB);
+  return diff === null ? null : Math.abs(diff);
 }

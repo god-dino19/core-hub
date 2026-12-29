@@ -13,9 +13,14 @@ import {
 import {
   TSA_2027_SESSIONS,
   HSA_2027_SESSIONS,
+  DEFAULT_TSA_DATE,
+  DEFAULT_HSA_DATE,
+  EXAM_META_2027,
   HSA_MIN_GAP_DAYS,
+  findHsaSession,
+  formatShortDateVi,
   calcDaysLeft,
-  getDaysBetweenDates,
+  getSignedDaysBetween,
 } from '../data/examSessions';
 
 const LESSON_JSON_SCHEMA = `{
@@ -50,6 +55,30 @@ export default function Settings({
   const fileRef = useRef(null);
   const [statusMsg, setStatusMsg] = useState(null);
   const [confirmReset, setConfirmReset] = useState(false);
+  const [hsaAutoClearNote, setHsaAutoClearNote] = useState('');
+
+  const tsaDateVal = examDates?.tsaDate || DEFAULT_TSA_DATE;
+  const hsaDateVal = examDates?.hsaDate || DEFAULT_HSA_DATE;
+
+  const handleChangePrimaryHsaDate = (nextDate) => {
+    const prevSecond = examDates?.hsaDate2 || '';
+    if (prevSecond) {
+      const signedGap = getSignedDaysBetween(nextDate, prevSecond);
+      if (signedGap !== null && signedGap < HSA_MIN_GAP_DAYS) {
+        const secondObj = findHsaSession(prevSecond);
+        const secondLabel = secondObj ? secondObj.code : formatShortDateVi(prevSecond);
+        setHsaAutoClearNote(
+          signedGap < 0
+            ? `Đã tự bỏ Lượt 2 (${secondLabel}) vì diễn ra trước Lượt 1 vừa chọn.`
+            : `Đã tự bỏ Lượt 2 (${secondLabel}) vì chỉ cách Lượt 1 ${signedGap} ngày (< ${HSA_MIN_GAP_DAYS} ngày).`
+        );
+        onSetExamDates?.({ hsaDate: nextDate, hsaDate2: '' });
+        return;
+      }
+    }
+    setHsaAutoClearNote('');
+    onSetExamDates?.({ hsaDate: nextDate });
+  };
 
   const handleFileChange = async (e) => {
     const file = e.target.files?.[0];
@@ -124,14 +153,14 @@ export default function Settings({
             <div className="flex flex-wrap items-center justify-between gap-2">
               <div>
                 <div className="text-xs font-display font-extrabold text-[#9F1239] dark:text-rose-300">
-                  TSA 2027 — ĐH Bách khoa Hà Nội (03 đợt)
+                  {EXAM_META_2027.tsa.shortTitle}
                 </div>
                 <div className="text-[11px] font-mono text-[var(--text-muted)]">
-                  500.000đ/lượt • 150 phút • 11 tỉnh/thành
+                  {EXAM_META_2027.tsa.summary}
                 </div>
               </div>
               <span className="px-2 py-0.5 rounded bg-rose-500/15 text-[#9F1239] dark:text-rose-300 font-mono text-xs font-bold tabular-nums">
-                Còn {calcDaysLeft(examDates?.tsaDate || '2027-03-20')} ngày
+                Còn {calcDaysLeft(tsaDateVal)} ngày
               </span>
             </div>
 
@@ -141,7 +170,7 @@ export default function Settings({
               </div>
               <div className="grid gap-1.5">
                 {TSA_2027_SESSIONS.map((s) => {
-                  const active = (examDates?.tsaDate || '2027-03-20') === s.date;
+                  const active = tsaDateVal === s.date;
                   return (
                     <button
                       key={s.id}
@@ -191,7 +220,7 @@ export default function Settings({
                   Không chọn
                 </button>
                 {TSA_2027_SESSIONS.map((s) => {
-                  const isPrimary = (examDates?.tsaDate || '2027-03-20') === s.date;
+                  const isPrimary = tsaDateVal === s.date;
                   const active2 = examDates?.tsaDate2 === s.date;
                   return (
                     <button
@@ -220,8 +249,13 @@ export default function Settings({
               </label>
               <input
                 type="date"
-                value={examDates?.tsaDate || '2027-03-20'}
-                onChange={(e) => onSetExamDates?.({ tsaDate: e.target.value })}
+                value={tsaDateVal}
+                onChange={(e) =>
+                  onSetExamDates?.({
+                    tsaDate: e.target.value,
+                    ...(examDates?.tsaDate2 === e.target.value ? { tsaDate2: '' } : {}),
+                  })
+                }
                 className="w-full rounded-lg border border-[var(--border)] bg-[var(--bg-surface)] px-3 py-1.5 font-mono text-xs text-[var(--text-primary)]"
               />
             </div>
@@ -232,14 +266,14 @@ export default function Settings({
             <div className="flex flex-wrap items-center justify-between gap-2">
               <div>
                 <div className="text-xs font-display font-extrabold text-[#0284C7] dark:text-sky-300">
-                  HSA 2027 — ĐHQG Hà Nội (05 đợt: 701 → 705)
+                  {EXAM_META_2027.hsa.shortTitle}
                 </div>
                 <div className="text-[11px] font-mono text-[var(--text-muted)]">
-                  520.000đ/lượt • 150 câu / 195 phút • 07 tỉnh/thành
+                  {EXAM_META_2027.hsa.summary}
                 </div>
               </div>
               <span className="px-2 py-0.5 rounded bg-sky-500/15 text-[#0284C7] dark:text-sky-300 font-mono text-xs font-bold tabular-nums">
-                Còn {calcDaysLeft(examDates?.hsaDate || '2027-04-10')} ngày
+                Còn {calcDaysLeft(hsaDateVal)} ngày
               </span>
             </div>
 
@@ -249,12 +283,12 @@ export default function Settings({
               </div>
               <div className="grid sm:grid-cols-2 gap-1.5">
                 {HSA_2027_SESSIONS.map((s) => {
-                  const active = (examDates?.hsaDate || '2027-04-10') === s.date;
+                  const active = hsaDateVal === s.date;
                   return (
                     <button
                       key={s.id}
                       type="button"
-                      onClick={() => onSetExamDates?.({ hsaDate: s.date })}
+                      onClick={() => handleChangePrimaryHsaDate(s.date)}
                       className={`px-3 py-2 rounded-lg border text-left transition cursor-pointer ${
                         active
                           ? 'bg-[#0284C7] text-white border-transparent font-bold'
@@ -282,7 +316,10 @@ export default function Settings({
               <div className="flex flex-wrap gap-1.5">
                 <button
                   type="button"
-                  onClick={() => onSetExamDates?.({ hsaDate2: '' })}
+                  onClick={() => {
+                    setHsaAutoClearNote('');
+                    onSetExamDates?.({ hsaDate2: '' });
+                  }}
                   className={`px-2.5 py-1 rounded text-[11px] font-mono border transition cursor-pointer ${
                     !examDates?.hsaDate2
                       ? 'bg-[var(--text-primary)] text-[var(--bg-surface)] border-transparent font-bold'
@@ -292,23 +329,34 @@ export default function Settings({
                   Chỉ 1 lượt
                 </button>
                 {HSA_2027_SESSIONS.map((s) => {
-                  const primaryHsa = examDates?.hsaDate || '2027-04-10';
-                  const gap = getDaysBetweenDates(primaryHsa, s.date);
-                  const tooClose = gap !== null && gap < HSA_MIN_GAP_DAYS;
+                  const gap = getSignedDaysBetween(hsaDateVal, s.date);
+                  const invalid = gap === null || gap < HSA_MIN_GAP_DAYS;
+                  const isEdge28 = gap === HSA_MIN_GAP_DAYS;
                   const active2 = examDates?.hsaDate2 === s.date;
+                  const titleText =
+                    gap === null
+                      ? 'Ngày không hợp lệ'
+                      : gap === 0
+                        ? 'Trùng với Lượt 1'
+                        : gap < 0
+                          ? `Diễn ra trước Lượt 1 (${gap} ngày) — vui lòng chọn đợt sau`
+                          : gap < HSA_MIN_GAP_DAYS
+                            ? `Cách Lượt 1 ${gap} ngày (< ${HSA_MIN_GAP_DAYS} ngày — không đủ điều kiện đăng ký 2 đợt)`
+                            : isEdge28
+                              ? 'Cách ngày đầu–đầu đúng 28 ngày (lưu ý: CN Lượt 1 → T7 Lượt 2 chỉ còn 27 ngày)'
+                              : `Cách Lượt 1 ${gap} ngày (hợp lệ ≥ ${HSA_MIN_GAP_DAYS} ngày)`;
                   return (
                     <button
                       key={s.id}
                       type="button"
-                      disabled={tooClose}
-                      title={
-                        tooClose
-                          ? `Cách Lượt 1 ${gap} ngày (< 28 ngày — không đủ điều kiện đăng ký 2 đợt theo quy chế ĐHQGHN)`
-                          : `Cách Lượt 1 ${gap} ngày (hợp lệ ≥ 28 ngày)`
-                      }
-                      onClick={() => onSetExamDates?.({ hsaDate2: s.date })}
+                      disabled={invalid}
+                      title={titleText}
+                      onClick={() => {
+                        setHsaAutoClearNote('');
+                        onSetExamDates?.({ hsaDate2: s.date });
+                      }}
                       className={`px-2.5 py-1 rounded text-[11px] font-mono border transition ${
-                        tooClose
+                        invalid
                           ? 'opacity-40 cursor-not-allowed border-[var(--border)] text-[var(--text-muted)] line-through'
                           : active2
                             ? 'bg-[#0284C7] text-white border-transparent font-bold cursor-pointer'
@@ -321,33 +369,50 @@ export default function Settings({
                 })}
               </div>
 
+              {hsaAutoClearNote && !examDates?.hsaDate2 && (
+                <div className="rounded-lg px-3 py-2 text-[11px] font-mono border bg-amber-500/10 border-amber-500/40 text-amber-800 dark:text-amber-300">
+                  ℹ {hsaAutoClearNote}
+                </div>
+              )}
+
               {examDates?.hsaDate2 && (() => {
-                const gap = getDaysBetweenDates(
-                  examDates?.hsaDate || '2027-04-10',
-                  examDates.hsaDate2
-                );
-                const valid = gap === null || gap >= HSA_MIN_GAP_DAYS;
+                const gap = getSignedDaysBetween(hsaDateVal, examDates.hsaDate2);
+                const valid = gap !== null && gap >= HSA_MIN_GAP_DAYS;
+                const isEdge28 = gap === HSA_MIN_GAP_DAYS;
                 return (
                   <div
-                    className={`rounded-lg px-3 py-2 text-[11px] font-mono border flex items-center justify-between gap-2 ${
+                    className={`rounded-lg px-3 py-2 text-[11px] font-mono border space-y-1 ${
                       valid
-                        ? 'bg-emerald-500/10 border-emerald-600/30 text-emerald-700 dark:text-emerald-300'
+                        ? isEdge28
+                          ? 'bg-amber-500/10 border-amber-500/40 text-amber-800 dark:text-amber-300'
+                          : 'bg-emerald-500/10 border-emerald-600/30 text-emerald-700 dark:text-emerald-300'
                         : 'bg-amber-500/10 border-amber-500/40 text-amber-800 dark:text-amber-300'
                     }`}
                   >
-                    <span>
-                      {valid
-                        ? `✓ Hợp lệ: 2 đợt HSA cách nhau ${gap} ngày (đạt chuẩn ≥ 28 ngày).`
-                        : `⚠ Chưa hợp lệ: 2 đợt HSA chỉ cách nhau ${gap} ngày (quy định tối thiểu 28 ngày).`}
-                    </span>
-                    {!valid && (
-                      <button
-                        type="button"
-                        onClick={() => onSetExamDates?.({ hsaDate2: '' })}
-                        className="underline font-bold shrink-0 cursor-pointer"
-                      >
-                        Bỏ Lượt 2
-                      </button>
+                    <div className="flex items-center justify-between gap-2">
+                      <span>
+                        {valid
+                          ? isEdge28
+                            ? `⚠ Sát biên: 2 đợt HSA cách ngày đầu–đầu đúng ${gap} ngày.`
+                            : `✓ Hợp lệ: 2 đợt HSA cách nhau ${gap} ngày (đạt chuẩn ≥ ${HSA_MIN_GAP_DAYS} ngày).`
+                          : gap !== null && gap < 0
+                            ? '⚠ Chưa hợp lệ: Lượt 2 diễn ra trước Lượt 1.'
+                            : `⚠ Chưa hợp lệ: 2 đợt HSA chỉ cách nhau ${gap ?? '?'} ngày (tối thiểu ${HSA_MIN_GAP_DAYS} ngày).`}
+                      </span>
+                      {!valid && (
+                        <button
+                          type="button"
+                          onClick={() => onSetExamDates?.({ hsaDate2: '' })}
+                          className="underline font-bold shrink-0 cursor-pointer"
+                        >
+                          Bỏ Lượt 2
+                        </button>
+                      )}
+                    </div>
+                    {isEdge28 && (
+                      <div className="text-[10px] leading-snug opacity-90">
+                        Lưu ý: nếu thi ngày thứ 2 (Chủ Nhật) của Lượt 1 và ngày đầu (Thứ Bảy) của Lượt 2 thì khoảng cách thực tế chỉ còn 27 ngày — hãy chọn cùng ngày trong tuần hoặc lùi sang đợt sau để đủ ≥ 28 ngày.
+                      </div>
                     )}
                   </div>
                 );
@@ -360,8 +425,8 @@ export default function Settings({
               </label>
               <input
                 type="date"
-                value={examDates?.hsaDate || '2027-04-10'}
-                onChange={(e) => onSetExamDates?.({ hsaDate: e.target.value })}
+                value={hsaDateVal}
+                onChange={(e) => handleChangePrimaryHsaDate(e.target.value)}
                 className="w-full rounded-lg border border-[var(--border)] bg-[var(--bg-surface)] px-3 py-1.5 font-mono text-xs text-[var(--text-primary)]"
               />
             </div>

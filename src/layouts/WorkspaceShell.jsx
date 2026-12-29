@@ -273,10 +273,15 @@ export default function WorkspaceShell({
                 type="button"
                 onClick={onClickCountdown}
                 title="Chỉnh ngày thi mục tiêu"
-                className="hidden xl:inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg border border-[var(--border)] bg-[var(--bg-surface)] hover:bg-[var(--bg-subtle)] text-[var(--text-secondary)] font-mono text-[11px] font-bold tabular-nums cursor-pointer transition"
+                className="hidden xl:inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg border border-[var(--border)] bg-[var(--bg-surface)] hover:bg-[var(--bg-subtle)] text-[var(--text-secondary)] font-mono text-[11px] font-bold tabular-nums cursor-pointer transition whitespace-nowrap shrink-0"
               >
-                <CalendarClock className="w-3.5 h-3.5 text-[var(--accent)]" />
-                {nearestCountdown.label}: {nearestCountdown.days} ngày
+                <CalendarClock className="w-3.5 h-3.5 text-[var(--accent)] shrink-0" />
+                <span className="2xl:hidden">
+                  {nearestCountdown.label}: {nearestCountdown.days}d
+                </span>
+                <span className="hidden 2xl:inline">
+                  {nearestCountdown.label}: {nearestCountdown.days} ngày
+                </span>
               </button>
             )}
 

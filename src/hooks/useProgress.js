@@ -1,6 +1,7 @@
 import { useState, useEffect, useCallback, useMemo } from 'react';
 import { LESSONS_META, matchesFlowMode } from '../data/lessons';
 import { DEFAULT_ROADMAP_STAGES } from '../data/subjects';
+import { DEFAULT_TSA_DATE, DEFAULT_HSA_DATE } from '../data/examSessions';
 
 const STORAGE_KEY = 'core_hub_v2';
 const LEGACY_STORAGE_KEY = 'core_hub_v1';
@@ -45,8 +46,8 @@ const DEFAULT_STATE = {
   sidebarCollapsed: false,
   auditBadgeEnabled: false,
   examDates: {
-    tsaDate: '2027-03-20',
-    hsaDate: '2027-04-10',
+    tsaDate: DEFAULT_TSA_DATE,
+    hsaDate: DEFAULT_HSA_DATE,
     tsaDate2: '',
     hsaDate2: '',
   },
@@ -254,7 +255,7 @@ function sanitizeState(raw) {
     tsaDate: rawTsa === '2028-01-16' ? DEFAULT_STATE.examDates.tsaDate : rawTsa,
     hsaDate: LEGACY_HSA_DATE_MIGRATION[rawHsa] || rawHsa,
     tsaDate2: rawTsa2,
-    hsaDate2: rawHsa2,
+    hsaDate2: rawHsa2 ? (LEGACY_HSA_DATE_MIGRATION[rawHsa2] || rawHsa2) : '',
   };
 
   const VALID_TRACKS = new Set(['DUAL', 'TSA_HUST', 'HSA_NEU_UET', 'BOTH_FTU_PTIT']);

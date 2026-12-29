@@ -30,12 +30,15 @@ import { TARGET_SCHOOL_GROUPS } from '../data/careerMapData';
 import {
   TSA_2027_SESSIONS,
   HSA_2027_SESSIONS,
+  DEFAULT_TSA_DATE,
+  DEFAULT_HSA_DATE,
+  EXAM_META_2027,
   HSA_MIN_GAP_DAYS,
   findTsaSession,
   findHsaSession,
   formatShortDateVi,
   calcDaysLeft,
-  getDaysBetweenDates,
+  getSignedDaysBetween,
 } from '../data/examSessions';
 import { getLocalDateKey } from '../hooks/useProgress';
 import {
@@ -115,8 +118,8 @@ export default function Dashboard({
     [targets?.targetSchoolGroup]
   );
 
-  const tsaDateVal = examDates?.tsaDate || '2027-03-20';
-  const hsaDateVal = examDates?.hsaDate || '2027-04-10';
+  const tsaDateVal = examDates?.tsaDate || DEFAULT_TSA_DATE;
+  const hsaDateVal = examDates?.hsaDate || DEFAULT_HSA_DATE;
   const tsaDaysLeft = calcDaysLeft(tsaDateVal);
   const hsaDaysLeft = calcDaysLeft(hsaDateVal);
   const activeTsaSession = findTsaSession(tsaDateVal);
@@ -124,7 +127,7 @@ export default function Dashboard({
   const secondTsaSession = examDates?.tsaDate2 ? findTsaSession(examDates.tsaDate2) : null;
   const secondHsaSession = examDates?.hsaDate2 ? findHsaSession(examDates.hsaDate2) : null;
   const hsaGapDays = examDates?.hsaDate2
-    ? getDaysBetweenDates(hsaDateVal, examDates.hsaDate2)
+    ? getSignedDaysBetween(hsaDateVal, examDates.hsaDate2)
     : null;
 
   const today = getLocalDateKey();
@@ -557,14 +560,18 @@ export default function Dashboard({
                   }`}
                 >
                   Lượt 2: {secondHsaSession ? secondHsaSession.code : formatShortDateVi(examDates.hsaDate2)}
-                  {hsaGapDays !== null && hsaGapDays < HSA_MIN_GAP_DAYS ? ` (${hsaGapDays}d < 28d)` : ''}
+                  {hsaGapDays !== null && hsaGapDays < HSA_MIN_GAP_DAYS
+                    ? hsaGapDays < 0
+                      ? ' (trước lượt 1)'
+                      : ` (${hsaGapDays}d < 28d)`
+                    : ''}
                 </div>
               )}
             </div>
           </div>
 
           <div className="text-[10px] font-mono text-[var(--text-muted)] leading-snug">
-            HSA: 05 đợt (701–705) • 520k/lượt • tối đa 02 lượt cách ≥ 28 ngày
+            {EXAM_META_2027.hsa.compactSummary}
           </div>
 
           <div className="flex items-center justify-between pt-1">
